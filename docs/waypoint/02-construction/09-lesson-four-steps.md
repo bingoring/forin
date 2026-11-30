@@ -8,16 +8,16 @@ stage: 09-lesson-four-steps
 
 ## 검토 요약
 
-- **정할 것:** OR 묶음 7(or-minimally-invasive·core-safety-or)을 담은 PR #45의 머지 여부. 머지 뒤 콘텐츠 배포 묶음은 OR 1~7이 된다(운영 배포는 쌓아서 한 번에)
-- **한 일:** Sonnet 저작 → Opus 검토 A·B → Sonnet 수정 → keyPhrase 8문장 교체(오너 '추천대로', Opus) → 정본 합침. OR 위반 0(master 기준도), 두 주제 모두 keyPhrase 63/63, Go 테스트·아이콘 테스트·CI 통과
-- **독립 리뷰:** 검토 A 49·51건, 검토 B 171·192건을 반영했다. keyPhrase 교체분은 결과 검토 전에 작성자와 다른 모델(Fable)로 다시 리뷰했다: 결함 20건(CRITICAL·HIGH 0) 가운데 수정 14건, 반박 6건
-- **메인 세션이 직접 고친 곳:** Sonnet 수정의 16.4 오답·9.4 빈칸, keyPhrase 교체의 새 필드 6곳(minimally 15.0 ko·13.1 오답·20.2 오답, core 16.1 decoy·20.2 오답·order 16 줄 2)
+- **정할 것:** OR 묶음 8(core-handoff-or·or-preop-anxiety)을 담은 PR #46의 머지 여부. 머지 뒤 콘텐츠 배포 묶음은 OR 1~8이 된다(운영 배포는 쌓아서 한 번에). 남은 OR 17주제
+- 이번 결과: OR 묶음 8 두 주제 한 번에 저작(Sonnet)·검토(Opus)·수정(Sonnet), keyPhrase 4문장 교체와 chunks 37문장·seed 3곳(오너 '추천대로', Opus), 정본 합침, 독립 리뷰 반영
+- 테스트: `verify_lesson_content.py --dept or --baseline origin/master --changes changes/or`(HEAD 기준도) → 위반 0(경고 21은 이전 주제 MH·timeout), `go test ./...` → 통과, `npx jest src/theme/contentIcons.test.ts` → 9 passed, `kpcheck.py` → 63/63 ×2
+- **독립 리뷰:** 검토 A 67·49건, 검토 B 124·172건을 반영했다. 검토 B를 거치지 않은 값은 결과 검토 전에 작성자와 다른 모델(Fable)로 다시 리뷰했다: 결함 57건(CRITICAL 0·HIGH 2) 가운데 수정 44건, 반박 6건, 그대로 7건(아래 「독립 리뷰」)
+- **메인 세션이 직접 고친 곳:** 수정 담당이 바꾼 handoff decoy 46개를 검토 B 값으로 되돌림(장면과 동떨어진 말로 바뀜), anxiety 7.3·0.4·18.3 오답·decoy, handoff 0.0·20.0 decoy·6.3 빈칸, anxiety 7.2 빈칸·goal
 - **가정(오너 확인):**
-  - core-safety 20.2 `Let's take a moment to do it right.`는 태그 단어가 없다(w-moment 카드 뜻이 '순간'이라 뺌).
-  - core-safety order 16 줄 2는 재계수 결과에 조건을 걸되, 미루는 일은 방 전체 수색과 엑스레이 요청뿐이다(필드 수색은 바로).
-  - minimally 15.0은 마취과 지시의 복창(tagline)이고, order 15는 간호사가 스스로 의심하는 흐름이다.
-  - 승인하신 core-safety 10.1 `Let's ask anesthesia to lower the oxygen and let the prep dry.`는 소독액 말리기까지 마취과에 부탁하는 뜻으로도 읽힌다(리뷰 지적, en은 오너 결정이라 그대로 둠).
-- 근거: `server/content/tools/wip/icu-or-rest/README.md`의 묶음 7, `server/content/tools/wip/kp-2026-11-30/BRIEF.md`
+  - handoff 20.1 keyPhrase의 ko에 「저에게」를 넣었다(`…분당 10마이크로그램이에요, 저에게 되읽어 주세요.`). en·chunks는 결정 그대로이고, decoy `to the team`과 뜻을 가르려는 것이다.
+  - handoff 4.3·4.4(비KP)를 칼륨 낮음·혈당 높음으로 바꿨다. 같은 상황 keyPhrase 4.1 「혈색소와 응고 수치가 정상 범위예요」와 부딪혔다.
+  - anxiety order 19는 마스크 거부를 마취팀에 먼저 알리고 두려움을 듣는 순서다. 상황 19 brief는 「듣고 → 알리세요」, goals[1]은 「알리고 → 듣는다」로 어순이 다르다(brief를 맞출지). 상황 19 문장 다섯에는 「마취팀에 알린다」를 말하는 문장이 없고 order에만 있다.
+- 근거: `server/content/tools/wip/icu-or-rest/README.md`의 묶음 8, `server/content/tools/wip/kp-2026-11-30b/BRIEF.md`·`REVIEW-fable-*.md`
 
 상황 하나를 `단어 → 문장 → 가이드 대화 → 자유 대화` 네 단계로 배우게 하는 작업이다. 화면·서버 구현과 29개 부서 콘텐츠 생산(한 번에 저작 파이프라인)을 함께 다룬다.
 
@@ -29,6 +29,15 @@ stage: 09-lesson-four-steps
 #### 계획 승인 (2026-09-26 이전, 오너)
 
 옛 흐름에서 승인되었다. 근거는 [HISTORY.md](../HISTORY.md)의 2-9 줄과 [DECISIONS.md](../DECISIONS.md)에 있다.
+
+## 독립 리뷰
+
+결과 검토 전, 검토 B를 거치지 않은 값(keyPhrase 교체분, 다시 자른 chunks의 decoy·빈칸, 수정 단계에서 문장이 바뀌어 새로 쓴 필드, order)을 작성자(Opus·Sonnet)와 다른 모델로 리뷰했다. 입력은 `server/content/tools/wip/kp-2026-11-30b/_review_input.py`가 만든 대조표, 결과는 같은 폴더의 `REVIEW-fable-<주제>.md`다.
+
+| 회차(head) | 리뷰어 | 대상 | 결함 | 수정 | 반박(근거) | 그대로 |
+|---|---|---|---|---|---|---|
+| 8968086 | Fable | or-preop-anxiety 문장 46·order 10 | 26(HIGH 1·MEDIUM 10) | 21 | 2 — 7.2 빈칸 allowed·reminded는 넣어도 말이 됨(asked·told를 뺀 이유와 같음), 18.3 decoy Feeling nervous는 장면에 맞는 참인 문장 | 3(7.1 빈칸·7.2 goal·상황 19 goals[1] 문장 — 리뷰어도 유지 또는 오너 확인) |
+| b1bb434 | Fable | core-handoff-or 문장 46·order 8 | 31(HIGH 1·MEDIUM 17) | 23 | 4 — 20.1 오답 같은 모양은 W19 '전에' 상한을 넘고 다른 안은 정답 둘, 16.3 오답 '조절하기 전에 목표를 봐'는 조절을 멈추게 읽힘, 0.4 오답 '일정표와 대조'는 대조 대상 바꾸기, 4.3·7.1 크기 바꾼 오답은 덜 안심되는 쪽이라 통과 | 4(7.2 decoy 대안 없음·4.3 빈칸 high 방향 허용·order 16·16.4 ko) |
 
 ## 진행 기록
 
@@ -51,3 +60,4 @@ stage: 09-lesson-four-steps
 - 2026-11-30 core-handoff-or Sonnet 수정(A 48·B 172·부르는 쪽 추가 4 반영, swap ko 21, 4.3 칼륨·4.4 혈당으로 모순 해소, changes 80). 수정 담당이 decoy 48개를 장면과 동떨어진 말(billing·pharmacy·visitor 몰림)로 바꿔, 메인 세션이 46개를 검토 B 값으로 되돌리고 0.0(ko와 같은 뜻)·20.0(확인이 빠짐)만 새로 고름. 부르는 쪽 2번 지시(다른 정답 행동이면 정답 둘)가 넓게 읽힌 탓 — decoy 기준은 brief대로 "ko에 맞는 다른 문장이 되는가"로 둠. 6.3 빈칸 team → elevator (1d20da0) / 다음: handoff keyPhrase 교체(Opus)
 - 2026-11-30 독립 리뷰 입력: `wip/kp-2026-11-30b/_review_input.py`가 검토 B 사본과 최종을 대조해 검토 B를 거치지 않은 값만 뽑음(anxiety 문장 46·order 10). anxiety Fable 리뷰 시작
 - 2026-11-30 anxiety 독립 리뷰(Fable) 26건(HIGH 1·MEDIUM 10·LOW 9·NIT 6) 가운데 수정 21, 반박 2, 그대로 3 — `_fable_or-preop-anxiety.py`(교체 스크립트 다음에 돌림). core-handoff-or keyPhrase 교체(Opus, 20.1 단위·chunks 15·decoy 9·상황 20 context·order)와 정본 keyPhrases 1줄·상황 6 tagline. 두 주제 정본 다시 합침, OR 위반 0(HEAD·origin/master), Go 테스트·아이콘 테스트 9/9·keyPhrase 63/63 (7ed7623). README 묶음 8 기록, 남은 OR 17주제 (0ca0e4f) / 다음: handoff 독립 리뷰(Fable) 반영 → 검토 요약 → 결과 검토
+- 2026-11-30 handoff 독립 리뷰(Fable) 31건(HIGH 1·MEDIUM 17·LOW 10·NIT 3) 가운데 수정 23, 반박 4, 그대로 4 — `_fable_core-handoff-or.py`. 20.1 ko에 '저에게'(decoy to the team과 갈리게). 정본 다시 합침, OR 위반 0(HEAD·origin/master), Go 테스트·아이콘 테스트 9/9·keyPhrase 63/63 ×2 (65abcbf) / 다음: 오너 결과 검토(PR #46 머지)
