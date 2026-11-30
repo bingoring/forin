@@ -572,3 +572,208 @@ changes:
   fields:
   - words
   why: 뺌 w-family — 너무 쉬운 단어 정리
+- kind: word-remove
+  id: w-modern
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): 7.1 문장(Modern anesthesia is very safe…)을 마취팀 연결 문장으로 바꿔 어느 문장도 태그하지 않게 됨'
+- kind: word-remove
+  id: w-carefully
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): 7.1 문장(…and carefully controlled)을 마취팀 연결 문장으로 바꿔 어느 문장도 태그하지 않게 됨'
+- kind: sentence
+  situation: 마취 각성 못할까 두려움
+  index: 1
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  - goal
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): Modern anesthesia is very safe and carefully controlled → Your anesthesia team can explain how they keep you safe.(마취 안전성 설명은 마취과 몫 — 간호사가 ''아주 안전하다''고 단정; 검토 A K1); −w-modern·w-control·w-carefully, +w-team·w-explain·w-keep 태그; goal 1 → 2(새 goals[1] ''위험에 대한 질문은 마취팀에 연결한다'')'
+- kind: word
+  id: w-safe
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): 예문을 바꾼 문장으로'
+- kind: word-remove
+  id: w-exactly
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): 7.2 문장(…is exactly what they''re trained to ensure)을 바꿔 어느 문장도 태그하지 않게 됨'
+- kind: word-remove
+  id: w-ensure
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): 7.2 문장(…trained to ensure — 결과 보장)을 바꿔 어느 문장도 태그하지 않게 됨'
+- kind: sentence
+  situation: 마취 각성 못할까 두려움
+  index: 2
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  - goal
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): Waking up smoothly is exactly what they''re trained to ensure → They''re trained to help you wake up as smoothly as possible.(ensure가 순조로운 각성이라는 결과를 보장; 검토 A K2); −w-exactly·w-ensure, +w-help 태그. goal 2 → 1(마취팀 전문성 문장이라 새 goals[0] ''마취팀이 계속 지켜본다는 사실을 쉬운 말로 알린다''에 가까움)'
+- kind: word
+  id: w-smoothly
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): 예문을 바꾼 문장으로'
+- kind: word
+  id: w-train
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): 예문을 바꾼 문장으로'
+- kind: sentence
+  situation: 가족 면회 안내
+  index: 2
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): As soon as you''re in recovery, we''ll bring him to see you → Once you''re settled in recovery, we''ll bring him to see you.(As soon as가 도착 즉시 면회를 약속 — 시점·방식은 병원 방침과 환자 상태에 따름; 검토 A K3); −w-soon 태그(1.5에 남음, example도 1.5)'
+- kind: word
+  id: w-bring
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): 예문을 바꾼 문장으로'
+- kind: sentence
+  situation: 유도 중 극도 저항
+  index: 3
+  fields:
+  - goal
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): 새 goals[1] ''거부 의사를 마취팀에 알리고 곁에서 두려움을 듣는다''(seed 변경, 오너 결정) — 두려움을 말하게 하는 문장이라 goal 1 → 2'
+- kind: sentence
+  situation: 유도 중 극도 저항
+  index: 1
+  fields:
+  - goal
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): 새 goals[1]은 거부 의사 알리기·두려움 듣기(seed 변경, 오너 결정) — 마스크가 무엇인지 알려 안정시키는 문장이라 goals[0] ''불안을 안정시킨다''로 goal 2 → 1'
+- kind: sentence
+  situation: 수술 절차 간단 설명
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): keyPhrase chunks가 구 경계를 끊음(First we''ll take you back / , then the anesthesia team / will get you / comfortable) → First / we''ll take you back / , then the anesthesia team / will get you comfortable — 문장은 그대로'
+- kind: sentence
+  situation: 수술 절차 간단 설명
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): keyPhrase chunks가 구 경계를 끊음(You''ll wake up / in the recovery room / when it''s all / done) → You''ll wake up / in the recovery room / when / it''s all done — 문장은 그대로'
+- kind: sentence
+  situation: 불안 감정 경청
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): keyPhrase chunks가 구 경계를 끊음(It sounds like / a lot is / on your mind / right now) → It sounds like / a lot / is on your mind / right now — 문장은 그대로'
+- kind: sentence
+  situation: 불안 감정 경청
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): keyPhrase chunks가 구 경계를 끊음(I''m right here / , and you / can tell me / whatever you''re feeling) → I''m right here / , and / you can tell me / whatever you''re feeling — 문장은 그대로'
+- kind: sentence
+  situation: 심호흡 이완 유도
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): keyPhrase chunks가 구 경계를 끊음(Let''s take / a slow breath / in together / through your nose) → Let''s take / a slow breath in / together / through your nose — 문장은 그대로'
+- kind: sentence
+  situation: 심호흡 이완 유도
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): keyPhrase chunks가 구 경계를 끊음(Now breathe out gently / , like you''re / blowing out / a candle) → Now breathe out gently / , like / you''re blowing out / a candle — 문장은 그대로'
+- kind: sentence
+  situation: 심호흡 이완 유도
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): keyPhrase chunks가 구 경계를 끊음(You''re doing great / — let''s do that / a few more / times) → You''re doing great / — let''s / do that / a few more times — 문장은 그대로'
+- kind: sentence
+  situation: 회복 과정 설명
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): keyPhrase chunks가 구 경계를 끊음(A nurse will be watching you / closely / as the anesthesia / wears off) → A nurse will be watching you / closely / as / the anesthesia wears off — 문장은 그대로'
+- kind: sentence
+  situation: 이전 나쁜 수술 경험
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): keyPhrase chunks가 구 경계를 끊음(That sounds / like a really frightening / experience / last time) → That sounds / like / a really frightening experience / last time — 문장은 그대로'
+- kind: sentence
+  situation: 이전 나쁜 수술 경험
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): keyPhrase chunks가 구 경계를 끊음(We''ll listen to you / closely / and stay ahead / of your pain this time) → We''ll listen to you / closely / and stay ahead of your pain / this time — 문장은 그대로'
+- kind: sentence
+  situation: 정보 과다 요구 환자
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): keyPhrase chunks가 구 경계를 끊음(Let me focus / on what matters / most for you / today) → Let me focus / on what matters most / for you / today — 문장은 그대로'
+- kind: sentence
+  situation: 정보 과다 요구 환자
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): keyPhrase chunks가 구 경계를 끊음(Your surgeon can answer / the more / detailed medical / questions) → Your surgeon / can answer / the more detailed / medical questions — 문장은 그대로'
+- kind: sentence
+  situation: 침묵·회피 불안 환자
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): keyPhrase chunks가 구 경계를 끊음(I''m here / whenever you feel / like talking) → I''m here / whenever / you feel like talking — 문장은 그대로'
+- kind: sentence
+  situation: 소아 놀이 통한 안심
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): keyPhrase chunks가 구 경계를 끊음(The sleepy air smells / a little funny / , but it doesn''t / hurt at all) → The sleepy air smells / a little funny / , but / it doesn''t hurt at all — 문장은 그대로'
+- kind: sentence
+  situation: 소아 놀이 통한 안심
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): keyPhrase chunks가 구 경계를 끊음(You can hold / your teddy bear / the whole / time) → You / can hold / your teddy bear / the whole time — 문장은 그대로'
+- kind: sentence
+  situation: 통역 통한 불안 완화
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): keyPhrase chunks가 구 경계를 끊음(I''m going to bring / an interpreter / so we understand / each other clearly) → I''m going to bring / an interpreter / so we understand each other / clearly — 문장은 그대로'
+- kind: sentence
+  situation: 통역 통한 불안 완화
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): keyPhrase chunks가 구 경계를 끊음(Please take / your time / — we''re in / no rush) → Please take / your time / — we''re / in no rush — 문장은 그대로'
+- kind: sentence
+  situation: 통역 통한 불안 완화
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): keyPhrase chunks가 구 경계를 끊음(I want to make / sure you feel / safe and / informed) → I want to / make sure / you feel / safe and informed — 문장은 그대로'
+- kind: sentence
+  situation: 수술 직전 거부 의사
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): keyPhrase chunks가 구 경계를 끊음(It''s your right / to change your mind / , and I''ll / respect that) → It''s your right / to change your mind / , and / I''ll respect that — 문장은 그대로'
+- kind: sentence
+  situation: 수술 직전 거부 의사
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): keyPhrase chunks가 구 경계를 끊음(I''ll let your surgeon know / so we can talk / it through / together) → I''ll let your surgeon know / so / we can talk it through / together — 문장은 그대로'
+- kind: sentence
+  situation: 자해 위험 표현
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): keyPhrase chunks가 구 경계를 끊음(I''m really glad / you told me / how you''re / feeling) → I''m really glad / you told me / how / you''re feeling — 문장은 그대로'
+- kind: sentence
+  situation: 과호흡 진정 요구
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-11-30 사용자 결정, 묶음 8): keyPhrase chunks가 구 경계를 끊음(The tingling will ease / as your / breathing settles) → The tingling / will ease / as / your breathing settles — 문장은 그대로'
