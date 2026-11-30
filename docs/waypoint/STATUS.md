@@ -16,7 +16,7 @@
 | 2-5 | 맵/탐험 엔진 | MERGED | | | | [문서](02-construction/05-map-engine.md) |
 | 2-6 | 화면·플로우 | MERGED | | | | [문서](02-construction/06-screens-flows.md) |
 | 2-7 | 성장·경제·복습·이벤트 전달 | MERGED | | | | [문서](02-construction/07-growth-economy-review.md) |
-| 2-8 | 통합·E2E | AI_PROPOSED | | 결과 검토: 전체 여정 스모크 48/0, 남은 항목은 3단계로 이관 | | [문서](02-construction/08-integration-e2e.md) |
+| 2-8 | 통합·E2E | MERGED | | | | [문서](02-construction/08-integration-e2e.md) |
 | 2-9 | 상황 학습 4단계 | IN_PROGRESS | 콘텐츠 | 구현: OR 묶음 7 머지(#45), 남은 OR 19주제 | | [#45](https://github.com/bingoring/forin/pull/45) · [문서](02-construction/09-lesson-four-steps.md) |
 | R-1 | 독립 코드 리뷰: 맵 엔진 🔍 | MERGED | | | | [문서](0R-review/01-independent-review.md) |
 | R-2 | 독립 코드 리뷰: 런타임·성장 🔍 | MERGED | | | | [문서](0R-review/02-independent-review.md) |
