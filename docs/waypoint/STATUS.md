@@ -17,7 +17,7 @@
 | 2-6 | 화면·플로우 | MERGED | | | | [문서](02-construction/06-screens-flows.md) |
 | 2-7 | 성장·경제·복습·이벤트 전달 | MERGED | | | | [문서](02-construction/07-growth-economy-review.md) |
 | 2-8 | 통합·E2E | MERGED | | | | [문서](02-construction/08-integration-e2e.md) |
-| 2-9 | 상황 학습 4단계 | IN_PROGRESS | 콘텐츠 | 구현: OR 묶음 8 keyPhrase 결정 대기, 남은 OR 19주제 | 오너 할 일 | [#45](https://github.com/bingoring/forin/pull/45) · [#46](https://github.com/bingoring/forin/pull/46) · [문서](02-construction/09-lesson-four-steps.md) |
+| 2-9 | 상황 학습 4단계 | IN_PROGRESS | 콘텐츠 | 구현: OR 묶음 8 keyPhrase 교체(오너 추천대로), 남은 OR 19주제 | | [#45](https://github.com/bingoring/forin/pull/45) · [#46](https://github.com/bingoring/forin/pull/46) · [문서](02-construction/09-lesson-four-steps.md) |
 | R-1 | 독립 코드 리뷰: 맵 엔진 🔍 | MERGED | | | | [문서](0R-review/01-independent-review.md) |
 | R-2 | 독립 코드 리뷰: 런타임·성장 🔍 | MERGED | | | | [문서](0R-review/02-independent-review.md) |
 | 3-1 | Deployment | IN_PROGRESS | 출시 | 구현: iOS TestFlight 내부 배포, Android 미착수 | 오너 할 일 | [문서](03-operations/01-deployment.md) |
@@ -28,4 +28,3 @@
 - [ ] Google Play 개발자 계정 신원확인 (막음: 3-1)
 - [ ] Google Play 서비스 계정 키 발급 (막음: 3-1)
 - [ ] 콘텐츠 배포 묶음(ICU 4~9·OR 1~7) staging 시드→승격→prod 시드 승인
-- [ ] 2-9 질문: OR 묶음 8 keyPhrase 결정(바꿈 4·seed 2곳·chunks 38문장) (막음: 2-9)
