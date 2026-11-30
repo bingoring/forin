@@ -1,0 +1,126 @@
+## 0 수술 전 인계 수신
+0.0 KP Give me the SBAR before she comes back. | 돌아오기 전에 SBAR로 말씀해 주세요. | Give me / the SBAR / before / she comes back / . | ['w-sbar', 'w-before'] | g1
+0.1 KP Confirm her NPO status and last vitals. | 금식 상태와 최근 활력징후를 확인해 주세요. | Confirm her / NPO status / and last vitals / . | ['w-confirm', 'w-npo', 'w-status', 'w-last', 'w-vitals'] | g1
+0.2 KP Let me read that back to make sure I have it. | 제가 이해한 게 맞는지 되읽어 볼게요. | Let me read / that back / to make sure / I have it / . | ['w-read', 'w-sure'] | g2
+0.3    Tell me her allergy history before we start. | 시작하기 전에 알레르기 이력을 말씀해 주세요. | Tell me / her allergy history / before / we start / . | ['w-allergy', 'w-before'] | g1
+0.4    I have her name confirmed against the chart. | 이름을 차트와 대조해서 확인했어요. | I have / her name / confirmed against / the chart / . | ['w-confirm', 'w-chart'] | g2
+## 1 SBAR 구조 인계
+1.0 KP Situation, background, assessment, recommendation. | 상황, 배경, 평가, 권고입니다. | Situation / , background / , assessment / , recommendation / . | ['w-situation', 'w-background', 'w-assessment', 'w-recommendation'] | g1
+1.1 KP I'll give you each part in order. | 각 부분을 순서대로 말씀드릴게요. | I'll give you / each part / in order / . | ['w-give', 'w-part', 'w-each'] | g1
+1.2 KP Stop me if you need me to expand any section. | 어느 항목이든 더 자세히 필요하면 멈춰 세워 주세요. | Stop me / if you need me / to expand / any section / . | ['w-stop', 'w-need', 'w-expand', 'w-section'] | g2
+1.3    The situation comes first, then background. | 상황을 먼저 말하고 그다음 배경입니다. | The situation / comes first / , then background / . | ['w-situation', 'w-background', 'w-first'] | g1
+1.4    Let me know which section needs the most detail. | 어느 항목에 가장 자세한 설명이 필요한지 알려 주세요. | Let me know / which section / needs the most / detail / . | ['w-section', 'w-need'] | g2
+## 2 알레르기·금식 인계
+2.0 KP She's allergic to penicillin, no latex issues. | 페니실린에 알레르기가 있고 라텍스 문제는 없어요. | She's allergic / to penicillin / , no latex issues / . | ['w-allergic', 'w-penicillin', 'w-latex', 'w-issue'] | g1
+2.1 KP NPO since midnight, confirmed with the patient. | 자정부터 금식했고 환자에게 확인했어요. | NPO since midnight / , confirmed / with the patient / . | ['w-npo', 'w-since', 'w-midnight', 'w-confirm'] | g1
+2.2 KP Any changes to her allergy list today? | 오늘 알레르기 목록에 변동이 있나요? | Any changes / to her allergy list / today / ? | ['w-change', 'w-allergy', 'w-list'] | g2
+2.3    Make sure the allergy band matches the list. | 알레르기 밴드가 목록과 일치하는지 확인하세요. | Make sure / the allergy band / matches / the list / . | ['w-sure', 'w-match', 'w-allergy', 'w-list'] | g1
+2.4    Let's update the chart if anything changed overnight. | 밤사이 바뀐 게 있으면 차트를 갱신해요. | Let's update / the chart / if anything changed / overnight / . | ['w-chart', 'w-change', 'w-update'] | g2
+## 3 수술 부위·동의 인계
+3.0 KP The consent reads left knee, and the site is marked. | 동의서에는 왼쪽 무릎이라고 적혀 있고 부위 표시도 돼 있어요. | The consent reads / left knee / , and the site / is marked / . | ['w-consent', 'w-knee', 'w-site', 'w-mark'] | g1
+3.1 KP Confirm the mark matches the consent and the schedule. | 표시가 동의서와 일정표와 일치하는지 확인하세요. | Confirm / the mark / matches the consent / and the schedule / . | ['w-confirm', 'w-mark', 'w-match', 'w-consent', 'w-schedule'] | g1
+3.2 KP Any discrepancy, we stop and clarify. | 불일치가 있으면 멈추고 확인합니다. | Any discrepancy / , we stop / and clarify / . | ['w-discrepancy', 'w-stop', 'w-clarify'] | g2
+3.3    I'll read the consent out loud so we both hear it. | 동의서를 큰 소리로 읽어서 둘 다 듣도록 할게요. | I'll read / the consent / out loud / so we both hear it / . | ['w-read', 'w-consent', 'w-hear'] | g1
+3.4    The site marking has to match what's on the schedule. | 부위 표시는 일정표와 일치해야 해요. | The site marking / has to match / what's on / the schedule / . | ['w-site', 'w-mark', 'w-match', 'w-schedule'] | g2
+## 4 활력·검사 인계
+4.0 KP Her last BP was 128 over 76, heart rate 72. | 최근 혈압은 128에 76, 맥박은 72예요. | Her last BP / was / 128 over 76 / , heart rate 72 / . | ['w-last', 'w-bp', 'w-heartrate'] | g1
+4.1 KP Hemoglobin and coags are within range. | 혈색소와 응고 수치가 정상 범위예요. | Hemoglobin and coags / are within / range / . | ['w-hemoglobin', 'w-coags', 'w-range'] | g1
+4.2 KP Type and screen is on file. | 타입 앤 스크린 검사는 기록돼 있어요. | Type and screen / is on / file / . | ['w-typescreen', 'w-file'] | g1
+4.3    Let me flag that her hemoglobin is a little low. | 혈색소 수치가 조금 낮다는 걸 표시할게요. | Let me flag / that her hemoglobin / is a little / low / . | ['w-flag', 'w-hemoglobin', 'w-low'] | g2
+4.4    Coags came back a bit prolonged, so I noted it. | 응고 수치가 조금 길게 나와서 기록해 뒀어요. | Coags came back / a bit prolonged / , so I / noted it / . | ['w-coags', 'w-note'] | g2
+## 5 인계 기록 작성
+5.0 KP I'll chart what we handed off and when. | 무엇을 언제 인계했는지 차트에 기록할게요. | I'll chart / what we handed off / and when / . | ['w-chart', 'w-when'] | g1
+5.1 KP Note who gave and who received the report. | 누가 주고 누가 받았는지 기록하세요. | Note who gave / and who received / the report / . | ['w-note', 'w-give', 'w-receive', 'w-report'] | g2
+5.2 KP Anything verbal also goes in the record. | 구두로 전달한 것도 기록에 남습니다. | Anything verbal / also goes / in the record / . | ['w-verbal', 'w-record'] | g1
+5.3    I'll note the exact time we handed her off. | 정확한 인계 시각을 기록할게요. | I'll note / the exact time / we handed / her off / . | ['w-note'] | g1
+5.4    I'll write down who gave the report and who took it. | 인계한 사람과 받은 사람을 적어 둘게요. | I'll write down / who gave the report / and who / took it / . | ['w-give', 'w-report', 'w-take'] | g2
+## 6 마취팀 인계 협조
+6.0 KP Let's confirm the airway plan and access together. | 기도 유지 계획과 정맥 확보를 함께 확인해요. | Let's confirm / the airway plan / and access / together / . | ['w-confirm', 'w-airway', 'w-plan', 'w-access'] | g1
+6.1 KP Our allergy and NPO info should match. | 알레르기와 금식 정보가 일치해야 해요. | Our allergy / and NPO info / should match / . | ['w-allergy', 'w-npo', 'w-info', 'w-match'] | g1
+6.2 KP Tell me the anesthetic plan for my notes. | 제 기록을 위해 마취 계획을 알려 주세요. | Tell me / the anesthetic plan / for my notes / . | ['w-anesthetic', 'w-plan', 'w-note'] | g2
+6.3    Let's line up our stories before we go back. | 돌아가기 전에 서로 말을 맞춰 둡시다. | Let's line up / our stories / before / we go back / . | ['w-before'] | g1
+6.4    I'll note the plan so anesthesia and nursing match. | 간호와 마취 기록이 일치하도록 계획을 적어 둘게요. | I'll note / the plan / so anesthesia and nursing / match / . | ['w-note', 'w-plan', 'w-anesthesia', 'w-match'] | g2
+## 7 OR→PACU 인계
+7.0 KP Situation, she's post-op lap chole, extubated and stable. | 환자는 복강경 담낭절제술 수술 후이고, 발관했고 안정적이에요. | Situation / , she's post-op / lap chole / , extubated and stable / . | ['w-situation', 'w-postop', 'w-lapchole', 'w-extubate', 'w-stable'] | g1
+7.1 KP General anesthesia, estimated blood loss was minimal. | 전신마취였고 예상 출혈량은 최소였어요. | General anesthesia / , estimated blood loss / was minimal / . | ['w-general', 'w-anesthesia', 'w-estimated', 'w-blood', 'w-loss', 'w-minimal'] | g1
+7.2 KP Read back the drips and her last pain med. | 투여 중인 약과 마지막 진통제를 되읽어 주세요. | Read back / the drips / and her last / pain med / . | ['w-read', 'w-drip', 'w-last', 'w-pain', 'w-med'] | g2
+7.3    She's stable and breathing well on room air. | 환자는 안정적이고 실내 공기로 잘 호흡하고 있어요. | She's stable / and breathing well / on room air / . | ['w-stable', 'w-breathe', 'w-air'] | g1
+7.4    Confirm the pain med dose and the last time given. | 진통제 용량과 마지막 투여 시각을 확인하세요. | Confirm the pain med / dose / and the last / time given / . | ['w-confirm', 'w-pain', 'w-med', 'w-dose', 'w-last'] | g2
+## 8 PACU→병동 인계
+8.0 KP She met discharge criteria from PACU. | 회복실 퇴실 기준을 충족했어요. | She met / discharge criteria / from PACU / . | ['w-meet', 'w-discharge', 'w-criteria', 'w-pacu'] | g1
+8.1 KP Pain's controlled, last dose was thirty minutes ago. | 통증은 조절되고 있고 마지막 투여는 30분 전이에요. | Pain's controlled / , last dose / was thirty minutes ago / . | ['w-pain', 'w-control', 'w-last', 'w-dose'] | g1
+8.2 KP Here are her lines, drains, and activity orders. | 라인, 배액관, 활동 지시사항이에요. | Here are her lines / , drains / , and activity orders / . | ['w-line', 'w-drain', 'w-activity', 'w-order'] | g2
+8.3    Her pain is controlled without needing anything extra. | 추가 처치 없이 통증이 잘 조절되고 있어요. | Her pain is controlled / without needing / anything extra / . | ['w-pain', 'w-control', 'w-need', 'w-extra'] | g1
+8.4    The activity order says ambulate with assistance today. | 활동 지시는 오늘 부축해서 걷는 거예요. | The activity order / says ambulate / with assistance / today / . | ['w-activity', 'w-order', 'w-ambulate', 'w-assist'] | g2
+## 9 집도의 술중 소견 인계
+9.0 KP What were the key intraoperative findings? | 핵심 술중 소견이 무엇이었나요? | What were / the key intraoperative / findings / ? | ['w-key', 'w-intraoperative', 'w-finding'] | g1
+9.1 KP Any complications I should pass along? | 제가 전달해야 할 합병증이 있나요? | Any complications / I should pass / along / ? | ['w-complication', 'w-pass'] | g1
+9.2 KP I'll include that in the PACU handoff. | 회복실 인계에 그 내용을 포함시킬게요. | I'll include / that in the PACU / handoff / . | ['w-include', 'w-pacu', 'w-handoff'] | g2
+9.3    Were there any unexpected findings during the case? | 수술 중 예상치 못한 소견이 있었나요? | Were there any / unexpected findings / during the case / ? | ['w-finding', 'w-unexpected', 'w-case'] | g1
+9.4    I'll pass the key findings straight to the PACU nurse. | 핵심 소견을 회복실 간호사에게 바로 전달할게요. | I'll pass / the key findings / straight to / the PACU nurse / . | ['w-pass', 'w-key', 'w-finding', 'w-pacu'] | g2
+## 10 이식물·기기 정보 인계
+10.0 KP Here's the implant type, size, and lot number. | 이식물 종류, 크기, 로트번호예요. | Here's the implant type / , size / , and lot number / . | ['w-implant', 'w-type', 'w-size', 'w-lot', 'w-number'] | g1
+10.1 KP The device card goes in her permanent record. | 기기 카드는 영구 기록에 들어가요. | The device card / goes in / her permanent record / . | ['w-device', 'w-card', 'w-permanent', 'w-record'] | g2
+10.2 KP Note the manufacturer for future imaging. | 향후 영상 촬영을 위해 제조사를 기록하세요. | Note the manufacturer / for future / imaging / . | ['w-note', 'w-manufacturer', 'w-future', 'w-imaging'] | g2
+10.3    Confirm the lot number matches the device card. | 로트번호가 기기 카드와 일치하는지 확인하세요. | Confirm the lot number / matches / the device card / . | ['w-confirm', 'w-lot', 'w-number', 'w-match', 'w-device', 'w-card'] | g1
+10.4    I'll chart the implant size for the permanent record. | 이식물 크기를 영구 기록에 남길게요. | I'll chart / the implant size / for the permanent / record / . | ['w-chart', 'w-implant', 'w-size', 'w-permanent', 'w-record'] | g2
+## 11 계수·검체 결과 인계
+11.0 KP Final count is correct, times two. | 최종 계수는 두 번 다 맞아요. | Final count / is correct / , times two / . | ['w-final', 'w-count', 'w-correct', 'w-times'] | g1
+11.1 KP The specimen went to pathology, labeled and logged. | 검체는 라벨이 붙고 기록된 채 병리과로 갔어요. | The specimen went / to pathology / , labeled and logged / . | ['w-specimen', 'w-pathology', 'w-label', 'w-log'] | g2
+11.2 KP Confirm the specimen requisition matches. | 검체 의뢰서가 일치하는지 확인하세요. | Confirm / the specimen requisition / matches / . | ['w-confirm', 'w-specimen', 'w-requisition', 'w-match'] | g2
+11.3    We counted the sponges and needles twice. | 거즈와 바늘을 두 번 세었어요. | We counted / the sponges / and needles twice / . | ['w-count', 'w-sponge', 'w-needle', 'w-twice'] | g1
+11.4    Make sure the specimen label matches the requisition. | 검체 라벨이 의뢰서와 일치하는지 확인하세요. | Make sure / the specimen label / matches / the requisition / . | ['w-sure', 'w-specimen', 'w-label', 'w-match', 'w-requisition'] | g2
+## 12 통역 통한 인계 확인
+12.0 KP Let's get the interpreter on the line. | 통역사를 전화로 연결합시다. | Let's get / the interpreter / on the line / . | ['w-interpreter'] | g1
+12.1 KP Ask her to confirm the surgery and site. | 수술과 부위를 확인해 달라고 물어보세요. | Ask her / to confirm / the surgery and site / . | ['w-ask', 'w-confirm', 'w-surgery', 'w-site'] | g1
+12.2 KP Have her repeat it back through the interpreter. | 통역사를 통해 다시 말해 보도록 하세요. | Have her repeat / it back / through the interpreter / . | ['w-repeat', 'w-through', 'w-interpreter'] | g2
+12.3    Let the interpreter know we need her allergy history too. | 통역사에게도 알레르기 이력이 필요하다고 알려 주세요. | Let the interpreter / know we need / her allergy history / too / . | ['w-interpreter', 'w-need', 'w-allergy'] | g1
+12.4    Ask her to say the surgery site back to us. | 수술 부위를 다시 말해 보라고 해 주세요. | Ask her / to say / the surgery site / back to us / . | ['w-ask', 'w-say', 'w-surgery', 'w-site'] | g2
+## 13 인계 중 정보 누락 확인
+13.0 KP There's a gap, no mention of her blood thinners. | 빠진 부분이 있어요, 혈액희석제 언급이 없어요. | There's / a gap / , no mention / of her blood thinners / . | ['w-gap', 'w-mention', 'w-blood', 'w-thinner'] | g1
+13.1 KP When was the last dose held? | 마지막 용량은 언제 보류됐나요? | When was / the last dose / held / ? | ['w-when', 'w-last', 'w-dose', 'w-hold'] | g1
+13.2 KP Let's not proceed until that's clarified. | 그게 확실해질 때까지 진행하지 맙시다. | Let's not proceed / until / that's clarified / . | ['w-proceed', 'w-until', 'w-clarify'] | g2
+13.3    I don't see her anticoagulation mentioned anywhere. | 항응고제에 대한 언급이 어디에도 안 보여요. | I don't see / her anticoagulation / mentioned anywhere / . | ['w-mention', 'w-anticoagulation'] | g1
+13.4    Let's call and fill the gap before we proceed. | 진행하기 전에 전화해서 빈 부분을 채웁시다. | Let's call / and fill / the gap / before we proceed / . | ['w-call', 'w-fill', 'w-gap', 'w-before', 'w-proceed'] | g2
+## 14 다과 인계 우선순위
+14.0 KP The unstable patient's handoff goes first. | 불안정한 환자의 인계가 먼저예요. | The unstable patient's / handoff / goes first / . | ['w-unstable', 'w-handoff', 'w-first'] | g1
+14.1 KP Let's stagger these so nothing gets rushed. | 서두르지 않도록 시차를 둡시다. | Let's stagger / these / so nothing gets rushed / . | ['w-stagger', 'w-rush'] | g2
+14.2 KP Who can take the routine transfer? | 일반 전동은 누가 맡을 수 있나요? | Who can take / the routine / transfer / ? | ['w-take', 'w-routine', 'w-transfer'] | g2
+14.3    The most unstable patient's report goes first, always. | 가장 불안정한 환자의 보고가 항상 먼저예요. | The most unstable / patient's report / goes first / , always / . | ['w-unstable', 'w-report', 'w-first'] | g1
+14.4    I'll take the routine transfer so you can focus on her. | 제가 일반 전동을 맡을 테니 저 환자에게 집중하세요. | I'll take / the routine transfer / so you can focus / on her / . | ['w-take', 'w-routine', 'w-transfer', 'w-focus'] | g2
+## 15 응급 이송 신속 인계
+15.0 KP Situation, unstable post-op, heading to the ICU now. | 상황: 불안정한 수술 후 환자, 지금 중환자실로 이동해요. | Situation / , unstable post-op / , heading to the ICU / now / . | ['w-situation', 'w-unstable', 'w-postop', 'w-icu'] | g1
+15.1 KP Active drips, secured airway, two units hung. | 투여 중인 약물이 있고, 기도를 확보했고, 두 팩이 걸려 있어요. | Active drips / , secured airway / , two units hung / . | ['w-active', 'w-drip', 'w-secure', 'w-airway', 'w-unit', 'w-hang'] | g1
+15.2 KP Read back the critical items only. | 중요한 항목만 되읽어 주세요. | Read back / the critical items / only / . | ['w-read', 'w-critical', 'w-item'] | g2
+15.3    She's unstable, so we're moving now, not later. | 환자가 불안정해서 나중이 아니라 지금 바로 이동해요. | She's unstable / , so we're moving now / , not later / . | ['w-unstable', 'w-move', 'w-later'] | g1
+15.4    Just confirm the critical drips, skip the rest for now. | 지금은 중요한 약물만 확인하고 나머지는 넘어가요. | Just confirm / the critical drips / , skip the rest / for now / . | ['w-confirm', 'w-critical', 'w-drip', 'w-skip', 'w-rest'] | g2
+## 16 불안정 환자 인계
+16.0 KP Her pressure's labile, keep the pressor titrating. | 혈압이 불안정하게 변동하니 승압제를 계속 조절하세요. | Her pressure's labile / , keep / the pressor titrating / . | ['w-pressure', 'w-labile', 'w-pressor', 'w-titrate'] | g1
+16.1 KP Let's not disconnect anything mid-report. | 인계 도중에는 아무것도 연결 해제하지 맙시다. | Let's not disconnect / anything / mid-report / . | ['w-disconnect', 'w-report'] | g2
+16.2 KP I'll stay until you're comfortable with her. | 당신이 편안해질 때까지 함께 있을게요. | I'll stay / until you're comfortable / with her / . | ['w-stay', 'w-until', 'w-comfortable'] | g2
+16.3    Keep titrating the pressor until her pressure's stable. | 혈압이 안정될 때까지 승압제를 계속 조절하세요. | Keep titrating / the pressor / until her pressure's stable / . | ['w-titrate', 'w-pressor', 'w-until', 'w-pressure', 'w-stable'] | g1
+16.4    Don't disconnect any lines while she's this unstable. | 이렇게 불안정한 동안에는 라인을 빼지 마세요. | Don't disconnect / any lines / while she's this unstable / . | ['w-disconnect', 'w-line', 'w-unstable'] | g2
+## 17 인계 오류 환자 위험
+17.0 KP What you told me conflicts with her orders. | 말씀하신 내용이 처방과 상충해요. | What you told me / conflicts / with her orders / . | ['w-tell', 'w-conflict', 'w-order'] | g1
+17.1 KP We can't proceed on mismatched information. | 정보가 불일치하는 상태로는 진행할 수 없어요. | We can't proceed / on mismatched / information / . | ['w-proceed', 'w-mismatch', 'w-information'] | g2
+17.2 KP Let's reconcile the chart before anything else. | 다른 무엇보다 먼저 차트를 대조해서 맞춥시다. | Let's reconcile / the chart / before anything else / . | ['w-reconcile', 'w-chart', 'w-before'] | g2
+17.3    Her chart says one thing and you're telling me another. | 차트에는 다르게 적혀 있는데 다르게 말씀하시네요. | Her chart says / one thing / and you're telling me / another / . | ['w-chart', 'w-tell'] | g1
+17.4    We stop until we reconcile the conflicting information. | 충돌하는 정보를 대조할 때까지 멈춥니다. | We stop / until we reconcile / the conflicting information / . | ['w-stop', 'w-until', 'w-reconcile', 'w-conflict', 'w-information'] | g2
+## 18 술중 합병증 인계
+18.0 KP We had significant bleeding that we controlled. | 출혈이 심했지만 조절했어요. | We had / significant bleeding / that we controlled / . | ['w-significant', 'w-bleeding', 'w-control'] | g1
+18.1 KP Here's what we did and the response. | 저희가 한 일과 그 대응이에요. | Here's / what we did / and the response / . | ['w-response'] | g1
+18.2 KP Watch closely for signs it recurs. | 재발 징후가 있는지 자세히 지켜보세요. | Watch closely / for signs / it recurs / . | ['w-watch', 'w-closely', 'w-sign', 'w-recur'] | g2
+18.3    The bleeding was significant, but we got it controlled. | 출혈이 심했지만 조절했어요. | The bleeding was / significant / , but we got it / controlled / . | ['w-bleeding', 'w-significant', 'w-control'] | g1
+18.4    Tell the next nurse exactly what to watch for. | 다음 간호사에게 무엇을 지켜봐야 하는지 정확히 말해 주세요. | Tell the next nurse / exactly / what to watch / for / . | ['w-tell', 'w-watch'] | g2
+## 19 인계 누락 사고 대응
+19.0 KP Her allergy wasn't passed along and she got the drug. | 알레르기가 전달되지 않아서 그 약을 투여받았어요. | Her allergy wasn't / passed along / and she got / the drug / . | ['w-allergy', 'w-pass', 'w-drug'] | g1
+19.1 KP Let's manage the patient first, then report it. | 환자를 먼저 안정시키고 그다음 보고합시다. | Let's manage / the patient first / , then report it / . | ['w-manage', 'w-first', 'w-report'] | g1
+19.2 KP We need a handoff process fix so this can't repeat. | 이런 일이 되풀이되지 않도록 인계 절차를 고쳐야 해요. | We need / a handoff process fix / so this / can't repeat / . | ['w-need', 'w-handoff', 'w-process', 'w-fix', 'w-repeat'] | g2
+19.3    Watch her closely for a reaction to the drug. | 약물 반응이 있는지 자세히 관찰하세요. | Watch her / closely / for a reaction / to the drug / . | ['w-watch', 'w-closely', 'w-reaction', 'w-drug'] | g1
+19.4    I'll report this so we can fix the process. | 과정을 고칠 수 있도록 이 일을 보고할게요. | I'll report this / so we can / fix / the process / . | ['w-report', 'w-fix', 'w-process'] | g2
+## 20 위기 폐쇄루프 인계
+20.0 KP I'll say it, you read it back, I'll confirm. | 제가 말하면 되읽고, 제가 확인할게요. | I'll say / it / , you read it back / , I'll confirm / . | ['w-say', 'w-read', 'w-confirm'] | g1
+20.1 KP Epi drip at ten, read that back to me. | 에피 점적은 10, 되읽어 주세요. | Epi drip / at ten / , read that back / to me / . | ['w-epi', 'w-drip', 'w-read'] | g2
+20.2 KP Nothing moves until each item is confirmed. | 각 항목이 확인될 때까지 아무것도 움직이지 않아요. | Nothing moves / until each item / is confirmed / . | ['w-move', 'w-until', 'w-each', 'w-item', 'w-confirm'] | g1
+20.3    Say each number back to me before I confirm it. | 제가 확인하기 전에 각 숫자를 저에게 다시 말해 주세요. | Say each number / back to me / before I confirm / it / . | ['w-say', 'w-each', 'w-number', 'w-before', 'w-confirm'] | g2
+20.4    I'll say the item, and you read it back to me. | 제가 항목을 말하면 되읽어 주세요. | I'll say / the item / , and you read it / back to me / . | ['w-say', 'w-item', 'w-read'] | g1
