@@ -172,3 +172,12 @@ keyPhrase 아니던 2건 바로 고침(mech-ventilation 2.4 drain·8.3 doesn't a
   사용자 결정(2026-11-24): 확인·위기 문장 오답은 "안전 우선, 하나는 같은 모양 목표" — `pipeline/TASK.md` B 절에 기록.
   남은 작은 일: checklist 7.2 빈칸 let(오답 문법으로 걸러질 수 있음), slider 15 정답에 "surgeon and anesthesia" 남음, specimen 7.2/7.5·14.2/14.5·19.2/19.5 비슷한 문장 겹침, specimen W14 맹장→충수.
   남은 OR: 21주제(묶음 7 minimally-invasive·core-safety-or 저작 중).
+
+- **OR 묶음 7 (2주제, 2026-11-27~30)**: or-minimally-invasive·core-safety-or.
+  | 주제 | 검토 A(안전) | 검토 B(안전·정답 둘) | changes(KP 반영 후) |
+  |---|---|---|---|
+  | or-minimally-invasive | 49(2) — 가스 색전 체위 모순(15.3 flat)과 혈압으로 읽히는 "lower the pressure"(15.5), 대화 상대를 3인칭으로 부르기 4, 압력·전환·혈액을 간호사가 정함 | 171(17·36) — 검토자가 마지막 점검에서 빈칸 27건을 되돌린 사본 기준으로 목록 재조립(198 → 171). 수정 뒤 메인 세션이 16.4 오답(위기 호출 대신 기구 가져오기)·9.4 빈칸 fogging(정답 둘)을 고침 | 121 |
+  | core-safety-or | 51(2) — 화재 직후 보호자에게 "아무도 안 다쳤다" 단정, 위해사건 직후 처치 단서 없는 "모든 걸 그대로" | 192(55·54) — 확인 질문·확인 동작을 다른 질문·동작으로, 멈춤 범위 좁히기, 보고 늦추기, order 수색을 재계수 실패 뒤로 | 114 |
+  keyPhrase 결정(사용자 2026-11-30 '추천대로'): minimally 바꿈 4(7.1 "Should we increase minute ventilation?", 13.1 "Does everyone know their role…?", 15.0 복창 "Understood—stopping insufflation, and let's release…", 20.2 "Do you want more suction and more units…?")·유지 8 / core-safety 바꿈 4(16.2 ask for an X-ray, 16.1 "shouldn't close until it's found or the X-ray is clear", 10.1 ask anesthesia to lower the oxygen, 20.2 take a moment)·유지 3 / chunks minimally 7·core 13. seed 상황 16 tagline·goals[1]도 맞춤. 작업 `../kp-2026-11-30/`(결정 요점은 BRIEF.md). 메인 세션 손질: minimally 15.0 ko 번역투·20.2 위기 오답(쿨러 자리 치우기), core 16.1 decoy(CT scan이 말이 됨)·20.2 오답(빨리 하게)·order 16 줄 2(필드 수색을 재계수 뒤로 미루지 않게 "search everywhere"). 정본 합침, OR 위반 0(경고 21은 or-timeout·MH).
+  남은 작은 일: minimally 15.0과 15.5(기복기 끄기) 겹침, 20.2와 20.3(혈액 추가) 겹침, w-unit 카드 example이 장비, swap 20 정답은 흡인을 간호사가 먼저 챙김 / core-safety w-ask 카드 ko `묻다`인데 1.5·10.1·16.2가 요청 뜻(카드 넓히기 또는 태그 빼기), 20.2 words 비어 있음(take a moment 카드 없음), 오답 전용 어간 `수술` 5회 상한.
+  남은 OR: 19주제.

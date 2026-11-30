@@ -162,12 +162,14 @@ assert '무한정 붙잡겠다' in sl['why']
 
 # order 16 — 줄 2가 다시 센 결과와 상관없이 엑스레이를 찍자고 함 → 재계수 결과에 조건, K1(요청)에 맞춤
 order_line(16, T16, 2, 'Whatever the recount shows, let\'s search the field and get an X-ray.',
-           {'en': "If the recount is still short, let's search the field and ask for an X-ray.",
-            'ko': '다시 세어도 여전히 모자라면 수술 필드를 샅샅이 찾고 엑스레이를 요청해요'})
+           # (메인 세션 손질) 필드(상처) 수색을 재계수 실패 뒤로 미루면 B 검토 S7과 같은 임상 순서 오류(AORN: 재계수와 함께 바로 탐색)
+           #  → 재계수 뒤로 미루는 것은 KP 16.4와 같은 '모든 곳' 수색과 영상 요청만
+           {'en': "If the recount is still short, let's search everywhere and ask for an X-ray.",
+            'ko': '다시 세어도 여전히 모자라면 모든 곳을 샅샅이 찾고 엑스레이를 요청해요'})
 order_why(16, T16,
           '하나가 안 보인다고 알리고, 샅샅이 찾기 전에 먼저 다시 세자고 하고, 다시 센 결과와 상관없이 필드를 샅샅이 찾고 엑스레이를 하고, '
           '그 결과로 찾기 전엔 괜찮다고 안 하겠다고 해요.',
-          '하나가 안 보인다고 알리고, 샅샅이 찾기 전에 먼저 다시 세자고 하고, 다시 세어도 모자라면 필드를 샅샅이 찾고 엑스레이를 요청하고, '
+          '하나가 안 보인다고 알리고, 모든 곳을 찾기 전에 먼저 다시 세자고 하고, 다시 세어도 모자라면 모든 곳을 샅샅이 찾고 엑스레이를 요청하고, '
           '그것으로 찾기 전엔 괜찮다고 안 하겠다고 해요.')
 assert sit(doc, 16, T16)['order']['lines'][3]['en'] == "Until the X-ray or search finds it, I won't say it's fine."
 
