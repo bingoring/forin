@@ -3198,7 +3198,7 @@ words:
   decoyChips:
   - rust
   - nest
-  exKo: 지금은 중요한 약물만 확인하고, 나머지는 침상에서 이어서 넘길게요.
+  exKo: 지금은 중요한 약물을 확인하고, 나머지는 침상에서 이어서 넘길게요.
 - id: w-pressure
   en: pressure
   ipa: /ˈprɛʃər/
@@ -3725,7 +3725,7 @@ words:
   decoyChips:
   - EPO
   - ape
-  exKo: 에피 점적은 분당 10마이크로그램이에요, 되읽어 주세요.
+  exKo: 에피 점적은 분당 10마이크로그램이에요, 저에게 되읽어 주세요.
 situations:
 - title: 수술 전 인계 수신
   sentences:
@@ -3850,7 +3850,7 @@ situations:
     tag: 대조 확인
     icon: board
     why: I've confirmed는 현재완료라 이미 확인을 끝냈다는 보고예요. 이름과 생년월일 두 가지를 함께 말해 식별을 두 가지로 했다는 점이 전해져요.
-    decoy: the door sign
+    decoy: against the schedule
     distractorsKo:
     - 이름과 생년월일을 차트와 대조해서 확인할게요.
     - 이름과 생년월일은 차트 맨 위 칸에 나와요.
@@ -4630,7 +4630,7 @@ situations:
     tag: 검사 결과
     icon: lab
     why: within range는 수치가 기준 안에 있다는 인계 표준어예요. 검사 이름 둘을 and로 묶어 한꺼번에 알려요.
-    decoy: Sodium and potassium
+    decoy: Sodium and creatinine
     distractorsKo:
     - 혈색소와 응고 수치가 정상 범위에 가까워요.
     - 혈색소와 응고 수치는 오전 결과예요.
@@ -4681,7 +4681,7 @@ situations:
     tag: 이상 표시
     icon: pushpin
     why: Let me flag ~는 알리고 표시하겠다고 먼저 말하는 틀이에요. 뒤의 that절이 무엇이 문제인지 구체적으로 말해요.
-    decoy: was repeated
+    decoy: from yesterday
     distractorsKo:
     - 칼륨 수치가 조금 낮은 건 어제부터예요.
     - 칼륨 수치가 아주 낮다는 걸 표시할게요.
@@ -4706,17 +4706,17 @@ situations:
     tag: 결과 기록
     icon: pencil
     why: came back은 검사 결과가 나왔다는 인계 표현이에요. so I noted it으로 이상 소견을 어떻게 처리했는지 이어 말해요.
-    decoy: sent it
+    decoy: I repeated it
     distractorsKo:
     - 혈당이 조금 높게 나온 건 재검 결과예요.
     - 혈당이 조금 높게 나와서 피를 다시 뽑았어요.
     blank:
-      answer: glucose
+      answer: noted
       options:
-      - en: glucose
-      - en: sodium
-      - en: calcium
-      - en: magnesium
+      - en: noted
+      - en: counted
+      - en: draped
+      - en: scrubbed
   nuance:
   - kind: slider
     words:
@@ -4776,7 +4776,7 @@ situations:
     tag: 대화 흐름
     icon: compass
     ko: 활력·검사 인계 4문장 순서
-    why: 활력징후를 먼저 알리고, 그에 이어 낮은 칼륨 수치를 말하고, 그것을 표시한 뒤, 그 표시 말고 다른 수치는 정상이라고 닫는 순서예요. those, that, that flag가 앞 줄을 가리켜요.
+    why: 활력징후를 먼저 알리고, 그에 이어 낮은 칼륨 수치를 말하고, 그것을 표시한 뒤, 혈색소와 응고 수치는 정상 범위라고 닫는 순서예요. those, that, that flag가 앞 줄을 가리켜요.
     lines:
     - en: Her last BP was 128 over 76, heart rate 72.
       icon: monitor
@@ -4914,7 +4914,7 @@ situations:
     tag: 담당자 기록
     icon: pencil
     why: write down은 note보다 손으로 적어 두는 느낌의 구동사예요. who gave ... and who took로 주고받은 사람을 대칭으로 말해요.
-    decoy: printed it
+    decoy: and who printed it
     distractorsKo:
     - 인계 중에는 전화를 잠시 미뤄요.
     - 인계한 사람과 받은 사람을 적을 양식을 꺼낼게요.
@@ -5102,17 +5102,17 @@ situations:
     tag: 정보 맞추기
     icon: handshake2
     why: get on the same page는 서로 같은 이해를 갖는다는 관용구예요. before we go back으로 수술실에 들어가기 전이라는 때를 정해 줘요.
-    decoy: about the plan
+    decoy: we call the surgeon
     distractorsKo:
     - 수술실에 들어가기 전에 서로 순서를 맞춰 둡시다.
     - 수술실에 들어가기 전에 서로 시계를 맞춰 둡시다.
     blank:
       answer: page
       options:
-      - en: shift
-      - en: floor
+      - en: chart
+      - en: form
       - en: page
-      - en: elevator
+      - en: list
   - en: I'll note the plan so our records match.
     ko: 서로의 기록이 일치하도록 계획을 적어 둘게요.
     chunks:
@@ -5130,17 +5130,17 @@ situations:
     tag: 기록 일치
     icon: pencil
     why: so + 절은 앞 행동의 목적을 밝혀요. our records match처럼 기록을 한 묶음으로 말해 서로의 기록이 같아야 한다는 점을 전해요.
-    decoy: for the patient
+    decoy: the start time
     distractorsKo:
     - 서로의 기록이 일치하도록 일정을 적어 둘게요.
     - 계획을 적는 칸은 병원마다 위치가 달라요.
     blank:
       answer: records
       options:
-      - en: shifts
+      - en: labels
       - en: records
-      - en: badges
-      - en: uniforms
+      - en: consents
+      - en: wristbands
   nuance:
   - kind: slider
     words:
@@ -5203,7 +5203,7 @@ situations:
     tag: 대화 흐름
     icon: compass
     ko: 마취팀 인계 4문장 순서
-    why: 기도·정맥 확보를 함께 확인한 뒤 나머지 마취 계획을 묻고, 나머지도 적어 기록을 맞춘 다음, 수술실에 들어가기 전에 서로 내용을 맞추며 닫아요. After that·the rest too·that written이 앞 줄에 매여요.
+    why: 기도·정맥 확보를 함께 확인한 뒤 나머지 마취 계획을 묻고, 나머지도 적어 기록을 맞춘 다음, 수술실에 들어가기 전에 서로 내용이 맞춰졌다고 닫아요. After that·the rest too·that written이 앞 줄에 매여요.
     lines:
     - en: Let's confirm the airway plan and access together.
       icon: stetho
@@ -5217,9 +5217,9 @@ situations:
       icon: pencil
       ko: 기록이 일치하도록 나머지도 적어 둘게요
       note: 기록
-    - en: With that written, let's get on the same page before we go back.
+    - en: With that written, we're on the same page before we go back.
       icon: handshake2
-      ko: 적어 뒀으니 수술실에 들어가기 전에 서로 내용을 맞춰 둡시다
+      ko: 적어 뒀으니 수술실에 들어가기 전에 서로 내용이 맞춰졌네요
       note: 조율
 - title: OR→PACU 인계
   sentences:
@@ -5354,7 +5354,7 @@ situations:
     tag: 투약 확인
     icon: pill
     why: Confirm 뒤에 용량(dose)과 마지막 투여 시각을 and로 묶어요. 진통제는 간격이 중요해서 마지막으로 준 시각까지 함께 확인해요.
-    decoy: allergy
+    decoy: the last time charted
     distractorsKo:
     - 용량과 투여 시각을 확인할 화면을 띄워 주세요.
     - 진통제 용량과 마지막 투여 시각은 앞 장에 붙었어요.
@@ -5788,7 +5788,7 @@ situations:
     tag: 직접 전달
     icon: speech
     why: straight to는 중간에 다른 사람을 거치지 않고 곧바로라는 뜻이에요. pass the key findings로 중요한 내용을 다음 사람에게 넘기겠다고 약속해요.
-    decoy: the front desk
+    decoy: to the front desk
     distractorsKo:
     - 핵심 소견은 회복실 간호사가 되읽어 확인해요.
     - 핵심 소견을 회복실 간호사에게 순서대로 전달할게요.
@@ -6197,7 +6197,7 @@ situations:
     tag: 계수 완료
     icon: check
     why: We counted는 팀이 함께 했다는 느낌의 과거형이에요. twice로 한 번이 아니라 두 번 확인했다는 점을 문장 끝에 둬요.
-    decoy: and towels twice
+    decoy: out loud
     distractorsKo:
     - 거즈와 바늘을 세 번 세었어요.
     - 거즈와 바늘을 따로 세었어요.
@@ -6764,7 +6764,7 @@ situations:
     tag: 우선순위
     icon: siren
     why: goes first는 순서를 못 박는 짧은 규칙 표현이에요. 소유격 The unstable patient's로 누구의 인계인지 밝히고 가장 급한 사람을 앞에 세워요.
-    decoy: on paper
+    decoy: to the ICU
     distractorsKo:
     - 불안정한 환자의 인계가 길어요.
     - 불안정한 환자의 인계는 침상 옆에서 해요.
@@ -7073,7 +7073,7 @@ situations:
       - en: allergic
       - en: fasting
   - en: Confirm the critical drips now, and we'll cover the rest at the bedside.
-    ko: 지금은 중요한 약물만 확인하고, 나머지는 침상에서 이어서 넘길게요.
+    ko: 지금은 중요한 약물을 확인하고, 나머지는 침상에서 이어서 넘길게요.
     chunks:
     - Confirm
     - the critical drips now
@@ -7092,15 +7092,15 @@ situations:
     why: now와 at the bedside로 중요한 약물은 지금, 나머지는 침상에서라고 때와 자리를 나눠 말해요. we'll cover로 나머지를 빠뜨리지 않고 이어 넘기겠다는 뜻을 전해요.
     decoy: with the family
     distractorsKo:
-    - 지금은 중요한 약물만 확인하고, 나머지는 이송하는 동안 이어서 넘길게요.
+    - 지금은 중요한 약물을 확인하고, 나머지는 이송하는 동안 이어서 넘길게요.
     - 중요한 약물의 이름과 농도는 펌프에 붙은 라벨로도 바로 확인돼요.
     blank:
       answer: bedside
       options:
       - en: bedside
-      - en: pharmacy
-      - en: laundry
-      - en: lobby
+      - en: desk
+      - en: doorway
+      - en: elevator
   nuance:
   - kind: slider
     words:
@@ -7276,17 +7276,17 @@ situations:
     tag: 조절 지속
     icon: pill
     why: to the ordered goal로 조절의 기준이 오더에 정해진 목표라고 밝혀요. Keep titrating은 하던 조절을 이어 가라는 명령형이에요.
-    decoy: to the family
+    decoy: on the pump
     distractorsKo:
     - 혈압 목표는 환자마다 오더가 달라요.
     - 승압제는 펌프로 천천히 조절하는 약이에요.
     blank:
-      answer: ordered
+      answer: goal
       options:
-      - en: typical
-      - en: ordered
-      - en: average
-      - en: minimal
+      - en: form
+      - en: goal
+      - en: sheet
+      - en: set
   - en: Don't disconnect any lines while she's this unstable.
     ko: 이렇게 불안정한 동안에는 어떤 라인도 분리하지 마세요.
     chunks:
@@ -8065,7 +8065,7 @@ situations:
       - en: fold
       - en: mail
   - en: Epi drip at ten micrograms a minute, read that back to me.
-    ko: 에피 점적은 분당 10마이크로그램이에요, 되읽어 주세요.
+    ko: 에피 점적은 분당 10마이크로그램이에요, 저에게 되읽어 주세요.
     chunks:
     - Epi drip
     - at ten micrograms a minute
@@ -8080,16 +8080,16 @@ situations:
     tag: 용량 복창
     icon: redo
     why: ten micrograms a minute처럼 숫자에 단위와 시간을 함께 붙여 말해야 받는 사람이 다른 단위로 알아듣지 않아요. 이어서 read that back to me로 들은 그대로 되읽게 해 용량 확인을 닫아요.
-    decoy: to myself
+    decoy: to the team
     distractorsKo:
     - 에피 점적은 분당 10마이크로그램이고, 펌프로만 들어가요.
     - 에피 점적은 분당 10마이크로그램이고, 고위험 약이에요.
     blank:
       answer: read
       options:
-      - en: sew
-      - en: glue
-      - en: tape
+      - en: drape
+      - en: scrub
+      - en: gown
       - en: read
   - en: Nothing moves until each item is confirmed.
     ko: 각 항목이 확인될 때까지 아무것도 움직이지 않아요.
@@ -8248,7 +8248,7 @@ situations:
       note: 방식
     - en: Epi drip at ten micrograms a minute, read that back to me.
       icon: redo
-      ko: 에피 점적은 분당 10마이크로그램이에요, 되읽어 주세요
+      ko: 에피 점적은 분당 10마이크로그램이에요, 저에게 되읽어 주세요
       note: 항목
     - en: That matches what I said, so I confirm it.
       icon: check
