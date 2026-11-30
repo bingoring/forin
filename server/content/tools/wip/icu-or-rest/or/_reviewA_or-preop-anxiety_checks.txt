@@ -1,0 +1,322 @@
+kinds Counter({'slider': 21, 'context': 21, 'swap': 21})
+slider answerAt [(0, 7), (1, 7), (2, 7)] swap ans idx [(0, 7), (1, 7), (2, 7)] context bad idx [(0, 7), (1, 7), (2, 7)]
+--- swap concat
+0 '' '' before1 in options: True | answer: Let me walk you through each step. | ko: 단계마다 안내해 드릴게요
+1 '' '' before1 in options: True | answer: I'll update you as soon as I hear anything. | ko: 소식이 들어오면 바로 알려 드릴게요
+2 '' '' before1 in options: True | answer: It's okay to feel scared right now. | ko: 지금 무서운 건 괜찮아요
+3 '' '' before1 in options: True | answer: Let's take a slow breath in together. | ko: 같이 천천히 숨을 들이쉬어 봐요
+4 '' '' before1 in options: True | answer: He'll wait in the lounge, and we'll update him. | ko: 남편분은 대기실에서 기다리시고, 저희가 소식을 전해 드릴게요
+5 '' '' before1 in options: True | answer: A nurse will be right there when you wake up. | ko: 깨어나실 때 간호사가 바로 옆에 있을 거예요
+6 '' '' before1 in options: True | answer: Please tell us as soon as pain starts. | ko: 아프기 시작하면 바로 말씀해 주세요
+7 '' '' before1 in options: True | answer: The team will be monitoring you the whole time. | ko: 팀이 내내 지켜볼 거예요
+8 '' '' before1 in options: True | answer: Thank you for telling me. It helps us care for you. | ko: 말씀해 주셔서 감사해요. 돌봐 드리는 데 도움이 돼요
+9 '' '' before1 in options: True | answer: Of course. I'll tell the team you'd like privacy to pray. | ko: 물론이죠. 기도하실 수 있게 팀에 말해 둘게요
+10 '' '' before1 in options: True | answer: Your surgeon can answer that in more detail. | ko: 그건 집도의가 더 자세히 답해 드릴 수 있어요
+11 '' '' before1 in options: True | answer: You don't have to say anything right now. | ko: 지금 아무 말씀 안 하셔도 돼요
+12 '' '' before1 in options: True | answer: It's okay to be scared. You can hold your teddy bear. | ko: 무서워도 괜찮아. 곰인형을 안고 있어도 돼
+13 '' '' before1 in options: True | answer: Do you understand everything so far? | ko: 지금까지 다 이해되셨어요?
+14 '' '' before1 in options: True | answer: The schedule just shifted, and I'll keep you updated. | ko: 일정이 조금 밀렸고, 계속 알려 드릴게요
+15 '' '' before1 in options: True | answer: I'm right here. Look at me and breathe with me. | ko: 제가 여기 있어요. 저를 보고 같이 숨 쉬어요
+16 '' '' before1 in options: True | answer: It's your decision, and I'll let your surgeon know. | ko: 결정은 환자분 몫이에요. 집도의에게 알릴게요
+17 '' '' before1 in options: True | answer: I'm staying right here, and I'm getting help for you. | ko: 제가 바로 여기 있을 거고, 도움을 요청할게요
+18 '' '' before1 in options: True | answer: Let's slow our breathing down together. | ko: 같이 호흡을 천천히 해 봐요
+19 '' '' before1 in options: True | answer: I'm right beside you, and I'm not going anywhere. | ko: 바로 옆에 있어요. 어디 가지 않아요
+20 '' '' before1 in options: True | answer: You don't have to face this alone. | ko: 이걸 혼자 마주하지 않으셔도 돼요
+--- context word in scenes
+0 walk 안내하다 [True, True, True] ['긴장한 환자에게', '같은 환자에게 (서둘러)', '간호사 → 마취팀 (환자 없는 곳)'] bad= [1]
+1 update 알려주다 [True, True, True] ['대기 중인 환자에게', '차트 기록', '불안한 환자에게 (공지하듯)'] bad= [2]
+2 feeling 감정 [True, True, True] ['환자에게', '차트 기록', '간호사 → 마취팀 (환자 없는 곳)'] bad= [0]
+3 breathe 숨쉬다 [True, True, True] ['환자에게', '같은 환자에게 (다그치듯)', '간호사 → 마취팀 (환자 없는 곳)'] bad= [1]
+4 wait 기다리다 [True, True, True] ['남편분에게', '차트 기록', '남편분에게 (퉁명스럽게)'] bad= [2]
+5 wake 깨어나다 [True, True, True] ['환자에게 (겁먹지 않게)', '차트 기록', '회복실 간호사 → 병동 (환자 없는 곳)'] bad= [0]
+6 pain 통증 [True, True, True] ['환자에게', '같은 환자에게 (차트 투로)', '간호사 → 마취팀 (환자 없는 곳)'] bad= [1]
+7 monitor 감시하다 [True, True, True] ['환자에게', '차트 기록', '불안한 환자에게 (겁 주듯)'] bad= [2]
+8 experience 경험 [True, True, True] ['환자에게', '차트 기록', '간호사 → 마취팀 (환자 없는 곳)'] bad= [0]
+9 respect 존중하다 [True, True, True] ['환자에게', '같은 환자에게 (선을 그으며)', '간호사 → 동료 (환자 없는 곳)'] bad= [1]
+10 detail 세부 사항 [True, True, True] ['환자에게', '차트 기록', '같은 환자에게 (잘라 말하듯)'] bad= [2]
+11 quiet 조용한 [True, True, True] ['환자에게 (다그치듯)', '차트 기록', '간호사 → 동료 (환자 없는 곳)'] bad= [0]
+12 brave 용감한 [True, True, True] ['아이에게', '같은 아이에게 (차트 투로)', '간호사 → 마취팀 (환자 없는 곳)'] bad= [1]
+13 interpreter 통역사 [True, True, True] ['환자에게', '차트 기록', '통역사에게 (환자 앞에서)'] bad= [2]
+14 delay 지연 [True, True, True] ['환자에게 (무심하게)', '차트 기록', '간호사 → 마취팀 (환자 없는 곳)'] bad= [0]
+15 voice 목소리 [True, True, True] ['환자에게', '같은 환자에게 (몰아세우듯)', '간호사 → 마취팀 (환자 없는 곳)'] bad= [1]
+16 decision 결정 [True, True, True] ['환자에게', '차트 기록', '환자에게 (몰아세우듯)'] bad= [2]
+17 support 지지 [True, True, True] ['환자에게 (일정을 앞세우며)', '차트 기록', '간호사 → 상급자 (환자 없는 곳)'] bad= [0]
+18 tingle 저리다 [True, True, True] ['환자에게', '같은 환자에게 (전문용어로)', '차트 기록'] bad= [1]
+19 mask 마스크 [True, True, True] ['환자에게', '차트 기록', '환자에게 (위협하듯)'] bad= [2]
+20 support 지지 [True, True, True] ['환자에게 (가볍게 넘기며)', '차트 기록', '간호사 → 원목 (환자 없는 곳)'] bad= [0]
+--- slider lengths
+0 2 [24, 35, 27]
+1 0 [36, 44, 41]
+2 1 [42, 49, 52]
+3 2 [32, 46, 39]
+4 0 [32, 29, 25]
+5 1 [41, 42, 49]
+6 2 [41, 36, 40]
+7 0 [59, 62, 62]
+8 1 [67, 55, 53]
+9 2 [53, 51, 50]
+10 0 [50, 53, 53]
+11 1 [34, 39, 50]
+12 2 [45, 43, 39]
+13 0 [32, 34, 32]
+14 1 [45, 35, 46]
+15 2 [39, 43, 37]
+16 0 [43, 65, 61]
+17 1 [72, 48, 57]
+18 2 [56, 55, 46]
+19 0 [50, 52, 54]
+20 1 [49, 51, 52]
+--- ascii in ko / dKo
+w-pacu ko 회복실(PACU) ['응급실(ER)', '중환자실(ICU)']
+w-course ko 당연히(of course) ['우연히(by chance)', '마침(just then)']
+w-away ko 즉시(right away) ['나중에(later on)', '천천히(slowly)']
+w-get ko 잡다(got you) ['놓치다(lost you)', '보내다(sent you)']
+--- duplicate ko
+--- word usage (sentences tagged)
+w-walk walk 안내하다 ['0.0']
+w-happen happen 일어나다 ['0.0', '5.4', '19.3', '20.3']
+w-step step 단계 ['0.0', '0.5', '5.4']
+w-back back 안쪽으로 ['0.1', '1.2']
+w-anesthesia anesthesia 마취 ['0.1', '5.1', '7.0', '7.1']
+w-team team 팀 ['0.1', '1.0', '7.0', '14.4', '16.4', '20.2']
+w-comfortable comfortable 편안한 ['0.1', '6.2']
+w-wake wake 깨어나다 ['0.2', '5.0', '7.2', '7.3']
+w-recovery recovery 회복 ['0.2', '4.2', '5.0']
+w-done done 끝난 ['0.2', '10.0']
+w-question question 질문 ['0.3', '10.2', '10.3']
+w-finish finish 끝내다 ['1.0']
+w-case case 수술 건 ['1.0', '1.3', '14.1']
+w-update update 알려주다 ['1.2', '4.1', '4.4', '14.2']
+w-change change 바뀌다 ['1.2', '16.0']
+w-next next 다음의 ['1.3']
+w-wait wait 기다리다 ['1.4', '4.1', '4.3', '12.4']
+w-check check 확인하다 ['1.5', '5.3', '8.4']
+w-soon soon 곧 ['1.5', '4.2', '15.3']
+w-mind mind 마음 ['2.0', '16.0']
+w-feeling feeling 감정 ['2.1', '2.2', '2.4', '8.3', '15.2', '17.0']
+w-understandable understandable 이해할 만한 ['2.1']
+w-surgery surgery 수술 ['2.1', '4.1', '4.4', '5.0', '6.3', '8.3', '14.0', '14.3']
+w-tell tell 말하다 ['2.2', '6.1', '6.4', '8.1', '10.0', '17.0']
+w-okay okay 괜찮은 ['2.3', '11.0', '13.4', '20.4']
+w-scared scared 무서운 ['2.3']
+w-hide hide 숨기다 ['2.4']
+w-share share 나누다 ['2.5']
+w-thank thank 감사하다 ['2.5', '8.1']
+w-slow slow 느린 ['3.0', '3.3', '13.4', '18.0', '18.4', '19.2']
+w-breathe breathe 숨쉬다 ['3.0', '3.1', '3.4', '3.5', '7.4', '15.1', '15.4', '18.1', '18.2', '18.3', '18.4', '19.2']
+w-together together 함께 ['3.0', '3.3', '10.4', '12.2', '15.1', '16.2', '18.0']
+w-nose nose 코 ['3.0']
+w-gently gently 부드럽게 ['3.1']
+w-blow blow 불다 ['3.1', '12.2']
+w-candle candle 촛불 ['3.1']
+w-great great 훌륭한 ['3.2']
+w-few few 몇몇의 ['3.2']
+w-more more 더 ['3.2', '3.5', '10.2', '17.3']
+w-heart heart 심장 ['3.3', '7.4']
+w-relax relax 긴장을 풀다 ['3.5', '15.4']
+w-husband husband 남편 ['4.0']
+w-stay stay 머무르다 ['4.0', '8.2', '17.2', '19.4']
+w-head head 향하다 ['4.0']
+w-or OR 수술실 ['4.0']
+w-lounge lounge 대기실 ['4.1', '4.3']
+w-during during ~동안 ['4.1', '4.4']
+w-bring bring 데려오다 ['4.2', '13.0', '17.2', '20.2']
+w-give give 주다 ['4.4']
+w-certain certain 특정한 ['4.4']
+w-point point 시점 ['4.4', '10.4']
+w-pacu PACU 회복실(PACU) ['5.0']
+w-watch watch 지켜보다 ['5.1', '7.4']
+w-closely closely 가까이서 ['5.1', '8.2']
+w-wear wear (효과가) 사라지다 ['5.1']
+w-stable stable 안정된 ['5.2']
+w-awake awake 깨어 있는 ['5.2']
+w-move move 옮기다 ['5.2', '14.4']
+w-notice notice 알아차리다 ['5.3', '11.1']
+w-let let ~하게 하다 ['5.4', '9.3', '16.2', '19.3']
+w-clear clear 명확한 ['6.0']
+w-plan plan 계획 ['6.0']
+w-keep keep 유지하다 ['6.0', '6.2', '14.2']
+w-pain pain 통증 ['6.0', '6.1', '6.3', '8.2', '8.4', '20.0']
+w-control control 조절 ['6.0', '7.1']
+w-able able ~할 수 있는 ['6.1']
+w-level level 정도 ['6.1']
+w-adjust adjust 조절하다 ['6.1']
+w-medication medication 약물 ['6.1']
+w-goal goal 목표 ['6.2']
+w-enough enough 충분히 ['6.2']
+w-rest rest 쉬다 ['6.2', '19.1']
+w-heal heal 회복하다(낫다) ['6.2']
+w-normal normal 정상적인 ['6.3']
+w-worry worry 걱정하다 ['6.3']
+w-moment moment 순간 ['6.4', '14.2']
+w-start start 시작되다 ['6.4']
+w-hurt hurt 아프다 ['6.4', '12.0']
+w-monitor monitor 감시하다 ['7.0', '7.3']
+w-second second 초 ['7.0']
+w-asleep asleep 잠든 ['7.0']
+w-modern modern 현대의 ['7.1', '7.3']
+w-safe safe 안전한 ['7.1', '13.2', '15.0', '19.0']
+w-carefully carefully 신중하게 ['7.1']
+w-smoothly smoothly 순조롭게 ['7.2']
+w-exactly exactly 정확히 ['7.2']
+w-train train 훈련하다 ['7.2']
+w-ensure ensure 보장하다 ['7.2']
+w-extremely extremely 극히 ['7.3']
+w-rare rare 드문 ['7.3']
+w-sound sound ~처럼 들리다 ['8.0']
+w-frighten frighten 겁먹게 하다 ['8.0']
+w-experience experience 경험 ['8.0']
+w-last last 지난 ['8.0']
+w-help help 돕다 ['8.1', '16.1', '17.2', '19.1']
+w-better better 더 나은 ['8.1']
+w-care care 돌봄 ['8.1', '9.4']
+w-listen listen 귀 기울이다 ['8.2']
+w-ahead ahead 앞서서 ['8.2']
+w-often often 자주 ['8.4']
+w-course course 당연히(of course) ['9.0']
+w-need need 필요하다 ['9.0', '16.4', '17.1']
+w-pray pray 기도하다 ['9.0', '9.3']
+w-easy easy 쉬운 ['9.1']
+w-respect respect 존중하다 ['9.2', '16.0']
+w-important important 중요한 ['9.2', '10.4']
+w-privacy privacy 사생활 ['9.3']
+w-belief belief 신념 ['9.4']
+w-matter matter 중요하다 ['9.4', '10.1', '17.3']
+w-much much 많이 ['9.4', '20.0']
+w-research research 조사 ['10.0']
+w-focus focus 집중하다 ['10.1', '15.2']
+w-most most 가장 ['10.1', '10.4']
+w-surgeon surgeon 외과의 ['10.2', '16.2']
+w-answer answer 대답하다 ['10.2']
+w-detail detail 세부 사항 ['10.2']
+w-medical medical 의학의 ['10.2']
+w-smart smart 현명한 ['10.3']
+w-prepare prepare 준비하다 ['10.3']
+w-cover cover 다루다 ['10.4']
+w-first first 처음 ['10.4']
+w-seem seem ~처럼 보이다 ['11.0']
+w-quiet quiet 조용한 ['11.0']
+w-shake shake 떨리다 ['11.1']
+w-bit bit 조금 ['11.1', '14.0']
+w-feel feel 느끼다 ['11.2', '13.2', '20.4']
+w-talk talk 이야기하다 ['11.2', '16.2']
+w-say say (말을) 하다 ['11.3']
+w-sit sit 앉다 ['11.4']
+w-while while 한동안 ['11.4']
+w-sleepy sleepy 졸린 ['12.0']
+w-air air 공기 ['12.0']
+w-smell smell 냄새가 나다 ['12.0']
+w-funny funny 이상한(웃긴) ['12.0']
+w-hold hold 안다(잡다) ['12.1']
+w-teddy teddy bear 곰인형 ['12.1']
+w-pretend pretend ~인 척하다 ['12.2']
+w-big big 큰 ['12.2']
+w-balloon balloon 풍선 ['12.2']
+w-brave brave 용감한 ['12.3']
+w-nap nap 낮잠 ['12.4']
+w-favorite favorite 가장 좋아하는 ['12.4']
+w-toy toy 장난감 ['12.4']
+w-interpreter interpreter 통역사 ['13.0', '13.3']
+w-understand understand 이해하다 ['13.0', '16.1']
+w-each each 각자 ['13.0']
+w-other other 서로 ['13.0']
+w-clearly clearly 명확하게 ['13.0']
+w-rush rush 서두름 ['13.1']
+w-sure sure 확실한 ['13.2', '17.1']
+w-inform informed 안내받은 ['13.2']
+w-explain explain 설명하다 ['13.3']
+w-language language 언어 ['13.3']
+w-ask ask 물어보다 ['13.4']
+w-repeat repeat 반복하다 ['13.4']
+w-cancel cancel 취소하다 ['14.0', '14.3']
+w-schedule schedule 일정 ['14.0']
+w-shift shift (일정이) 밀리다 ['14.0']
+w-delay delay 지연 ['14.1']
+w-previous previous 이전의 ['14.1']
+w-run run 진행되다 ['14.1']
+w-long long 긴(오래) ['14.1']
+w-expect expect 예상하다 ['14.1']
+w-fast fast 금식하다 ['14.3']
+w-overnight overnight 밤새 ['14.3']
+w-mean mean 의미하다 ['14.3']
+w-quickly quickly 빠르게 ['14.4']
+w-safely safely 안전하게 ['14.4']
+w-slowly slowly 천천히 ['15.1']
+w-voice voice 목소리 ['15.2']
+w-pass pass 지나가다 ['15.2', '15.3']
+w-alone alone 혼자 ['15.3', '17.4', '20.1']
+w-right right 권리 ['16.0']
+w-hesitate hesitate 망설이다 ['16.1']
+w-decision decision 결정 ['16.3']
+w-report report 보고하다 ['16.4']
+w-away away 즉시(right away) ['16.4']
+w-glad glad 기쁜 ['17.0']
+w-support support 지지 ['17.1', '20.2', '20.3']
+w-safety safety 안전 ['17.3']
+w-ease ease 가라앉다 ['18.2']
+w-settle settle 진정되다 ['18.2']
+w-finger finger 손가락 ['18.3']
+w-tingle tingle 저리다 ['18.2', '18.3']
+w-get get 잡다(got you) ['19.0']
+w-look look 보다 ['19.0']
+w-mask mask 마스크 ['19.1']
+w-oxygen oxygen 산소 ['19.1']
+w-fight fight 저항하다 ['19.3']
+w-beside beside 옆에 ['19.4']
+w-hear hear 듣다 ['20.0']
+w-carry carry 짊어지다 ['20.0']
+w-face face 마주하다 ['20.1']
+w-chaplain chaplain 원목(성직자) ['20.2']
+w-breath breath 숨 ['3.5', '15.4', '18.4']
+--- dEn that are bank words
+w-walk wait -> w-wait
+w-back ahead -> w-ahead
+w-wake wait -> w-wait
+w-finish finger -> w-finger
+w-wait wake -> w-wake
+w-surgery surgeon -> w-surgeon
+w-heal hear -> w-hear
+w-worry carry -> w-carry
+w-start smart -> w-smart
+w-hurt heart -> w-heart
+w-asleep awake -> w-awake
+w-help hurt -> w-hurt
+w-respect expect -> w-expect
+w-surgeon surgery -> w-surgery
+w-smart start -> w-start
+w-hear heal -> w-heal
+--- dKo equal to bank ko
+w-walk 보고하다 -> w-report
+w-recovery 수술 -> w-surgery
+w-recovery 마취 -> w-anesthesia
+w-finish 취소하다 -> w-cancel
+w-update 확인하다 -> w-check
+w-next 이전의 -> w-previous
+w-tell 숨기다 -> w-hide
+w-relax 집중하다 -> w-focus
+w-awake 잠든 -> w-asleep
+w-awake 졸린 -> w-sleepy
+w-move 기다리다 -> w-wait
+w-normal 드문 -> w-rare
+w-worry 숨기다 -> w-hide
+w-asleep 졸린 -> w-sleepy
+w-extremely 조금 -> w-bit
+w-last 다음의 -> w-next
+w-listen 말하다 -> w-tell
+w-prepare 취소하다 -> w-cancel
+w-other 혼자 -> w-alone
+w-explain 숨기다 -> w-hide
+w-ask 대답하다 -> w-answer
+w-previous 다음의 -> w-next
+w-mean 숨기다 -> w-hide
+w-quickly 천천히 -> w-slowly
+w-pass 시작되다 -> w-start
+w-alone 함께 -> w-together
+w-report 숨기다 -> w-hide
+w-look 듣다 -> w-hear
+w-hear 말하다 -> w-tell
+w-hear 보다 -> w-look
+--- example not a sentence
+w-great You're doing great, let's do that a few more times.
+w-few You're doing great, let's do that a few more times.
+w-more You're doing great, let's do that a few more times.
