@@ -1,0 +1,38 @@
+# S12~S14 — 원래 모양(SH)과 제안값(P·O)
+SH.update({f'{s}.{j}':'SS' for s,n in ((12,5),(13,5),(14,5)) for j in range(n)})
+P.update({
+'12.1': {'d1': dict(new='계속 곰인형을 쓰다듬어도 돼요.', cat='기타',
+         why="'잠깐 안고' — '계속'의 반대말로 뒤집은 오답(⑤). 들리는 자리(hold)를 해 없는 동작으로")},
+'12.2': {'d2': dict(new='우리 함께 작은 풍선 부는 척해 봐요.', cat='기타',
+         why="두 오답(17·16자)이 모두 정답(15자)보다 김. 같은 세부를 같은 길이로")},
+'13.2': {'blank': dict(new=['rushed','informed','pressured','sleepy'], cat='기타',
+         why="impressed·invited·insured — informed와 소리만 닮은 in- 낱말이라 뜻이 아니라 철자로 고르게 됨(ICU 묶음 6번). 같은 장면에서 틀린 느낌 말로")},
+'13.3': {'blank': dict(new=['handwriting','chart','accent','language'], cat='정답둘',
+         why="room — 'explain everything in your room'(병실에서 전부 설명)은 장소로 읽혀 장면에서 그대로 맞음. order도 'in your order'로 뜻이 흐림. 같은 '무엇으로' 자리의 틀린 명사로")},
+'13.4': {'d2': dict(new='쉬었다 해 달라거나 다시 말해 달라고 요청하셔도 괜찮아요.', cat='기타',
+         why="'빨리 해 달라거나' — slow down의 반대말로 뒤집은 오답(⑤). 들리는 자리(slow down)를 해 없는 다른 요청으로"),
+         'blank': dict(new=['rush','move','change','repeat'], cat='기타',
+         why="rewrite·return·rename — repeat와 소리만 닮은 re- 낱말(ICU 묶음 6번). explain은 정답 둘, skip은 W21, sign은 W18(4회). 장면에서 틀린 동사로")},
+'14.0': {'d2': dict(new='검사가 취소된 게 아니라 일정이 조금 밀린 거예요.', cat='기타',
+         why="'많이 밀린' — '조금'의 반대말로 뒤집은 오답(⑤). 들리는 자리(surgery)를 다른 일로")},
+'14.1': {'blank': dict(new=['shorter','longer','earlier','smoother'], cat='기타',
+         why="louder — '앞 수술이 시끄럽게 진행돼서'는 우스운 말이라 걸러짐. slower·later는 정답 둘이라 피함. 같은 분야의 틀린 비교어로"),
+         'decoy': dict(new='ran shorter', cat='기타',
+         why="`shorter than usual` — 어느 청크 자리에 넣어도 비문(모양으로 걸러짐). 'ran longer' 자리의 같은 모양 틀린 구로")},
+'14.3': {'blank': dict(new=['twice','yearly','overnight','weekly'], cat='정답둘',
+         why="alone — 'Fasting alone doesn't mean your surgery will be cancelled'(금식만으로 취소되는 건 아니에요)는 같은 뜻의 자연스러운 영어라 정답 둘")},
+'14.4': {'blank': dict(new=['safely','usually','easily','comfortably'], cat='기타',
+         why="proudly·secretly — '자랑스럽게/몰래 할 수 있는 만큼'은 우스운 말이라 걸러짐. possibly·carefully는 정답 둘. 같은 자리의 틀린 부사로")},
+})
+O.update({
+12: dict(cat='기타', why="2↔3 교환이 자연스러움('그 공기를 풍선이라고 해 봐요 → 들이마시는 동안 곰인형을 안아도 돼요' — 둘 다 1줄의 공기를 가리킴). 3줄이 2줄의 곰인형을 받게",
+   lines={2:{'en':"While you hug it, let's pretend that air is a big balloon.",'ko':'곰인형을 안은 채로, 그 공기가 큰 풍선이라고 해 봐요'}},
+   why_new="졸린 공기가 아프지 않다고 먼저 알려 주고, 숨 쉬는 동안 인형을 안아도 된다고 한 뒤, 인형을 안은 채 그 공기를 풍선 불기로 바꿔 놀이로 만들고, 낮잠 뒤의 보상으로 맺어요."),
+13: dict(cat='기타', why="3↔4 교환이 자연스러움('천천히 해 달라고 하셔도 돼요 → 천천히 하셔도 돼요, 서두르지 않아요'). 3줄이 2줄의 설명을, 4줄이 3줄의 질문을 가리키게",
+   lines={2:{'en':"If any part of that is unclear, ask us to repeat it.",'ko':'그중 잘 모르겠는 부분이 있으면 다시 말해 달라고 하세요','note':'확인','icon':'speech'},
+          3:{'en':"Take your time with those questions — we're in no rush.",'ko':'그런 질문은 천천히 하셔도 돼요 — 저희는 서두르지 않아요','note':'여유','icon':'coffee'}},
+   why_new="통역사를 부르겠다고 알리고, 통역사가 환자의 언어로 전부 설명한다고 말한 뒤, 그중 모르는 부분은 다시 말해 달라고 하라고 하고, 그런 질문은 서두르지 않아도 된다고 맺어요."),
+14: dict(cat='기타', why="2↔3('취소 아니에요 → 팀이 최대한 빨리 움직여요 → 앞 수술이 길어져서예요') 교환이 자연스러움, 3↔4도 경계. 3줄이 2줄의 앞 수술을 가리키게",
+   lines={2:{'en':"They're finishing that case as quickly as they safely can.",'ko':'팀이 그 수술을 안전한 범위에서 최대한 빠르게 마무리하고 있어요'}},
+   why_new="취소가 아니라는 결론을 먼저 전하고, 지연의 이유가 앞 수술이라고 설명한 뒤, 그 수술을 안전하게 서둘러 마무리하고 있다고 알리고, 시간이 정해지면 바로 알리겠다고 맺어요."),
+})
