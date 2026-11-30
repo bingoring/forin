@@ -116,17 +116,18 @@ order_line(7, T, 1, "To bring it down, let's increase minute ventilation.",
             'ko': '낮추려면 분당 환기량을 늘릴까요?'})
 # 줄 2는 '이미 올렸다'를 전제했다 — 줄 1이 질문이 되었으니 상대의 결정을 받는 말로 묶는다
 order_line(7, T, 2, "With the ventilation up, let's watch the EtCO2 closely.",
-           # (독립 리뷰 5) 'Whatever you decide, …'만으로는 줄 2·3을 바꿔도 맺음말로 자연스러움 → first/Then으로 줄 2·3을 묶음
-           {'en': "Whatever you decide, let's watch the EtCO2 closely first.",
-            'ko': '어떻게 정하시든 먼저 EtCO2를 면밀히 지켜봐요'})
+           # (독립 리뷰 5) 'Whatever you decide, …'만으로는 줄 2·3을 바꿔도 맺음말로 자연스러움.
+           #  (재확인) first/Then은 '환기 조정 전에 먼저 지켜보자'로 읽히고 Then은 금지 묶음말 → 줄 2는 환기 질문에, 줄 3은 줄 2의 watch에 묶음
+           {'en': "Whatever you decide on the ventilation, let's watch the EtCO2 closely.",
+            'ko': '환기를 어떻게 정하시든 EtCO2를 면밀히 지켜봐요'})
 order_line(7, T, 3, 'If it keeps climbing as we watch, we may need to lower the insufflation pressure.',
-           {'en': 'Then, if it keeps climbing, we may need to lower the insufflation pressure.',
-            'ko': '그다음에도 계속 오르면 기복 압력을 낮춰야 할 수 있어요'})
+           {'en': "If watching shows it's still climbing, we may need to lower the insufflation pressure.",
+            'ko': '지켜봐도 계속 오르면 기복 압력을 낮춰야 할 수 있어요'})
 order_why(7, T,
           'EtCO2 상승을 보고하고, 낮추려고 환기를 늘리고, 늘린 뒤 EtCO2를 지켜보고, 지켜봐도 계속 오르면 압력 인하를 예고하는 순서예요. '
           'it, With the ventilation up, as we watch가 앞 줄을 가리켜 순서가 하나로 정해져요.',
-          'EtCO2 상승을 보고하고, 낮추려면 환기를 늘릴지 마취과의사에게 묻고, 어떻게 정하든 먼저 EtCO2를 지켜보고, '
-          '그다음에도 계속 오르면 압력 인하를 예고하는 순서예요. it, Whatever you decide, first와 Then이 앞 줄을 가리켜 순서가 하나로 정해져요.')
+          'EtCO2 상승을 보고하고, 낮추려면 환기를 늘릴지 마취과의사에게 묻고, 환기를 어떻게 정하든 EtCO2를 지켜보고, '
+          '지켜봐도 계속 오르면 압력 인하를 예고하는 순서예요. it, Whatever you decide on the ventilation, watching이 앞 줄을 가리켜 순서가 하나로 정해져요.')
 
 # 1-2. K2 13.1 로봇 응급 언도킹 준비 — 확인하지 않은 사실 진술(잘못된 안심) → 묻기. 상황 목표 '팀 역할을 점검한다'
 T = '로봇 응급 언도킹 준비'
