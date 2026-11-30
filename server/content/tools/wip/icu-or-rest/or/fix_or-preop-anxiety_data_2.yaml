@@ -1,0 +1,129 @@
+# 단어 수정 데이터 — A 검토 W1~W23, §7-1 distractorsEn. dEnSet은 [옛 두 개, 새 두 개] 전체 교체.
+dEnSet:
+  w-done:     {old: [dose, down], new: [due, dense]}
+  w-next:     {old: [text, nest], new: [neat, near]}
+  w-soon:     {old: [noon, swoon], new: [once, still]}
+  w-mind:     {old: [mild, mine], new: [mine, mint]}
+  w-tell:     {old: [tall, tale], new: [sell, yell]}
+  w-together: {old: [tougher, tether], new: [altogether, further]}
+  w-great:    {old: [grate, treat], new: [grave, grim]}
+  w-few:      {old: [fee, dew], new: [new, free]}
+  w-more:     {old: [mare, mire], new: [mere, major]}
+  w-check:    {old: [cheek, chick], new: [chuck, cheer]}
+  w-notice:   {old: [novice, notion], new: [notify, nourish]}
+  w-keep:     {old: [deep, keen], new: [weep, seep]}
+  w-able:     {old: [apple, cable], new: [ample, idle]}
+  w-enough:   {old: [rough, tough], new: [roughly, though]}
+  w-smart:    {old: [smash, start], new: [smug, small]}
+  w-seem:     {old: [seam, seed], new: [seek, sweep]}
+  w-talk:     {old: [tank, tall], new: [tack, chalk]}
+  w-big:      {old: [bag, bug], new: [brisk, bold]}
+  w-brave:    {old: [brake, bridge], new: [grave, brief]}
+  w-shift:    {old: [shaft, shirt], new: [sift, shirk]}
+  w-glad:     {old: [glass, gland], new: [glum, grand]}
+  w-ease:     {old: [easel, east], new: [erase, tease]}
+  w-get:      {old: [gut, jet], new: [set, bet]}
+  w-beside:   {old: [decide, bedside], new: [inside, behind]}
+  w-most:     {old: [mist, must], new: [least, almost]}
+  w-hold:     {old: [hole, hood], new: [fold, mold]}
+dKoSet:   # W1·W2·W15 — [옛 두 개, 새 두 개]
+  w-walk:    {old: [보고하다, 이동하다], new: [보고하다, 요약하다]}
+  w-candle:  {old: [성냥, 향초], new: [성냥, 전구]}
+  w-rare:    {old: [흔한, 잦은], new: [흔한, 위험한]}
+  w-exactly: {old: [대략, 거의], new: [대략, 나중에]}
+  w-let:     {old: [막다, 금지하다], new: [막다, 미루다]}
+  w-hold:    {old: ['던지다(내던지다)', '놓다(내려놓다)'], new: ['던지다(내던지다)', '숨기다(감추다)']}
+  w-right:   {old: [의무, 책임], new: [의무, 혜택]}
+  w-start:   {old: [끝나다, 멈추다], new: [끝나다, 줄어들다]}
+  w-fast:    {old: [복용하다, 섭취하다], new: [복용하다, 운동하다]}
+  w-rush:    {old: [휴식, 멈춤], new: [휴식, 실수]}
+decoyChipsSet:   # [옛, 새]
+  w-control:    [[cur, tral], [com, tral]]
+  w-carry:      [[cur, ri], [kar, ri]]
+  w-anesthesia: [[ana, thy], [in, thy]]
+  w-funny:      [[fan, ni], [fon, ni]]
+  w-teddy:      [[tid, bore], [tad, bore]]
+  w-ensure:     [[in, shore], [an, shore]]
+set:   # 직접 덮어쓰기 {id: {필드: 값}}
+  w-closely:      # W3
+    ko: 주의 깊게
+    distractorsKo: [대충, 가끔]
+    cue: 놓치는 것이 없도록 신경을 바짝 기울여 살피거나 들을 때
+  w-pacu:         # W4
+    ko: 마취 후 회복실
+    distractorsKo: [응급실, 중환자실]
+  w-away:         # W5
+    en: right away
+    ipa: /raɪt əˈweɪ/
+    chips: [[right], [a, way]]
+    distractorsEn: [right there, far away]
+    ko: 즉시
+    distractorsKo: [나중에, 천천히]
+    cue: 미루지 않고 지금 당장 — 팀에 알리는 일을 늦추지 않을 때
+  w-get:          # W7
+    ko: 붙잡다
+    distractorsKo: [놓치다, 내보내다]
+  w-each:         # W8
+    en: each other
+    ipa: /iːtʃ ˈʌðər/
+    ko: 서로
+    chips: [[each], [oth, er]]
+    decoyChips: [eech, ath]
+    distractorsEn: [each one, every other]
+    distractorsKo: [혼자, 모두]
+    cue: 둘 이상이 주고받는 사이를 가리키는 말 — 통역사를 두고 환자와 간호사가 이렇게 알아듣는다
+  w-scared:       # W9
+    ko: 겁먹은
+  w-breathe:      # W10
+    example: Let's breathe together slowly, in and out.
+  w-wear:         # W13
+    en: wear off
+    ipa: /wɛr ɔf/
+    chips: [[wear], ["off"]]
+    decoyChips: [bear]
+    distractorsEn: [wear on, ward off]
+    cue: 약이나 마취의 힘이 시간이 지나며 옅어져 없어질 때 쓰는 구동사
+  # W16 cue
+  w-watch:   {cue: 회복실 간호사가 깨어나는 환자 곁에서 눈을 떼지 않고 하는 일}
+  w-moment:  {cue: 아프기 시작한 바로 그때를 짚어 말할 때 — 그때 곧바로 알려 달라고 한다}
+  w-start:   {cue: 통증이 처음 생겨날 때를 가리키는 동사 — 그때 바로 말해 달라고 한다}
+  w-often:   {cue: 통증을 한두 번이 아니라 여러 차례 되풀이해 살피겠다고 할 때}
+  w-alone:   {cue: 곁에 아무도 없이 홀로 견디는 처지 — 그렇지 않다고 안심시킬 때, example: "You're not alone, and this will pass."}
+  w-support: {cue: 힘든 사람 곁에서 버팀목이 되어 주는 도움 — 원목·상담팀이 주는 것}
+  w-shake:   {cue: 긴장해서 손이 가늘게 바들바들하는 모양}
+  w-talk:    {cue: 말없이 있던 환자가 마음이 내킬 때 꺼내는 대화}
+  w-quickly: {cue: 팀이 지체 없이 서둘러 움직이는 모양 — 안전한 범위 안에서}
+  w-breath:  {cue: 들이쉬고 내쉬는 한 번의 공기 — 하나씩 세며 천천히 쉰다}
+  w-level:   {cue: 통증이 0부터 10까지 어디쯤인지 나타내는 값}
+  # W18 example을 KP 글자 그대로
+  w-great:   {example: "You're doing great — let's do that a few more times."}
+  w-few:     {example: "You're doing great — let's do that a few more times."}
+  w-more:    {example: "You're doing great — let's do that a few more times."}
+  # W19 새 문장으로
+  w-finger:  {example: Breathing fast can make your fingers tingle.}
+  w-tingle:  {example: Breathing fast can make your fingers tingle.}
+  w-explain:  {example: "I'll explain everything, and the interpreter will tell you in your language."}
+  w-language: {example: "I'll explain everything, and the interpreter will tell you in your language."}
+remove:   # id: 이유
+  w-course:    "of course는 간호사가 이미 아는 말이고 ko에 영어 답이 드러남(A W6)"
+  w-other:     "other 혼자는 '서로'가 아님 — each other를 한 카드(w-each)로 합침(A W8)"
+  w-fight:     "19.3 문장을 고치며 어느 문장도 태그하지 않게 됨(A W19)"
+  w-extremely: "7.3 문장을 고치며 어느 문장도 태그하지 않게 됨(A W19)"
+  w-rare:      "7.3 문장을 고치며 어느 문장도 태그하지 않게 됨(A W19)"
+whyChanges:
+  w-closely: "watch/listen closely는 '주의 깊게' — '가까이서'는 다른 뜻(A W3)"
+  w-pacu: "영어 고르기 카드에서 ko의 (PACU)가 답을 그대로 보여 줌(A W4)"
+  w-away: "헤드워드 away는 혼자서 '즉시'가 아님 — right away로(A W5)"
+  w-get: "ko의 got가 답 get을 보여 줌(A W7)"
+  w-each: "문장은 each other 하나뿐 — 두 카드(each·other)를 한 카드로 합치고 other 삭제(A W8)"
+  w-scared: "무서운은 scary의 뜻 — scared는 겁먹은(A W9)"
+  w-breathe: "breath(명사)와 이중 태그를 정리하며 example을 동사 용법 문장으로(A W10)"
+  w-wear: "ko가 wear off의 뜻이고 cue도 off와 함께 — 헤드워드를 wear off로(A W13)"
+  w-great: "example을 keyPhrase 3.2 글자 그대로(쉼표 이음 → 대시)(A W18)"
+  w-few: "example을 keyPhrase 3.2 글자 그대로(A W18)"
+  w-more: "example을 keyPhrase 3.2 글자 그대로(A W18)"
+  w-finger: "18.3 문장을 원인 단정에서 가능성 표현으로 고쳐 example 맞춤(A S2)"
+  w-tingle: "18.3 문장을 원인 단정에서 가능성 표현으로 고쳐 example 맞춤(A S2)"
+  w-explain: "13.3 문장을 통역사가 설명하는 말에서 옮기는 말로 고쳐 example 맞춤(A S3)"
+  w-language: "13.3 문장을 고쳐 example 맞춤(A S3)"
+  w-alone: "15.3 문장에서 soon을 빼 example 맞춤(A S6)"

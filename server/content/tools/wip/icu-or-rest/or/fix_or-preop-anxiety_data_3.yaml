@@ -1,0 +1,137 @@
+# 뉘앙스 수정 데이터 — 키 "상황:kind". scale은 통째로 바꾸고, scenes_set은 {장면 번호: {필드: 값}}, notes_set은 {옛 키: [새 키, 새 노트]}.
+nuance:
+  # ---- slider ----
+  "1:slider":      # N15
+    scale_set: {0: "I don't know yet; I'll update you when I do"}
+  "3:slider":      # N1
+    scale: ["No, one round was plenty for now", "Maybe one more, and then let's stop", "Yes, let's do a few more together"]
+    answerAt: 2
+    why: 효과가 있다는 환자에게는 몇 번 더 함께 하자고 격려해요. 여기서 멈추거나 한 번만 더 하고 끝내면 막 생긴 효과를 놓쳐요. 어지럽거나 숨이 더 가빠지면 바로 말해 달라고 해요.
+  "5:slider":      # W3
+    exKo: 회복실에서 간호사가 주의 깊게 지켜볼 거예요.
+    why: 회복실 간호사는 환자를 주의 깊게 계속 관찰하지만 한 사람이 환자 곁을 한순간도 떠나지 않는다고는 약속할 수 없어요. 너무 약하게도, 지키지 못할 만큼 세게도 말하지 않는 가운데가 정확해요.
+  "6:slider":      # N2
+    scale: ["Tell us your pain level, and we'll adjust", "We'll make sure you barely feel any pain", "I promise you won't feel any pain at all"]
+    answerAt: 0
+    why: 통증이 걱정인 환자에게는 아프면 말하고 그에 맞춰 조절한다는 실제 계획이 도움이 돼요. '거의 못 느끼게 하겠다', '전혀 안 아플 거라고 약속한다'는 간호사가 보장할 수 없는 약속이에요.
+  "7:slider":      # N9
+    scale: ["I hear you, and the anesthesia team monitors you throughout", "Honestly, there is truly nothing at all for you to worry about", "That simply can't happen here, and I promise you that for sure"]
+    answerAt: 0
+  "9:slider":      # KO7
+    why: 기도 시간은 환자에게 중요한 요구예요. 간호사가 일정을 이유로 바로 거절하지 않고, 따로 계실 자리를 마련해 주며 팀에 전달해요. 수술 일정을 조정할 수 있는지는 팀이 판단해요.
+  "12:slider":     # N3
+    cue: 'A scared seven-year-old asks, "Will it hurt?"'
+    scale: ["Yes, it hurts a lot, but you have to be brave", "It smells funny, but I'll stay with you", "No, nothing will hurt at all, and I promise"]
+    answerAt: 1
+    why: 아이에게 겁을 주지도, '아무것도 안 아파, 약속해'처럼 깨어난 뒤의 아픔까지 장담하지도 않아요. 냄새 나는 공기 자체는 아프지 않으니, 느끼게 될 것(이상한 냄새)을 쉽게 말하고 곁에 있겠다고 해요.
+  "13:slider":     # N4
+    scale: ["Keep going, since she keeps saying yes", "Ask a family member to translate for now", "Stop and bring in a qualified interpreter"]
+    answerAt: 2
+    why: "'예, 예'만 하는 것은 알아들었다는 뜻이 아닐 수 있어요. 그대로 진행하면 이해 없이 넘어가고, 가족이 통역하면 내용이 빠지거나 바뀔 수 있어요. 멈추고 자격 있는 의료 통역사(전화·화상 포함)를 불러요."
+  "14:slider":     # N15
+    scale_set: {1: "No, it isn't — the schedule just shifted a bit"}
+  "16:slider":     # N15
+    scale: ["I'll respect that, and I'll tell your surgeon now", "Surgery is the safest choice, so please reconsider", "It's too late to change your mind — we're ready"]
+  "17:slider":     # N5 + N15
+    scale: ["Everyone feels that way, and you'll feel better after", "I'm really glad you told me. I'll stay and get help now", "That's alarming, so I'm canceling your surgery right now"]
+    answerAt: 1
+    why: 이런 말은 가볍게 넘기지 않아요. 말해 줘서 고맙다고 하고, 환자 곁에 머문 채 도움을 요청해요. '누구나 그렇다'며 넘기면 위험 신호를 놓치고, 간호사가 먼저 수술을 취소하겠다고 하면 겁을 주고 팀이 함께 판단할 일을 앞질러요.
+  "18:slider":     # N6 + N15
+    scale: ["It's nothing, just ignore it and it'll go away", "Fast breathing can cause that; let's slow down", "That means something serious is happening to you"]
+    answerAt: 1
+  "19:slider":     # N7
+    scale: ["Stay beside him, speak calmly, let anesthesia lead", "Tell him firmly that he needs to stop fighting it now", "Hold his arms down firmly so the mask stays in place"]
+    answerAt: 0
+    words: [w-beside, w-stay]
+  "20:slider":     # N8
+    scale_set: {2: "I'd feel the same way — it really does sound hopeless"}
+    why: 간호사는 예후를 풀이하거나 '이겨 낼 수 있다'고 장담하지 않고, '정말 가망 없어 보인다'며 절망에 맞장구치지도 않아요. 무게를 들어 주고 혼자가 아니라고 말해요. 병의 경과와 선택지는 의사가 설명해요.
+  # ---- swap ----
+  "4:swap":        # N11
+    who: 간호사 → 환자 · 남편 대기 안내
+  "9:swap":        # N13
+    ko: 물론이죠. 기도하실 동안 따로 계실 수 있게 팀에 말해 둘게요
+  "13:swap":       # N10
+    answer: "Can you tell me what you understand so far?"
+    ko: 지금까지 이해하신 걸 말씀해 주시겠어요?
+    options_set: {1: "Can you tell me what you understand so far?"}
+    notes_set:
+      "Do you understand everything so far?":
+        - "Can you tell me what you understand so far?"
+        - 환자에게 직접, 자기 말로 답하게 묻는다. '예'로 끝나지 않아 정말 이해했는지 알 수 있고, 통역사가 그대로 옮긴다.
+    why: 통역을 쓸 때도 환자를 보고 직접 말하고, 예·아니오로 끝나지 않게 물어 이해를 확인해요. 환자를 '그녀'로 부르며 통역사에게 말하면 환자가 소외돼요.
+  "18:swap":       # N12
+    notes_set:
+      "Just hold your breath for a bit.":
+        - Just hold your breath for a bit.
+        - 숨을 참으라는 말은 숨이 가쁜 사람을 더 불안하게 하고, 속도를 천천히 맞추는 방법을 알려 주지 않는다.
+  # ---- context ----
+  "0:context":     # N14
+    scenes_set:
+      2: {en: "I already did the walk-through of the pre-op steps, and he has no questions."}
+  "2:context":     # C1
+    scenes_set:
+      0: {who: "환자에게 (차트 투로)", en: "Your feelings are consistent with normal preoperative anxiety."}
+    why: 뜻은 셋 다 '감정'이에요. 팀과 차트에는 관찰한 것을 짧게 적지만, 환자에게 '수술 전 불안의 정상 범위' 같은 평가 말투로 말하면 기록을 읽어 주는 것처럼 차갑게 들려요. 감정이 이해된다고 쉬운 말로 먼저 말해요.
+  "3:context":     # N14
+    scenes_set:
+      2: {en: "I'm coaching him to breathe slowly until you're ready for him."}
+  "4:context":     # C2
+    scenes_set:
+      2: {who: "남편분에게 (규정 투로)", en: "Per visitor policy, family must wait in the designated surgical waiting area."}
+    why: 뜻은 셋 다 '기다리다'예요. 차트에는 사실만 적지만, 걱정하는 가족에게 규정 문구를 그대로 읽듯 말하면 내쫓기는 느낌을 줘요. 갈 곳과 그곳에서 소식을 어떻게 받는지를 부드럽게 말해요.
+  "5:context":     # C3 + N14
+    scenes_set:
+      0: {who: "환자에게 (의료진 말투로)", en: "You'll wake in PACU post-extubation and be monitored per protocol."}
+      2: {en: "He's starting to wake up, so I'll let you know when he's ready for transfer."}
+    why: 뜻은 셋 다 '깨어나다'예요. 의료진끼리는 시각과 상태를 정확히 말하지만, 환자에게 'PACU·발관·프로토콜' 같은 말로 설명하면 무슨 일이 일어나는지 알 수 없어 불안해요. 깨어나는 곳과 곁에 누가 있는지를 쉬운 말로 알려 줘요. 깨어날 때 멍할 수 있다는 것도 미리 알려 주면 좋아요.
+  "7:context":     # C14
+    why: 뜻은 셋 다 '감시하다(계속 지켜보다)'예요. 차트에는 간단히 적지만, 환자에게 심정지·저산소증 같은 최악의 목록을 대면 두려움만 커져요. 무엇을 계속 지켜보는지를 쉬운 말로 말해요.
+  "8:context":     # C4
+    scenes_set:
+      0: {who: "환자에게 (차트 투로)", en: "Your prior surgical experience reflects inadequate postoperative analgesia."}
+    why: 뜻은 셋 다 '경험'이에요. 차트와 팀에는 사실만 간단히 전해요. 하지만 환자에게 '부적절한 수술 후 진통' 같은 기록 말투로 말하면 겪은 일을 평가 항목처럼 다루는 거예요. 어떤 일이었는지 듣고 싶다고 말해요.
+  "9:context":     # C5 + N14
+    scenes_set:
+      1: {who: "같은 환자에게 (규정 투로)", en: "We respect patient religious preferences; accommodations are documented in the care plan."}
+      2: {en: "Please respect his request for a few minutes of privacy to pray."}
+    why: 뜻은 셋 다 '존중하다'예요. 동료에게는 요청을 지켜 달라고 말하면 되지만, 환자에게 '종교적 선호는 계획에 기록된다'는 식의 규정 말투로 답하면 존중이 아니라 절차로 들려요. 필요한 것을 직접 물어 도울 길을 열어요.
+  "10:context":    # C6
+    scenes_set:
+      2: {who: "같은 환자에게 (행정 말투로)", en: "Procedure-specific detail on complication rates is outside nursing scope."}
+    why: 뜻은 셋 다 '세부 사항'이에요. 차트에는 요청과 조치를 적으면 되지만, 환자에게 '간호 업무 범위 밖' 같은 행정 말로 답하면 질문이 막히고 떠넘기는 느낌이에요. 질문을 인정하고 알맞은 사람에게 이어 줘요.
+  "11:context":    # C7 + N14
+    scenes_set:
+      0: {who: "환자에게 (차트 투로)", en: "You're quiet and withdrawn, which suggests moderate pre-op anxiety."}
+      2: {en: "He's been very quiet since I got here, so please check in on him gently."}
+    why: 뜻은 셋 다 '조용한'이에요. 차트와 동료에게는 관찰한 사실을 말하지만, 환자에게 '위축됨·중등도 불안'처럼 평가를 읽어 주면 관찰당한다고 느껴 더 닫혀요. 조용해도 괜찮다고 먼저 말해요.
+  "13:context":    # C15
+    fix_set:
+      2: The team will come for you soon. Do you have any questions?
+  "14:context":    # C8 + N14
+    scenes_set:
+      0: {who: "환자에게 (수술실 말투로)", en: "There's a delay — the prior case exceeded its block time, so your start time is TBD."}
+      2: {en: "There's a delay with the previous case, so he's been NPO longer than planned. Please advise."}
+    why: 뜻은 셋 다 '지연'이에요. 차트와 마취팀에는 사실과 금식 시간을 정확히 전해요. 그러나 환자에게 '블록 시간 초과·TBD' 같은 수술실 말을 쓰면 알아듣기 어렵고 차갑게 들려요. 쉬운 말로 이유와 다음에 알려 줄 때를 말해요.
+  "15:context":    # C9
+    scenes_set:
+      1: {who: "같은 환자에게 (임상어로)", en: "Use my voice as a grounding cue to regulate your respiratory rate."}
+    why: 뜻은 셋 다 '목소리'예요. 동료에게는 상황을 급히 전하면 되지만, 공황 중인 환자에게 '그라운딩 신호·호흡수 조절' 같은 말을 하면 알아들을 여유가 없어요. 짧고 쉬운 말로 목소리를 닻처럼 쓰고 곁에 있다고 말해요.
+  "16:context":    # C10
+    scenes_set:
+      2: {who: "환자에게 (법률 문서 투로)", en: "Your decision constitutes a withdrawal of informed consent, which will be documented."}
+    why: 뜻은 셋 다 '결정'이에요. 차트에는 환자의 결정을 그대로 적고 집도의에게 알려요. 하지만 환자 앞에서 '사전 동의 철회에 해당한다' 같은 법률 말투로 말하면 겁을 주고 대화를 닫아요. 결정이 환자 몫임을 쉬운 말로 인정하고 다음 할 일을 말해요.
+  "17:context":    # C11
+    scenes_set:
+      0: {who: "환자에게 (절차 투로)", en: "Per protocol, support services will be consulted pending your risk screen."}
+    why: 뜻은 셋 다 '지지·도움'이에요. 차트와 상급자에게는 사실과 필요를 짧고 급하게 전해요. 하지만 절망을 털어놓은 환자에게 '프로토콜·위험 선별' 같은 절차 말로 답하면 사람이 아니라 사례로 다뤄진다고 느껴요. 지금 곁에서 연결해 주겠다고 쉬운 말로 말해요.
+  "18:context":    # C14
+    ko: 저림
+  "19:context":    # C12
+    scenes_set:
+      2: {who: "환자에게 (의료진 말투로)", en: "The mask is for preoxygenation before the induction agent is pushed."}
+    why: 뜻은 셋 다 '마스크'예요. 차트에는 일어난 일만 적지만, 저항하는 환자에게 '전산소화·유도제 주입' 같은 말을 하면 무엇이 일어나는지 더 무서워져요. 낯선 느낌을 인정하고 곁에 있다고 쉬운 말로 말해요.
+  "20:context":    # C13
+    scenes_set:
+      0: {who: "환자에게 (의료진 말투로)", en: "Spiritual care support can be consulted per your goals-of-care documentation."}
+    why: 뜻은 셋 다 '지지·지원'이에요. 차트와 원목에게는 상황을 간단히 전해요. 하지만 울고 있는 환자에게 '영적 돌봄 자문·치료 목표 기록' 같은 말을 하면 서류 절차로 들려요. 지금 연결하고 곁에 있겠다고 쉬운 말로 말해요.
