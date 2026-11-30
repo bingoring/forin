@@ -9,10 +9,13 @@ stage: 09-lesson-four-steps
 ## 검토 요약
 
 - **정할 것:** OR 묶음 7(or-minimally-invasive·core-safety-or)을 담은 PR #45의 머지 여부
-- **한 일:** Sonnet 저작 → Opus 검토 A·B → Sonnet 수정 → keyPhrase 8문장 교체(오너 '추천대로', Opus) → 정본 합침. OR 위반 0, 두 주제 모두 keyPhrase 63/63, Go 테스트와 아이콘 테스트 통과
-- **독립 리뷰:** 검토 A 49·51건, 검토 B 171·192건을 모두 반영했다
-- **메인 세션이 직접 고친 곳:** Sonnet 수정의 16.4 오답·9.4 빈칸, keyPhrase 교체의 새 필드 5곳(minimally 15.0 ko·20.2 오답, core 16.1 decoy·20.2 오답·order 16 줄 2)
-- **가정(오너 확인):** core-safety 20.2 `Let's take a moment to do it right.`는 태그 단어가 없다(w-moment 카드 뜻이 '순간'이라 뺌). w-ask 카드(ko `묻다`)는 요청 뜻 3문장에 태그한 채 두고 남은 작은 일로 기록했다
+- **한 일:** Sonnet 저작 → Opus 검토 A·B → Sonnet 수정 → keyPhrase 8문장 교체(오너 '추천대로', Opus) → 정본 합침. OR 위반 0(master 기준도), 두 주제 모두 keyPhrase 63/63, Go 테스트·아이콘 테스트·CI 통과
+- **독립 리뷰:** 검토 A 49·51건, 검토 B 171·192건을 반영했다. keyPhrase 교체분은 결과 검토 전에 작성자와 다른 모델(Fable)로 다시 리뷰했다: 결함 20건(CRITICAL·HIGH 0) 가운데 수정 14건, 반박 6건
+- **메인 세션이 직접 고친 곳:** Sonnet 수정의 16.4 오답·9.4 빈칸, keyPhrase 교체의 새 필드 6곳(minimally 15.0 ko·13.1 오답·20.2 오답, core 16.1 decoy·20.2 오답·order 16 줄 2)
+- **가정(오너 확인):**
+  - core-safety 20.2 `Let's take a moment to do it right.`는 태그 단어가 없다(w-moment 카드 뜻이 '순간'이라 뺌).
+  - core-safety order 16 줄 2는 재계수 결과에 조건을 걸되, 미루는 일은 방 전체 수색과 엑스레이 요청뿐이다(필드 수색은 바로).
+  - minimally 15.0은 마취과 지시의 복창(tagline)이고, order 15는 간호사가 스스로 의심하는 흐름이다.
 - **머지 뒤:** 운영 배포는 쌓아서 한 번에 하므로, 콘텐츠 배포 묶음이 OR 1~7이 된다
 - 근거: `server/content/tools/wip/icu-or-rest/README.md`의 묶음 7, `server/content/tools/wip/kp-2026-11-30/BRIEF.md`
 
@@ -35,3 +38,4 @@ stage: 09-lesson-four-steps
 - 2026-11-27 묶음 7 Sonnet 수정. core-safety-or는 A 51·B 192 반영, changes 94, 사실문 둘 24 → 14 (226d573). or-minimally-invasive는 A 49·B 171 반영, changes 105, 사실문 둘 75 → 33. 메인 세션이 16.4 오답(위기 호출 대신 기구 가져오기)과 9.4 빈칸 fogging(정답 둘)을 고침 (f59f4ba). 둘 다 검사 통과·keyPhrase 63/63 / 다음: keyPhrase 결정(후보 8문장) → order 16(core-safety) 3줄·3.1 오답 손질 → 정본 합침
 - 2026-11-30 keyPhrase 결정: 오너 '추천대로'. minimally-invasive 바꿈 4(K1 7.1 질문 꼴·K2 13.1 질문 꼴·K3 15.0 복창·K4 20.2 질문 꼴)·유지 8·chunks 7, core-safety-or 바꿈 4(K1 ask for an X-ray·K2 shouldn't close … or the X-ray is clear·K3 ask anesthesia·K6 take a moment)·유지 3·chunks 13. 작업 폴더 `wip/kp-2026-11-30/` 준비, 결정 내용과 지시 요점은 BRIEF.md. 교체 에이전트는 재부팅으로 파일을 쓰기 전에 멈춤 (256c03b) / 다음: BRIEF.md대로 Opus 교체 다시 실행 → 새 8문장 v46 필드 판정 → 정본 keyPhrases·seed 교체 → 정본 합침
 - 2026-11-30 묶음 7 keyPhrase 교체(minimally 84edecd, core-safety ea1499c)와 정본 합침(7d69e2f). 메인 세션이 새 필드 5곳을 다시 판정해 고침. OR 위반 0·keyPhrase 63/63·Go 테스트·아이콘 테스트 통과 / 다음: 오너 결과 검토(PR #45 머지) → 남은 OR 19주제(묶음 8)
+- 2026-11-30 결과 검토 전 독립 리뷰(Fable): 결함 20건(CRITICAL·HIGH 0, MEDIUM 8) 가운데 수정 14건(decoy 5·오답 3·order 7·why 3·빈칸 1·w-ask 태그 2), 반박 6건(order 16 everywhere 유지, 15 틀, B 통과 decoy 2, 오너 승인 en, persona tagline). minimally 13.1·20.2 오답도 B 기준으로 다시 판정(6b94de8). 정본 다시 합침, OR 위반 0·master 기준 V16 통과 (de1538a) / 다음: 오너 결과 검토(PR #45 머지) → 남은 OR 19주제(묶음 8)
