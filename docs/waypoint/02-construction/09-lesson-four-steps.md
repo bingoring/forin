@@ -6,6 +6,16 @@ stage: 09-lesson-four-steps
 
 # [Stage 2-9] 상황 학습 4단계
 
+## 검토 요약
+
+- **정할 것:** OR 묶음 7(or-minimally-invasive·core-safety-or)을 담은 PR #45의 머지 여부
+- **한 일:** Sonnet 저작 → Opus 검토 A·B → Sonnet 수정 → keyPhrase 8문장 교체(오너 '추천대로', Opus) → 정본 합침. OR 위반 0, 두 주제 모두 keyPhrase 63/63, Go 테스트와 아이콘 테스트 통과
+- **독립 리뷰:** 검토 A 49·51건, 검토 B 171·192건을 모두 반영했다
+- **메인 세션이 직접 고친 곳:** Sonnet 수정의 16.4 오답·9.4 빈칸, keyPhrase 교체의 새 필드 5곳(minimally 15.0 ko·20.2 오답, core 16.1 decoy·20.2 오답·order 16 줄 2)
+- **가정(오너 확인):** core-safety 20.2 `Let's take a moment to do it right.`는 태그 단어가 없다(w-moment 카드 뜻이 '순간'이라 뺌). w-ask 카드(ko `묻다`)는 요청 뜻 3문장에 태그한 채 두고 남은 작은 일로 기록했다
+- **머지 뒤:** 운영 배포는 쌓아서 한 번에 하므로, 콘텐츠 배포 묶음이 OR 1~7이 된다
+- 근거: `server/content/tools/wip/icu-or-rest/README.md`의 묶음 7, `server/content/tools/wip/kp-2026-11-30/BRIEF.md`
+
 상황 하나를 `단어 → 문장 → 가이드 대화 → 자유 대화` 네 단계로 배우게 하는 작업이다. 화면·서버 구현과 29개 부서 콘텐츠 생산(한 번에 저작 파이프라인)을 함께 다룬다.
 
 - Build Spec: [lesson-four-steps-v44/build-spec-index.md](lesson-four-steps-v44/build-spec-index.md)
@@ -24,3 +34,4 @@ stage: 09-lesson-four-steps
 - 2026-11-27 묶음 7 검토 B 완결 확인(브랜치 `content/2-9-or-batch7`). core-safety-or는 목록과 사본이 맞음(192건). minimally-invasive는 검토자가 마지막 점검(빈칸 27건 되돌림 등)을 사본에 반영한 뒤 목록을 다시 만들기 전에 멈춰서, 사본 기준으로 목록을 다시 조립함(198 → 171건) (1c2cf3f) / 다음: Sonnet 수정 → keyPhrase 결정 → 정본 합침
 - 2026-11-27 묶음 7 Sonnet 수정. core-safety-or는 A 51·B 192 반영, changes 94, 사실문 둘 24 → 14 (226d573). or-minimally-invasive는 A 49·B 171 반영, changes 105, 사실문 둘 75 → 33. 메인 세션이 16.4 오답(위기 호출 대신 기구 가져오기)과 9.4 빈칸 fogging(정답 둘)을 고침 (f59f4ba). 둘 다 검사 통과·keyPhrase 63/63 / 다음: keyPhrase 결정(후보 8문장) → order 16(core-safety) 3줄·3.1 오답 손질 → 정본 합침
 - 2026-11-30 keyPhrase 결정: 오너 '추천대로'. minimally-invasive 바꿈 4(K1 7.1 질문 꼴·K2 13.1 질문 꼴·K3 15.0 복창·K4 20.2 질문 꼴)·유지 8·chunks 7, core-safety-or 바꿈 4(K1 ask for an X-ray·K2 shouldn't close … or the X-ray is clear·K3 ask anesthesia·K6 take a moment)·유지 3·chunks 13. 작업 폴더 `wip/kp-2026-11-30/` 준비, 결정 내용과 지시 요점은 BRIEF.md. 교체 에이전트는 재부팅으로 파일을 쓰기 전에 멈춤 (256c03b) / 다음: BRIEF.md대로 Opus 교체 다시 실행 → 새 8문장 v46 필드 판정 → 정본 keyPhrases·seed 교체 → 정본 합침
+- 2026-11-30 묶음 7 keyPhrase 교체(minimally 84edecd, core-safety ea1499c)와 정본 합침(7d69e2f). 메인 세션이 새 필드 5곳을 다시 판정해 고침. OR 위반 0·keyPhrase 63/63·Go 테스트·아이콘 테스트 통과 / 다음: 오너 결과 검토(PR #45 머지) → 남은 OR 19주제(묶음 8)
