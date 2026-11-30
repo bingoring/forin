@@ -1,0 +1,224 @@
+통역 통한 불안 완화:
+- kind: slider
+  words: [w-interpreter, w-understand, w-clearly]
+  cue: 'The patient only says "yes, yes" and looks confused. You suspect she is not following.'
+  scale: ["Stop and bring in an interpreter", "Speak louder and slower in English", "Ask a family member to translate"]
+  answerAt: 0
+  why: 환자가 알아듣고 있는지 확신할 수 없을 때는 자격 있는 통역사를 부르는 게 맞아요. 영어를 크게 말해도 뜻이 전달되지 않고, 가족이 통역하면 내용이 빠지거나 바뀔 수 있어요.
+  example: "I'm going to bring an interpreter so we understand each other clearly."
+  exKo: 서로 분명히 이해할 수 있게 통역사를 모셔 올게요.
+- kind: context
+  words: [w-interpreter]
+  word: interpreter
+  ko: 통역사
+  scenes:
+  - {who: 환자에게, icon: me, en: "I'm bringing in an interpreter so you can ask your questions in your own language.", ok: true}
+  - {who: 차트 기록, icon: board, en: "Interpreter present for pre-op teaching; pt verbalized understanding.", ok: true}
+  - {who: 통역사에게 (환자 앞에서), icon: speech, en: "Interpreter, please tell her the team will come for her soon and ask if she has questions.", ok: false, fix: "(Looking at her) The team will come for you soon. Do you have any questions?"}
+  why: 뜻은 셋 다 '통역사'예요. 환자에게 말할 때는 환자를 보고 '당신'으로 직접 말하고, 통역사가 그 말을 옮겨요. 통역사에게 '그녀에게 전해 주세요'라고 하면 환자를 빼놓고 말하는 셈이에요.
+- kind: swap
+  words: [w-understand, w-interpreter]
+  who: 통역사를 거쳐 환자에게 · 이해 확인
+  icon: me
+  before: ["", "Ask her if she understands everything.", ""]
+  options: ["Ask her if she understands everything.", "Do you understand everything so far?", "Just nod if everything is clear."]
+  answer: "Do you understand everything so far?"
+  notes: {"Do you understand everything so far?": "환자에게 직접 묻고 통역사가 그대로 옮긴다. 환자가 대화의 중심이 된다.", "Ask her if she understands everything.": "통역사에게 '그녀에게'라고 말해 환자를 3인칭으로 부르고 그 자리에서 빼놓는다.", "Just nod if everything is clear.": "고개만 끄덕이면 되는 질문이라 이해하지 못해도 끄덕이기 쉽고, 말로 답할 기회를 막는다."}
+  why: 통역을 쓸 때도 환자를 보고 직접 말해요. 환자를 '그녀'로 부르며 통역사에게 말하면 환자가 소외돼요.
+  ko: 지금까지 다 이해되셨어요?
+수술 취소 걱정 안심:
+- kind: slider
+  words: [w-cancel, w-schedule, w-shift]
+  cue: 'Patient: "Did you cancel my surgery? I''ve been fasting since midnight."'
+  scale: ["Yes, I'm afraid it has been cancelled for now", "No, the schedule just shifted a bit", "It will definitely start by noon at the latest"]
+  answerAt: 1
+  why: 취소가 아니라 일정이 밀린 것이 맞다면 그대로 말해 불필요한 걱정을 덜어 줘요. 확인하지 않은 취소를 말하면 환자가 놀라고, 시작 시각을 단정하면 지킬 수 없는 약속이 돼요. 먼저 사실을 확인하고 말해요.
+  example: "Your surgery isn't cancelled. The schedule just shifted a bit."
+  exKo: 수술이 취소된 게 아니라 일정이 조금 밀린 거예요.
+- kind: context
+  words: [w-delay]
+  word: delay
+  ko: 지연
+  scenes:
+  - {who: 환자에게 (무심하게), icon: me, en: "There's a delay. Nothing I can do about it, so you'll just have to wait.", ok: false, fix: "There's a delay because the case before yours is running long, and I'll update you as soon as I know more."}
+  - {who: 차트 기록, icon: board, en: "Pt informed of OR delay; remains NPO; verbalized understanding.", ok: true}
+  - {who: 간호사 → 마취팀 (환자 없는 곳), icon: speech, en: "There's a delay with the previous case, so she's been NPO longer than planned. Please advise.", ok: true}
+  why: 뜻은 셋 다 '지연'이에요. 차트와 마취팀에는 사실과 금식 시간을 정확히 전해요. 그러나 환자에게 '어쩔 수 없다'고만 하면 이유도 다음 안내도 없어 방치된 느낌이에요. 이유와 다음에 알려 줄 때를 말해요.
+- kind: swap
+  words: [w-schedule, w-shift, w-update]
+  who: 간호사 → 환자 · 취소를 걱정할 때
+  icon: me
+  before: ["", "Your surgery is probably cancelled.", ""]
+  options: ["Your surgery is probably cancelled.", "Don't worry, it'll start soon.", "The schedule just shifted, and I'll keep you updated."]
+  answer: "The schedule just shifted, and I'll keep you updated."
+  notes: {"The schedule just shifted, and I'll keep you updated.": "일정이 밀린 사실과 계속 알려 주겠다는 약속, 둘 다 간호사가 지킬 수 있다.", "Your surgery is probably cancelled.": "확인되지 않은 추측을 말해 환자를 놀라게 한다.", "Don't worry, it'll start soon.": "'곧'이라는 시간을 단정해서 약속이 되고, 늦어지면 신뢰가 깨진다."}
+  why: 일정이 밀렸을 때는 확인된 사실과 계속 알려 주겠다는 약속만 말해요. 추측과 시간 약속은 피해요.
+  ko: 일정이 조금 밀렸고, 계속 알려 드릴게요
+극심한 공황 발작:
+- kind: slider
+  words: [w-voice, w-focus, w-breathe]
+  cue: 'A patient is gasping and cannot take in what you say over her own panic.'
+  scale: ["Explain the whole anesthesia plan again", "Ask her to rate her anxiety from one to ten", "Use a few short words in a calm voice"]
+  answerAt: 2
+  why: 공황 중에는 긴 설명이나 질문에 답할 여유가 없어요. 짧은 말을 차분한 목소리로 하고 곁에 머물러요. 신체 증상이 심하면 공황이라고 단정하지 말고 의료진을 불러요.
+  example: "Focus on my voice, and breathe with me."
+  exKo: 제 목소리에 집중하고 저와 함께 숨 쉬어요.
+- kind: context
+  words: [w-voice]
+  word: voice
+  ko: 목소리
+  scenes:
+  - {who: 환자에게, icon: me, en: "Listen to my voice, and breathe with me.", ok: true}
+  - {who: 같은 환자에게 (몰아세우듯), icon: me, en: "Your voice is shaking. Calm down right now or we'll have to stop.", ok: false, fix: "Listen to my voice. I'm right here, and we'll breathe together."}
+  - {who: 간호사 → 마취팀 (환자 없는 곳), icon: speech, en: "She's panicking and can't follow my voice yet, so I need you here now.", ok: true}
+  why: 뜻은 셋 다 '목소리'예요. 동료에게는 상황을 급히 전하되, 공황 중인 환자에게 '지금 진정하지 않으면 중단하겠다'고 하면 협박처럼 들려 더 악화돼요. 목소리는 닻처럼 쓰고 곁에 있다고 말해요.
+- kind: swap
+  words: [w-breathe, w-together]
+  who: 간호사 → 환자 · 공황 중
+  icon: me
+  before: ["", "Calm down, you're overreacting.", ""]
+  options: ["I'm right here. Look at me and breathe with me.", "Calm down, you're overreacting.", "You need to stop and listen."]
+  answer: "I'm right here. Look at me and breathe with me."
+  notes: {"I'm right here. Look at me and breathe with me.": "곁에 있다고 알리고 눈 둘 곳과 할 행동을 짧게 준다.", "Calm down, you're overreacting.": "'과잉 반응'이라는 판정이 환자를 더 몰아붙이고 무엇을 하라는 안내가 없다.", "You need to stop and listen.": "멈추라는 요구가 환자가 할 수 없는 일을 시킨다."}
+  why: 공황 중에는 판단하지 말고 곁에 있다는 말과 짧은 행동 하나를 줘요.
+  ko: 제가 여기 있어요. 저를 보고 같이 숨 쉬어요
+수술 직전 거부 의사:
+- kind: slider
+  words: [w-respect, w-surgeon, w-decision]
+  cue: 'Patient: "I changed my mind. I don''t want the surgery."'
+  scale: ["I'll respect that and tell your surgeon now", "Surgery really is the safest choice for you, so please reconsider", "It's too late to change your mind now. We're already prepared"]
+  answerAt: 0
+  why: 환자에게는 수술을 거부할 권리가 있어요. 설득하거나 이미 늦었다고 하지 않고, 그 뜻을 존중하며 집도의에게 바로 알려 의사와 환자가 이야기할 수 있게 해요. 수술 판단과 설명은 의사의 몫이에요.
+  example: "It's your decision, and I'll respect it."
+  exKo: 환자분이 정하는 일이고, 저는 존중할게요.
+- kind: context
+  words: [w-decision]
+  word: decision
+  ko: 결정
+  scenes:
+  - {who: 환자에게, icon: me, en: "This is your decision, and I'll respect it.", ok: true}
+  - {who: 차트 기록, icon: board, en: "Pt states decision to decline surgery; surgeon notified.", ok: true}
+  - {who: 환자에게 (몰아세우듯), icon: me, en: "That's a bad decision, and everyone here is going to be upset with you.", ok: false, fix: "It's your decision. I'll let your surgeon know so you can talk it through."}
+  why: 뜻은 셋 다 '결정'이에요. 차트에는 환자의 결정을 그대로 적고 집도의에게 알려요. 하지만 환자 앞에서 '나쁜 결정'이라거나 모두가 화낼 거라고 하면 압박과 죄책감이 되고 결정이 환자 몫이라는 것을 부정해요.
+- kind: swap
+  words: [w-decision, w-surgeon]
+  who: 간호사 → 환자 · 수술 직전 거부
+  icon: me
+  before: ["", "You can't back out now.", ""]
+  options: ["You can't back out now.", "It's your decision, and I'll let your surgeon know.", "We'll just see how you feel after some medicine."]
+  answer: "It's your decision, and I'll let your surgeon know."
+  notes: {"It's your decision, and I'll let your surgeon know.": "결정이 환자 몫임을 인정하고 간호사가 할 일, 의사에게 알리기를 말한다.", "You can't back out now.": "환자의 권리를 부정하는 말이고 사실도 아니다.", "We'll just see how you feel after some medicine.": "약으로 마음을 바꾸게 하려는 말이라 동의의 자유를 침해한다."}
+  why: 수술 직전에 거부해도 환자 결정을 존중하고, 의사에게 알려요. 약이나 압박으로 마음을 돌리려 하지 않아요.
+  ko: 결정은 환자분 몫이에요. 집도의에게 알릴게요
+자해 위험 표현:
+- kind: slider
+  words: [w-glad, w-stay, w-help]
+  cue: 'Patient, quietly: "Honestly, I don''t want to be here anymore."'
+  scale: ["Everyone feels that way before surgery, and you'll feel better afterward", "I'm glad you told me. I'll stay and get help now", "Let's keep this just between the two of us for now, okay?"]
+  answerAt: 1
+  why: 이런 말은 가볍게 넘기지 않아요. 말해 줘서 고맙다고 하고, 환자 곁에 머문 채 도움을 요청해요. 비밀을 약속하면 안 되는 이유는 안전을 위해 팀에 알려야 하기 때문이에요.
+  example: "I'm glad you told me. I'm staying right here."
+  exKo: 말씀해 주셔서 다행이에요. 제가 바로 여기 있을게요.
+- kind: context
+  words: [w-support]
+  word: support
+  ko: 지지
+  scenes:
+  - {who: 환자에게 (일정을 앞세우며), icon: me, en: "You'll get support after surgery. Right now we need to stay on schedule.", ok: false, fix: "You deserve support right now, and I'm making sure you get it."}
+  - {who: 차트 기록, icon: board, en: "Pt voiced hopelessness; provider and support team notified.", ok: true}
+  - {who: 간호사 → 상급자 (환자 없는 곳), icon: speech, en: "This patient needs support right now, so please come to pre-op immediately.", ok: true}
+  why: 뜻은 셋 다 '지지·도움'이에요. 차트와 상급자에게는 사실과 필요를 짧고 급하게 전해요. 하지만 환자에게 '수술 뒤에'라며 미루면 지금 필요한 도움을 거절하는 거예요. 지금 곁에서 연결해 주겠다고 말해요.
+- kind: swap
+  words: [w-stay, w-help]
+  who: 간호사 → 환자 · 극단적인 말을 들은 뒤
+  icon: me
+  before: ["", "Let's keep that between us.", ""]
+  options: ["Let's keep that between us.", "Let's talk about it after your surgery.", "I'm staying right here, and I'm getting help for you."]
+  answer: "I'm staying right here, and I'm getting help for you."
+  notes: {"I'm staying right here, and I'm getting help for you.": "환자 곁을 지키면서 도움을 부르겠다고 한다. 지금 안전을 위해 해야 할 일이다.", "Let's keep that between us.": "지킬 수 없는 비밀 약속이다. 안전에 관한 말은 팀에 전달해야 한다.", "Let's talk about it after your surgery.": "지금 필요한 도움을 미루고 환자를 혼자 두는 결과가 된다."}
+  why: 위험한 말을 들으면 비밀을 약속하지 않고 환자 곁에 머물며 도움을 불러요.
+  ko: 제가 바로 여기 있을 거고, 도움을 요청할게요
+과호흡 진정 요구:
+- kind: slider
+  words: [w-tingle, w-breathe, w-settle]
+  cue: 'Patient: "My fingers are tingling. What is wrong with me?"'
+  scale: ["That's a sign that something serious is happening to you", "It's nothing at all, just ignore it and it will go away", "Fast breathing can cause that; let's slow down"]
+  answerAt: 2
+  why: 빠르게 숨 쉬면 손가락이 저릴 수 있다고 알려 주고 속도를 늦추자고 해요. 심각한 일이라고 키우거나 무시하라고 하면 환자가 더 불안해져요. 증상이 나아지지 않거나 다른 증상이 같이 나타나면 바로 의료진을 불러요.
+  example: "Fast breathing can cause tingling, so let's slow it down together."
+  exKo: 숨을 빠르게 쉬면 저릴 수 있어요. 같이 천천히 해 봐요.
+- kind: context
+  words: [w-tingle]
+  word: tingle
+  ko: 저리다
+  scenes:
+  - {who: 환자에게, icon: me, en: "A tingle in your fingers can happen when you breathe fast, and it eases as you slow down.", ok: true}
+  - {who: 같은 환자에게 (전문용어로), icon: me, en: "That tingle is paresthesia from respiratory alkalosis due to hyperventilation.", ok: false, fix: "That tingle can happen when you breathe fast, and it eases as we slow down."}
+  - {who: 차트 기록, icon: board, en: "Pt reports a tingle in fingers while anxious; coached to breathe slowly.", ok: true}
+  why: 뜻은 셋 다 '저림'이에요. 차트에는 증상과 조치를 짧게 적지만, 환자에게 '감각이상·호흡성 알칼리증' 같은 용어를 쓰면 무서운 병명으로 들려요. 쉬운 말로 이유와 해결 방법을 같이 말해요.
+- kind: swap
+  words: [w-slow, w-breathe]
+  who: 간호사 → 환자 · 숨이 빠를 때
+  icon: me
+  before: ["", "Stop breathing so fast!", ""]
+  options: ["Let's slow our breathing down together.", "Stop breathing so fast!", "Just hold your breath for a bit."]
+  answer: "Let's slow our breathing down together."
+  notes: {"Let's slow our breathing down together.": "같이 하자는 말로 속도를 늦추는 행동을 알려 준다.", "Stop breathing so fast!": "다그치는 말이라 불안을 키우고 어떻게 하라는 안내가 없다.", "Just hold your breath for a bit.": "숨을 참는 건 숨 가쁜 환자를 더 불안하게 하고 안전하지도 않다."}
+  why: 숨이 빠른 환자에게는 다그치지 말고 같이 속도를 늦추자고 해요.
+  ko: 같이 호흡을 천천히 해 봐요
+유도 중 극도 저항:
+- kind: slider
+  words: [w-fight, w-beside, w-let]
+  cue: 'During induction the patient pushes the mask away and cries out.'
+  scale: ["Stay beside her, speak calmly, let anesthesia lead", "Hold her arms down firmly so the mask stays in place", "Tell her firmly that she needs to stop fighting it now"]
+  answerAt: 0
+  why: 유도는 마취 담당자가 이끌어요. 간호사는 환자 곁에서 차분히 말을 걸고 상황을 마취 담당자에게 알려요. 팔을 누르거나 강하게 다그치면 환자가 더 저항하고 다칠 수 있어요.
+  example: "We're staying right beside you."
+  exKo: 저희가 바로 옆에 있을게요.
+- kind: context
+  words: [w-mask]
+  word: mask
+  ko: 마스크
+  scenes:
+  - {who: 환자에게, icon: me, en: "The mask is how the team gives you oxygen, and I'm right beside you.", ok: true}
+  - {who: 차트 기록, icon: board, en: "Pt pulled the mask off at induction; anesthesia aware.", ok: true}
+  - {who: 환자에게 (위협하듯), icon: me, en: "Hold still and keep the mask on, or we'll have to cancel.", ok: false, fix: "I know the mask feels strange. I'm right beside you, and we'll take it slowly."}
+  why: 뜻은 셋 다 '마스크'예요. 차트에는 일어난 일만 적지만, 저항하는 환자에게 '가만히 있지 않으면 취소하겠다'고 하면 협박이 되어 공포가 커져요. 낯선 느낌을 인정하고 곁에서 천천히 가자고 말해요.
+- kind: swap
+  words: [w-beside, w-stay]
+  who: 간호사 → 환자 · 마스크를 밀어낼 때
+  icon: me
+  before: ["", "Hold still, it's just a mask.", ""]
+  options: ["Hold still, it's just a mask.", "I'm right beside you, and I'm not going anywhere.", "It'll be over before you know it."]
+  answer: "I'm right beside you, and I'm not going anywhere."
+  notes: {"I'm right beside you, and I'm not going anywhere.": "곁에 있다는 사실을 알려 줘서 환자가 혼자가 아니라고 느낀다.", "Hold still, it's just a mask.": "'가만히 있으라'는 명령이고 '그냥'이라는 말이 공포를 하찮게 만든다.", "It'll be over before you know it.": "곧 끝난다고 시간을 약속하는 말이라 환자가 믿기 어렵고 공포를 인정하지 않는다."}
+  why: 저항하는 환자에게는 명령 대신 곁에 있다는 사실을 말해요.
+  ko: 바로 옆에 있어요. 어디 가지 않아요
+나쁜 예후 인지 절망:
+- kind: slider
+  words: [w-hear, w-carry, w-alone]
+  cue: 'Patient, in tears after bad news: "I can''t do this."'
+  scale: ["Try to stay positive, you can still beat this one", "I hear how heavy this is, and you're not alone here", "Your doctors can explain your options and odds again"]
+  answerAt: 1
+  why: 간호사는 예후를 풀이하거나 '이겨 낼 수 있다'고 장담하지 않아요. 무게를 들어 주고 혼자가 아니라고 말해요. 병의 경과와 선택지는 의사가 설명해요.
+  example: "I can hear how much you're carrying right now."
+  exKo: 지금 얼마나 짊어지고 계신지 들려요.
+- kind: context
+  words: [w-support]
+  word: support
+  ko: 지지
+  scenes:
+  - {who: 환자에게 (가볍게 넘기며), icon: me, en: "Support? There's a support team, and you can call them yourself after surgery.", ok: false, fix: "I'd like to bring in our chaplain and support team, and I'll stay with you until they arrive."}
+  - {who: 차트 기록, icon: board, en: "Pt tearful after prognosis discussion; chaplain and support team contacted.", ok: true}
+  - {who: 간호사 → 원목 (환자 없는 곳), icon: speech, en: "She's very upset after hearing her news; could you offer her some support now?", ok: true}
+  why: 뜻은 셋 다 '지지 지원'이에요. 차트와 원목에게는 상황을 간단히 전해요. 하지만 울고 있는 환자에게 '나중에 직접 부르라'고 하면 도움을 떠넘기는 말이에요. 지금 연결하고 곁에 있겠다고 말해요.
+- kind: swap
+  words: [w-face, w-alone]
+  who: 간호사 → 환자 · 나쁜 소식 뒤
+  icon: me
+  before: ["", "Everything happens for a reason.", ""]
+  options: ["Everything happens for a reason.", "At least you're still here to fight.", "You don't have to face this alone."]
+  answer: "You don't have to face this alone."
+  notes: {"You don't have to face this alone.": "함께 있겠다는 약속이라 간호사가 지킬 수 있고 환자를 외롭지 않게 한다.", "Everything happens for a reason.": "고통을 이유로 정리해 버려서 환자의 상실감을 가볍게 만든다.", "At least you're still here to fight.": "싸우라는 말은 환자에게 부담이 되고, 예후에 대한 간호사의 단정으로 들린다."}
+  why: 나쁜 소식 뒤에는 이유를 붙이거나 격려하지 말고 함께 있겠다고 말해요.
+  ko: 이걸 혼자 마주하지 않으셔도 돼요
