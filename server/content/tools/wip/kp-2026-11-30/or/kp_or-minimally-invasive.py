@@ -116,13 +116,17 @@ order_line(7, T, 1, "To bring it down, let's increase minute ventilation.",
             'ko': '낮추려면 분당 환기량을 늘릴까요?'})
 # 줄 2는 '이미 올렸다'를 전제했다 — 줄 1이 질문이 되었으니 상대의 결정을 받는 말로 묶는다
 order_line(7, T, 2, "With the ventilation up, let's watch the EtCO2 closely.",
-           {'en': "Whatever you decide, let's watch the EtCO2 closely.",
-            'ko': '어떻게 정하시든 EtCO2를 면밀히 지켜봐요'})
+           # (독립 리뷰 5) 'Whatever you decide, …'만으로는 줄 2·3을 바꿔도 맺음말로 자연스러움 → first/Then으로 줄 2·3을 묶음
+           {'en': "Whatever you decide, let's watch the EtCO2 closely first.",
+            'ko': '어떻게 정하시든 먼저 EtCO2를 면밀히 지켜봐요'})
+order_line(7, T, 3, 'If it keeps climbing as we watch, we may need to lower the insufflation pressure.',
+           {'en': 'Then, if it keeps climbing, we may need to lower the insufflation pressure.',
+            'ko': '그다음에도 계속 오르면 기복 압력을 낮춰야 할 수 있어요'})
 order_why(7, T,
           'EtCO2 상승을 보고하고, 낮추려고 환기를 늘리고, 늘린 뒤 EtCO2를 지켜보고, 지켜봐도 계속 오르면 압력 인하를 예고하는 순서예요. '
           'it, With the ventilation up, as we watch가 앞 줄을 가리켜 순서가 하나로 정해져요.',
-          'EtCO2 상승을 보고하고, 낮추려면 환기를 늘릴지 마취과의사에게 묻고, 어떻게 정하든 EtCO2를 지켜보고, '
-          '지켜봐도 계속 오르면 압력 인하를 예고하는 순서예요. it, Whatever you decide, as we watch가 앞 줄을 가리켜 순서가 하나로 정해져요.')
+          'EtCO2 상승을 보고하고, 낮추려면 환기를 늘릴지 마취과의사에게 묻고, 어떻게 정하든 먼저 EtCO2를 지켜보고, '
+          '그다음에도 계속 오르면 압력 인하를 예고하는 순서예요. it, Whatever you decide, first와 Then이 앞 줄을 가리켜 순서가 하나로 정해져요.')
 
 # 1-2. K2 13.1 로봇 응급 언도킹 준비 — 확인하지 않은 사실 진술(잘못된 안심) → 묻기. 상황 목표 '팀 역할을 점검한다'
 T = '로봇 응급 언도킹 준비'
@@ -133,7 +137,7 @@ s13 = replace(doc, CH, 13, T, 1, o, {
     'ko': '전환해야 할 경우 모두 자기 역할을 알고 있나요?',
     'chunks': ['Does everyone know', 'their role', 'if we need', 'to convert', '?'],
     'why': ('Does everyone know …?로 모두 안다고 단정하지 않고 팀에 직접 물어 확인해요. '
-            'everyone은 단수라 does로 묻고, 사람마다 맡은 몫이 달라 their role로 받아요.'),
+            'everyone은 단수라 does로 묻고, 그 everyone을 their로 받아 각자의 역할을 their role이라고 해요.'),
     # (메인 세션 손질) 질문이 되면서 확인 문장이 됨 — '역할→위치'는 B 기준의 확인 대상 바꾸기(실패)
     #  → 확인을 남긴 뒤 단계(같은 상황 13.3의 언도킹 순서 점검). 사실문은 base 그대로.
     'distractorsKo': ['모두 자기 역할을 알면 언도킹 순서도 짚어 볼까요?',
@@ -154,7 +158,8 @@ OLD.append(o)
 s15 = replace(doc, CH, 15, T, 0, o, {
     'en': "Understood—stopping insufflation, and let's release the pneumoperitoneum.",
     # (메인 세션 손질) ', 그리고' 번역투 → '기복은 제가 멈추고'로 I'm stopping(간호사)과 let's(팀)를 가름
-    'ko': '알겠습니다 — 기복은 제가 멈추고, 복강 내 가스도 빼죠.',
+    # (독립 리뷰 11) '빼죠'는 '제가'가 뒤 절까지 걸려 간호사가 가스를 빼는 것으로 읽힘 → 이 주제의 Let's 관례 '~ㅂ시다'
+    'ko': '알겠습니다 — 기복은 제가 멈추고, 복강 내 가스도 뺍시다.',
     'chunks': ['Understood—stopping insufflation', ", and let's release", 'the pneumoperitoneum', '.'],
     'tag': '중단 복창',
     'why': ('Understood로 마취과의사의 지시를 받았다고 먼저 알리고, stopping insufflation을 진행형으로 말해 '
@@ -172,7 +177,7 @@ KP[o] = s15['en']
 # order 15 줄 1 — 줄 0이 간호사 자신의 call-out이라 Understood— 없이 간호사 자신의 말로
 order_line(15, T, 1, 'On that suspicion, stop insufflation and release the pneumoperitoneum.',
            {'en': "On that suspicion, I'm stopping insufflation, and let's release the pneumoperitoneum.",
-            'ko': '그 의심이 드니 기복은 제가 멈추고, 복강 가스도 빼죠'})
+            'ko': '그 의심이 드니 기복은 제가 멈추고, 복강 가스도 뺍시다'})
 order_why(15, T,
           '징후로 색전을 의심하면 원인인 기복부터 멈추고 가스를 빼고, 가스를 끊었으면 이미 들어간 가스에 왼쪽 측위·머리 낮춤·100% 산소를 하고, '
           '체위를 잡는 동안 도움을 부르는 순서예요. On that suspicion, With the gas off, While we position him이 앞 줄을 가리켜 순서가 하나로 정해져요.',
@@ -188,14 +193,17 @@ s20 = replace(doc, CH, 20, T, 2, o, {
     'ko': '흡인을 늘리고, 혈액 팩도 방에 더 들여올까요?',
     'chunks': ['Do you want', 'more suction', 'and more units', 'in the room', '?'],
     'tag': '흡인·혈액 제안',
-    'why': ('Do you want …?로 흡인과 혈액을 더 들일지 집도의에게 물어, 간호사 혼자 정하지 않아요. '
-            'more를 두 번 써서 두 가지를 한 질문에 묶고, units는 수혈용 혈액 팩을 세는 현장 말이에요.'),
+    # (독립 리뷰 6) swap 20(석션은 간호사가 먼저 챙기고 혈액은 마취과와)과 맞춤 — 필요한 것을 먼저 내밀어 묻는 제안
+    'why': ('Do you want …?로 필요한 흡인과 혈액을 먼저 내밀어 집도의에게 묻는 제안이에요. '
+            'more를 두 번 써서 두 가지를 한 질문에 묶고, units는 수혈용 혈액 팩을 세는 현장 말이에요. 혈액은 마취과에 요청해 들여와요.'),
     # (메인 세션 손질) '쿨러 놓을 곳을 치울까요'는 위기 순간에 정답 행동 대신 다른 일, 들여올 물건을 바꾸면 혈액이 빠지는
-    #  요청 대상 바꾸기 → 위기 문장이라 사실문 둘(첫째는 base의 B 검토를 거친 사실문)
-    'distractorsKo': ['혈액 팩은 혈액은행에서 받아 옵니다.',
+    #  요청 대상 바꾸기. (독립 리뷰 8) 오답 둘 다 평서문이면 물음표만 보고 맞힘 → 하나는 정답 동사(늘리-)를 종속절에 남긴
+    #  앞 단계 의문문, 하나는 사실문
+    'distractorsKo': ['흡인을 늘리게 흡인 줄을 하나 더 연결할까요?',
                       '흡인은 시야를 가리는 피를 빨아들여요.'],
-    # base 오답 tools는 전환을 앞둔 이 장면에서 '기구를 더'로 맞게 읽힐 수 있어 forms로(gowns·masks는 그대로)
-    'blank': blank_at('units', ['forms', 'gowns', 'masks'], 2),
+    # base 오답 tools는 전환을 앞둔 이 장면에서 '기구를 더'로 맞게 읽힐 수 있어 forms로.
+    # (독립 리뷰 16) gowns도 일손·외과의를 더 부르는 이 상황(20.5)에서 맞게 읽힐 수 있어 chairs로
+    'blank': blank_at('units', ['forms', 'chairs', 'masks'], 2),
 }, ['en', 'ko', 'chunks'],
     'Suction and get more units in the room → Do you want more suction and more units in the room?'
     '(외과의에게 하는 명령이고 혈액을 정함 — S9와 같은 기준으로 묻기; 검토 A K4)')

@@ -110,19 +110,21 @@ s162 = replace(doc, CH, 16, T16, 2, o, {
     'en': "Let's search the field and ask for an X-ray.",
     'ko': '수술 필드를 샅샅이 찾아보고 엑스레이를 요청해요.',
     'chunks': ["Let's search", 'the field', 'and ask for', 'an X-ray', '.'],
-    'words': ['w-search', 'w-field', 'w-ask', 'w-xray'],
+    # (독립 리뷰 7) w-ask 카드는 ko '묻다'·cue '물어 답을 구하는' — ask for(요청)와 뜻이 달라 태그 안 함
+    'words': ['w-search', 'w-field', 'w-xray'],
     'tag': '수색·요청',
     'icon': 'magnify',
     'why': ("search the field는 팀이 함께 하는 일이라 Let's로 묶고, 엑스레이는 집도의가 오더하는 일이라 ask for로 요청해요. "
             '엑스레이는 눈으로 안 보이는 몸속까지 확인해요.'),
-    'decoy': 'a bandage',
+    # (독립 리뷰 4) 'a bandage'는 ask for 뒤에서 '…ask for a bandage.'로 말이 되고 요청 대상이 바뀜 → 시제가 틀린 같은 자리 모양
+    'decoy': 'and asked for',
     # base 두 오답이 새 ko에도 맞음(바뀐 곳은 끝 '찍어요→요청해요'뿐): 참인 사실 하나 + 수색 동사를 종속절에 남긴 앞 단계 하나
     'distractorsKo': ['거즈에는 엑스레이에 비치는 선이 들어가요.',
                       '샅샅이 찾기 전에 머리 위 조명을 더 밝혀요.'],
     'blank': blank_at('search', ['trim', 'rinse', 'dress'], 2),
 }, ['en', 'ko', 'chunks', 'words'],
     "Let's search the field and get an X-ray → Let's search the field and ask for an X-ray."
-    '(수술 중 영상은 집도의 오더 — 간호사가 찍자고 정하는 말로 읽힘, 요청으로; 검토 A K1); +w-ask 태그(1.5와 같은 ask X 요청 용법)')
+    '(수술 중 영상은 집도의 오더 — 간호사가 찍자고 정하는 말로 읽힘, 요청으로; 검토 A K1); w-ask는 카드 뜻(묻다)과 달라 태그 안 함(독립 리뷰)')
 check_new(s162)
 
 # 1-2. K2 16.1 — '찾을 때까지 못 닫는다'는 절대 규칙이 아님(못 찾아도 수술 중 영상이 음성이면 집도의가 봉합, 사건은 보고)
@@ -136,7 +138,7 @@ s161 = replace(doc, CH, 16, T16, 1, o, {
     'tag': '봉합 보류',
     'icon': 'lock',
     'why': ("We shouldn't로 can't처럼 못 박지 않고 판단을 말해요. 못 찾아도 엑스레이에서 이상이 없으면 집도의가 닫을 수 있어서, "
-            'until … or …로 풀리는 조건 둘을 함께 말해요.'),
+            'until … or …로 풀리는 조건 둘을 함께 말해요. 엑스레이가 깨끗해서 닫더라도 계수가 맞지 않은 일은 기록하고 보고해요.'),
     # (메인 세션 손질) 'or the CT scan'은 끼우면 '…or the CT scan is clear.'로 말이 됨 → 말이 안 되는 같은 모양
     'decoy': 'or the drape',
     # 금지 문장 — 안전하게 바꿀 세부가 없어 참인 사실 둘(B 검토가 16.1을 '사실문 둘이 맞는' 금지 문장으로 판정)
@@ -181,12 +183,14 @@ s101 = replace(doc, CH, 10, T10, 1, o, {
     'en': "Let's ask anesthesia to lower the oxygen and let the prep dry.",
     'ko': '마취과에 산소를 낮춰 달라고 하고 소독액을 말려요.',
     'chunks': ["Let's ask", 'anesthesia', 'to lower the oxygen', 'and let the prep dry', '.'],
-    'words': ['w-ask', 'w-lower', 'w-oxygen', 'w-prep', 'w-dry'],
+    # (독립 리뷰 7) w-ask는 카드 뜻(묻다)과 달라 태그 안 함 — 16.2와 같음
+    'words': ['w-lower', 'w-oxygen', 'w-prep', 'w-dry'],
     'tag': '예방 요청',
     'icon': 'fire',
     'why': ("산소 조절은 마취과 몫이라 Let's ask anesthesia to …로 그쪽에 요청해요. "
             'lower the oxygen과 let the prep dry는 화재 삼각형 가운데 산소와 연료를 줄이는 두 가지예요.'),
-    'decoy': 'and let it cool',
+    # (독립 리뷰 14) 'and let it cool'은 조립하면 소독액 건조(연료 줄이기)가 빠진 그럴듯한 문장 → 같은 자리의 틀린 꼴
+    'decoy': 'and let the prep dried',
     # 옛 오답 '산소를 낮추기 전에 마취과와 맞춰요'는 새 문장에서 거의 정답 → 뺌.
     # 뒤 단계 하나(두 조치가 끝나면 덮기 — 요청 대상은 그대로, 정답 행동을 대신하지 않음) + 참인 이유 하나
     'distractorsKo': ['소독액이 마르고 산소가 낮아지면 수술포를 덮어요.',
@@ -194,7 +198,7 @@ s101 = replace(doc, CH, 10, T10, 1, o, {
     'blank': blank_at('lower', ['humidify', 'filter', 'warm'], 3),
 }, ['en', 'ko', 'chunks', 'words'],
     "Let's lower the oxygen and let prep dry → Let's ask anesthesia to lower the oxygen and let the prep dry."
-    '(산소 조절은 마취과 몫 — 상대가 마취과가 아닌데 Let\'s로 정함, prep 관사; 검토 A K3); +w-ask 태그(1.5와 같은 ask X to V 용법)')
+    '(산소 조절은 마취과 몫 — 상대가 마취과가 아닌데 Let\'s로 정함, prep 관사; 검토 A K3); w-ask는 카드 뜻(묻다)과 달라 태그 안 함(독립 리뷰)')
 check_new(s101)
 word_cue('w-lower',
          '수치나 정도를 아래로 내린다는 동사 — 화재 위험이 높을 때 산소 쪽에 대해 하는 일',
@@ -227,10 +231,12 @@ s202 = replace(doc, CH, 20, T20, 2, o, {
     'why': ("Let's take a moment는 단계를 빼자는 압박에 짧은 대안으로 답해서 거절보다 협조로 들려요. "
             '몇 초라고 못 박지 않아 확인이 길어져도 지킬 수 있는 말이에요.'),
     # 옛 decoy slowly는 'take a moment to do it slowly'가 말이 됨 → a moment 자리의 다른 take 구
-    'decoy': 'a seat',
+    # (독립 리뷰 13) 'a seat'는 'Let's take a seat to do it right.'로 말이 됨 → to do it 자리의 틀린 꼴
+    'decoy': 'to doing it',
     # (메인 세션 손질) '빨리 하게'는 압박에 밀려 서두르는 말이라 압박 저항 문장 오답으로 안전하지 않음 → 참인 사실 하나
     'distractorsKo': ['안전 단계는 일정보다 먼저예요.',
-                      '다 같이 하게 잠깐만 시간을 들여요.'],
+                      # (독립 리뷰 3) '다 같이'는 Let's와 같은 뜻이라 정답 둘(MI B 기준) → right 자리를 해 없는 방식어로
+                      '천천히 하게 잠깐만 시간을 들여요.'],
     'blank': blank_at('right', ['fast', 'later', 'alone'], 1),
 }, ['en', 'ko', 'chunks', 'words'],
     "Let's take thirty seconds to do it right → Let's take a moment to do it right."
@@ -251,8 +257,8 @@ order_why(20, T20,
 # 3.1 둘째 오답 — '소리 내면 숫자가 남아요'는 어색한 한국어. 같은 틀에서 with you(같이)만 바꿈(거즈·적- 상한이라 안 씀)
 dk_fix(3, '계수 기본 참여', 1, "I'll count out loud with you.",
        ['소리 내어 셀 수 있게 설게요.', '소리 내면 숫자가 남아요.'],
-       ['소리 내어 셀 수 있게 설게요.', '다시 소리 내어 셀게요.'],
-       "둘째 오답이 어색한 한국어 — 같은 틀에서 with you 자리만 바꿈(같이 → 다시), 정답 길이 이하")
+       ['소리 내어 셀 수 있게 설게요.', '같이 짚어 가며 셀게요.'],
+       "둘째 오답이 어색한 한국어 — 같은 틀에서 '같이'(이중 계수)는 남기고 방식어만 바꿈(소리 내어 → 짚어 가며), 정답 길이 이하")
 
 # ── 3. keyPhrase chunks 다시 자르기 (en 그대로) — fix-core-safety-or-A.md §9 끝 목록 ─────
 recut(1, '부위 표시 확인', 0, 'Is the surgical site marked?',
@@ -276,7 +282,8 @@ recut(20, T20, 0, "I can't skip this safety step.",
 recut(17, '수술 화재 발생 대응', 0, 'Fire on the field—stop the oxygen.',
       ['Fire', 'on the field—stop', 'the oxygen', '.'])
 recut(2, '타임아웃 참여', 1, 'Patient, procedure, and site—everyone agree?',
-      ['Patient,', 'procedure,', 'and site—everyone agree', '?'], {'decoy': 'and time—everyone agree'})
+      # (독립 리뷰 1) 'and time—everyone agree'는 부위가 빠진 자연스러운 확인 질문이 됨 → 확인 대상은 두고 동사만 틀리게
+      ['Patient,', 'procedure,', 'and site—everyone agree', '?'], {'decoy': 'and site—everyone scrub'})
 recut(2, '타임아웃 참여', 2, 'Any concerns before we start?',
       ['Any concerns', 'before', 'we start', '?'])
 recut(14, '팀 안전 브리핑', 1, 'Any concerns before we begin?',
