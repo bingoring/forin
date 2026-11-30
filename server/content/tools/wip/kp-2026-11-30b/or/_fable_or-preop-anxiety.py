@@ -63,7 +63,7 @@ def set_order(si, lines, why, old_first):
 
 # ── HIGH·MEDIUM: order 19(알림을 먼저, 답을 전제하지 않음, 순서 하나), why의 '붙잡아'와 저작 메모 문장 빼기
 set_order(19, [
-    ("I've got you — you're safe, just look at me.", '제가 곁에 있어요 — 안전해요, 저만 보세요', 'shield', '안심'),
+    ("I've got you — you're safe, just look at me.", '제가 잡고 있어요 — 안전해요, 저만 보세요', 'shield', '안심'),  # 줄 1은 그대로(문장 19.0 ko와 같게)
     ("Keep looking at me — I'm telling the anesthesia team you don't want the mask.",
      '저를 계속 보세요 — 마스크를 원치 않으신다고 마취팀에 알릴게요', 'speech', '알림'),
     ("While they sort that out, tell me what's scaring you.", '마취팀이 살피는 동안, 뭐가 무서운지 말씀해 주세요', 'faceWorried', '듣기'),
