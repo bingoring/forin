@@ -1,0 +1,130 @@
+# 단어 수정 (A 목록 W1~W17, W19) — 필드 덮어쓰기. W18(distractorsEn 표)은 fix 스크립트가 A 목록 §7 표에서 읽는다.
+words:
+  # W1
+  w-line:
+    example: "Here are her lines, drains, and activity orders."
+    exKo: "라인, 배액관, 활동 지시사항이에요."
+    cue: "몸에 연결된 정맥 줄이나 모니터 선 — 인계 때 하나씩 짚어 넘기고 함부로 빼지 않는 것"
+  w-response:
+    ko: "치료 반응"
+    cue: "처치를 한 뒤 환자 몸에 나타난 변화 — 합병증 인계에서 '무엇을 했는지' 다음에 붙여 말한다"
+  w-bleeding:
+    en: bleeding
+    ipa: "/ˈbliːdɪŋ/"
+    ko: 출혈
+    chips: [[bleed, ing]]
+    decoyChips: [blend, ink]
+    distractorsEn: [breeding, blending]
+    distractorsKo: [응고, 부종]
+    cue: "혈관에서 피가 새어 나오는 일을 가리키는 명사 — 수술 중 합병증으로 인계에 자주 나온다"
+  w-site:
+    cue: "수술을 할 몸의 자리 — 펜으로 표시해 두고 동의서·일정표와 맞춰 보는 곳"
+  w-sign:
+    distractorsKo: [원인, 결과]
+  w-unstable:
+    distractorsKo: [탈수된, 안정된]
+  w-section:
+    distractorsKo: [쪽수, 서명란]
+  w-fill:
+    distractorsKo: [비우다, 섞다]
+  w-expand:
+    distractorsKo: [간단히 줄이다, 다시 읽어 주다]
+  w-include:
+    distractorsKo: [제외하다, 요약하다]
+  w-secure:
+    distractorsKo: [해제하다, 교체하다]
+    cue: "기도나 라인이 빠지거나 움직이지 않게 단단히 해 둔 상태 — 응급 이송 전에 짚는다"
+  w-conflict:
+    distractorsKo: [부합하다, 반복하다]
+  w-recur:
+    distractorsKo: [호전되다, 전이되다]
+  w-manage:
+    distractorsKo: [방치하다, 이송하다]
+  w-sbar:
+    distractorsKo: ["경과 기록(SOAP)", "필요시 처방(PRN)"]
+    chips: [[SBAR]]
+  w-npo:
+    distractorsKo: ["필요시 투여(PRN)", "비위관 삽입(NGT)"]
+  w-pacu:
+    distractorsKo: ["수술실(OR)", "외래(OPD)"]
+    chips: [[PACU]]
+  w-icu:
+    distractorsKo: ["수술실(OR)", "응급실(ER)"]
+  w-take:
+    ko: "(인계를) 맡다"
+  w-log:
+    ko: "장부에 적다"
+    cue: "검체가 어디로 언제 나갔는지 목록에 한 줄씩 남겨 추적하게 하는 일"
+  w-report:
+    ko: "보고(하다)"
+    cue: "환자 상태나 일어난 일을 맡은 사람에게 알리는 일 — 인계 한 건을 가리키기도 하고 사건을 알릴 때도 쓴다"
+  w-mark:
+    ko: "표시(하다)"
+  w-file:
+    en: on file
+    ipa: "/ɑn ˈfaɪl/"
+    ko: "기록에 올라 있는"
+    chips: [["on"], [file]]
+    decoyChips: [in, fill]
+    distractorsEn: ["on hold", "on call"]
+    distractorsKo: ["기록에서 빠진", "결과를 기다리는"]
+    cue: "검사나 서류가 기록 시스템에 들어가 있어 바로 찾아볼 수 있는 상태를 말하는 전치사구"
+  w-sure:
+    en: make sure
+    ipa: "/meɪk ʃʊr/"
+    ko: "확실히 하다"
+    chips: [[make], [sure]]
+    decoyChips: [made, shore]
+    distractorsEn: ["make sense", "make way"]
+    distractorsKo: [짐작하다, 미루다]
+    cue: "내가 잘못 알아듣지 않았는지, 두 가지가 서로 맞는지 분명히 해 두려 할 때 쓰는 동사구"
+  w-tell:
+    cue: "들은 내용이나 알아야 할 것을 상대에게 말로 전하는 동사 — 인계에서 누가 무엇을 말했는지 짚을 때도 쓴다"
+  w-pass:
+    cue: "들은 정보를 다음 담당자에게 그대로 전해 주는 일 — 합병증이 있었다면 꼭 이렇게 한다"
+  w-access:
+    cue: "약과 수액이 들어갈 수 있게 미리 잡아 둔 혈관 통로 — 마취 전에 기도와 함께 짚는다"
+  w-hang:
+    cue: "수혈 팩이나 수액 백을 폴대에 매달아 들어가게 하는 일"
+  w-unit:
+    cue: "혈액 한 팩을 셀 때 숫자 뒤에 붙는 말 — 수혈을 몇 개 했는지 말할 때"
+  w-sponge:
+    cue: "수술 중 피와 체액을 닦고 막는 흡수성 천 — 몸속에 남지 않도록 수를 센다"
+    chips: [[sponge]]
+  w-rest:
+    cue: "중요한 것을 먼저 다루고 남은 것들 전부 — 이송 뒤 침상에서 이어서 넘긴다"
+  w-schedule:
+    cue: "오늘 어떤 수술을 어느 쪽에 할지 적어 둔 수술실 목록 — 동의서·표시와 맞춰 본다"
+  w-issue:
+    cue: "따로 챙겨야 할 거리가 있는지 말할 때 쓰는 말 — 알레르기가 없을 때도 'no ○○'로 쓴다"
+  w-repeat:
+    cue: "환자가 들은 내용을 자기 입으로 되풀이하게 해서 이해했는지 보는 일"
+  w-until:
+    cue: "어떤 일이 끝나야 다음으로 넘어간다고 할 때 붙이는 말 — 확인 전에는 진행하지 않는다는 뜻으로 쓴다"
+  w-postop:
+    decoyChips: [pre-, up]
+  w-interpreter:
+    decoyChips: [en, prit]
+  w-number:
+    decoyChips: [nam, bur]
+  w-manufacturer:
+    decoyChips: [men, fit]
+  w-future:
+    decoyChips: [fa, tour]
+  w-through:
+    chips: [[through]]
+  w-estimated:
+    chips: [[es, ti, mat, ed]]
+  w-unexpected:
+    chips: [[un, ex, pect, ed]]
+  w-record:
+    chips: [[re, cord]]
+    decoyChips: [wreck, curd]
+  w-reconcile:
+    chips: [[re, con, cile]]
+  w-recommendation:
+    chips: [[re, com, mend, ation]]
+  w-coags:
+    chips: [[coag, s]]
+  w-later:
+    distractorsEn: [sooner, earlier]

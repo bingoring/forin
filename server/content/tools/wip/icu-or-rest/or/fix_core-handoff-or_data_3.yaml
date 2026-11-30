@@ -1,0 +1,146 @@
+# 문장 수정 (A 목록 S1~S6·KO1~KO7·SK1~SK2 + 부르는 쪽 추가 4.3·4.4·12.3·3.0). 키는 "상황.문장".
+# en이 바뀐 문장: v46 필드(why·distractorsKo·decoy·blank)를 새로 쓴다(검토 B를 거치지 않은 값 — 부르는 쪽이 다시 판정).
+en_changed:
+  "0.4":   # S2
+    en: "I've confirmed her name and date of birth against the chart."
+    ko: "이름과 생년월일을 차트와 대조해서 확인했어요."
+    chunks: ["I've confirmed", "her name", "and date of birth", "against the chart", "."]
+    words: [w-confirm, w-chart]
+    why: "I've confirmed는 현재완료라 이미 확인을 끝냈다는 보고예요. 이름과 생년월일 두 가지를 함께 말해 식별을 두 가지로 했다는 점이 전해져요."
+    distractorsKo: ["이름과 생년월일을 차트와 대조해서 확인할게요.", "이름과 생년월일은 차트 맨 위 칸에 나와요."]
+    decoy: "the door sign"
+    blank: {answer: chart, options: [whiteboard, chart, roster, invoice]}
+  "4.3":   # 부르는 쪽 추가 (KP 4.1과 모순 해소)
+    en: "Let me flag that her potassium is a little low."
+    ko: "칼륨 수치가 조금 낮다는 걸 표시할게요."
+    chunks: ["Let me flag", "that her potassium", "is", "a little low", "."]
+    words: [w-flag, w-low]
+    why: "Let me flag ~는 알리고 표시하겠다고 먼저 말하는 틀이에요. 뒤의 that절이 무엇이 문제인지 구체적으로 말해요."
+    distractorsKo: ["칼륨 수치가 조금 낮은 건 어제부터예요.", "칼륨 수치가 아주 낮다는 걸 표시할게요."]
+    decoy: "was repeated"
+    blank: {answer: low, options: [low, high, late, old]}
+  "4.4":   # 부르는 쪽 추가
+    en: "Her glucose came back a bit high, so I noted it."
+    ko: "혈당이 조금 높게 나와서 기록해 뒀어요."
+    chunks: ["Her glucose came back", "a bit high", ", so", "I noted it", "."]
+    words: [w-note]
+    why: "came back은 검사 결과가 나왔다는 인계 표현이에요. so I noted it으로 이상 소견을 어떻게 처리했는지 이어 말해요."
+    distractorsKo: ["혈당이 조금 높게 나온 건 재검 결과예요.", "혈당이 조금 높게 나와서 피를 다시 뽑았어요."]
+    decoy: "sent it"
+    blank: {answer: glucose, options: [glucose, sodium, calcium, magnesium]}
+  "6.3":   # S1
+    en: "Let's get on the same page before we go back."
+    ko: "수술실에 들어가기 전에 서로 내용을 맞춰 둡시다."
+    chunks: ["Let's get", "on the same page", "before", "we go back", "."]
+    words: [w-before]
+    why: "get on the same page는 서로 같은 이해를 갖는다는 관용구예요. before we go back으로 수술실에 들어가기 전이라는 때를 정해 줘요."
+    distractorsKo: ["수술실에 들어가기 전에 서로 순서를 맞춰 둡시다.", "수술실에 들어가기 전에 서로 시계를 맞춰 둡시다."]
+    decoy: "about the plan"
+    blank: {answer: page, options: [shift, floor, page, team]}
+  "6.4":   # S5
+    en: "I'll note the plan so our records match."
+    ko: "서로의 기록이 일치하도록 계획을 적어 둘게요."
+    chunks: ["I'll note", "the plan", "so", "our records match", "."]
+    words: [w-note, w-plan, w-record, w-match]
+    why: "so + 절은 앞 행동의 목적을 밝혀요. our records match처럼 기록을 한 묶음으로 말해 서로의 기록이 같아야 한다는 점을 전해요."
+    distractorsKo: ["서로의 기록이 일치하도록 일정을 적어 둘게요.", "계획을 적는 칸은 병원마다 위치가 달라요."]
+    decoy: "for the patient"
+    blank: {answer: records, options: [shifts, records, badges, uniforms]}
+  "15.4":  # S3
+    en: "Confirm the critical drips now, and we'll cover the rest at the bedside."
+    ko: "지금은 중요한 약물만 확인하고, 나머지는 침상에서 이어서 넘길게요."
+    chunks: ["Confirm", "the critical drips now", ", and we'll cover", "the rest", "at the bedside", "."]
+    words: [w-confirm, w-critical, w-drip, w-rest]
+    why: "now와 at the bedside로 중요한 약물은 지금, 나머지는 침상에서라고 때와 자리를 나눠 말해요. we'll cover로 나머지를 빠뜨리지 않고 이어 넘기겠다는 뜻을 전해요."
+    tag: "핵심 먼저"
+    distractorsKo: ["지금은 중요한 약물만 확인하고, 나머지는 이송하는 동안 이어서 넘길게요.", "중요한 약물의 이름과 농도는 펌프에 붙은 라벨로도 바로 확인돼요."]
+    decoy: "with the family"
+    blank: {answer: bedside, options: [bedside, pharmacy, laundry, lobby]}
+  "16.3":  # S4
+    en: "Keep titrating the pressor to the ordered goal."
+    ko: "승압제는 오더된 목표에 맞춰 계속 조절하세요."
+    chunks: ["Keep titrating", "the pressor", "to the ordered goal", "."]
+    words: [w-titrate, w-pressor, w-order]
+    why: "to the ordered goal로 조절의 기준이 오더에 정해진 목표라고 밝혀요. Keep titrating은 하던 조절을 이어 가라는 명령형이에요."
+    distractorsKo: ["혈압 목표는 환자마다 오더가 달라요.", "승압제는 펌프로 천천히 조절하는 약이에요."]
+    decoy: "to the family"
+    blank: {answer: ordered, options: [typical, ordered, average, minimal]}
+# en은 그대로, ko가 바뀐 문장: ko와 distractorsKo(둘)만
+ko_only:
+  "0.0":   # KO3 (KP)
+    ko: "수술실로 들어오기 전에 SBAR로 말씀해 주세요."
+    distractorsKo: ["수술복으로 갈아입기 전에 SBAR로 말씀해 주세요.", "보호자가 오기 전에 SBAR로 말씀해 주세요."]
+  "1.2":   # KO6 (KP)
+    ko: "어느 항목이든 더 자세히 들어야 하면 중간에 끊어 주세요."
+    distractorsKo: ["어느 항목이든 다시 들어야 하면 중간에 끊어 주세요.", "어느 항목이든 더 자세히 들어야 하면 손을 들어 주세요."]
+  "7.1":   # KO2 (KP)
+    ko: "전신마취였고 추정 출혈량은 최소였어요."
+    distractorsKo: ["전신마취였고 추정 출혈량은 중간이었어요.", "전신마취였고 출혈량은 거즈로 쟀어요."]
+  "12.3":  # 부르는 쪽 추가
+    ko: "알레르기 이력도 필요하다고 통역사에게 알려 주세요."
+    distractorsKo: ["알레르기 이력도 필요한 이유를 통역사에게 알려 주세요.", "알레르기 이력도 급하다고 통역사에게 알려 주세요."]
+  "15.1":  # KO7 (KP)
+    ko: "점적 약물이 들어가고 있고, 기도는 확보됐고, 혈액 두 팩을 걸었어요."
+    distractorsKo: ["점적 약물이 들어가고 있고, 기도는 확보됐고, 혈액 두 팩을 기다리고 있어요.", "수혈 중인 환자는 이송하는 동안에도 활력징후를 자주 재요."]
+  "16.2":  # KO4 (KP)
+    ko: "선생님이 이 환자를 맡는 게 괜찮아질 때까지 곁에 있을게요."
+    distractorsKo: ["이 환자에 대해 질문할 게 있으면 언제든 저에게 물어보세요.", "선생님이 이 환자를 맡고 퇴근할 때까지 곁에 있을게요."]
+  "16.4":  # SK2
+    ko: "이렇게 불안정한 동안에는 어떤 라인도 분리하지 마세요."
+    distractorsKo: ["라인마다 무엇이 들어가는지 이름표를 붙여요.", "이렇게 불안정한 동안에는 어떤 라인도 꺾지 마세요."]
+  "17.3":  # SK1
+    ko: "차트에는 이렇게 적혀 있는데 다르게 말씀하시네요."
+    distractorsKo: ["차트에는 이렇게 적혀 있는데 이미 말씀하셨네요.", "차트와 말이 서로 다를 때는 두 내용을 다 메모해 둬요."]
+  "18.0":  # KO5 (KP)
+    ko: "상당한 출혈이 있었지만 조절했어요."
+    distractorsKo: ["상당한 출혈이 있었고 아직 조절 중이에요.", "상당한 출혈은 처음부터 계속 봤어요."]
+  "18.1":  # KO1 (KP)
+    ko: "저희가 한 처치와 그에 대한 반응이에요."
+    distractorsKo: ["저희가 한 처치와 그 시각이에요.", "저희가 한 처치와 그에 대한 이유예요."]
+# 3.0 (부르는 쪽 추가: 표시 → 소독·사진 오답을 사실문으로)
+v46_only:
+  "3.0":
+    distractorsKo: ["동의서에는 왼쪽 무릎이라고 적혀 있고 부위 표시는 곧 할 거예요.", "부위 표시는 집도의가 직접 하고 소독해도 보이게 해요."]
+# chunks만 바뀐 문장 (A 목록 S6, en 그대로)
+chunks_only:
+  "1.4": ["Let me know", "which section", "needs", "the most detail", "."]
+  "3.4": ["The site marking", "has to match", "what's", "on the schedule", "."]
+  "5.4": ["I'll write down", "who gave", "the report", "and who took it", "."]
+  "7.4": ["Confirm", "the pain med dose", "and", "the last time given", "."]
+  "9.4": ["I'll pass", "the key findings", "straight", "to the PACU nurse", "."]
+  "10.4": ["I'll", "chart", "the implant size", "for the permanent record", "."]
+  "11.3": ["We counted", "the sponges and needles", "twice", "."]
+  "12.3": ["Let the interpreter know", "we need", "her allergy history", "too", "."]
+  "14.3": ["The most unstable patient's report", "goes", "first", ", always", "."]
+  "18.4": ["Tell the next nurse", "exactly", "what", "to watch for", "."]
+  "19.4": ["I'll report this", "so", "we can fix", "the process", "."]
+  "20.3": ["Say each number", "back to me", "before", "I confirm it", "."]
+# order 수정 (상황 번호 -> 줄 번호(0부터) -> 덮어쓸 필드, why)
+order:
+  0:
+    lines:
+      0: {ko: "수술실로 들어오기 전에 SBAR로 말씀해 주세요"}
+  4:
+    lines:
+      1: {en: "Along with those, her potassium is a little low.", ko: "그와 함께 칼륨 수치가 조금 낮아요"}
+      3: {en: "Besides that flag, her hemoglobin and coags are within range.", ko: "그 표시 외에 혈색소와 응고 수치는 정상 범위예요", note: 검사, icon: lab}
+    why: "활력징후를 먼저 알리고, 그에 이어 낮은 칼륨 수치를 말하고, 그것을 표시한 뒤, 그 표시 말고 다른 수치는 정상이라고 닫는 순서예요. those, that, that flag가 앞 줄을 가리켜요."
+  6:
+    lines:
+      3: {en: "With that written, let's get on the same page before we go back.", ko: "적어 뒀으니 수술실에 들어가기 전에 서로 내용을 맞춰 둡시다"}
+    why: "기도·정맥 확보를 함께 확인한 뒤 나머지 마취 계획을 묻고, 나머지도 적어 기록을 맞춘 다음, 수술실에 들어가기 전에 서로 내용을 맞추며 닫아요. After that·the rest too·that written이 앞 줄에 매여요."
+  7:
+    lines:
+      1: {ko: "배경은 전신마취였고 추정 출혈량은 최소였어요"}
+  15:
+    lines:
+      1: {ko: "점적 약물이 들어가고 있고, 기도는 확보됐고, 혈액 두 팩을 걸었어요"}
+  16:
+    lines:
+      2: {ko: "그러는 동안 선생님이 이 환자를 맡는 게 괜찮아질 때까지 곁에 있을게요"}
+      3: {ko: "괜찮아지면 승압제 조절은 선생님이 이어받아요"}
+  18:
+    lines:
+      0: {ko: "상당한 출혈이 있었지만 조절했어요"}
+      1: {ko: "그에 대해 저희가 한 처치와 그 반응이에요"}
+      2: {ko: "그 반응을 감안해 재발 징후가 있는지 자세히 지켜보세요"}

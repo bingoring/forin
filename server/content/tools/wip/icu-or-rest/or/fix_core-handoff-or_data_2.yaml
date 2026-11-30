@@ -1,0 +1,70 @@
+# 뉘앙스 수정 (A 목록 N1~N8, C1~C5 + 부르는 쪽 추가(4.3 교체에 따른 상황 4 뉘앙스)). swap ko는 스크립트가 정답 문장 ko에서 뽑는다(SW1).
+# sliders: 상황 번호 -> 덮어쓸 필드 (scale은 {index: 새 문장})
+sliders:
+  3:
+    why: "서류·표시·일정표가 모두 일치하면 셋을 소리 내어 맞춰 보는 것으로 확인이 끝나요. 확인을 줄이라는 게 아니라, 불일치가 없는데 문서를 줄마다 다시 보라거나 아무도 못 움직이게 하는 말이 과한 거예요."
+  4:
+    words: [w-flag, w-low]
+    cue: "Her potassium is a little below the reference range. You hand it off without hiding it or alarming anyone."
+    scale_set:
+      0: "Her potassium is fine, nothing to mention."
+      1: "Her potassium is a little low, so I'm flagging it."
+      2: "Her potassium is terrible, she's in real trouble!"
+    example: "Her potassium is a little low, so I'm flagging it."
+    exKo: "칼륨이 조금 낮아서 표시해 두었어요."
+  5:
+    scale_set:
+      2: "Please chart it now, while it's fresh."
+    example: "Please chart it now, while it's fresh."
+    exKo: "기억이 생생할 때 지금 기록해 주세요."
+    why: "구두 인계는 적어 두지 않으면 사라져요. 기록이 비어 있으면 기억이 생생할 때 바로 남기자고 분명히 말해요. 여유 있을 때 하라는 말은 기록을 미루게 해요."
+  7:
+    scale_set:
+      0: "There was a little blood loss, I think."
+    why: "출혈량은 정확히 재지 못하니 estimated를 붙이고 정도를 minimal로 말해요. '그런 것 같다'고 흐리면 받는 사람이 믿을 수 없고, 전혀 없었다고 단정하면 재지 않은 것을 확실하다고 말하는 거예요."
+  15:
+    scale_set:
+      1: "Could you read back the main items when you're ready?"
+  16:
+    scale_set:
+      1: "Try not to bump the lines if you can."
+  19:
+    scale_set:
+      1: "Please check her for a reaction in a bit."
+  20:
+    scale_set:
+      1: "Read every number back to me, word for word, right now."
+# contexts: 상황 번호 -> {scene_set: {index: {필드}}, why}
+contexts:
+  0:
+    scene_set:
+      2: {en: "You've been NPO since midnight, correct?"}
+  7:
+    why: "뜻은 셋 다 “안정적이다”예요. hemodynamically 같은 용어는 의료진끼리나 차트에서는 정확하지만, 가족에게는 무슨 뜻인지 알기 어려워요. 가족에게는 심박과 호흡이 지금 어떤지 쉽게 말해요."
+  10:
+    why: "뜻은 셋 다 “기기 카드”예요. 동료와 차트에서는 카드 내용을 기록에 남기는 절차를 말하는 것이 자연스러워요. 마취에서 막 깬 환자에게 기록 절차를 말하면 낯설고 쓸모가 없어요. 환자에게는 이식물 카드를 받아 지니고 다니면 된다는, 환자가 할 일만 짧게 말해요."
+  16:
+    scene_set:
+      1: {en: "Keep titrating the pressor to the ordered goal."}
+  18:
+    scene_set:
+      2: {who: "간호사 → PACU 간호사 · 인계 중", en: "Oh, the bleeding was crazy in there, but we got it under control."}
+    why: "뜻은 셋 다 “출혈이 있었고 조절됐다”예요. 받는 간호사는 그 정보로 무엇을 지켜볼지 정하니, 인계에서는 정도와 조절 여부를 정확하고 침착하게 말해요. 'crazy' 같은 잡담 말투로는 출혈이 얼마나 됐는지 전해지지 않아요."
+# swaps: 상황 번호 -> 덮어쓸 필드
+swaps:
+  4:
+    options:
+      - "Let me flag that her potassium is a little low."
+      - "It's low, but it's probably nothing, so I won't mention it."
+      - "Her potassium is dangerously low, she needs potassium right now."
+    answer: "Let me flag that her potassium is a little low."
+    words: [w-flag, w-low]
+    notes:
+      "Let me flag that her potassium is a little low.": "사실만 표시해서 넘겨요. 보충 같은 처치는 의사가 정할 일이에요."
+      "It's low, but it's probably nothing, so I won't mention it.": "낮은 수치를 짐작으로 빼고 넘기면 받는 사람이 판단할 기회를 잃어요."
+      "Her potassium is dangerously low, she needs potassium right now.": "수치를 과장하고 보충이 필요하다고 간호사가 단정해요. 치료 결정은 의사의 몫이에요."
+  9:
+    # N8: 대화 상대(집도의) 앞에서 3인칭으로 부르지 않게
+    rename_option:
+      from: "That's the surgeon's business, not mine to hand off."
+      to: "That's your business, not mine to hand off."

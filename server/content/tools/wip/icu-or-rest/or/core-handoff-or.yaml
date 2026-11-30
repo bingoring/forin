@@ -12,15 +12,14 @@ words:
   - SOAP
   - SCAR
   distractorsKo:
-  - 간호 경과 기록 형식
-  - 퇴원 간호 요약 형식
+  - 경과 기록(SOAP)
+  - 필요시 처방(PRN)
   chips:
-  - - SB
-    - AR
+  - - SBAR
   decoyChips:
   - SO
   - AP
-  exKo: 돌아오기 전에 SBAR로 말씀해 주세요.
+  exKo: 수술실로 들어오기 전에 SBAR로 말씀해 주세요.
 - id: w-before
   en: before
   ipa: /bɪˈfɔːr/
@@ -75,8 +74,8 @@ words:
   - PRN
   - NGT
   distractorsKo:
-  - 필요시 투여
-  - 비위관 삽입
+  - 필요시 투여(PRN)
+  - 비위관 삽입(NGT)
   chips:
   - - NPO
   decoyChips:
@@ -166,24 +165,25 @@ words:
   - red
   exKo: 제가 이해한 게 맞는지 되읽어 볼게요.
 - id: w-sure
-  en: sure
-  ipa: /ʃʊr/
-  ko: 확실한
+  en: make sure
+  ipa: /meɪk ʃʊr/
+  ko: 확실히 하다
   icon: check
   example: Let me read that back to make sure I have it.
-  cue: 내가 틀리게 이해하지 않았다는 걸 분명히 하려는 마음을 나타내는 말
+  cue: 내가 잘못 알아듣지 않았는지, 두 가지가 서로 맞는지 분명히 해 두려 할 때 쓰는 동사구
   tag: 확인
   distractorsEn:
-  - shore
-  - sour
+  - make sense
+  - make way
   distractorsKo:
-  - 불확실한
-  - 불가능한
+  - 짐작하다
+  - 미루다
   chips:
+  - - make
   - - sure
   decoyChips:
-  - pure
-  - sore
+  - made
+  - shore
   exKo: 제가 이해한 게 맞는지 되읽어 볼게요.
 - id: w-allergy
   en: allergy
@@ -212,7 +212,7 @@ words:
   ipa: /tʃɑːrt/
   ko: 차트(기록하다)
   icon: chartup
-  example: I have her name confirmed against the chart.
+  example: I've confirmed her name and date of birth against the chart.
   cue: 환자 기록지를 가리키는 말이자, 그 기록지에 적어 넣는 동작에도 쓰는 말
   tag: 기록
   distractorsEn:
@@ -226,7 +226,7 @@ words:
   decoyChips:
   - chat
   - cart
-  exKo: 이름을 차트와 대조해서 확인했어요.
+  exKo: 이름과 생년월일을 차트와 대조해서 확인했어요.
 - id: w-situation
   en: situation
   ipa: /ˌsɪtʃuˈeɪʃən/
@@ -307,8 +307,8 @@ words:
   - 결과
   - 변경
   chips:
-  - - rec
-    - om
+  - - re
+    - com
     - mend
     - ation
   decoyChips:
@@ -325,7 +325,7 @@ words:
   tag: 인계
   distractorsEn:
   - live
-  - gift
+  - dive
   distractorsKo:
   - 보관하다
   - 거절하다
@@ -364,8 +364,8 @@ words:
   cue: 네 칸 하나하나에 같은 방식을 적용할 때 낱개를 짚는 말
   tag: 인계
   distractorsEn:
-  - reach
-  - ease
+  - either
+  - such
   distractorsKo:
   - 일부의
   - 서로의
@@ -394,7 +394,7 @@ words:
   decoyChips:
   - step
   - top
-  exKo: 어느 항목이든 더 자세히 필요하면 멈춰 세워 주세요.
+  exKo: 어느 항목이든 더 자세히 들어야 하면 중간에 끊어 주세요.
 - id: w-need
   en: need
   ipa: /niːd/
@@ -405,7 +405,7 @@ words:
   tag: 인계
   distractorsEn:
   - feed
-  - nerd
+  - heed
   distractorsKo:
   - 원하다
   - 제공하다
@@ -414,7 +414,7 @@ words:
   decoyChips:
   - feed
   - heed
-  exKo: 어느 항목이든 더 자세히 필요하면 멈춰 세워 주세요.
+  exKo: 어느 항목이든 더 자세히 들어야 하면 중간에 끊어 주세요.
 - id: w-expand
   en: expand
   ipa: /ɪkˈspænd/
@@ -425,17 +425,17 @@ words:
   tag: 인계
   distractorsEn:
   - expect
-  - expense
+  - expend
   distractorsKo:
   - 간단히 줄이다
-  - 요약해 말하다
+  - 다시 읽어 주다
   chips:
   - - ex
     - pand
   decoyChips:
   - pend
   - bond
-  exKo: 어느 항목이든 더 자세히 필요하면 멈춰 세워 주세요.
+  exKo: 어느 항목이든 더 자세히 들어야 하면 중간에 끊어 주세요.
 - id: w-section
   en: section
   ipa: /ˈsɛkʃən/
@@ -449,7 +449,7 @@ words:
   - session
   distractorsKo:
   - 쪽수
-  - 단계
+  - 서명란
   chips:
   - - sec
     - tion
@@ -466,8 +466,8 @@ words:
   cue: 순서를 말할 때 맨 앞에 오는 것 — 상황 다음에 배경이 온다고 말할 때 쓴다
   tag: 인계
   distractorsEn:
-  - fist
-  - forest
+  - fast
+  - last
   distractorsKo:
   - 마지막으로
   - 동시에
@@ -486,7 +486,7 @@ words:
   cue: 특정 약이나 재료에 몸이 과민하게 반응하는 환자를 설명하는 말
   tag: 금식
   distractorsEn:
-  - allergen
+  - allergenic
   - energetic
   distractorsKo:
   - 면역이 있는
@@ -532,7 +532,7 @@ words:
   tag: 금식
   distractorsEn:
   - lattice
-  - lateral
+  - laxative
   distractorsKo:
   - 나일론
   - 실리콘
@@ -549,11 +549,11 @@ words:
   ko: 문제
   icon: board
   example: She's allergic to penicillin, no latex issues.
-  cue: 문제 될 만한 것이 있는지 물을 때 쓰는 말 — 알레르기가 없을 때도 쓴다
+  cue: 따로 챙겨야 할 거리가 있는지 말할 때 쓰는 말 — 알레르기가 없을 때도 'no ○○'로 쓴다
   tag: 금식
   distractorsEn:
   - tissue
-  - assure
+  - issuance
   distractorsKo:
   - 결과
   - 순서
@@ -573,8 +573,8 @@ words:
   cue: 금식을 언제 시작했는지처럼 어느 시점에서 지금까지를 말할 때 붙이는 말
   tag: 금식
   distractorsEn:
-  - sense
-  - once
+  - until
+  - around
   distractorsKo:
   - ~까지
   - ~동안
@@ -635,7 +635,7 @@ words:
   tag: 금식
   distractorsEn:
   - lift
-  - lost
+  - lint
   distractorsKo:
   - 순서
   - 양식
@@ -674,8 +674,8 @@ words:
   cue: 밤사이 바뀐 내용을 기록에 새로 반영하는 일
   tag: 기록
   distractorsEn:
-  - upstate
-  - upright
+  - upgrade
+  - upload
   distractorsKo:
   - 삭제하다
   - 복사하다
@@ -716,8 +716,8 @@ words:
   cue: 허벅지와 종아리를 이어 주는 관절 — 수술 부위가 좌우 어느 쪽인지 문제 되는 곳
   tag: 부위
   distractorsEn:
-  - kneel
-  - knew
+  - knuckle
+  - neck
   distractorsKo:
   - 팔꿈치
   - 발목
@@ -733,7 +733,7 @@ words:
   ko: 부위
   icon: pushpin
   example: The consent reads left knee, and the site is marked.
-  cue: 수술을 할 몸의 자리 — 좌우를 틀리지 않으려 펜으로 표시해 두는 곳
+  cue: 수술을 할 몸의 자리 — 펜으로 표시해 두고 동의서·일정표와 맞춰 보는 곳
   tag: 부위
   distractorsEn:
   - sight
@@ -750,7 +750,7 @@ words:
 - id: w-mark
   en: mark
   ipa: /mɑːrk/
-  ko: 표시하다
+  ko: 표시(하다)
   icon: pushpin
   example: The consent reads left knee, and the site is marked.
   cue: 수술 전에 수술할 자리에 펜으로 눈에 보이게 적어 두는 일
@@ -773,7 +773,7 @@ words:
   ko: 일정표
   icon: calendar
   example: Confirm the mark matches the consent and the schedule.
-  cue: 오늘 수술이 어떤 수술명과 부위로 잡혀 있는지 적힌 수술실 일정표
+  cue: 오늘 어떤 수술을 어느 쪽에 할지 적어 둔 수술실 목록 — 동의서·표시와 맞춰 본다
   tag: 부위
   distractorsEn:
   - sketch
@@ -821,7 +821,7 @@ words:
   tag: 확인
   distractorsEn:
   - classify
-  - clarity
+  - calcify
   distractorsKo:
   - 분류하다
   - 요약하다
@@ -842,8 +842,8 @@ words:
   cue: 큰 소리로 읽어 줄 때 둘 다 귀로 받아들이는 일
   tag: 확인
   distractorsEn:
-  - here
-  - hair
+  - heal
+  - heat
   distractorsKo:
   - 보다
   - 외치다
@@ -932,8 +932,8 @@ words:
   - 혈당 수치
   - 염증 수치
   chips:
-  - - co
-    - ags
+  - - coag
+    - s
   decoyChips:
   - cog
   - gas
@@ -968,7 +968,7 @@ words:
   tag: 수치
   distractorsEn:
   - type and cross
-  - type and hold
+  - direct Coombs
   distractorsKo:
   - 교차 적합 검사
   - 혈액 배양 검사
@@ -981,36 +981,37 @@ words:
   - scream
   exKo: 타입 앤 스크린 검사는 기록돼 있어요.
 - id: w-file
-  en: file
-  ipa: /faɪl/
-  ko: (기록에) 등록되다
+  en: on file
+  ipa: /ɑn ˈfaɪl/
+  ko: 기록에 올라 있는
   icon: board
   example: Type and screen is on file.
-  cue: 검사 결과가 기록 시스템에 올라가 있어 바로 볼 수 있는 상태
+  cue: 검사나 서류가 기록 시스템에 들어가 있어 바로 찾아볼 수 있는 상태를 말하는 전치사구
   tag: 기록
   distractorsEn:
-  - fire
-  - fine
+  - on hold
+  - on call
   distractorsKo:
-  - (기록에) 삭제되다
-  - (기록에) 누락되다
+  - 기록에서 빠진
+  - 결과를 기다리는
   chips:
+  - - 'on'
   - - file
   decoyChips:
+  - in
   - fill
-  - fin
   exKo: 타입 앤 스크린 검사는 기록돼 있어요.
 - id: w-flag
   en: flag
   ipa: /flæɡ/
   ko: 표시해 두다
   icon: pushpin
-  example: Let me flag that her hemoglobin is a little low.
+  example: Let me flag that her potassium is a little low.
   cue: 상대가 놓치지 않게 눈에 띄도록 따로 짚어 두는 일 — 이상 수치를 강조할 때 쓴다
   tag: 수치
   distractorsEn:
   - flap
-  - flaw
+  - flash
   distractorsKo:
   - 삭제해 두다
   - 무시해 두다
@@ -1019,18 +1020,18 @@ words:
   decoyChips:
   - flap
   - flat
-  exKo: 혈색소 수치가 조금 낮다는 걸 표시할게요.
+  exKo: 칼륨 수치가 조금 낮다는 걸 표시할게요.
 - id: w-low
   en: low
   ipa: /loʊ/
   ko: 낮은
   icon: monitor
-  example: Let me flag that her hemoglobin is a little low.
+  example: Let me flag that her potassium is a little low.
   cue: 정상 범위보다 아래에 있는 수치를 말할 때 쓰는 말
   tag: 수치
   distractorsEn:
-  - law
-  - flow
+  - slow
+  - loose
   distractorsKo:
   - 높은
   - 정상인
@@ -1039,18 +1040,18 @@ words:
   decoyChips:
   - law
   - row
-  exKo: 혈색소 수치가 조금 낮다는 걸 표시할게요.
+  exKo: 칼륨 수치가 조금 낮다는 걸 표시할게요.
 - id: w-note
   en: note
   ipa: /noʊt/
   ko: 기록해 두다
   icon: pencil
-  example: Coags came back a bit prolonged, so I noted it.
+  example: Her glucose came back a bit high, so I noted it.
   cue: 나중에 다시 볼 수 있도록 짧게 적어 두는 일
   tag: 기록
   distractorsEn:
-  - nose
-  - node
+  - vote
+  - nod
   distractorsKo:
   - 외워 두다
   - 숨겨 두다
@@ -1059,7 +1060,7 @@ words:
   decoyChips:
   - nose
   - not
-  exKo: 응고 수치가 조금 길게 나와서 기록해 뒀어요.
+  exKo: 혈당이 조금 높게 나와서 기록해 뒀어요.
 - id: w-when
   en: when
   ipa: /wɛn/
@@ -1070,7 +1071,7 @@ words:
   tag: 기록
   distractorsEn:
   - where
-  - then
+  - which
   distractorsKo:
   - 어디서
   - 왜
@@ -1104,10 +1105,10 @@ words:
 - id: w-report
   en: report
   ipa: /rɪˈpɔːrt/
-  ko: 인계 보고
+  ko: 보고(하다)
   icon: speech
   example: Note who gave and who received the report.
-  cue: 환자 상태를 다음 담당자에게 말로 넘기는 인계 한 건
+  cue: 환자 상태나 일어난 일을 맡은 사람에게 알리는 일 — 인계 한 건을 가리키기도 하고 사건을 알릴 때도 쓴다
   tag: 기록
   distractorsEn:
   - export
@@ -1158,16 +1159,16 @@ words:
   - 순서
   - 요금
   chips:
-  - - rec
-    - ord
+  - - re
+    - cord
   decoyChips:
   - wreck
-  - cord
+  - curd
   exKo: 구두로 전달한 것도 기록에 남습니다.
 - id: w-take
   en: take
   ipa: /teɪk/
-  ko: (인계를) 받다
+  ko: (인계를) 맡다
   icon: check
   example: I'll write down who gave the report and who took it.
   cue: 인계를 주는 사람의 반대편에서 환자와 업무를 넘겨받는 일
@@ -1193,8 +1194,8 @@ words:
   cue: 공기가 입과 코에서 폐까지 지나가는 길 — 마취 중 가장 먼저 확보하고 지키는 것
   tag: 마취
   distractorsEn:
-  - anyway
   - hallway
+  - airwave
   distractorsKo:
   - 식도
   - 혈관
@@ -1231,11 +1232,11 @@ words:
   ko: (정맥) 확보
   icon: pushpin
   example: Let's confirm the airway plan and access together.
-  cue: 약과 수액을 넣을 수 있도록 확보해 둔 정맥 통로
+  cue: 약과 수액이 들어갈 수 있게 미리 잡아 둔 혈관 통로 — 마취 전에 기도와 함께 짚는다
   tag: 마취
   distractorsEn:
-  - assess
   - excess
+  - abscess
   distractorsKo:
   - (정맥) 제거
   - (정맥) 세척
@@ -1255,7 +1256,7 @@ words:
   cue: 알레르기나 금식 시각처럼 인계로 주고받는 내용을 두루 가리키는 말
   tag: 마취
   distractorsEn:
-  - into
+  - intro
   - inch
   distractorsKo:
   - 지시
@@ -1295,8 +1296,8 @@ words:
   ipa: /laɪn/
   ko: 라인(줄)
   icon: board
-  example: Let's line up our stories before we go back.
-  cue: 몸에 연결된 정맥 줄이나 모니터 선, 또는 전화로 연결된 통로를 가리키는 말
+  example: Here are her lines, drains, and activity orders.
+  cue: 몸에 연결된 정맥 줄이나 모니터 선 — 인계 때 하나씩 짚어 넘기고 함부로 빼지 않는 것
   tag: 회복
   distractorsEn:
   - lane
@@ -1309,13 +1310,13 @@ words:
   decoyChips:
   - lane
   - lime
-  exKo: 돌아가기 전에 서로 말을 맞춰 둡시다.
+  exKo: 라인, 배액관, 활동 지시사항이에요.
 - id: w-anesthesia
   en: anesthesia
   ipa: /ˌænəsˈθiːʒə/
   ko: 마취
   icon: pill
-  example: I'll note the plan so anesthesia and nursing match.
+  example: General anesthesia, estimated blood loss was minimal.
   cue: 수술을 받는 동안 통증과 의식을 없애 주는 처치
   tag: 마취
   distractorsEn:
@@ -1332,7 +1333,7 @@ words:
   decoyChips:
   - aes
   - zia
-  exKo: 간호와 마취 기록이 일치하도록 계획을 적어 둘게요.
+  exKo: 전신마취였고 추정 출혈량은 최소였어요.
 - id: w-postop
   en: post-op
   ipa: /poʊst ɑːp/
@@ -1352,7 +1353,7 @@ words:
     - op
   decoyChips:
   - pre-
-  - pot
+  - up
   exKo: 환자는 복강경 담낭절제술 수술 후이고, 발관했고 안정적이에요.
 - id: w-lapchole
   en: lap chole
@@ -1407,8 +1408,8 @@ words:
   cue: 활력징후가 크게 흔들리지 않고 일정하게 유지되는 상태
   tag: 회복
   distractorsEn:
-  - table
-  - staple
+  - sterile
+  - stale
   distractorsKo:
   - 위독한
   - 불안한
@@ -1440,7 +1441,7 @@ words:
   decoyChips:
   - gem
   - ral
-  exKo: 전신마취였고 예상 출혈량은 최소였어요.
+  exKo: 전신마취였고 추정 출혈량은 최소였어요.
 - id: w-estimated
   en: estimated
   ipa: /ˈɛstɪmeɪtɪd/
@@ -1458,12 +1459,12 @@ words:
   chips:
   - - es
     - ti
-    - ma
-    - ted
+    - mat
+    - ed
   decoyChips:
   - is
   - tid
-  exKo: 전신마취였고 예상 출혈량은 최소였어요.
+  exKo: 전신마취였고 추정 출혈량은 최소였어요.
 - id: w-blood
   en: blood
   ipa: /blʌd/
@@ -1474,7 +1475,7 @@ words:
   tag: 회복
   distractorsEn:
   - flood
-  - blond
+  - brood
   distractorsKo:
   - 체액
   - 소변
@@ -1483,7 +1484,7 @@ words:
   decoyChips:
   - flood
   - bloom
-  exKo: 전신마취였고 예상 출혈량은 최소였어요.
+  exKo: 전신마취였고 추정 출혈량은 최소였어요.
 - id: w-loss
   en: loss
   ipa: /lɔːs/
@@ -1503,7 +1504,7 @@ words:
   decoyChips:
   - lose
   - mess
-  exKo: 전신마취였고 예상 출혈량은 최소였어요.
+  exKo: 전신마취였고 추정 출혈량은 최소였어요.
 - id: w-minimal
   en: minimal
   ipa: /ˈmɪnɪməl/
@@ -1514,7 +1515,7 @@ words:
   tag: 회복
   distractorsEn:
   - maximal
-  - marginal
+  - medial
   distractorsKo:
   - 최대한의
   - 상당한
@@ -1525,7 +1526,7 @@ words:
   decoyChips:
   - man
   - mel
-  exKo: 전신마취였고 예상 출혈량은 최소였어요.
+  exKo: 전신마취였고 추정 출혈량은 최소였어요.
 - id: w-drip
   en: drip
   ipa: /drɪp/
@@ -1556,7 +1557,7 @@ words:
   tag: 회복
   distractorsEn:
   - paint
-  - plain
+  - pane
   distractorsKo:
   - 어지럼
   - 가려움
@@ -1575,8 +1576,8 @@ words:
   cue: 약을 줄여 부르는 말 — 통증 약처럼 앞에 종류를 붙여 쓴다
   tag: 회복
   distractorsEn:
-  - mad
   - meal
+  - mesh
   distractorsKo:
   - 수액
   - 소독
@@ -1596,7 +1597,7 @@ words:
   tag: 회복
   distractorsEn:
   - bathe
-  - breeze
+  - breed
   distractorsKo:
   - 기침하다
   - 삼키다
@@ -1655,8 +1656,8 @@ words:
   cue: 회복실에서 병동으로 나가기 위해 정해진 조건을 만족하는 일
   tag: 회복
   distractorsEn:
-  - meat
   - melt
+  - meld
   distractorsKo:
   - (기준에) 미달하다
   - (기준을) 초과하다
@@ -1675,8 +1676,8 @@ words:
   cue: 회복실에서 병동으로 내보내는 것 — 병원에서 집으로 보내는 퇴원에도 쓰는 말
   tag: 회복
   distractorsEn:
-  - discourage
   - discount
+  - disclosure
   distractorsKo:
   - 입실
   - 대기
@@ -1721,11 +1722,10 @@ words:
   - PICU
   - NICU
   distractorsKo:
-  - 소아 중환자실
-  - 신생아 중환자실
+  - 수술실(OR)
+  - 외래(OPD)
   chips:
-  - - PA
-    - CU
+  - - PACU
   decoyChips:
   - PE
   - CC
@@ -1804,7 +1804,7 @@ words:
   tag: 회복
   distractorsEn:
   - border
-  - older
+  - odor
   distractorsKo:
   - 보고서
   - 소견서
@@ -1825,7 +1825,7 @@ words:
   tag: 회복
   distractorsEn:
   - extreme
-  - exit
+  - external
   distractorsKo:
   - 필수의
   - 기본의
@@ -1845,8 +1845,8 @@ words:
   cue: 수술 뒤 침대에서 일어나 두 발로 걷는 일을 임상에서 부르는 말
   tag: 회복
   distractorsEn:
-  - ambulance
   - amputate
+  - emulate
   distractorsKo:
   - 눕다
   - 앉다
@@ -1889,8 +1889,8 @@ words:
   cue: 여러 내용 중 꼭 짚어야 할 가장 중요한 것을 꾸미는 말
   tag: 소견
   distractorsEn:
-  - kit
   - keen
+  - kind
   distractorsKo:
   - 사소한
   - 예외적인
@@ -1973,11 +1973,11 @@ words:
   ko: (정보를) 넘기다
   icon: speech
   example: Any complications I should pass along?
-  cue: 들은 정보를 다음 사람에게 넘기는 일 — 합병증이 있으면 이렇게 한다
+  cue: 들은 정보를 다음 담당자에게 그대로 전해 주는 일 — 합병증이 있었다면 꼭 이렇게 한다
   tag: 소견
   distractorsEn:
-  - past
   - pace
+  - pause
   distractorsKo:
   - (정보를) 숨기다
   - (정보를) 묻다
@@ -2000,7 +2000,7 @@ words:
   - conclude
   distractorsKo:
   - 제외하다
-  - 삭제하다
+  - 요약하다
   chips:
   - - in
     - clude
@@ -2018,7 +2018,7 @@ words:
   tag: 인계
   distractorsEn:
   - handout
-  - hangover
+  - standoff
   distractorsKo:
   - 퇴원
   - 입원
@@ -2046,8 +2046,8 @@ words:
   chips:
   - - un
     - ex
-    - pec
-    - ted
+    - pect
+    - ed
   decoyChips:
   - in
   - spec
@@ -2081,8 +2081,8 @@ words:
   cue: 수술 중 몸속에 넣어 그대로 두는 인공물 — 관절이나 판 같은 것
   tag: 기기
   distractorsEn:
-  - implicit
   - import
+  - implement
   distractorsKo:
   - 봉합사
   - 압박대
@@ -2122,8 +2122,8 @@ words:
   cue: 이식물이 얼마나 큰지 — 기록에 반드시 남기는 규격
   tag: 기기
   distractorsEn:
-  - seize
   - sign
+  - sieve
   distractorsKo:
   - 무게
   - 모양
@@ -2142,8 +2142,8 @@ words:
   cue: 같은 공정으로 만든 제품 묶음마다 붙는 번호 — 문제가 생기면 이것으로 추적한다
   tag: 기기
   distractorsEn:
-  - lost
   - lock
+  - slot
   distractorsKo:
   - (유효기간) 날짜
   - (제품가격) 금액
@@ -2163,7 +2163,7 @@ words:
   tag: 기기
   distractorsEn:
   - member
-  - nimble
+  - lumber
   distractorsKo:
   - 이름
   - 날짜
@@ -2172,7 +2172,7 @@ words:
     - ber
   decoyChips:
   - nam
-  - bar
+  - bur
   exKo: 이식물 종류, 크기, 로트번호예요.
 - id: w-device
   en: device
@@ -2183,8 +2183,8 @@ words:
   cue: 몸속이나 몸에 붙여 쓰는 의료 장치를 두루 가리키는 말
   tag: 기기
   distractorsEn:
-  - devise
   - advice
+  - decoy
   distractorsKo:
   - 약물
   - 재료
@@ -2258,7 +2258,7 @@ words:
     - er
   decoyChips:
   - men
-  - fat
+  - fit
   exKo: 향후 영상 촬영을 위해 제조사를 기록하세요.
 - id: w-future
   en: future
@@ -2279,7 +2279,7 @@ words:
     - ture
   decoyChips:
   - fa
-  - 'True'
+  - tour
   exKo: 향후 영상 촬영을 위해 제조사를 기록하세요.
 - id: w-imaging
   en: imaging
@@ -2290,8 +2290,8 @@ words:
   cue: MRI나 CT처럼 몸속을 영상으로 찍는 검사를 두루 부르는 말
   tag: 기기
   distractorsEn:
-  - imagine
-  - damaging
+  - staging
+  - managing
   distractorsKo:
   - 혈액 검사
   - 소변 검사
@@ -2313,7 +2313,7 @@ words:
   tag: 계수
   distractorsEn:
   - fiscal
-  - finish
+  - finite
   distractorsKo:
   - 중간의
   - 예비의
@@ -2353,8 +2353,8 @@ words:
   cue: 센 수와 기록된 수가 어긋나지 않고 맞을 때 쓰는 말
   tag: 계수
   distractorsEn:
-  - collect
-  - connect
+  - current
+  - direct
   distractorsKo:
   - 빠진
   - 남은
@@ -2439,8 +2439,8 @@ words:
   cue: 검체 용기에 환자 이름 같은 정보를 적어 붙이는 일, 또는 그 붙임표
   tag: 계수
   distractorsEn:
-  - liable
   - level
+  - lapel
   distractorsKo:
   - (라벨을) 떼다
   - (라벨을) 숨기다
@@ -2454,14 +2454,14 @@ words:
 - id: w-log
   en: log
   ipa: /lɔːɡ/
-  ko: 기록하다
+  ko: 장부에 적다
   icon: pencil
   example: The specimen went to pathology, labeled and logged.
-  cue: 검체가 어디로 언제 갔는지 장부에 한 줄 남기는 일
+  cue: 검체가 어디로 언제 나갔는지 목록에 한 줄씩 남겨 추적하게 하는 일
   tag: 계수
   distractorsEn:
   - lock
-  - leg
+  - lag
   distractorsKo:
   - 읽어 주다
   - 서명하다
@@ -2500,7 +2500,7 @@ words:
   ko: 거즈
   icon: bandage
   example: We counted the sponges and needles twice.
-  cue: 수술 중 피를 닦거나 부위를 막아 주려고 쓰는 거즈 — 몸속에 남지 않도록 수를 센다
+  cue: 수술 중 피와 체액을 닦고 막는 흡수성 천 — 몸속에 남지 않도록 수를 센다
   tag: 계수
   distractorsEn:
   - sponsor
@@ -2509,8 +2509,7 @@ words:
   - 붕대
   - 장갑
   chips:
-  - - spon
-    - ge
+  - - sponge
   decoyChips:
   - span
   - gee
@@ -2525,7 +2524,7 @@ words:
   tag: 계수
   distractorsEn:
   - noodle
-  - needy
+  - nozzle
   distractorsKo:
   - 주사기
   - 메스
@@ -2545,8 +2544,8 @@ words:
   cue: 같은 일을 두 번 되풀이한 횟수를 나타내는 말 — 계수를 두 번 했다고 할 때 쓴다
   tag: 계수
   distractorsEn:
-  - twist
   - thrice
+  - once
   distractorsKo:
   - 세 번
   - 한 번
@@ -2577,7 +2576,7 @@ words:
     - er
   decoyChips:
   - en
-  - prat
+  - prit
   exKo: 통역사를 전화로 연결합시다.
 - id: w-ask
   en: ask
@@ -2588,8 +2587,8 @@ words:
   cue: 환자에게 확인해 달라고 청하거나 정보를 물을 때 쓰는 가장 기본 동사
   tag: 확인
   distractorsEn:
-  - task
-  - ash
+  - bask
+  - mask
   distractorsKo:
   - 대답하다
   - 가르치다
@@ -2626,7 +2625,7 @@ words:
   ko: 다시 말하다
   icon: speaker
   example: Have her repeat it back through the interpreter.
-  cue: 환자가 방금 들은 내용을 자기 입으로 다시 말하게 해서 이해했는지 보는 일
+  cue: 환자가 들은 내용을 자기 입으로 되풀이하게 해서 이해했는지 보는 일
   tag: 확인
   distractorsEn:
   - repeal
@@ -2650,14 +2649,13 @@ words:
   cue: 통역사가 사이에서 말을 옮기는 경로를 가리킬 때 붙는 말
   tag: 확인
   distractorsEn:
-  - though
-  - thorough
+  - throughout
+  - toward
   distractorsKo:
   - ~없이
   - ~대신
   chips:
-  - - thr
-    - ough
+  - - through
   decoyChips:
   - tr
   - ugh
@@ -2755,7 +2753,7 @@ words:
   tag: 오류
   distractorsEn:
   - fold
-  - hole
+  - mold
   distractorsKo:
   - 시작하다
   - 늘리다
@@ -2775,7 +2773,7 @@ words:
   tag: 오류
   distractorsEn:
   - precede
-  - procedure
+  - produce
   distractorsKo:
   - 중단하다
   - 되돌아가다
@@ -2792,11 +2790,11 @@ words:
   ko: ~할 때까지
   icon: calendar
   example: Let's not proceed until that's clarified.
-  cue: 어떤 일이 끝나는 때까지 다른 일을 미룰 때 쓰는 말
+  cue: 어떤 일이 끝나야 다음으로 넘어간다고 할 때 붙이는 말 — 확인 전에는 진행하지 않는다는 뜻으로 쓴다
   tag: 오류
   distractorsEn:
-  - untie
-  - unit
+  - since
+  - once
   distractorsKo:
   - ~한 뒤부터
   - ~하는 대신
@@ -2839,8 +2837,8 @@ words:
   cue: 빠진 정보를 직접 물어보려고 다른 곳에 연락하는 일
   tag: 오류
   distractorsEn:
-  - calf
-  - cell
+  - cull
+  - haul
   distractorsKo:
   - 문자 보내다
   - 방문하다
@@ -2863,7 +2861,7 @@ words:
   - fall
   distractorsKo:
   - 비우다
-  - 막다
+  - 섞다
   chips:
   - - fill
   decoyChips:
@@ -2882,7 +2880,7 @@ words:
   - unusable
   - unsuitable
   distractorsKo:
-  - 위독한
+  - 탈수된
   - 안정된
   chips:
   - - un
@@ -2942,8 +2940,8 @@ words:
   cue: 응급이 아니고 늘 하던 대로 처리하는 일을 꾸미는 말
   tag: 우선
   distractorsEn:
-  - routing
-  - roughly
+  - rotating
+  - remote
   distractorsKo:
   - 응급의
   - 특별한
@@ -2984,8 +2982,8 @@ words:
   cue: 다른 일에 신경 쓰지 않고 한 환자에게 주의를 모으는 일
   tag: 우선
   distractorsEn:
-  - fossil
-  - locus
+  - fuss
+  - foster
   distractorsKo:
   - 쉬다
   - 떠나다
@@ -3008,8 +3006,8 @@ words:
   - CCU
   - ICE
   distractorsKo:
-  - 수술 전 대기실(PRE)
-  - 응급 처치실(ER)
+  - 수술실(OR)
+  - 응급실(ER)
   chips:
   - - ICU
   decoyChips:
@@ -3036,35 +3034,35 @@ words:
   decoyChips:
   - ec
   - tide
-  exKo: 투여 중인 약물이 있고, 기도를 확보했고, 두 팩이 걸려 있어요.
+  exKo: 점적 약물이 들어가고 있고, 기도는 확보됐고, 혈액 두 팩을 걸었어요.
 - id: w-secure
   en: secure
   ipa: /sɪˈkjʊr/
   ko: 확보하다
   icon: shield
   example: Active drips, secured airway, two units hung.
-  cue: 기도나 라인이 빠지지 않게 단단히 확보해 둔 상태
+  cue: 기도나 라인이 빠지거나 움직이지 않게 단단히 해 둔 상태 — 응급 이송 전에 짚는다
   tag: 우선
   distractorsEn:
   - secret
   - severe
   distractorsKo:
   - 해제하다
-  - 제거하다
+  - 교체하다
   chips:
   - - se
     - cure
   decoyChips:
   - sea
   - cue
-  exKo: 투여 중인 약물이 있고, 기도를 확보했고, 두 팩이 걸려 있어요.
+  exKo: 점적 약물이 들어가고 있고, 기도는 확보됐고, 혈액 두 팩을 걸었어요.
 - id: w-unit
   en: unit
   ipa: /ˈjuːnɪt/
   ko: 단위(수혈 팩)
   icon: siren
   example: Active drips, secured airway, two units hung.
-  cue: 혈액 한 팩처럼 수혈이 한 번에 세는 단위
+  cue: 혈액 한 팩을 셀 때 숫자 뒤에 붙는 말 — 수혈을 몇 개 했는지 말할 때
   tag: 우선
   distractorsEn:
   - union
@@ -3077,14 +3075,14 @@ words:
   decoyChips:
   - union
   - unite
-  exKo: 투여 중인 약물이 있고, 기도를 확보했고, 두 팩이 걸려 있어요.
+  exKo: 점적 약물이 들어가고 있고, 기도는 확보됐고, 혈액 두 팩을 걸었어요.
 - id: w-hang
   en: hang
   ipa: /hæŋ/
   ko: (수액을) 걸다
   icon: pill
   example: Active drips, secured airway, two units hung.
-  cue: 수혈 팩이나 수액 백을 폴대에 걸어 연결하는 일
+  cue: 수혈 팩이나 수액 백을 폴대에 매달아 들어가게 하는 일
   tag: 우선
   distractorsEn:
   - hand
@@ -3097,7 +3095,7 @@ words:
   decoyChips:
   - hand
   - hung
-  exKo: 투여 중인 약물이 있고, 기도를 확보했고, 두 팩이 걸려 있어요.
+  exKo: 점적 약물이 들어가고 있고, 기도는 확보됐고, 혈액 두 팩을 걸었어요.
 - id: w-critical
   en: critical
   ipa: /ˈkrɪtɪkəl/
@@ -3108,7 +3106,7 @@ words:
   tag: 우선
   distractorsEn:
   - typical
-  - critique
+  - clinical
   distractorsKo:
   - 사소한
   - 일반적인
@@ -3149,8 +3147,8 @@ words:
   cue: 환자나 장비가 있던 자리에서 다른 곳으로 옮겨 가는 일
   tag: 위기
   distractorsEn:
-  - mode
-  - movie
+  - mope
+  - mow
   distractorsKo:
   - 고정하다
   - 취소하다
@@ -3169,8 +3167,8 @@ words:
   cue: 지금이 아니라 조금 뒤로 미룰 때 쓰는 말
   tag: 우선
   distractorsEn:
-  - latter
-  - layer
+  - sooner
+  - earlier
   distractorsKo:
   - 곧바로
   - 이미
@@ -3181,33 +3179,13 @@ words:
   - lat
   - tear
   exKo: 환자가 불안정해서 나중이 아니라 지금 바로 이동해요.
-- id: w-skip
-  en: skip
-  ipa: /skɪp/
-  ko: 건너뛰다
-  icon: board
-  example: Just confirm the critical drips, skip the rest for now.
-  cue: 해야 할 것을 하지 않고 넘어가는 일
-  tag: 우선
-  distractorsEn:
-  - slip
-  - ship
-  distractorsKo:
-  - 보충하다
-  - 되풀이하다
-  chips:
-  - - skip
-  decoyChips:
-  - slip
-  - skid
-  exKo: 지금은 중요한 약물만 확인하고 나머지는 넘어가요.
 - id: w-rest
   en: rest
   ipa: /rɛst/
   ko: 나머지
   icon: board
-  example: Just confirm the critical drips, skip the rest for now.
-  cue: 중요한 것을 빼고 남은 나머지 전부
+  example: Confirm the critical drips now, and we'll cover the rest at the bedside.
+  cue: 중요한 것을 먼저 다루고 남은 것들 전부 — 이송 뒤 침상에서 이어서 넘긴다
   tag: 우선
   distractorsEn:
   - rust
@@ -3220,7 +3198,7 @@ words:
   decoyChips:
   - rust
   - nest
-  exKo: 지금은 중요한 약물만 확인하고 나머지는 넘어가요.
+  exKo: 지금은 중요한 약물만 확인하고, 나머지는 침상에서 이어서 넘길게요.
 - id: w-pressure
   en: pressure
   ipa: /ˈprɛʃər/
@@ -3315,7 +3293,7 @@ words:
   tag: 우선
   distractorsEn:
   - reconnect
-  - discontent
+  - disinfect
   distractorsKo:
   - 연결하다
   - 교체하다
@@ -3337,7 +3315,7 @@ words:
   tag: 우선
   distractorsEn:
   - stray
-  - stairs
+  - stall
   distractorsKo:
   - 떠나다
   - 돌아오다
@@ -3346,7 +3324,7 @@ words:
   decoyChips:
   - stray
   - say
-  exKo: 당신이 편안해질 때까지 함께 있을게요.
+  exKo: 선생님이 이 환자를 맡는 게 괜찮아질 때까지 곁에 있을게요.
 - id: w-comfortable
   en: comfortable
   ipa: /ˈkʌmftərbəl/
@@ -3369,18 +3347,18 @@ words:
   decoyChips:
   - cam
   - port
-  exKo: 당신이 편안해질 때까지 함께 있을게요.
+  exKo: 선생님이 이 환자를 맡는 게 괜찮아질 때까지 곁에 있을게요.
 - id: w-tell
   en: tell
   ipa: /tɛl/
   ko: 알려 주다
   icon: speech
   example: What you told me conflicts with her orders.
-  cue: 알고 있는 내용을 상대에게 알려 주는 일 — 인계에서 들은 말을 가리킬 때도 쓴다
+  cue: 들은 내용이나 알아야 할 것을 상대에게 말로 전하는 동사 — 인계에서 누가 무엇을 말했는지 짚을 때도 쓴다
   tag: 오류
   distractorsEn:
-  - tall
-  - till
+  - yell
+  - sell
   distractorsKo:
   - 감추다
   - 되묻다
@@ -3403,7 +3381,7 @@ words:
   - confide
   distractorsKo:
   - 부합하다
-  - 동의하다
+  - 반복하다
   chips:
   - - con
     - flict
@@ -3470,8 +3448,8 @@ words:
   - 분리하다
   - 폐기하다
   chips:
-  - - rec
-    - 'on'
+  - - re
+    - con
     - cile
   decoyChips:
   - rick
@@ -3499,34 +3477,35 @@ words:
   decoyChips:
   - sag
   - nef
-  exKo: 출혈이 심했지만 조절했어요.
+  exKo: 상당한 출혈이 있었지만 조절했어요.
 - id: w-bleeding
-  en: bleed
-  ipa: /bliːd/
-  ko: 출혈되다
+  en: bleeding
+  ipa: /ˈbliːdɪŋ/
+  ko: 출혈
   icon: siren
   example: We had significant bleeding that we controlled.
-  cue: 혈관이 터져 피가 나는 일 — 수술 중 합병증으로 인계에 자주 나온다
+  cue: 혈관에서 피가 새어 나오는 일을 가리키는 명사 — 수술 중 합병증으로 인계에 자주 나온다
   tag: 오류
   distractorsEn:
-  - breed
-  - blend
+  - breeding
+  - blending
   distractorsKo:
-  - 응고되다
-  - 부어오르다
+  - 응고
+  - 부종
   chips:
   - - bleed
+    - ing
   decoyChips:
-  - bleak
-  - bled
-  exKo: 출혈이 심했지만 조절했어요.
+  - blend
+  - ink
+  exKo: 상당한 출혈이 있었지만 조절했어요.
 - id: w-response
   en: response
   ipa: /rɪˈspɑːns/
-  ko: 대응
+  ko: 치료 반응
   icon: board
   example: Here's what we did and the response.
-  cue: 한 처치에 환자가 어떻게 반응했는지, 또는 그에 맞춘 우리의 조치
+  cue: 처치를 한 뒤 환자 몸에 나타난 변화 — 합병증 인계에서 '무엇을 했는지' 다음에 붙여 말한다
   tag: 오류
   distractorsEn:
   - resource
@@ -3540,7 +3519,7 @@ words:
   decoyChips:
   - ra
   - spouse
-  exKo: 저희가 한 일과 그 대응이에요.
+  exKo: 저희가 한 처치와 그에 대한 반응이에요.
 - id: w-watch
   en: watch
   ipa: /wɑːtʃ/
@@ -3551,7 +3530,7 @@ words:
   tag: 오류
   distractorsEn:
   - wash
-  - wrath
+  - wait
   distractorsKo:
   - 외면하다
   - 기억하다
@@ -3591,11 +3570,11 @@ words:
   cue: 문제가 다시 생기려 한다는 걸 알려 주는 몸의 변화 — 지켜볼 대상
   tag: 오류
   distractorsEn:
-  - sing
   - sigh
+  - sine
   distractorsKo:
   - 원인
-  - 증상
+  - 결과
   chips:
   - - sign
   decoyChips:
@@ -3612,10 +3591,10 @@ words:
   tag: 오류
   distractorsEn:
   - occur
-  - return
+  - incur
   distractorsKo:
   - 호전되다
-  - 사라지다
+  - 전이되다
   chips:
   - - re
     - cur
@@ -3653,10 +3632,10 @@ words:
   tag: 오류
   distractorsEn:
   - damage
-  - message
+  - massage
   distractorsKo:
   - 방치하다
-  - 포기하다
+  - 이송하다
   chips:
   - - man
     - age
@@ -3673,8 +3652,8 @@ words:
   cue: 인계가 어떤 단계와 방식으로 이뤄지는지를 정해 놓은 일의 순서
   tag: 오류
   distractorsEn:
-  - profess
   - progress
+  - profile
   distractorsKo:
   - 순번
   - 담당
@@ -3694,8 +3673,8 @@ words:
   cue: 잘못된 것을 바로잡아 다시 생기지 않게 하는 일
   tag: 오류
   distractorsEn:
-  - fox
   - mix
+  - fax
   distractorsKo:
   - 깨뜨리다
   - 미루다
@@ -3737,7 +3716,7 @@ words:
   tag: 위기
   distractorsEn:
   - EPO
-  - epic
+  - levo
   distractorsKo:
   - 헤파린(약칭)
   - 인슐린(약칭)
@@ -3751,7 +3730,7 @@ situations:
 - title: 수술 전 인계 수신
   sentences:
   - en: Give me the SBAR before she comes back.
-    ko: 돌아오기 전에 SBAR로 말씀해 주세요.
+    ko: 수술실로 들어오기 전에 SBAR로 말씀해 주세요.
     chunks:
     - Give me
     - the SBAR
@@ -3765,9 +3744,9 @@ situations:
     tag: 인계 요청
     icon: speech
     why: Give me ~는 부탁보다 업무용 직설 요청이라 인계 자리에 맞아요. before she comes back으로 마감 시점도 함께 줘요.
-    decoy: the case starts
+    decoy: she wakes up
     distractorsKo:
-    - 마취 전에 SBAR로 말씀해 주세요.
+    - 수술복으로 갈아입기 전에 SBAR로 말씀해 주세요.
     - 보호자가 오기 전에 SBAR로 말씀해 주세요.
     blank:
       answer: before
@@ -3819,17 +3798,17 @@ situations:
     tag: 복창
     icon: redo
     why: Let me ~로 허락을 구하면 상대 말을 끊는 느낌이 줄어요. to make sure로 되읽는 목적이 전해져요.
-    decoy: for the record
+    decoy: you have it
     distractorsKo:
     - 제가 이해한 걸 되읽으려고 메모부터 볼게요.
-    - 제가 이해한 건 방금 내용이 전부예요.
+    - 되읽기는 받는 쪽이 하는 확인이에요.
     blank:
-      answer: back
+      answer: read
       options:
-      - en: over
-      - en: down
-      - en: back
-      - en: up
+      - en: give
+      - en: take
+      - en: read
+      - en: send
   - en: Tell me her allergy history before we start.
     ko: 시작하기 전에 알레르기 이력을 말씀해 주세요.
     chunks:
@@ -3845,7 +3824,7 @@ situations:
     tag: 이력 요청
     icon: pill
     why: Tell me ~는 정보를 내놓으라는 직접 요청이고, before we start가 시작 전이라는 마감을 못 박아요.
-    decoy: she's asleep
+    decoy: her insurance plan
     distractorsKo:
     - 알레르기 이력을 말씀하시기 전에 환자 밴드를 봐 주세요.
     - 시작 전에 알레르기 이력은 팔찌에도 나와요.
@@ -3853,16 +3832,16 @@ situations:
       answer: allergy
       options:
       - en: allergy
-      - en: family
       - en: vaccine
-      - en: dental
-  - en: I have her name confirmed against the chart.
-    ko: 이름을 차트와 대조해서 확인했어요.
+      - en: work
+      - en: travel
+  - en: I've confirmed her name and date of birth against the chart.
+    ko: 이름과 생년월일을 차트와 대조해서 확인했어요.
     chunks:
-    - I have
+    - I've confirmed
     - her name
-    - confirmed against
-    - the chart
+    - and date of birth
+    - against the chart
     - .
     words:
     - w-confirm
@@ -3870,18 +3849,18 @@ situations:
     goal: 2
     tag: 대조 확인
     icon: board
-    why: have + 과거분사는 "이미 해 둔 상태"를 말해요. against the chart로 무엇과 대조했는지까지 밝혀 줘요.
-    decoy: against the bed
+    why: I've confirmed는 현재완료라 이미 확인을 끝냈다는 보고예요. 이름과 생년월일 두 가지를 함께 말해 식별을 두 가지로 했다는 점이 전해져요.
+    decoy: the door sign
     distractorsKo:
-    - 이름은 차트에 먼저 적혔어요.
-    - 이름을 차트와 대조하러 갔어요.
+    - 이름과 생년월일을 차트와 대조해서 확인할게요.
+    - 이름과 생년월일은 차트 맨 위 칸에 나와요.
     blank:
       answer: chart
       options:
-      - en: band
+      - en: whiteboard
       - en: chart
       - en: roster
-      - en: form
+      - en: invoice
   nuance:
   - kind: slider
     words:
@@ -3911,7 +3890,7 @@ situations:
       ok: true
     - who: 간호사 → 환자
       icon: me
-      en: You're NPO since midnight, correct?
+      en: You've been NPO since midnight, correct?
       ok: false
       fix: You haven't eaten or had anything to drink since midnight, right?
     why: 뜻은 셋 다 “금식”이에요. 의료진끼리나 차트에서는 NPO가 가장 빠르고 정확하지만, 환자는 NPO가 무슨 뜻인지 몰라 잘못 대답할 수 있어요. 환자에게는 먹고 마신 것을 풀어서 물어요.
@@ -3935,24 +3914,24 @@ situations:
       Let me read that back to make sure I have it.: 받은 내용을 되읽어 상대가 바로잡을 수 있게 해요. 인계의 기본 안전 장치예요.
       That was too fast. Say it all again.: 처음부터 다시 하라는 요구라 상대를 몰아붙이는 말이고, 무엇이 빠졌는지도 알려 주지 않아요.
     why: 인계를 받으면 되읽어서 맞게 이해했는지 확인해요. 아무것도 확인하지 않거나 상대를 탓하는 말은 도움이 안 돼요.
-    ko: 알겠어요, 고마워요. 되풀이할 필요 없어요.
+    ko: 제가 이해한 게 맞는지 되읽어 볼게요
   order:
     tag: 대화 흐름
     icon: compass
     ko: 수술 전 인계 수신 4문장 순서
-    why: SBAR를 먼저 요청하고, 핵심 정보를 확인한 뒤 알레르기 이력까지 듣고, 마지막에 전부 되읽어 확인하는 순서예요. first와 now가 앞뒤를 잡아 줘요.
+    why: SBAR를 먼저 요청하고, 그 안에서 금식·활력을 확인한 뒤 알레르기 이력을 듣고, 마지막에 전부 되읽어요. that SBAR·those·all of that이 앞 줄을 가리켜 순서를 잡아 줘요.
     lines:
     - en: Give me the SBAR before she comes back.
       icon: speech
-      ko: 돌아오기 전에 SBAR로 말씀해 주세요
+      ko: 수술실로 들어오기 전에 SBAR로 말씀해 주세요
       note: 요청
-    - en: Confirm her NPO status and last vitals first.
+    - en: In that SBAR, confirm her NPO status and last vitals.
       icon: check
-      ko: 먼저 금식 상태와 최근 활력징후를 확인해 주세요
+      ko: 그 SBAR에서 금식 상태와 최근 활력징후를 확인해 주세요
       note: 확인
-    - en: Now tell me her allergy history before we start.
+    - en: After those, tell me her allergy history before we start.
       icon: pill
-      ko: 이제 시작 전에 알레르기 이력을 말씀해 주세요
+      ko: 그다음 시작 전에 알레르기 이력을 말씀해 주세요
       note: 이력
     - en: Let me read all of that back to make sure I have it.
       icon: redo
@@ -3980,7 +3959,7 @@ situations:
     decoy: ', response'
     distractorsKo:
     - 상황, 배경, 평가, 결과입니다.
-    - 상황, 이력, 평가, 권고입니다.
+    - 목적, 배경, 평가, 권고입니다.
     blank:
       answer: assessment
       options:
@@ -4005,7 +3984,7 @@ situations:
     why: I'll give you ~는 앞으로 할 일을 미리 알려 듣는 사람이 따라올 준비를 하게 해요. in order가 순서를 약속해 줘요.
     decoy: by phone
     distractorsKo:
-    - 중요한 부분만 순서대로 말씀드릴게요.
+    - 각 부분의 순서는 카드 뒷면에 있어요.
     - 각 부분을 따로따로 말씀드릴게요.
     blank:
       answer: order
@@ -4015,7 +3994,7 @@ situations:
       - en: advance
       - en: order
   - en: Stop me if you need me to expand any section.
-    ko: 어느 항목이든 더 자세히 필요하면 멈춰 세워 주세요.
+    ko: 어느 항목이든 더 자세히 들어야 하면 중간에 끊어 주세요.
     chunks:
     - Stop me
     - if you need me
@@ -4033,15 +4012,15 @@ situations:
     why: Stop me if ~는 말을 끊어도 된다고 먼저 허락하는 인계 표현이라 받는 사람이 질문하기 편해요.
     decoy: the schedule
     distractorsKo:
-    - 어느 항목이든 더 줄여야 하면 멈춰 세워 주세요.
-    - 어느 항목이든 더 자세히 필요하면 손을 들어 주세요.
+    - 어느 항목이든 다시 들어야 하면 중간에 끊어 주세요.
+    - 어느 항목이든 더 자세히 들어야 하면 손을 들어 주세요.
     blank:
-      answer: section
+      answer: expand
       options:
-      - en: drain
-      - en: sponge
-      - en: section
-      - en: label
+      - en: staple
+      - en: laminate
+      - en: expand
+      - en: erase
   - en: The situation comes first, then background.
     ko: 상황을 먼저 말하고 그다음 배경입니다.
     chunks:
@@ -4064,17 +4043,17 @@ situations:
     blank:
       answer: first
       options:
-      - en: last
-      - en: only
+      - en: second
+      - en: third
       - en: first
-      - en: next
+      - en: fourth
   - en: Let me know which section needs the most detail.
     ko: 어느 항목에 가장 자세한 설명이 필요한지 알려 주세요.
     chunks:
     - Let me know
     - which section
-    - needs the most
-    - detail
+    - needs
+    - the most detail
     - .
     words:
     - w-section
@@ -4083,16 +4062,16 @@ situations:
     tag: 세부 요청
     icon: magnify
     why: Let me know ~는 알려 달라는 부드러운 요청이에요. which section 같은 의문사절이 목적어로 와서 무엇을 알려 줄지 정해요.
-    decoy: how long it runs
+    decoy: which drain
     distractorsKo:
-    - 어느 항목에 가장 짧은 설명이 필요한지 알려 주세요.
+    - 어느 항목에 가장 시간이 많이 필요한지 알려 주세요.
     - 어느 항목을 가장 먼저 설명해야 하는지 알려 주세요.
     blank:
       answer: detail
       options:
-      - en: weight
-      - en: speed
-      - en: volume
+      - en: copies
+      - en: signatures
+      - en: stamps
       - en: detail
   nuance:
   - kind: slider
@@ -4149,12 +4128,12 @@ situations:
       Stop me if you need me to expand any section.: 모르는 곳에서 멈추게 해 달라고 열어 두는 말이라 인계를 쌍방향으로 만들어요.
       Just trust me, you won't need to ask anything.: 질문할 필요가 없다고 단정하는 말이에요. 받는 사람이 이해했는지는 본인이 말해야 알 수 있어요.
     why: 인계는 일방적으로 읽어 주는 게 아니에요. 받는 사람이 언제든 멈추고 더 물어볼 수 있게 열어 둬요.
-    ko: 네 항목이 다 끝날 때까지 끼어들지 마세요.
+    ko: 어느 항목이든 더 자세히 들어야 하면 중간에 끊어 주세요
   order:
     tag: 대화 흐름
     icon: compass
     ko: SBAR 인계 4문장 순서
-    why: 틀을 먼저 알리고, 순서대로 하겠다고 약속하고, 상황 다음에 배경이 온다고 짚은 뒤, 마지막에 더 필요한 곳을 알려 달라고 청하는 흐름이에요. 앞 줄을 가리키는 말이 순서를 잡아 줘요.
+    why: 틀을 먼저 알리고, 그 순서대로 하겠다고 한 뒤 상황부터 시작하고, 네 부분을 다 들은 뒤 더 필요한 곳을 물어요. that order·there·all four가 앞 줄을 가리켜 순서를 잡아 줘요.
     lines:
     - en: Situation, background, assessment, recommendation.
       icon: board
@@ -4168,9 +4147,9 @@ situations:
       icon: chevronRight
       ko: 상황이 먼저라서 거기서 시작할게요
       note: 시작
-    - en: Once I'm done, let me know which section needs the most detail.
+    - en: Now that you've heard all four, which section needs the most detail?
       icon: magnify
-      ko: 제가 끝나면 어느 항목에 가장 자세한 설명이 필요한지 알려 주세요
+      ko: 네 부분을 다 들으셨으니 어느 항목에 가장 자세한 설명이 필요한가요
       note: 요청
 - title: 알레르기·금식 인계
   sentences:
@@ -4245,8 +4224,8 @@ situations:
     why: Any changes to ~는 동사 없이 명사로 묻는 짧은 질문이라 인계 중 흐름을 끊지 않아요. today가 범위를 오늘로 좁혀요.
     decoy: this week
     distractorsKo:
-    - 오늘 알레르기 목록을 누가 바꿨나요?
-    - 오늘 알레르기 목록은 어디에 있나요?
+    - 이번 주에 알레르기 목록에 변동이 있었나요?
+    - 알레르기는 인계 때마다 다시 물어요.
     blank:
       answer: today
       options:
@@ -4274,13 +4253,13 @@ situations:
     decoy: the tray
     distractorsKo:
     - 밴드가 일치하는지 확인하기 전에 목록을 주세요.
-    - 알레르기 밴드는 목록과 같은 색이에요.
+    - 알레르기 밴드는 병원에서 보통 빨간색이에요.
     blank:
       answer: matches
       options:
-      - en: covers
-      - en: leaves
-      - en: cuts
+      - en: contradicts
+      - en: replaces
+      - en: overrides
       - en: matches
   - en: Let's update the chart if anything changed overnight.
     ko: 밤사이 바뀐 게 있으면 차트를 갱신해요.
@@ -4300,7 +4279,7 @@ situations:
     why: Let's ~는 같이 하자는 제안이라 동료에게 지시처럼 들리지 않아요. if anything changed가 갱신할 조건을 정해요.
     decoy: this morning
     distractorsKo:
-    - 밤사이 바뀐 게 있으면 차트를 확인해요.
+    - 밤사이 바뀐 게 있으면 야간 간호사가 알려 줘요.
     - 아침에 바뀐 게 있으면 차트를 갱신해요.
     blank:
       answer: update
@@ -4365,12 +4344,12 @@ situations:
       She's allergic to penicillin, no latex issues.: 약 이름과 라텍스 여부를 구체적으로 말해서 받는 사람이 바로 기록할 수 있어요.
       No allergies, I think, but check her chart yourself.: '''아마도''라고 말하고 확인은 상대에게 넘겨서 인계가 책임을 다하지 못해요.'
     why: 알레르기는 이름을 정확히 짚어서 넘겨요. 막연하게 말하거나 확인을 상대에게 미루면 안전 정보가 빠져요.
-    ko: 알레르기가 있기는 한데 뭔지 기억이 안 나요.
+    ko: 페니실린에 알레르기가 있고 라텍스 문제는 없어요
   order:
     tag: 대화 흐름
     icon: compass
     ko: 알레르기·금식 인계 4문장 순서
-    why: 알레르기를 먼저 말하고 금식을 알린 뒤, 변동을 묻고, 밴드와 목록이 같은지 확인하는 순서예요. that과 those가 앞 줄을 가리켜 순서를 잡아 줘요.
+    why: 알레르기를 먼저, 금식을 두 번째로 알린 뒤 그 두 가지에 변동이 있는지 묻고, 답이 어떻든 밴드가 최종 목록과 맞는지 확인하며 닫아요. second·both of those·Either way가 앞 줄에 매여요.
     lines:
     - en: Two things first, she's allergic to penicillin, no latex issues.
       icon: pill
@@ -4380,14 +4359,14 @@ situations:
       icon: calendar
       ko: 두 번째는 자정부터 금식했고 환자에게 확인했다는 거예요
       note: 금식
-    - en: Make sure the allergy band matches what we just said.
-      icon: check
-      ko: 알레르기 밴드가 방금 한 말과 맞는지 확인하세요
-      note: 확인
-    - en: Last, any changes to those since she was admitted?
+    - en: Any changes to both of those since she was admitted?
       icon: magnify
-      ko: 마지막으로 입원한 뒤로 그것들에 변동이 있나요
+      ko: 입원한 뒤로 그 두 가지에 변동이 있나요
       note: 질문
+    - en: Either way, make sure her allergy band matches the final list.
+      icon: check
+      ko: 어느 쪽이든 알레르기 밴드가 최종 목록과 맞는지 확인하세요
+      note: 확인
 - title: 수술 부위·동의 인계
   sentences:
   - en: The consent reads left knee, and the site is marked.
@@ -4406,17 +4385,17 @@ situations:
     goal: 1
     tag: 부위·동의
     icon: scalpel
-    why: 한 문장에 consent가 읽는 내용과 site가 표시된 상태를 함께 말해 두 서류가 같다는 점을 알려요. reads는 문서에 적힌 내용을 말해요.
+    why: 동의서 내용(reads left knee)과 피부의 부위 표시를 한 문장에 함께 말해 둘이 맞는다는 점을 알려요. reads는 문서에 적힌 내용을 말할 때 써요.
     decoy: ', and the date'
     distractorsKo:
-    - 동의서에는 왼쪽 무릎이라고 적혀 있고 부위 소독도 돼 있어요.
-    - 동의서에는 왼쪽 무릎이라고 적혀 있고 부위 사진도 찍혀 있어요.
+    - 동의서에는 왼쪽 무릎이라고 적혀 있고 부위 표시는 곧 할 거예요.
+    - 부위 표시는 집도의가 직접 하고 소독해도 보이게 해요.
     blank:
       answer: marked
       options:
-      - en: signed
-      - en: cleaned
-      - en: shaved
+      - en: closed
+      - en: stapled
+      - en: splinted
       - en: marked
   - en: Confirm the mark matches the consent and the schedule.
     ko: 표시가 동의서와 일정표와 일치하는지 확인하세요.
@@ -4438,7 +4417,7 @@ situations:
     why: Confirm + 절은 셋이 모두 같은지 따지는 틀이에요. and the schedule로 마지막 비교 대상을 덧붙여요.
     decoy: and the invoice
     distractorsKo:
-    - 표시가 동의서와 일치하는지 확인하러 일정표를 가져오세요.
+    - 표시와 동의서에 맞춰 볼 일정표를 뽑아 올게요.
     - 동의서와 일정표는 수술장 앞에 놓였어요.
     blank:
       answer: mark
@@ -4505,8 +4484,8 @@ situations:
     chunks:
     - The site marking
     - has to match
-    - what's on
-    - the schedule
+    - what's
+    - on the schedule
     - .
     words:
     - w-site
@@ -4519,15 +4498,15 @@ situations:
     why: has to는 선택이 아니라 규칙이라는 강한 의무 표현이에요. what's on the schedule처럼 what절로 일정표 내용을 가리켜요.
     decoy: the label
     distractorsKo:
-    - 부위 표시는 일정표에 적어 두어야 해요.
+    - 부위 표시는 소독 뒤에도 보여야 해요.
     - 부위 표시는 수술 전에 해야 해요.
     blank:
       answer: match
       options:
-      - en: erase
-      - en: shave
+      - en: change
+      - en: replace
       - en: match
-      - en: cover
+      - en: override
   nuance:
   - kind: slider
     words:
@@ -4540,7 +4519,7 @@ situations:
     - Please verify every document line by line.
     - Nobody moves until I check each page twice.
     answerAt: 0
-    why: 서류와 표시가 모두 일치할 때는 가볍게 확인만 해요. 모든 것을 줄 단위로 다시 보라고 하거나 아무도 움직이지 못하게 하면 과해요.
+    why: 서류·표시·일정표가 모두 일치하면 셋을 소리 내어 맞춰 보는 것으로 확인이 끝나요. 확인을 줄이라는 게 아니라, 불일치가 없는데 문서를 줄마다 다시 보라거나 아무도 못 움직이게 하는 말이 과한 거예요.
     example: Just a quick check, all three say left knee?
     exKo: 간단히 확인할게요. 셋 다 왼쪽 무릎이라고 되어 있죠?
   - kind: context
@@ -4584,7 +4563,7 @@ situations:
       Any discrepancy, we stop and clarify.: 서류·표시·일정표가 어긋나면 멈추고 확인한다는 원칙을 말해요. 수술 전 확인(Universal Protocol)의 핵심이에요.
       Skip the consent check, the surgeon already knows.: 집도의가 안다는 이유로 동의서 확인을 건너뛰면 안 돼요. 확인은 서류 자체를 대조하는 일이에요.
     why: 서류와 표시가 어긋나거나 확실하지 않으면 진행하지 않고 먼저 확인해요. 알고 있을 것이라는 짐작은 확인이 아니에요.
-    ko: 표시가 조금 흐리지만 그냥 가도 괜찮아요.
+    ko: 불일치가 있으면 멈추고 확인합니다
   order:
     tag: 대화 흐름
     icon: compass
@@ -4659,9 +4638,9 @@ situations:
       answer: within
       options:
       - en: above
-      - en: near
+      - en: below
       - en: within
-      - en: past
+      - en: outside
   - en: Type and screen is on file.
     ko: 타입 앤 스크린 검사는 기록돼 있어요.
     chunks:
@@ -4679,7 +4658,7 @@ situations:
     decoy: the way
     distractorsKo:
     - 타입 앤 스크린 검사는 곧 나올 거예요.
-    - 타입 앤 스크린 검사는 혈액은행에 있어요.
+    - 타입 앤 스크린 검사는 3일 동안 유효해요.
     blank:
       answer: file
       options:
@@ -4687,17 +4666,16 @@ situations:
       - en: file
       - en: call
       - en: track
-  - en: Let me flag that her hemoglobin is a little low.
-    ko: 혈색소 수치가 조금 낮다는 걸 표시할게요.
+  - en: Let me flag that her potassium is a little low.
+    ko: 칼륨 수치가 조금 낮다는 걸 표시할게요.
     chunks:
     - Let me flag
-    - that her hemoglobin
-    - is a little
-    - low
+    - that her potassium
+    - is
+    - a little low
     - .
     words:
     - w-flag
-    - w-hemoglobin
     - w-low
     goal: 2
     tag: 이상 표시
@@ -4705,25 +4683,24 @@ situations:
     why: Let me flag ~는 알리고 표시하겠다고 먼저 말하는 틀이에요. 뒤의 that절이 무엇이 문제인지 구체적으로 말해요.
     decoy: was repeated
     distractorsKo:
-    - 혈색소 수치가 조금 낮다는 걸 알려 드릴게요.
-    - 혈색소 수치가 아주 낮다는 걸 표시할게요.
+    - 칼륨 수치가 조금 낮은 건 어제부터예요.
+    - 칼륨 수치가 아주 낮다는 걸 표시할게요.
     blank:
       answer: low
       options:
       - en: low
       - en: high
-      - en: 'off'
       - en: late
-  - en: Coags came back a bit prolonged, so I noted it.
-    ko: 응고 수치가 조금 길게 나와서 기록해 뒀어요.
+      - en: old
+  - en: Her glucose came back a bit high, so I noted it.
+    ko: 혈당이 조금 높게 나와서 기록해 뒀어요.
     chunks:
-    - Coags came back
-    - a bit prolonged
-    - ', so I'
-    - noted it
+    - Her glucose came back
+    - a bit high
+    - ', so'
+    - I noted it
     - .
     words:
-    - w-coags
     - w-note
     goal: 2
     tag: 결과 기록
@@ -4731,30 +4708,29 @@ situations:
     why: came back은 검사 결과가 나왔다는 인계 표현이에요. so I noted it으로 이상 소견을 어떻게 처리했는지 이어 말해요.
     decoy: sent it
     distractorsKo:
-    - 응고 수치가 조금 길게 나와서 알려 뒀어요.
-    - 응고 수치가 조금 길게 나와서 피를 다시 뽑았어요.
+    - 혈당이 조금 높게 나온 건 재검 결과예요.
+    - 혈당이 조금 높게 나와서 피를 다시 뽑았어요.
     blank:
-      answer: prolonged
+      answer: glucose
       options:
-      - en: prolonged
-      - en: shortened
-      - en: stable
-      - en: clear
+      - en: glucose
+      - en: sodium
+      - en: calcium
+      - en: magnesium
   nuance:
   - kind: slider
     words:
     - w-flag
-    - w-hemoglobin
     - w-low
-    cue: Her hemoglobin is a little below the reference range. You hand it off without hiding it or alarming anyone.
+    cue: Her potassium is a little below the reference range. You hand it off without hiding it or alarming anyone.
     scale:
-    - Her hemoglobin is fine, nothing to mention.
-    - Her hemoglobin is a little low, so I'm flagging it.
-    - Her hemoglobin is terrible, she's in real trouble!
+    - Her potassium is fine, nothing to mention.
+    - Her potassium is a little low, so I'm flagging it.
+    - Her potassium is terrible, she's in real trouble!
     answerAt: 1
     why: 기준보다 조금 낮은 수치는 사실대로, 침착하게 표시해서 넘겨요. 없다고 하면 놓치고, 과장하면 불필요한 불안을 만들어요.
-    example: Her hemoglobin is a little low, so I'm flagging it.
-    exKo: 혈색소가 조금 낮아서 표시해 두었어요.
+    example: Her potassium is a little low, so I'm flagging it.
+    exKo: 칼륨이 조금 낮아서 표시해 두었어요.
   - kind: context
     words:
     - w-coags
@@ -4778,7 +4754,6 @@ situations:
   - kind: swap
     words:
     - w-flag
-    - w-hemoglobin
     - w-low
     who: 병동 간호사 → OR 간호사 · 검사 인계
     icon: lab
@@ -4787,38 +4762,38 @@ situations:
     - It's low, but it's probably nothing, so I won't mention it.
     - ''
     options:
-    - Let me flag that her hemoglobin is a little low.
+    - Let me flag that her potassium is a little low.
     - It's low, but it's probably nothing, so I won't mention it.
-    - Her hemoglobin is dangerously low, she needs blood now.
-    answer: Let me flag that her hemoglobin is a little low.
+    - Her potassium is dangerously low, she needs potassium right now.
+    answer: Let me flag that her potassium is a little low.
     notes:
+      Let me flag that her potassium is a little low.: 사실만 표시해서 넘겨요. 보충 같은 처치는 의사가 정할 일이에요.
       It's low, but it's probably nothing, so I won't mention it.: 낮은 수치를 짐작으로 빼고 넘기면 받는 사람이 판단할 기회를 잃어요.
-      Let me flag that her hemoglobin is a little low.: 사실만 표시해서 넘겨요. 수혈 같은 처치는 의사가 정할 일이에요.
-      Her hemoglobin is dangerously low, she needs blood now.: 수치를 과장하고 수혈이 필요하다고 간호사가 단정해요. 치료 결정은 의사의 몫이에요.
+      Her potassium is dangerously low, she needs potassium right now.: 수치를 과장하고 보충이 필요하다고 간호사가 단정해요. 치료 결정은 의사의 몫이에요.
     why: 이상 수치는 빼지 않고 사실대로 표시해서 넘겨요. 치료가 필요한지는 판단하지 않고 의사가 정하게 해요.
-    ko: 낮지만 별일 아닐 테니 말하지 않을게요.
+    ko: 칼륨 수치가 조금 낮다는 걸 표시할게요
   order:
     tag: 대화 흐름
     icon: compass
     ko: 활력·검사 인계 4문장 순서
-    why: 활력징후를 먼저 알리고, 그에 이어 낮은 혈색소를 말하고, 그것을 표시한 뒤, 표시한 항목을 근거로 혈액 준비 상태를 알리는 순서예요. those와 that이 앞 줄을 가리켜요.
+    why: 활력징후를 먼저 알리고, 그에 이어 낮은 칼륨 수치를 말하고, 그것을 표시한 뒤, 그 표시 말고 다른 수치는 정상이라고 닫는 순서예요. those, that, that flag가 앞 줄을 가리켜요.
     lines:
     - en: Her last BP was 128 over 76, heart rate 72.
       icon: monitor
       ko: 최근 혈압은 128에 76, 맥박은 72예요
       note: 활력
-    - en: Along with those, her hemoglobin is a little low.
+    - en: Along with those, her potassium is a little low.
       icon: lab
-      ko: 그와 함께 혈색소 수치가 조금 낮아요
+      ko: 그와 함께 칼륨 수치가 조금 낮아요
       note: 검사
     - en: Let me flag that so the whole team sees it.
       icon: pushpin
       ko: 팀 전체가 보도록 그걸 표시할게요
       note: 표시
-    - en: With that flagged, type and screen is on file if she needs blood.
+    - en: Besides that flag, her hemoglobin and coags are within range.
       icon: lab
-      ko: 표시했으니 혈액이 필요하면 타입 앤 스크린이 기록돼 있어요
-      note: 혈액
+      ko: 그 표시 외에 혈색소와 응고 수치는 정상 범위예요
+      note: 검사
 - title: 인계 기록 작성
   sentences:
   - en: I'll chart what we handed off and when.
@@ -4837,7 +4812,7 @@ situations:
     why: I'll chart ~는 기록하겠다는 약속이라 책임이 분명해져요. what ... and when으로 기록할 내용을 둘로 나눠 말해요.
     decoy: and why
     distractorsKo:
-    - 무엇을 누구에게 인계했는지 차트에 기록할게요.
+    - 인계 기록은 다음 근무조가 이어서 읽어요.
     - 무엇을 언제 인계했는지 수기로 기록할게요.
     blank:
       answer: chart
@@ -4864,8 +4839,8 @@ situations:
     why: Note는 짧은 명령형이고 who ... and who 병렬로 두 사람을 모두 남기라고 해요. 인계는 주고받는 두 사람이 함께 책임져요.
     decoy: the supplies
     distractorsKo:
-    - 누가 주고 누가 받았는지 말씀하세요.
-    - 누가 주고 언제 받았는지 기록하세요.
+    - 기록 양식은 병원마다 조금씩 달라요.
+    - 받은 사람도 기록 끝에 서명해요.
     blank:
       answer: received
       options:
@@ -4889,15 +4864,15 @@ situations:
     why: also는 문서뿐 아니라 말로 전한 것까지 범위를 넓혀요. goes in the record는 기록에 들어간다는 규칙을 현재형으로 말해요.
     decoy: in the margin
     distractorsKo:
-    - 문서로 전달한 것도 기록에 남습니다.
-    - 구두로 전달한 것도 인계서에 남습니다.
+    - 구두 전달은 받는 쪽이 되읽어 확인해요.
+    - 기록이 없으면 하지 않은 일로 봐요.
     blank:
       answer: verbal
       options:
-      - en: written
+      - en: personal
       - en: verbal
-      - en: printed
-      - en: digital
+      - en: rumored
+      - en: unrelated
   - en: I'll note the exact time we handed her off.
     ko: 정확한 인계 시각을 기록할게요.
     chunks:
@@ -4914,22 +4889,22 @@ situations:
     why: the exact time 뒤에 we handed her off가 바로 붙어 시각을 꾸며 줘요. exact로 대략이 아니라 정확한 시각을 남긴다는 점을 강조해요.
     decoy: the exact place
     distractorsKo:
-    - 정확한 인계 장소를 기록할게요.
-    - 정확한 인계 사유를 기록할게요.
+    - 인계 시각을 적으려고 시계를 맞춰요.
+    - 인계는 보통 근무 교대 때 몰려요.
     blank:
       answer: exact
       options:
       - en: usual
-      - en: later
-      - en: extra
+      - en: planned
+      - en: approximate
       - en: exact
   - en: I'll write down who gave the report and who took it.
     ko: 인계한 사람과 받은 사람을 적어 둘게요.
     chunks:
     - I'll write down
-    - who gave the report
-    - and who
-    - took it
+    - who gave
+    - the report
+    - and who took it
     - .
     words:
     - w-give
@@ -4939,10 +4914,10 @@ situations:
     tag: 담당자 기록
     icon: pencil
     why: write down은 note보다 손으로 적어 두는 느낌의 구동사예요. who gave ... and who took로 주고받은 사람을 대칭으로 말해요.
-    decoy: and where
+    decoy: printed it
     distractorsKo:
-    - 인계한 사람과 받은 시각을 적어 둘게요.
-    - 인계한 장소와 받은 장소를 적어 둘게요.
+    - 인계 중에는 전화를 잠시 미뤄요.
+    - 인계한 사람과 받은 사람을 적을 양식을 꺼낼게요.
     blank:
       answer: gave
       options:
@@ -4960,11 +4935,11 @@ situations:
     scale:
     - Maybe write it down sometime today?
     - Please chart it when you have a moment.
-    - Chart it right now, before anything else.
+    - Please chart it now, while it's fresh.
     answerAt: 2
-    why: 구두 인계는 적어 두지 않으면 사라져요. 기록이 비어 있을 때는 지금 바로 남기라고 분명히 말해요. 여유 있을 때 말하듯 하면 기록이 미뤄져요.
-    example: Chart it right now, before anything else.
-    exKo: 다른 일보다 먼저 지금 바로 기록하세요.
+    why: 구두 인계는 적어 두지 않으면 사라져요. 기록이 비어 있으면 기억이 생생할 때 바로 남기자고 분명히 말해요. 여유 있을 때 하라는 말은 기록을 미루게 해요.
+    example: Please chart it now, while it's fresh.
+    exKo: 기억이 생생할 때 지금 기록해 주세요.
   - kind: context
     words:
     - w-report
@@ -5007,7 +4982,7 @@ situations:
       Note who gave and who received the report.: 준 사람과 받은 사람을 모두 적어서 책임 소재와 확인 경로가 남아요.
       Tell me later and I'll fill in the record myself.: 나중에 기억에 의존해 기록하면 내용과 시각이 틀리기 쉬워요.
     why: 인계 기록에는 누가 주고 누가 받았는지를 남겨요. 이름과 시각이 없으면 문제가 생겼을 때 확인할 길이 없어요.
-    ko: 인계가 있었다고만 적으세요. 이름은 필요 없어요.
+    ko: 누가 주고 누가 받았는지 기록하세요
   order:
     tag: 대화 흐름
     icon: compass
@@ -5051,15 +5026,15 @@ situations:
     why: Let's ~는 같이 하자는 제안이라 마취팀과 대등한 협조 톤이에요. together로 한쪽만이 아니라 함께 확인한다는 점을 붙여요.
     decoy: and monitors
     distractorsKo:
-    - 기도 유지 계획과 정맥 확보를 확인하려고 함께 모여요.
-    - 기도 유지 계획과 정맥 확보를 따로 확인해요.
+    - 기도 유지 계획과 정맥 확보를 침상 옆에서 확인해요.
+    - 기도 유지 계획은 입 벌린 정도로도 가늠해요.
     blank:
       answer: together
       options:
-      - en: alone
-      - en: twice
+      - en: separately
+      - en: remotely
       - en: together
-      - en: again
+      - en: silently
   - en: Our allergy and NPO info should match.
     ko: 알레르기와 금식 정보가 일치해야 해요.
     chunks:
@@ -5078,14 +5053,14 @@ situations:
     why: should는 반드시보다 약한 당위라 동료에게 부드럽게 요청해요. our로 두 팀이 같은 정보를 공유한다는 점을 말해요.
     decoy: should be shared
     distractorsKo:
-    - 알레르기와 금식 정보를 같이 적어야 해요.
+    - 알레르기와 금식 정보는 점검표 맨 위 칸이에요.
     - 알레르기와 금식 정보가 정확해야 해요.
     blank:
       answer: match
       options:
-      - en: expire
-      - en: vanish
-      - en: repeat
+      - en: differ
+      - en: conflict
+      - en: change
       - en: match
   - en: Tell me the anesthetic plan for my notes.
     ko: 제 기록을 위해 마취 계획을 알려 주세요.
@@ -5113,11 +5088,11 @@ situations:
       - en: nursing
       - en: anesthetic
       - en: discharge
-  - en: Let's line up our stories before we go back.
-    ko: 돌아가기 전에 서로 말을 맞춰 둡시다.
+  - en: Let's get on the same page before we go back.
+    ko: 수술실에 들어가기 전에 서로 내용을 맞춰 둡시다.
     chunks:
-    - Let's line up
-    - our stories
+    - Let's get
+    - on the same page
     - before
     - we go back
     - .
@@ -5126,46 +5101,46 @@ situations:
     goal: 1
     tag: 정보 맞추기
     icon: handshake2
-    why: line up은 서로 어긋나지 않게 가지런히 맞춘다는 구동사예요. our stories는 두 팀이 같은 이야기를 하게 한다는 비유예요.
-    decoy: we scrub in
+    why: get on the same page는 서로 같은 이해를 갖는다는 관용구예요. before we go back으로 수술실에 들어가기 전이라는 때를 정해 줘요.
+    decoy: about the plan
     distractorsKo:
-    - 돌아가기 전에 서로 순서를 맞춰 둡시다.
-    - 돌아가기 전에 서로 짐을 챙겨 둡시다.
+    - 수술실에 들어가기 전에 서로 순서를 맞춰 둡시다.
+    - 수술실에 들어가기 전에 서로 시계를 맞춰 둡시다.
     blank:
-      answer: stories
+      answer: page
       options:
-      - en: shifts
-      - en: orders
-      - en: stories
-      - en: badges
-  - en: I'll note the plan so anesthesia and nursing match.
-    ko: 간호와 마취 기록이 일치하도록 계획을 적어 둘게요.
+      - en: shift
+      - en: floor
+      - en: page
+      - en: elevator
+  - en: I'll note the plan so our records match.
+    ko: 서로의 기록이 일치하도록 계획을 적어 둘게요.
     chunks:
     - I'll note
     - the plan
-    - so anesthesia and nursing
-    - match
+    - so
+    - our records match
     - .
     words:
     - w-note
     - w-plan
-    - w-anesthesia
+    - w-record
     - w-match
     goal: 2
     tag: 기록 일치
     icon: pencil
-    why: so + 절은 앞 행동의 목적을 밝혀요. anesthesia and nursing match처럼 주어를 둘로 묶어 두 기록이 같아야 한다는 점을 말해요.
-    decoy: so surgery and nursing
+    why: so + 절은 앞 행동의 목적을 밝혀요. our records match처럼 기록을 한 묶음으로 말해 서로의 기록이 같아야 한다는 점을 전해요.
+    decoy: for the patient
     distractorsKo:
-    - 간호와 마취 인력이 맞도록 계획을 적어 둘게요.
-    - 간호와 외과 기록이 일치하도록 계획을 적어 둘게요.
+    - 서로의 기록이 일치하도록 일정을 적어 둘게요.
+    - 계획을 적는 칸은 병원마다 위치가 달라요.
     blank:
-      answer: anesthesia
+      answer: records
       options:
-      - en: surgery
-      - en: anesthesia
-      - en: pharmacy
-      - en: radiology
+      - en: shifts
+      - en: records
+      - en: badges
+      - en: uniforms
   nuance:
   - kind: slider
     words:
@@ -5223,28 +5198,28 @@ situations:
       Our allergy and NPO info should match.: 간호와 마취 기록의 알레르기·금식 정보가 서로 일치해야 한다고 맞춰 보자는 말이에요.
       Your NPO info is probably wrong, so I'll change it.: 상대의 정보를 틀렸다고 단정하고 마음대로 바꾸려는 말이에요. 먼저 같이 대조해야 해요.
     why: 두 팀이 같은 정보를 갖고 있는지 서로 맞춰 봐요. 한쪽이 틀렸다고 단정해 고치지 않고 함께 확인해요.
-    ko: 제 알레르기 정보는 괜찮으니 선생님 것은 확인하지 않을게요.
+    ko: 알레르기와 금식 정보가 일치해야 해요
   order:
     tag: 대화 흐름
     icon: compass
     ko: 마취팀 인계 4문장 순서
-    why: 기도·정맥 계획을 함께 확인하자고 연 뒤, 마취 계획을 묻고, 그것을 적어 기록을 맞추고, 돌아가기 전에 서로 말을 맞추며 닫는 순서예요. now, it, that written이 앞뒤를 잡아 줘요.
+    why: 기도·정맥 확보를 함께 확인한 뒤 나머지 마취 계획을 묻고, 나머지도 적어 기록을 맞춘 다음, 수술실에 들어가기 전에 서로 내용을 맞추며 닫아요. After that·the rest too·that written이 앞 줄에 매여요.
     lines:
     - en: Let's confirm the airway plan and access together.
       icon: stetho
       ko: 기도 유지 계획과 정맥 확보를 함께 확인해요
       note: 협조
-    - en: Now tell me the anesthetic plan for my notes.
+    - en: After that, tell me the rest of the anesthetic plan for my notes.
       icon: pencil
-      ko: 이제 제 기록을 위해 마취 계획을 알려 주세요
+      ko: 그다음 제 기록을 위해 나머지 마취 계획을 알려 주세요
       note: 요청
-    - en: I'll note it so anesthesia and nursing match.
+    - en: I'll note the rest too, so our records match.
       icon: pencil
-      ko: 간호와 마취 기록이 일치하도록 적어 둘게요
+      ko: 기록이 일치하도록 나머지도 적어 둘게요
       note: 기록
-    - en: With that written, let's line up our stories before we go back.
+    - en: With that written, let's get on the same page before we go back.
       icon: handshake2
-      ko: 적어 뒀으니 돌아가기 전에 서로 말을 맞춰 둡시다
+      ko: 적어 뒀으니 수술실에 들어가기 전에 서로 내용을 맞춰 둡시다
       note: 조율
 - title: OR→PACU 인계
   sentences:
@@ -5273,12 +5248,12 @@ situations:
     blank:
       answer: extubated
       options:
-      - en: sedated
+      - en: intubated
       - en: admitted
       - en: extubated
       - en: prepped
   - en: General anesthesia, estimated blood loss was minimal.
-    ko: 전신마취였고 예상 출혈량은 최소였어요.
+    ko: 전신마취였고 추정 출혈량은 최소였어요.
     chunks:
     - General anesthesia
     - ', estimated blood loss'
@@ -5297,8 +5272,8 @@ situations:
     why: 마취 종류와 estimated blood loss를 쉼표로 나열해 PACU가 먼저 알아야 할 두 가지를 전달해요. minimal은 거의 없다는 뜻이에요.
     decoy: Spinal block
     distractorsKo:
-    - 전신마취였고 예상 출혈량은 중간이었어요.
-    - 전신마취였고 예상 출혈량은 확정됐어요.
+    - 전신마취였고 추정 출혈량은 중간이었어요.
+    - 전신마취였고 출혈량은 거즈로 쟀어요.
     blank:
       answer: minimal
       options:
@@ -5334,7 +5309,7 @@ situations:
       - en: drips
       - en: labs
       - en: vitals
-      - en: orders
+      - en: drapes
   - en: She's stable and breathing well on room air.
     ko: 환자는 안정적이고 실내 공기로 잘 호흡하고 있어요.
     chunks:
@@ -5358,16 +5333,16 @@ situations:
       answer: stable
       options:
       - en: stable
-      - en: asleep
+      - en: febrile
       - en: awake
-      - en: quiet
+      - en: unstable
   - en: Confirm the pain med dose and the last time given.
     ko: 진통제 용량과 마지막 투여 시각을 확인하세요.
     chunks:
-    - Confirm the pain med
-    - dose
-    - and the last
-    - time given
+    - Confirm
+    - the pain med dose
+    - and
+    - the last time given
     - .
     words:
     - w-confirm
@@ -5381,15 +5356,15 @@ situations:
     why: Confirm 뒤에 용량(dose)과 마지막 투여 시각을 and로 묶어요. 진통제는 간격이 중요해서 마지막으로 준 시각까지 함께 확인해요.
     decoy: allergy
     distractorsKo:
-    - 용량과 시각을 확인하러 약장으로 가세요.
+    - 용량과 투여 시각을 확인할 화면을 띄워 주세요.
     - 진통제 용량과 마지막 투여 시각은 앞 장에 붙었어요.
     blank:
       answer: dose
       options:
-      - en: route
+      - en: color
       - en: brand
       - en: dose
-      - en: weight
+      - en: price
   nuance:
   - kind: slider
     words:
@@ -5399,11 +5374,11 @@ situations:
     - w-minimal
     cue: Blood loss was small. You give PACU report accurately without overstating it.
     scale:
-    - Almost no blood loss, forget about it.
+    - There was a little blood loss, I think.
     - Estimated blood loss was minimal.
     - There was absolutely zero blood loss.
     answerAt: 1
-    why: 출혈량은 정확히 재지 못해서 estimated를 붙이고 정도를 minimal로 말해요. 잊어도 된다고 하면 정보가 빠지고, 전혀 없었다고 단정하면 틀릴 수 있어요.
+    why: 출혈량은 정확히 재지 못하니 estimated를 붙이고 정도를 minimal로 말해요. '그런 것 같다'고 흐리면 받는 사람이 믿을 수 없고, 전혀 없었다고 단정하면 재지 않은 것을 확실하다고 말하는 거예요.
     example: Estimated blood loss was minimal.
     exKo: 추정 출혈량은 최소였어요.
   - kind: context
@@ -5425,7 +5400,7 @@ situations:
       icon: board
       en: Pt stable, VSS, SpO2 within range on RA.
       ok: true
-    why: 뜻은 셋 다 “안정적이에요”예요. hemodynamically 같은 용어는 의료진끼리나 차트에서는 정확하지만, 가족에게는 무슨 뜻인지 알기 어려워요. 가족에게는 심박과 호흡이 지금 어떤지 쉽게 말해요.
+    why: 뜻은 셋 다 “안정적이다”예요. hemodynamically 같은 용어는 의료진끼리나 차트에서는 정확하지만, 가족에게는 무슨 뜻인지 알기 어려워요. 가족에게는 심박과 호흡이 지금 어떤지 쉽게 말해요.
   - kind: swap
     words:
     - w-read
@@ -5448,7 +5423,7 @@ situations:
       Read back the drips and her last pain med.: 점적 약과 마지막 진통제는 틀리면 위험해서 받는 사람이 되읽어 확인하게 해요.
       Skip the drips, just tell me her last pain med.: 점적 약을 건너뛰자는 말이라 지금 들어가는 약이 빠져요.
     why: 점적 약과 마지막 진통제는 되읽어서 확인해요. 안다고 생각해도 되읽지 않으면 잘못 이해한 것을 찾지 못해요.
-    ko: 점적 약은 알고 있으니 되읽을 필요 없어요.
+    ko: 투여 중인 약과 마지막 진통제를 되읽어 주세요
   order:
     tag: 대화 흐름
     icon: compass
@@ -5461,7 +5436,7 @@ situations:
       note: 상황
     - en: Background, general anesthesia, estimated blood loss was minimal.
       icon: scalpel
-      ko: 배경은 전신마취였고 예상 출혈량은 최소였어요
+      ko: 배경은 전신마취였고 추정 출혈량은 최소였어요
       note: 배경
     - en: Now read back the drips and her last pain med.
       icon: redo
@@ -5492,7 +5467,7 @@ situations:
     decoy: from triage
     distractorsKo:
     - 회복실 퇴실 기준을 적었어요.
-    - 수술실 퇴실 기준을 충족했어요.
+    - 회복실 퇴실 기준은 점수로 매겨요.
     blank:
       answer: met
       options:
@@ -5518,8 +5493,8 @@ situations:
     why: Pain's처럼 명사 + 's로 줄여 말하는 게 인계에서 흔해요. last dose was thirty minutes ago로 마지막 투약 시점을 바로 전달해요.
     decoy: was charted
     distractorsKo:
-    - 통증은 줄고 있고 마지막 투여는 30분 전이에요.
-    - 통증은 조절되고 있고 마지막 확인은 30분 전이에요.
+    - 통증 점수는 매시간 재고 있고 마지막 투여는 30분 전이에요.
+    - 다음 진통제는 처방된 투여 간격을 꼭 지켜서 줘요.
     blank:
       answer: controlled
       options:
@@ -5545,8 +5520,8 @@ situations:
     why: Here are ~는 물건을 건네며 나열하는 틀이에요. 셋을 같은 자리에 쉼표로 나란히 세워 빠짐없이 짚어요.
     decoy: and wound care
     distractorsKo:
-    - 라인, 배액관, 활동 지시를 챙겼어요.
-    - 라인, 배액관, 활동 지시를 가져왔어요.
+    - 라인, 배액관, 활동 지시사항을 찾는 중이에요.
+    - 라인과 배액관에는 꽂은 날짜를 써요.
     blank:
       answer: drains
       options:
@@ -5570,17 +5545,17 @@ situations:
     tag: 통증 조절
     icon: pill
     why: without + needing으로 "추가가 필요 없이"라는 뜻을 만들어요. 현재 상태를 먼저 말하고 뒤에 이유를 덧붙여요.
-    decoy: any help
+    decoy: any paperwork
     distractorsKo:
-    - 추가 처치 없이 통증이 점점 줄고 있어요.
-    - 추가 처치 없이 통증이 계속 조절되고 있어요.
+    - 추가 처치 없이 통증이 잘 조절되는지 지켜봐요.
+    - 추가 진통제는 필요시로 걸려 있어요.
     blank:
       answer: extra
       options:
       - en: extra
       - en: urgent
-      - en: sterile
-      - en: heavy
+      - en: surgical
+      - en: written
   - en: The activity order says ambulate with assistance today.
     ko: 활동 지시는 오늘 부축해서 걷는 거예요.
     chunks:
@@ -5600,14 +5575,14 @@ situations:
     why: says는 서면 지시의 내용을 그대로 옮겨 말해요. with assistance는 혼자 걷지 않고 도움을 받아 걷는다는 안전 조건이에요.
     decoy: with a walker
     distractorsKo:
-    - 활동 지시는 오늘 침대에서 쉬는 거예요.
-    - 활동 지시는 오늘 부축해서 서는 거예요.
+    - 처음 걸을 때는 어지러운지 살펴요.
+    - 활동 지시는 차트 지시란에 있어요.
     blank:
       answer: ambulate
       options:
       - en: sleep
       - en: ambulate
-      - en: read
+      - en: lift
       - en: wait
   nuance:
   - kind: slider
@@ -5668,7 +5643,7 @@ situations:
       The activity order says ambulate with assistance today.: 오더에 적힌 활동 지시를 그대로 정확히 전해요.
       I'm not sure what the activity order is.: 인계하는 사람이 오더를 모르면 받는 사람이 확인할 수 없어요. 확인한 뒤에 말해야 해요.
     why: 활동 지시는 오더에 적힌 그대로 넘겨요. 짐작으로 바꾸거나 모른다고 넘기면 환자가 위험해질 수 있어요.
-    ko: 혼자 걸을 수 있어서 아무도 도울 필요 없어요.
+    ko: 활동 지시는 오늘 부축해서 걷는 거예요
   order:
     tag: 대화 흐름
     icon: compass
@@ -5740,9 +5715,9 @@ situations:
     blank:
       answer: complications
       options:
-      - en: instructions
-      - en: medications
-      - en: restrictions
+      - en: rumors
+      - en: greetings
+      - en: congratulations
       - en: complications
   - en: I'll include that in the PACU handoff.
     ko: 회복실 인계에 그 내용을 포함시킬게요.
@@ -5761,8 +5736,8 @@ situations:
     why: include는 빠뜨리지 않고 함께 넣는다는 뜻이에요. that은 앞에서 들은 소견을 가리키고, in the PACU handoff로 어디에 넣을지 정해요.
     decoy: that in the ICU
     distractorsKo:
-    - 회복실 기록에 그 내용을 포함시킬게요.
-    - 회복실 인계에 그 내용을 다시 읽어 드릴게요.
+    - 합병증은 회복실에서도 다시 생겨요.
+    - 회복실 인계에 넣을 그 내용을 메모해 둘게요.
     blank:
       answer: PACU
       options:
@@ -5801,8 +5776,8 @@ situations:
     chunks:
     - I'll pass
     - the key findings
-    - straight to
-    - the PACU nurse
+    - straight
+    - to the PACU nurse
     - .
     words:
     - w-pass
@@ -5815,8 +5790,8 @@ situations:
     why: straight to는 중간에 다른 사람을 거치지 않고 곧바로라는 뜻이에요. pass the key findings로 중요한 내용을 다음 사람에게 넘기겠다고 약속해요.
     decoy: the front desk
     distractorsKo:
-    - 핵심 소견을 회복실 간호사에게 차트로 전달할게요.
-    - 핵심 소견을 회복실 간호사에게 바로 물어볼게요.
+    - 핵심 소견은 회복실 간호사가 되읽어 확인해요.
+    - 핵심 소견을 회복실 간호사에게 순서대로 전달할게요.
     blank:
       answer: straight
       options:
@@ -5867,24 +5842,24 @@ situations:
     icon: speech
     before:
     - ''
-    - That's the surgeon's business, not mine to hand off.
+    - That's your business, not mine to hand off.
     - ''
     options:
     - I'll include that in the PACU handoff.
-    - That's the surgeon's business, not mine to hand off.
+    - That's your business, not mine to hand off.
     - I'll leave that out unless the PACU asks.
     answer: I'll include that in the PACU handoff.
     notes:
-      That's the surgeon's business, not mine to hand off.: 들은 소견을 다음 사람에게 넘기는 일도 인계의 일부예요. 내 일이 아니라고 하면 정보가 끊겨요.
+      That's your business, not mine to hand off.: 들은 소견을 다음 사람에게 넘기는 일도 인계의 일부예요. 내 일이 아니라고 하면 정보가 끊겨요.
       I'll include that in the PACU handoff.: 들은 소견을 회복실 인계에 넣겠다고 알려서 정보가 끊기지 않게 해요.
       I'll leave that out unless the PACU asks.: 묻지 않으면 빼겠다는 말이라 중요한 소견이 전달되지 않을 수 있어요.
     why: 집도의에게 들은 소견은 다음 인계에 포함해서 넘겨요. 받는 쪽이 묻기를 기다리지 않아요.
-    ko: 그건 집도의가 할 일이지 제가 인계할 일이 아니에요.
+    ko: 회복실 인계에 그 내용을 포함시킬게요
   order:
     tag: 대화 흐름
     icon: compass
     ko: 집도의 술중 소견 인계 4문장 순서
-    why: 핵심 소견을 묻고, 그 가운데 합병증을 묻고, 인계에 넣겠다고 하고, 넣은 뒤 회복실 간호사에게 바로 전하는 순서예요. those, that, Once가 앞뒤를 잡아 줘요.
+    why: 핵심 소견을 묻고, 그중 합병증을 물은 뒤, 답이 어떻든 인계에 넣고, 그걸 담아 회복실 간호사에게 바로 전해요. among those·Either way·that included가 앞 줄에 매여요.
     lines:
     - en: What were the key intraoperative findings?
       icon: magnify
@@ -5894,13 +5869,13 @@ situations:
       icon: magnify
       ko: 그중 제가 전달해야 할 합병증이 있나요
       note: 질문
-    - en: I'll include that in the PACU handoff.
+    - en: Either way, I'll include that answer in the PACU handoff.
       icon: speech
-      ko: 회복실 인계에 그 내용을 포함시킬게요
+      ko: 어느 쪽이든 그 답을 회복실 인계에 넣을게요
       note: 포함
-    - en: Once it's in the handoff, I'll pass the key findings straight to the PACU nurse.
+    - en: With that included, I'll pass the key findings straight to the PACU nurse.
       icon: speech
-      ko: 인계에 넣고 나면 핵심 소견을 회복실 간호사에게 바로 전달할게요
+      ko: 그걸 넣어서 핵심 소견을 회복실 간호사에게 바로 전달할게요
       note: 전달
 - title: 이식물·기기 정보 인계
   sentences:
@@ -5924,7 +5899,7 @@ situations:
     decoy: ', and color'
     distractorsKo:
     - 이식물 종류, 크기, 로트번호를 적었어요.
-    - 이식물 종류, 크기는 확인했어요.
+    - 로트번호는 상자 스티커에 있어요.
     blank:
       answer: lot
       options:
@@ -5951,7 +5926,7 @@ situations:
     decoy: her shift notes
     distractorsKo:
     - 기기 카드는 환자에게 전달돼요.
-    - 기기 카드는 임시 기록에 들어가요.
+    - 포장 스티커는 영구 기록에 들어가요.
     blank:
       answer: permanent
       options:
@@ -5977,7 +5952,7 @@ situations:
     why: for + 명사로 기록하는 이유를 짧게 붙여요. future imaging은 나중 촬영 때 기기 정보가 필요하다는 뜻을 담아요.
     decoy: billing
     distractorsKo:
-    - 향후 영상 촬영을 위해 제조사를 문의하세요.
+    - 향후 재수술을 위해 제조사를 기록하세요.
     - 향후 수술 일정을 위해 제조사를 기록하세요.
     blank:
       answer: manufacturer
@@ -6006,7 +5981,7 @@ situations:
     why: Confirm + 절로 무엇이 무엇과 같은지 확인하라고 해요. lot number는 같은 제품 묶음의 추적 번호라서 틀리면 안 돼요.
     decoy: the shipping box
     distractorsKo:
-    - 로트번호를 기기 카드와 확인하기 전에 포장을 열어 주세요.
+    - 로트번호를 기기 카드와 대조할 스티커를 떼 주세요.
     - 로트번호는 기기 카드와 상자에 모두 찍혀요.
     blank:
       answer: matches
@@ -6018,10 +5993,10 @@ situations:
   - en: I'll chart the implant size for the permanent record.
     ko: 이식물 크기를 영구 기록에 남길게요.
     chunks:
-    - I'll chart
+    - I'll
+    - chart
     - the implant size
-    - for the permanent
-    - record
+    - for the permanent record
     - .
     words:
     - w-chart
@@ -6036,14 +6011,14 @@ situations:
     decoy: the implant brand
     distractorsKo:
     - 이식물 크기는 영구 서류에도 나와요.
-    - 이식물 크기를 환자에게 알려 줄게요.
+    - 이식물 크기를 영구 기록에 남길 칸을 열게요.
     blank:
       answer: size
       options:
-      - en: brand
-      - en: size
-      - en: model
       - en: color
+      - en: size
+      - en: price
+      - en: weight
   nuance:
   - kind: slider
     words:
@@ -6078,7 +6053,7 @@ situations:
       icon: board
       en: Device card completed and filed in the chart.
       ok: true
-    why: 뜻은 셋 다 “기기 카드”예요. 동료와 차트에서는 기록 절차를 말하는 것이 자연스러워요. 마취에서 막 깬 환자에게는 기록 이야기보다 환자가 알아야 할 핵심만 짧고 쉽게 말해요.
+    why: 뜻은 셋 다 “기기 카드”예요. 동료와 차트에서는 카드 내용을 기록에 남기는 절차를 말하는 것이 자연스러워요. 마취에서 막 깬 환자에게 기록 절차를 말하면 낯설고 쓸모가 없어요. 환자에게는 이식물 카드를 받아 지니고 다니면 된다는, 환자가 할 일만 짧게 말해요.
   - kind: swap
     words:
     - w-note
@@ -6100,7 +6075,7 @@ situations:
       Note the manufacturer for future imaging.: 제조사를 적어 두면 향후 영상 검사 때 이식물 정보를 확인할 수 있어요.
       Note it only if she asks for it later.: 환자가 요청하기를 기다리면 기록이 빠질 수 있어요. 이식물 정보는 미리 남겨 둬요.
     why: 제조사는 나중에 영상 검사 등을 할 때 이식물을 확인하는 데 필요해서 지금 적어 둬요.
-    ko: 제조사는 빼세요. 아무도 찾아보지 않아요.
+    ko: 향후 영상 촬영을 위해 제조사를 기록하세요
   order:
     tag: 대화 흐름
     icon: compass
@@ -6210,8 +6185,8 @@ situations:
     ko: 거즈와 바늘을 두 번 세었어요.
     chunks:
     - We counted
-    - the sponges
-    - and needles twice
+    - the sponges and needles
+    - twice
     - .
     words:
     - w-count
@@ -6321,12 +6296,12 @@ situations:
       Make sure the specimen label matches the requisition.: 검체 라벨과 의뢰서가 일치하는지 보내기 전에 확인해요.
       We can fix the label after the specimen leaves.: 검체가 병리과로 간 뒤에는 바로잡기 어려워요. 보내기 전에 고쳐야 해요.
     why: 검체는 보내기 전에 라벨과 의뢰서가 일치하는지 확인해요. 보낸 뒤에 고치기는 어렵고 환자가 바뀔 위험이 있어요.
-    ko: 라벨이 거의 맞으니 그냥 보내세요.
+    ko: 검체 라벨이 의뢰서와 일치하는지 확인하세요
   order:
     tag: 대화 흐름
     icon: compass
     ko: 계수·검체 인계 4문장 순서
-    why: 두 번 센 사실을 먼저 말하고, 그래서 최종 계수가 맞다고 보고하고, 검체가 병리과로 갔다고 알린 뒤, 그 검체의 라벨을 의뢰서와 맞춰 보라고 하는 순서예요. So와 that specimen이 앞뒤를 잡아 줘요.
+    why: 두 번 센 사실을 말하고, 그래서 최종 계수가 맞다고 보고한 뒤, 검체 라벨이 의뢰서와 맞았음을 알리고, 그게 확인된 뒤 병리과로 보냈다고 닫아요. 라벨 대조는 검체가 방을 나가기 전에 해요.
     lines:
     - en: We counted the sponges and needles twice.
       icon: check
@@ -6336,14 +6311,14 @@ situations:
       icon: check
       ko: 그래서 최종 계수는 두 번 다 맞아요
       note: 보고
-    - en: After the count, the specimen went to pathology, labeled and logged.
-      icon: lab
-      ko: 계수 뒤에 검체는 라벨이 붙고 기록된 채 병리과로 갔어요
-      note: 검체
-    - en: Make sure the label on that specimen matches the requisition.
+    - en: Separately, the specimen label matched the requisition.
       icon: check
-      ko: 그 검체의 라벨이 의뢰서와 일치하는지 확인하세요
+      ko: 그와 별개로 검체 라벨은 의뢰서와 일치했어요
       note: 대조
+    - en: With that confirmed, it went to pathology, labeled and logged.
+      icon: lab
+      ko: 그게 확인된 뒤 검체는 라벨이 붙고 기록된 채 병리과로 갔어요
+      note: 검체
 - title: 통역 통한 인계 확인
   sentences:
   - en: Let's get the interpreter on the line.
@@ -6386,7 +6361,7 @@ situations:
     tag: 환자 확인
     icon: handshake2
     why: Ask her to ~는 환자에게 직접 요청하라는 간접 명령이에요. surgery and site를 환자 입으로 확인받아 서류와 맞는지 보게 해요.
-    decoy: and date
+    decoy: the room number
     distractorsKo:
     - 수술과 부위를 확인하게 통역사를 불러 주세요.
     - 수술과 부위는 동의서에 먼저 나와요.
@@ -6420,14 +6395,14 @@ situations:
       answer: repeat
       options:
       - en: repeat
-      - en: draw
-      - en: erase
-      - en: spell
+      - en: hand
+      - en: send
+      - en: bring
   - en: Let the interpreter know we need her allergy history too.
-    ko: 통역사에게도 알레르기 이력이 필요하다고 알려 주세요.
+    ko: 알레르기 이력도 필요하다고 통역사에게 알려 주세요.
     chunks:
-    - Let the interpreter
-    - know we need
+    - Let the interpreter know
+    - we need
     - her allergy history
     - too
     - .
@@ -6441,13 +6416,13 @@ situations:
     why: Let ~ know는 알려 달라는 부드러운 부탁이에요. we need her allergy history too로 무엇이 더 필요한지 한 번에 말해요.
     decoy: her phone number
     distractorsKo:
-    - 통역사에게도 알레르기 이력이 필요한 이유를 알려 주세요.
-    - 통역사에게도 알레르기 이력이 급하다고 알려 주세요.
+    - 알레르기 이력도 필요한 이유를 통역사에게 알려 주세요.
+    - 알레르기 이력도 급하다고 통역사에게 알려 주세요.
     blank:
       answer: allergy
       options:
-      - en: surgical
-      - en: dental
+      - en: employment
+      - en: travel
       - en: vaccine
       - en: allergy
   - en: Ask her to say the surgery site back to us.
@@ -6476,8 +6451,8 @@ situations:
       options:
       - en: date
       - en: site
-      - en: time
-      - en: name
+      - en: room
+      - en: bill
   nuance:
   - kind: slider
     words:
@@ -6534,7 +6509,7 @@ situations:
       Let the interpreter know we need her allergy history too.: 통역사에게 알레르기 이력도 필요하다고 미리 알려서 빠뜨리지 않게 해요.
       Skip her allergy history, the chart is enough.: 차트만 믿고 환자에게 직접 묻지 않으면 바뀐 내용이나 빠진 알레르기를 놓칠 수 있어요.
     why: 알레르기 이력도 통역사를 통해 환자에게 직접 확인해요. 가족 통역이나 차트만으로는 놓치는 것이 생겨요.
-    ko: 딸이 알레르기를 말해 줄 수 있으니 통역사는 필요 없어요.
+    ko: 알레르기 이력도 필요하다고 통역사에게 알려 주세요
   order:
     tag: 대화 흐름
     icon: compass
@@ -6585,8 +6560,8 @@ situations:
       options:
       - en: typo
       - en: gap
-      - en: label
-      - en: page
+      - en: glitch
+      - en: conflict
   - en: When was the last dose held?
     ko: 마지막 용량은 언제 보류됐나요?
     chunks:
@@ -6605,8 +6580,8 @@ situations:
     why: When was ~?는 시점을 묻는 의문사 질문이에요. last dose held는 마지막 용량을 보류한 때가 수술 안전과 직결돼서 묻는 거예요.
     decoy: labeled
     distractorsKo:
-    - 마지막 용량은 누가 보류했나요?
-    - 마지막 용량은 얼마였나요?
+    - 항응고제는 약마다 끊는 날짜가 달라요.
+    - 재개 시점은 수술 뒤에 정해요.
     blank:
       answer: last
       options:
@@ -6629,17 +6604,17 @@ situations:
     tag: 진행 보류
     icon: siren
     why: Let's not ~는 같이 하지 말자는 완곡한 제동이에요. until + 절로 풀려야 할 조건을 못 박아 어디까지 멈추는지 알려요.
-    decoy: she's sedated
+    decoy: Let's not leave
     distractorsKo:
-    - 그게 기록될 때까지 진행하지 맙시다.
-    - 그게 확실해질 때까지 서명하지 맙시다.
+    - 부위마취는 응고 수치가 받쳐 줘야 가능해요.
+    - 보류 중에는 그 사유를 팀 전체에 알려요.
     blank:
-      answer: clarified
+      answer: proceed
       options:
-      - en: clarified
-      - en: charted
-      - en: signed
-      - en: scanned
+      - en: proceed
+      - en: leave
+      - en: relax
+      - en: celebrate
   - en: I don't see her anticoagulation mentioned anywhere.
     ko: 항응고제에 대한 언급이 어디에도 안 보여요.
     chunks:
@@ -6657,7 +6632,7 @@ situations:
     decoy: yet
     distractorsKo:
     - 항응고제 용량 언급이 어디에도 안 보여요.
-    - 항응고제에 대한 이력이 어디에도 안 보여요.
+    - 항응고제 여부는 인계 때 꼭 묻는 항목이에요.
     blank:
       answer: anticoagulation
       options:
@@ -6685,15 +6660,15 @@ situations:
     why: call and fill은 두 동작을 한 번에 묶은 제안이에요. before we proceed로 진행 전에 마치겠다는 순서를 약속해요.
     decoy: the cart
     distractorsKo:
-    - 진행하기 전에 전화해서 빈 부분을 알립시다.
-    - 진행하기 전에 전화해서 빈 부분을 요약합시다.
+    - 진행하기 전에 문자로 빈 부분을 채웁시다.
+    - 빈 부분은 채운 사람 이름과 함께 적어요.
     blank:
-      answer: fill
+      answer: proceed
       options:
-      - en: hide
-      - en: fill
-      - en: tear
-      - en: count
+      - en: leave
+      - en: proceed
+      - en: chart
+      - en: break
   nuance:
   - kind: slider
     words:
@@ -6749,12 +6724,12 @@ situations:
       Let's not proceed until that's clarified.: 빠진 정보가 확실해질 때까지 진행하지 않겠다는 분명한 말이에요.
       Let's proceed and give the blood thinner info to anesthesia later.: 중요한 정보를 나중에 주겠다고 하면 필요한 시점에 전해지지 않아요.
     why: 출혈 위험이 있는 정보가 빠졌으면 확인이 끝날 때까지 진행하지 않아요. 나중에 묻겠다는 생각은 위험해요.
-    ko: 아마 괜찮을 테니 일단 진행하고 나중에 물어봐요.
+    ko: 그게 확실해질 때까지 진행하지 맙시다
   order:
     tag: 대화 흐름
     icon: compass
     ko: 인계 중 정보 누락 확인 4문장 순서
-    why: 항응고제 언급이 없다고 알리고, 그것을 빈 부분이라 짚으며 마지막 용량 보류 시점을 묻고, 전화로 채우자고 하고, 그 통화가 끝날 때까지 진행하지 않는 순서예요. That, now, that call이 앞뒤를 잡아 줘요.
+    why: 항응고제 언급이 없다고 알리고, 빈 부분이라 짚으며 마지막 보류 시점을 묻고, 바로 전화로 채우자고 한 뒤, 그 통화로 확실해질 때까지 진행하지 않아요. That·that gap·that call이 앞 줄에 매여요.
     lines:
     - en: I don't see her anticoagulation mentioned anywhere.
       icon: magnify
@@ -6768,9 +6743,9 @@ situations:
       icon: pager
       ko: 그 빈 부분을 지금 전화해서 채웁시다
       note: 보완
-    - en: Until that call is done, let's not proceed.
+    - en: Until that call clears it up, let's not proceed.
       icon: siren
-      ko: 그 통화가 끝날 때까지 진행하지 맙시다
+      ko: 그 통화로 확실해질 때까지 진행하지 맙시다
       note: 보류
 - title: 다과 인계 우선순위
   sentences:
@@ -6792,7 +6767,7 @@ situations:
     decoy: is on paper
     distractorsKo:
     - 불안정한 환자의 인계가 길어요.
-    - 불안정한 환자의 인계가 오래 걸려요.
+    - 불안정한 환자의 인계는 침상 옆에서 해요.
     blank:
       answer: handoff
       options:
@@ -6819,12 +6794,12 @@ situations:
     - 서두르지 않도록 시간을 늘립시다.
     - 놓치지 않도록 시차를 둡시다.
     blank:
-      answer: rushed
+      answer: stagger
       options:
-      - en: missed
-      - en: lost
-      - en: rushed
-      - en: dropped
+      - en: stack
+      - en: merge
+      - en: stagger
+      - en: shuffle
   - en: Who can take the routine transfer?
     ko: 일반 전동은 누가 맡을 수 있나요?
     chunks:
@@ -6849,14 +6824,14 @@ situations:
       options:
       - en: cancel
       - en: take
-      - en: weigh
-      - en: fix
+      - en: bill
+      - en: insure
   - en: The most unstable patient's report goes first, always.
     ko: 가장 불안정한 환자의 보고가 항상 먼저예요.
     chunks:
-    - The most unstable
-    - patient's report
-    - goes first
+    - The most unstable patient's report
+    - goes
+    - first
     - ', always'
     - .
     words:
@@ -6867,7 +6842,7 @@ situations:
     tag: 우선 원칙
     icon: siren
     why: most + 형용사로 가장 위험한 사람을 지목해요. always가 예외 없는 원칙이라는 점을 마지막에 못 박아요.
-    decoy: ', this week'
+    decoy: ', alphabetically'
     distractorsKo:
     - 가장 불안정한 환자의 보고가 항상 길어요.
     - 가장 불안정한 환자의 보고는 항상 따로 해요.
@@ -6875,9 +6850,9 @@ situations:
       answer: report
       options:
       - en: report
-      - en: badge
-      - en: roster
-      - en: bill
+      - en: discharge
+      - en: bath
+      - en: billing
   - en: I'll take the routine transfer so you can focus on her.
     ko: 제가 일반 전동을 맡을 테니 저 환자에게 집중하세요.
     chunks:
@@ -6963,7 +6938,7 @@ situations:
       I'll take the routine transfer so you can focus on her.: 일반 전동을 대신 맡겠다고 해서 동료가 불안정한 환자에게 집중하게 해요.
       The routine transfer can wait, and nobody needs to take it.: 아무도 맡지 않으면 일반 전동이 누락돼요. 늦춰도 담당자는 정해야 해요.
     why: 인계가 겹치면 급한 환자에 집중하도록 덜 급한 일은 대신 맡아 줘요. 미루거나 누락시키지 않아요.
-    ko: 저는 바쁘니 다른 사람이 일반 전동을 맡으세요.
+    ko: 제가 일반 전동을 맡을 테니 저 환자에게 집중하세요
   order:
     tag: 대화 흐름
     icon: compass
@@ -7005,9 +6980,9 @@ situations:
     tag: 응급 상황
     icon: siren
     why: Situation으로 열고 unstable post-op처럼 핵심만 쉼표로 이어 SBAR의 S를 짧게 끝내요. heading to the ICU now로 목적지와 시급함을 함께 전해요.
-    decoy: ', waiting on a bed'
+    decoy: ', heading to CT'
     distractorsKo:
-    - '배경: 불안정한 수술 후 환자, 지금 중환자실로 이동해요.'
+    - 응급 이송 중에는 모니터와 산소를 같이 옮겨요.
     - '상황: 불안정한 외상 후 환자, 지금 중환자실로 이동해요.'
     blank:
       answer: unstable
@@ -7017,7 +6992,7 @@ situations:
       - en: sleepy
       - en: calm
   - en: Active drips, secured airway, two units hung.
-    ko: 투여 중인 약물이 있고, 기도를 확보했고, 두 팩이 걸려 있어요.
+    ko: 점적 약물이 들어가고 있고, 기도는 확보됐고, 혈액 두 팩을 걸었어요.
     chunks:
     - Active drips
     - ', secured airway'
@@ -7036,8 +7011,8 @@ situations:
     why: 명사구를 쉼표로 이어 말하는 압축 인계예요. drips, airway, units를 한 줄씩 짧게 세워 급한 이송 중에도 놓치지 않게 해요.
     decoy: two lines open
     distractorsKo:
-    - 투여 중인 약물이 있고, 기도를 확보했고, 두 팩이 준비돼 있어요.
-    - 투여 중인 약물이 있고, 기도를 확보했고, 두 팩이 남아 있어요.
+    - 점적 약물이 들어가고 있고, 기도는 확보됐고, 혈액 두 팩을 기다리고 있어요.
+    - 수혈 중인 환자는 이송하는 동안에도 활력징후를 자주 재요.
     blank:
       answer: airway
       options:
@@ -7060,17 +7035,17 @@ situations:
     tag: 핵심 복창
     icon: redo
     why: only는 범위를 줄이는 한정어예요. 급할 때는 전부가 아니라 critical items만 되읽어 시간을 아껴요.
-    decoy: the long list
+    decoy: first
     distractorsKo:
     - 중요한 항목만 되읽게 목록을 주세요.
     - 중요한 항목은 위에 표시돼요.
     blank:
-      answer: critical
+      answer: Read
       options:
-      - en: routine
-      - en: critical
-      - en: minor
-      - en: extra
+      - en: Hand
+      - en: Read
+      - en: Give
+      - en: Send
   - en: She's unstable, so we're moving now, not later.
     ko: 환자가 불안정해서 나중이 아니라 지금 바로 이동해요.
     chunks:
@@ -7091,41 +7066,41 @@ situations:
     - 환자가 요청해서 나중이 아니라 지금 바로 이동해요.
     - 병상이 나와서 나중이 아니라 지금 바로 이동해요.
     blank:
-      answer: now
+      answer: unstable
       options:
-      - en: now
-      - en: here
-      - en: again
-      - en: early
-  - en: Just confirm the critical drips, skip the rest for now.
-    ko: 지금은 중요한 약물만 확인하고 나머지는 넘어가요.
+      - en: unstable
+      - en: stable
+      - en: allergic
+      - en: fasting
+  - en: Confirm the critical drips now, and we'll cover the rest at the bedside.
+    ko: 지금은 중요한 약물만 확인하고, 나머지는 침상에서 이어서 넘길게요.
     chunks:
-    - Just confirm
-    - the critical drips
-    - ', skip the rest'
-    - for now
+    - Confirm
+    - the critical drips now
+    - ', and we''ll cover'
+    - the rest
+    - at the bedside
     - .
     words:
     - w-confirm
     - w-critical
     - w-drip
-    - w-skip
     - w-rest
     goal: 2
-    tag: 핵심만
+    tag: 핵심 먼저
     icon: check
-    why: Just가 범위를 critical drips로 좁혀요. skip the rest for now는 나머지는 지금 하지 않는다는 뜻이라 급할 때 우선순위를 말해요.
-    decoy: ', label the rest'
+    why: now와 at the bedside로 중요한 약물은 지금, 나머지는 침상에서라고 때와 자리를 나눠 말해요. we'll cover로 나머지를 빠뜨리지 않고 이어 넘기겠다는 뜻을 전해요.
+    decoy: with the family
     distractorsKo:
-    - 지금은 중요한 약물만 확인하고 나머지는 모아 둬요.
-    - 지금은 중요한 약물만 확인하고 나머지는 나중에 해요.
+    - 지금은 중요한 약물만 확인하고, 나머지는 이송하는 동안 이어서 넘길게요.
+    - 중요한 약물의 이름과 농도는 펌프에 붙은 라벨로도 바로 확인돼요.
     blank:
-      answer: skip
+      answer: bedside
       options:
-      - en: skip
-      - en: fix
-      - en: count
-      - en: weigh
+      - en: bedside
+      - en: pharmacy
+      - en: laundry
+      - en: lobby
   nuance:
   - kind: slider
     words:
@@ -7135,7 +7110,7 @@ situations:
     cue: She's crashing and moving right now, and the sender is rattling off a long list.
     scale:
     - Maybe read back some items when you can.
-    - Read back the critical items only, please.
+    - Could you read back the main items when you're ready?
     - Critical items, read them back now.
     answerAt: 2
     why: 응급 이송처럼 시간이 없을 때는 짧고 직접적인 말이 맞아요. 평소처럼 돌려 말하면 그만큼 확인이 늦어져요.
@@ -7183,12 +7158,12 @@ situations:
       She's unstable, so we're moving now, not later.: 불안정하므로 지금 옮긴다는 이유와 긴급함을 분명히 말해요.
       She's fine, so there's no need to move her.: 환자가 불안정하다는 사실과 어긋나는 말이에요. 안정적이라고 하면 이송 준비가 늦어져요.
     why: 이송이 급한 이유를 분명히 말해야 받는 팀이 바로 준비해요. 상태를 가볍게 말하거나 사실과 다르게 말하면 안 돼요.
-    ko: 약간 불안정하니까 가능할 때 옮길게요.
+    ko: 환자가 불안정해서 나중이 아니라 지금 바로 이동해요
   order:
     tag: 대화 흐름
     icon: compass
     ko: 응급 이송 신속 인계 4문장 순서
-    why: 상황을 짧게 알리고, 약물·기도·혈액 상태를 말하고, 지금 바로 이동한다고 정한 뒤, 이동하는 동안 중요한 항목만 되읽게 하는 순서예요. On the way와 those가 앞 줄을 가리켜요.
+    why: 상황을 짧게 알리고, 약물·기도·혈액 상태를 말한 뒤, 그것들을 단 채 바로 이동하고, 이동하는 동안 그 중요한 항목만 되읽게 해요. those running·On the way·those critical items가 앞 줄에 매여요.
     lines:
     - en: Situation, unstable post-op, heading to the ICU now.
       icon: siren
@@ -7196,11 +7171,11 @@ situations:
       note: 상황
     - en: Active drips, secured airway, two units hung.
       icon: monitor
-      ko: 투여 중인 약물이 있고, 기도를 확보했고, 두 팩이 걸려 있어요
+      ko: 점적 약물이 들어가고 있고, 기도는 확보됐고, 혈액 두 팩을 걸었어요
       note: 상태
-    - en: She's unstable, so we're moving now, not later.
+    - en: With those running, we're moving now, not later.
       icon: siren
-      ko: 환자가 불안정해서 나중이 아니라 지금 바로 이동해요
+      ko: 그것들을 단 채 나중이 아니라 지금 바로 이동해요
       note: 이동
     - en: On the way, read back those critical items only.
       icon: redo
@@ -7233,8 +7208,8 @@ situations:
       options:
       - en: steady
       - en: labile
+      - en: charted
       - en: flat
-      - en: slow
   - en: Let's not disconnect anything mid-report.
     ko: 인계 도중에는 아무것도 연결 해제하지 맙시다.
     chunks:
@@ -7251,8 +7226,8 @@ situations:
     why: Let's not ~는 같이 하지 말자는 완곡한 금지예요. mid-report는 보고 한가운데라는 뜻이라 인계가 끝나기 전까지의 범위를 정해요.
     decoy: mid-shift
     distractorsKo:
-    - 이송 도중에는 아무것도 연결 해제하지 맙시다.
-    - 인계 도중에는 아무것도 만지지 맙시다.
+    - 연결을 빼면 승압제 투여가 끊길 수 있어요.
+    - 인계하는 중에도 펌프 경보가 울리면 바로 확인해요.
     blank:
       answer: mid-report
       options:
@@ -7261,7 +7236,7 @@ situations:
       - en: mid-report
       - en: mid-meal
   - en: I'll stay until you're comfortable with her.
-    ko: 당신이 편안해질 때까지 함께 있을게요.
+    ko: 선생님이 이 환자를 맡는 게 괜찮아질 때까지 곁에 있을게요.
     chunks:
     - I'll stay
     - until you're comfortable
@@ -7277,45 +7252,43 @@ situations:
     why: I'll stay는 떠나지 않고 곁에 있겠다는 약속이에요. until you're comfortable로 받는 사람이 준비될 때까지라는 끝 조건을 줘요.
     decoy: until you're back
     distractorsKo:
-    - 당신이 도착할 때까지 함께 있을게요.
-    - 당신이 퇴근할 때까지 함께 있을게요.
+    - 이 환자에 대해 질문할 게 있으면 언제든 저에게 물어보세요.
+    - 선생님이 이 환자를 맡고 퇴근할 때까지 곁에 있을게요.
     blank:
       answer: comfortable
       options:
       - en: comfortable
       - en: impatient
-      - en: available
+      - en: bored
       - en: frustrated
-  - en: Keep titrating the pressor until her pressure's stable.
-    ko: 혈압이 안정될 때까지 승압제를 계속 조절하세요.
+  - en: Keep titrating the pressor to the ordered goal.
+    ko: 승압제는 오더된 목표에 맞춰 계속 조절하세요.
     chunks:
     - Keep titrating
     - the pressor
-    - until her pressure's stable
+    - to the ordered goal
     - .
     words:
     - w-titrate
     - w-pressor
-    - w-until
-    - w-pressure
-    - w-stable
+    - w-order
     goal: 1
     tag: 조절 지속
     icon: pill
-    why: until + 절은 계속할 기간의 끝을 정해요. her pressure's stable이라는 목표 상태가 곧 멈추는 기준이 돼요.
-    decoy: on the pump
+    why: to the ordered goal로 조절의 기준이 오더에 정해진 목표라고 밝혀요. Keep titrating은 하던 조절을 이어 가라는 명령형이에요.
+    decoy: to the family
     distractorsKo:
-    - 혈압이 안정되는 시간은 환자마다 달라요.
+    - 혈압 목표는 환자마다 오더가 달라요.
     - 승압제는 펌프로 천천히 조절하는 약이에요.
     blank:
-      answer: until
+      answer: ordered
       options:
-      - en: since
-      - en: until
-      - en: though
-      - en: because
+      - en: typical
+      - en: ordered
+      - en: average
+      - en: minimal
   - en: Don't disconnect any lines while she's this unstable.
-    ko: 이렇게 불안정한 동안에는 라인을 빼지 마세요.
+    ko: 이렇게 불안정한 동안에는 어떤 라인도 분리하지 마세요.
     chunks:
     - Don't disconnect
     - any lines
@@ -7331,15 +7304,15 @@ situations:
     why: Don't는 금지를 가장 직접 말하는 명령형이에요. while she's this unstable로 금지가 유효한 기간을 정해 줘요.
     decoy: any chairs
     distractorsKo:
-    - 이렇게 불안정한 동안에는 라인을 닦지 마세요.
-    - 이렇게 불안정한 동안에는 라인을 꺾지 마세요.
+    - 라인마다 무엇이 들어가는지 이름표를 붙여요.
+    - 이렇게 불안정한 동안에는 어떤 라인도 꺾지 마세요.
     blank:
       answer: lines
       options:
-      - en: chairs
+      - en: calls
       - en: lines
-      - en: drapes
-      - en: screens
+      - en: chargers
+      - en: speakers
   nuance:
   - kind: slider
     words:
@@ -7349,12 +7322,12 @@ situations:
     cue: She's unstable, and a line near the bed could get pulled during report.
     scale:
     - Maybe don't disconnect that line?
-    - Please avoid disconnecting any lines.
+    - Try not to bump the lines if you can.
     - Don't disconnect any lines while she's unstable.
     answerAt: 2
     why: 불안정한 환자의 라인은 건드리면 안 되니 분명한 금지형으로 말해요. 돌려 말하면 놓칠 수 있고, 경고는 짧을수록 잘 전해져요.
     example: Don't disconnect any lines while she's unstable.
-    exKo: 이렇게 불안정한 동안에는 라인을 빼지 마세요.
+    exKo: 불안정한 동안에는 어떤 라인도 분리하지 마세요.
   - kind: context
     words:
     - w-titrate
@@ -7369,7 +7342,7 @@ situations:
       fix: We're adjusting her blood pressure medicine little by little, based on her numbers.
     - who: 간호사 → 동료
       icon: speech
-      en: Keep titrating the pressor until her pressure's stable.
+      en: Keep titrating the pressor to the ordered goal.
       ok: true
     - who: 차트 기록
       icon: board
@@ -7397,7 +7370,7 @@ situations:
       I'll stay until you're comfortable with her.: 받는 사람이 편해질 때까지 곁에 있겠다는 말로 불안정한 환자를 안전하게 넘기게 해요.
       You'll be fine, you won't need me at all.: 상대가 괜찮을 것이라고 단정하는 말이에요. 불안정한 환자를 막 맡은 사람에게는 도움이 안 돼요.
     why: 불안정한 환자는 받는 사람이 편해질 때까지 곁에서 돕는다고 말해요. 인계를 끝냈다고 바로 떠나지 않아요.
-    ko: 이게 전부니까 저는 지금 나갈게요.
+    ko: 선생님이 이 환자를 맡는 게 괜찮아질 때까지 곁에 있을게요
   order:
     tag: 대화 흐름
     icon: compass
@@ -7414,11 +7387,11 @@ situations:
       note: 금지
     - en: While we do that, I'll stay until you're comfortable with her.
       icon: handshake2
-      ko: 그러는 동안 당신이 편안해질 때까지 함께 있을게요
+      ko: 그러는 동안 선생님이 이 환자를 맡는 게 괜찮아질 때까지 곁에 있을게요
       note: 곁 지킴
     - en: When you're comfortable, you take over the titration.
       icon: pill
-      ko: 편안해지면 승압제 조절은 당신이 이어받아요
+      ko: 괜찮아지면 승압제 조절은 선생님이 이어받아요
       note: 인수
 - title: 인계 오류 환자 위험
   sentences:
@@ -7439,14 +7412,14 @@ situations:
     why: conflicts with는 서로 부딪쳐 맞지 않는다는 뜻이에요. What you told me로 상대를 탓하기보다 들은 내용이라고 중립적으로 시작해요.
     decoy: hospital policy
     distractorsKo:
-    - 말씀하신 내용은 방금 처음 들었어요.
-    - 말씀하신 내용을 처방과 비교해요.
+    - 말씀하신 내용이 검사 결과와 상충해요.
+    - 처방 변경은 약국에도 전해져요.
     blank:
       answer: orders
       options:
       - en: orders
       - en: wishes
-      - en: lunch
+      - en: insurance
       - en: schedule
   - en: We can't proceed on mismatched information.
     ko: 정보가 불일치하는 상태로는 진행할 수 없어요.
@@ -7466,13 +7439,13 @@ situations:
     decoy: on old
     distractorsKo:
     - 정보가 불완전한 상태로는 진행할 수 없어요.
-    - 정보가 불일치하는 상태로는 기록할 수 없어요.
+    - 정보가 맞지 않으면 받는 쪽이 그 자리에서 먼저 짚어요.
     blank:
       answer: mismatched
       options:
       - en: handwritten
       - en: verbal
-      - en: unsigned
+      - en: printed
       - en: mismatched
   - en: Let's reconcile the chart before anything else.
     ko: 다른 무엇보다 먼저 차트를 대조해서 맞춥시다.
@@ -7491,17 +7464,17 @@ situations:
     why: reconcile은 서로 다른 기록을 대조해 하나로 맞춘다는 뜻이에요. before anything else로 이것이 최우선이라는 순서를 정해요.
     decoy: the room
     distractorsKo:
-    - 다른 무엇보다 먼저 정보를 대조해서 맞춥시다.
-    - 다른 무엇보다 먼저 차트를 출력해서 맞춥시다.
+    - 차트를 대조하기 전에 처방 화면부터 띄웁시다.
+    - 차트 대조는 두 사람이 같이 해야 정확해요.
     blank:
       answer: reconcile
       options:
-      - en: rewrite
+      - en: reprint
       - en: relabel
       - en: reconcile
-      - en: reprint
+      - en: reshelve
   - en: Her chart says one thing and you're telling me another.
-    ko: 차트에는 다르게 적혀 있는데 다르게 말씀하시네요.
+    ko: 차트에는 이렇게 적혀 있는데 다르게 말씀하시네요.
     chunks:
     - Her chart says
     - one thing
@@ -7517,8 +7490,8 @@ situations:
     why: one thing ... another는 서로 다른 둘을 대비하는 짝이에요. 상대를 탓하지 않고 두 기록이 어긋난 사실만 차분히 짚어요.
     decoy: nothing
     distractorsKo:
-    - 차트에는 다르게 적혀 있는데 이미 말씀하셨네요.
-    - 차트에는 다르게 적혀 있는데 저도 다르게 들었어요.
+    - 차트에는 이렇게 적혀 있는데 이미 말씀하셨네요.
+    - 차트와 말이 서로 다를 때는 두 내용을 다 메모해 둬요.
     blank:
       answer: another
       options:
@@ -7543,10 +7516,10 @@ situations:
     tag: 중단 규칙
     icon: siren
     why: We stop until ...은 조건이 풀릴 때까지 멈춘다는 간단한 규칙 문장이에요. conflicting information은 서로 어긋난 정보를 가리켜요.
-    decoy: until we regroup
+    decoy: the billing codes
     distractorsKo:
-    - 충돌하는 정보를 보고할 때까지 멈춥니다.
-    - 새로운 정보를 대조할 때까지 멈춥니다.
+    - 충돌한 정보는 처방한 의사에게 물어요.
+    - 충돌했던 정보는 나중에 사건 보고로도 남겨요.
     blank:
       answer: conflicting
       options:
@@ -7567,7 +7540,7 @@ situations:
     answerAt: 0
     why: 불일치는 비난이 아니라 차트에는 이렇게 적혀 있다는 사실로 짚어요. 틀렸다고 단정하거나 듣지 않겠다고 하면 확인이 시작되지 않아요.
     example: Her chart says one thing, and you're telling me another.
-    exKo: 차트에는 다르게 적혀 있는데 다르게 말씀하시네요.
+    exKo: 차트에는 이렇게 적혀 있는데 다르게 말씀하시네요.
   - kind: context
     words:
     - w-reconcile
@@ -7610,12 +7583,12 @@ situations:
       We can't proceed on mismatched information.: 정보가 어긋난 상태에서는 진행할 수 없다고 분명히 말해요.
       I'll go with whatever you told me, not the chart.: 구두 내용만 믿고 차트를 무시하면 어느 쪽이 맞는지 확인하지 못해요.
     why: 정보가 어긋나면 진행을 멈추고 대조해서 맞춰요. 비슷하다고 넘기거나 한쪽만 믿지 않아요.
-    ko: 거의 맞으니 그냥 진행하고 나중에 고쳐요.
+    ko: 정보가 불일치하는 상태로는 진행할 수 없어요
   order:
     tag: 대화 흐름
     icon: compass
     ko: 인계 오류 환자 위험 4문장 순서
-    why: 들은 내용이 처방과 어긋난다고 알리고, 그런 정보로는 진행할 수 없다고 하고, 차트 대조를 최우선으로 제안하고, 그 대조가 끝날 때까지 멈추는 순서예요. like that, that reconciliation이 앞뒤를 잡아 줘요.
+    why: 들은 내용이 처방과 어긋난다고 알리고, 그런 정보로는 진행할 수 없다고 한 뒤, 그러니 차트 대조를 먼저 하자고 하고, 그 대조가 끝날 때까지 멈춰요. like that·Since we can't·that reconciliation이 앞 줄에 매여요.
     lines:
     - en: What you told me conflicts with her orders.
       icon: siren
@@ -7625,9 +7598,9 @@ situations:
       icon: siren
       ko: 그렇게 불일치하는 정보로는 진행할 수 없어요
       note: 진행 불가
-    - en: So let's reconcile the chart before anything else.
+    - en: Since we can't, let's reconcile the chart before anything else.
       icon: check
-      ko: 그러니 다른 무엇보다 먼저 차트를 대조해서 맞춥시다
+      ko: 진행할 수 없으니 다른 무엇보다 먼저 차트를 대조해서 맞춥시다
       note: 제안
     - en: We stop until that reconciliation is done.
       icon: siren
@@ -7636,7 +7609,7 @@ situations:
 - title: 술중 합병증 인계
   sentences:
   - en: We had significant bleeding that we controlled.
-    ko: 출혈이 심했지만 조절했어요.
+    ko: 상당한 출혈이 있었지만 조절했어요.
     chunks:
     - We had
     - significant bleeding
@@ -7652,8 +7625,8 @@ situations:
     why: had significant bleeding처럼 had + 명사로 있었던 일을 담담히 말해요. that we controlled로 조절했다는 결과를 바로 붙여 안심할 근거를 줘요.
     decoy: that we noted
     distractorsKo:
-    - 출혈이 심했던 건 중반이에요.
-    - 출혈은 처음부터 계속 봤어요.
+    - 상당한 출혈이 있었고 아직 조절 중이에요.
+    - 상당한 출혈은 처음부터 계속 봤어요.
     blank:
       answer: significant
       options:
@@ -7662,7 +7635,7 @@ situations:
       - en: irregular
       - en: superficial
   - en: Here's what we did and the response.
-    ko: 저희가 한 일과 그 대응이에요.
+    ko: 저희가 한 처치와 그에 대한 반응이에요.
     chunks:
     - Here's
     - what we did
@@ -7676,15 +7649,15 @@ situations:
     why: Here's ~로 건네듯 소개해 지금부터 정리해 준다고 알려요. what we did and the response처럼 한 일과 환자 반응을 짝으로 묶어요.
     decoy: and the cost
     distractorsKo:
-    - 저희가 한 일과 그 시각이에요.
-    - 저희가 한 일과 그 이유예요.
+    - 저희가 한 처치와 그 시각이에요.
+    - 저희가 한 처치와 그에 대한 이유예요.
     blank:
       answer: response
       options:
       - en: response
       - en: reason
-      - en: receipt
       - en: rate
+      - en: paperwork
   - en: Watch closely for signs it recurs.
     ko: 재발 징후가 있는지 자세히 지켜보세요.
     chunks:
@@ -7706,12 +7679,12 @@ situations:
     - 재발 징후가 있는지 밤새 지켜보세요.
     - 재발 징후가 있는지 함께 지켜보세요.
     blank:
-      answer: closely
+      answer: recurs
       options:
-      - en: briefly
-      - en: rarely
-      - en: closely
-      - en: quickly
+      - en: heals
+      - en: fades
+      - en: recurs
+      - en: dries
   - en: The bleeding was significant, but we got it controlled.
     ko: 출혈이 심했지만 조절했어요.
     chunks:
@@ -7730,22 +7703,22 @@ situations:
     why: but이 나쁜 소식과 좋은 소식을 나눠 줘요. got it controlled는 상황이 수습됐다는 결과를 말해요.
     decoy: sudden
     distractorsKo:
+    - 출혈이 심했고 지금도 조금씩 나요.
     - 출혈 양은 거즈 개수로 쟀어요.
-    - 심했던 출혈은 사진에 남겼어요.
     blank:
       answer: controlled
       options:
       - en: controlled
       - en: counted
-      - en: covered
+      - en: charted
       - en: cleaned
   - en: Tell the next nurse exactly what to watch for.
     ko: 다음 간호사에게 무엇을 지켜봐야 하는지 정확히 말해 주세요.
     chunks:
     - Tell the next nurse
     - exactly
-    - what to watch
-    - for
+    - what
+    - to watch for
     - .
     words:
     - w-tell
@@ -7756,8 +7729,8 @@ situations:
     why: Tell + 사람 + what to ...는 무엇을 해야 하는지 알려 주라는 명령 틀이에요. exactly로 막연히가 아니라 구체적으로 말하라고 요구해요.
     decoy: again
     distractorsKo:
-    - 다음 간호사에게 무엇을 지켜봐야 하는지 정확히 써 주세요.
-    - 다음 간호사에게 언제 지켜봐야 하는지 정확히 말해 주세요.
+    - 다음 간호사에게 무엇을 지켜봐야 하는지 침상 옆에서 말해 주세요.
+    - 지켜볼 징후는 배액량과 혈압, 맥박의 변화 같은 것들이에요.
     blank:
       answer: exactly
       options:
@@ -7779,7 +7752,7 @@ situations:
     answerAt: 1
     why: 출혈은 정도와 조절 여부를 사실대로 말해요. 별것 아니라고 하면 다음 사람이 경계하지 못하고, 극단적으로 말하면 사실보다 무겁게 전해져요.
     example: We had significant bleeding that we controlled.
-    exKo: 출혈이 심했지만 조절했어요.
+    exKo: 상당한 출혈이 있었지만 조절했어요.
   - kind: context
     words:
     - w-bleeding
@@ -7794,12 +7767,12 @@ situations:
       icon: board
       en: Significant bleeding, controlled; see op note.
       ok: true
-    - who: 복도 잡담 → PACU 간호사
+    - who: 간호사 → PACU 간호사 · 인계 중
       icon: speech
-      en: Oh, the bleeding was crazy in there, but whatever.
+      en: Oh, the bleeding was crazy in there, but we got it under control.
       ok: false
       fix: We had significant bleeding that we controlled.
-    why: 뜻은 셋 다 “출혈이 있었다”예요. 받는 간호사는 그 정보로 무엇을 지켜볼지 정하니, 인계는 정도와 조절 여부를 정확하고 침착하게 말해야 해요. 복도에서 잡담하듯 말하면 중요도가 전달되지 않아요.
+    why: 뜻은 셋 다 “출혈이 있었고 조절됐다”예요. 받는 간호사는 그 정보로 무엇을 지켜볼지 정하니, 인계에서는 정도와 조절 여부를 정확하고 침착하게 말해요. 'crazy' 같은 잡담 말투로는 출혈이 얼마나 됐는지 전해지지 않아요.
   - kind: swap
     words:
     - w-tell
@@ -7820,7 +7793,7 @@ situations:
       Tell the next nurse exactly what to watch for.: 지켜볼 징후를 구체적으로 알려서 받는 사람이 바로 알아채게 해요.
       The next nurse will figure out what to watch for.: 받는 사람이 알아서 하리라 기대하면 합병증의 징후를 놓칠 수 있어요.
     why: 합병증이 있었다면 무엇을 지켜볼지 구체적으로 알려 줘요. 알아서 보겠지 하고 맡기지 않아요.
-    ko: 다음 간호사에게 그냥 지켜보라고만 말하세요.
+    ko: 다음 간호사에게 무엇을 지켜봐야 하는지 정확히 말해 주세요
   order:
     tag: 대화 흐름
     icon: compass
@@ -7829,15 +7802,15 @@ situations:
     lines:
     - en: We had significant bleeding that we controlled.
       icon: scalpel
-      ko: 출혈이 심했지만 조절했어요
+      ko: 상당한 출혈이 있었지만 조절했어요
       note: 경과
     - en: Here's what we did about it and the response.
       icon: board
-      ko: 그에 대해 저희가 한 일과 그 대응이에요
+      ko: 그에 대해 저희가 한 처치와 그 반응이에요
       note: 조치
     - en: Given the response, watch closely for signs it recurs.
       icon: magnify
-      ko: 그 대응을 감안해 재발 징후가 있는지 자세히 지켜보세요
+      ko: 그 반응을 감안해 재발 징후가 있는지 자세히 지켜보세요
       note: 관찰
     - en: Tell the next nurse exactly what you just heard about those signs.
       icon: speech
@@ -7861,17 +7834,17 @@ situations:
     tag: 사고 설명
     icon: siren
     why: wasn't passed along는 수동태로 누가 빠뜨렸는지 탓하지 않고 사실만 말해요. and she got the drug로 그 결과를 이어 붙여요.
-    decoy: the dose
+    decoy: a new gown
     distractorsKo:
-    - 알레르기가 전달되지 않아서 그 약이 처방됐어요.
+    - 알레르기 정보 누락은 인계 오류 가운데 흔한 편에 속해요.
     - 알레르기가 기록되지 않아서 그 약을 투여받았어요.
     blank:
       answer: drug
       options:
-      - en: meal
-      - en: bath
+      - en: bed
+      - en: room
       - en: drug
-      - en: test
+      - en: bill
   - en: Let's manage the patient first, then report it.
     ko: 환자를 먼저 안정시키고 그다음 보고합시다.
     chunks:
@@ -7889,14 +7862,14 @@ situations:
     why: first ... then ...으로 순서를 못 박은 제안이에요. 사고 때는 환자 안전이 먼저고 보고는 그다음이라는 원칙을 말해요.
     decoy: ', then relabel it'
     distractorsKo:
-    - 환자를 먼저 안정시키고 그다음 보고하러 갑시다.
+    - 사고 보고서는 병원 시스템에 정해진 양식으로 올려요.
     - 환자를 안정시키는 방법은 병동마다 달라요.
     blank:
       answer: report
       options:
-      - en: record
-      - en: file
-      - en: print
+      - en: frame
+      - en: laminate
+      - en: staple
       - en: report
   - en: We need a handoff process fix so this can't repeat.
     ko: 이런 일이 되풀이되지 않도록 인계 절차를 고쳐야 해요.
@@ -7924,9 +7897,9 @@ situations:
       answer: repeat
       options:
       - en: repeat
-      - en: expire
-      - en: arrive
-      - en: travel
+      - en: improve
+      - en: matter
+      - en: count
   - en: Watch her closely for a reaction to the drug.
     ko: 약물 반응이 있는지 자세히 관찰하세요.
     chunks:
@@ -7951,16 +7924,16 @@ situations:
     blank:
       answer: drug
       options:
+      - en: news
+      - en: noise
       - en: diet
-      - en: shift
-      - en: bed
       - en: drug
   - en: I'll report this so we can fix the process.
     ko: 과정을 고칠 수 있도록 이 일을 보고할게요.
     chunks:
     - I'll report this
-    - so we can
-    - fix
+    - so
+    - we can fix
     - the process
     - .
     words:
@@ -7980,8 +7953,8 @@ situations:
       options:
       - en: budget
       - en: process
-      - en: staffing
-      - en: uniform
+      - en: printer
+      - en: parking
   nuance:
   - kind: slider
     words:
@@ -7992,7 +7965,7 @@ situations:
     cue: A drug was given after an allergy was missed in handoff, so a reaction is possible right now.
     scale:
     - Maybe check on her when you can.
-    - Please watch her closely for a reaction.
+    - Please check her for a reaction in a bit.
     - Watch her closely for a reaction right now.
     answerAt: 2
     why: 이미 반응 위험이 생겼을 때는 지금 바로 지켜보라고 분명히 말해요. 여유 있을 때 확인하라는 말은 시급함을 전하지 못해요.
@@ -8039,24 +8012,24 @@ situations:
       Let's manage the patient first, then report it.: 환자를 먼저 안정시키고 그다음 보고한다는 순서를 말해요.
       Let's keep this quiet so no one gets in trouble.: 사고를 숨기면 재발을 막을 수 없고 환자 안전에도 위험해요. 보고는 해야 해요.
     why: 사고가 나면 환자를 먼저 돌보고 그다음 보고해요. 보고를 미루거나 숨기지 않아요.
-    ko: 먼저 보고하고 환자는 기다리게 해요.
+    ko: 환자를 먼저 안정시키고 그다음 보고합시다
   order:
     tag: 대화 흐름
     icon: compass
     ko: 인계 누락 사고 대응 4문장 순서
-    why: 누락 사고를 알리고, 환자 안정을 먼저 하자고 하고, 그 약물에 대한 반응을 지켜보라고 하고, 안정되면 보고해서 절차를 고치겠다는 순서예요. that drug, Once가 앞뒤를 잡아 줘요.
+    why: 누락 사고를 알리고, 그 약이 들어갔으니 환자 안정을 먼저 하고, 그 일환으로 약물 반응을 지켜본 뒤, 안정되면 절차 개선을 위해 보고해요. that drug·As part of that·Once she's stable이 앞 줄에 매여요.
     lines:
     - en: Her allergy wasn't passed along and she got the drug.
       icon: siren
       ko: 알레르기가 전달되지 않아서 그 약을 투여받았어요
       note: 사고
-    - en: Let's manage the patient first.
+    - en: With that drug in her, let's manage the patient first.
       icon: siren
-      ko: 환자를 먼저 안정시킵시다
+      ko: 그 약이 들어갔으니 환자를 먼저 안정시킵시다
       note: 우선
-    - en: Watch her closely for a reaction to that drug.
+    - en: As part of that, watch her closely for a reaction to the drug.
       icon: stetho
-      ko: 그 약물에 대한 반응이 있는지 자세히 관찰하세요
+      ko: 그 일환으로 약물 반응이 있는지 자세히 관찰하세요
       note: 관찰
     - en: Once she's stable, I'll report this so we can fix the process.
       icon: pager
@@ -8080,7 +8053,7 @@ situations:
     tag: 폐쇄루프
     icon: redo
     why: 세 동작을 I'll say, you read back, I'll confirm 순서로 짧게 나열해 closed-loop의 고리를 한 줄에 보여 줘요. 같은 틀이 순서를 귀에 박아요.
-    decoy: ', I''ll chart'
+    decoy: I'll spell
     distractorsKo:
     - 제가 말하는 건 한 번에 하나씩이에요.
     - 제가 말한 건 차트에도 적어 둘게요.
@@ -8089,8 +8062,8 @@ situations:
       options:
       - en: say
       - en: stamp
-      - en: send
-      - en: shout
+      - en: fold
+      - en: mail
   - en: Epi drip at ten, read that back to me.
     ko: 에피 점적은 10, 되읽어 주세요.
     chunks:
@@ -8106,17 +8079,17 @@ situations:
     goal: 2
     tag: 용량 복창
     icon: redo
-    why: Epi drip at ten처럼 약, 투여법, 수치를 짧게 붙여 말해요. read that back to me는 방금 들은 수치를 되읽게 하는 폐쇄루프의 두 번째 단계예요.
+    why: Epi drip at ten처럼 약과 수치를 붙여 말하고 read that back to me로 바로 되읽게 해요. 실제 인계에서는 단위까지 함께 말해야 숫자가 헷갈리지 않아요.
     decoy: at the pump
     distractorsKo:
-    - 에피 점적은 10, 제가 볼게요.
-    - 에피 점적은 10, 저는 옆에 있을게요.
+    - 에피 점적은 펌프로만 들어가요.
+    - 에피는 작은 용량 차이도 크게 작용해요.
     blank:
       answer: read
       options:
-      - en: hold
-      - en: lift
-      - en: drop
+      - en: pass
+      - en: bring
+      - en: play
       - en: read
   - en: Nothing moves until each item is confirmed.
     ko: 각 항목이 확인될 때까지 아무것도 움직이지 않아요.
@@ -8135,24 +8108,24 @@ situations:
     tag: 확인 전 정지
     icon: lock
     why: Nothing ~ until ...은 조건이 풀리기 전엔 아무것도 하지 않는다는 부정 주어 문형이에요. each item is confirmed로 항목 하나하나 확인되어야 한다는 기준을 말해요.
-    decoy: is charted
+    decoy: No one panics
     distractorsKo:
-    - 각 항목이 확인될 때까지 아무도 퇴근하지 않아요.
-    - 각 항목이 확인될 때까지 아무것도 적지 않아요.
+    - 확인하는 동안에도 환자 감시는 멈추지 않아요.
+    - 확인이 끝난 항목은 차트에 시각과 함께 남겨요.
     blank:
-      answer: each
+      answer: moves
       options:
-      - en: one
-      - en: some
-      - en: any
-      - en: each
+      - en: prints
+      - en: rings
+      - en: ships
+      - en: moves
   - en: Say each number back to me before I confirm it.
     ko: 제가 확인하기 전에 각 숫자를 저에게 다시 말해 주세요.
     chunks:
     - Say each number
     - back to me
-    - before I confirm
-    - it
+    - before
+    - I confirm it
     - .
     words:
     - w-say
@@ -8164,16 +8137,16 @@ situations:
     tag: 숫자 되말하기
     icon: redo
     why: Say ... back to me는 들은 숫자를 그대로 되말하게 하는 명령형이에요. before I confirm으로 되말하기가 내 확인보다 먼저라는 순서를 못 박아요.
-    decoy: before I chart
+    decoy: to the family
     distractorsKo:
-    - 제가 설명하기 전에 각 숫자를 저에게 다시 말해 주세요.
+    - 숫자는 열다섯을 일오처럼 끊어 말해야 덜 헷갈려요.
     - 제가 확인하기 전에 각 숫자를 저에게 크게 말해 주세요.
     blank:
       answer: number
       options:
-      - en: name
       - en: color
-      - en: letter
+      - en: price
+      - en: page
       - en: number
   - en: I'll say the item, and you read it back to me.
     ko: 제가 항목을 말하면 되읽어 주세요.
@@ -8191,17 +8164,17 @@ situations:
     tag: 역할 분담
     icon: speech
     why: I'll say ..., and you read it back은 각자의 역할을 and로 나란히 말해요. 이 한 문장이 폐쇄루프의 말하기와 되읽기를 나눠 맡는 약속이에요.
-    decoy: ', and you hold it'
+    decoy: to the room
     distractorsKo:
-    - 제가 항목을 하나씩 말씀드릴게요.
-    - 제가 항목을 말하면 저도 적어 둘게요.
+    - 제가 항목을 말할 테니 메모지를 꺼내요.
+    - 되읽은 숫자가 틀리면 다시 말해요.
     blank:
       answer: item
       options:
       - en: page
       - en: item
-      - en: total
-      - en: photo
+      - en: badge
+      - en: bed
   nuance:
   - kind: slider
     words:
@@ -8211,7 +8184,7 @@ situations:
     cue: It's a calm, non-urgent drug check at handoff. Closed loop is just routine.
     scale:
     - I'll say the item, and you read it back to me.
-    - Say each number back to me before I confirm it.
+    - Read every number back to me, word for word, right now.
     - Nothing moves until each item is confirmed.
     answerAt: 0
     why: 급하지 않을 때는 하는 방식을 가볍게 안내해요. 아무것도 움직이지 못하게 하는 말은 정말 위기일 때 쓰는 강한 말이에요.
@@ -8262,12 +8235,12 @@ situations:
       Say each number back to me before I confirm it.: 받는 사람이 각 숫자를 말로 되읽게 한 뒤에 확인해서 틀린 숫자를 잡아내요.
       Just nod, and I'll assume you've got it.: 고개만 끄덕이면 들었는지 알 수 없어요. 소리 내어 되읽게 해야 확인돼요.
     why: 위기에서는 숫자를 되읽게 한 뒤 확인해요. 믿거나 고개만 끄덕이게 하는 것은 확인이 아니에요.
-    ko: 숫자는 믿고 되풀이하지 않을게요.
+    ko: 제가 확인하기 전에 각 숫자를 저에게 다시 말해 주세요
   order:
     tag: 대화 흐름
     icon: compass
     ko: 위기 폐쇄루프 인계 4문장 순서
-    why: 방식을 먼저 알리고, 항목 하나를 말해 되읽게 하고, 맞으면 확인하고, 확인된 뒤에야 움직인다고 닫는 순서예요. Here's how, That, like that이 앞뒤를 잡아 줘요.
+    why: 방식을 먼저 알리고, 항목 하나를 말해 되읽게 한 뒤, 맞으면 확인하고, 그 항목이 닫혔으니 나머지도 닫힐 때까지 움직이지 않는다고 해요. Here's how·That matches·one item closed가 앞 줄에 매여요.
     lines:
     - en: Here's how we do it, I'll say it, you read it back, I'll confirm.
       icon: redo
@@ -8281,7 +8254,7 @@ situations:
       icon: check
       ko: 제가 말한 것과 맞으니 확인합니다
       note: 확인
-    - en: Nothing moves until each item is confirmed like that.
+    - en: That's one item closed; nothing moves until the rest are too.
       icon: lock
-      ko: 각 항목이 그렇게 확인될 때까지 아무것도 움직이지 않아요
+      ko: 항목 하나가 닫혔어요, 나머지도 그렇게 될 때까지 아무것도 움직이지 않아요
       note: 규칙
