@@ -30,6 +30,15 @@ stage: 09-lesson-four-steps
 
 옛 흐름에서 승인되었다. 근거는 [HISTORY.md](../HISTORY.md)의 2-9 줄과 [DECISIONS.md](../DECISIONS.md)에 있다.
 
+#### 결과 승인 — OR 묶음 8, 중간 PR #46 (2026-12-01, 오너)
+
+| 질문 | 답 |
+|---|---|
+| OR 묶음 8(core-handoff-or·or-preop-anxiety)을 담은 PR #46을 머지하는가 | 승인. 오너 답 「승인·묶음 9 시작」(중재자가 전함). 검수 판정 「바로 승인 가능」(head b85dcb9) |
+| 검토 요약의 가정(handoff 20.1 ko 「저에게」, handoff 4.3·4.4 칼륨·혈당, anxiety 상황 19 brief·goals[1] 어순, 19.0 ko 「제가 잡고 있어요」) | 따로 말씀이 없어 적힌 그대로 둔다 |
+
+운영 배포는 앞 묶음처럼 쌓아 두었다가 한 번에 한다(콘텐츠 배포 묶음 OR 1~8). 묶음 9는 새 작업 세션이 맡는다.
+
 ## 독립 리뷰
 
 결과 검토 전, 검토 B를 거치지 않은 값(keyPhrase 교체분, 다시 자른 chunks의 decoy·빈칸, 수정 단계에서 문장이 바뀌어 새로 쓴 필드, order)을 작성자(Opus·Sonnet)와 다른 모델로 리뷰했다. 입력은 `server/content/tools/wip/kp-2026-11-30b/_review_input.py`가 만든 대조표, 결과는 같은 폴더의 `REVIEW-fable-<주제>.md`다.
@@ -64,3 +73,4 @@ stage: 09-lesson-four-steps
 - 2026-11-30 anxiety 독립 리뷰(Fable) 26건(HIGH 1·MEDIUM 10·LOW 9·NIT 6) 가운데 수정 21, 반박 2, 그대로 3 — `_fable_or-preop-anxiety.py`(교체 스크립트 다음에 돌림). core-handoff-or keyPhrase 교체(Opus, 20.1 단위·chunks 15·decoy 9·상황 20 context·order)와 정본 keyPhrases 1줄·상황 6 tagline. 두 주제 정본 다시 합침, OR 위반 0(HEAD·origin/master), Go 테스트·아이콘 테스트 9/9·keyPhrase 63/63 (6873212). README 묶음 8 기록, 남은 OR 17주제 (38e3b48) / 다음: handoff 독립 리뷰(Fable) 반영 → 검토 요약 → 결과 검토
 - 2026-11-30 handoff 독립 리뷰(Fable) 31건(HIGH 1·MEDIUM 17·LOW 10·NIT 3) 가운데 수정 23, 반박 4, 그대로 4 — `_fable_core-handoff-or.py`. 20.1 ko에 '저에게'(decoy to the team과 갈리게). 정본 다시 합침, OR 위반 0(HEAD·origin/master), Go 테스트·아이콘 테스트 9/9·keyPhrase 63/63 ×2 (170cad9) / 다음: 오너 결과 검토(PR #46 머지)
 - 2026-12-01 사용량 한도로 끊긴 턴을 이어 감. 리뷰 뒤 반영값을 같은 Fable 리뷰어로 재확인(`_recheck_input.py`, 값만 넘김): anxiety order 7·19 줄 4를 받아들여 고침(순서가 하나로 정해지게), handoff 지적 없음. 그 전에 order 19 줄 1 ko를 리뷰어가 그대로 둔 값으로 되돌림(7271518). 정본 다시 합침, OR 위반 0(HEAD·origin/master), Go 테스트·아이콘 테스트 9/9·keyPhrase 63/63 ×2 (116658a) / 다음: 오너 결과 검토(PR #46 머지)
+- 2026-12-01 결과 승인: 오너 「승인·묶음 9 시작」(중재자 경유, 검수 「바로 승인 가능」 head b85dcb9). 「승인 결과」에 기록 / 다음: 머지 준비(master rebase → 검사 → push), 묶음 9는 새 작업 세션
