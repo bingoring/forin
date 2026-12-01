@@ -1,0 +1,196 @@
+노인 사전연명의향 확인:
+- kind: slider
+  words: [w-living, w-will, w-discuss, w-team]
+  cue: 'Patient: "My living will says no resuscitation. Just set that aside for the surgery, okay?"'
+  scale: ["Agree to set it aside for surgery, no problem", "Tell the team; the doctors will discuss it", "Say it isn't important right now"]
+  answerAt: 1
+  why: 수술 중에도 사전연명의향을 그대로 적용할지는 환자와 마취과, 외과가 함께 논의해 정해요. 간호사가 보류를 약속하거나 문서 내용을 바꾸지 않고, 확인해서 팀에 알리고 논의로 연결해요.
+  example: "The team will discuss how this applies during surgery."
+  exKo: 수술 중 어떻게 적용될지 팀이 논의할 거예요.
+- kind: context
+  words: [w-wish]
+  word: wish
+  ko: 뜻
+  scenes:
+  - {who: 환자에게, icon: me, en: "I want to make sure your wishes are written down for today.", ok: true}
+  - {who: 간호사 → 마취팀, icon: speech, en: "Patient's wishes are in the living will; please review before induction.", ok: true}
+  - {who: 환자에게 (사무적으로), icon: me, en: "Pt wishes DNR per directive; code status noted. Next form.", ok: false, fix: "Thank you for telling me what you want. I'll make sure the team knows."}
+  why: 뜻은 셋 다 '환자의 뜻'이에요. 팀에는 요점을 짧게 써도 되지만, 생의 마지막 치료에 대한 뜻을 환자 앞에서 'DNR, 다음 서류'로 읽으면 차갑고 사무적이에요. 감사하고 팀에 전하겠다는 말을 해요.
+- kind: swap
+  words: [w-decision, w-team, w-record]
+  who: 간호사 → 환자 · 사전연명의향을 확인한 뒤
+  icon: me
+  before: ["", "Don't worry, we'll ignore that during surgery.", ""]
+  options: ["Don't worry, we'll ignore that during surgery.", "Your living will isn't valid in the OR.", "I'll make sure the team knows, and they'll go over it with you."]
+  answer: "I'll make sure the team knows, and they'll go over it with you."
+  notes: {"I'll make sure the team knows, and they'll go over it with you.": "문서를 확인해 팀에 알리고 논의를 연결한다. 결정은 환자와 의료팀이 함께하는 몫이라는 선을 지킨다.", "Don't worry, we'll ignore that during surgery.": "환자의 뜻을 무시하겠다는 약속이라 간호사가 할 수 없고 신뢰를 무너뜨린다.", "Your living will isn't valid in the OR.": "단정이라 사실과 다를 수 있고, 적용 여부는 의료팀과 논의할 일인데 간호사가 판단한 것처럼 들린다."}
+  why: 사전연명의향은 간호사가 바꾸거나 보류하지 않아요. 환자의 뜻을 확인하고 팀에 알려 논의로 연결해요.
+  ko: 팀이 알도록 하고, 함께 논의할 거예요
+노인 응급 인지저하 동의:
+- kind: slider
+  words: [w-surgeon, w-consent, w-explain, w-proxy]
+  cue: 'Daughter: "I''m his daughter. Just tell me where to sign so you can start."'
+  scale: ["Say the surgeon will go over consent first", "Hand her the form and tell her to sign now", "Tell her she can't decide because she isn't a nurse"]
+  answerAt: 0
+  why: 위험 설명과 동의 취득은 외과의 몫이고, 대리인 자격은 병원 절차와 서류로 확인해요. 간호사는 서류를 확인하고 의사를 연결해요. 서둘러 서명부터 받거나 자격을 마음대로 판단하지 않아요.
+  example: "I'll get the surgeon to explain the risks to you first."
+  exKo: 먼저 외과의가 위험성을 설명하도록 할게요.
+- kind: context
+  words: [w-consent]
+  word: consent
+  ko: 동의
+  scenes:
+  - {who: 대리인(딸)에게, icon: me, en: "The surgeon will explain everything before you give consent.", ok: true}
+  - {who: 대리인(딸)에게 (재촉하듯), icon: me, en: "Consent is time-critical. Sign here right now, every minute counts.", ok: false, fix: "The surgeon will go over the risks with you first, and then you can decide about consent."}
+  - {who: 간호사 → 외과의, icon: speech, en: "Daughter says she can consent as his proxy; I haven't seen the paperwork yet.", ok: true}
+  why: 뜻은 셋 다 '동의'예요. 의사에게는 서류 상태까지 정확히 보고하지만, 가족을 '지금 당장 서명'으로 몰면 충분히 알고 결정할 시간을 빼앗아요. 설명을 듣고 결정한다는 순서를 말해요.
+- kind: swap
+  words: [w-explain, w-risk, w-surgeon]
+  who: 간호사 → 대리인 · 서명을 서두를 때
+  icon: me
+  before: ["", "Just sign here and we'll start right away.", ""]
+  options: ["The surgeon will explain the risks, then you can decide.", "Just sign here and we'll start right away.", "You can't consent unless you're a doctor."]
+  answer: "The surgeon will explain the risks, then you can decide."
+  notes: {"The surgeon will explain the risks, then you can decide.": "위험 설명은 외과의가 하고 그 뒤에 결정한다는 순서를 알린다. 간호사가 동의 취득을 대신하지 않는다.", "Just sign here and we'll start right away.": "설명도 없이 서명부터 받으려는 말이라 충분히 알고 하는 동의가 아니다.", "You can't consent unless you're a doctor.": "의사만 동의한다는 터무니없는 말이라 사실과 다르고 대리인을 당황하게 한다."}
+  why: 동의는 위험 설명을 듣고 난 뒤에 해요. 설명은 의사가 하고 간호사는 순서를 안내하고 연결해요.
+  ko: 외과의가 위험을 설명한 다음 결정하시면 돼요
+소아 유도 중 후두경련 위험:
+- kind: slider
+  words: [w-saturation, w-drop, w-backup, w-airway]
+  cue: 'During induction his saturation is falling, and his chest is moving but no air is.'
+  scale: ["Wait and see if it settles on its own", "Go find the last set of vitals in the chart", "Call out the drop and get airway help in now"]
+  answerAt: 2
+  why: 유도 중 포화도가 떨어지고 공기가 들어가지 않으면 기다리지 않고 바로 소리 내어 알리고 도움과 기도 장비를 불러요. 양압 환기나 약 같은 처치는 마취과가 판단하고 하고 간호사는 곁에서 돕는 역할이에요.
+  example: "I'm calling for backup and the difficult airway cart."
+  exKo: 지원 인력과 어려운 기도용 카트를 부르고 있어요.
+- kind: context
+  words: [w-saturation]
+  word: saturation
+  ko: 포화도
+  scenes:
+  - {who: 불안한 보호자에게, icon: me, en: "His saturation is crashing and his cords have shut.", ok: false, fix: "He's having trouble breathing for a moment, and the team is helping him right now."}
+  - {who: 간호사 → 마취과, icon: speech, en: "Saturation is dropping, and he's not moving air.", ok: true}
+  - {who: 차트 기록, icon: board, en: "Saturation fell during induction; suspected laryngospasm.", ok: true}
+  why: 뜻은 셋 다 '산소포화도'예요. 마취과와 차트에서는 정확한 용어가 맞지만, 현장의 보호자에게 '폭락, 성대가 닫혔다'고 하면 겁에 질려요. 보호자에게는 숨쉬기 어려워하고 팀이 돕고 있다고 쉽게 말해요.
+- kind: swap
+  words: [w-saturation, w-drop, w-backup]
+  who: 간호사 → 마취과 · 포화도가 떨어질 때
+  icon: speech
+  before: ["", "Everything's fine, he'll sort it out himself.", ""]
+  options: ["Everything's fine, he'll sort it out himself.", "His saturation is dropping, so I'm calling for help now.", "Let me finish charting first, then I'll help."]
+  answer: "His saturation is dropping, so I'm calling for help now."
+  notes: {"His saturation is dropping, so I'm calling for help now.": "상황을 정확히 알리고 지금 도움을 부르는 행동이다. 위기에서는 기다리지 않는다.", "Everything's fine, he'll sort it out himself.": "위급 신호를 무시하는 말이라 처치가 늦어진다.", "Let me finish charting first, then I'll help.": "기록을 위해 처치를 미루는 말이라 위기에서는 안 된다."}
+  why: 유도 중 포화도가 떨어지면 알리고 바로 도움을 불러요. 기록은 나중에 해요.
+  ko: 산소포화도가 떨어지고 있어서 지금 도움을 부르고 있어요
+노쇠 환자 수술 위험 재논의:
+- kind: slider
+  words: [w-frailty, w-score, w-reassess]
+  cue: 'You notice his frailty score and labs look worse than the chart summary says.'
+  scale: ["Quietly proceed, because it's not really your call", "Share the concern with the surgeon and anesthesia", "Cancel the surgery yourself"]
+  answerAt: 1
+  why: 노쇠 지표와 검사가 걱정되면 입을 다물거나 직접 취소하지 않고, 우려와 근거를 외과의와 마취과에 전해 재평가를 요청해요. 수술을 계속할지 미룰지는 의사들이 정해요.
+  example: "I want anesthesia to weigh in on this plan."
+  exKo: 이 계획에 마취과 의견도 듣고 싶어요.
+- kind: context
+  words: [w-risk]
+  word: risk
+  ko: 위험
+  scenes:
+  - {who: 간호사 → 외과의, icon: speech, en: "His frailty score puts his risk higher than we planned for.", ok: true}
+  - {who: 간호사 → 마취과, icon: speech, en: "I'm concerned about his risk before induction. Can we reassess?", ok: true}
+  - {who: 불안한 가족에게, icon: me, en: "His risk is very high and he may not survive this.", ok: false, fix: "The surgeon and anesthesia are looking carefully at his risk, and they'll talk with you."}
+  why: 뜻은 셋 다 '위험'이에요. 의사에게는 걱정의 근거를 정확히 전해요. 하지만 가족에게 '생존하지 못할 수 있다'고 말하는 것은 수술 위험 설명의 몫인 의사의 일이고, 간호사가 단정하면 겁과 혼란만 줘요. 의사가 직접 이야기할 거라고 연결해요.
+- kind: swap
+  words: [w-risk, w-reassess, w-surgeon]
+  who: 간호사 → 외과의 · 위험이 걱정될 때
+  icon: speech
+  before: ["", "It's fine, the surgeon already decided.", ""]
+  options: ["It's fine, the surgeon already decided.", "I've decided to cancel his surgery today.", "I'm worried about his risk. Can you reassess?"]
+  answer: "I'm worried about his risk. Can you reassess?"
+  notes: {"I'm worried about his risk. Can you reassess?": "걱정을 구체적으로 알리고 재평가를 요청한다. 결정은 의사에게 맡기면서도 우려를 침묵하지 않는다.", "It's fine, the surgeon already decided.": "우려가 있는데도 이미 정해졌다며 입을 다무는 말이라 환자 안전의 마지막 안전망을 놓친다.", "I've decided to cancel his surgery today.": "수술 취소는 의사의 결정인데 간호사가 스스로 결정했다고 하면 권한을 넘는다."}
+  why: 환자 위험이 걱정될 때 간호사는 침묵하지도 대신 결정하지도 않고, 의사에게 우려를 분명히 알려 재평가를 요청해요.
+  ko: 위험이 걱정돼요. 재평가해 주실 수 있을까요
+소아 급성 탈수·저혈량:
+- kind: slider
+  words: [w-tachycardic, w-refill, w-bolus]
+  cue: 'A fasting toddler has a fast heart rate and slow capillary refill.'
+  scale: ["Report the vitals and ask about fluids", "Start a big fluid bolus on your own right now", "Tell the family everything looks fine"]
+  answerAt: 0
+  why: 빠른 심박과 느린 모세혈관 재충만은 혈량이 부족하다는 신호일 수 있어서 바로 보고하고 수액 오더를 확인해요. 볼루스의 양과 시작은 오더와 마취과 지시에 따르고 간호사가 임의로 정하지 않아요.
+  example: "I'll draw up a weight-based fluid bolus now."
+  exKo: 체중 기준 수액 볼루스를 지금 준비할게요.
+- kind: context
+  words: [w-volume]
+  word: volume
+  ko: 혈량
+  scenes:
+  - {who: 간호사 → 마취과, icon: speech, en: "He looks low on volume: fast heart rate and slow cap refill.", ok: true}
+  - {who: 불안한 보호자에게, icon: me, en: "His volume status is poor, with delayed perfusion.", ok: false, fix: "He's a little low on fluid after fasting, so he'll get fluids first."}
+  - {who: 차트 기록, icon: board, en: "Volume deficit after prolonged NPO; fluids per anesthesia order.", ok: true}
+  why: 뜻은 셋 다 '혈량'이에요. 마취과와 차트에서는 정확한 용어를 쓰지만, 보호자에게 '혈량 상태가 나쁘고 관류가 늦다'고 하면 못 알아듣고 놀라요. 금식으로 몸의 수분이 모자라니 수액을 먼저 맞는다고 쉽게 말해요.
+- kind: swap
+  words: [w-heart, w-rate, w-fluid]
+  who: 간호사 → 마취과 · 심박이 빠를 때
+  icon: speech
+  before: ["", "He's fine; kids bounce back, no fluids needed.", ""]
+  options: ["His heart rate is fast, and I'd like to review fluids with you.", "He's fine; kids bounce back, no fluids needed.", "I'll start a big bolus now without waiting."]
+  answer: "His heart rate is fast, and I'd like to review fluids with you."
+  notes: {"His heart rate is fast, and I'd like to review fluids with you.": "관찰한 근거를 알리고 수액을 함께 검토하자고 해서 오더와 판단을 마취과에 맡긴다.", "He's fine; kids bounce back, no fluids needed.": "이상 징후를 무시하는 말이라 저혈량이 놓치기 쉽다.", "I'll start a big bolus now without waiting.": "오더 없이 임의로 큰 볼루스를 시작하겠다는 말이라 권한을 넘고 위험하다."}
+  why: 이상 징후를 보면 근거를 알리고 처치는 의사와 함께 정해요. 무시하지도 임의로 하지도 않아요.
+  ko: 심박수가 빨라서 수액을 함께 검토하고 싶어요
+노인 심혈관 불안정 도착:
+- kind: slider
+  words: [w-vital, w-ekg, w-page]
+  cue: 'An elderly patient arrives with an irregular rhythm and low pressure. He says, "I''m just a little tired."'
+  scale: ["Tell him to rest a bit; it's probably just nerves", "Wait for his next scheduled vitals", "Get fresh vitals and an EKG; page the team"]
+  answerAt: 2
+  why: 혈압과 리듬이 불안정한 노인은 예정된 측정을 기다리지 않아요. 새 활력징후와 심전도를 바로 재고 마취과와 외과를 호출해요. 긴장 탓으로 돌리지 않아요. 해석과 처치는 의사의 몫이에요.
+  example: "I'm getting a fresh set of vitals and an EKG."
+  exKo: 새 활력징후와 심전도를 지금 재고 있어요.
+- kind: context
+  words: [w-unstable]
+  word: unstable
+  ko: 불안정한
+  scenes:
+  - {who: 환자에게 (겁주듯), icon: me, en: "You're unstable, and your heart rhythm is a mess.", ok: false, fix: "Your blood pressure and heartbeat need a closer look, so we're getting the team here now."}
+  - {who: 간호사 → 마취과, icon: speech, en: "Pt is unstable: BP low and rhythm irregular on the monitor.", ok: true}
+  - {who: 차트 기록, icon: board, en: "Pt arrived hemodynamically unstable; anesthesia and surgeon at bedside.", ok: true}
+  why: 뜻은 셋 다 '불안정한'이에요. 마취과와 차트에서는 정확한 임상어가 맞지만, 환자에게 '불안정하고 심장 리듬이 엉망'이라고 하면 겁에 질려요. 더 살펴봐야 해서 팀을 부르는 중이라고 차분히 말해요.
+- kind: swap
+  words: [w-rhythm, w-irregular, w-monitor]
+  who: 간호사 → 환자 · 리듬이 불규칙할 때
+  icon: me
+  before: ["", "Relax, it's probably just the stress.", ""]
+  options: ["Relax, it's probably just the stress.", "Your heart rhythm looks off, so I'm getting the team now.", "I'll wait for the next routine vitals."]
+  answer: "Your heart rhythm looks off, so I'm getting the team now."
+  notes: {"Your heart rhythm looks off, so I'm getting the team now.": "본 것을 쉽게 알리고 지금 팀을 부르는 행동을 말한다. 이상 징후에 대한 정직하고 즉각적인 반응이다.", "Relax, it's probably just the stress.": "스트레스 탓이라 단정하는 말이라 심장 문제를 놓칠 수 있다.", "I'll wait for the next routine vitals.": "불규칙한 리듬을 보고도 정해진 측정까지 기다린다는 말이라 대응이 늦어진다."}
+  why: 이상 징후는 쉬운 말로 알리고 바로 팀을 불러요. 긴장 탓으로 돌리거나 기다리지 않아요.
+  ko: 심장 리듬이 이상해 보여서 지금 팀을 부를게요
+미숙아 체온 위기:
+- kind: slider
+  words: [w-wrap, w-temp, w-raise]
+  cue: 'A preterm baby''s temperature is falling on the monitor.'
+  scale: ["Wait; temperature swings are normal for preemies", "Raise the room temperature and wrap her now", "Open the isolette to look at her more often"]
+  answerAt: 1
+  why: 미숙아는 체온 조절이 미숙하고 열을 빨리 잃어요. 체온이 떨어지면 기다리지 않고 방을 따뜻하게 하고 감싸 보온하며 다시 확인해요. 목표 체온과 처치는 오더와 팀 지시를 따라요. 보육기를 자주 열면 열이 더 빠져나가요.
+  example: "Let's wrap her and keep checking her temp."
+  exKo: 아이를 감싸고 체온을 계속 확인하죠.
+- kind: context
+  words: [w-temp]
+  word: temp
+  ko: 체온
+  scenes:
+  - {who: 간호사 → 동료, icon: speech, en: "Her temp is drifting down, so I'm wrapping her now.", ok: true}
+  - {who: 간호사 → 마취과, icon: speech, en: "Temp trending down; the warmer is on and the room is up.", ok: true}
+  - {who: 불안한 부모에게, icon: me, en: "Her temp tanked, and she's basically a popsicle.", ok: false, fix: "She's a little cold right now, and we're warming her up."}
+  why: 뜻은 셋 다 '체온'이에요. 동료와 마취과에게는 줄여서 빠르게 말해도 되지만, 부모에게 '체온이 곤두박질쳐서 아이스크림 같다'고 하면 놀라고 상처가 돼요. 지금 조금 차가워서 따뜻하게 해 주고 있다고 차분히 말해요.
+- kind: swap
+  words: [w-wrap, w-temp, w-monitor]
+  who: 간호사 → 동료 · 체온이 떨어질 때
+  icon: speech
+  before: ["", "Her temp will come up by itself.", ""]
+  options: ["Her temp will come up by itself.", "Let's open the isolette so we can see her better.", "Let's wrap her, and I'll keep checking her temp."]
+  answer: "Let's wrap her, and I'll keep checking her temp."
+  notes: {"Let's wrap her, and I'll keep checking her temp.": "바로 보온하고 계속 확인하겠다는 구체적 행동이다. 체온이 올라가는지 지켜보며 대응을 이어 간다.", "Her temp will come up by itself.": "저절로 오를 것이라 보고 아무것도 하지 않겠다는 말이라 미숙아에게 위험하다.", "Let's open the isolette so we can see her better.": "보육기를 열면 열이 더 빠져나가 체온이 더 떨어질 수 있다."}
+  why: 미숙아의 체온이 떨어지면 지켜보기만 하지 말고 바로 보온하고 계속 확인해요.
+  ko: 아이를 감싸고 체온을 계속 확인할게요

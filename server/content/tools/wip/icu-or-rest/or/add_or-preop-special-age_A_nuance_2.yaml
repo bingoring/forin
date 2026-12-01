@@ -1,0 +1,196 @@
+소아 분리 불안 완화:
+- kind: slider
+  words: [w-cry, w-calm, w-hold]
+  cue: 'Parent: "He''s crying and clinging to me. Should I tell him it won''t hurt at all?"'
+  scale: ["Promise him it won't hurt even a little bit at all", "Tell him to stop crying and be big", "Say it may pinch, and you're helping him"]
+  answerAt: 2
+  why: 아이에게 '하나도 안 아프다'고 약속하면 따끔할 때 믿음이 깨져요. 쉬운 말로 솔직하게, 곁에서 돕고 있다는 말을 함께 해요. 우는 것을 그만두라고 하면 감정을 막는 말이 돼요.
+  example: "It may pinch a little, and we're here to help you."
+  exKo: 조금 따끔할 수 있어. 우리가 도와줄게.
+- kind: context
+  words: [w-calm]
+  word: calm
+  ko: 진정하다
+  scenes:
+  - {who: 울고 있는 아이에게, icon: me, en: "Calm down. Calm down right now.", ok: false, fix: "I know this feels scary. Let's take some big slow breaths together."}
+  - {who: 간호사 → 마취팀, icon: speech, en: "Pt is calm in mom's arms, toy in hand.", ok: true}
+  - {who: 보호자에게, icon: me, en: "A calm, quiet voice from you helps him a lot.", ok: true}
+  why: 뜻은 셋 다 '진정하다'예요. 팀에는 상태만 짧게 전해도 되지만, 겁먹고 우는 아이에게 '진정해, 당장'이라고 하면 감정을 막고 더 겁주게 돼요. 무섭다는 걸 알아주고 같이 숨 쉬자고 해요.
+- kind: swap
+  words: [w-cry, w-hold, w-calm]
+  who: 간호사 → 우는 아이 · 곰 인형을 가져온 아이에게
+  icon: me
+  before: ["", "Stop crying, you're a big boy.", ""]
+  options: ["Stop crying, you're a big boy.", "It's okay to cry. Do you want to hold your bear?", "Look, nobody else is crying in here."]
+  answer: "It's okay to cry. Do you want to hold your bear?"
+  notes: {"It's okay to cry. Do you want to hold your bear?": "울어도 된다고 감정을 받아 주고, 안고 있을 것을 권해 스스로 위안을 찾게 한다.", "Stop crying, you're a big boy.": "감정을 막고 부끄럽게 만든다. 아이는 더 겁먹거나 억누른다.", "Look, nobody else is crying in here.": "다른 아이와 비교해 창피를 주는 말이라 오히려 울음이 커진다."}
+  why: 아이가 울 때는 막지 말고 괜찮다고 받아 준 뒤 위안이 되는 것을 권해요.
+  ko: 울어도 괜찮아. 곰 인형 안고 있을래?
+노인 낙상 위험 이송:
+- kind: slider
+  words: [w-lock, w-wheel, w-shift]
+  cue: 'Patient: "I can get over onto the stretcher by myself. I''m fine."'
+  scale: ["Let them try while you watch from the door", "Lock the wheels first, then help them shift over", "Tell them to hurry so the schedule isn't late"]
+  answerAt: 1
+  why: 낙상 위험이 큰 어르신은 혼자 옮기게 두지 않아요. 바퀴를 먼저 잠그고 곁에서 도와 옮겨요. 바쁘다고 재촉하면 서두르다 넘어질 수 있어요.
+  example: "Let me lock the wheels first, and then we'll move together."
+  exKo: 바퀴부터 잠그고 같이 옮겨요.
+- kind: context
+  words: [w-steady]
+  word: steady
+  ko: 안정된
+  scenes:
+  - {who: 환자에게 (옮길 때), icon: me, en: "I've got you, and we'll keep you steady the whole way.", ok: true}
+  - {who: 간호사 → 마취팀, icon: speech, en: "Pt steady on the transfer, no dizziness reported.", ok: true}
+  - {who: 같은 환자에게 (소리치듯), icon: me, en: "Hold steady! Don't move a muscle or you'll fall!", ok: false, fix: "Take your time. I've got you, and we'll go nice and steady."}
+  why: 뜻은 셋 다 '안정되게'예요. 팀에는 상태만 전해도 되지만, 겁먹은 어르신에게 '꼼짝 마, 떨어져요'라고 소리치면 더 긴장해 몸이 굳어요. 천천히, 붙잡고 있다는 말을 해요.
+- kind: swap
+  words: [w-rail, w-move, w-own]
+  who: 간호사 → 환자 · 혼자 옮기려 할 때
+  icon: me
+  before: ["", "You're fine, hop over by yourself.", ""]
+  options: ["You're fine, hop over by yourself.", "Just grab the rail and swing over.", "Please wait for me. I'll lock the wheels and help you."]
+  answer: "Please wait for me. I'll lock the wheels and help you."
+  notes: {"Please wait for me. I'll lock the wheels and help you.": "혼자 움직이지 말고 기다리게 하면서 안전 조치(바퀴 고정)와 도움을 함께 말한다.", "You're fine, hop over by yourself.": "낙상 위험을 무시하고 혼자 옮기게 하는 말이라 넘어질 수 있다.", "Just grab the rail and swing over.": "난간을 잡고 몸을 흔들어 넘어가라는 지시라 균형을 잃기 쉽다."}
+  why: 낙상 위험이 있는 어르신에게는 혼자 움직이지 말고 기다리게 한 뒤 안전하게 도와요.
+  ko: 잠깐 기다려 주세요, 바퀴 잠그고 도와드릴게요
+소아 정맥로 확보 배려:
+- kind: slider
+  words: [w-pinch, w-iv, w-numb]
+  cue: 'Child: "Will the needle hurt?"'
+  scale: ["It may pinch for a moment; I'll help you", "It won't hurt at all, I promise you, not even a little", "It's going to hurt a lot, so be brave"]
+  answerAt: 0
+  why: 아이에게는 따끔할 수 있다고 솔직하게, 겁주지 않게 말해요. '전혀 안 아프다'는 약속은 어기게 되고, '많이 아프다'는 말은 불필요하게 겁줘요.
+  example: "You might feel a quick pinch, and I'll help you through it."
+  exKo: 잠깐 따끔할 수 있어, 내가 도와줄게.
+- kind: context
+  words: [w-numb]
+  word: numb
+  ko: 무감각하게 하다
+  scenes:
+  - {who: 간호사 → 동료 (차트), icon: board, en: "Numbing cream on the back of her hand; the site is numb to touch.", ok: true}
+  - {who: 불안한 보호자에게, icon: me, en: "The topical anesthetic will leave the site numb via sodium channel blockade.", ok: false, fix: "The cream makes the skin numb, so she'll feel less of the pinch."}
+  - {who: 아이에게, icon: me, en: "The cream makes your hand feel numb, like when your foot falls asleep.", ok: true}
+  why: 뜻은 셋 다 '감각이 둔해지다'예요. 동료에게는 짧게 적어도 되고 아이에게는 '발이 저린 것처럼'이라고 쉽게 말하지만, 불안한 보호자에게 약리 용어를 늘어놓으면 알아듣지 못하고 오히려 겁나요. 쉬운 말로 효과를 설명해요.
+- kind: swap
+  words: [w-pinch, w-gently, w-quickly]
+  who: 간호사 → 아이와 보호자 · 바늘 전에
+  icon: me
+  before: ["", "This won't hurt at all.", ""]
+  options: ["You might feel a quick pinch, and we'll be as gentle as we can.", "This won't hurt at all.", "Sit still or this will hurt more."]
+  answer: "You might feel a quick pinch, and we'll be as gentle as we can."
+  notes: {"You might feel a quick pinch, and we'll be as gentle as we can.": "따끔할 수 있다는 사실을 알리고 부드럽게 하겠다는 행동을 약속한다. 지킬 수 있는 말이다.", "This won't hurt at all.": "따끔할 수 있어서 '전혀'는 단정이다. 막상 따끔하면 아이가 믿지 않게 된다.", "Sit still or this will hurt more.": "협박처럼 들려 아이가 더 겁먹고 버틴다. 불안만 키운다."}
+  why: 아이에게는 거짓 안심도 협박도 아닌, 사실을 쉽게 말하고 부드럽게 하겠다는 말이 좋아요.
+  ko: 잠깐 따끔할 수 있고, 최대한 부드럽게 할게요
+노인 섬망 위험 선별:
+- kind: slider
+  words: [w-sudden, w-confusion, w-delirium]
+  cue: 'Daughter: "Since yesterday he''s been mixed up about where he is."'
+  scale: ["It's just normal aging; nothing to tell", "Wait and see how he looks after surgery", "Tell the team about this sudden change"]
+  answerAt: 2
+  why: 갑작스러운 혼란은 섬망 신호일 수 있어서 나이 탓으로 넘기거나 수술 뒤로 미루지 않고 바로 의료진에 알려요. 섬망인지 판단하고 처치하는 것은 의사의 몫이에요.
+  example: "Thanks for telling me. I'll let the team know about that."
+  exKo: 알려 주셔서 고마워요. 팀에 전할게요.
+- kind: context
+  words: [w-delirium]
+  word: delirium
+  ko: 섬망
+  scenes:
+  - {who: 환자 본인에게 (겁주듯), icon: me, en: "You're at high risk of delirium and losing your mind after surgery.", ok: false, fix: "Sometimes people feel mixed up after surgery, so we'll take steps to help you stay clear."}
+  - {who: 간호사 → 마취팀, icon: speech, en: "At risk for delirium; glasses and hearing aids are at the bedside.", ok: true}
+  - {who: 가족에게 (안내), icon: me, en: "Delirium is a sudden confusion that can happen after surgery, and we try to prevent it.", ok: true}
+  why: 뜻은 셋 다 '섬망'이에요. 팀에는 위험 요인을 짧게 전해도 되지만, 환자에게 '정신을 잃는다'고 하면 두려움만 줘요. 수술 뒤 헷갈릴 수 있고 예방하려 노력한다고 말해요.
+- kind: swap
+  words: [w-glass, w-nearby, w-help]
+  who: 간호사 → 환자 · 섬망 예방을 설명할 때
+  icon: me
+  before: ["", "Old people get confused, it's normal.", ""]
+  options: ["Old people get confused, it's normal.", "Keeping your glasses and hearing aids close can help.", "You'll probably be a bit crazy afterward."]
+  answer: "Keeping your glasses and hearing aids close can help."
+  notes: {"Keeping your glasses and hearing aids close can help.": "안경과 보청기를 곁에 두는 것은 방향 감각을 지키는 구체적이고 실천 가능한 방법이다. 환자가 할 일을 알려 준다.", "Old people get confused, it's normal.": "나이 탓으로 단정하고 혼란을 정상으로 넘기며 환자를 낮춰 본다. 예방도 못 하게 한다.", "You'll probably be a bit crazy afterward.": "'미치다' 같은 말로 낙인찍고 겁을 줘 불안을 키운다."}
+  why: 섬망 예방은 안경·보청기를 가까이 두는 것처럼 구체적인 행동으로 알려요. 나이 탓으로 돌리거나 낙인찍지 않아요.
+  ko: 안경과 보청기를 가까이 두면 도움이 돼요
+소아 최근 감염·접종 확인:
+- kind: slider
+  words: [w-cold, w-cancel, w-anesthesia]
+  cue: 'Parent: "She has a runny nose but no fever. Is that okay for surgery?"'
+  scale: ["Yes, a runny nose never matters for surgery at all", "I'll tell anesthesia, and they decide", "No, surgery is definitely cancelled"]
+  answerAt: 1
+  why: 콧물이 있어도 수술을 진행할지는 증상과 상태를 보고 마취팀이 정해요. 간호사는 괜찮다고도 취소라고도 단정하지 않고 확인한 내용을 전해요.
+  example: "I'll let the anesthesia team know what you told me."
+  exKo: 말씀해 주신 내용을 마취팀에 전할게요.
+- kind: context
+  words: [w-infection]
+  word: infection
+  ko: 감염
+  scenes:
+  - {who: 간호사 → 마취팀, icon: speech, en: "Per mom: recent infection, cough and runny nose, no fever now.", ok: true}
+  - {who: 보호자에게, icon: me, en: "A recent infection can make her airway more sensitive, so we always ask.", ok: true}
+  - {who: 어린 환자에게 (겁주듯), icon: me, en: "You had an infection, so your lungs will get worse during surgery.", ok: false, fix: "I just need to know if you've been sick lately."}
+  why: 뜻은 셋 다 '감염'이에요. 팀에는 요점을, 보호자에게는 왜 묻는지를 말해도 되지만, 아이에게 '폐가 나빠질 거야'라고 하면 결과를 단정해 겁줘요. 최근 아팠는지만 쉽게 물어요.
+- kind: swap
+  words: [w-tell, w-team, w-cold]
+  who: 간호사 → 보호자 · 감기 증상을 들었을 때
+  icon: me
+  before: ["", "A cold is nothing, we never cancel for that.", ""]
+  options: ["A cold is nothing, we never cancel for that.", "A cold means we definitely cancel today.", "Thanks for telling me. I'll pass it on to the anesthesia team."]
+  answer: "Thanks for telling me. I'll pass it on to the anesthesia team."
+  notes: {"Thanks for telling me. I'll pass it on to the anesthesia team.": "알려 준 것에 감사하고 판단할 마취팀에 전달한다. 간호사가 할 수 있는 약속이고 결정 권한도 지킨다.", "A cold is nothing, we never cancel for that.": "'절대'라는 단정이고 진행 여부는 마취팀이 정하므로 거짓 안심이 된다.", "A cold means we definitely cancel today.": "취소 결정은 마취팀의 몫인데 간호사가 단정하면 보호자가 불필요하게 낙담한다."}
+  why: 감기 증상 보고는 마취 안전에 쓰이는 정보예요. 감사하고 팀에 전하되, 진행 여부는 단정하지 않아요.
+  ko: 말씀해 주셔서 고마워요. 마취팀에 전달할게요
+노인 저체온 취약성:
+- kind: slider
+  words: [w-warm, w-blanket, w-heat]
+  cue: 'Patient: "I''m freezing, and my hands are like ice."'
+  scale: ["Bring a warm blanket now, and tell the team", "Say the OR is always cold anyway", "Have them wait until surgery to warm up"]
+  answerAt: 0
+  why: 어르신은 열을 빨리 잃고 수술 중 체온이 떨어질 위험이 커요. 춥다고 하면 바로 따뜻하게 해 드리고 필요한 내용은 팀에 알려요. 어차피 춥다고 넘기거나 미루지 않아요.
+  example: "Let me bring you a warm blanket right now."
+  exKo: 지금 바로 따뜻한 담요를 가져다드릴게요.
+- kind: context
+  words: [w-warm]
+  word: warm
+  ko: 따뜻한
+  scenes:
+  - {who: 환자에게, icon: me, en: "Here's a warm blanket. Tell me if it gets too hot.", ok: true}
+  - {who: 환자에게 (사무적으로), icon: me, en: "Pt needs warm forced air per protocol; initiating now.", ok: false, fix: "I'm going to wrap you in a warm blanket so you stay comfortable."}
+  - {who: 간호사 → 마취팀, icon: speech, en: "Warm blanket on; temp rechecked before transfer.", ok: true}
+  why: 뜻은 셋 다 '따뜻하게'예요. 팀에는 짧게 써도 되지만, 추워서 떠는 환자에게 '프로토콜에 따라 진행 시작'이라고 하면 사무적이고 차갑게 들려요. 무엇을 해 드리는지 쉬운 말로 해요.
+- kind: swap
+  words: [w-bring, w-blanket, w-warm]
+  who: 간호사 → 환자 · 춥다고 할 때
+  icon: me
+  before: ["", "It's always cold in here, you'll get used to it.", ""]
+  options: ["Let me bring you a warm blanket right now.", "It's always cold in here, you'll get used to it.", "Move around a bit, that will warm you up."]
+  answer: "Let me bring you a warm blanket right now."
+  notes: {"Let me bring you a warm blanket right now.": "불편을 바로 해결하겠다는 구체적 행동이다. 노인 환자의 저체온 예방에도 맞다.", "It's always cold in here, you'll get used to it.": "불편을 무시하는 말이다. 체온 손실이 더 커질 수 있다.", "Move around a bit, that will warm you up.": "낙상 위험이 있는 어르신께 혼자 움직이라는 말이라 안전하지 않다."}
+  why: 춥다는 말에는 바로 따뜻하게 해 드리는 행동으로 답해요. 어르신께 혼자 움직이게 하지 않아요.
+  ko: 지금 바로 따뜻한 담요를 가져다드릴게요
+소아 연령별 설명법:
+- kind: slider
+  words: [w-needle, w-sleepy, w-mask]
+  cue: 'Five-year-old: "Are you going to put me to sleep with a needle?"'
+  scale: ["It's a secret, so I can't tell you anything", "No needle at all, I promise you", "The sleepy doctor will show you how"]
+  answerAt: 2
+  why: 마취를 어떻게 시작할지는 마취과가 정하므로 간호사는 '바늘이 없다'고 약속하지 않아요. 비밀이라며 얼버무리지도 않고, 아이가 알아들을 말로 마취과가 직접 보여 줄 거라고 해요.
+  example: "The sleepy-medicine doctor will show you how it works."
+  exKo: 잠 오는 약 선생님이 어떻게 하는지 보여 줄 거야.
+- kind: context
+  words: [w-brave]
+  word: brave
+  ko: 용감한
+  scenes:
+  - {who: 어린 환자에게 (다그치듯), icon: me, en: "Be brave and don't cry. Big boys don't cry.", ok: false, fix: "It's okay to feel scared. You're doing great."}
+  - {who: 어린 환자에게 (칭찬), icon: me, en: "You're being so brave. I'm right here with you.", ok: true}
+  - {who: 간호사 → 보호자, icon: speech, en: "He's been really brave all morning.", ok: true}
+  why: 뜻은 셋 다 '용감한'이에요. 아이를 칭찬할 때는 좋지만, 울지 말라는 조건으로 쓰면 감정을 누르라는 말이 돼요. 무서워도 괜찮다고 알아주고 해낸 것을 칭찬해요.
+- kind: swap
+  words: [w-nervous, w-brave, w-pick]
+  who: 간호사 → 아이 · 긴장한다고 말할 때
+  icon: me
+  before: ["", "Only babies are nervous, so don't be.", ""]
+  options: ["Only babies are nervous, so don't be.", "Lots of kids feel nervous, and that's okay.", "Nothing here is scary, so stop worrying."]
+  answer: "Lots of kids feel nervous, and that's okay."
+  notes: {"Lots of kids feel nervous, and that's okay.": "긴장이 흔한 감정이라고 알아주어 혼자가 아니라고 느끼게 한다.", "Only babies are nervous, so don't be.": "긴장을 아기 같다고 놀려 부끄럽게 만든다.", "Nothing here is scary, so stop worrying.": "감정을 부정하는 말이라 아이는 이해받지 못한다고 느낀다."}
+  why: 아이의 긴장은 놀리거나 부정하지 말고, 흔한 감정이라고 알아주어요.
+  ko: 많은 아이들이 긴장해, 괜찮아
