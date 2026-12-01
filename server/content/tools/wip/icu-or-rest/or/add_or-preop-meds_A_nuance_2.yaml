@@ -1,0 +1,168 @@
+와파린 중단 브릿징:
+- kind: slider
+  words: [w-last, w-injection, w-note, w-order]
+  cue: "Patient: \"I stopped the warfarin, but I'm not sure when I had my last shot.\""
+  scale: ["Any time around then is fine, don't worry.", "We can estimate it and just move on.", "Let's pin it down and check the order."]
+  answerAt: 2
+  why: 마지막 주사 시각은 팀이 출혈 위험을 따질 때 보는 정보라, 대략 넘기지 않고 가능한 한 정확히 확인해 적고 지시와 대조해요. 그 시각이 적절한지는 간호사가 판단하지 않고 팀에 전해요.
+  example: "I'll note the time of your last shot and check it against the order."
+  exKo: 마지막 주사 시각을 기록하고 지시와 대조해 볼게요.
+- kind: context
+  words: [w-shot]
+  word: shot
+  ko: 주사(한 대)
+  scenes:
+  - {who: 환자에게 (겁주듯), icon: me, en: "Did you miss a shot? That could be a big problem.", ok: false, fix: "Have you been able to give yourself each shot? Tell me what you remember."}
+  - {who: 환자에게, icon: me, en: "Have you been giving yourself the heparin shots as planned?", ok: true}
+  - {who: 차트 기록, icon: board, en: "Pt self-administered heparin shot; last shot time noted.", ok: true}
+  why: 뜻은 셋 다 '자가 주사'예요. 차트에는 사실만 적지만, 빠뜨렸는지 물으면서 '큰 문제'라고 하면 환자가 숨기고 싶어져요. 기억나는 대로 말해 달라고 편하게 물어요.
+- kind: swap
+  words: [w-last, w-shot, w-note]
+  who: 간호사 → 환자 · 마지막 주사 시각을 물을 때
+  icon: me
+  before: ["", "Just tell me the day, the time doesn't matter.", ""]
+  options: ["Just tell me the day, the time doesn't matter.", "I'll note the time of your last shot and check it against the order.", "Your doctor can work out the time later."]
+  answer: "I'll note the time of your last shot and check it against the order."
+  notes: {"I'll note the time of your last shot and check it against the order.": "시각을 적고 지시와 대조하겠다는 말이라 왜 시각이 필요한지 보인다.", "Just tell me the day, the time doesn't matter.": "시각은 중요한 정보라 틀린 말이다. 날짜만으로는 부족하다.", "Your doctor can work out the time later.": "지금 확인할 수 있는 정보를 미루는 말이라 수술 전 확인이 비게 된다."}
+  why: 시각은 수술 팀이 판단하는 정보예요. 환자에게 왜 시각을 적는지 알려 주면서 지시와 대조해요.
+  ko: 마지막 주사 시각을 기록하고 지시와 대조해 볼게요
+DOAC 중단 시점:
+- kind: slider
+  words: [w-kidney, w-timing, w-matter]
+  cue: "Patient: \"My kidneys aren't great — does it matter when I took my last pill?\""
+  scale: ["Yes, timing matters, so I'll check it.", "Maybe a little, but it's probably fine.", "No, the timing doesn't matter at all."]
+  answerAt: 0
+  why: 신장 기능에 따라 약이 몸에 남는 시간이 달라질 수 있어서 마지막 복용 시각이 중요해요. 시각이 적절한지는 마취팀이 판단하니, 간호사는 정확한 시각을 확인해 전해요.
+  example: "Because of your kidneys, the timing matters a lot."
+  exKo: 신장 때문에 시점이 아주 중요해요.
+- kind: context
+  words: [w-timing]
+  word: timing
+  ko: 시점
+  scenes:
+  - {who: 환자에게, icon: me, en: "Because of your kidneys, the timing matters a lot.", ok: true}
+  - {who: 환자에게 (겁주듯), icon: me, en: "The timing is everything, and yours may be off — that could be a disaster.", ok: false, fix: "The timing matters, so I'll confirm it with the anesthesia team."}
+  - {who: 차트 기록, icon: board, en: "Timing of last DOAC dose documented; anesthesia aware.", ok: true}
+  why: 뜻은 셋 다 '복용 시점'이에요. 차트에는 간결히 적지만, 환자에게 시점이 '어긋났을 수 있다, 재앙'이라고 하면 확인도 하기 전에 겁을 줘요. 중요하다고 말하고 팀과 확인한다고 해요.
+- kind: swap
+  words: [w-kidney, w-function, w-long, w-drug]
+  who: 간호사 → 환자 · 신장이 약해서 걱정할 때
+  icon: me
+  before: ["", "Your kidneys are bad, so this is risky.", ""]
+  options: ["Your kidneys are bad, so this is risky.", "Don't worry, your kidneys don't change anything.", "Your kidney function changes how long the drug stays in your body."]
+  answer: "Your kidney function changes how long the drug stays in your body."
+  notes: {"Your kidney function changes how long the drug stays in your body.": "신장 기능과 약이 남는 시간의 관계를 알려 주어 시점이 중요한 이유를 이해시킨다.", "Your kidneys are bad, so this is risky.": "'나쁘다, 위험하다'는 막연히 겁만 주고 이유를 알려 주지 않는다.", "Don't worry, your kidneys don't change anything.": "사실과 다르다. 신장은 약이 몸에 남는 시간에 영향을 준다."}
+  why: 신장 이야기는 겁주지 않고 왜 시점이 중요한지를 풀어서 설명해요.
+  ko: 신장 기능에 따라 약물이 몸에 남아 있는 시간이 달라져요
+메트포르민 조영 병용:
+- kind: slider
+  words: [w-metformin, w-contrastdye, w-hold, w-flag]
+  cue: "Patient: \"I take metformin — is that a problem with the dye they're using today?\""
+  scale: ["Not a problem, just take it as usual.", "The team may hold it; I'll flag it.", "You must stop taking it right away."]
+  answerAt: 1
+  why: 조영제를 쓸 때 메트포르민을 어떻게 할지는 신장 상태를 보고 팀이 정해요. 간호사는 마지막 복용을 확인해 팀에 알리고, 환자에게 계속하라거나 끊으라고 단정하지 않아요.
+  example: "I'll flag this with the team before we proceed."
+  exKo: 진행하기 전에 팀에 알릴게요.
+- kind: context
+  words: [w-flag]
+  word: flag
+  ko: 알리다
+  scenes:
+  - {who: 환자에게, icon: me, en: "I'll flag this with the team before we proceed.", ok: true}
+  - {who: 차트 기록, icon: board, en: "Metformin and contrast flagged to team; awaiting plan.", ok: true}
+  - {who: 환자에게 (겁주듯), icon: me, en: "Red flag! Metformin with dye is a huge problem, so everything is on hold.", ok: false, fix: "I'll flag this with the team so they can decide what to do."}
+  why: 뜻은 셋 다 '문제될 수 있다고 팀에 알려 두다'예요. 차트에는 짧게 적지만, 환자에게 '위험 신호, 큰 문제, 전부 보류'라고 단정하면 팀 결정도 나기 전에 겁을 줘요. 팀에 알리고 결정은 팀이 한다고 말해요.
+- kind: swap
+  words: [w-report, w-team, w-adjust, w-plan, w-safely]
+  who: 간호사 → 환자 · 팀에 알리는 이유를 말할 때
+  icon: me
+  before: ["", "I don't need to tell anyone, it's probably fine.", ""]
+  options: ["I'm reporting this so the team can adjust the plan safely.", "I don't need to tell anyone, it's probably fine.", "That's for you to sort out with the dye team."]
+  answer: "I'm reporting this so the team can adjust the plan safely."
+  notes: {"I'm reporting this so the team can adjust the plan safely.": "알리는 이유가 계획을 안전하게 조정하기 위해서라고 밝혀 환자가 안심한다.", "I don't need to tell anyone, it's probably fine.": "확인되지 않은 채 괜찮다고 넘기면 위험을 놓칠 수 있다.", "That's for you to sort out with the dye team.": "환자에게 책임을 넘기는 말이라 환자는 어떻게 할지 알 수 없다."}
+  why: 약과 조영제 문제는 간호사가 혼자 정하지 않고 팀에 보고해요. 그 이유를 환자에게 알려 주면 안심해요.
+  ko: 팀이 계획을 안전하게 조정할 수 있도록 이걸 보고할게요
+인슐린 펌프 착용:
+- kind: slider
+  words: [w-pump, w-keep, w-run, w-decide, w-team]
+  cue: "Patient: \"I have my insulin pump on. Should I turn it off before surgery?\""
+  scale: ["Yes, go ahead and turn it off right now.", "Change it however you think is best.", "Don't change it; the team will decide."]
+  answerAt: 2
+  why: 수술 중 펌프를 켜 둘지 바꿀지는 마취팀 등이 정해요. 환자가 스스로 끄거나 설정을 바꾸지 않도록 일단 그대로 두게 하고, 간호사는 설정값을 적어 팀에 전해요.
+  example: "The team will decide whether to keep it running or switch over."
+  exKo: 계속 작동시킬지 다른 방법으로 바꿀지는 팀이 결정할 거예요.
+- kind: context
+  words: [w-pump]
+  word: pump
+  ko: 펌프
+  scenes:
+  - {who: 환자에게 (불안하게), icon: me, en: "Is that pump even working? Those pumps break all the time.", ok: false, fix: "Can you show me where your pump is, and what it's set to right now?"}
+  - {who: 환자에게, icon: me, en: "Can you show me where your pump is placed?", ok: true}
+  - {who: 차트 기록, icon: board, en: "Pt wears insulin pump; basal rate and site documented.", ok: true}
+  why: 뜻은 셋 다 '인슐린 펌프'예요. 위치와 설정을 묻고 적는 건 정상이지만, 환자 기계가 '자주 고장 난다'고 하면 괜한 불안만 줘요. 어디에 있고 어떻게 설정됐는지만 물어요.
+- kind: swap
+  words: [w-keep, w-run, w-switch, w-decide, w-team]
+  who: 간호사 → 환자 · 펌프를 어떻게 할지 물을 때
+  icon: me
+  before: ["", "Just turn it off yourself, I guess.", ""]
+  options: ["Just turn it off yourself, I guess.", "The team will decide whether to keep it running or switch over.", "You should stop it now so it's safe."]
+  answer: "The team will decide whether to keep it running or switch over."
+  notes: {"The team will decide whether to keep it running or switch over.": "결정은 팀이 한다고 알려 환자가 임의로 끄지 않게 한다.", "Just turn it off yourself, I guess.": "환자 혼자 판단하라는 말이라 위험하다. 펌프를 끄는 것도 팀이 정해야 한다.", "You should stop it now so it's safe.": "펌프를 멈추는 것은 안전을 보장하지 않으며 팀의 결정이 필요하다."}
+  why: 수술 중 펌프 관리는 환자가 아니라 팀이 정해요. 환자가 혼자 끄거나 바꾸지 않게 알려 줘요.
+  ko: 계속 작동시킬지 다른 방법으로 바꿀지는 팀이 결정할 거예요
+상시 스테로이드 복용:
+- kind: slider
+  words: [w-steroid, w-stress, w-dose, w-team, w-let]
+  cue: "Patient: \"I've been on prednisone for years. Do I need something extra today?\""
+  scale: ["I'll tell the team; they'll decide.", "You don't need anything extra today.", "You definitely need a stress dose."]
+  answerAt: 0
+  why: 스테로이드를 오래 먹은 환자는 수술 같은 스트레스에 추가 용량이 필요할 수 있어요. 필요한지와 용량은 처방하는 쪽이 정하므로, 간호사는 복용 기간과 평소 용량을 확인해 팀에 알려요.
+  example: "I'll let the team know you may need a stress dose."
+  exKo: 스트레스 용량이 필요할 수도 있다고 팀에 알려 둘게요.
+- kind: context
+  words: [w-steroid]
+  word: steroid
+  ko: 스테로이드
+  scenes:
+  - {who: 환자에게, icon: me, en: "How long have you been taking steroids?", ok: true}
+  - {who: 환자에게 (겁주듯), icon: me, en: "Steroids? Those are dangerous, you shouldn't be on them.", ok: false, fix: "Tell me which steroid you take and for how long."}
+  - {who: 차트 기록, icon: board, en: "Long-term steroid use noted; team aware.", ok: true}
+  why: 뜻은 셋 다 '스테로이드'예요. 차트에는 복용 사실만 적지만, 의사가 처방한 약을 '위험하다, 먹으면 안 된다'고 하면 환자가 불안해서 복용을 숨기거나 멋대로 끊을 수 있어요. 종류와 기간을 물어요.
+- kind: swap
+  words: [w-let, w-team, w-need, w-stress, w-dose]
+  who: 간호사 → 환자 · 추가 용량을 물을 때
+  icon: me
+  before: ["", "I'll just give you extra myself.", ""]
+  options: ["I'll just give you extra myself.", "You don't need to worry about that today.", "I'll let the team know you may need a stress dose."]
+  answer: "I'll let the team know you may need a stress dose."
+  notes: {"I'll let the team know you may need a stress dose.": "필요할 수 있다는 점만 팀에 알린다. 결정은 팀이 한다.", "I'll just give you extra myself.": "간호사가 임의로 용량을 정하는 말이라 안전하지 않다. 추가 투여는 처방이 있어야 한다.", "You don't need to worry about that today.": "필요 여부를 확인하지 않고 걱정 말라고 하는 말이라 지킬 수 없다."}
+  why: 추가 용량은 간호사가 정하지 않아요. 필요할 수 있다는 정보를 팀에 전달해요.
+  ko: 스트레스 용량이 필요할 수도 있다고 팀에 알려 둘게요
+항혈소판 중단 심장 위험:
+- kind: slider
+  words: [w-understand, w-weigh, w-risk, w-team]
+  cue: "Patient: \"They told me to stop my heart medicine — won't that put my heart at risk?\""
+  scale: ["You'll be completely safe without it.", "I understand; the team weighs the risk.", "Yes, stopping that medicine is very dangerous."]
+  answerAt: 1
+  why: 약을 끊을 때의 혈전 위험과 출혈 위험은 팀이 함께 따져 정해요. 간호사는 걱정을 이해한다고 말하고 팀이 따진다고 알려 줘요. '완전히 안전하다'는 보장이고, '아주 위험하다'는 겁주기예요.
+  example: "The team weighs your clot risk against bleeding during surgery."
+  exKo: 팀은 수술 중 혈전 위험과 출혈 위험을 함께 저울질해요.
+- kind: context
+  words: [w-worry]
+  word: worry
+  ko: 걱정하다
+  scenes:
+  - {who: 환자에게, icon: me, en: "It's normal to worry when someone tells you to stop your heart medicine.", ok: true}
+  - {who: 차트 기록, icon: board, en: "Pt voices worry about stopping antiplatelet; plan to be confirmed.", ok: true}
+  - {who: 환자에게 (무조건 안심시키며), icon: me, en: "Don't worry, there's nothing to worry about, you'll be totally fine.", ok: false, fix: "It's normal to worry, and I'll confirm the plan with your cardiologist."}
+  why: 뜻은 셋 다 '걱정'이에요. 간호사가 위험의 크기를 모르는 채 '걱정할 것 없다, 괜찮을 거다'라고 하면 지킬 수 없는 약속이 되고 감정도 무시돼요. 걱정이 당연하다고 인정하고 확인하겠다고 해요.
+- kind: swap
+  words: [w-understand, w-worried, w-stop, w-heart, w-medicine]
+  who: 간호사 → 환자 · 약을 끊는 게 걱정된다고 할 때
+  icon: me
+  before: ["", "Don't worry, everything will be fine.", ""]
+  options: ["I understand you're worried about stopping your heart medicine.", "Don't worry, everything will be fine.", "The doctors know what they're doing, so just trust them."]
+  answer: "I understand you're worried about stopping your heart medicine."
+  notes: {"I understand you're worried about stopping your heart medicine.": "걱정을 구체적으로 짚어 인정한다. 환자가 이해받는다고 느낀다.", "Don't worry, everything will be fine.": "결과를 보장하는 말이라 지킬 수 없고 걱정을 무시하게 된다.", "The doctors know what they're doing, so just trust them.": "믿으라고만 하면 환자의 질문을 막는 말이 된다."}
+  why: 걱정하는 환자에게는 안심시키는 말보다 먼저 걱정을 인정하는 말이 필요해요. 결과를 보장하지 않아요.
+  ko: 심장약을 끊는 게 걱정되신다는 거 이해해요
