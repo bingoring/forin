@@ -38,7 +38,9 @@ changes:
   id: w-bleed
   fields:
   - ko
-  why: 문장은 'bleeding risk'(출혈 위험)인데 ko '출혈되다'는 어색하다
+  - en
+  - ipa
+  why: '문장은 ''bleeding risk''(출혈 위험)인데 ko ''출혈되다''는 어색하다 / A·B 검토 반영: 동사 bleed 헤드워드에 명사 뜻이 붙어 있어 bleeding으로'
 - kind: word
   id: w-numb
   fields:
@@ -76,7 +78,10 @@ changes:
   index: 4
   fields:
   - words
-  why: 뺌 w-age — 너무 쉬운 단어 정리
+  - en
+  - ko
+  - chunks
+  why: '뺌 w-age — 너무 쉬운 단어 정리 / A·B 검토 반영: ''모든 아이·나이가 아니라'' 단정 — 대부분 체중 기준이지만 연령 등을 쓰는 약도 있음'
 - kind: sentence
   situation: 노인 인지 상태 확인
   index: 0
@@ -106,7 +111,10 @@ changes:
   index: 3
   fields:
   - words
-  why: 뺌 w-minute — 너무 쉬운 단어 정리
+  - en
+  - ko
+  - chunks
+  why: '뺌 w-minute — 너무 쉬운 단어 정리 / A·B 검토 반영: 국소 마취 크림은 효과가 나기까지 30~60분 — ''몇 분''은 틀림'
 - kind: sentence
   situation: 소아 연령별 설명법
   index: 3
@@ -130,7 +138,10 @@ changes:
   index: 4
   fields:
   - words
-  why: 뺌 w-minute — 너무 쉬운 단어 정리
+  - en
+  - ko
+  - chunks
+  why: '뺌 w-minute — 너무 쉬운 단어 정리 / A·B 검토 반영: 같은 상황 context가 every minute counts를 재촉으로 가르침, 내내 곁을 지킬 수 없음'
 - kind: sentence
   situation: 노쇠 환자 수술 위험 재논의
   index: 4
@@ -142,7 +153,8 @@ changes:
   index: 0
   fields:
   - words
-  why: 뺌 w-room — 너무 쉬운 단어 정리
+  - ko
+  why: '뺌 w-room — 너무 쉬운 단어 정리 / A·B 검토 반영: 장소는 수술실(OR 4)이라 병실이 아님'
 - kind: sentence
   situation: 미숙아 체온 위기
   index: 2
@@ -154,10 +166,304 @@ changes:
   index: 3
   fields:
   - words
-  why: 뺌 w-minute — 너무 쉬운 단어 정리
+  - chunks
+  why: '뺌 w-minute — 너무 쉬운 단어 정리 / A·B 검토 반영: 구 경계에서 끊도록 chunks 정리'
 - kind: sentence
   situation: 미숙아 체온 위기
   index: 4
   fields:
   - words
-  why: 뺌 w-door — 너무 쉬운 단어 정리
+  - en
+  - ko
+  - chunks
+  why: '뺌 w-door — 너무 쉬운 단어 정리 / A·B 검토 반영: 마취과 의사에게 명령하는 말 — 하겠다는 말로'
+- kind: word
+  id: w-back
+  fields:
+  - ko
+  why: 도로(길)로 읽혀 뒤로·다시로
+- kind: word
+  id: w-pressure
+  fields:
+  - ko
+  why: positive·blood·pressure points 모두 '압력'
+- kind: word
+  id: w-calculate
+  fields:
+  - example
+  why: 바뀐 문장 예문에 맞춤 (example)
+- kind: word
+  id: w-own
+  fields:
+  - en
+  - ipa
+  why: 구 헤드워드 on your own
+- kind: word
+  id: w-quick
+  fields:
+  - example
+  why: 예문이 태그를 뺀 9.2라 9.4로 바꿈
+- kind: word
+  id: w-glass
+  fields:
+  - en
+  - ipa
+  why: 안경은 복수 glasses (단수 glass는 유리)
+- kind: word
+  id: w-sudden
+  fields:
+  - example
+  why: 바뀐 문장 예문에 맞춤 (example)
+- kind: word
+  id: w-confusion
+  fields:
+  - example
+  why: 바뀐 문장 예문에 맞춤 (example)
+- kind: word
+  id: w-temperature
+  fields:
+  - ko
+  - example
+  why: 실내·보온기 온도에도 쓰임
+- kind: word
+  id: w-will
+  fields:
+  - en
+  - ko
+  - ipa
+  why: will(유언장)과 living will(사전의료지시서)은 다른 문서 — 구 헤드워드 living will로 합침
+- kind: word
+  id: w-consent
+  fields:
+  - ko
+  why: 15.0은 동사 consent
+- kind: word
+  id: w-positive
+  fields:
+  - en
+  - ko
+  - ipa
+  why: 구 헤드워드 positive pressure(양압)
+- kind: word
+  id: w-draw
+  fields:
+  - en
+  - ipa
+  why: 구 헤드워드 draw up (16.1 drawn up, 18.0 draw up)
+- kind: word
+  id: w-push
+  fields:
+  - example
+  why: 바뀐 문장 예문에 맞춤 (example)
+- kind: word
+  id: w-lab
+  fields:
+  - example
+  why: 바뀐 문장 예문에 맞춤 (example)
+- kind: word
+  id: w-score
+  fields:
+  - example
+  why: 바뀐 문장 예문에 맞춤 (example)
+- kind: word
+  id: w-rate
+  fields:
+  - en
+  - ko
+  - ipa
+  why: heart rate 한 구 헤드워드로 (w-heart 삭제)
+- kind: word
+  id: w-vital
+  fields:
+  - en
+  - ipa
+  - example
+  why: 활력징후는 복수 명사 vitals
+- kind: word
+  id: w-recheck
+  fields:
+  - example
+  why: 바뀐 문장 예문에 맞춤 (example)
+- kind: word
+  id: w-gas
+  fields:
+  - ko
+  why: 데운 호흡 가스
+- kind: word
+  id: w-grab
+  fields:
+  - example
+  why: 바뀐 문장 예문에 맞춤 (example)
+- kind: word
+  id: w-shut
+  fields:
+  - example
+  why: 바뀐 문장 예문에 맞춤 (example)
+- kind: word
+  id: w-isolette
+  fields:
+  - example
+  why: 바뀐 문장 예문에 맞춤 (example)
+- kind: word-remove
+  id: w-living
+  why: 구 헤드워드 w-will(living will)로 합쳐 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-heart
+  why: heart rate 한 구(w-rate)로 합쳐 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-bag
+  why: 16.4를 간호사 역할 문장으로 바꿔 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-hard
+  why: 16.4를 간호사 역할 문장으로 바꿔 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-count
+  why: 15.4를 바꿔 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-case
+  why: 12.4를 바꿔 어느 문장도 태그하지 않게 됐다
+- kind: sentence
+  situation: 노인 청력 고려 소통
+  index: 4
+  fields:
+  - chunks
+  why: 구 경계에서 끊도록 chunks 정리
+- kind: sentence
+  situation: 노인 청력 고려 소통
+  index: 5
+  fields:
+  - chunks
+  why: 구 경계에서 끊도록 chunks 정리
+- kind: sentence
+  situation: 소아 보호자 동반 안내
+  index: 3
+  fields:
+  - chunks
+  why: 구 경계에서 끊도록 chunks 정리
+- kind: sentence
+  situation: 소아 보호자 동반 안내
+  index: 4
+  fields:
+  - chunks
+  why: 구 경계에서 끊도록 chunks 정리
+- kind: sentence
+  situation: 노인 피부 상태 사정
+  index: 3
+  fields:
+  - chunks
+  why: 구 경계에서 끊도록 chunks 정리
+- kind: sentence
+  situation: 소아 체중 기준 준비
+  index: 3
+  fields:
+  - chunks
+  why: 구 경계에서 끊도록 chunks 정리
+- kind: sentence
+  situation: 소아 분리 불안 완화
+  index: 3
+  fields:
+  - ko
+  - chunks
+  why: do better는 더 잘 견디다 / 구 경계
+- kind: sentence
+  situation: 소아 정맥로 확보 배려
+  index: 4
+  fields:
+  - chunks
+  why: 구 경계에서 끊도록 chunks 정리
+- kind: sentence
+  situation: 노인 섬망 위험 선별
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 동명사 주어에 소유격 없는 딱딱한 문장
+- kind: sentence
+  situation: 소아 최근 감염·접종 확인
+  index: 4
+  fields:
+  - chunks
+  why: 구 경계에서 끊도록 chunks 정리
+- kind: sentence
+  situation: 노인 저체온 취약성
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 환자에게 the case는 직원끼리 쓰는 말, 수술 중 체온 감시는 팀
+- kind: sentence
+  situation: 소아 연령별 설명법
+  index: 0
+  fields:
+  - ko
+  why: 7세 아이에게 하는 말이라 반말로
+- kind: sentence
+  situation: 소아 연령별 설명법
+  index: 1
+  fields:
+  - ko
+  why: 7세 아이에게 하는 말이라 반말로
+- kind: sentence
+  situation: 노인 사전연명의향 확인
+  index: 0
+  fields:
+  - words
+  why: 구 경계에서 끊도록 chunks 정리
+- kind: sentence
+  situation: 소아 유도 중 후두경련 위험
+  index: 0
+  fields:
+  - words
+  why: 구 경계에서 끊도록 chunks 정리
+- kind: sentence
+  situation: 소아 유도 중 후두경련 위험
+  index: 1
+  fields:
+  - ko
+  why: 수동태 문장에 간호사가 뽑았다는 ko가 맞지 않음
+- kind: sentence
+  situation: 소아 유도 중 후두경련 위험
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 마취과 의사에게 근이완제 투여·세게 백 환기를 지시하는 말 — 투여 시각을 기록하겠다는 간호사 역할 문장으로
+- kind: sentence
+  situation: 노쇠 환자 수술 위험 재논의
+  index: 1
+  fields:
+  - ko
+  why: 재평가는 외과의가 함 — 부탁하는 꼴로
+- kind: sentence
+  situation: 노쇠 환자 수술 위험 재논의
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 검사 수치가 서류 위 숫자라 'worse than on paper'가 말이 안 됨
+- kind: sentence
+  situation: 소아 급성 탈수·저혈량
+  index: 1
+  fields:
+  - words
+  why: 구 경계에서 끊도록 chunks 정리
+- kind: sentence
+  situation: 소아 급성 탈수·저혈량
+  index: 3
+  fields:
+  - words
+  why: 구 경계에서 끊도록 chunks 정리
+- kind: sentence
+  situation: 소아 급성 탈수·저혈량
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 마취과 의사에게 재확인을 지시하는 말, he's bolused는 은어
