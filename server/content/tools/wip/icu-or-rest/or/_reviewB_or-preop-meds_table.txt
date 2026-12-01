@@ -1,0 +1,1618 @@
+
+######## S0 항응고제 종류 확인 | role=patient persona=Harold Bennett/72y / Male/neutral acuity=routine
+   tagline: I take a blood thinner every morning, but I couldn't tell you the exact name. | brief: 환자가 복용 중인 항응고제 종류를 정확히 파악하세요.
+   keyPhrases: ['Can you tell me the name of the blood thinner you take?', 'Do you have the pill bottle or a medication list with you?', 'Is it a daily pill, or something you take now and then?']
+[0.0] Can you tell me the name of the blood thinner you take?  || 복용하시는 혈액 희석제 이름을 말씀해 주시겠어요? (22)  tag=약 확인 icon=pill
+     D1: 복용하시는 혈액 희석제 이름을 보여 주시겠어요? (21)
+     D2: 복용하시는 혈액 희석제 이름을 읽어 주시겠어요? (21)
+     why: Can you…?로 부탁을 질문으로 건네 환자가 부담 없이 답하게 해요. 약 이름을 정확히 알아야 해서 the name을 짚어 물어요.
+     B  Can you tell me the [color] of the blood thinner you take?
+     B  Can you tell me the [price] of the blood thinner you take?
+     B* Can you tell me the [name] of the blood thinner you take?
+     B  Can you tell me the [size] of the blood thinner you take?
+     chunks: Can you tell me / the name / of the blood thinner / you take / ?   decoy=<the shape>
+       ~0: THE SHAPE the name of the blood thinner you take ?
+       ~1: Can you tell me THE SHAPE of the blood thinner you take ?
+       ~2: Can you tell me the name THE SHAPE you take ?
+       ~3: Can you tell me the name of the blood thinner THE SHAPE ?
+[0.1] Do you have the pill bottle or a medication list with you?  || 약병이나 복용약 목록을 가지고 계신가요? (18)  tag=소지 확인 icon=board
+     D1: 약상자나 복용약 목록을 가지고 계신가요? (18)
+     D2: 약병이나 입원 서류를 가지고 계신가요? (17)
+     why: Do you have … with you?는 지금 손에 가진 것을 묻는 틀이고, or로 둘 중 하나만 있어도 된다고 알려요.
+     B  Do you have the pill bottle or a [lab report] with you?
+     B  Do you have the pill bottle or a [billing form] with you?
+     B  Do you have the pill bottle or a [referral letter] with you?
+     B* Do you have the pill bottle or a [medication list] with you?
+     chunks: Do you have / the pill bottle / or a medication list / with you / ?   decoy=<or an ID card>
+       ~0: OR AN ID CARD the pill bottle or a medication list with you ?
+       ~1: Do you have OR AN ID CARD or a medication list with you ?
+       ~2: Do you have the pill bottle OR AN ID CARD with you ?
+       ~3: Do you have the pill bottle or a medication list OR AN ID CARD ?
+[0.2] Is it a daily pill, or something you take now and then?  || 매일 드시는 약인가요, 아니면 가끔 드시는 건가요? (22)  tag=빈도 확인 icon=calendar
+     D1: 매일 드시는 약인가요, 아니면 일주일에 한 번 드시는 건가요? (26)
+     D2: 매일 드시는 약인가요, 아니면 처음 드시는 건가요? (22)
+     why: Is it A, or B?로 두 선택지를 보여 주면 환자가 한쪽만 고르면 돼서 답하기 쉬워요. now and then은 불규칙하게라는 뜻이에요.
+     B  Is it a [coated] pill, or something you take now and then?
+     B* Is it a [daily] pill, or something you take now and then?
+     B  Is it a [chewable] pill, or something you take now and then?
+     B  Is it a [bitter] pill, or something you take now and then?
+     chunks: Is it / a daily pill / , or something / you take / now and then / ?   decoy=<with a snack>
+       ~0: WITH A SNACK a daily pill , or something you take now and then ?
+       ~1: Is it WITH A SNACK , or something you take now and then ?
+       ~2: Is it a daily pill WITH A SNACK you take now and then ?
+       ~3: Is it a daily pill , or something WITH A SNACK now and then ?
+       ~4: Is it a daily pill , or something you take WITH A SNACK ?
+[0.3] I need the exact name before you go back to surgery.  || 수술실로 들어가시기 전에 정확한 이름이 필요해요. (22)  tag=이유 설명 icon=shield
+     D1: 수술실로 들어가시기 전에 정확한 철자가 필요해요. (22)
+     D2: 수술실로 들어가시기 전에 정확한 설명이 필요해요. (22)
+     why: before you go back to surgery로 확인이 입실보다 앞서야 하는 이유를 밝히고, exact로 대략이 아닌 정확한 이름을 요구해요.
+     B* I need the [exact] name before you go back to surgery.
+     B  I need the [short] name before you go back to surgery.
+     B  I need the [new] name before you go back to surgery.
+     B  I need the [local] name before you go back to surgery.
+     chunks: I need / the exact name / before you go back / to surgery / .   decoy=<to the waiting area>
+       ~0: TO THE WAITING AREA the exact name before you go back to surgery .
+       ~1: I need TO THE WAITING AREA before you go back to surgery .
+       ~2: I need the exact name TO THE WAITING AREA to surgery .
+       ~3: I need the exact name before you go back TO THE WAITING AREA .
+[0.4] Let me write that down on your medication record.  || 그걸 투약 기록에 적어 둘게요. (13)  tag=기록 예고 icon=pencil
+     D1: 그걸 입원 서류에 적어 둘게요. (13)
+     D2: 그걸 투약 기록에 복사해 둘게요. (14)
+     why: Let me …로 하겠다고 먼저 알려, 환자가 말한 약 이름이 기록에 남는다는 걸 알게 해요.
+     B  Let me write that down on your [billing record].
+     B  Let me write that down on your [visitor record].
+     B  Let me write that down on your [insurance record].
+     B* Let me write that down on your [medication record].
+     chunks: Let me / write that down / on your / medication record / .   decoy=<intake form>
+       ~0: INTAKE FORM write that down on your medication record .
+       ~1: Let me INTAKE FORM on your medication record .
+       ~2: Let me write that down INTAKE FORM medication record .
+       ~3: Let me write that down on your INTAKE FORM .
+[0.5] I'll confirm this with the pharmacy before we start.  || 시작하기 전에 약국에 확인해 볼게요. (16)  tag=확인 약속 icon=check
+     D1: 시작하기 전에 약국에 들러 볼게요. (15)
+     D2: 약국은 이 건물 안에 있답니다. (13)
+     why: I'll confirm … before we start로 시작 전에 확인을 끝내겠다는 순서를 밝혀요.
+     B* I'll [confirm] this with the pharmacy before we start.
+     B  I'll [reserve] this with the pharmacy before we start.
+     B  I'll [reorder] this with the pharmacy before we start.
+     B  I'll [cancel] this with the pharmacy before we start.
+     chunks: I'll confirm / this / with the pharmacy / before we start / .   decoy=<with the doctor>
+       ~0: WITH THE DOCTOR this with the pharmacy before we start .
+       ~1: I'll confirm WITH THE DOCTOR with the pharmacy before we start .
+       ~2: I'll confirm this WITH THE DOCTOR before we start .
+       ~3: I'll confirm this with the pharmacy WITH THE DOCTOR .
+  ORDER ko=항응고제 이름 확인 4문장 순서 | why=약 이름을 묻고, 어디에 적혀 있는지 묻고, 들은 이름을 기록해 두겠다고 한 뒤, 시작 전에 약국에 확인하겠다고 해요. | tag=대화 흐름 icon=compass
+    1. Can you tell me the name of the blood thinner you take?  (복용하시는 혈액 희석제 이름을 말씀해 주시겠어요?/질문/pill)
+    2. Is it written on the pill bottle or a medication list you brought?  (약병이나 가져오신 복용약 목록에 적혀 있나요?/위치/board)
+    3. Thank you — let me write that down on your medication record.  (감사합니다 — 투약 기록에 적어 둘게요/기록/pencil)
+    4. I'll confirm what's written there with the pharmacy before we start.  (거기 적힌 걸 시작 전에 약국에 확인할게요/확인/check)
+    swap12: Is it written on the pill bottle or a medication list you brought? | Can you tell me the name of the blood thinner you take? | Thank you — let me write that down on your medication record. | I'll confirm what's written there with the pharmacy before we start.
+    swap23: Can you tell me the name of the blood thinner you take? | Thank you — let me write that down on your medication record. | Is it written on the pill bottle or a medication list you brought? | I'll confirm what's written there with the pharmacy before we start.
+    swap34: Can you tell me the name of the blood thinner you take? | Is it written on the pill bottle or a medication list you brought? | I'll confirm what's written there with the pharmacy before we start. | Thank you — let me write that down on your medication record.
+
+######## S1 마지막 복용 시각 확인 | role=patient persona=Nancy Whitaker/64y / Female/neutral acuity=routine
+   tagline: I think I took my last dose yesterday morning, but I'm not totally sure. | brief: 항응고제의 최종 복용 시각을 확인하세요.
+   keyPhrases: ['When did you take your last dose?', 'Was that this morning, or yesterday?', 'Let me write down the exact time you remember.']
+[1.0] When did you take your last dose?  || 마지막 복용은 언제 하셨어요? (13)  tag=시각 질문 icon=calendar
+     D1: 마지막 복용은 메모에 남거든요. (14)
+     D2: 복용은 사람마다 간격이 다르답니다. (16)
+     why: When did you…?로 열린 질문을 해 환자가 시각을 직접 떠올리게 해요. last dose는 마지막 한 번을 정확히 짚어요.
+     B  When did you [lose] your last dose?
+     B  When did you [order] your last dose?
+     B* When did you [take] your last dose?
+     B  When did you [receive] your last dose?
+     chunks: When did you / take / your last dose / ?   decoy=<your morning pills>
+       ~0: YOUR MORNING PILLS take your last dose ?
+       ~1: When did you YOUR MORNING PILLS your last dose ?
+       ~2: When did you take YOUR MORNING PILLS ?
+[1.1] Was that this morning, or yesterday?  || 그게 오늘 아침이었나요, 아니면 어제였나요? (20)  tag=시각 좁히기 icon=calendar
+     D1: 오늘 아침이든 어제든 모두 남겨 둬요. (16)
+     D2: 이건 대기실에서 늘 드리는 질문입니다. (17)
+     why: Was that A, or B?로 선택지를 주면 기억이 흐린 환자도 답하기 쉬워요.
+     B  Was that this morning, or [tomorrow]?
+     B* Was that this morning, or [yesterday]?
+     B  Was that this morning, or [today]?
+     B  Was that this morning, or [Monday]?
+     chunks: Was that / this morning / , or yesterday / ?   decoy=<, or last week>
+       ~0: , OR LAST WEEK this morning , or yesterday ?
+       ~1: Was that , OR LAST WEEK , or yesterday ?
+       ~2: Was that this morning , OR LAST WEEK ?
+[1.2] Let me write down the exact time you remember.  || 기억하시는 정확한 시각을 적어 둘게요. (17)  tag=기록 예고 icon=pencil
+     D1: 기억하시는 정확한 시각을 읽어 드릴게요. (18)
+     D2: 기억하시는 정확한 시각을 그려 둘게요. (17)
+     why: Let me write down …은 내가 기록하겠다는 말이라 환자가 시각을 말하는 일에 부담을 덜어요.
+     B  Let me write down the [rough] time you remember.
+     B* Let me write down the [exact] time you remember.
+     B  Let me write down the [early] time you remember.
+     B  Let me write down the [late] time you remember.
+     chunks: Let me / write down / the exact time / you remember / .   decoy=<the room number>
+       ~0: THE ROOM NUMBER write down the exact time you remember .
+       ~1: Let me THE ROOM NUMBER the exact time you remember .
+       ~2: Let me write down THE ROOM NUMBER you remember .
+       ~3: Let me write down the exact time THE ROOM NUMBER .
+[1.3] That helps me know exactly when your last dose was.  || 그러면 마지막 복용이 정확히 언제였는지 알 수 있어요. (23)  tag=이유 설명 icon=bulb
+     D1: 그러면 정확한 복용 때를 팀도 함께 알아보게 돼요. (21)
+     D2: 그러면 복용 사실을 확인하는 속도가 한결 빨라져요. (22)
+     why: That helps me know…로 질문의 목적을 밝혀, 정확히 답할 이유를 환자가 알게 해요.
+     B  That helps me know [quickly] when your last dose was.
+     B  That helps me know [rarely] when your last dose was.
+     B* That helps me know [exactly] when your last dose was.
+     B  That helps me know [barely] when your last dose was.
+     chunks: That helps me / know exactly / when your last dose / was / .   decoy=<why you're here>
+       ~0: WHY YOU'RE HERE know exactly when your last dose was .
+       ~1: That helps me WHY YOU'RE HERE when your last dose was .
+       ~2: That helps me know exactly WHY YOU'RE HERE was .
+       ~3: That helps me know exactly when your last dose WHY YOU'RE HERE .
+[1.4] If you're not sure, think about your last meal too.  || 확실하지 않으시면 마지막 식사도 함께 떠올려 보세요. (23)  tag=기억 돕기 icon=bulb
+     D1: 확실하지 않으시면 마지막 식사도 먼저 말씀해 주세요. (23)
+     D2: 확실하지 않으시면 마지막 식사도 따로 말씀해 주세요. (23)
+     why: If you're not sure,로 모른다고 해도 괜찮다는 길을 열고, think about …으로 기억을 떠올릴 단서를 줘요.
+     B  If you're not sure, think about your last [visit] too.
+     B  If you're not sure, think about your last [walk] too.
+     B  If you're not sure, think about your last [call] too.
+     B* If you're not sure, think about your last [meal] too.
+     chunks: If you're not sure / , think about / your last meal / too / .   decoy=<your last visit>
+       ~0: YOUR LAST VISIT , think about your last meal too .
+       ~1: If you're not sure YOUR LAST VISIT your last meal too .
+       ~2: If you're not sure , think about YOUR LAST VISIT too .
+       ~3: If you're not sure , think about your last meal YOUR LAST VISIT .
+  ORDER ko=복용 시각 확인 4문장 순서 | why=마지막 복용 시각을 묻고, 오늘 아침인지 좁혀 묻고, 정확한 시각을 기록하겠다고 하고, 확실하지 않으면 식사를 떠올리게 해요. | tag=대화 흐름 icon=compass
+    1. When did you take your last dose?  (마지막 복용은 언제 하셨어요?/질문/calendar)
+    2. Was that this morning, or yesterday?  (그게 오늘 아침이었나요, 아니면 어제였나요?/좁히기/calendar)
+    3. Let me write down the exact time you remember.  (기억하시는 정확한 시각을 적어 둘게요/기록/pencil)
+    4. If you're not sure, think about your last meal too.  (확실하지 않으시면 마지막 식사도 떠올려 보세요/단서/bulb)
+    swap12: Was that this morning, or yesterday? | When did you take your last dose? | Let me write down the exact time you remember. | If you're not sure, think about your last meal too.
+    swap23: When did you take your last dose? | Let me write down the exact time you remember. | Was that this morning, or yesterday? | If you're not sure, think about your last meal too.
+    swap34: When did you take your last dose? | Was that this morning, or yesterday? | If you're not sure, think about your last meal too. | Let me write down the exact time you remember.
+
+######## S2 경구 혈당약 중단 확인 | role=patient persona=Frank Delgado/61y / Male/worried acuity=routine
+   tagline: The office told me to skip my diabetes pills this morning — did I do that right? | brief: 수술 당일 경구 혈당약을 중단했는지 확인하세요.
+   keyPhrases: ['Did you take any of your diabetes pills this morning?', 'The plan was to hold them today — is that what you did?', 'You did the right thing by skipping them.']
+[2.0] Did you take any of your diabetes pills this morning?  || 오늘 아침에 당뇨약을 드셨나요? (14)  tag=복용 확인 icon=pill
+     D1: 당뇨약 종류가 여러 가지랍니다. (14)
+     D2: 아침 약은 꼭 살펴보는 항목입니다. (15)
+     why: Did you take any of …?는 어떤 것이든 하나라도 먹었는지 묻는 틀이라 일부만 먹은 경우도 놓치지 않아요.
+     B* Did you take any of your [diabetes] pills this morning?
+     B  Did you take any of your [heart] pills this morning?
+     B  Did you take any of your [allergy] pills this morning?
+     B  Did you take any of your [thyroid] pills this morning?
+     chunks: Did you take / any of your / diabetes pills / this morning / ?   decoy=<for lunch>
+       ~0: FOR LUNCH any of your diabetes pills this morning ?
+       ~1: Did you take FOR LUNCH diabetes pills this morning ?
+       ~2: Did you take any of your FOR LUNCH this morning ?
+       ~3: Did you take any of your diabetes pills FOR LUNCH ?
+[2.1] The plan was to hold them today — is that what you did?  || 오늘은 중단하기로 되어 있었는데, 그렇게 하셨나요? (23)  tag=계획 확인 icon=check
+     D1: 오늘 중단하는 약의 종류는 병원마다 조금씩 달라요. (22)
+     D2: 중단하기로 한 약은 목록으로 정리되어 있었어요. (21)
+     why: The plan was…로 원래 계획을 먼저 말하고, is that what you did?로 실제와 맞는지 되물어 비난처럼 들리지 않게 해요.
+     B  The [habit] was to hold them today — is that what you did?
+     B* The [plan] was to hold them today — is that what you did?
+     B  The [trouble] was to hold them today — is that what you did?
+     B  The [reason] was to hold them today — is that what you did?
+     chunks: The plan was / to hold them / today / — is that / what you did / ?   decoy=<to hold it>
+       ~0: TO HOLD IT to hold them today — is that what you did ?
+       ~1: The plan was TO HOLD IT today — is that what you did ?
+       ~2: The plan was to hold them TO HOLD IT — is that what you did ?
+       ~3: The plan was to hold them today TO HOLD IT what you did ?
+       ~4: The plan was to hold them today — is that TO HOLD IT ?
+[2.2] You did the right thing by skipping them.  || 약을 거르신 건 잘하신 거예요. (13)  tag=근거 있는 칭찬 icon=star
+     D1: 약을 가져오신 건 잘하신 거예요. (14)
+     D2: 약을 챙겨 오신 건 잘하신 거예요. (14)
+     why: by skipping them으로 무엇을 잘했는지 구체적으로 짚어, 막연한 칭찬이 아니라 근거 있는 안심을 줘요.
+     B* You did the right thing by [skipping] them.
+     B  You did the right thing by [bringing] them.
+     B  You did the right thing by [counting] them.
+     B  You did the right thing by [labeling] them.
+     chunks: You did / the right thing / by skipping them / .   decoy=<by waiting>
+       ~0: BY WAITING the right thing by skipping them .
+       ~1: You did BY WAITING by skipping them .
+       ~2: You did the right thing BY WAITING .
+[2.3] Let's check which pills you're supposed to hold on surgery day.  || 수술 당일에 어떤 약을 중단해야 하는지 확인해 봐요. (22)  tag=함께 확인 icon=check
+     D1: 수술 당일에는 약마다 규칙이 따로 있답니다. (19)
+     D2: 수술 당일 약 목록은 이미 정리되어 있어요. (18)
+     why: Let's …로 같이 살펴보자고 해 환자가 시험받는 느낌 없이 참여하게 해요. 중단할 약은 약마다 달라요.
+     B  Let's [count] which pills you're supposed to hold on surgery day.
+     B  Let's [sort] which pills you're supposed to hold on surgery day.
+     B  Let's [label] which pills you're supposed to hold on surgery day.
+     B* Let's [check] which pills you're supposed to hold on surgery day.
+     chunks: Let's check / which pills / you're supposed to hold / on surgery day / .   decoy=<which meals>
+       ~0: WHICH MEALS which pills you're supposed to hold on surgery day .
+       ~1: Let's check WHICH MEALS you're supposed to hold on surgery day .
+       ~2: Let's check which pills WHICH MEALS on surgery day .
+       ~3: Let's check which pills you're supposed to hold WHICH MEALS .
+[2.4] I'll mark this as correctly held and note the time.  || 제대로 중단하신 걸로 표시하고 시각을 기록해 둘게요. (23)  tag=기록 예고 icon=pencil
+     D1: 표시한 내용은 수술팀도 나란히 볼 수 있습니다. (20)
+     D2: 이 칸은 약 중단 여부를 쓰는 용도의 칸입니다. (19)
+     why: mark와 note로 무엇을 어디에 남기는지 짧게 알려, 환자가 기록되는 내용을 알게 해요.
+     B  I'll mark this as [partly] held and note the time.
+     B  I'll mark this as [poorly] held and note the time.
+     B* I'll mark this as [correctly] held and note the time.
+     B  I'll mark this as [early] held and note the time.
+     chunks: I'll mark this / as correctly held / and note / the time / .   decoy=<and sign>
+       ~0: AND SIGN as correctly held and note the time .
+       ~1: I'll mark this AND SIGN and note the time .
+       ~2: I'll mark this as correctly held AND SIGN the time .
+       ~3: I'll mark this as correctly held and note AND SIGN .
+  ORDER ko=당뇨약 중단 확인 4문장 순서 | why=아침에 먹었는지 묻고, 중단 계획을 말하며 그랬는지 확인하고, 어떤 약을 중단하는지 살펴본 뒤, 확인한 내용을 기록해요. | tag=대화 흐름 icon=compass
+    1. Did you take any of your diabetes pills this morning?  (오늘 아침에 당뇨약을 드셨나요?/질문/pill)
+    2. The plan was to hold them today — is that what you did?  (오늘은 중단하기로 되어 있었는데, 그렇게 하셨나요?/계획/check)
+    3. Let's check which pills you're supposed to hold on surgery day.  (수술 당일에 어떤 약을 중단해야 하는지 확인해 봐요/확인/board)
+    4. I'll mark what we confirmed as correctly held and note the time.  (확인한 걸 제대로 중단한 걸로 표시하고 시각을 적을게요/기록/pencil)
+    swap12: The plan was to hold them today — is that what you did? | Did you take any of your diabetes pills this morning? | Let's check which pills you're supposed to hold on surgery day. | I'll mark what we confirmed as correctly held and note the time.
+    swap23: Did you take any of your diabetes pills this morning? | Let's check which pills you're supposed to hold on surgery day. | The plan was to hold them today — is that what you did? | I'll mark what we confirmed as correctly held and note the time.
+    swap34: Did you take any of your diabetes pills this morning? | The plan was to hold them today — is that what you did? | I'll mark what we confirmed as correctly held and note the time. | Let's check which pills you're supposed to hold on surgery day.
+
+######## S3 수술일 인슐린 조정 | role=patient persona=Gloria Hartman/58y / Female/anxious acuity=routine
+   tagline: How much insulin was I supposed to take this morning before surgery? | brief: 수술 당일 아침 인슐린 용량을 어떻게 조정했는지 확인하세요.
+   keyPhrases: ['How much insulin did you take this morning?', 'Did you take your usual dose, or a smaller one?', "Let's compare that with what your doctor asked you to do."]
+[3.0] How much insulin did you take this morning?  || 오늘 아침에 인슐린을 얼마나 맞으셨어요? (18)  tag=용량 질문 icon=pill
+     D1: 인슐린은 냉장고에 보관하는 약이랍니다. (18)
+     D2: 인슐린은 종류가 여러 가지인 약이에요. (17)
+     why: How much…로 정확한 양을 묻는 열린 질문이에요. 수술 당일에는 평소와 다르게 조정하는 경우가 있어 양을 직접 물어요.
+     B  [How long] insulin did you take this morning?
+     B  [How often] insulin did you take this morning?
+     B* [How much] insulin did you take this morning?
+     B  [How soon] insulin did you take this morning?
+     chunks: How much insulin / did you take / this morning / ?   decoy=<this evening>
+       ~0: THIS EVENING did you take this morning ?
+       ~1: How much insulin THIS EVENING this morning ?
+       ~2: How much insulin did you take THIS EVENING ?
+[3.1] Did you take your usual dose, or a smaller one?  || 평소 용량을 맞으셨나요, 아니면 더 적게 맞으셨나요? (23)  tag=선택지 질문 icon=pill
+     D1: 오늘 아침 인슐린 용량은 평소와 다를 때가 많아요. (21)
+     D2: 맞으신 양은 정확하게 꼭 알려 주셔야 한답니다. (20)
+     why: A, or B?로 평소와 줄인 양 두 가지를 보여 줘 환자가 고르기 쉬워요.
+     B  Did you take your usual dose, or a [earlier] one?
+     B* Did you take your usual dose, or a [smaller] one?
+     B  Did you take your usual dose, or a [later] one?
+     B  Did you take your usual dose, or a [second] one?
+     chunks: Did you / take your usual dose / , or a smaller / one / ?   decoy=<or a late one>
+       ~0: OR A LATE ONE take your usual dose , or a smaller one ?
+       ~1: Did you OR A LATE ONE , or a smaller one ?
+       ~2: Did you take your usual dose OR A LATE ONE one ?
+       ~3: Did you take your usual dose , or a smaller OR A LATE ONE ?
+[3.2] Let's compare that with what your doctor asked you to do.  || 그걸 의사 선생님이 말씀하신 것과 비교해 봐요. (20)  tag=지시 대조 icon=check
+     D1: 그 지시는 의사 선생님이 미리 정해 두셨어요. (19)
+     D2: 지시와 비교하는 건 흔한 절차랍니다. (16)
+     why: Let's compare로 환자 기억과 의사의 지시를 나란히 놓고 맞는지 보겠다는 뜻이에요. what your doctor asked는 기준이 지시라는 것을 분명히 해요.
+     B  Let's [count] that with what your doctor asked you to do.
+     B  Let's [copy] that with what your doctor asked you to do.
+     B  Let's [combine] that with what your doctor asked you to do.
+     B* Let's [compare] that with what your doctor asked you to do.
+     chunks: Let's compare that / with what / your doctor asked / you to do / .   decoy=<with the nurse>
+       ~0: WITH THE NURSE with what your doctor asked you to do .
+       ~1: Let's compare that WITH THE NURSE your doctor asked you to do .
+       ~2: Let's compare that with what WITH THE NURSE you to do .
+       ~3: Let's compare that with what your doctor asked WITH THE NURSE .
+[3.3] Tell me exactly how many units you gave yourself.  || 정확히 몇 단위를 스스로 놓으셨는지 말씀해 주세요. (22)  tag=용량 질문 icon=speech
+     D1: 정확히 몇 단위를 스스로 놓으셨는지 써 주세요. (20)
+     D2: 정확히 몇 단위를 스스로 놓으셨는지 기억해 보세요. (22)
+     why: Tell me exactly…는 명령이 아니라 정확히 알려 달라는 요청이에요. units는 인슐린의 단위예요.
+     B* Tell me exactly how many [units] you gave yourself.
+     B  Tell me exactly how many [pills] you gave yourself.
+     B  Tell me exactly how many [drops] you gave yourself.
+     B  Tell me exactly how many [puffs] you gave yourself.
+     chunks: Tell me exactly / how many units / you gave / yourself / .   decoy=<how much time>
+       ~0: HOW MUCH TIME how many units you gave yourself .
+       ~1: Tell me exactly HOW MUCH TIME you gave yourself .
+       ~2: Tell me exactly how many units HOW MUCH TIME yourself .
+       ~3: Tell me exactly how many units you gave HOW MUCH TIME .
+[3.4] That matches the reduced dose your doctor ordered.  || 그건 의사 선생님이 지시하신 줄인 용량과 일치해요. (22)  tag=일치 보고 icon=check
+     D1: 맞는지 비교한 결과를 지금 바로 알려 드릴게요. (20)
+     D2: 그건 의사 선생님이 쓰신 지시서에서 봤어요. (19)
+     why: That matches…로 대조한 결과를 그대로 알려, 근거가 있을 때만 안심을 줘요. reduced dose는 평소보다 줄인 양이에요.
+     B  That [exceeds] the reduced dose your doctor ordered.
+     B* That [matches] the reduced dose your doctor ordered.
+     B  That [replaces] the reduced dose your doctor ordered.
+     B  That [cancels] the reduced dose your doctor ordered.
+     chunks: That matches / the reduced dose / your doctor ordered / .   decoy=<your own plan>
+       ~0: YOUR OWN PLAN the reduced dose your doctor ordered .
+       ~1: That matches YOUR OWN PLAN your doctor ordered .
+       ~2: That matches the reduced dose YOUR OWN PLAN .
+  ORDER ko=수술일 인슐린 확인 4문장 순서 | why=얼마나 맞았는지 묻고, 평소 양인지 줄인 양인지 좁힌 뒤, 정확한 단위를 묻고, 의사 지시와 비교해요. | tag=대화 흐름 icon=compass
+    1. How much insulin did you take this morning?  (오늘 아침에 인슐린을 얼마나 맞으셨어요?/질문/pill)
+    2. Was it your usual dose, or a smaller one?  (평소 용량이었나요, 아니면 더 적은 양이었나요?/좁히기/pill)
+    3. Please tell me exactly how many units that was.  (그게 정확히 몇 단위였는지 말씀해 주세요/단위/speech)
+    4. Let's compare that with what your doctor asked you to do.  (그걸 의사 선생님이 말씀하신 것과 비교해 봐요/대조/check)
+    swap12: Was it your usual dose, or a smaller one? | How much insulin did you take this morning? | Please tell me exactly how many units that was. | Let's compare that with what your doctor asked you to do.
+    swap23: How much insulin did you take this morning? | Please tell me exactly how many units that was. | Was it your usual dose, or a smaller one? | Let's compare that with what your doctor asked you to do.
+    swap34: How much insulin did you take this morning? | Was it your usual dose, or a smaller one? | Let's compare that with what your doctor asked you to do. | Please tell me exactly how many units that was.
+
+######## S4 항혈소판제 복용 확인 | role=patient persona=Walter Kowalski/75y / Male/worried acuity=routine
+   tagline: I take a baby aspirin every day for my heart — should I have stopped it? | brief: 아스피린 등 항혈소판제 복용 여부를 확인하세요.
+   keyPhrases: ['Do you take aspirin or any other blood-thinning pill?', 'Is that a daily baby aspirin for your heart?', 'When was the last time you took it?']
+[4.0] Do you take aspirin or any other blood-thinning pill?  || 아스피린이나 다른 항혈소판제를 복용하시나요? (21)  tag=복용 확인 icon=pill
+     D1: 처방전 없이 사는 약도 이 질문에 들어가요. (18)
+     D2: 아스피린은 동네 약국에서도 쉽게 사요. (17)
+     why: Do you take…로 지금 복용 중인지 묻고, any other로 아스피린 말고도 있는지 한 번에 넓게 확인해요.
+     B* Do you [take] aspirin or any other blood-thinning pill?
+     B  Do you [buy] aspirin or any other blood-thinning pill?
+     B  Do you [order] aspirin or any other blood-thinning pill?
+     B  Do you [store] aspirin or any other blood-thinning pill?
+     chunks: Do you take / aspirin / or any other / blood-thinning pill / ?   decoy=<or any tea>
+       ~0: OR ANY TEA aspirin or any other blood-thinning pill ?
+       ~1: Do you take OR ANY TEA or any other blood-thinning pill ?
+       ~2: Do you take aspirin OR ANY TEA blood-thinning pill ?
+       ~3: Do you take aspirin or any other OR ANY TEA ?
+[4.1] Is that a daily baby aspirin for your heart?  || 그게 심장을 위한 매일 드시는 베이비 아스피린인가요? (23)  tag=용도 확인 icon=calendar
+     D1: 그게 무릎을 위한 매일 드시는 베이비 아스피린인가요? (23)
+     D2: 그게 두통을 위한 매일 드시는 베이비 아스피린인가요? (23)
+     why: a daily baby aspirin for your heart처럼 빈도와 목적을 한 문장에 담아, 환자가 맞는지 틀린지만 답하면 돼요.
+     B  Is that a daily baby aspirin for your [knee]?
+     B  Is that a daily baby aspirin for your [stomach]?
+     B  Is that a daily baby aspirin for your [back]?
+     B* Is that a daily baby aspirin for your [heart]?
+     chunks: Is that / a daily / baby aspirin / for your heart / ?   decoy=<for your lunch>
+       ~0: FOR YOUR LUNCH a daily baby aspirin for your heart ?
+       ~1: Is that FOR YOUR LUNCH baby aspirin for your heart ?
+       ~2: Is that a daily FOR YOUR LUNCH for your heart ?
+       ~3: Is that a daily baby aspirin FOR YOUR LUNCH ?
+[4.2] When was the last time you took it?  || 마지막으로 드신 게 언제였나요? (14)  tag=시각 질문 icon=calendar
+     D1: 마지막 복용 때는 중요한 정보랍니다. (16)
+     D2: 복용 여부는 메모에도 남아요. (13)
+     why: When was the last time…은 마지막 한 번을 짚어 묻는 틀이에요.
+     B  When was the [first] time you took it?
+     B  When was the [second] time you took it?
+     B* When was the [last] time you took it?
+     B  When was the [only] time you took it?
+     chunks: When was / the last time / you took it / ?   decoy=<this month>
+       ~0: THIS MONTH the last time you took it ?
+       ~1: When was THIS MONTH you took it ?
+       ~2: When was the last time THIS MONTH ?
+[4.3] Some people take it for their heart, not for pain.  || 어떤 분들은 통증이 아니라 심장 때문에 이걸 드세요. (22)  tag=이유 설명 icon=bulb
+     D1: 아스피린은 열을 내릴 때에도 쓰는 약품이에요. (20)
+     D2: 아스피린은 통증 때문에 드시는 분도 많아요. (19)
+     why: Some people …, not for …로 용도가 통증이 아닌 사람도 있다는 걸 알려, 환자가 이 질문을 자기 일로 받아들이게 해요.
+     B* Some people take it for their heart, not for [pain].
+     B  Some people take it for their heart, not for [fever].
+     B  Some people take it for their heart, not for [cough].
+     B  Some people take it for their heart, not for [rash].
+     chunks: Some people take it / for their heart / , not for / pain / .   decoy=<for the flu>
+       ~0: FOR THE FLU for their heart , not for pain .
+       ~1: Some people take it FOR THE FLU , not for pain .
+       ~2: Some people take it for their heart FOR THE FLU pain .
+       ~3: Some people take it for their heart , not for FOR THE FLU .
+[4.4] I'll write down exactly when you last took your aspirin.  || 아스피린을 마지막으로 드신 시각을 정확히 적어 둘게요. (24)  tag=기록 예고 icon=pencil
+     D1: 정확히 적은 내용은 담당 팀과 나눠서 보게 돼요. (20)
+     D2: 정확히 적은 내용은 입원 서류에도 그대로 들어가요. (22)
+     why: I'll write down은 내가 기록한다는 뜻이고 exactly when은 대략이 아닌 정확한 시각을 남기겠다는 뜻이에요.
+     B  I'll [look up] exactly when you last took your aspirin.
+     B* I'll [write down] exactly when you last took your aspirin.
+     B  I'll [call out] exactly when you last took your aspirin.
+     B  I'll [hand over] exactly when you last took your aspirin.
+     chunks: I'll write down / exactly when / you last took / your aspirin / .   decoy=<for your chart>
+       ~0: FOR YOUR CHART exactly when you last took your aspirin .
+       ~1: I'll write down FOR YOUR CHART you last took your aspirin .
+       ~2: I'll write down exactly when FOR YOUR CHART your aspirin .
+       ~3: I'll write down exactly when you last took FOR YOUR CHART .
+  ORDER ko=아스피린 복용 확인 4문장 순서 | why=아스피린 등 복용 여부를 묻고, 매일 심장 때문에 드시는지 확인하고, 마지막 복용을 묻고, 그 시각을 기록해요. | tag=대화 흐름 icon=compass
+    1. Do you take aspirin or any other blood-thinning pill?  (아스피린이나 다른 항혈소판제를 복용하시나요?/질문/pill)
+    2. Is that a daily baby aspirin for your heart?  (그게 심장을 위한 매일 드시는 베이비 아스피린인가요?/용도/calendar)
+    3. When did you last take that daily pill?  (그 매일 드시는 약은 마지막으로 언제 드셨어요?/시각/calendar)
+    4. I'll write down exactly when you last took it.  (마지막으로 드신 시각을 정확히 적어 둘게요/기록/pencil)
+    swap12: Is that a daily baby aspirin for your heart? | Do you take aspirin or any other blood-thinning pill? | When did you last take that daily pill? | I'll write down exactly when you last took it.
+    swap23: Do you take aspirin or any other blood-thinning pill? | When did you last take that daily pill? | Is that a daily baby aspirin for your heart? | I'll write down exactly when you last took it.
+    swap34: Do you take aspirin or any other blood-thinning pill? | Is that a daily baby aspirin for your heart? | I'll write down exactly when you last took it. | When did you last take that daily pill?
+
+######## S5 입실 전 혈당 측정 | role=patient persona=Ruth Callahan/66y / Female/neutral acuity=routine
+   tagline: Do you need to check my sugar again before I go back? | brief: 수술실 입실 전 혈당을 측정하고 설명하세요.
+   keyPhrases: ["I'm going to check your blood sugar before we go in.", "You'll feel a quick little poke on your finger.", 'Your number looks good — let me tell you what it is.']
+[5.0] I'm going to check your blood sugar before we go in.  || 들어가기 전에 혈당을 확인해 볼게요. (16)  tag=검사 예고 icon=lab
+     D1: 혈당 기계는 아주 작은 편이에요. (14)
+     D2: 결과는 몇 초 만에 바로 나온답니다. (15)
+     why: I'm going to…로 하려는 일을 먼저 알려 환자가 놀라지 않게 해요. before we go in은 입실보다 앞서 한다는 순서예요.
+     B  I'm going to check your [blood pressure] before we go in.
+     B  I'm going to check your [temperature] before we go in.
+     B* I'm going to check your [blood sugar] before we go in.
+     B  I'm going to check your [pulse] before we go in.
+     chunks: I'm going to check / your blood sugar / before we / go in / .   decoy=<and sign>
+       ~0: AND SIGN your blood sugar before we go in .
+       ~1: I'm going to check AND SIGN before we go in .
+       ~2: I'm going to check your blood sugar AND SIGN go in .
+       ~3: I'm going to check your blood sugar before we AND SIGN .
+[5.1] You'll feel a quick little poke on your finger.  || 손가락에 살짝 콕 찌르는 느낌이 있을 거예요. (19)  tag=느낌 안내 icon=bandage
+     D1: 손가락에 살짝 시원한 느낌이 있을 거예요. (18)
+     D2: 손가락에 살짝 간지러운 느낌이 있을 거예요. (19)
+     why: You'll feel…로 미리 어떤 느낌일지 알려 주면 환자가 긴장을 덜어요. quick little은 짧고 약하다는 뜻이에요.
+     B  You'll feel a quick little [squeeze] on your finger.
+     B  You'll feel a quick little [tickle] on your finger.
+     B  You'll feel a quick little [chill] on your finger.
+     B* You'll feel a quick little [poke] on your finger.
+     chunks: You'll feel / a quick little / poke / on your finger / .   decoy=<in your ear>
+       ~0: IN YOUR EAR a quick little poke on your finger .
+       ~1: You'll feel IN YOUR EAR poke on your finger .
+       ~2: You'll feel a quick little IN YOUR EAR on your finger .
+       ~3: You'll feel a quick little poke IN YOUR EAR .
+[5.2] Your number looks good — let me tell you what it is.  || 수치가 좋아 보이네요 — 뭔지 말씀드릴게요. (19)  tag=결과 안내 icon=chartup
+     D1: 숫자는 기계 화면에 곧바로 나타나요. (16)
+     D2: 측정한 숫자는 화면에 크게 표시되어요. (17)
+     why: let me tell you은 결과를 숨기지 않고 바로 알려 주겠다는 말이고, looks good은 확정이 아닌 보이는 인상으로 말하는 완곡한 표현이에요.
+     B  Your number looks good — let me [guess] you what it is.
+     B  Your number looks good — let me [change] you what it is.
+     B  Your number looks good — let me [hide] you what it is.
+     B* Your number looks good — let me [tell] you what it is.
+     chunks: Your number / looks good / — let me tell you / what it is / .   decoy=<on the screen>
+       ~0: ON THE SCREEN looks good — let me tell you what it is .
+       ~1: Your number ON THE SCREEN — let me tell you what it is .
+       ~2: Your number looks good ON THE SCREEN what it is .
+       ~3: Your number looks good — let me tell you ON THE SCREEN .
+[5.3] This is just a quick finger stick before you go back.  || 들어가시기 전에 간단한 손가락 채혈이에요. (19)  tag=이유 설명 icon=shield
+     D1: 채혈은 한 방울만 있으면 충분하답니다. (17)
+     D2: 손가락 끝에서 아주 적은 양만 쓰거든요. (17)
+     why: just a quick…으로 부담스럽지 않은 일이라고 알려요. before you go back은 입실 전에 하는 확인이라는 뜻이에요.
+     B  This is just a quick [arm] stick before you go back.
+     B* This is just a quick [finger] stick before you go back.
+     B  This is just a quick [heel] stick before you go back.
+     B  This is just a quick [ear] stick before you go back.
+     chunks: This is just / a quick finger stick / before you / go back / .   decoy=<in the room>
+       ~0: IN THE ROOM a quick finger stick before you go back .
+       ~1: This is just IN THE ROOM before you go back .
+       ~2: This is just a quick finger stick IN THE ROOM go back .
+       ~3: This is just a quick finger stick before you IN THE ROOM .
+[5.4] Your blood sugar number today is within a normal range.  || 오늘 혈당 수치는 정상 범위 안에 있어요. (17)  tag=결과 보고 icon=check
+     D1: 오늘 혈당은 하루 중에도 오르내려요. (16)
+     D2: 정상 범위는 사람마다 조금씩 다르죠. (16)
+     why: within a normal range처럼 기준 범위와 비교해 말하면 숫자만 말할 때보다 의미가 분명해요.
+     B* Your blood sugar number today is within a [normal] range.
+     B  Your blood sugar number today is within a [wide] range.
+     B  Your blood sugar number today is within a [short] range.
+     B  Your blood sugar number today is within a [narrow] range.
+     chunks: Your blood sugar number / today / is within / a normal range / .   decoy=<for lunch>
+       ~0: FOR LUNCH today is within a normal range .
+       ~1: Your blood sugar number FOR LUNCH is within a normal range .
+       ~2: Your blood sugar number today FOR LUNCH a normal range .
+       ~3: Your blood sugar number today is within FOR LUNCH .
+  ORDER ko=입실 전 혈당 측정 4문장 순서 | why=검사를 알리고, 찌르는 느낌을 미리 알려 주고, 수치를 알려 주겠다고 한 뒤, 정상 범위인지 결과를 말해요. | tag=대화 흐름 icon=compass
+    1. I'm going to check your blood sugar before we go in.  (들어가기 전에 혈당을 확인해 볼게요/예고/lab)
+    2. You'll feel a quick little poke on your finger.  (손가락에 살짝 콕 찌르는 느낌이 있을 거예요/안내/bandage)
+    3. Okay, I have your number — let me tell you what it is.  (수치가 나왔어요 — 말씀드릴게요/예고/chartup)
+    4. Your blood sugar number today is within a normal range.  (오늘 혈당 수치는 정상 범위 안에 있어요/결과/check)
+    swap12: You'll feel a quick little poke on your finger. | I'm going to check your blood sugar before we go in. | Okay, I have your number — let me tell you what it is. | Your blood sugar number today is within a normal range.
+    swap23: I'm going to check your blood sugar before we go in. | Okay, I have your number — let me tell you what it is. | You'll feel a quick little poke on your finger. | Your blood sugar number today is within a normal range.
+    swap34: I'm going to check your blood sugar before we go in. | You'll feel a quick little poke on your finger. | Your blood sugar number today is within a normal range. | Okay, I have your number — let me tell you what it is.
+
+######## S6 와파린 중단 브릿징 | role=patient persona=Donald Pierce/68y / Male/anxious acuity=urgent
+   tagline: I stopped my warfarin, but I've been giving myself those belly shots — is that still the plan? | brief: 와파린 중단 후 헤파린 bridging을 제대로 이행했는지 확인하세요.
+   keyPhrases: ['When did you take your last warfarin dose?', 'Have you been giving yourself the heparin shots as planned?', 'When was your last injection?']
+[6.0] When did you take your last warfarin dose?  || 와파린 마지막 복용은 언제 하셨어요? (16)  tag=시각 질문 icon=calendar
+     D1: 와파린은 정기적으로 살피며 쓰는 약입니다. (19)
+     D2: 와파린 복용 때는 큰 정보예요. (13)
+     why: When did you…?로 마지막 한 번의 시각을 직접 묻는 열린 질문이에요.
+     B  When did you take your last warfarin [bottle]?
+     B  When did you take your last warfarin [cap]?
+     B* When did you take your last warfarin [dose]?
+     B  When did you take your last warfarin [label]?
+     chunks: When did you / take / your last / warfarin dose / ?   decoy=<your last meal>
+       ~0: YOUR LAST MEAL take your last warfarin dose ?
+       ~1: When did you YOUR LAST MEAL your last warfarin dose ?
+       ~2: When did you take YOUR LAST MEAL warfarin dose ?
+       ~3: When did you take your last YOUR LAST MEAL ?
+[6.1] Have you been giving yourself the heparin shots as planned?  || 계획대로 헤파린 주사를 스스로 놓고 계셨나요? (20)  tag=이행 확인 icon=pill
+     D1: 헤파린은 배에 놓는 주사 약으로 맞아요. (17)
+     D2: 주사 일정을 사전에 확인하곤 한답니다. (17)
+     why: Have you been …ing은 계속해 온 일을 묻고, as planned는 계획대로였는지 따로 확인해요.
+     B  Have you been [sending] yourself the heparin shots as planned?
+     B  Have you been [bringing] yourself the heparin shots as planned?
+     B* Have you been [giving] yourself the heparin shots as planned?
+     B  Have you been [handing] yourself the heparin shots as planned?
+     chunks: Have you been / giving yourself / the heparin shots / as planned / ?   decoy=<from the clinic>
+       ~0: FROM THE CLINIC giving yourself the heparin shots as planned ?
+       ~1: Have you been FROM THE CLINIC the heparin shots as planned ?
+       ~2: Have you been giving yourself FROM THE CLINIC as planned ?
+       ~3: Have you been giving yourself the heparin shots FROM THE CLINIC ?
+[6.2] When was your last injection?  || 마지막 주사는 언제였나요? (12)  tag=시각 질문 icon=calendar
+     D1: 주사 때도 메모로 남겨요. (11)
+     D2: 마지막 주사 때는 중요하답니다. (14)
+     why: When was your last…?는 마지막 한 번을 짚는 틀이에요. injection은 주사 맞은 일을 가리켜요.
+     B  When was your last [appointment]?
+     B* When was your last [injection]?
+     B  When was your last [delivery]?
+     B  When was your last [visit]?
+     chunks: When was / your last / injection / ?   decoy=<from home>
+       ~0: FROM HOME your last injection ?
+       ~1: When was FROM HOME injection ?
+       ~2: When was your last FROM HOME ?
+[6.3] Tell me exactly when you stopped the warfarin.  || 와파린을 정확히 언제 끊으셨는지 말씀해 주세요. (21)  tag=시각 질문 icon=speech
+     D1: 와파린을 정확히 언제 끊으셨는지 써 주세요. (19)
+     D2: 와파린을 정확히 언제 끊으셨는지 기억해 보세요. (21)
+     why: Tell me exactly…는 대략이 아니라 정확히 알려 달라는 요청이에요. stopped는 끊은 시점을 묻는 말이에요.
+     B* Tell me exactly when you [stopped] the warfarin.
+     B  Tell me exactly when you [started] the warfarin.
+     B  Tell me exactly when you [stored] the warfarin.
+     B  Tell me exactly when you [shared] the warfarin.
+     chunks: Tell me exactly / when you stopped / the warfarin / .   decoy=<how much>
+       ~0: HOW MUCH when you stopped the warfarin .
+       ~1: Tell me exactly HOW MUCH the warfarin .
+       ~2: Tell me exactly when you stopped HOW MUCH .
+[6.4] I'll note the time of your last shot and check it against the order.  || 마지막 주사 시각을 기록하고 지시와 대조해 볼게요. (22)  tag=기록과 대조 icon=check
+     D1: 마지막 주사 내용은 담당 팀이 함께 훑어봐요. (19)
+     D2: 지시서는 보관함에서 꺼내서 같이 열람해요. (19)
+     why: note와 check it against the order로 기록과 지시를 나란히 맞춰 본다는 두 단계를 한 문장에 담아요.
+     B  I'll [count] the time of your last shot and check it against the order.
+     B  I'll [date] the time of your last shot and check it against the order.
+     B  I'll [sign] the time of your last shot and check it against the order.
+     B* I'll [note] the time of your last shot and check it against the order.
+     chunks: I'll note the time / of your last shot / and check it / against the order / .   decoy=<and print it>
+       ~0: AND PRINT IT of your last shot and check it against the order .
+       ~1: I'll note the time AND PRINT IT and check it against the order .
+       ~2: I'll note the time of your last shot AND PRINT IT against the order .
+       ~3: I'll note the time of your last shot and check it AND PRINT IT .
+  ORDER ko=와파린 중단과 헤파린 주사 확인 4문장 순서 | why=마지막 와파린 복용을 묻고, 끊은 뒤 주사를 맞았는지 묻고, 마지막 주사 시각을 묻고, 시각을 지시와 대조해요. | tag=대화 흐름 icon=compass
+    1. When did you take your last warfarin dose?  (와파린 마지막 복용은 언제 하셨어요?/질문/calendar)
+    2. Since you stopped it, have you been giving yourself the heparin shots as planned?  (끊으신 뒤 계획대로 헤파린 주사를 놓고 계셨나요?/이행/pill)
+    3. When was your last injection?  (마지막 주사는 언제였나요?/시각/calendar)
+    4. I'll note the time of your last shot and check it against the order.  (마지막 주사 시각을 기록하고 지시와 대조해 볼게요/대조/check)
+    swap12: Since you stopped it, have you been giving yourself the heparin shots as planned? | When did you take your last warfarin dose? | When was your last injection? | I'll note the time of your last shot and check it against the order.
+    swap23: When did you take your last warfarin dose? | When was your last injection? | Since you stopped it, have you been giving yourself the heparin shots as planned? | I'll note the time of your last shot and check it against the order.
+    swap34: When did you take your last warfarin dose? | Since you stopped it, have you been giving yourself the heparin shots as planned? | I'll note the time of your last shot and check it against the order. | When was your last injection?
+
+######## S7 DOAC 중단 시점 | role=patient persona=Sandra Ellsworth/63y / Female/worried acuity=urgent
+   tagline: My kidneys aren't great, so when exactly was I supposed to stop that new blood thinner? | brief: 신기능을 고려해 DOAC 중단 시점이 적절했는지 확인하세요.
+   keyPhrases: ['Which blood thinner do you take, and when was your last dose?', 'Because of your kidneys, the timing matters a lot.', 'Let me confirm this with the anesthesia team.']
+[7.0] Which blood thinner do you take, and when was your last dose?  || 어떤 항응고제를 드시고, 마지막 복용은 언제였나요? (23)  tag=종류와 시각 icon=pill
+     D1: 항응고제는 종류에 따라 끊는 때가 서로 달라요. (20)
+     D2: 마지막으로 복용한 때는 서류에 남겨 둡니다. (19)
+     why: Which … and when …?으로 종류와 시각을 한 번에 묻는 두 겹 질문이에요.
+     B  Which blood thinner do you take, and when was your [first] dose?
+     B  Which blood thinner do you take, and when was your [usual] dose?
+     B* Which blood thinner do you take, and when was your [last] dose?
+     B  Which blood thinner do you take, and when was your [only] dose?
+     chunks: Which blood thinner / do you take / , and when / was your last dose / ?   decoy=<you took>
+       ~0: YOU TOOK do you take , and when was your last dose ?
+       ~1: Which blood thinner YOU TOOK , and when was your last dose ?
+       ~2: Which blood thinner do you take YOU TOOK was your last dose ?
+       ~3: Which blood thinner do you take , and when YOU TOOK ?
+[7.1] Because of your kidneys, the timing matters a lot.  || 신장 때문에 시점이 아주 중요해요. (15)  tag=이유 설명 icon=bulb
+     D1: 신장 상태는 피를 뽑아 알아봐요. (14)
+     D2: 성분이 빠지는 속도는 제각각이랍니다. (17)
+     why: Because of …로 이유를 먼저 대고 the timing matters a lot으로 왜 묻는지 알려요.
+     B  Because of your kidneys, the [price] matters a lot.
+     B  Because of your kidneys, the [brand] matters a lot.
+     B  Because of your kidneys, the [flavor] matters a lot.
+     B* Because of your kidneys, the [timing] matters a lot.
+     chunks: Because of your kidneys / , the timing / matters / a lot / .   decoy=<too much>
+       ~0: TOO MUCH , the timing matters a lot .
+       ~1: Because of your kidneys TOO MUCH matters a lot .
+       ~2: Because of your kidneys , the timing TOO MUCH a lot .
+       ~3: Because of your kidneys , the timing matters TOO MUCH .
+[7.2] Let me confirm this with the anesthesia team.  || 이걸 마취팀과 확인해 볼게요. (13)  tag=확인 예고 icon=check
+     D1: 마취팀은 곁을 지켜 줘요. (11)
+     D2: 마취팀은 미리 얼굴을 보러 와요. (14)
+     why: Let me confirm은 내가 확인하겠다는 약속이에요. 마취팀이 함께 보는 일이라 같이 확인한다고 알려요.
+     B  Let me [argue] this with the anesthesia team.
+     B* Let me [confirm] this with the anesthesia team.
+     B  Let me [bargain] this with the anesthesia team.
+     B  Let me [dispute] this with the anesthesia team.
+     chunks: Let me confirm / this / with the anesthesia team / .   decoy=<with the pharmacy>
+       ~0: WITH THE PHARMACY this with the anesthesia team .
+       ~1: Let me confirm WITH THE PHARMACY with the anesthesia team .
+       ~2: Let me confirm this WITH THE PHARMACY .
+[7.3] Tell me exactly which type of blood thinner it is.  || 정확히 어떤 종류의 항응고제인지 말씀해 주세요. (21)  tag=종류 질문 icon=speech
+     D1: 정확히 어떤 종류의 항응고제인지 써 주세요. (19)
+     D2: 정확히 어떤 종류의 항응고제인지 보여 주세요. (20)
+     why: Tell me exactly…는 대략이 아니라 정확히 알려 달라는 요청이에요. type은 약의 종류를 묻는 말이에요.
+     B* Tell me exactly which [type] of blood thinner it is.
+     B  Tell me exactly which [flavor] of blood thinner it is.
+     B  Tell me exactly which [shape] of blood thinner it is.
+     B  Tell me exactly which [weight] of blood thinner it is.
+     chunks: Tell me exactly / which type / of blood thinner / it is / .   decoy=<of tablet>
+       ~0: OF TABLET which type of blood thinner it is .
+       ~1: Tell me exactly OF TABLET of blood thinner it is .
+       ~2: Tell me exactly which type OF TABLET it is .
+       ~3: Tell me exactly which type of blood thinner OF TABLET .
+[7.4] Your kidney function changes how long the drug stays in your body.  || 신장 기능에 따라 약물이 몸에 남아 있는 시간이 달라져요. (24)  tag=이유 설명 icon=bulb
+     D1: 신장은 약을 몸 밖으로 내보내는 일을 담당해요. (20)
+     D2: 신장 기능은 혈액 채취 결과로 가늠하곤 합니다. (20)
+     why: changes how long으로 신장 기능이 약이 남는 시간에 영향을 준다는 인과를 짧게 말해요.
+     B* Your kidney [function] changes how long the drug stays in your body.
+     B  Your kidney [position] changes how long the drug stays in your body.
+     B  Your kidney [weight] changes how long the drug stays in your body.
+     B  Your kidney [shape] changes how long the drug stays in your body.
+     chunks: Your kidney function / changes how long / the drug stays / in your body / .   decoy=<in your bag>
+       ~0: IN YOUR BAG changes how long the drug stays in your body .
+       ~1: Your kidney function IN YOUR BAG the drug stays in your body .
+       ~2: Your kidney function changes how long IN YOUR BAG in your body .
+       ~3: Your kidney function changes how long the drug stays IN YOUR BAG .
+  ORDER ko=DOAC 중단 시점 확인 4문장 순서 | why=종류와 마지막 복용을 묻고, 신장 때문에 시점이 중요하다고 하고, 신장이 약에 미치는 영향을 말하고, 마취팀과 확인하겠다고 해요. | tag=대화 흐름 icon=compass
+    1. Which blood thinner do you take, and when was your last dose?  (어떤 항응고제를 드시고, 마지막 복용은 언제였나요?/질문/pill)
+    2. Because of your kidneys, the timing matters a lot.  (신장 때문에 시점이 아주 중요해요/이유/bulb)
+    3. That's because your kidney function changes how long the drug stays.  (신장 기능에 따라 약이 남는 시간이 달라져서예요/설명/bulb)
+    4. Let me confirm this with the anesthesia team.  (이걸 마취팀과 확인해 볼게요/확인/check)
+    swap12: Because of your kidneys, the timing matters a lot. | Which blood thinner do you take, and when was your last dose? | That's because your kidney function changes how long the drug stays. | Let me confirm this with the anesthesia team.
+    swap23: Which blood thinner do you take, and when was your last dose? | That's because your kidney function changes how long the drug stays. | Because of your kidneys, the timing matters a lot. | Let me confirm this with the anesthesia team.
+    swap34: Which blood thinner do you take, and when was your last dose? | Because of your kidneys, the timing matters a lot. | Let me confirm this with the anesthesia team. | That's because your kidney function changes how long the drug stays.
+
+######## S8 메트포르민 조영 병용 | role=patient persona=Raymond Foster/59y / Male/worried acuity=urgent
+   tagline: I take metformin — is that a problem with the dye they're using today? | brief: 조영제 사용 예정 환자의 메트포르민 병용 위험을 확인하세요.
+   keyPhrases: ['When did you last take your metformin?', 'We may hold it around the time of the contrast dye.', "I'll flag this with the team before we proceed."]
+[8.0] When did you last take your metformin?  || 메트포르민을 마지막으로 언제 드셨어요? (18)  tag=시각 질문 icon=calendar
+     D1: 메트포르민은 당뇨를 관리할 때 먹는 알약이에요. (21)
+     D2: 마지막으로 먹은 시점은 차트에 남겨 둡니다. (19)
+     why: When did you last take…?는 마지막 복용 시각을 묻는 열린 질문이에요.
+     B  When did you last [lose] your metformin?
+     B* When did you last [take] your metformin?
+     B  When did you last [find] your metformin?
+     B  When did you last [buy] your metformin?
+     chunks: When did you / last take / your metformin / ?   decoy=<your lunch>
+       ~0: YOUR LUNCH last take your metformin ?
+       ~1: When did you YOUR LUNCH your metformin ?
+       ~2: When did you last take YOUR LUNCH ?
+[8.1] We may hold it around the time of the contrast dye.  || 조영제를 쓰는 시간 즈음에는 중단할 수도 있어요. (21)  tag=가능성 안내 icon=shield
+     D1: 조영제는 영상을 선명하게 보이게 해 줘요. (18)
+     D2: 메트포르민은 주로 신장으로 몸 밖에 나가요. (19)
+     why: We may…로 확정이 아니라 가능성이라고 말해 환자가 계획이 바뀔 수 있다는 걸 알게 해요.
+     B  We may hold it around the time of the [blood test].
+     B  We may hold it around the time of the [bowel prep].
+     B  We may hold it around the time of the [x-ray scan].
+     B* We may hold it around the time of the [contrast dye].
+     chunks: We may hold it / around / the time / of the contrast dye / .   decoy=<of the lunch>
+       ~0: OF THE LUNCH around the time of the contrast dye .
+       ~1: We may hold it OF THE LUNCH the time of the contrast dye .
+       ~2: We may hold it around OF THE LUNCH of the contrast dye .
+       ~3: We may hold it around the time OF THE LUNCH .
+[8.2] I'll flag this with the team before we proceed.  || 진행하기 전에 팀에 알릴게요. (13)  tag=알림 약속 icon=bell
+     D1: 팀은 약 목록을 나란히 훑어봐요. (14)
+     D2: 전한 사항은 차트로 남죠. (11)
+     why: flag는 눈에 띄게 알린다는 뜻이에요. before we proceed가 진행 앞에서 알린다는 순서를 밝혀요.
+     B  I'll [fix] this with the team before we proceed.
+     B  I'll [finish] this with the team before we proceed.
+     B* I'll [flag] this with the team before we proceed.
+     B  I'll [file] this with the team before we proceed.
+     chunks: I'll flag this / with the team / before we / proceed / .   decoy=<after lunch>
+       ~0: AFTER LUNCH with the team before we proceed .
+       ~1: I'll flag this AFTER LUNCH before we proceed .
+       ~2: I'll flag this with the team AFTER LUNCH proceed .
+       ~3: I'll flag this with the team before we AFTER LUNCH .
+[8.3] Metformin and contrast dye together can be hard on your kidneys.  || 메트포르민과 조영제를 같이 쓰면 신장에 부담이 될 수 있어요. (26)  tag=이유 설명 icon=bulb
+     D1: 메트포르민은 당뇨가 있는 분들이 흔히 처방받는 약품이죠. (25)
+     D2: 신장은 약과 노폐물을 몸 밖으로 내보내는 장기예요. (22)
+     why: can be hard on …으로 위험을 단정하지 않고 가능성으로 말해, 불안을 키우지 않으면서 이유를 알려요.
+     B  Metformin and contrast dye together can be hard on your [lungs].
+     B* Metformin and contrast dye together can be hard on your [kidneys].
+     B  Metformin and contrast dye together can be hard on your [eyes].
+     B  Metformin and contrast dye together can be hard on your [teeth].
+     chunks: Metformin and contrast dye / together / can be hard / on your kidneys / .   decoy=<on the pump>
+       ~0: ON THE PUMP together can be hard on your kidneys .
+       ~1: Metformin and contrast dye ON THE PUMP can be hard on your kidneys .
+       ~2: Metformin and contrast dye together ON THE PUMP on your kidneys .
+       ~3: Metformin and contrast dye together can be hard ON THE PUMP .
+[8.4] I'm reporting this so the team can adjust the plan safely.  || 팀이 계획을 안전하게 조정할 수 있도록 이걸 보고할게요. (24)  tag=보고 목적 icon=handshake2
+     D1: 보고한 내용은 팀 전체가 확인해서 다듬어져요. (20)
+     D2: 계획이 바뀌면 달라진 사항을 곧 말씀드릴게요. (20)
+     why: so the team can …으로 보고의 목적이 비난이 아니라 계획 조정임을 밝혀요. safely는 안전을 위한 조정이라는 뜻이에요.
+     B  I'm reporting this so the team can [rewrite] the plan safely.
+     B  I'm reporting this so the team can [copy] the plan safely.
+     B  I'm reporting this so the team can [file] the plan safely.
+     B* I'm reporting this so the team can [adjust] the plan safely.
+     chunks: I'm reporting this / so the team / can adjust / the plan safely / .   decoy=<so they can print>
+       ~0: SO THEY CAN PRINT so the team can adjust the plan safely .
+       ~1: I'm reporting this SO THEY CAN PRINT can adjust the plan safely .
+       ~2: I'm reporting this so the team SO THEY CAN PRINT the plan safely .
+       ~3: I'm reporting this so the team can adjust SO THEY CAN PRINT .
+  ORDER ko=메트포르민 조영제 확인 4문장 순서 | why=마지막 복용을 묻고, 조영제 때 중단할 수 있다고 알리고, 신장 부담이라는 이유를 설명한 뒤, 팀에 보고한다고 해요. | tag=대화 흐름 icon=compass
+    1. When did you last take your metformin?  (메트포르민을 마지막으로 언제 드셨어요?/질문/calendar)
+    2. We may hold it around the time of the contrast dye.  (조영제를 쓰는 시간 즈음에는 중단할 수도 있어요/계획/shield)
+    3. That's because they can be hard on your kidneys together.  (같이 쓰면 신장에 부담이 될 수 있어서예요/이유/bulb)
+    4. I'm reporting this so the team can adjust the plan safely.  (팀이 계획을 안전하게 조정할 수 있도록 보고할게요/보고/bell)
+    swap12: We may hold it around the time of the contrast dye. | When did you last take your metformin? | That's because they can be hard on your kidneys together. | I'm reporting this so the team can adjust the plan safely.
+    swap23: When did you last take your metformin? | That's because they can be hard on your kidneys together. | We may hold it around the time of the contrast dye. | I'm reporting this so the team can adjust the plan safely.
+    swap34: When did you last take your metformin? | We may hold it around the time of the contrast dye. | I'm reporting this so the team can adjust the plan safely. | That's because they can be hard on your kidneys together.
+
+######## S9 인슐린 펌프 착용 | role=patient persona=Emily Sanders/34y / Female/anxious acuity=urgent
+   tagline: I have an insulin pump on — do I keep it running during surgery? | brief: 인슐린 펌프 착용 환자의 수술 중 펌프 관리 계획을 확인하세요.
+   keyPhrases: ['Can you show me where your pump is placed?', "What's your current basal rate set to?", 'The team will decide whether to keep it running or switch over.']
+[9.0] Can you show me where your pump is placed?  || 펌프가 어디에 있는지 보여주시겠어요? (17)  tag=위치 확인 icon=magnify
+     D1: 펌프가 어디에 있는지 말씀해 주시겠어요? (18)
+     D2: 펌프는 보통 허리에 달려 있어요. (14)
+     why: Can you show me…?는 말로만이 아니라 보여 달라는 부탁이라 위치를 눈으로 확인해요.
+     B* Can you show me where your [pump] is placed?
+     B  Can you show me where your [pen] is placed?
+     B  Can you show me where your [wire] is placed?
+     B  Can you show me where your [tube] is placed?
+     chunks: Can you show me / where / your pump / is placed / ?   decoy=<on your arm>
+       ~0: ON YOUR ARM where your pump is placed ?
+       ~1: Can you show me ON YOUR ARM your pump is placed ?
+       ~2: Can you show me where ON YOUR ARM is placed ?
+       ~3: Can you show me where your pump ON YOUR ARM ?
+[9.1] What's your current basal rate set to?  || 현재 기저 주입률이 어떻게 설정되어 있나요? (19)  tag=설정 확인 icon=gear
+     D1: 기저 주입률은 하루 종일 조금씩 들어가는 양이죠. (21)
+     D2: 펌프 설정은 화면을 열면 곧 확인돼요. (16)
+     why: What's your current…?로 지금 설정을 묻고, set to로 환자가 정해 둔 값을 짚어요.
+     B  What's your current basal [alarm] set to?
+     B  What's your current basal [volume] set to?
+     B* What's your current basal [rate] set to?
+     B  What's your current basal [limit] set to?
+     chunks: What's your current / basal rate / set to / ?   decoy=<in the morning>
+       ~0: IN THE MORNING basal rate set to ?
+       ~1: What's your current IN THE MORNING set to ?
+       ~2: What's your current basal rate IN THE MORNING ?
+[9.2] The team will decide whether to keep it running or switch over.  || 계속 작동시킬지 다른 방법으로 바꿀지는 팀이 결정할 거예요. (26)  tag=계획 안내 icon=handshake2
+     D1: 펌프는 가는 관을 통해서 인슐린을 몸에 조금씩 넣어 줘요. (24)
+     D2: 펌프 설정은 사용하시는 분마다 달라서 따로 정리해 둡니다. (25)
+     why: The team will decide…는 간호사가 정하지 않고 팀이 정한다는 역할을 밝혀요. whether A or B로 선택지를 알려요.
+     B  The team will [wonder] whether to keep it running or switch over.
+     B  The team will [argue] whether to keep it running or switch over.
+     B  The team will [guess] whether to keep it running or switch over.
+     B* The team will [decide] whether to keep it running or switch over.
+     chunks: The team will decide / whether to keep it / running / or switch over / .   decoy=<the nurse>
+       ~0: THE NURSE whether to keep it running or switch over .
+       ~1: The team will decide THE NURSE running or switch over .
+       ~2: The team will decide whether to keep it THE NURSE or switch over .
+       ~3: The team will decide whether to keep it running THE NURSE .
+[9.3] Let's check the pump site and make sure it's secure.  || 펌프 부위를 확인하고 잘 고정되어 있는지 볼게요. (21)  tag=부위 점검 icon=bandage
+     D1: 펌프 부위를 확인하고 깨끗한지 볼게요. (17)
+     D2: 펌프 부위를 확인하고 날짜가 맞는지 볼게요. (19)
+     why: Let's check…로 함께 보자고 하고, make sure it's secure로 점검할 것을 분명히 밝혀요.
+     B  Let's check the pump site and make sure it's [wet].
+     B* Let's check the pump site and make sure it's [secure].
+     B  Let's check the pump site and make sure it's [warm].
+     B  Let's check the pump site and make sure it's [clean].
+     chunks: Let's check / the pump site / and make sure / it's secure / .   decoy=<and clean it>
+       ~0: AND CLEAN IT the pump site and make sure it's secure .
+       ~1: Let's check AND CLEAN IT and make sure it's secure .
+       ~2: Let's check the pump site AND CLEAN IT it's secure .
+       ~3: Let's check the pump site and make sure AND CLEAN IT .
+[9.4] I'll write down your settings before we talk to the team.  || 팀과 이야기하기 전에 설정값을 적어 둘게요. (19)  tag=기록 예고 icon=pencil
+     D1: 설정값은 팀에 전달할 때 요긴하게 쓰인답니다. (20)
+     D2: 펌프 화면을 켜면 설정값이 한눈에 보여요. (18)
+     why: I'll write down…은 내가 기록한다는 뜻이고, before we talk to the team은 팀과 이야기하기 전에 값을 정리해 둔다는 순서예요.
+     B* I'll write down your [settings] before we talk to the team.
+     B  I'll write down your [batteries] before we talk to the team.
+     B  I'll write down your [tubes] before we talk to the team.
+     B  I'll write down your [alarms] before we talk to the team.
+     chunks: I'll write down / your settings / before we talk / to the team / .   decoy=<at the desk>
+       ~0: AT THE DESK your settings before we talk to the team .
+       ~1: I'll write down AT THE DESK before we talk to the team .
+       ~2: I'll write down your settings AT THE DESK to the team .
+       ~3: I'll write down your settings before we talk AT THE DESK .
+  ORDER ko=인슐린 펌프 확인 4문장 순서 | why=펌프가 어디 있는지 보게 하고, 부위가 고정됐는지 확인하고, 설정된 기저 주입률을 묻고, 적어 두었다가 팀에 전달한다고 해요. | tag=대화 흐름 icon=compass
+    1. Can you show me where your pump is placed?  (펌프가 어디에 있는지 보여주시겠어요?/위치/magnify)
+    2. Let's check where it's attached and make sure it's secure.  (어디에 붙어 있는지 보고 잘 고정됐는지 볼게요/점검/bandage)
+    3. With that done, what's your current basal rate set to?  (그러면 현재 기저 주입률이 어떻게 설정되어 있나요?/질문/gear)
+    4. I'll write that down before we talk to the team.  (팀과 이야기하기 전에 그걸 적어 둘게요/기록/pencil)
+    swap12: Let's check where it's attached and make sure it's secure. | Can you show me where your pump is placed? | With that done, what's your current basal rate set to? | I'll write that down before we talk to the team.
+    swap23: Can you show me where your pump is placed? | With that done, what's your current basal rate set to? | Let's check where it's attached and make sure it's secure. | I'll write that down before we talk to the team.
+    swap34: Can you show me where your pump is placed? | Let's check where it's attached and make sure it's secure. | I'll write that down before we talk to the team. | With that done, what's your current basal rate set to?
+
+######## S10 상시 스테로이드 복용 | role=patient persona=Barbara Quinn/62y / Female/worried acuity=urgent
+   tagline: I've been on prednisone for years — will I need a stress dose today? | brief: 상시 스테로이드 복용 환자의 스트레스 용량 필요 여부를 확인하세요.
+   keyPhrases: ['How long have you been taking steroids?', "What's your usual daily dose?", "I'll let the team know you may need a stress dose."]
+[10.0] How long have you been taking steroids?  || 스테로이드를 얼마나 오래 복용해 오셨어요? (19)  tag=복용 기간 icon=calendar
+     D1: 스테로이드는 염증을 줄여 주는 약입니다. (18)
+     D2: 복용 기간은 계획을 세우는 기준이 돼요. (17)
+     why: How long have you been …ing?는 지금까지 이어 온 기간을 묻는 틀이에요. 상시 복용 기간은 수술 계획에 쓰여요.
+     B  [How often] have you been taking steroids?
+     B  [How old] have you been taking steroids?
+     B* [How long] have you been taking steroids?
+     B  [How far] have you been taking steroids?
+     chunks: How long / have you been / taking steroids / ?   decoy=<for a week>
+       ~0: FOR A WEEK have you been taking steroids ?
+       ~1: How long FOR A WEEK taking steroids ?
+       ~2: How long have you been FOR A WEEK ?
+[10.1] What's your usual daily dose?  || 평소 매일 드시는 용량이 어떻게 되나요? (17)  tag=용량 질문 icon=pill
+     D1: 용량은 처방전에도 분명히 쓰여 있답니다. (18)
+     D2: 이 약은 오늘 아침에도 챙겨 보는 약품입니다. (19)
+     why: What's your usual …?은 평소 기준을 묻는 틀이에요. usual과 daily로 오늘이 아니라 매일 먹는 양을 짚어요.
+     B  What's your [final] daily dose?
+     B  What's your [first] daily dose?
+     B* What's your [usual] daily dose?
+     B  What's your [largest] daily dose?
+     chunks: What's your usual / daily / dose / ?   decoy=<your last>
+       ~0: YOUR LAST daily dose ?
+       ~1: What's your usual YOUR LAST dose ?
+       ~2: What's your usual daily YOUR LAST ?
+[10.2] I'll let the team know you may need a stress dose.  || 스트레스 용량이 필요할 수도 있다고 팀에 알려 둘게요. (23)  tag=팀 전달 icon=bell
+     D1: 수술은 몸에 상당한 스트레스가 되는 경험이에요. (21)
+     D2: 스트레스 용량은 평소보다 더 드리는 양이에요. (20)
+     why: I'll let the team know는 내가 알리겠다는 약속이에요. may need는 확정이 아니라 가능성을 말해요.
+     B* I'll let the team know you may need a [stress] dose.
+     B  I'll let the team know you may need a [double] dose.
+     B  I'll let the team know you may need a [night] dose.
+     B  I'll let the team know you may need a [spare] dose.
+     chunks: I'll let the team / know / you may need / a stress dose / .   decoy=<with the doctor>
+       ~0: WITH THE DOCTOR know you may need a stress dose .
+       ~1: I'll let the team WITH THE DOCTOR you may need a stress dose .
+       ~2: I'll let the team know WITH THE DOCTOR a stress dose .
+       ~3: I'll let the team know you may need WITH THE DOCTOR .
+[10.3] Tell me which steroid you take and for how long.  || 어떤 스테로이드를 얼마나 오래 드셨는지 말씀해 주세요. (24)  tag=종류와 기간 icon=speech
+     D1: 스테로이드는 먹는 약도 있고 주사로 쓰기도 한답니다. (23)
+     D2: 프레드니손도 스테로이드에 속하는 약품이에요. (21)
+     why: Tell me which … and for how long으로 약 종류와 기간을 한 문장에 묻는 요청이에요.
+     B  Tell me which [vitamin] you take and for how long.
+     B* Tell me which [steroid] you take and for how long.
+     B  Tell me which [antibiotic] you take and for how long.
+     B  Tell me which [painkiller] you take and for how long.
+     chunks: Tell me / which steroid / you take / and for how long / .   decoy=<in the morning>
+       ~0: IN THE MORNING which steroid you take and for how long .
+       ~1: Tell me IN THE MORNING you take and for how long .
+       ~2: Tell me which steroid IN THE MORNING and for how long .
+       ~3: Tell me which steroid you take IN THE MORNING .
+[10.4] Missing a stress dose today could put you at risk.  || 오늘 스트레스 용량을 놓치면 위험해질 수 있어요. (21)  tag=위험 안내 icon=shield
+     D1: 스트레스 용량은 담당 팀이 상황에 맞춰 드려요. (20)
+     D2: 오늘 아침 약 계획은 이미 확인해 두었어요. (18)
+     why: Missing …could put you at risk로 놓쳤을 때의 결과를 밝혀, 팀에 알리는 이유를 환자가 알게 해요.
+     B  [Mixing] a stress dose today could put you at risk.
+     B  [Moving] a stress dose today could put you at risk.
+     B  [Marking] a stress dose today could put you at risk.
+     B* [Missing] a stress dose today could put you at risk.
+     chunks: Missing / a stress dose / today / could put you at risk / .   decoy=<at home>
+       ~0: AT HOME a stress dose today could put you at risk .
+       ~1: Missing AT HOME today could put you at risk .
+       ~2: Missing a stress dose AT HOME could put you at risk .
+       ~3: Missing a stress dose today AT HOME .
+  ORDER ko=상시 스테로이드 확인 4문장 순서 | why=복용 기간을 묻고, 그동안의 평소 용량을 묻고, 스트레스 용량이 필요할 수 있다고 팀에 알린다고 하고, 그 이유를 설명해요. | tag=대화 흐름 icon=compass
+    1. How long have you been taking steroids?  (스테로이드를 얼마나 오래 복용해 오셨어요?/기간/calendar)
+    2. Over that time, what's been your usual daily dose?  (그 기간 동안 평소 매일 드신 용량이 어떻게 되나요?/용량/pill)
+    3. I'll let the team know you may need a stress dose.  (스트레스 용량이 필요할 수도 있다고 팀에 알려 둘게요/알림/bell)
+    4. That's because missing a stress dose today could put you at risk.  (오늘 스트레스 용량을 놓치면 위험해질 수 있어서예요/이유/shield)
+    swap12: Over that time, what's been your usual daily dose? | How long have you been taking steroids? | I'll let the team know you may need a stress dose. | That's because missing a stress dose today could put you at risk.
+    swap23: How long have you been taking steroids? | I'll let the team know you may need a stress dose. | Over that time, what's been your usual daily dose? | That's because missing a stress dose today could put you at risk.
+    swap34: How long have you been taking steroids? | Over that time, what's been your usual daily dose? | That's because missing a stress dose today could put you at risk. | I'll let the team know you may need a stress dose.
+
+######## S11 항혈소판 중단 심장 위험 | role=patient persona=Vincent Russo/67y / Male/anxious acuity=urgent
+   tagline: They told me to stop my heart medicine, but won't that put my heart at risk? | brief: 항혈소판제 중단 시 혈전 위험과 출혈 위험의 균형을 설명하고 확인하세요.
+   keyPhrases: ["I understand you're worried about stopping your heart medicine.", 'The team weighs your clot risk against bleeding during surgery.', 'Let me confirm the plan with your cardiologist and anesthesia.']
+[11.0] I understand you're worried about stopping your heart medicine.  || 심장약을 끊는 게 걱정되신다는 거 이해해요. (19)  tag=공감 icon=faceWorried
+     D1: 심장약을 끊는 게 헷갈리신다는 거 이해해요. (19)
+     D2: 심장약을 끊는 게 화나신다는 거 이해해요. (18)
+     why: I understand …로 먼저 감정을 인정하면 환자가 방어하지 않고 설명을 들어요.
+     B* I understand you're [worried] about stopping your heart medicine.
+     B  I understand you're [angry] about stopping your heart medicine.
+     B  I understand you're [confused] about stopping your heart medicine.
+     B  I understand you're [sorry] about stopping your heart medicine.
+     chunks: I understand / you're worried / about stopping / your heart medicine / .   decoy=<about your medicine>
+       ~0: ABOUT YOUR MEDICINE you're worried about stopping your heart medicine .
+       ~1: I understand ABOUT YOUR MEDICINE about stopping your heart medicine .
+       ~2: I understand you're worried ABOUT YOUR MEDICINE your heart medicine .
+       ~3: I understand you're worried about stopping ABOUT YOUR MEDICINE .
+[11.1] The team weighs your clot risk against bleeding during surgery.  || 팀은 수술 중 혈전 위험과 출혈 위험을 함께 저울질해요. (23)  tag=위험 설명 icon=shield
+     D1: 혈전은 혈관 안에 생기는 굳은 덩어리랍니다. (19)
+     D2: 중간에 생기는 출혈은 팀이 놓치지 않고 지켜봐요. (21)
+     why: weighs … against …로 두 위험을 저울에 올려 놓고 비교한다는 그림을 줘, 중단이 가볍게 정해지지 않았다는 걸 보여 줘요.
+     B  The team weighs your [fever] risk against bleeding during surgery.
+     B  The team weighs your [rash] risk against bleeding during surgery.
+     B* The team weighs your [clot] risk against bleeding during surgery.
+     B  The team weighs your [cough] risk against bleeding during surgery.
+     chunks: The team weighs / your clot risk / against bleeding / during surgery / .   decoy=<and your lungs>
+       ~0: AND YOUR LUNGS your clot risk against bleeding during surgery .
+       ~1: The team weighs AND YOUR LUNGS against bleeding during surgery .
+       ~2: The team weighs your clot risk AND YOUR LUNGS during surgery .
+       ~3: The team weighs your clot risk against bleeding AND YOUR LUNGS .
+[11.2] Let me confirm the plan with your cardiologist and anesthesia.  || 심장내과 선생님과 마취팀에 계획을 확인해 볼게요. (22)  tag=확인 약속 icon=check
+     D1: 심장내과는 심장 질환을 전문으로 보는 과랍니다. (21)
+     D2: 마취팀은 중간에 상태를 쭉 살펴본답니다. (18)
+     why: Let me confirm …with으로 내가 직접 확인하겠다고 말해 환자의 불안을 줄이고, 두 전문과가 함께 본다고 알려요.
+     B  Let me confirm the [bill] with your cardiologist and anesthesia.
+     B* Let me confirm the [plan] with your cardiologist and anesthesia.
+     B  Let me confirm the [form] with your cardiologist and anesthesia.
+     B  Let me confirm the [visit] with your cardiologist and anesthesia.
+     chunks: Let me confirm / the plan / with your cardiologist / and anesthesia / .   decoy=<with the pharmacy>
+       ~0: WITH THE PHARMACY the plan with your cardiologist and anesthesia .
+       ~1: Let me confirm WITH THE PHARMACY with your cardiologist and anesthesia .
+       ~2: Let me confirm the plan WITH THE PHARMACY and anesthesia .
+       ~3: Let me confirm the plan with your cardiologist WITH THE PHARMACY .
+[11.3] It's normal to worry when someone tells you to stop your heart medicine.  || 심장약을 끊으라는 말을 들으면 걱정되는 게 당연해요. (23)  tag=공감 icon=faceWorried
+     D1: 심장약을 끊으라는 말을 들으면 궁금한 게 당연해요. (22)
+     D2: 심장약을 끊으라는 말을 들으면 놀라는 게 당연해요. (22)
+     why: It's normal to …로 걱정하는 게 이상하지 않다고 말해 감정을 정상화해요.
+     B  It's normal to worry when someone tells you to stop your [skin] medicine.
+     B  It's normal to worry when someone tells you to stop your [hair] medicine.
+     B  It's normal to worry when someone tells you to stop your [eye] medicine.
+     B* It's normal to worry when someone tells you to stop your [heart] medicine.
+     chunks: It's normal / to worry / when someone tells you / to stop your heart medicine / .   decoy=<about your heart>
+       ~0: ABOUT YOUR HEART to worry when someone tells you to stop your heart medicine .
+       ~1: It's normal ABOUT YOUR HEART when someone tells you to stop your heart medicine .
+       ~2: It's normal to worry ABOUT YOUR HEART to stop your heart medicine .
+       ~3: It's normal to worry when someone tells you ABOUT YOUR HEART .
+[11.4] I'll check back with your surgeon before we change anything.  || 뭔가 바꾸기 전에 집도의께 다시 확인해 볼게요. (20)  tag=재확인 약속 icon=check
+     D1: 집도의는 직접 메스를 잡는 담당 의사랍니다. (19)
+     D2: 바꾸기 전에 오늘 계획을 한 번 더 살펴요. (17)
+     why: check back with으로 다시 확인하겠다고 하고, before we change anything으로 바꾸기 전에 확인이 먼저라는 순서를 밝혀요.
+     B  I'll check back with your surgeon before we [post] anything.
+     B  I'll check back with your surgeon before we [order] anything.
+     B  I'll check back with your surgeon before we [sign] anything.
+     B* I'll check back with your surgeon before we [change] anything.
+     chunks: I'll check back / with your surgeon / before we / change anything / .   decoy=<after lunch>
+       ~0: AFTER LUNCH with your surgeon before we change anything .
+       ~1: I'll check back AFTER LUNCH before we change anything .
+       ~2: I'll check back with your surgeon AFTER LUNCH change anything .
+       ~3: I'll check back with your surgeon before we AFTER LUNCH .
+  ORDER ko=항혈소판 중단 걱정 4문장 순서 | why=걱정을 인정하고, 혈전과 출혈을 함께 따진다고 설명하고, 심장내과와 마취팀에 확인하겠다고 하고, 바꾸기 전 집도의에게 다시 확인한다고 해요. | tag=대화 흐름 icon=compass
+    1. I understand you're worried about stopping your heart medicine.  (심장약을 끊는 게 걱정되신다는 거 이해해요/공감/faceWorried)
+    2. The team weighs your clot risk against bleeding during surgery.  (팀은 수술 중 혈전 위험과 출혈 위험을 함께 저울질해요/설명/shield)
+    3. For that, let me confirm the plan with your cardiologist and anesthesia.  (그래서 심장내과와 마취팀에 계획을 확인해 볼게요/확인/check)
+    4. I'll check back with your surgeon before we change anything.  (뭔가 바꾸기 전에 집도의께 다시 확인해 볼게요/재확인/check)
+    swap12: The team weighs your clot risk against bleeding during surgery. | I understand you're worried about stopping your heart medicine. | For that, let me confirm the plan with your cardiologist and anesthesia. | I'll check back with your surgeon before we change anything.
+    swap23: I understand you're worried about stopping your heart medicine. | For that, let me confirm the plan with your cardiologist and anesthesia. | The team weighs your clot risk against bleeding during surgery. | I'll check back with your surgeon before we change anything.
+    swap34: I understand you're worried about stopping your heart medicine. | The team weighs your clot risk against bleeding during surgery. | I'll check back with your surgeon before we change anything. | For that, let me confirm the plan with your cardiologist and anesthesia.
+
+######## S12 금식 중 저혈당 증상 | role=patient persona=Theresa Boyd/55y / Female/anxious acuity=urgent
+   tagline: I've been fasting since midnight and now I feel shaky and sweaty. | brief: 금식 중 저혈당 증상을 호소하는 환자를 사정하고 대응하세요.
+   keyPhrases: ["Tell me exactly how you're feeling right now.", "I'm going to check your blood sugar right away.", "Stay with me — we'll treat this quickly if it's low."]
+[12.0] Tell me exactly how you're feeling right now.  || 지금 정확히 어떤 느낌인지 말씀해 주세요. (18)  tag=증상 질문 icon=speech
+     D1: 저는 지금 곁에서 지켜보는 중이에요. (16)
+     D2: 이곳은 대기실이라 챙겨 보기 좋아요. (16)
+     why: Tell me exactly…는 대략이 아닌 정확한 느낌을 알려 달라는 요청이고, right now가 지금 상태를 묻는 시점이에요.
+     B  Tell me exactly how you're [wearing] right now.
+     B  Tell me exactly how you're [hearing] right now.
+     B* Tell me exactly how you're [feeling] right now.
+     B  Tell me exactly how you're [thinking] right now.
+     chunks: Tell me / exactly how / you're feeling / right now / .   decoy=<how long>
+       ~0: HOW LONG exactly how you're feeling right now .
+       ~1: Tell me HOW LONG you're feeling right now .
+       ~2: Tell me exactly how HOW LONG right now .
+       ~3: Tell me exactly how you're feeling HOW LONG .
+[12.1] I'm going to check your blood sugar right away.  || 지금 바로 혈당을 확인해 볼게요. (14)  tag=즉시 확인 icon=lab
+     D1: 혈당은 손가락 끝에서 간단히 재 봐요. (16)
+     D2: 혈당은 아주 빠르게 오르내려요. (14)
+     why: I'm going to…로 하려는 일을 알리고, right away로 기다리지 않고 바로 한다는 걸 보여 줘요.
+     B* I'm going to [check] your blood sugar right away.
+     B  I'm going to [weigh] your blood sugar right away.
+     B  I'm going to [wrap] your blood sugar right away.
+     B  I'm going to [store] your blood sugar right away.
+     chunks: I'm going to / check / your blood sugar / right away / .   decoy=<and sit down>
+       ~0: AND SIT DOWN check your blood sugar right away .
+       ~1: I'm going to AND SIT DOWN your blood sugar right away .
+       ~2: I'm going to check AND SIT DOWN right away .
+       ~3: I'm going to check your blood sugar AND SIT DOWN .
+[12.2] Stay with me — we'll treat this quickly if it's low.  || 제 곁에 계세요 — 낮으면 빠르게 처치할게요. (19)  tag=안심과 처치 icon=shield
+     D1: 혈당이 낮으면 어지러움을 느끼기도 해요. (18)
+     D2: 재 본 값은 나오는 대로 말씀드릴게요. (16)
+     why: Stay with me로 정신을 놓지 말라고 하고, if it's low로 결과에 따라 빠르게 처치할 것을 밝혀요.
+     B  Stay with me — we'll treat this [quietly] if it's low.
+     B* Stay with me — we'll treat this [quickly] if it's low.
+     B  Stay with me — we'll treat this [gently] if it's low.
+     B  Stay with me — we'll treat this [loudly] if it's low.
+     chunks: Stay with me / — we'll treat this / quickly / if it's low / .   decoy=<in a minute>
+       ~0: IN A MINUTE — we'll treat this quickly if it's low .
+       ~1: Stay with me IN A MINUTE quickly if it's low .
+       ~2: Stay with me — we'll treat this IN A MINUTE if it's low .
+       ~3: Stay with me — we'll treat this quickly IN A MINUTE .
+[12.3] Shaky and sweaty can mean your sugar is dropping fast.  || 떨리고 땀나는 건 혈당이 빠르게 떨어지고 있다는 뜻일 수 있어요. (27)  tag=증상 설명 icon=bulb
+     D1: 저혈당이면 심장이 두근거리고 어지러운 분도 많아요. (23)
+     D2: 혈당이 낮으면 배가 고프거나 어지러운 분도 있어요. (22)
+     why: can mean…으로 증상이 무엇을 뜻할 수 있는지 가능성으로 말해, 단정하지 않으면서 이유를 알려요.
+     B  [Thirsty] and sweaty can mean your sugar is dropping fast.
+     B  [Itchy] and sweaty can mean your sugar is dropping fast.
+     B  [Chilly] and sweaty can mean your sugar is dropping fast.
+     B* [Shaky] and sweaty can mean your sugar is dropping fast.
+     chunks: Shaky and sweaty / can mean / your sugar / is dropping fast / .   decoy=<at night>
+       ~0: AT NIGHT can mean your sugar is dropping fast .
+       ~1: Shaky and sweaty AT NIGHT your sugar is dropping fast .
+       ~2: Shaky and sweaty can mean AT NIGHT is dropping fast .
+       ~3: Shaky and sweaty can mean your sugar AT NIGHT .
+[12.4] I'm reporting a low blood sugar to the team right now.  || 지금 바로 낮은 혈당을 팀에 보고할게요. (17)  tag=보고 icon=bell
+     D1: 혈당 값은 곧바로 서식에 올라가요. (15)
+     D2: 팀은 처치 순서를 함께 짜 나가요. (14)
+     why: I'm reporting…으로 지금 하고 있는 일을 현재 진행형으로 말해, 팀에 바로 알려지는 중이라는 걸 보여 줘요.
+     B  I'm [mailing] a low blood sugar to the team right now.
+     B* I'm [reporting] a low blood sugar to the team right now.
+     B  I'm [copying] a low blood sugar to the team right now.
+     B  I'm [filing] a low blood sugar to the team right now.
+     chunks: I'm reporting / a low blood sugar / to the team / right now / .   decoy=<to your doctor>
+       ~0: TO YOUR DOCTOR a low blood sugar to the team right now .
+       ~1: I'm reporting TO YOUR DOCTOR to the team right now .
+       ~2: I'm reporting a low blood sugar TO YOUR DOCTOR right now .
+       ~3: I'm reporting a low blood sugar to the team TO YOUR DOCTOR .
+  ORDER ko=금식 중 저혈당 증상 4문장 순서 | why=지금 느낌을 묻고, 혈당을 바로 확인하고, 증상이 혈당 저하일 수 있다고 설명하고, 낮으면 팀에 바로 보고해요. | tag=대화 흐름 icon=compass
+    1. Tell me exactly how you're feeling right now.  (지금 정확히 어떤 느낌인지 말씀해 주세요/질문/speech)
+    2. I'm going to check your blood sugar right away.  (지금 바로 혈당을 확인해 볼게요/확인/lab)
+    3. That's because shaky and sweaty can mean your sugar is dropping fast.  (떨리고 땀나는 건 혈당이 빠르게 떨어지는 걸 뜻할 수 있어서예요/설명/bulb)
+    4. If it's low, I'm reporting it to the team right now.  (낮으면 지금 바로 팀에 보고할게요/보고/bell)
+    swap12: I'm going to check your blood sugar right away. | Tell me exactly how you're feeling right now. | That's because shaky and sweaty can mean your sugar is dropping fast. | If it's low, I'm reporting it to the team right now.
+    swap23: Tell me exactly how you're feeling right now. | That's because shaky and sweaty can mean your sugar is dropping fast. | I'm going to check your blood sugar right away. | If it's low, I'm reporting it to the team right now.
+    swap34: Tell me exactly how you're feeling right now. | I'm going to check your blood sugar right away. | If it's low, I'm reporting it to the team right now. | That's because shaky and sweaty can mean your sugar is dropping fast.
+
+######## S13 한약·보조제 출혈 위험 | role=patient persona=Diane Nakamura/52y / Female/neutral acuity=routine
+   tagline: I only take some herbal supplements — those don't really count, do they? | brief: 비처방 한약·보조제의 출혈 위험 인자를 다시 확인하세요.
+   keyPhrases: ['Even herbal supplements can matter before surgery.', 'Can you list everything you take, including vitamins and teas?', 'Some of these can increase bleeding, so we need to know.']
+[13.0] Even herbal supplements can matter before surgery.  || 한약이나 보조제도 수술 전에는 중요할 수 있어요. (21)  tag=안내 icon=bulb
+     D1: 보조제 성분은 병 겉면 라벨에 쓰여 있답니다. (19)
+     D2: 한약이나 보조제는 약국 밖에서도 팔아요. (18)
+     why: Even …으로 한약이나 보조제처럼 약이 아니라고 여기기 쉬운 것도 중요하다는 걸 앞세워요.
+     B* Even [herbal] supplements can matter before surgery.
+     B  Even [liquid] supplements can matter before surgery.
+     B  Even [sweet] supplements can matter before surgery.
+     B  Even [bitter] supplements can matter before surgery.
+     chunks: Even herbal supplements / can matter / before surgery / .   decoy=<before lunch>
+       ~0: BEFORE LUNCH can matter before surgery .
+       ~1: Even herbal supplements BEFORE LUNCH before surgery .
+       ~2: Even herbal supplements can matter BEFORE LUNCH .
+[13.1] Can you list everything you take, including vitamins and teas?  || 비타민과 차를 포함해서 드시는 걸 전부 말씀해 주시겠어요? (25)  tag=전체 질문 icon=board
+     D1: 크림과 연고를 포함해서 쓰시는 걸 전부 말씀해 주시겠어요? (25)
+     D2: 비타민과 간식을 포함해서 드시는 걸 전부 말씀해 주시겠어요? (26)
+     why: Can you list everything…은 일부가 아니라 전부를 묻는 틀이에요. including으로 놓치기 쉬운 것을 짚어 줘요.
+     B  Can you list everything you take, including [snacks] and teas?
+     B  Can you list everything you take, including [sodas] and teas?
+     B* Can you list everything you take, including [vitamins] and teas?
+     B  Can you list everything you take, including [candies] and teas?
+     chunks: Can you list everything / you take / , including vitamins / and teas / ?   decoy=<you buy>
+       ~0: YOU BUY you take , including vitamins and teas ?
+       ~1: Can you list everything YOU BUY , including vitamins and teas ?
+       ~2: Can you list everything you take YOU BUY and teas ?
+       ~3: Can you list everything you take , including vitamins YOU BUY ?
+[13.2] Some of these can increase bleeding, so we need to know.  || 이 중 일부는 출혈을 늘릴 수 있어서 알아야 해요. (20)  tag=이유 설명 icon=shield
+     D1: 이 중 일부는 알레르기를 일으킬 수 있어서 알아야 해요. (23)
+     D2: 이 중 일부는 약효를 바꿀 수 있어서 알아야 해요. (20)
+     why: Some of these can …, so …로 먼저 결과를 말하고 so로 묻는 이유를 이어, 질문이 형식이 아니라는 걸 알려요.
+     B  Some of these can increase [swelling], so we need to know.
+     B  Some of these can increase [itching], so we need to know.
+     B* Some of these can increase [bleeding], so we need to know.
+     B  Some of these can increase [sweating], so we need to know.
+     chunks: Some of these / can increase bleeding / , so we need / to know / .   decoy=<in your tea>
+       ~0: IN YOUR TEA can increase bleeding , so we need to know .
+       ~1: Some of these IN YOUR TEA , so we need to know .
+       ~2: Some of these can increase bleeding IN YOUR TEA to know .
+       ~3: Some of these can increase bleeding , so we need IN YOUR TEA .
+[13.3] Please tell me about any teas, oils, or vitamins you use at home.  || 집에서 드시는 차, 오일, 비타민이 있으면 말씀해 주세요. (25)  tag=구체 질문 icon=speech
+     D1: 집에서 드시는 차, 크림, 비타민이 있으면 말씀해 주세요. (25)
+     D2: 집에서 드시는 차, 오일, 주스가 있으면 말씀해 주세요. (24)
+     why: any teas, oils, or vitamins처럼 예를 들어 주면 환자가 자기가 먹는 것이 해당되는지 떠올리기 쉬워요.
+     B  Please tell me about any teas, [creams], or vitamins you use at home.
+     B  Please tell me about any teas, [gums], or vitamins you use at home.
+     B  Please tell me about any teas, [soups], or vitamins you use at home.
+     B* Please tell me about any teas, [oils], or vitamins you use at home.
+     chunks: Please tell me / about any teas, oils / , or vitamins / you use at home / .   decoy=<on your skin>
+       ~0: ON YOUR SKIN about any teas, oils , or vitamins you use at home .
+       ~1: Please tell me ON YOUR SKIN , or vitamins you use at home .
+       ~2: Please tell me about any teas, oils ON YOUR SKIN you use at home .
+       ~3: Please tell me about any teas, oils , or vitamins ON YOUR SKIN .
+[13.4] I'll write down anything that raises your bleeding risk.  || 출혈 위험을 높이는 게 있으면 적어 둘게요. (18)  tag=기록 예고 icon=pencil
+     D1: 정리한 목록은 팀에 그대로 넘어가요. (16)
+     D2: 보조제 이름은 병에 적힌 대로 옮겨 둬요. (17)
+     why: I'll write down…으로 내가 기록한다는 걸 알리고, raises your bleeding risk로 어떤 것을 적는지 기준을 밝혀요.
+     B  I'll [hand out] anything that raises your bleeding risk.
+     B* I'll [write down] anything that raises your bleeding risk.
+     B  I'll [pick up] anything that raises your bleeding risk.
+     B  I'll [carry off] anything that raises your bleeding risk.
+     chunks: I'll write down / anything / that raises / your bleeding risk / .   decoy=<your name>
+       ~0: YOUR NAME anything that raises your bleeding risk .
+       ~1: I'll write down YOUR NAME that raises your bleeding risk .
+       ~2: I'll write down anything YOUR NAME your bleeding risk .
+       ~3: I'll write down anything that raises YOUR NAME .
+  ORDER ko=한약·보조제 확인 4문장 순서 | why=보조제도 중요하다고 알리고, 드시는 걸 전부 묻고, 출혈을 늘릴 수 있다고 이유를 말하고, 그런 것을 적어 두겠다고 해요. | tag=대화 흐름 icon=compass
+    1. Even herbal supplements can matter before surgery.  (한약이나 보조제도 수술 전에는 중요할 수 있어요/안내/bulb)
+    2. Can you list everything you take, including vitamins and teas?  (비타민과 차를 포함해서 드시는 걸 전부 말씀해 주시겠어요?/질문/board)
+    3. Some of these can increase bleeding, so we need to know.  (이 중 일부는 출혈을 늘릴 수 있어서 알아야 해요/이유/shield)
+    4. I'll write down whatever you tell me that raises your bleeding risk.  (말씀하신 것 중 출혈 위험을 높이는 건 적어 둘게요/기록/pencil)
+    swap12: Can you list everything you take, including vitamins and teas? | Even herbal supplements can matter before surgery. | Some of these can increase bleeding, so we need to know. | I'll write down whatever you tell me that raises your bleeding risk.
+    swap23: Even herbal supplements can matter before surgery. | Some of these can increase bleeding, so we need to know. | Can you list everything you take, including vitamins and teas? | I'll write down whatever you tell me that raises your bleeding risk.
+    swap34: Even herbal supplements can matter before surgery. | Can you list everything you take, including vitamins and teas? | I'll write down whatever you tell me that raises your bleeding risk. | Some of these can increase bleeding, so we need to know.
+
+######## S14 약물 중단 지시 미이행 | role=colleague persona=Dr. Alan Reyes/마취과 의사/neutral acuity=urgent
+   tagline: Heads up — bed 4 took his full dose of apixaban this morning; the hold order wasn't followed. | brief: 중단 지시가 이행되지 않은 사실을 발견해 팀에 보고하세요.
+   keyPhrases: ["The patient in bed 4 didn't hold his blood thinner as ordered.", 'He took a full dose about six hours ago.', 'I wanted to flag this before the case moves forward.']
+[14.0] The patient in bed 4 didn't hold his blood thinner as ordered.  || 4번 침상 환자분이 지시대로 항응고제를 중단하지 않으셨어요. (27)  tag=상황 보고 icon=siren
+     D1: 중단 지시는 전날에 미리 안내를 드렸던 것이랍니다. (22)
+     D2: 그분은 오늘 일정에 잡혀 대기실에서 기다리는 분이에요. (24)
+     why: The patient in bed 4…로 누구 이야기인지 먼저 밝히고, didn't hold … as ordered로 무엇이 지시와 달랐는지 사실만 말해요.
+     B* The patient in bed 4 didn't hold his blood thinner as [ordered].
+     B  The patient in bed 4 didn't hold his blood thinner as [printed].
+     B  The patient in bed 4 didn't hold his blood thinner as [labeled].
+     B  The patient in bed 4 didn't hold his blood thinner as [wished].
+     chunks: The patient / in bed 4 / didn't hold / his blood thinner / as ordered / .   decoy=<in bed 6>
+       ~0: IN BED 6 in bed 4 didn't hold his blood thinner as ordered .
+       ~1: The patient IN BED 6 didn't hold his blood thinner as ordered .
+       ~2: The patient in bed 4 IN BED 6 his blood thinner as ordered .
+       ~3: The patient in bed 4 didn't hold IN BED 6 as ordered .
+       ~4: The patient in bed 4 didn't hold his blood thinner IN BED 6 .
+[14.1] He took a full dose about six hours ago.  || 약 여섯 시간 전에 전체 용량을 복용하셨어요. (19)  tag=사실 보고 icon=pill
+     D1: 항응고제 용량은 약병 라벨에 표기돼요. (17)
+     D2: 복용 뒤에도 성분은 한동안 몸에 남아요. (17)
+     why: took a full dose about six hours ago처럼 무엇을 얼마나 언제 했는지 숫자로 말하면 판단 근거가 돼요.
+     B  He [lost] a full dose about six hours ago.
+     B* He [took] a full dose about six hours ago.
+     B  He [dropped] a full dose about six hours ago.
+     B  He [spilled] a full dose about six hours ago.
+     chunks: He took / a full dose / about six hours / ago / .   decoy=<a day later>
+       ~0: A DAY LATER a full dose about six hours ago .
+       ~1: He took A DAY LATER about six hours ago .
+       ~2: He took a full dose A DAY LATER ago .
+       ~3: He took a full dose about six hours A DAY LATER .
+[14.2] I wanted to flag this before the case moves forward.  || 수술 건이 진행되기 전에 이걸 알리고 싶었어요. (20)  tag=보고 목적 icon=bell
+     D1: 수술 건은 오늘 일정에 이미 포함됩니다. (17)
+     D2: 알린 사항은 차트로 그대로 옮겨 둔답니다. (18)
+     why: I wanted to flag this로 지금 알리는 이유를 밝혀 비난이 아닌 안전 목적임을 보여 줘요. before the case moves forward는 진행 전이라는 시점이에요.
+     B* I wanted to [flag] this before the case moves forward.
+     B  I wanted to [fix] this before the case moves forward.
+     B  I wanted to [file] this before the case moves forward.
+     B  I wanted to [fold] this before the case moves forward.
+     chunks: I wanted / to flag this / before the case / moves forward / .   decoy=<after the case>
+       ~0: AFTER THE CASE to flag this before the case moves forward .
+       ~1: I wanted AFTER THE CASE before the case moves forward .
+       ~2: I wanted to flag this AFTER THE CASE moves forward .
+       ~3: I wanted to flag this before the case AFTER THE CASE .
+[14.3] Let's confirm exactly when he took his last dose.  || 마지막 복용이 정확히 언제였는지 확인해 봐요. (20)  tag=확인 제안 icon=check
+     D1: 복용 시점은 이후 판단에 쓰이는 정보예요. (18)
+     D2: 정확한 때는 본인 기억에 많이 달렸어요. (17)
+     why: Let's…로 함께 하자고 제안해, 보고한 뒤 부족한 정보를 같이 채우자는 협조 톤을 만들어요.
+     B  Let's [dispute] exactly when he took his last dose.
+     B  Let's [debate] exactly when he took his last dose.
+     B  Let's [bet] exactly when he took his last dose.
+     B* Let's [confirm] exactly when he took his last dose.
+     chunks: Let's confirm / exactly when / he took / his last dose / .   decoy=<with the nurse>
+       ~0: WITH THE NURSE exactly when he took his last dose .
+       ~1: Let's confirm WITH THE NURSE he took his last dose .
+       ~2: Let's confirm exactly when WITH THE NURSE his last dose .
+       ~3: Let's confirm exactly when he took WITH THE NURSE .
+[14.4] I'll report this to the surgeon and anesthesia right now.  || 지금 바로 집도의와 마취팀에 보고할게요. (18)  tag=즉시 보고 icon=siren
+     D1: 마취팀은 중간에 호흡과 혈압을 살펴요. (17)
+     D2: 보고를 올린 시점은 기록지에 옮겨 둡니다. (18)
+     why: I'll report this …right now로 곧바로 올리겠다고 해 미루지 않는다는 걸 분명히 해요.
+     B  I'll [post] this to the surgeon and anesthesia right now.
+     B  I'll [wrap] this to the surgeon and anesthesia right now.
+     B* I'll [report] this to the surgeon and anesthesia right now.
+     B  I'll [sort] this to the surgeon and anesthesia right now.
+     chunks: I'll report this / to the surgeon / and anesthesia / right now / .   decoy=<in a while>
+       ~0: IN A WHILE to the surgeon and anesthesia right now .
+       ~1: I'll report this IN A WHILE and anesthesia right now .
+       ~2: I'll report this to the surgeon IN A WHILE right now .
+       ~3: I'll report this to the surgeon and anesthesia IN A WHILE .
+  ORDER ko=항응고제 중단 지시 미이행 4문장 순서 | why=누가 지시를 안 지켰는지 말하고, 복용 내용을 알리고, 집도의와 마취팀에 바로 보고하겠다고 한 뒤, 정확한 복용 시각을 확인해요. | tag=대화 흐름 icon=compass
+    1. The patient in bed 4 didn't hold his blood thinner as ordered.  (4번 침상 환자분이 지시대로 항응고제를 중단하지 않으셨어요/보고/siren)
+    2. He took a full dose about six hours ago.  (약 여섯 시간 전에 전체 용량을 복용하셨어요/사실/pill)
+    3. I'll report this to the surgeon and anesthesia right now.  (지금 바로 집도의와 마취팀에 보고할게요/보고/bell)
+    4. After I report this, let's confirm exactly when he took that dose.  (보고한 뒤에 그 복용이 정확히 언제였는지 확인해 봐요/확인/check)
+    swap12: He took a full dose about six hours ago. | The patient in bed 4 didn't hold his blood thinner as ordered. | I'll report this to the surgeon and anesthesia right now. | After I report this, let's confirm exactly when he took that dose.
+    swap23: The patient in bed 4 didn't hold his blood thinner as ordered. | I'll report this to the surgeon and anesthesia right now. | He took a full dose about six hours ago. | After I report this, let's confirm exactly when he took that dose.
+    swap34: The patient in bed 4 didn't hold his blood thinner as ordered. | He took a full dose about six hours ago. | After I report this, let's confirm exactly when he took that dose. | I'll report this to the surgeon and anesthesia right now.
+
+######## S15 항응고제 미중단 응급 출혈 | role=colleague persona=Dr. Priya Nair/마취과 의사/neutral acuity=critical
+   tagline: He never stopped his warfarin and now he's oozing everywhere — can we get the reversal agent ready? | brief: 항응고제 미중단 환자의 출혈에 대비해 역전제를 긴급 준비하세요.
+   keyPhrases: ["He didn't hold his warfarin and he's bleeding more than expected.", 'Can we get vitamin K and reversal agent to the room now?', "I'll draw a stat coag panel and stay on it."]
+[15.0] He didn't hold his warfarin and he's bleeding more than expected.  || 와파린을 중단하지 않으셨고, 예상보다 출혈이 많아요. (24)  tag=상황 보고 icon=siren
+     D1: 와파린은 혈액이 굳는 속도를 늦추는 약입니다. (20)
+     D2: 진행되는 동안 출혈량을 쉬지 않고 계속 재 봅니다. (21)
+     why: didn't hold로 지시를 지키지 않았다는 사실과 bleeding more than expected로 지금 상태를 한 문장에 묶어 알려요.
+     B  He didn't hold his warfarin and he's [sweating] more than expected.
+     B  He didn't hold his warfarin and he's [coughing] more than expected.
+     B* He didn't hold his warfarin and he's [bleeding] more than expected.
+     B  He didn't hold his warfarin and he's [shaking] more than expected.
+     chunks: He didn't hold / his warfarin / and he's bleeding / more than expected / .   decoy=<and he's nauseous>
+       ~0: AND HE'S NAUSEOUS his warfarin and he's bleeding more than expected .
+       ~1: He didn't hold AND HE'S NAUSEOUS and he's bleeding more than expected .
+       ~2: He didn't hold his warfarin AND HE'S NAUSEOUS more than expected .
+       ~3: He didn't hold his warfarin and he's bleeding AND HE'S NAUSEOUS .
+[15.1] Can we get vitamin K and reversal agent to the room now?  || 지금 비타민 K와 역전제를 방으로 가져올 수 있을까요? (23)  tag=긴급 요청 icon=siren
+     D1: 비타민 K는 와파린 효과를 되돌릴 때 쓰는 약입니다. (22)
+     D2: 역전제는 다른 약의 효과를 반대로 되돌리는 약품이에요. (24)
+     why: Can we…?로 팀 전체의 일로 묻는 요청형이에요. 간호사가 직접 정하지 않고 필요한 것을 청해요.
+     B  Can we get vitamin K and reversal agent to the [lab] now?
+     B  Can we get vitamin K and reversal agent to the [lobby] now?
+     B  Can we get vitamin K and reversal agent to the [desk] now?
+     B* Can we get vitamin K and reversal agent to the [room] now?
+     chunks: Can we get / vitamin K / and reversal agent / to the room / now / ?   decoy=<to the cart>
+       ~0: TO THE CART vitamin K and reversal agent to the room now ?
+       ~1: Can we get TO THE CART and reversal agent to the room now ?
+       ~2: Can we get vitamin K TO THE CART to the room now ?
+       ~3: Can we get vitamin K and reversal agent TO THE CART now ?
+       ~4: Can we get vitamin K and reversal agent to the room TO THE CART ?
+[15.2] I'll draw a stat coag panel and stay on it.  || 응고 패널을 즉시 뽑고 계속 지켜볼게요. (17)  tag=즉시 시행 icon=lab
+     D1: 응고 패널은 혈액이 굳는 시간을 재요. (16)
+     D2: 채혈 결과는 팀에 곧장 전해져요. (14)
+     why: I'll draw …and stay on it으로 내가 검사를 하고 결과를 놓치지 않겠다는 두 가지를 약속해요.
+     B* I'll [draw] a stat coag panel and stay on it.
+     B  I'll [read] a stat coag panel and stay on it.
+     B  I'll [hold] a stat coag panel and stay on it.
+     B  I'll [wipe] a stat coag panel and stay on it.
+     chunks: I'll draw / a stat coag panel / and stay / on it / .   decoy=<and a gas>
+       ~0: AND A GAS a stat coag panel and stay on it .
+       ~1: I'll draw AND A GAS and stay on it .
+       ~2: I'll draw a stat coag panel AND A GAS on it .
+       ~3: I'll draw a stat coag panel and stay AND A GAS .
+[15.3] He's bleeding more than we expected for this case.  || 이번 수술 건에서 예상보다 출혈이 더 많아요. (19)  tag=상황 보고 icon=siren
+     D1: 건마다 예상 출혈량은 서로 다르게 잡아요. (18)
+     D2: 출혈량은 거즈 무게와 흡인으로 가늠해요. (18)
+     why: more than we expected로 예상과의 차이를 말해 지금 상태가 평소와 다르다는 걸 알려요.
+     B  He's bleeding more than we [hoped] for this case.
+     B* He's bleeding more than we [expected] for this case.
+     B  He's bleeding more than we [needed] for this case.
+     B  He's bleeding more than we [ordered] for this case.
+     chunks: He's bleeding / more than / we expected / for this case / .   decoy=<in the room>
+       ~0: IN THE ROOM more than we expected for this case .
+       ~1: He's bleeding IN THE ROOM we expected for this case .
+       ~2: He's bleeding more than IN THE ROOM for this case .
+       ~3: He's bleeding more than we expected IN THE ROOM .
+[15.4] Let's get blood products ready in case we need them fast.  || 급하게 필요할 수 있으니 혈액 제제를 준비해 둘게요. (22)  tag=준비 요청 icon=bell
+     D1: 혈액 제제는 혈액은행에서 맞춰서 보내 줘요. (19)
+     D2: 혈액형이 맞는지 꼭 살핀 다음에 사용해요. (18)
+     why: in case we need them fast로 아직 필요하다고 확정하지 않았지만 준비해 둔다는 이유를 밝혀요.
+     B  Let's get blood products [clean] in case we need them fast.
+     B  Let's get blood products [dry] in case we need them fast.
+     B  Let's get blood products [quiet] in case we need them fast.
+     B* Let's get blood products [ready] in case we need them fast.
+     chunks: Let's get / blood products / ready / in case we need them / fast / .   decoy=<if it stops>
+       ~0: IF IT STOPS blood products ready in case we need them fast .
+       ~1: Let's get IF IT STOPS ready in case we need them fast .
+       ~2: Let's get blood products IF IT STOPS in case we need them fast .
+       ~3: Let's get blood products ready IF IT STOPS fast .
+       ~4: Let's get blood products ready in case we need them IF IT STOPS .
+  ORDER ko=항응고제 미중단 응급 출혈 4문장 순서 | why=상태를 보고하고, 지금 필요한 약을 요청하고, 응고 검사를 바로 뽑겠다고 하고, 혈액 제제 준비를 청해요. | tag=대화 흐름 icon=compass
+    1. He didn't hold his warfarin and he's bleeding more than expected.  (와파린을 중단하지 않으셨고, 예상보다 출혈이 많아요/보고/siren)
+    2. Can we get vitamin K and reversal agent to the room now?  (지금 비타민 K와 역전제를 방으로 가져올 수 있을까요?/요청/bell)
+    3. In the meantime, I'll draw a stat coag panel and stay on it.  (그동안 응고 패널을 즉시 뽑고 계속 지켜볼게요/검사/lab)
+    4. Let's get blood products ready in case the panel shows we need them fast.  (검사 결과 급히 필요할 수 있으니 혈액 제제를 준비해 둘게요/준비/bell)
+    swap12: Can we get vitamin K and reversal agent to the room now? | He didn't hold his warfarin and he's bleeding more than expected. | In the meantime, I'll draw a stat coag panel and stay on it. | Let's get blood products ready in case the panel shows we need them fast.
+    swap23: He didn't hold his warfarin and he's bleeding more than expected. | In the meantime, I'll draw a stat coag panel and stay on it. | Can we get vitamin K and reversal agent to the room now? | Let's get blood products ready in case the panel shows we need them fast.
+    swap34: He didn't hold his warfarin and he's bleeding more than expected. | Can we get vitamin K and reversal agent to the room now? | Let's get blood products ready in case the panel shows we need them fast. | In the meantime, I'll draw a stat coag panel and stay on it.
+
+######## S16 심한 고혈당·DKA 의심 | role=colleague persona=Dr. Mark Ellison/마취과 의사/neutral acuity=critical
+   tagline: His sugar is over 400 and he's got ketones — I think we should hold the case. | brief: DKA가 의심되는 고혈당 환자의 수술 보류를 팀과 논의하세요.
+   keyPhrases: ["His glucose is over 400 with ketones and he's breathing fast.", "I'm concerned this could be DKA.", 'Should we hold the case and start treatment first?']
+[16.0] His glucose is over 400 with ketones and he's breathing fast.  || 혈당이 400을 넘고 케톤도 있고 숨을 빠르게 쉬고 있어요. (25)  tag=상황 보고 icon=chartup
+     D1: 케톤은 몸이 지방을 태울 때 생기는 물질이에요. (20)
+     D2: 빠른 호흡은 몸이 산을 내보내려는 반응일 수도 있죠. (22)
+     why: with ketones and he's breathing fast처럼 수치와 증상을 이어 붙여 한 환자의 상태를 한 번에 보고해요.
+     B  His glucose is over 400 with [fever] and he's breathing fast.
+     B* His glucose is over 400 with [ketones] and he's breathing fast.
+     B  His glucose is over 400 with [chills] and he's breathing fast.
+     B  His glucose is over 400 with [rash] and he's breathing fast.
+     chunks: His glucose is over 400 / with ketones / and he's breathing / fast / .   decoy=<in his chart>
+       ~0: IN HIS CHART with ketones and he's breathing fast .
+       ~1: His glucose is over 400 IN HIS CHART and he's breathing fast .
+       ~2: His glucose is over 400 with ketones IN HIS CHART fast .
+       ~3: His glucose is over 400 with ketones and he's breathing IN HIS CHART .
+[16.1] I'm concerned this could be DKA.  || 이게 DKA일까 봐 걱정돼요. (13)  tag=우려 전달 icon=faceWorried
+     D1: DKA는 당뇨의 합병증이에요. (14)
+     D2: 케톤은 소변으로도 재 보곤 한답니다. (16)
+     why: I'm concerned…는 단정하지 않고 걱정하는 마음을 말하는 완곡한 표현이에요. could be가 확정이 아닌 가능성을 나타내요.
+     B  I'm [curious] this could be DKA.
+     B  I'm [confused] this could be DKA.
+     B* I'm [concerned] this could be DKA.
+     B  I'm [careless] this could be DKA.
+     chunks: I'm concerned / this could be / DKA / .   decoy=<about this case>
+       ~0: ABOUT THIS CASE this could be DKA .
+       ~1: I'm concerned ABOUT THIS CASE DKA .
+       ~2: I'm concerned this could be ABOUT THIS CASE .
+[16.2] Should we hold the case and start treatment first?  || 수술 건을 보류하고 먼저 치료를 시작할까요? (19)  tag=판단 요청 icon=handshake2
+     D1: 보류는 잠깐 뒤로 미룬다는 뜻이랍니다. (17)
+     D2: 치료는 혈당과 수분 균형을 되돌리는 거예요. (19)
+     why: Should we…?로 간호사가 결정하지 않고 팀에 물어요. 보류와 치료 시작을 함께 묻는 요청형이에요.
+     B* Should we hold the case and start [treatment] first?
+     B  Should we hold the case and start [paperwork] first?
+     B  Should we hold the case and start [lunch] first?
+     B  Should we hold the case and start [cleaning] first?
+     chunks: Should we hold / the case / and start / treatment first / ?   decoy=<and wait>
+       ~0: AND WAIT the case and start treatment first ?
+       ~1: Should we hold AND WAIT and start treatment first ?
+       ~2: Should we hold the case AND WAIT treatment first ?
+       ~3: Should we hold the case and start AND WAIT ?
+[16.3] I want the team to know about his glucose and ketones right away.  || 혈당과 케톤에 대해 팀이 바로 알았으면 해요. (19)  tag=즉시 공유 icon=bell
+     D1: 혈당과 케톤 수치를 한 장에 모아 정리해요. (18)
+     D2: 케톤 수치는 치료 방향을 잡는 데 도움이 돼요. (19)
+     why: I want the team to know…로 알리고 싶은 내용을 직접 밝히고, right away로 미루지 않는다는 점을 분명히 해요.
+     B  I want the team to know about his [weight] and ketones right away.
+     B  I want the team to know about his [height] and ketones right away.
+     B  I want the team to know about his [age] and ketones right away.
+     B* I want the team to know about his [glucose] and ketones right away.
+     chunks: I want the team / to know / about his glucose / and ketones / right away / .   decoy=<about the visit>
+       ~0: ABOUT THE VISIT to know about his glucose and ketones right away .
+       ~1: I want the team ABOUT THE VISIT about his glucose and ketones right away .
+       ~2: I want the team to know ABOUT THE VISIT and ketones right away .
+       ~3: I want the team to know about his glucose ABOUT THE VISIT right away .
+       ~4: I want the team to know about his glucose and ketones ABOUT THE VISIT .
+[16.4] Let's decide together whether to treat first or proceed to surgery.  || 먼저 치료할지 수술로 진행할지 함께 결정해요. (20)  tag=함께 결정 icon=handshake2
+     D1: 진행 여부는 의사 선생님들이 판단해요. (17)
+     D2: 상태가 안정되어야 일정을 이어 간답니다. (18)
+     why: Let's decide together…로 결정이 한 사람의 몫이 아니라 팀의 몫임을 말해요. whether A or B로 두 길을 나란히 놓아요.
+     B* Let's [decide] together whether to treat first or proceed to surgery.
+     B  Let's [debate] together whether to treat first or proceed to surgery.
+     B  Let's [vote] together whether to treat first or proceed to surgery.
+     B  Let's [bet] together whether to treat first or proceed to surgery.
+     chunks: Let's decide together / whether to treat / first / or proceed to surgery / .   decoy=<at lunch>
+       ~0: AT LUNCH whether to treat first or proceed to surgery .
+       ~1: Let's decide together AT LUNCH first or proceed to surgery .
+       ~2: Let's decide together whether to treat AT LUNCH or proceed to surgery .
+       ~3: Let's decide together whether to treat first AT LUNCH .
+  ORDER ko=DKA 의심 4문장 순서 | why=수치와 증상을 보고하고, DKA가 걱정된다고 말하고, 팀이 바로 알아야 한다고 하고, 보류하고 치료할지 묻는 순서예요. | tag=대화 흐름 icon=compass
+    1. His glucose is over 400 with ketones and he's breathing fast.  (혈당이 400을 넘고 케톤도 있고 숨을 빠르게 쉬고 있어요/보고/chartup)
+    2. I'm concerned this could be DKA.  (이게 DKA일까 봐 걱정돼요/우려/faceWorried)
+    3. I want the team to know about his glucose and ketones right away.  (혈당과 케톤에 대해 팀이 바로 알았으면 해요/공유/bell)
+    4. With the team told, should we hold the case and start treatment first?  (팀에 알렸으니 보류하고 먼저 치료를 시작할까요?/요청/handshake2)
+    swap12: I'm concerned this could be DKA. | His glucose is over 400 with ketones and he's breathing fast. | I want the team to know about his glucose and ketones right away. | With the team told, should we hold the case and start treatment first?
+    swap23: His glucose is over 400 with ketones and he's breathing fast. | I want the team to know about his glucose and ketones right away. | I'm concerned this could be DKA. | With the team told, should we hold the case and start treatment first?
+    swap34: His glucose is over 400 with ketones and he's breathing fast. | I'm concerned this could be DKA. | With the team told, should we hold the case and start treatment first? | I want the team to know about his glucose and ketones right away.
+
+######## S17 저혈당 의식 저하 | role=colleague persona=Jordan Blake/순회간호사/neutral acuity=critical
+   tagline: Her sugar just came back at 38 and she's barely responding — I need help here. | brief: 저혈당으로 의식이 저하된 환자에게 응급 처치를 시행하세요.
+   keyPhrases: ["Her blood sugar is 38 and she's not responding well.", 'Can we push D50 and recheck in a few minutes?', 'I need another set of hands right now.']
+[17.0] Her blood sugar is 38 and she's not responding well.  || 혈당이 38이고 반응이 좋지 않아요. (16)  tag=상황 보고 icon=siren
+     D1: 혈당 38은 아주 낮은 수치랍니다. (15)
+     D2: 반응이 떨어지면 도움이 필요하죠. (15)
+     why: and she's not responding well로 수치와 반응 상태를 한 문장에 묶어 심각함을 바로 전해요.
+     B  Her blood sugar is 38 and she's not [walking] well.
+     B  Her blood sugar is 38 and she's not [hearing] well.
+     B* Her blood sugar is 38 and she's not [responding] well.
+     B  Her blood sugar is 38 and she's not [moving] well.
+     chunks: Her blood sugar is 38 / and she's not / responding / well / .   decoy=<and she's cold>
+       ~0: AND SHE'S COLD and she's not responding well .
+       ~1: Her blood sugar is 38 AND SHE'S COLD responding well .
+       ~2: Her blood sugar is 38 and she's not AND SHE'S COLD well .
+       ~3: Her blood sugar is 38 and she's not responding AND SHE'S COLD .
+[17.1] Can we push D50 and recheck in a few minutes?  || D50을 주입하고 몇 분 뒤에 재확인할 수 있을까요? (22)  tag=처치 요청 icon=siren
+     D1: D50은 포도당을 정맥으로 빠르게 넣는 약입니다. (22)
+     D2: 재확인은 처치가 통했는지 보는 과정이에요. (19)
+     why: Can we push …?로 팀에 요청하는 틀이고, recheck로 처치 뒤 확인까지 묶어 말해요.
+     B  Can we push D50 and [record] in a few minutes?
+     B* Can we push D50 and [recheck] in a few minutes?
+     B  Can we push D50 and [reread] in a few minutes?
+     B  Can we push D50 and [report] in a few minutes?
+     chunks: Can we push / D50 / and recheck / in a few minutes / ?   decoy=<in the hall>
+       ~0: IN THE HALL D50 and recheck in a few minutes ?
+       ~1: Can we push IN THE HALL and recheck in a few minutes ?
+       ~2: Can we push D50 IN THE HALL in a few minutes ?
+       ~3: Can we push D50 and recheck IN THE HALL ?
+[17.2] I need another set of hands right now.  || 지금 바로 도와줄 손이 하나 더 필요해요. (17)  tag=도움 요청 icon=siren
+     D1: 저혈당 처치는 여럿이 나눠 맡죠. (14)
+     D2: 도움 요청은 크게 소리 내어 하죠. (14)
+     why: another set of hands는 사람이 한 명 더 필요하다는 관용 표현이고, right now가 급하다는 걸 보여 줘요.
+     B* I need another set of [hands] right now.
+     B  I need another set of [chairs] right now.
+     B  I need another set of [charts] right now.
+     B  I need another set of [pens] right now.
+     chunks: I need / another set / of hands / right now / .   decoy=<in a bit>
+       ~0: IN A BIT another set of hands right now .
+       ~1: I need IN A BIT of hands right now .
+       ~2: I need another set IN A BIT right now .
+       ~3: I need another set of hands IN A BIT .
+[17.3] She's barely responding, and that worries me.  || 거의 반응이 없으셔서 걱정돼요. (14)  tag=우려 전달 icon=faceWorried
+     D1: 의식이 흐려지는 건 위험 신호예요. (15)
+     D2: 반응이 떨어지면 계속 지켜봐야 해요. (16)
+     why: that worries me로 내 걱정을 밝혀 지금 상태가 평소와 다르다는 신호를 줘요. barely는 거의 ~않는다는 뜻이에요.
+     B  She's [slowly] responding, and that worries me.
+     B  She's [softly] responding, and that worries me.
+     B* She's [barely] responding, and that worries me.
+     B  She's [badly] responding, and that worries me.
+     chunks: She's barely responding / , and that / worries me / .   decoy=<on her side>
+       ~0: ON HER SIDE , and that worries me .
+       ~1: She's barely responding ON HER SIDE worries me .
+       ~2: She's barely responding , and that ON HER SIDE .
+[17.4] Let's recheck her sugar right after we give the D50.  || D50을 준 직후에 혈당을 재확인해 봐요. (18)  tag=재확인 제안 icon=check
+     D1: 혈당 값은 처치 뒤에 다시 체크해요. (15)
+     D2: 재확인은 혈당이 올랐는지 살피는 과정이에요. (20)
+     why: right after we give…로 처치 직후에 다시 잰다는 순서를 밝혀 처치 효과를 확인하게 해요.
+     B  Let's recheck her sugar right after we [draw] the D50.
+     B  Let's recheck her sugar right after we [label] the D50.
+     B  Let's recheck her sugar right after we [carry] the D50.
+     B* Let's recheck her sugar right after we [give] the D50.
+     chunks: Let's recheck / her sugar / right after / we give the D50 / .   decoy=<in the room>
+       ~0: IN THE ROOM her sugar right after we give the D50 .
+       ~1: Let's recheck IN THE ROOM right after we give the D50 .
+       ~2: Let's recheck her sugar IN THE ROOM we give the D50 .
+       ~3: Let's recheck her sugar right after IN THE ROOM .
+  ORDER ko=저혈당 의식 저하 4문장 순서 | why=혈당과 반응을 보고하고, 반응이 거의 없다고 걱정을 전하고, 도움을 청하고, 포도당 처치와 재확인을 요청해요. | tag=대화 흐름 icon=compass
+    1. Her blood sugar is 38 and she's not responding well.  (혈당이 38이고 반응이 좋지 않아요/보고/siren)
+    2. She's barely responding, and that worries me.  (거의 반응이 없으셔서 걱정돼요/우려/faceWorried)
+    3. I need another set of hands right now.  (지금 바로 도와줄 손이 하나 더 필요해요/도움/siren)
+    4. With extra hands, can we push D50 and recheck in a few minutes?  (사람이 더 있으니 D50을 주입하고 몇 분 뒤에 재확인할 수 있을까요?/요청/bell)
+    swap12: She's barely responding, and that worries me. | Her blood sugar is 38 and she's not responding well. | I need another set of hands right now. | With extra hands, can we push D50 and recheck in a few minutes?
+    swap23: Her blood sugar is 38 and she's not responding well. | I need another set of hands right now. | She's barely responding, and that worries me. | With extra hands, can we push D50 and recheck in a few minutes?
+    swap34: Her blood sugar is 38 and she's not responding well. | She's barely responding, and that worries me. | With extra hands, can we push D50 and recheck in a few minutes? | I need another set of hands right now.
+
+######## S18 이중 항혈소판 스텐트 응급 | role=colleague persona=Dr. Susan Lang/마취과 의사/neutral acuity=urgent
+   tagline: He's on dual antiplatelets for a recent stent — stopping both worries me for stent thrombosis. | brief: 최근 스텐트 환자의 이중 항혈소판제 중단에 따른 혈전 위험에 대응하세요.
+   keyPhrases: ['He had a drug-eluting stent placed just two months ago.', 'Stopping both antiplatelets raises the risk of stent thrombosis.', 'Can we loop in cardiology before we proceed?']
+[18.0] He had a drug-eluting stent placed just two months ago.  || 약물방출 스텐트를 두 달 전에 삽입하셨어요. (19)  tag=병력 보고 icon=stetho
+     D1: 스텐트는 좁아진 혈관을 넓게 유지하는 관이에요. (21)
+     D2: 스텐트를 넣은 뒤에는 응고를 막는 약을 써요. (19)
+     why: just two months ago로 시점을 정확히 말해, 스텐트가 얼마나 최근인지 바로 전달해요.
+     B  He had a drug-eluting stent [checked] just two months ago.
+     B* He had a drug-eluting stent [placed] just two months ago.
+     B  He had a drug-eluting stent [ordered] just two months ago.
+     B  He had a drug-eluting stent [cleaned] just two months ago.
+     chunks: He had / a drug-eluting stent / placed / just two months ago / .   decoy=<in his chart>
+       ~0: IN HIS CHART a drug-eluting stent placed just two months ago .
+       ~1: He had IN HIS CHART placed just two months ago .
+       ~2: He had a drug-eluting stent IN HIS CHART just two months ago .
+       ~3: He had a drug-eluting stent placed IN HIS CHART .
+[18.1] Stopping both antiplatelets raises the risk of stent thrombosis.  || 이중 항혈소판제를 중단하면 스텐트 혈전증 위험이 높아져요. (26)  tag=위험 설명 icon=shield
+     D1: 스텐트 혈전증은 스텐트 안에서 혈액이 굳는 현상이에요. (24)
+     D2: 항혈소판제는 혈소판이 뭉치는 걸 막아 주는 약이죠. (22)
+     why: raises the risk of…로 중단과 위험 사이의 원인과 결과를 간단히 이어 말해요.
+     B  Stopping both antiplatelets raises the [cost] of stent thrombosis.
+     B* Stopping both antiplatelets raises the [risk] of stent thrombosis.
+     B  Stopping both antiplatelets raises the [speed] of stent thrombosis.
+     B  Stopping both antiplatelets raises the [price] of stent thrombosis.
+     chunks: Stopping both antiplatelets / raises the risk / of stent / thrombosis / .   decoy=<of stent bleeding>
+       ~0: OF STENT BLEEDING raises the risk of stent thrombosis .
+       ~1: Stopping both antiplatelets OF STENT BLEEDING of stent thrombosis .
+       ~2: Stopping both antiplatelets raises the risk OF STENT BLEEDING thrombosis .
+       ~3: Stopping both antiplatelets raises the risk of stent OF STENT BLEEDING .
+[18.2] Can we loop in cardiology before we proceed?  || 진행하기 전에 심장내과를 참여시킬 수 있을까요? (21)  tag=참여 요청 icon=handshake2
+     D1: 심장내과는 스텐트 시술을 맡는 과랍니다. (18)
+     D2: 참여시킨다는 건 한자리에서 의논한다는 뜻이에요. (22)
+     why: Can we loop in…?으로 팀에 요청하는 틀이에요. loop in은 대화에 넣어 준다는 구어체예요.
+     B  Can we loop in cardiology before we [depart]?
+     B  Can we loop in cardiology before we [repeat]?
+     B  Can we loop in cardiology before we [retire]?
+     B* Can we loop in cardiology before we [proceed]?
+     chunks: Can we loop in / cardiology / before we proceed / ?   decoy=<with pharmacy>
+       ~0: WITH PHARMACY cardiology before we proceed ?
+       ~1: Can we loop in WITH PHARMACY before we proceed ?
+       ~2: Can we loop in cardiology WITH PHARMACY ?
+[18.3] Tell me exactly when the stent was placed.  || 스텐트를 정확히 언제 삽입했는지 말씀해 주세요. (21)  tag=시기 질문 icon=speech
+     D1: 스텐트 삽입 날짜는 카드에 쓰여 있기도 해요. (19)
+     D2: 삽입 시기에 따라 복용 계획이 바뀌어요. (17)
+     why: Tell me exactly when…은 대략이 아니라 정확한 시기를 요청해요. 시기에 따라 약 계획이 달라져서 정확히 묻는 거예요.
+     B  Tell me [roughly] when the stent was placed.
+     B  Tell me [maybe] when the stent was placed.
+     B* Tell me [exactly] when the stent was placed.
+     B  Tell me [barely] when the stent was placed.
+     chunks: Tell me exactly / when the stent / was placed / .   decoy=<where the stent>
+       ~0: WHERE THE STENT when the stent was placed .
+       ~1: Tell me exactly WHERE THE STENT was placed .
+       ~2: Tell me exactly when the stent WHERE THE STENT .
+[18.4] Let's confirm the plan with cardiology before we change anything.  || 뭔가 바꾸기 전에 심장내과와 계획을 확인해 봐요. (21)  tag=확인 제안 icon=check
+     D1: 계획이 정해지기 전에는 복용을 바꾸지 않아요. (20)
+     D2: 심장내과는 혈관 질환을 맡는 과랍니다. (17)
+     why: Let's confirm…으로 같이 확인하자고 하고, before we change anything으로 먼저 확인하고 바꾼다는 순서를 밝혀요.
+     B* Let's confirm the [plan] with cardiology before we change anything.
+     B  Let's confirm the [bill] with cardiology before we change anything.
+     B  Let's confirm the [form] with cardiology before we change anything.
+     B  Let's confirm the [note] with cardiology before we change anything.
+     chunks: Let's confirm / the plan / with cardiology / before we change anything / .   decoy=<at the desk>
+       ~0: AT THE DESK the plan with cardiology before we change anything .
+       ~1: Let's confirm AT THE DESK with cardiology before we change anything .
+       ~2: Let's confirm the plan AT THE DESK before we change anything .
+       ~3: Let's confirm the plan with cardiology AT THE DESK .
+  ORDER ko=이중 항혈소판 스텐트 4문장 순서 | why=스텐트 시기를 알리고, 중단하면 위험이 커진다고 설명하고, 심장내과를 참여시키자고 하고, 바꾸기 전에 계획을 확인해요. | tag=대화 흐름 icon=compass
+    1. He had a drug-eluting stent placed just two months ago.  (약물방출 스텐트를 두 달 전에 삽입하셨어요/병력/stetho)
+    2. Stopping both antiplatelets raises the risk of stent thrombosis.  (이중 항혈소판제를 중단하면 스텐트 혈전증 위험이 높아져요/위험/shield)
+    3. Can we loop in cardiology before we proceed?  (진행하기 전에 심장내과를 참여시킬 수 있을까요?/요청/handshake2)
+    4. With them involved, let's confirm the plan before we change anything.  (그분들이 함께하니 바꾸기 전에 계획을 확인해 봐요/확인/check)
+    swap12: Stopping both antiplatelets raises the risk of stent thrombosis. | He had a drug-eluting stent placed just two months ago. | Can we loop in cardiology before we proceed? | With them involved, let's confirm the plan before we change anything.
+    swap23: He had a drug-eluting stent placed just two months ago. | Can we loop in cardiology before we proceed? | Stopping both antiplatelets raises the risk of stent thrombosis. | With them involved, let's confirm the plan before we change anything.
+    swap34: He had a drug-eluting stent placed just two months ago. | Stopping both antiplatelets raises the risk of stent thrombosis. | With them involved, let's confirm the plan before we change anything. | Can we loop in cardiology before we proceed?
+
+######## S19 와파린 INR 위험 상승 | role=colleague persona=Dr. Kevin Ortiz/외과 의사/neutral acuity=urgent
+   tagline: Her INR came back at 4.8 — that's way too high for surgery; I'm calling it up now. | brief: 위험 수준으로 상승한 INR을 긴급히 보고하세요.
+   keyPhrases: ['Her INR just resulted at 4.8.', "That's too high to proceed safely today.", "I'm reporting this to anesthesia and the surgeon now."]
+[19.0] Her INR just resulted at 4.8.  || INR이 방금 4.8로 나왔어요. (15)  tag=결과 보고 icon=chartup
+     D1: INR은 와파린 효과를 재는 숫자예요. (17)
+     D2: INR은 피를 뽑아서 나오는 값이에요. (17)
+     why: just resulted at …로 방금 나온 검사 결과를 숫자와 함께 짧게 전해요.
+     B  Her [CBC] just resulted at 4.8.
+     B  Her [BUN] just resulted at 4.8.
+     B* Her [INR] just resulted at 4.8.
+     B  Her [BMP] just resulted at 4.8.
+     chunks: Her INR / just resulted / at 4.8 / .   decoy=<at the lab>
+       ~0: AT THE LAB just resulted at 4.8 .
+       ~1: Her INR AT THE LAB at 4.8 .
+       ~2: Her INR just resulted AT THE LAB .
+[19.1] That's too high to proceed safely today.  || 오늘 안전하게 진행하기에는 너무 높아요. (18)  tag=판단 전달 icon=siren
+     D1: INR 수치가 높으면 출혈 위험이 커져요. (18)
+     D2: 진행 여부는 의사 선생님이 정하세요. (16)
+     why: too high to …로 기준을 넘었다는 판단을 전해요. safely는 안전을 위해서라는 이유를 담아요.
+     B  That's too high to proceed [swiftly] today.
+     B  That's too high to proceed [quietly] today.
+     B  That's too high to proceed [lightly] today.
+     B* That's too high to proceed [safely] today.
+     chunks: That's too high / to proceed safely / today / .   decoy=<for the day>
+       ~0: FOR THE DAY to proceed safely today .
+       ~1: That's too high FOR THE DAY today .
+       ~2: That's too high to proceed safely FOR THE DAY .
+[19.2] I'm reporting this to anesthesia and the surgeon now.  || 지금 마취팀과 집도의께 이걸 보고할게요. (18)  tag=즉시 보고 icon=bell
+     D1: 마취팀은 사전에 위험을 함께 평가해요. (17)
+     D2: 보고한 사항은 서식으로 옮겨 둔답니다. (17)
+     why: I'm reporting this…now로 지금 하고 있다고 말해 지체 없이 올라간다는 걸 보여 줘요.
+     B* I'm [reporting] this to anesthesia and the surgeon now.
+     B  I'm [printing] this to anesthesia and the surgeon now.
+     B  I'm [posting] this to anesthesia and the surgeon now.
+     B  I'm [filing] this to anesthesia and the surgeon now.
+     chunks: I'm reporting this / to anesthesia / and the surgeon / now / .   decoy=<to the desk>
+       ~0: TO THE DESK to anesthesia and the surgeon now .
+       ~1: I'm reporting this TO THE DESK and the surgeon now .
+       ~2: I'm reporting this to anesthesia TO THE DESK now .
+       ~3: I'm reporting this to anesthesia and the surgeon TO THE DESK .
+[19.3] A number that high means she's at risk of bleeding.  || 그 정도로 높은 수치는 출혈 위험이 있다는 뜻이에요. (22)  tag=이유 설명 icon=bulb
+     D1: INR 수치가 높으면 응고에 시간이 오래 걸려요. (21)
+     D2: 출혈 위험은 진행 중에도 이후에도 커져요. (18)
+     why: means she's at risk of…로 수치가 무엇을 뜻하는지 결과로 이어 말해 왜 위험한지 알려요.
+     B  A number that [long] means she's at risk of bleeding.
+     B* A number that [high] means she's at risk of bleeding.
+     B  A number that [wide] means she's at risk of bleeding.
+     B  A number that [tall] means she's at risk of bleeding.
+     chunks: A number / that high / means she's / at risk of bleeding / .   decoy=<too slow>
+       ~0: TOO SLOW that high means she's at risk of bleeding .
+       ~1: A number TOO SLOW means she's at risk of bleeding .
+       ~2: A number that high TOO SLOW at risk of bleeding .
+       ~3: A number that high means she's TOO SLOW .
+[19.4] Let's talk about whether to delay the case today.  || 오늘 수술 건을 지연할지 이야기해 봐요. (17)  tag=논의 제안 icon=handshake2
+     D1: 수술 일정을 미룰지는 팀이 판단해요. (16)
+     D2: 미루는 것도 안전을 위한 선택이 되기도 해요. (19)
+     why: Let's talk about…으로 결정이 아니라 함께 이야기하자는 제안이에요. whether to…는 선택지를 열어 둬요.
+     B  Let's talk about whether to [book] the case today.
+     B  Let's talk about whether to [sign] the case today.
+     B* Let's talk about whether to [delay] the case today.
+     B  Let's talk about whether to [cancel] the case today.
+     chunks: Let's talk / about whether / to delay the case / today / .   decoy=<at night>
+       ~0: AT NIGHT about whether to delay the case today .
+       ~1: Let's talk AT NIGHT to delay the case today .
+       ~2: Let's talk about whether AT NIGHT today .
+       ~3: Let's talk about whether to delay the case AT NIGHT .
+  ORDER ko=와파린 INR 상승 4문장 순서 | why=수치를 알리고, 너무 높다고 판단을 전하고, 그 이유를 설명하고, 마취팀과 집도의께 바로 보고해요. | tag=대화 흐름 icon=compass
+    1. Her INR just resulted at 4.8.  (INR이 방금 4.8로 나왔어요/결과/chartup)
+    2. That's too high to proceed safely today.  (오늘 안전하게 진행하기에는 너무 높아요/판단/siren)
+    3. That's because a number that high means she's at risk of bleeding.  (그 정도 수치는 출혈 위험이 있다는 뜻이라서예요/이유/bulb)
+    4. I'm reporting this to anesthesia and the surgeon now.  (지금 마취팀과 집도의께 이걸 보고할게요/보고/bell)
+    swap12: That's too high to proceed safely today. | Her INR just resulted at 4.8. | That's because a number that high means she's at risk of bleeding. | I'm reporting this to anesthesia and the surgeon now.
+    swap23: Her INR just resulted at 4.8. | That's because a number that high means she's at risk of bleeding. | That's too high to proceed safely today. | I'm reporting this to anesthesia and the surgeon now.
+    swap34: Her INR just resulted at 4.8. | That's too high to proceed safely today. | I'm reporting this to anesthesia and the surgeon now. | That's because a number that high means she's at risk of bleeding.
+
+######## S20 인슐린 펌프 오작동 고혈당 | role=patient persona=Ashley Monroe/27y / Female/anxious acuity=urgent
+   tagline: My pump's been alarming all morning and now my sugar reading is really high. | brief: 인슐린 펌프 오작동으로 고혈당이 발생한 환자에게 긴급히 대응하세요.
+   keyPhrases: ["Let's look at your pump and your last blood sugar together.", "I'm going to recheck your sugar and tell the team right away.", "We'll manage this — try not to worry."]
+[20.0] Let's look at your pump and your last blood sugar together.  || 펌프와 마지막 혈당을 함께 살펴봐요. (16)  tag=함께 살피기 icon=magnify
+     D1: 펌프 화면에 최근 주입 내역이 떠요. (15)
+     D2: 혈당 수치는 기계 안에 저장돼요. (14)
+     why: Let's look at…으로 함께 보자고 해 환자가 점검받는다는 느낌 없이 참여하게 해요. 펌프와 혈당을 같이 보면 원인을 찾기 쉬워요.
+     B  Let's look at your [pen] and your last blood sugar together.
+     B* Let's look at your [pump] and your last blood sugar together.
+     B  Let's look at your [phone] and your last blood sugar together.
+     B  Let's look at your [watch] and your last blood sugar together.
+     chunks: Let's look at / your pump / and your last / blood sugar / together / .   decoy=<and your chart>
+       ~0: AND YOUR CHART your pump and your last blood sugar together .
+       ~1: Let's look at AND YOUR CHART and your last blood sugar together .
+       ~2: Let's look at your pump AND YOUR CHART blood sugar together .
+       ~3: Let's look at your pump and your last AND YOUR CHART together .
+       ~4: Let's look at your pump and your last blood sugar AND YOUR CHART .
+[20.1] I'm going to recheck your sugar and tell the team right away.  || 혈당을 재확인하고 바로 팀에 알릴게요. (17)  tag=즉시 보고 icon=bell
+     D1: 혈당은 손가락 끝 채혈로 다시 재요. (15)
+     D2: 팀은 값을 보고 다음 단계를 잡아요. (15)
+     why: I'm going to…로 할 일을 알리고, right away로 바로 팀에 알리겠다고 약속해요.
+     B  I'm going to recheck your sugar and [teach] the team right away.
+     B  I'm going to recheck your sugar and [thank] the team right away.
+     B  I'm going to recheck your sugar and [pay] the team right away.
+     B* I'm going to recheck your sugar and [tell] the team right away.
+     chunks: I'm going to recheck / your sugar / and tell / the team / right away / .   decoy=<and sit>
+       ~0: AND SIT your sugar and tell the team right away .
+       ~1: I'm going to recheck AND SIT and tell the team right away .
+       ~2: I'm going to recheck your sugar AND SIT the team right away .
+       ~3: I'm going to recheck your sugar and tell AND SIT right away .
+       ~4: I'm going to recheck your sugar and tell the team AND SIT .
+[20.2] We'll manage this — try not to worry.  || 저희가 처리할게요 — 너무 걱정하지 마세요. (19)  tag=안심 icon=faceWorried
+     D1: 저희가 처리할게요 — 너무 서두르지 마세요. (19)
+     D2: 펌프 경보는 여러 이유로 울릴 수 있어요. (17)
+     why: We'll manage this로 환자 혼자가 아니라는 점을 먼저 말하고, try not to worry로 부드럽게 권해요. 명령이 아니라 try로 완곡해요.
+     B* We'll [manage] this — try not to worry.
+     B  We'll [mark] this — try not to worry.
+     B  We'll [move] this — try not to worry.
+     B  We'll [mail] this — try not to worry.
+     chunks: We'll manage this / — try not / to worry / .   decoy=<on your own>
+       ~0: ON YOUR OWN — try not to worry .
+       ~1: We'll manage this ON YOUR OWN to worry .
+       ~2: We'll manage this — try not ON YOUR OWN .
+[20.3] Tell me exactly what your pump alarm has been showing.  || 펌프 경보에 정확히 뭐라고 떴는지 말씀해 주세요. (21)  tag=경보 질문 icon=speech
+     D1: 펌프 경보에 정확히 뭐라고 떴는지 보여 주세요. (20)
+     D2: 펌프 경보에 정확히 뭐라고 떴는지 읽어 주세요. (20)
+     why: Tell me exactly…는 대략이 아니라 정확한 내용을 요청해요. has been showing은 지금까지 계속 떴던 것을 묻는 현재완료예요.
+     B  Tell me exactly what your pump [strap] has been showing.
+     B* Tell me exactly what your pump [alarm] has been showing.
+     B  Tell me exactly what your pump [cover] has been showing.
+     B  Tell me exactly what your pump [clip] has been showing.
+     chunks: Tell me exactly / what your pump alarm / has been / showing / .   decoy=<how often>
+       ~0: HOW OFTEN what your pump alarm has been showing .
+       ~1: Tell me exactly HOW OFTEN has been showing .
+       ~2: Tell me exactly what your pump alarm HOW OFTEN showing .
+       ~3: Tell me exactly what your pump alarm has been HOW OFTEN .
+[20.4] I'll check your sugar again and report the new number to the team.  || 혈당을 다시 확인하고 새 수치를 팀에 보고할게요. (21)  tag=재확인 보고 icon=check
+     D1: 새로 나온 값은 이전 값과 나란히 저장돼요. (18)
+     D2: 값이 변했는지 견주어 비교하는 게 중요해요. (19)
+     why: again으로 다시 한다는 뜻을 밝히고, report the new number로 무엇을 팀에 전할지 구체적으로 말해요.
+     B* I'll check your sugar [again] and report the new number to the team.
+     B  I'll check your sugar [twice] and report the new number to the team.
+     B  I'll check your sugar [quickly] and report the new number to the team.
+     B  I'll check your sugar [gently] and report the new number to the team.
+     chunks: I'll check / your sugar again / and report / the new number / to the team / .   decoy=<to the pump>
+       ~0: TO THE PUMP your sugar again and report the new number to the team .
+       ~1: I'll check TO THE PUMP and report the new number to the team .
+       ~2: I'll check your sugar again TO THE PUMP the new number to the team .
+       ~3: I'll check your sugar again and report TO THE PUMP to the team .
+       ~4: I'll check your sugar again and report the new number TO THE PUMP .
+  ORDER ko=인슐린 펌프 오작동 4문장 순서 | why=펌프와 혈당을 함께 보자고 하고, 경보 내용을 묻고, 혈당을 다시 재고 팀에 알린다고 한 뒤, 안심시켜요. | tag=대화 흐름 icon=compass
+    1. Let's look at your pump and your last blood sugar together.  (펌프와 마지막 혈당을 함께 살펴봐요/살피기/magnify)
+    2. Tell me exactly what your pump alarm has been showing.  (펌프 경보에 정확히 뭐라고 떴는지 말씀해 주세요/질문/speech)
+    3. I'm going to recheck your sugar and tell the team right away.  (혈당을 재확인하고 바로 팀에 알릴게요/보고/bell)
+    4. With the team told, we'll manage this — try not to worry.  (팀에 알렸으니 저희가 처리할게요 — 걱정하지 마세요/안심/faceWorried)
+    swap12: Tell me exactly what your pump alarm has been showing. | Let's look at your pump and your last blood sugar together. | I'm going to recheck your sugar and tell the team right away. | With the team told, we'll manage this — try not to worry.
+    swap23: Let's look at your pump and your last blood sugar together. | I'm going to recheck your sugar and tell the team right away. | Tell me exactly what your pump alarm has been showing. | With the team told, we'll manage this — try not to worry.
+    swap34: Let's look at your pump and your last blood sugar together. | Tell me exactly what your pump alarm has been showing. | With the team told, we'll manage this — try not to worry. | I'm going to recheck your sugar and tell the team right away.
