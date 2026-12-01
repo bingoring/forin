@@ -1,0 +1,546 @@
+##### 0 노인 청력 고려 소통
+-- slider words=['w-repeat', 'w-slowly', 'w-face'] 
+   cue: Patient: "Pardon? I only caught part of what you said."
+   [0]* (29) Repeat it slowly, facing them
+   [1]  (28) Repeat it again, very loudly
+   [2]  (27) Repeat it exactly as before
+   why: 귀가 어두운 분께는 소리를 키우기보다 마주 보고 천천히 또박또박 다시 말하는 것이 잘 들려요. 고함에 가까운 큰 소리는 불쾌하고 말소리가 더 뭉개져요. 같은 속도로 그대로 반복해도 못 알아듣기는 마찬가지예요.
+   ex: Let me say that again, a little more slowly. / 조금 더 천천히 다시 말씀드릴게요.
+-- context words=['w-repeat'] 
+   word=repeat ko=반복하다
+   [0] OK   청력이 약한 환자에게 | me | Let me repeat that more slowly so it's clear.
+   [1] BAD  같은 환자에게 (다그치듯) | me | Repeat after me: NPO, NPO, NPO. Got it? Say it back.
+        fix: Would you like me to go over that again? I'm happy to say it more slowly.
+   [2] OK   간호사 → 마취팀 (환자 없는 곳) | speech | I'll repeat the pre-op instructions once his hearing aids are in.
+   why: 뜻은 셋 다 '다시 말하다'예요. 동료에게는 짧게 전해도 되지만, 귀가 어두운 어르신께 '따라 해 보세요'라고 다그치면 아이 취급처럼 들리고 위축돼요. 다시 들려드릴지 정중히 묻고 천천히 말해요.
+-- swap words=['w-repeat', 'w-slowly', 'w-hear'] 
+   who: 간호사 → 청력이 약한 환자 · 못 알아들었을 때 icon=me
+   before: ['', "I already said that. Weren't you listening?", '']
+   * I'm sorry, let me say that again more slowly.
+        note: 잘 안 들린 책임을 환자에게 돌리지 않고 속도를 늦춰 다시 말한다. 존중하면서 이해를 돕는다.
+     I already said that. Weren't you listening?
+        note: 청력 문제를 환자 태도로 돌려 탓하는 말이라 무시당한다고 느끼게 한다.
+     SIR, DID YOU EAT ANYTHING THIS MORNING?!
+        note: 소리만 키우면 말소리가 더 뭉개지고 야단맞는 느낌을 준다. 마주 보고 또박또박 말하는 것이 우선이다.
+   why: 청력이 약한 환자에게는 탓하거나 소리를 지르지 말고, 사과하듯 부드럽게 속도를 늦춰 다시 말해요.
+   ko: 죄송해요, 더 천천히 다시 말씀드릴게요
+##### 1 소아 보호자 동반 안내
+-- slider words=['w-stay', 'w-asleep', 'w-team'] 
+   cue: Parent: "Can I stay with him the whole time? Please?"
+   [0]  (49) Yes, you'll be there the whole surgery, I promise
+   [1]  (44) No, parents are never allowed in the OR area
+   [2]* (48) Let me confirm the plan with the anesthesia team
+   why: 보호자가 어디까지 함께할 수 있는지는 병원 방침과 마취팀의 계획에 달려 있어서 간호사가 약속하거나 일률적으로 거절하지 않고 확인해 알려 줘요. 병원에 따라 마취 유도 때까지 함께하게 하는 곳이 있지만, 수술 내내 곁에 있는 것은 간호사가 약속할 수 없어요.
+   ex: I'll check the plan with the anesthesia team and tell you. / 마취팀과 계획을 확인하고 말씀드릴게요.
+-- context words=['w-safe'] 
+   word=safe ko=안전한
+   [0] BAD  보호자에게 (불안한 부모) | me | Anesthesia is never completely safe, so brace yourself.
+        fix: The anesthesia team will watch him closely, and they'll answer any questions you have.
+   [1] OK   간호사 → 마취팀 | speech | Mom is gowned and masked, and it's safe for her to come in.
+   [2] OK   보호자에게 (안내) | me | Keeping him safe is our top priority, and we'll walk you through it.
+   why: 뜻은 셋 다 '안전하다'예요. 팀끼리는 입장 가능 여부를 짧게 말해도 되지만, 불안한 부모에게 '절대 안전하지 않다, 각오하라'는 식은 겁만 줘요. 마취의 위험 설명은 마취팀의 몫이라 간호사는 지켜본다는 점과 질문을 연결해 준다는 점을 말해요.
+-- swap words=['w-walk', 'w-stay', 'w-asleep'] 
+   who: 간호사 → 보호자 · 동반이 걱정될 때 icon=me
+   before: ['', "I'm sure you can stay the whole time.", '']
+     I'm sure you can stay the whole time.
+        note: '내내'는 간호사가 약속할 수 없다. 나중에 못 지키면 신뢰를 잃는다.
+   * Let me walk you through what to expect with him.
+        note: 아는 만큼 순서를 설명해 불안을 줄이고, 동반 범위는 마취팀 계획에 맡긴다. 지킬 수 없는 약속을 하지 않는다.
+     Parents just have to wait outside, I'm afraid.
+        note: 방침과 계획을 확인하기도 전에 단정해 거절하는 말이라 보호자를 밀어낸다.
+   why: 보호자에게는 확실하지 않은 동반 약속 대신 앞으로 일어날 일을 알려 주는 것이 안심이 돼요.
+   ko: 아이와 어떻게 진행되는지 안내해 드릴게요
+##### 2 노인 피부 상태 사정
+-- slider words=['w-gently', 'w-fragile', 'w-pull'] 
+   cue: Patient: "My skin bruises if you even look at it." You need to take off an old dressing tape.
+   [0]  (38) Pull the tape off quickly to save time
+   [1]* (36) Peel the tape back slowly and gently
+   [2]  (36) Press the tape on harder so it holds
+   why: 나이 든 약한 피부는 테이프를 빨리 떼면 쉽게 찢어지고 멍이 들어요. 천천히 낮게 눕혀 떼며 부드럽게 다뤄요.
+   ex: I'll peel it back slowly, so tell me if it pulls. / 천천히 떼어 낼게요, 당기면 말씀해 주세요.
+-- context words=['w-fragile'] 
+   word=fragile ko=약한
+   [0] OK   환자에게 | me | Your skin is a little fragile, so I'll be extra gentle.
+   [1] OK   차트 기록 | board | Pt skin fragile, bruising L forearm; pressure points padded.
+   [2] BAD  같은 환자에게 (겁주듯) | me | Your skin is so fragile it'll tear at the slightest touch.
+        fix: Your skin is a bit delicate, so I'll be extra gentle with it.
+   why: 뜻은 셋 다 '피부가 약하다'예요. 차트에는 그대로 적어도 되지만, 환자에게 '살짝만 닿아도 찢어진다'고 하면 겁을 줘요. 사실은 부드럽게 말하고 조심하겠다는 행동을 함께 말해요.
+-- swap words=['w-skin', 'w-fragile', 'w-gently'] 
+   who: 간호사 → 환자 · 피부를 살필 때 icon=me
+   before: ['', 'Your skin is a mess, honestly.', '']
+     Your skin is a mess, honestly.
+        note: 외모를 깎아내리는 말이라 환자가 부끄러워하고 불쾌해한다.
+     Skin integrity is compromised.
+        note: 차트에는 맞는 표현이지만 환자에게는 무슨 뜻인지 알 수 없고 겁나게 들린다.
+   * Your skin looks a little thin, so I'll be gentle.
+        note: 상태를 사실대로 쉬운 말로 알리고 조심하겠다는 행동을 붙인다. 환자가 위축되지 않는다.
+   why: 환자에게는 차트 용어나 부끄럽게 하는 말 대신 쉬운 말로 상태를 알리고 어떻게 다룰지 말해요.
+   ko: 피부가 조금 얇아 보여서 부드럽게 할게요
+##### 3 소아 체중 기준 준비
+-- slider words=['w-weigh', 'w-weight', 'w-confirm'] 
+   cue: Parent: "He's about thirty pounds, I think."
+   [0]* (36) Weigh him now and confirm the number
+   [1]  (41) Use the parent's guess; it's close enough
+   [2]  (34) Go by his age instead of the scale
+   why: 아이의 약 용량은 체중을 기준으로 계산하므로 보호자의 짐작이나 나이로 대신하지 않고 실제로 재서 맞는지 확인해요. 용량을 정하고 계산하는 일은 처방과 마취팀의 몫이에요.
+   ex: Could we weigh him once more, to be sure? / 확실히 하게 한 번 더 재 봐도 될까요?
+-- context words=['w-weight'] 
+   word=weight ko=체중
+   [0] OK   보호자에게 | me | Let me confirm his weight so the doses are right.
+   [1] BAD  불안한 보호자에게 (평가하듯) | me | His weight is in the 95th percentile and his BMI is elevated.
+        fix: I'm just checking his weight so the doses are right for him.
+   [2] OK   간호사 → 마취팀 | speech | Weight confirmed on the scale today and matches the chart.
+   why: 뜻은 셋 다 '체중'이에요. 팀에는 숫자와 일치 여부만 전하면 되지만, 보호자에게 백분위나 BMI로 평가하면 아이 체형을 판정하는 말처럼 들려요. 확인하는 이유(용량을 맞추려고)만 말해요.
+-- swap words=['w-weigh', 'w-confirm', 'w-file'] 
+   who: 간호사 → 보호자 · 기록된 체중을 확인할 때 icon=me
+   before: ['', 'He looks about thirty pounds to me.', '']
+   * Could we weigh him once more, to be sure?
+        note: 눈대중 대신 실제 체중으로 확인하겠다는 정중한 요청이다. 용량 안전과 정확성을 위한 이유가 분명하다.
+     He looks about thirty pounds to me.
+        note: 눈대중 체중은 용량의 근거가 될 수 없다.
+     Age is fine for dosing, we don't need his weight.
+        note: 아이의 용량은 체중으로 계산하므로 사실과 다르고, 안전한 확인을 건너뛰게 한다.
+   why: 약 용량의 근거가 되는 체중은 눈대중이 아니라 재서 확인한 값이어야 해요.
+   ko: 확실히 하게 한 번 더 재 봐도 될까요
+##### 4 노인 인지 상태 확인
+-- slider words=['w-wrong', 'w-note', 'w-compare'] 
+   cue: Patient: "Is it Tuesday? I... can't remember what day it is."
+   [0]  (28) No, that's wrong. Try again.
+   [1]  (45) Don't worry, you're doing fine, it's nothing.
+   [2]* (39) That's okay. I'll note it for the team.
+   why: 날짜를 틀려도 다그치지 않고, 대수롭지 않다고 덮지도 않고, 있는 그대로 적어 두어 의료진이 나중에 비교하게 해요. 인지 상태를 판단하는 것은 의사의 몫이에요.
+   ex: That's okay. I'll just note how you're doing. / 괜찮아요. 지금 상태를 기록해 둘게요.
+-- context words=['w-routine'] 
+   word=routine ko=일상적인
+   [0] BAD  환자에게 (선별 질문 중) | me | Routine dementia screening, standard for confused patients like you.
+        fix: These are routine questions we ask before surgery.
+   [1] OK   간호사 → 마취팀 | speech | Routine orientation check done; patient missed the date.
+   [2] OK   환자에게 (안내) | me | This is just a routine check we do before surgery.
+   why: 뜻은 셋 다 '일상적인 절차'예요. 팀에는 짧게 결과를 전해도 되지만, 환자에게 '혼란스러운 환자용 치매 선별'이라고 하면 낙인처럼 들려요. 누구에게나 하는 수술 전 질문이라고 말해요.
+-- swap words=['w-wrong', 'w-check', 'w-routine'] 
+   who: 간호사 → 환자 · 질문에 답이 틀렸을 때 icon=me
+   before: ['', 'Wow, you got that one wrong.', '']
+     Wow, you got that one wrong.
+        note: 틀린 것을 대놓고 지적해 환자가 부끄러워하고 다음 답을 피하게 만든다.
+   * There are no wrong answers. We ask everyone these.
+        note: 틀려도 평가받는 게 아니라는 안심과, 모두에게 묻는 절차라는 설명으로 위축을 막는다.
+     You really should know today's date by now.
+        note: 질책하는 말이라 환자를 깎아내리고 정확한 상태 파악을 방해한다.
+   why: 인지 확인 질문에서 틀린 답은 평가가 아니라 기록할 정보예요. 위축되지 않도록 말해요.
+   ko: 틀린 답은 없어요. 모든 분께 여쭙는 질문이에요
+##### 5 소아 금식 시간 안내
+-- slider words=['w-juice', 'w-drink', 'w-anesthesia'] 
+   cue: Parent: "He had a little apple juice an hour ago. Is that okay?"
+   [0]  (32) Don't worry, a sip never matters
+   [1]* (37) Tell anesthesia exactly what and when
+   [2]  (46) Don't mention it, the surgery might be delayed
+   why: 마지막으로 무엇을 언제 먹거나 마셨는지는 마취팀이 금식이 충분한지 판단하는 핵심 정보라 사실대로 정확히 전해요. 간호사가 괜찮다고 단정하거나 일정 때문에 숨기지 않아요.
+   ex: I'll tell the anesthesia team exactly what he had. / 무엇을 마셨는지 마취팀에 정확히 전할게요.
+-- context words=['w-cutoff'] 
+   word=cutoff ko=제한 시간
+   [0] OK   보호자에게 (안내) | me | Solids have an earlier cutoff than clear liquids, and I'll write his on this card.
+   [1] OK   간호사 → 마취팀 | speech | Past the solids cutoff; last clear liquid is documented.
+   [2] BAD  목말라하는 아이의 보호자에게 | me | Cutoff has passed, so no water. Next question.
+        fix: I know he's thirsty. Let me check his cutoff time for clear liquids.
+   why: 뜻은 셋 다 '금식 제한 시간'이에요. 팀에는 짧게 말해도 되지만, 목말라하는 아이의 보호자에게 '지났으니 안 돼요, 다음 질문'이라고 자르면 매정하게 들려요. 공감하고, 맑은 액체의 제한 시간은 확인해서 알려요.
+-- swap words=['w-eat', 'w-drink', 'w-cutoff'] 
+   who: 간호사 → 보호자 · 마지막 섭취를 물을 때 icon=me
+   before: ['', 'He can have whatever he wants until we call.', '']
+     He can have whatever he wants until we call.
+        note: 금식 지시를 무시하게 하는 말이라 마취 중 위험으로 이어질 수 있다.
+     It's probably fine; a little juice is a clear liquid.
+        note: 주스의 종류에 따라 맑은 액체가 아닐 수 있고 판단은 마취팀의 몫이라 간호사가 단정하면 안 된다.
+   * Please tell me exactly what he last had, and when.
+        note: 무엇을 언제 먹었는지 정확히 물어 마취팀이 판단할 정보를 얻는다. 안전의 출발점이다.
+   why: 금식 확인은 판단이 아니라 사실 수집이에요. 정확히 묻고 마취팀에 전해요.
+   ko: 마지막으로 무엇을 언제 먹었는지 정확히 알려 주세요
+##### 6 노인 다약제 정리
+-- slider words=['w-medication', 'w-flag', 'w-bleed'] 
+   cue: Patient: "I take a blood thinner, but I forgot its name and when I last took it."
+   [0]* (45) Flag it; tell the team the name and last dose
+   [1]  (34) Say it's probably fine for surgery
+   [2]  (50) Tell them to stop all their pills right away today
+   why: 항응고제를 계속할지 중단할지는 처방한 의사와 마취과, 외과가 정해요. 간호사는 약 이름과 마지막 복용 시각을 확인해 표시하고 팀에 전달해요. 괜찮다고 단정하거나 중단을 지시하지 않아요.
+   ex: I'll flag it so the doctors can decide what to do. / 의사가 판단할 수 있게 표시해 둘게요.
+-- context words=['w-flag'] 
+   word=flag ko=표시하다
+   [0] OK   간호사 → 마취팀 | speech | Flagged: pt takes a blood thinner, last dose per patient.
+   [1] BAD  노인 환자에게 (설명) | me | Flagged: nine meds, polypharmacy, high risk. Next.
+        fix: I'll mark any medicine the team needs to look at, so nothing gets missed.
+   [2] OK   차트 기록 | board | Home meds reviewed; anticoagulant flagged for anesthesia.
+   why: 뜻은 셋 다 '표시해 두다'예요. 팀과 차트에서는 짧게 써도 되지만, 어르신께 '약 아홉 개, 다약제, 고위험, 다음'이라고 하면 병명 낙인처럼 들려 겁나요. 무엇을 왜 표시하는지 풀어 말해요.
+-- swap words=['w-flag', 'w-medication', 'w-miss'] 
+   who: 간호사 → 환자 · 혈액 희석제를 말할 때 icon=me
+   before: ['', 'Just keep taking everything as usual.', '']
+   * I'll flag it so the doctors can decide what to do.
+        note: 표시해서 의사가 판단하게 한다. 약 조절은 간호사가 아닌 처방의의 몫이라는 선이 지켜진다.
+     Just keep taking everything as usual.
+        note: 수술 전 계속할지는 의사가 정할 일인데 근거 없이 계속하라고 하면 출혈 위험을 키울 수 있다.
+     You should stop that one on your own now.
+        note: 복용 중단은 처방의와 마취팀의 결정인데 환자에게 스스로 끊으라 하면 위험하다.
+   why: 복용 약 조절은 의사의 몫이에요. 간호사는 확인하고 표시해 전달해요.
+   ko: 의사가 판단할 수 있게 표시해 둘게요
+##### 7 소아 분리 불안 완화
+-- slider words=['w-cry', 'w-calm', 'w-hold'] 
+   cue: Parent: "He's crying and clinging to me. Should I tell him it won't hurt at all?"
+   [0]  (50) Promise him it won't hurt even a little bit at all
+   [1]  (34) Tell him to stop crying and be big
+   [2]* (40) Say it may pinch, and you're helping him
+   why: 아이에게 '하나도 안 아프다'고 약속하면 따끔할 때 믿음이 깨져요. 쉬운 말로 솔직하게, 곁에서 돕고 있다는 말을 함께 해요. 우는 것을 그만두라고 하면 감정을 막는 말이 돼요.
+   ex: It may pinch a little, and we're here to help you. / 조금 따끔할 수 있어. 우리가 도와줄게.
+-- context words=['w-calm'] 
+   word=calm ko=진정하다
+   [0] BAD  울고 있는 아이에게 | me | Calm down. Calm down right now.
+        fix: I know this feels scary. Let's take some big slow breaths together.
+   [1] OK   간호사 → 마취팀 | speech | Pt is calm in mom's arms, toy in hand.
+   [2] OK   보호자에게 | me | A calm, quiet voice from you helps him a lot.
+   why: 뜻은 셋 다 '진정하다'예요. 팀에는 상태만 짧게 전해도 되지만, 겁먹고 우는 아이에게 '진정해, 당장'이라고 하면 감정을 막고 더 겁주게 돼요. 무섭다는 걸 알아주고 같이 숨 쉬자고 해요.
+-- swap words=['w-cry', 'w-hold', 'w-calm'] 
+   who: 간호사 → 우는 아이 · 곰 인형을 가져온 아이에게 icon=me
+   before: ['', "Stop crying, you're a big boy.", '']
+     Stop crying, you're a big boy.
+        note: 감정을 막고 부끄럽게 만든다. 아이는 더 겁먹거나 억누른다.
+   * It's okay to cry. Do you want to hold your bear?
+        note: 울어도 된다고 감정을 받아 주고, 안고 있을 것을 권해 스스로 위안을 찾게 한다.
+     Look, nobody else is crying in here.
+        note: 다른 아이와 비교해 창피를 주는 말이라 오히려 울음이 커진다.
+   why: 아이가 울 때는 막지 말고 괜찮다고 받아 준 뒤 위안이 되는 것을 권해요.
+   ko: 울어도 괜찮아. 곰 인형 안고 있을래?
+##### 8 노인 낙상 위험 이송
+-- slider words=['w-lock', 'w-wheel', 'w-shift'] 
+   cue: Patient: "I can get over onto the stretcher by myself. I'm fine."
+   [0]  (42) Let them try while you watch from the door
+   [1]* (48) Lock the wheels first, then help them shift over
+   [2]  (45) Tell them to hurry so the schedule isn't late
+   why: 낙상 위험이 큰 어르신은 혼자 옮기게 두지 않아요. 바퀴를 먼저 잠그고 곁에서 도와 옮겨요. 바쁘다고 재촉하면 서두르다 넘어질 수 있어요.
+   ex: Let me lock the wheels first, and then we'll move together. / 바퀴부터 잠그고 같이 옮겨요.
+-- context words=['w-steady'] 
+   word=steady ko=안정된
+   [0] OK   환자에게 (옮길 때) | me | I've got you, and we'll keep you steady the whole way.
+   [1] OK   간호사 → 마취팀 | speech | Pt steady on the transfer, no dizziness reported.
+   [2] BAD  같은 환자에게 (소리치듯) | me | Hold steady! Don't move a muscle or you'll fall!
+        fix: Take your time. I've got you, and we'll go nice and steady.
+   why: 뜻은 셋 다 '안정되게'예요. 팀에는 상태만 전해도 되지만, 겁먹은 어르신에게 '꼼짝 마, 떨어져요'라고 소리치면 더 긴장해 몸이 굳어요. 천천히, 붙잡고 있다는 말을 해요.
+-- swap words=['w-rail', 'w-move', 'w-own'] 
+   who: 간호사 → 환자 · 혼자 옮기려 할 때 icon=me
+   before: ['', "You're fine, hop over by yourself.", '']
+     You're fine, hop over by yourself.
+        note: 낙상 위험을 무시하고 혼자 옮기게 하는 말이라 넘어질 수 있다.
+     Just grab the rail and swing over.
+        note: 난간을 잡고 몸을 흔들어 넘어가라는 지시라 균형을 잃기 쉽다.
+   * Please wait for me. I'll lock the wheels and help you.
+        note: 혼자 움직이지 말고 기다리게 하면서 안전 조치(바퀴 고정)와 도움을 함께 말한다.
+   why: 낙상 위험이 있는 어르신에게는 혼자 움직이지 말고 기다리게 한 뒤 안전하게 도와요.
+   ko: 잠깐 기다려 주세요, 바퀴 잠그고 도와드릴게요
+##### 9 소아 정맥로 확보 배려
+-- slider words=['w-pinch', 'w-iv', 'w-numb'] 
+   cue: Child: "Will the needle hurt?"
+   [0]* (40) It may pinch for a moment; I'll help you
+   [1]  (54) It won't hurt at all, I promise you, not even a little
+   [2]  (37) It's going to hurt a lot, so be brave
+   why: 아이에게는 따끔할 수 있다고 솔직하게, 겁주지 않게 말해요. '전혀 안 아프다'는 약속은 어기게 되고, '많이 아프다'는 말은 불필요하게 겁줘요.
+   ex: You might feel a quick pinch, and I'll help you through it. / 잠깐 따끔할 수 있어, 내가 도와줄게.
+-- context words=['w-numb'] 
+   word=numb ko=무감각하게 하다
+   [0] OK   간호사 → 동료 (차트) | board | Numbing cream on the back of her hand; the site is numb to touch.
+   [1] BAD  불안한 보호자에게 | me | The topical anesthetic will leave the site numb via sodium channel blockade.
+        fix: The cream makes the skin numb, so she'll feel less of the pinch.
+   [2] OK   아이에게 | me | The cream makes your hand feel numb, like when your foot falls asleep.
+   why: 뜻은 셋 다 '감각이 둔해지다'예요. 동료에게는 짧게 적어도 되고 아이에게는 '발이 저린 것처럼'이라고 쉽게 말하지만, 불안한 보호자에게 약리 용어를 늘어놓으면 알아듣지 못하고 오히려 겁나요. 쉬운 말로 효과를 설명해요.
+-- swap words=['w-pinch', 'w-gently', 'w-quickly'] 
+   who: 간호사 → 아이와 보호자 · 바늘 전에 icon=me
+   before: ['', "This won't hurt at all.", '']
+   * You might feel a quick pinch, and we'll be as gentle as we can.
+        note: 따끔할 수 있다는 사실을 알리고 부드럽게 하겠다는 행동을 약속한다. 지킬 수 있는 말이다.
+     This won't hurt at all.
+        note: 따끔할 수 있어서 '전혀'는 단정이다. 막상 따끔하면 아이가 믿지 않게 된다.
+     Sit still or this will hurt more.
+        note: 협박처럼 들려 아이가 더 겁먹고 버틴다. 불안만 키운다.
+   why: 아이에게는 거짓 안심도 협박도 아닌, 사실을 쉽게 말하고 부드럽게 하겠다는 말이 좋아요.
+   ko: 잠깐 따끔할 수 있고, 최대한 부드럽게 할게요
+##### 10 노인 섬망 위험 선별
+-- slider words=['w-sudden', 'w-confusion', 'w-delirium'] 
+   cue: Daughter: "Since yesterday he's been mixed up about where he is."
+   [0]  (39) It's just normal aging; nothing to tell
+   [1]  (39) Wait and see how he looks after surgery
+   [2]* (38) Tell the team about this sudden change
+   why: 갑작스러운 혼란은 섬망 신호일 수 있어서 나이 탓으로 넘기거나 수술 뒤로 미루지 않고 바로 의료진에 알려요. 섬망인지 판단하고 처치하는 것은 의사의 몫이에요.
+   ex: Thanks for telling me. I'll let the team know about that. / 알려 주셔서 고마워요. 팀에 전할게요.
+-- context words=['w-delirium'] 
+   word=delirium ko=섬망
+   [0] BAD  환자 본인에게 (겁주듯) | me | You're at high risk of delirium and losing your mind after surgery.
+        fix: Sometimes people feel mixed up after surgery, so we'll take steps to help you stay clear.
+   [1] OK   간호사 → 마취팀 | speech | At risk for delirium; glasses and hearing aids are at the bedside.
+   [2] OK   가족에게 (안내) | me | Delirium is a sudden confusion that can happen after surgery, and we try to prevent it.
+   why: 뜻은 셋 다 '섬망'이에요. 팀에는 위험 요인을 짧게 전해도 되지만, 환자에게 '정신을 잃는다'고 하면 두려움만 줘요. 수술 뒤 헷갈릴 수 있고 예방하려 노력한다고 말해요.
+-- swap words=['w-glass', 'w-nearby', 'w-help'] 
+   who: 간호사 → 환자 · 섬망 예방을 설명할 때 icon=me
+   before: ['', "Old people get confused, it's normal.", '']
+     Old people get confused, it's normal.
+        note: 나이 탓으로 단정하고 혼란을 정상으로 넘기며 환자를 낮춰 본다. 예방도 못 하게 한다.
+   * Keeping your glasses and hearing aids close can help.
+        note: 안경과 보청기를 곁에 두는 것은 방향 감각을 지키는 구체적이고 실천 가능한 방법이다. 환자가 할 일을 알려 준다.
+     You'll probably be a bit crazy afterward.
+        note: '미치다' 같은 말로 낙인찍고 겁을 줘 불안을 키운다.
+   why: 섬망 예방은 안경·보청기를 가까이 두는 것처럼 구체적인 행동으로 알려요. 나이 탓으로 돌리거나 낙인찍지 않아요.
+   ko: 안경과 보청기를 가까이 두면 도움이 돼요
+##### 11 소아 최근 감염·접종 확인
+-- slider words=['w-cold', 'w-cancel', 'w-anesthesia'] 
+   cue: Parent: "She has a runny nose but no fever. Is that okay for surgery?"
+   [0]  (50) Yes, a runny nose never matters for surgery at all
+   [1]* (37) I'll tell anesthesia, and they decide
+   [2]  (35) No, surgery is definitely cancelled
+   why: 콧물이 있어도 수술을 진행할지는 증상과 상태를 보고 마취팀이 정해요. 간호사는 괜찮다고도 취소라고도 단정하지 않고 확인한 내용을 전해요.
+   ex: I'll let the anesthesia team know what you told me. / 말씀해 주신 내용을 마취팀에 전할게요.
+-- context words=['w-infection'] 
+   word=infection ko=감염
+   [0] OK   간호사 → 마취팀 | speech | Per mom: recent infection, cough and runny nose, no fever now.
+   [1] OK   보호자에게 | me | A recent infection can make her airway more sensitive, so we always ask.
+   [2] BAD  어린 환자에게 (겁주듯) | me | You had an infection, so your lungs will get worse during surgery.
+        fix: I just need to know if you've been sick lately.
+   why: 뜻은 셋 다 '감염'이에요. 팀에는 요점을, 보호자에게는 왜 묻는지를 말해도 되지만, 아이에게 '폐가 나빠질 거야'라고 하면 결과를 단정해 겁줘요. 최근 아팠는지만 쉽게 물어요.
+-- swap words=['w-tell', 'w-team', 'w-cold'] 
+   who: 간호사 → 보호자 · 감기 증상을 들었을 때 icon=me
+   before: ['', 'A cold is nothing, we never cancel for that.', '']
+     A cold is nothing, we never cancel for that.
+        note: '절대'라는 단정이고 진행 여부는 마취팀이 정하므로 거짓 안심이 된다.
+     A cold means we definitely cancel today.
+        note: 취소 결정은 마취팀의 몫인데 간호사가 단정하면 보호자가 불필요하게 낙담한다.
+   * Thanks for telling me. I'll pass it on to the anesthesia team.
+        note: 알려 준 것에 감사하고 판단할 마취팀에 전달한다. 간호사가 할 수 있는 약속이고 결정 권한도 지킨다.
+   why: 감기 증상 보고는 마취 안전에 쓰이는 정보예요. 감사하고 팀에 전하되, 진행 여부는 단정하지 않아요.
+   ko: 말씀해 주셔서 고마워요. 마취팀에 전달할게요
+##### 12 노인 저체온 취약성
+-- slider words=['w-warm', 'w-blanket', 'w-heat'] 
+   cue: Patient: "I'm freezing, and my hands are like ice."
+   [0]* (43) Bring a warm blanket now, and tell the team
+   [1]  (32) Say the OR is always cold anyway
+   [2]  (39) Have them wait until surgery to warm up
+   why: 어르신은 열을 빨리 잃고 수술 중 체온이 떨어질 위험이 커요. 춥다고 하면 바로 따뜻하게 해 드리고 필요한 내용은 팀에 알려요. 어차피 춥다고 넘기거나 미루지 않아요.
+   ex: Let me bring you a warm blanket right now. / 지금 바로 따뜻한 담요를 가져다드릴게요.
+-- context words=['w-warm'] 
+   word=warm ko=따뜻한
+   [0] OK   환자에게 | me | Here's a warm blanket. Tell me if it gets too hot.
+   [1] BAD  환자에게 (사무적으로) | me | Pt needs warm forced air per protocol; initiating now.
+        fix: I'm going to wrap you in a warm blanket so you stay comfortable.
+   [2] OK   간호사 → 마취팀 | speech | Warm blanket on; temp rechecked before transfer.
+   why: 뜻은 셋 다 '따뜻하게'예요. 팀에는 짧게 써도 되지만, 추워서 떠는 환자에게 '프로토콜에 따라 진행 시작'이라고 하면 사무적이고 차갑게 들려요. 무엇을 해 드리는지 쉬운 말로 해요.
+-- swap words=['w-bring', 'w-blanket', 'w-warm'] 
+   who: 간호사 → 환자 · 춥다고 할 때 icon=me
+   before: ['', "It's always cold in here, you'll get used to it.", '']
+   * Let me bring you a warm blanket right now.
+        note: 불편을 바로 해결하겠다는 구체적 행동이다. 노인 환자의 저체온 예방에도 맞다.
+     It's always cold in here, you'll get used to it.
+        note: 불편을 무시하는 말이다. 체온 손실이 더 커질 수 있다.
+     Move around a bit, that will warm you up.
+        note: 낙상 위험이 있는 어르신께 혼자 움직이라는 말이라 안전하지 않다.
+   why: 춥다는 말에는 바로 따뜻하게 해 드리는 행동으로 답해요. 어르신께 혼자 움직이게 하지 않아요.
+   ko: 지금 바로 따뜻한 담요를 가져다드릴게요
+##### 13 소아 연령별 설명법
+-- slider words=['w-needle', 'w-sleepy', 'w-mask'] 
+   cue: Five-year-old: "Are you going to put me to sleep with a needle?"
+   [0]  (43) It's a secret, so I can't tell you anything
+   [1]  (31) No needle at all, I promise you
+   [2]* (35) The sleepy doctor will show you how
+   why: 마취를 어떻게 시작할지는 마취과가 정하므로 간호사는 '바늘이 없다'고 약속하지 않아요. 비밀이라며 얼버무리지도 않고, 아이가 알아들을 말로 마취과가 직접 보여 줄 거라고 해요.
+   ex: The sleepy-medicine doctor will show you how it works. / 잠 오는 약 선생님이 어떻게 하는지 보여 줄 거야.
+-- context words=['w-brave'] 
+   word=brave ko=용감한
+   [0] BAD  어린 환자에게 (다그치듯) | me | Be brave and don't cry. Big boys don't cry.
+        fix: It's okay to feel scared. You're doing great.
+   [1] OK   어린 환자에게 (칭찬) | me | You're being so brave. I'm right here with you.
+   [2] OK   간호사 → 보호자 | speech | He's been really brave all morning.
+   why: 뜻은 셋 다 '용감한'이에요. 아이를 칭찬할 때는 좋지만, 울지 말라는 조건으로 쓰면 감정을 누르라는 말이 돼요. 무서워도 괜찮다고 알아주고 해낸 것을 칭찬해요.
+-- swap words=['w-nervous', 'w-brave', 'w-pick'] 
+   who: 간호사 → 아이 · 긴장한다고 말할 때 icon=me
+   before: ['', "Only babies are nervous, so don't be.", '']
+     Only babies are nervous, so don't be.
+        note: 긴장을 아기 같다고 놀려 부끄럽게 만든다.
+   * Lots of kids feel nervous, and that's okay.
+        note: 긴장이 흔한 감정이라고 알아주어 혼자가 아니라고 느끼게 한다.
+     Nothing here is scary, so stop worrying.
+        note: 감정을 부정하는 말이라 아이는 이해받지 못한다고 느낀다.
+   why: 아이의 긴장은 놀리거나 부정하지 말고, 흔한 감정이라고 알아주어요.
+   ko: 많은 아이들이 긴장해, 괜찮아
+##### 14 노인 사전연명의향 확인
+-- slider words=['w-living', 'w-will', 'w-discuss', 'w-team'] 
+   cue: Patient: "My living will says no resuscitation. Just set that aside for the surgery, okay?"
+   [0]  (45) Agree to set it aside for surgery, no problem
+   [1]* (42) Tell the team; the doctors will discuss it
+   [2]  (32) Say it isn't important right now
+   why: 수술 중에도 사전연명의향을 그대로 적용할지는 환자와 마취과, 외과가 함께 논의해 정해요. 간호사가 보류를 약속하거나 문서 내용을 바꾸지 않고, 확인해서 팀에 알리고 논의로 연결해요.
+   ex: The team will discuss how this applies during surgery. / 수술 중 어떻게 적용될지 팀이 논의할 거예요.
+-- context words=['w-wish'] 
+   word=wish ko=뜻
+   [0] OK   환자에게 | me | I want to make sure your wishes are written down for today.
+   [1] OK   간호사 → 마취팀 | speech | Patient's wishes are in the living will; please review before induction.
+   [2] BAD  환자에게 (사무적으로) | me | Pt wishes DNR per directive; code status noted. Next form.
+        fix: Thank you for telling me what you want. I'll make sure the team knows.
+   why: 뜻은 셋 다 '환자의 뜻'이에요. 팀에는 요점을 짧게 써도 되지만, 생의 마지막 치료에 대한 뜻을 환자 앞에서 'DNR, 다음 서류'로 읽으면 차갑고 사무적이에요. 감사하고 팀에 전하겠다는 말을 해요.
+-- swap words=['w-decision', 'w-team', 'w-record'] 
+   who: 간호사 → 환자 · 사전연명의향을 확인한 뒤 icon=me
+   before: ['', "Don't worry, we'll ignore that during surgery.", '']
+     Don't worry, we'll ignore that during surgery.
+        note: 환자의 뜻을 무시하겠다는 약속이라 간호사가 할 수 없고 신뢰를 무너뜨린다.
+     Your living will isn't valid in the OR.
+        note: 단정이라 사실과 다를 수 있고, 적용 여부는 의료팀과 논의할 일인데 간호사가 판단한 것처럼 들린다.
+   * I'll make sure the team knows, and they'll go over it with you.
+        note: 문서를 확인해 팀에 알리고 논의를 연결한다. 결정은 환자와 의료팀이 함께하는 몫이라는 선을 지킨다.
+   why: 사전연명의향은 간호사가 바꾸거나 보류하지 않아요. 환자의 뜻을 확인하고 팀에 알려 논의로 연결해요.
+   ko: 팀이 알도록 하고, 함께 논의할 거예요
+##### 15 노인 응급 인지저하 동의
+-- slider words=['w-surgeon', 'w-consent', 'w-explain', 'w-proxy'] 
+   cue: Daughter: "I'm his daughter. Just tell me where to sign so you can start."
+   [0]* (42) Say the surgeon will go over consent first
+   [1]  (42) Hand her the form and tell her to sign now
+   [2]  (51) Tell her she can't decide because she isn't a nurse
+   why: 위험 설명과 동의 취득은 외과의 몫이고, 대리인 자격은 병원 절차와 서류로 확인해요. 간호사는 서류를 확인하고 의사를 연결해요. 서둘러 서명부터 받거나 자격을 마음대로 판단하지 않아요.
+   ex: I'll get the surgeon to explain the risks to you first. / 먼저 외과의가 위험성을 설명하도록 할게요.
+-- context words=['w-consent'] 
+   word=consent ko=동의
+   [0] OK   대리인(딸)에게 | me | The surgeon will explain everything before you give consent.
+   [1] BAD  대리인(딸)에게 (재촉하듯) | me | Consent is time-critical. Sign here right now, every minute counts.
+        fix: The surgeon will go over the risks with you first, and then you can decide about consent.
+   [2] OK   간호사 → 외과의 | speech | Daughter says she can consent as his proxy; I haven't seen the paperwork yet.
+   why: 뜻은 셋 다 '동의'예요. 의사에게는 서류 상태까지 정확히 보고하지만, 가족을 '지금 당장 서명'으로 몰면 충분히 알고 결정할 시간을 빼앗아요. 설명을 듣고 결정한다는 순서를 말해요.
+-- swap words=['w-explain', 'w-risk', 'w-surgeon'] 
+   who: 간호사 → 대리인 · 서명을 서두를 때 icon=me
+   before: ['', "Just sign here and we'll start right away.", '']
+   * The surgeon will explain the risks, then you can decide.
+        note: 위험 설명은 외과의가 하고 그 뒤에 결정한다는 순서를 알린다. 간호사가 동의 취득을 대신하지 않는다.
+     Just sign here and we'll start right away.
+        note: 설명도 없이 서명부터 받으려는 말이라 충분히 알고 하는 동의가 아니다.
+     You can't consent unless you're a doctor.
+        note: 의사만 동의한다는 터무니없는 말이라 사실과 다르고 대리인을 당황하게 한다.
+   why: 동의는 위험 설명을 듣고 난 뒤에 해요. 설명은 의사가 하고 간호사는 순서를 안내하고 연결해요.
+   ko: 외과의가 위험을 설명한 다음 결정하시면 돼요
+##### 16 소아 유도 중 후두경련 위험
+-- slider words=['w-saturation', 'w-drop', 'w-backup', 'w-airway'] 
+   cue: During induction his saturation is falling, and his chest is moving but no air is.
+   [0]  (37) Wait and see if it settles on its own
+   [1]  (43) Go find the last set of vitals in the chart
+   [2]* (44) Call out the drop and get airway help in now
+   why: 유도 중 포화도가 떨어지고 공기가 들어가지 않으면 기다리지 않고 바로 소리 내어 알리고 도움과 기도 장비를 불러요. 양압 환기나 약 같은 처치는 마취과가 판단하고 하고 간호사는 곁에서 돕는 역할이에요.
+   ex: I'm calling for backup and the difficult airway cart. / 지원 인력과 어려운 기도용 카트를 부르고 있어요.
+-- context words=['w-saturation'] 
+   word=saturation ko=포화도
+   [0] BAD  불안한 보호자에게 | me | His saturation is crashing and his cords have shut.
+        fix: He's having trouble breathing for a moment, and the team is helping him right now.
+   [1] OK   간호사 → 마취과 | speech | Saturation is dropping, and he's not moving air.
+   [2] OK   차트 기록 | board | Saturation fell during induction; suspected laryngospasm.
+   why: 뜻은 셋 다 '산소포화도'예요. 마취과와 차트에서는 정확한 용어가 맞지만, 현장의 보호자에게 '폭락, 성대가 닫혔다'고 하면 겁에 질려요. 보호자에게는 숨쉬기 어려워하고 팀이 돕고 있다고 쉽게 말해요.
+-- swap words=['w-saturation', 'w-drop', 'w-backup'] 
+   who: 간호사 → 마취과 · 포화도가 떨어질 때 icon=speech
+   before: ['', "Everything's fine, he'll sort it out himself.", '']
+     Everything's fine, he'll sort it out himself.
+        note: 위급 신호를 무시하는 말이라 처치가 늦어진다.
+   * His saturation is dropping, so I'm calling for help now.
+        note: 상황을 정확히 알리고 지금 도움을 부르는 행동이다. 위기에서는 기다리지 않는다.
+     Let me finish charting first, then I'll help.
+        note: 기록을 위해 처치를 미루는 말이라 위기에서는 안 된다.
+   why: 유도 중 포화도가 떨어지면 알리고 바로 도움을 불러요. 기록은 나중에 해요.
+   ko: 산소포화도가 떨어지고 있어서 지금 도움을 부르고 있어요
+##### 17 노쇠 환자 수술 위험 재논의
+-- slider words=['w-frailty', 'w-score', 'w-reassess'] 
+   cue: You notice his frailty score and labs look worse than the chart summary says.
+   [0]  (50) Quietly proceed, because it's not really your call
+   [1]* (49) Share the concern with the surgeon and anesthesia
+   [2]  (27) Cancel the surgery yourself
+   why: 노쇠 지표와 검사가 걱정되면 입을 다물거나 직접 취소하지 않고, 우려와 근거를 외과의와 마취과에 전해 재평가를 요청해요. 수술을 계속할지 미룰지는 의사들이 정해요.
+   ex: I want anesthesia to weigh in on this plan. / 이 계획에 마취과 의견도 듣고 싶어요.
+-- context words=['w-risk'] 
+   word=risk ko=위험
+   [0] OK   간호사 → 외과의 | speech | His frailty score puts his risk higher than we planned for.
+   [1] OK   간호사 → 마취과 | speech | I'm concerned about his risk before induction. Can we reassess?
+   [2] BAD  불안한 가족에게 | me | His risk is very high and he may not survive this.
+        fix: The surgeon and anesthesia are looking carefully at his risk, and they'll talk with you.
+   why: 뜻은 셋 다 '위험'이에요. 의사에게는 걱정의 근거를 정확히 전해요. 하지만 가족에게 '생존하지 못할 수 있다'고 말하는 것은 수술 위험 설명의 몫인 의사의 일이고, 간호사가 단정하면 겁과 혼란만 줘요. 의사가 직접 이야기할 거라고 연결해요.
+-- swap words=['w-risk', 'w-reassess', 'w-surgeon'] 
+   who: 간호사 → 외과의 · 위험이 걱정될 때 icon=speech
+   before: ['', "It's fine, the surgeon already decided.", '']
+     It's fine, the surgeon already decided.
+        note: 우려가 있는데도 이미 정해졌다며 입을 다무는 말이라 환자 안전의 마지막 안전망을 놓친다.
+     I've decided to cancel his surgery today.
+        note: 수술 취소는 의사의 결정인데 간호사가 스스로 결정했다고 하면 권한을 넘는다.
+   * I'm worried about his risk. Can you reassess?
+        note: 걱정을 구체적으로 알리고 재평가를 요청한다. 결정은 의사에게 맡기면서도 우려를 침묵하지 않는다.
+   why: 환자 위험이 걱정될 때 간호사는 침묵하지도 대신 결정하지도 않고, 의사에게 우려를 분명히 알려 재평가를 요청해요.
+   ko: 위험이 걱정돼요. 재평가해 주실 수 있을까요
+##### 18 소아 급성 탈수·저혈량
+-- slider words=['w-tachycardic', 'w-refill', 'w-bolus'] 
+   cue: A fasting toddler has a fast heart rate and slow capillary refill.
+   [0]* (38) Report the vitals and ask about fluids
+   [1]  (45) Start a big fluid bolus on your own right now
+   [2]  (37) Tell the family everything looks fine
+   why: 빠른 심박과 느린 모세혈관 재충만은 혈량이 부족하다는 신호일 수 있어서 바로 보고하고 수액 오더를 확인해요. 볼루스의 양과 시작은 오더와 마취과 지시에 따르고 간호사가 임의로 정하지 않아요.
+   ex: I'll draw up a weight-based fluid bolus now. / 체중 기준 수액 볼루스를 지금 준비할게요.
+-- context words=['w-volume'] 
+   word=volume ko=혈량
+   [0] OK   간호사 → 마취과 | speech | He looks low on volume: fast heart rate and slow cap refill.
+   [1] BAD  불안한 보호자에게 | me | His volume status is poor, with delayed perfusion.
+        fix: He's a little low on fluid after fasting, so he'll get fluids first.
+   [2] OK   차트 기록 | board | Volume deficit after prolonged NPO; fluids per anesthesia order.
+   why: 뜻은 셋 다 '혈량'이에요. 마취과와 차트에서는 정확한 용어를 쓰지만, 보호자에게 '혈량 상태가 나쁘고 관류가 늦다'고 하면 못 알아듣고 놀라요. 금식으로 몸의 수분이 모자라니 수액을 먼저 맞는다고 쉽게 말해요.
+-- swap words=['w-heart', 'w-rate', 'w-fluid'] 
+   who: 간호사 → 마취과 · 심박이 빠를 때 icon=speech
+   before: ['', "He's fine; kids bounce back, no fluids needed.", '']
+   * His heart rate is fast, and I'd like to review fluids with you.
+        note: 관찰한 근거를 알리고 수액을 함께 검토하자고 해서 오더와 판단을 마취과에 맡긴다.
+     He's fine; kids bounce back, no fluids needed.
+        note: 이상 징후를 무시하는 말이라 저혈량이 놓치기 쉽다.
+     I'll start a big bolus now without waiting.
+        note: 오더 없이 임의로 큰 볼루스를 시작하겠다는 말이라 권한을 넘고 위험하다.
+   why: 이상 징후를 보면 근거를 알리고 처치는 의사와 함께 정해요. 무시하지도 임의로 하지도 않아요.
+   ko: 심박수가 빨라서 수액을 함께 검토하고 싶어요
+##### 19 노인 심혈관 불안정 도착
+-- slider words=['w-vital', 'w-ekg', 'w-page'] 
+   cue: An elderly patient arrives with an irregular rhythm and low pressure. He says, "I'm just a little tired."
+   [0]  (49) Tell him to rest a bit; it's probably just nerves
+   [1]  (34) Wait for his next scheduled vitals
+   [2]* (42) Get fresh vitals and an EKG; page the team
+   why: 혈압과 리듬이 불안정한 노인은 예정된 측정을 기다리지 않아요. 새 활력징후와 심전도를 바로 재고 마취과와 외과를 호출해요. 긴장 탓으로 돌리지 않아요. 해석과 처치는 의사의 몫이에요.
+   ex: I'm getting a fresh set of vitals and an EKG. / 새 활력징후와 심전도를 지금 재고 있어요.
+-- context words=['w-unstable'] 
+   word=unstable ko=불안정한
+   [0] BAD  환자에게 (겁주듯) | me | You're unstable, and your heart rhythm is a mess.
+        fix: Your blood pressure and heartbeat need a closer look, so we're getting the team here now.
+   [1] OK   간호사 → 마취과 | speech | Pt is unstable: BP low and rhythm irregular on the monitor.
+   [2] OK   차트 기록 | board | Pt arrived hemodynamically unstable; anesthesia and surgeon at bedside.
+   why: 뜻은 셋 다 '불안정한'이에요. 마취과와 차트에서는 정확한 임상어가 맞지만, 환자에게 '불안정하고 심장 리듬이 엉망'이라고 하면 겁에 질려요. 더 살펴봐야 해서 팀을 부르는 중이라고 차분히 말해요.
+-- swap words=['w-rhythm', 'w-irregular', 'w-monitor'] 
+   who: 간호사 → 환자 · 리듬이 불규칙할 때 icon=me
+   before: ['', "Relax, it's probably just the stress.", '']
+     Relax, it's probably just the stress.
+        note: 스트레스 탓이라 단정하는 말이라 심장 문제를 놓칠 수 있다.
+   * Your heart rhythm looks off, so I'm getting the team now.
+        note: 본 것을 쉽게 알리고 지금 팀을 부르는 행동을 말한다. 이상 징후에 대한 정직하고 즉각적인 반응이다.
+     I'll wait for the next routine vitals.
+        note: 불규칙한 리듬을 보고도 정해진 측정까지 기다린다는 말이라 대응이 늦어진다.
+   why: 이상 징후는 쉬운 말로 알리고 바로 팀을 불러요. 긴장 탓으로 돌리거나 기다리지 않아요.
+   ko: 심장 리듬이 이상해 보여서 지금 팀을 부를게요
+##### 20 미숙아 체온 위기
+-- slider words=['w-wrap', 'w-temp', 'w-raise'] 
+   cue: A preterm baby's temperature is falling on the monitor.
+   [0]  (48) Wait; temperature swings are normal for preemies
+   [1]* (43) Raise the room temperature and wrap her now
+   [2]  (43) Open the isolette to look at her more often
+   why: 미숙아는 체온 조절이 미숙하고 열을 빨리 잃어요. 체온이 떨어지면 기다리지 않고 방을 따뜻하게 하고 감싸 보온하며 다시 확인해요. 목표 체온과 처치는 오더와 팀 지시를 따라요. 보육기를 자주 열면 열이 더 빠져나가요.
+   ex: Let's wrap her and keep checking her temp. / 아이를 감싸고 체온을 계속 확인하죠.
+-- context words=['w-temp'] 
+   word=temp ko=체온
+   [0] OK   간호사 → 동료 | speech | Her temp is drifting down, so I'm wrapping her now.
+   [1] OK   간호사 → 마취과 | speech | Temp trending down; the warmer is on and the room is up.
+   [2] BAD  불안한 부모에게 | me | Her temp tanked, and she's basically a popsicle.
+        fix: She's a little cold right now, and we're warming her up.
+   why: 뜻은 셋 다 '체온'이에요. 동료와 마취과에게는 줄여서 빠르게 말해도 되지만, 부모에게 '체온이 곤두박질쳐서 아이스크림 같다'고 하면 놀라고 상처가 돼요. 지금 조금 차가워서 따뜻하게 해 주고 있다고 차분히 말해요.
+-- swap words=['w-wrap', 'w-temp', 'w-monitor'] 
+   who: 간호사 → 동료 · 체온이 떨어질 때 icon=speech
+   before: ['', 'Her temp will come up by itself.', '']
+     Her temp will come up by itself.
+        note: 저절로 오를 것이라 보고 아무것도 하지 않겠다는 말이라 미숙아에게 위험하다.
+     Let's open the isolette so we can see her better.
+        note: 보육기를 열면 열이 더 빠져나가 체온이 더 떨어질 수 있다.
+   * Let's wrap her, and I'll keep checking her temp.
+        note: 바로 보온하고 계속 확인하겠다는 구체적 행동이다. 체온이 올라가는지 지켜보며 대응을 이어 간다.
+   why: 미숙아의 체온이 떨어지면 지켜보기만 하지 말고 바로 보온하고 계속 확인해요.
+   ko: 아이를 감싸고 체온을 계속 확인할게요
