@@ -34,7 +34,7 @@ stage: 09-lesson-four-steps
 
 | 질문 | 답 |
 |---|---|
-| OR 묶음 8(core-handoff-or·or-preop-anxiety)을 담은 PR #46을 머지하는가 | 승인. 오너 답 「승인·묶음 9 시작」(중재자가 전함). 검수 판정 「바로 승인 가능」(head b85dcb9) |
+| OR 묶음 8(core-handoff-or·or-preop-anxiety)을 담은 PR #46을 머지하는가 | 승인. 오너 답 「승인·묶음 9 시작」(중재자가 전함). 검수 판정 「바로 승인 가능」(head 52b943e) |
 | 검토 요약의 가정(handoff 20.1 ko 「저에게」, handoff 4.3·4.4 칼륨·혈당, anxiety 상황 19 brief·goals[1] 어순, 19.0 ko 「제가 잡고 있어요」) | 따로 말씀이 없어 적힌 그대로 둔다 |
 
 운영 배포는 앞 묶음처럼 쌓아 두었다가 한 번에 한다(콘텐츠 배포 묶음 OR 1~8). 묶음 9는 새 작업 세션이 맡는다.
@@ -45,10 +45,10 @@ stage: 09-lesson-four-steps
 
 | 회차(head) | 리뷰어 | 대상 | 결함 | 수정 | 반박(근거) | 그대로 |
 |---|---|---|---|---|---|---|
-| f9477a5 | Fable | or-preop-anxiety 문장 46·order 10 | 26(HIGH 1·MEDIUM 10) | 21 | 2 — 7.2 빈칸 allowed·reminded는 넣어도 말이 됨(asked·told를 뺀 이유와 같음), 18.3 decoy Feeling nervous는 장면에 맞는 참인 문장 | 3(7.1 빈칸·7.2 goal·상황 19 goals[1] 문장 — 리뷰어도 유지 또는 오너 확인) |
-| d311460 | Fable | core-handoff-or 문장 46·order 8 | 31(HIGH 1·MEDIUM 17) | 23 | 4 — 20.1 오답 같은 모양은 W19 '전에' 상한을 넘고 다른 안은 정답 둘, 16.3 오답 '조절하기 전에 목표를 봐'는 조절을 멈추게 읽힘, 0.4 오답 '일정표와 대조'는 대조 대상 바꾸기, 4.3·7.1 크기 바꾼 오답은 덜 안심되는 쪽이라 통과 | 4(7.2 decoy 대안 없음·4.3 빈칸 high 방향 허용·order 16·16.4 ko) |
-| 7271518 | Fable(재확인) | anxiety 반영값 문장 15·order 4 | 2(MEDIUM 1·LOW 1) — order 7·19 줄 4가 2→4→3으로도 읽힘 | 2 | 0 | 0 |
-| 7271518 | Fable(재확인) | handoff 반영값 문장 14·order 3 | 지적 없음 (Fable, 2026-12-01) | 0 | 0 | 0 |
+| a8b5da6 | Fable | or-preop-anxiety 문장 46·order 10 | 26(HIGH 1·MEDIUM 10) | 21 | 2 — 7.2 빈칸 allowed·reminded는 넣어도 말이 됨(asked·told를 뺀 이유와 같음), 18.3 decoy Feeling nervous는 장면에 맞는 참인 문장 | 3(7.1 빈칸·7.2 goal·상황 19 goals[1] 문장 — 리뷰어도 유지 또는 오너 확인) |
+| d175549 | Fable | core-handoff-or 문장 46·order 8 | 31(HIGH 1·MEDIUM 17) | 23 | 4 — 20.1 오답 같은 모양은 W19 '전에' 상한을 넘고 다른 안은 정답 둘, 16.3 오답 '조절하기 전에 목표를 봐'는 조절을 멈추게 읽힘, 0.4 오답 '일정표와 대조'는 대조 대상 바꾸기, 4.3·7.1 크기 바꾼 오답은 덜 안심되는 쪽이라 통과 | 4(7.2 decoy 대안 없음·4.3 빈칸 high 방향 허용·order 16·16.4 ko) |
+| 159e782 | Fable(재확인) | anxiety 반영값 문장 15·order 4 | 2(MEDIUM 1·LOW 1) — order 7·19 줄 4가 2→4→3으로도 읽힘 | 2 | 0 | 0 |
+| 159e782 | Fable(재확인) | handoff 반영값 문장 14·order 3 | 지적 없음 (Fable, 2026-12-01) | 0 | 0 | 0 |
 
 ## 진행 기록
 
@@ -62,15 +62,15 @@ stage: 09-lesson-four-steps
 - 2026-11-30 리뷰어 재확인: order 7 첫 수정안(first/Then)이 '환기 조정 전에 먼저 지켜보자'로 읽히고 금지 묶음말을 써서, 줄 2를 환기 질문에·줄 3을 줄 2의 watch에 묶음. 정본 다시 합침, OR 위반 0(브랜치·master 기준) / 다음: 오너 결과 검토(PR #45 머지)
 - 2026-11-30 PR #45 오너 머지(묶음 7 결과 승인). OR 정본 16주제, 남은 OR 19주제 / 다음: 묶음 8 주제 고르기
 - 2026-11-30 묶음 8 주제는 core-handoff-or·or-preop-anxiety. 기준은 여정 순서(`nurse/themes.yaml`의 order)다. core-handoff-or(30)는 남은 하나뿐인 OR 부서 코어라 OR 트랙 앞쪽에서 학습자가 먼저 만나고, 이것으로 OR 코어 4주제가 모두 채워진다. or-preop-anxiety(130)는 남은 심화 주제 가운데 여정에서 가장 앞이다(이미 합친 preop-verification·assessment·checklist 다음). 다음 후보는 or-preop-special-age(140)·or-preop-meds(150). 작업 브랜치 `content/2-9-or-batch8`(앱이 만든 worktree 브랜치 이름을 바꿈) / 다음: Sonnet 저작 A‖B
-- 2026-11-30 묶음 8 Sonnet 저작 A‖B와 합침. 두 주제 모두 검사 통과(위반·경고 0)·keyPhrase 63/63, 정답 위치(swap·context·slider·빈칸)를 고르게 나눔. core-handoff-or 단어 196 → 179·changes 49, or-preop-anxiety 단어 210 → 195·changes 64. 오답 둘 다 사실문인 문장은 저작 단계에서 handoff 7·anxiety 8 (84569c7·9e29fcb·8865bf7) / 다음: Opus 검토 A‖B → Sonnet 수정
-- 2026-11-30 묶음 8 Opus 검토 A. or-preop-anxiety 67건(안전·범위·사실·약속 14, 유도 중 거부를 꺾는 19.3 "just let it happen" 포함)·KP 결정 14, core-handoff-or 49건(swap ko 21개가 정답이 아닌 바꿀 대상 문장을 옮김 — SentSwap 화면과 대조해 확인)·KP 결정 6. or-preop-anxiety 검토 B 124건(안전 11·정답 둘 34) (dbf4b4f·8d0e2cb·0d5ed98) / 다음: Sonnet 수정, handoff 검토 B
+- 2026-11-30 묶음 8 Sonnet 저작 A‖B와 합침. 두 주제 모두 검사 통과(위반·경고 0)·keyPhrase 63/63, 정답 위치(swap·context·slider·빈칸)를 고르게 나눔. core-handoff-or 단어 196 → 179·changes 49, or-preop-anxiety 단어 210 → 195·changes 64. 오답 둘 다 사실문인 문장은 저작 단계에서 handoff 7·anxiety 8 (4edf277·7873210·4e204ad) / 다음: Opus 검토 A‖B → Sonnet 수정
+- 2026-11-30 묶음 8 Opus 검토 A. or-preop-anxiety 67건(안전·범위·사실·약속 14, 유도 중 거부를 꺾는 19.3 "just let it happen" 포함)·KP 결정 14, core-handoff-or 49건(swap ko 21개가 정답이 아닌 바꿀 대상 문장을 옮김 — SentSwap 화면과 대조해 확인)·KP 결정 6. or-preop-anxiety 검토 B 124건(안전 11·정답 둘 34) (3e8c342·64fe11b·922fe80) / 다음: Sonnet 수정, handoff 검토 B
 - 2026-11-30 keyPhrase 결정: 오너 '추천대로'(중재자 경유). anxiety 바꿈 3(7.1 마취팀이 설명, 7.2 ensure 빼기, 4.2 Once you're settled)·handoff 바꿈 1(20.1 ten micrograms a minute)·유지 16, seed 3곳(anxiety 상황 7 brief·goals·skills '마취팀 연결', 상황 19 brief·goals[1] 거부 의사를 마취팀에, handoff 상황 6 tagline "on the same page"), KP chunks 다시 자르기 37문장(anxiety 22·handoff 15, 7.1은 K1로 해소). 작업 폴더 `wip/kp-2026-11-30b/`, 결정 요점은 BRIEF.md / 다음: Sonnet 수정 끝나면 Opus keyPhrase 교체
-- 2026-11-30 or-preop-anxiety Sonnet 수정(A 67·B 124 반영, changes 104, 검사 통과·keyPhrase 63/63). 메인 세션이 수정 담당의 새 값 3곳을 고침: 7.3 decoy·오답(약사로 부를 사람 바꾸기), 0.4 오답(곁에 있는 사람만 아내로), 18.3 오답(같은 모양 하나) (40f9d7e). keyPhrase 교체 입력 복사 (d6fc179) / 다음: Opus keyPhrase 교체(anxiety)
-- 2026-11-30 core-handoff-or 검토 B 172건(안전 64·정답 둘 42) (30e586d). 검토 B가 묶음 7과 다르게 본 세 판정을 맞춤: 상태 보고 항목 바꾸기는 7.0·7.3·11.1 통과·3.0(부위 표시 확인)은 실패, decoy는 끼워 읽은 문장이 그 장면의 다른 정답 행동이 되면 정답 둘, 기록 항목 바꾸기는 안전. A가 놓친 4.3·4.4(KP 4.1 '정상 범위'와 모순)·12.3 ko도 수정에 넣음 / 다음: Sonnet 수정(handoff)
-- 2026-11-30 or-preop-anxiety keyPhrase 교체(Opus, 3문장·chunks 22·order 4·7·19·goal 3)와 정본 합침. 메인 세션이 7.2 빈칸(asked·told는 넣어도 말이 됨 → late·afraid)·goal 2 → 1을 교체 스크립트에 넣음. 정본 keyPhrases 3줄·seed 상황 7(brief·goals·skills)·19(brief·goals[1]). OR 위반 0(HEAD·origin/master 기준, 경고 21은 MH·timeout), Go 테스트·아이콘 테스트 9/9 통과 (f9477a5) / 다음: handoff keyPhrase 교체, 독립 리뷰
-- 2026-11-30 core-handoff-or Sonnet 수정(A 48·B 172·부르는 쪽 추가 4 반영, swap ko 21, 4.3 칼륨·4.4 혈당으로 모순 해소, changes 80). 수정 담당이 decoy 48개를 장면과 동떨어진 말(billing·pharmacy·visitor 몰림)로 바꿔, 메인 세션이 46개를 검토 B 값으로 되돌리고 0.0(ko와 같은 뜻)·20.0(확인이 빠짐)만 새로 고름. 부르는 쪽 2번 지시(다른 정답 행동이면 정답 둘)가 넓게 읽힌 탓 — decoy 기준은 brief대로 "ko에 맞는 다른 문장이 되는가"로 둠. 6.3 빈칸 team → elevator (3adad2c) / 다음: handoff keyPhrase 교체(Opus)
+- 2026-11-30 or-preop-anxiety Sonnet 수정(A 67·B 124 반영, changes 104, 검사 통과·keyPhrase 63/63). 메인 세션이 수정 담당의 새 값 3곳을 고침: 7.3 decoy·오답(약사로 부를 사람 바꾸기), 0.4 오답(곁에 있는 사람만 아내로), 18.3 오답(같은 모양 하나) (840f1e7). keyPhrase 교체 입력 복사 (3d32678) / 다음: Opus keyPhrase 교체(anxiety)
+- 2026-11-30 core-handoff-or 검토 B 172건(안전 64·정답 둘 42) (5b2434f). 검토 B가 묶음 7과 다르게 본 세 판정을 맞춤: 상태 보고 항목 바꾸기는 7.0·7.3·11.1 통과·3.0(부위 표시 확인)은 실패, decoy는 끼워 읽은 문장이 그 장면의 다른 정답 행동이 되면 정답 둘, 기록 항목 바꾸기는 안전. A가 놓친 4.3·4.4(KP 4.1 '정상 범위'와 모순)·12.3 ko도 수정에 넣음 / 다음: Sonnet 수정(handoff)
+- 2026-11-30 or-preop-anxiety keyPhrase 교체(Opus, 3문장·chunks 22·order 4·7·19·goal 3)와 정본 합침. 메인 세션이 7.2 빈칸(asked·told는 넣어도 말이 됨 → late·afraid)·goal 2 → 1을 교체 스크립트에 넣음. 정본 keyPhrases 3줄·seed 상황 7(brief·goals·skills)·19(brief·goals[1]). OR 위반 0(HEAD·origin/master 기준, 경고 21은 MH·timeout), Go 테스트·아이콘 테스트 9/9 통과 (a8b5da6) / 다음: handoff keyPhrase 교체, 독립 리뷰
+- 2026-11-30 core-handoff-or Sonnet 수정(A 48·B 172·부르는 쪽 추가 4 반영, swap ko 21, 4.3 칼륨·4.4 혈당으로 모순 해소, changes 80). 수정 담당이 decoy 48개를 장면과 동떨어진 말(billing·pharmacy·visitor 몰림)로 바꿔, 메인 세션이 46개를 검토 B 값으로 되돌리고 0.0(ko와 같은 뜻)·20.0(확인이 빠짐)만 새로 고름. 부르는 쪽 2번 지시(다른 정답 행동이면 정답 둘)가 넓게 읽힌 탓 — decoy 기준은 brief대로 "ko에 맞는 다른 문장이 되는가"로 둠. 6.3 빈칸 team → elevator (98599d8) / 다음: handoff keyPhrase 교체(Opus)
 - 2026-11-30 독립 리뷰 입력: `wip/kp-2026-11-30b/_review_input.py`가 검토 B 사본과 최종을 대조해 검토 B를 거치지 않은 값만 뽑음(anxiety 문장 46·order 10). anxiety Fable 리뷰 시작
-- 2026-11-30 anxiety 독립 리뷰(Fable) 26건(HIGH 1·MEDIUM 10·LOW 9·NIT 6) 가운데 수정 21, 반박 2, 그대로 3 — `_fable_or-preop-anxiety.py`(교체 스크립트 다음에 돌림). core-handoff-or keyPhrase 교체(Opus, 20.1 단위·chunks 15·decoy 9·상황 20 context·order)와 정본 keyPhrases 1줄·상황 6 tagline. 두 주제 정본 다시 합침, OR 위반 0(HEAD·origin/master), Go 테스트·아이콘 테스트 9/9·keyPhrase 63/63 (6873212). README 묶음 8 기록, 남은 OR 17주제 (38e3b48) / 다음: handoff 독립 리뷰(Fable) 반영 → 검토 요약 → 결과 검토
-- 2026-11-30 handoff 독립 리뷰(Fable) 31건(HIGH 1·MEDIUM 17·LOW 10·NIT 3) 가운데 수정 23, 반박 4, 그대로 4 — `_fable_core-handoff-or.py`. 20.1 ko에 '저에게'(decoy to the team과 갈리게). 정본 다시 합침, OR 위반 0(HEAD·origin/master), Go 테스트·아이콘 테스트 9/9·keyPhrase 63/63 ×2 (170cad9) / 다음: 오너 결과 검토(PR #46 머지)
-- 2026-12-01 사용량 한도로 끊긴 턴을 이어 감. 리뷰 뒤 반영값을 같은 Fable 리뷰어로 재확인(`_recheck_input.py`, 값만 넘김): anxiety order 7·19 줄 4를 받아들여 고침(순서가 하나로 정해지게), handoff 지적 없음. 그 전에 order 19 줄 1 ko를 리뷰어가 그대로 둔 값으로 되돌림(7271518). 정본 다시 합침, OR 위반 0(HEAD·origin/master), Go 테스트·아이콘 테스트 9/9·keyPhrase 63/63 ×2 (116658a) / 다음: 오너 결과 검토(PR #46 머지)
-- 2026-12-01 결과 승인: 오너 「승인·묶음 9 시작」(중재자 경유, 검수 「바로 승인 가능」 head b85dcb9). 「승인 결과」에 기록 / 다음: 머지 준비(master rebase → 검사 → push), 묶음 9는 새 작업 세션
+- 2026-11-30 anxiety 독립 리뷰(Fable) 26건(HIGH 1·MEDIUM 10·LOW 9·NIT 6) 가운데 수정 21, 반박 2, 그대로 3 — `_fable_or-preop-anxiety.py`(교체 스크립트 다음에 돌림). core-handoff-or keyPhrase 교체(Opus, 20.1 단위·chunks 15·decoy 9·상황 20 context·order)와 정본 keyPhrases 1줄·상황 6 tagline. 두 주제 정본 다시 합침, OR 위반 0(HEAD·origin/master), Go 테스트·아이콘 테스트 9/9·keyPhrase 63/63 (4387407). README 묶음 8 기록, 남은 OR 17주제 (b6c53ef) / 다음: handoff 독립 리뷰(Fable) 반영 → 검토 요약 → 결과 검토
+- 2026-11-30 handoff 독립 리뷰(Fable) 31건(HIGH 1·MEDIUM 17·LOW 10·NIT 3) 가운데 수정 23, 반박 4, 그대로 4 — `_fable_core-handoff-or.py`. 20.1 ko에 '저에게'(decoy to the team과 갈리게). 정본 다시 합침, OR 위반 0(HEAD·origin/master), Go 테스트·아이콘 테스트 9/9·keyPhrase 63/63 ×2 (a20034b) / 다음: 오너 결과 검토(PR #46 머지)
+- 2026-12-01 사용량 한도로 끊긴 턴을 이어 감. 리뷰 뒤 반영값을 같은 Fable 리뷰어로 재확인(`_recheck_input.py`, 값만 넘김): anxiety order 7·19 줄 4를 받아들여 고침(순서가 하나로 정해지게), handoff 지적 없음. 그 전에 order 19 줄 1 ko를 리뷰어가 그대로 둔 값으로 되돌림(159e782). 정본 다시 합침, OR 위반 0(HEAD·origin/master), Go 테스트·아이콘 테스트 9/9·keyPhrase 63/63 ×2 (dc18c68) / 다음: 오너 결과 검토(PR #46 머지)
+- 2026-12-01 결과 승인: 오너 「승인·묶음 9 시작」(중재자 경유, 검수 「바로 승인 가능」 head 52b943e). 「승인 결과」에 기록 / 다음: 머지 준비(master rebase → 검사 → push), 묶음 9는 새 작업 세션
