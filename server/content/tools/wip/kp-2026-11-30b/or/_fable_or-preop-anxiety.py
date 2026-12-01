@@ -2,7 +2,7 @@
 
 kp_or-preop-anxiety.py 다음에 돌린다(그 스크립트를 다시 돌리면 이것도 다시 돌린다).
     python3 _fable_or-preop-anxiety.py
-수정 21건, 반박 2건(LOW 7.2 빈칸 allowed·reminded — 넣어도 말이 됨, NIT 18.3 decoy Feeling nervous — 장면에 맞는 참인 문장),
+수정 21건(재확인 뒤 order 7·19 줄 4 다시 고침), 반박 2건(LOW 7.2 빈칸 allowed·reminded — 넣어도 말이 됨, NIT 18.3 decoy Feeling nervous — 장면에 맞는 참인 문장),
 고칠 것 없음 3건(NIT 7.1 빈칸·7.2 goal·상황 19 goals[1] 문장 — 리뷰어도 그대로 두거나 오너 확인 거리로 둠).
 제안과 다른 값으로 고친 곳: 7.3 오답(제안 '곧'은 정답과 뜻이 거의 같음), 7.2 decoy(제안 fall asleep은 장면에서 맞는 문장),
 13.0 빈칸(제안 interpreter/attendant/escort/orderly는 통역 자격 없는 사람을 부르는 말 — 검토 B의 호출 대상 기준).
@@ -67,9 +67,10 @@ set_order(19, [
     ("Keep looking at me — I'm telling the anesthesia team you don't want the mask.",
      '저를 계속 보세요 — 마스크를 원치 않으신다고 마취팀에 알릴게요', 'speech', '알림'),
     ("While they sort that out, tell me what's scaring you.", '마취팀이 살피는 동안, 뭐가 무서운지 말씀해 주세요', 'faceWorried', '듣기'),
-    ("Whatever that fear is, we're staying right beside you.", '그 두려움이 무엇이든 저희가 바로 곁에 있을게요', 'handshake2', '곁에'),
+    # 재확인(Fable): 'Whatever that fear is'는 앞 줄 없이도 통해 3↔4가 약하게만 막힘 → 줄 3의 tell me에 매이는 말로
+    ("Whatever you tell me, we're staying right beside you.", '무슨 말씀을 하시든 저희가 바로 곁에 있을게요', 'handshake2', '곁에'),
 ], '곁에서 받쳐 주겠다고 말하며 눈을 맞추게 하고, 마스크를 원치 않는다는 뜻을 마취팀에 바로 알린 뒤, '
-   '마취팀이 살피는 동안 무엇이 무서운지 듣고, 어떤 두려움이든 곁에 있겠다고 맺어요.',
+   '마취팀이 살피는 동안 무엇이 무서운지 듣고, 무슨 말을 하든 곁에 있겠다고 맺어요.',
    "I've got you — you're safe, just look at me.")
 
 # ── MEDIUM: order 18(3↔4 고정, which의 원인 단정 모호함 빼기)
@@ -87,8 +88,9 @@ o7 = S[7]['order']
 assert o7['lines'][2]['en'] in ('Watching that closely is how they keep you safe.', 'They can explain how watching those two keeps you safe.')
 o7['lines'][2].update({'en': 'They can explain how watching those two keeps you safe.',
                        'ko': '그 두 가지를 지켜보는 게 어떻게 안전을 지키는지 그분들이 설명해 드릴 수 있어요', 'icon': 'speech', 'note': '연결'})
-o7['lines'][3].update({'en': 'I can ask them to come explain that to you now.',
-                       'ko': '지금 와서 그걸 설명해 드리도록 부탁할 수 있어요', 'icon': 'speech', 'note': '부탁'})
+# 재확인(Fable): 'explain that'은 줄 2의 감시도 받아 2 → 4 → 3이 자연스러움 → 줄 3의 설명이 앞에 있어야 가리킬 것이 생기는 말로
+o7['lines'][3].update({'en': 'I can ask them to come give you that explanation now.',
+                       'ko': '지금 와서 그 설명을 해 드리도록 부탁할 수 있어요', 'icon': 'speech', 'note': '부탁'})
 o7['why'] = ('마취팀이 잠든 동안 매 순간 지켜본다고 시작하고, 심장과 호흡을 본다고 구체화한 뒤, 그 감시가 어떻게 안전을 지키는지는 '
              '마취팀이 설명할 수 있다고 잇고, 지금 와서 설명해 달라고 부탁하겠다고 맺어요.')
 
