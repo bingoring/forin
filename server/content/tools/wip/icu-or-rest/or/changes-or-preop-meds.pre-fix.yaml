@@ -1,0 +1,304 @@
+theme: or-preop-meds
+changes:
+- kind: word-remove
+  id: w-name
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(name); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-morning
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(morning); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-time
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(time); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-today
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(today); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-doctor
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(doctor); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-patient
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(patient); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-body
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(body); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-hand
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(hand); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-home
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(home); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-room
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(room); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-know
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(know); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-hour
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(hour); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-minute
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(minute); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-now
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(now); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-thing
+  why: '''the right thing'' 한 문장뿐인 아주 쉬운 말이라 가르칠 값이 적다; 어느 문장도 태그하지 않게 됐다'
+- kind: word-remove
+  id: w-right
+  why: '''right now''(지금 바로)에 붙은 태그가 대부분이라 헤드워드 ko(옳은)와 맞지 않고, w-rightaway가 이미 있다; 어느 문장도 태그하지 않게 됐다'
+- kind: word-remove
+  id: w-new
+  why: '''the new number'' 한 문장뿐인 아주 쉬운 말; 어느 문장도 태그하지 않게 됐다'
+- kind: word
+  id: w-check
+  fields:
+  - ko
+  why: w-confirm과 ko(확인하다)가 같아 듣고 뜻 고르기에서 정답이 둘이 된다
+- kind: word
+  id: w-correctly
+  fields:
+  - ko
+  why: w-exactly와 ko(정확하게)가 같아 정답이 둘이 된다. 문장은 correctly held(올바르게 중단)
+- kind: word
+  id: w-fast
+  fields:
+  - ko
+  why: w-quickly와 ko(빠르게)가 같아 정답이 둘이 된다. 문장은 breathing fast·need them fast
+- kind: word
+  id: w-shot
+  fields:
+  - ko
+  why: w-injection과 ko(주사)가 같아 정답이 둘이 된다. 문장은 heparin shots(자가 주사 한 대씩)
+- kind: word
+  id: w-concerned
+  fields:
+  - ko
+  why: w-worried(걱정하는)와 ko(걱정되는)가 거의 같아 정답이 둘로 읽힌다. 문장은 I'm concerned(우려돼요)
+- kind: word
+  id: w-stat
+  fields:
+  - ko
+  why: w-rightaway와 ko(즉시)가 같아 듣고 뜻 고르기에서 정답이 둘이 된다. stat은 의료진 사이에서 바로 해 달라는 긴급 표시
+- kind: word
+  id: w-place
+  fields:
+  - ko
+  why: ko(두다)가 'stent placed(삽입)'와 'where your pump is placed(착용)'에 어색하다. 자리에 놓다·넣다로
+- kind: sentence
+  situation: 항응고제 종류 확인
+  index: 0
+  fields:
+  - words
+  why: 뺌 w-name — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 항응고제 종류 확인
+  index: 3
+  fields:
+  - words
+  why: 뺌 w-name — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 마지막 복용 시각 확인
+  index: 1
+  fields:
+  - words
+  why: 뺌 w-morning — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 마지막 복용 시각 확인
+  index: 2
+  fields:
+  - words
+  why: 뺌 w-time — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 마지막 복용 시각 확인
+  index: 3
+  fields:
+  - words
+  why: 뺌 w-know — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 경구 혈당약 중단 확인
+  index: 0
+  fields:
+  - words
+  why: 뺌 w-morning — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 경구 혈당약 중단 확인
+  index: 1
+  fields:
+  - words
+  why: 뺌 w-today — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 경구 혈당약 중단 확인
+  index: 2
+  fields:
+  - words
+  why: 뺌 w-right, w-thing — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 경구 혈당약 중단 확인
+  index: 4
+  fields:
+  - words
+  why: 뺌 w-time — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 수술일 인슐린 조정
+  index: 0
+  fields:
+  - words
+  why: 뺌 w-morning — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 수술일 인슐린 조정
+  index: 2
+  fields:
+  - words
+  why: 뺌 w-doctor — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 수술일 인슐린 조정
+  index: 4
+  fields:
+  - words
+  why: 뺌 w-doctor — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 항혈소판제 복용 확인
+  index: 2
+  fields:
+  - words
+  why: 뺌 w-time — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 입실 전 혈당 측정
+  index: 4
+  fields:
+  - words
+  why: 뺌 w-today — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 와파린 중단 브릿징
+  index: 4
+  fields:
+  - words
+  why: 뺌 w-time — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: DOAC 중단 시점
+  index: 4
+  fields:
+  - words
+  why: 뺌 w-body — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 메트포르민 조영 병용
+  index: 1
+  fields:
+  - words
+  why: 뺌 w-time — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 인슐린 펌프 착용
+  index: 3
+  fields:
+  - words
+  why: 뺌 w-sure — 'make sure'(확인하다)는 헤드워드 ko(확실한)와 맞지 않아 태그를 뺀다
+- kind: sentence
+  situation: 상시 스테로이드 복용
+  index: 2
+  fields:
+  - words
+  why: 뺌 w-know — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 상시 스테로이드 복용
+  index: 4
+  fields:
+  - words
+  why: 뺌 w-today — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 금식 중 저혈당 증상
+  index: 0
+  fields:
+  - words
+  why: 뺌 w-right, w-now — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 금식 중 저혈당 증상
+  index: 4
+  fields:
+  - words
+  why: 뺌 w-right, w-now — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 한약·보조제 출혈 위험
+  index: 2
+  fields:
+  - words
+  why: 뺌 w-know — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 한약·보조제 출혈 위험
+  index: 3
+  fields:
+  - words
+  why: 뺌 w-home — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 약물 중단 지시 미이행
+  index: 0
+  fields:
+  - words
+  why: 뺌 w-patient — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 약물 중단 지시 미이행
+  index: 1
+  fields:
+  - words
+  why: 뺌 w-hour — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 약물 중단 지시 미이행
+  index: 4
+  fields:
+  - words
+  why: 뺌 w-right, w-now — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 항응고제 미중단 응급 출혈
+  index: 1
+  fields:
+  - words
+  why: 뺌 w-room, w-now — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 항응고제 미중단 응급 출혈
+  index: 4
+  fields:
+  - words
+  why: 뺌 w-get — 'get ... ready'(준비하다)는 헤드워드 ko(가져오다)와 맞지 않아 태그를 뺀다
+- kind: sentence
+  situation: 심한 고혈당·DKA 의심
+  index: 3
+  fields:
+  - words
+  why: 뺌 w-know — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 저혈당 의식 저하
+  index: 1
+  fields:
+  - words
+  why: 뺌 w-minute — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 저혈당 의식 저하
+  index: 2
+  fields:
+  - words
+  why: 뺌 w-set, w-hand, w-right, w-now — 'set of hands'(도와줄 손)는 헤드워드 ko(설정하다)와 맞지 않아 태그를 뺀다
+- kind: sentence
+  situation: 와파린 INR 위험 상승
+  index: 1
+  fields:
+  - words
+  why: 뺌 w-today — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 와파린 INR 위험 상승
+  index: 2
+  fields:
+  - words
+  why: 뺌 w-now — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 와파린 INR 위험 상승
+  index: 4
+  fields:
+  - words
+  why: 뺌 w-today — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 인슐린 펌프 오작동 고혈당
+  index: 4
+  fields:
+  - words
+  why: 뺌 w-new — 너무 쉬운 단어 정리

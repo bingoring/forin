@@ -205,7 +205,10 @@ changes:
   index: 4
   fields:
   - words
-  why: 뺌 w-today — 너무 쉬운 단어 정리
+  - en
+  - ko
+  - chunks
+  why: 뺌 w-today — 너무 쉬운 단어 정리; A 검토 반영 — 문장 수정(10.4)
 - kind: sentence
   situation: 금식 중 저혈당 증상
   index: 0
@@ -229,7 +232,8 @@ changes:
   index: 3
   fields:
   - words
-  why: 뺌 w-home — 너무 쉬운 단어 정리
+  - chunks
+  why: 뺌 w-home — 너무 쉬운 단어 정리; A 검토 반영 — 청크 구 경계(13.3)
 - kind: sentence
   situation: 약물 중단 지시 미이행
   index: 0
@@ -247,19 +251,23 @@ changes:
   index: 4
   fields:
   - words
-  why: 뺌 w-right, w-now — 너무 쉬운 단어 정리
+  - en
+  - ko
+  - chunks
+  why: 뺌 w-right, w-now — 너무 쉬운 단어 정리; A 검토 반영 — 문장 수정(14.4)
 - kind: sentence
   situation: 항응고제 미중단 응급 출혈
   index: 1
   fields:
   - words
-  why: 뺌 w-room, w-now — 너무 쉬운 단어 정리
+  why: 뺌 w-room, w-now — 너무 쉬운 단어 정리; 뺌 w-agent — w-reversal을 reversal agent 구로 바꿔 한 단어가 되었다
 - kind: sentence
   situation: 항응고제 미중단 응급 출혈
   index: 4
   fields:
   - words
-  why: 뺌 w-get — 'get ... ready'(준비하다)는 헤드워드 ko(가져오다)와 맞지 않아 태그를 뺀다
+  - ko
+  why: 뺌 w-get — 'get ... ready'(준비하다)는 헤드워드 ko(가져오다)와 맞지 않아 태그를 뺀다; A 검토 반영 — ko만 고침(15.4)
 - kind: sentence
   situation: 심한 고혈당·DKA 의심
   index: 3
@@ -302,3 +310,133 @@ changes:
   fields:
   - words
   why: 뺌 w-new — 너무 쉬운 단어 정리
+- kind: word
+  id: w-goback
+  fields:
+  - ko
+  why: ko 돌아가다는 수술방 안쪽으로 들어가는 말(수술실로 들어가시기 전에)과 어긋난다. w-goin(들어가다)과 같아지지 않게 수술실로 가다
+- kind: word
+  id: w-d50
+  fields:
+  - ko
+  why: ko에 영어 답 (D50)이 그대로 있어 듣고 뜻 고르기에서 보기만 보고 고를 수 있다
+- kind: word
+  id: w-full
+  fields:
+  - ko
+  why: 태그된 문장은 a full dose(전체 용량). 가득 찬은 그릇이 찬 것
+- kind: word
+  id: w-ask
+  fields:
+  - ko
+  why: 태그된 문장 asked you to do는 하라고 한 것(요청)
+- kind: word
+  id: w-bleed
+  fields:
+  - en
+  - ipa
+  - ko
+  why: 태그된 6문장이 모두 bleeding(명사 출혈·진행형). 활용형이 아니라 문장에 쓰인 모습으로 헤드워드를 정한다. id는 그대로
+- kind: word
+  id: w-reversal
+  fields:
+  - en
+  - ipa
+  why: 15.1은 reversal agent 한 구. ko 역전제는 agent까지 포함한 뜻이라 구 헤드워드로
+- kind: word
+  id: w-stay
+  fields:
+  - ko
+  why: 태그된 12.2 Stay with me(정신 놓지 말라)·15.2 stay on it(계속 챙기다) 어느 쪽도 머무르다가 아니다
+- kind: word-remove
+  id: w-agent
+  why: w-reversal이 reversal agent 구 헤드워드가 되어 어느 문장도 따로 태그하지 않게 됐다
+- kind: sentence
+  situation: 메트포르민 조영 병용
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: A 검토 반영 — 문장 수정(8.3)
+- kind: sentence
+  situation: 이중 항혈소판 스텐트 응급
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: A 검토 반영 — 문장 수정(18.3)
+- kind: sentence
+  situation: 저혈당 의식 저하
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  why: A 검토 반영 — 문장 수정(17.4)
+- kind: sentence
+  situation: 금식 중 저혈당 증상
+  index: 2
+  fields:
+  - ko
+  why: A 검토 반영 — ko만 고침(12.2)
+- kind: sentence
+  situation: 입실 전 혈당 측정
+  index: 2
+  fields:
+  - ko
+  why: A 검토 반영 — ko만 고침(5.2)
+- kind: sentence
+  situation: 항혈소판제 복용 확인
+  index: 0
+  fields:
+  - ko
+  why: A 검토 반영 — ko만 고침(4.0)
+- kind: sentence
+  situation: 항응고제 종류 확인
+  index: 4
+  fields:
+  - chunks
+  why: A 검토 반영 — 청크 구 경계(0.4)
+- kind: sentence
+  situation: 입실 전 혈당 측정
+  index: 3
+  fields:
+  - chunks
+  why: A 검토 반영 — 청크 구 경계(5.3)
+- kind: sentence
+  situation: 항혈소판 중단 심장 위험
+  index: 4
+  fields:
+  - chunks
+  why: A 검토 반영 — 청크 구 경계(11.4)
+- kind: sentence
+  situation: 와파린 INR 위험 상승
+  index: 3
+  fields:
+  - chunks
+  why: A 검토 반영 — 청크 구 경계(19.3)
+- kind: sentence
+  situation: 인슐린 펌프 오작동 고혈당
+  index: 3
+  fields:
+  - chunks
+  why: A 검토 반영 — 청크 구 경계(20.3)
+- kind: word
+  id: w-hard
+  fields:
+  - example
+  why: 예문으로 쓰던 문장을 고쳐 예문도 새 문장으로
+- kind: word
+  id: w-risk
+  fields:
+  - example
+  why: 예문으로 쓰던 문장을 고쳐 예문도 새 문장으로
+- kind: word
+  id: w-together
+  fields:
+  - example
+  why: 예문으로 쓰던 8.3을 고쳐 20.0 문장으로
