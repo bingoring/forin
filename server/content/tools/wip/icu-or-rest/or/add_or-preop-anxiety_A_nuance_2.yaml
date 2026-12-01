@@ -1,0 +1,196 @@
+통증 두려움 호소:
+- kind: slider
+  words: [w-pain, w-level, w-adjust]
+  cue: 'Patient: "I''m terrified I''ll be in terrible pain and nobody will help."'
+  scale: ["Some pain is normal, so try to stay tough", "I promise you'll feel almost nothing", "Tell us your pain level and we'll adjust"]
+  answerAt: 2
+  why: 통증이 걱정인 환자에게는 아프면 말하고 그에 맞춰 조절한다는 실제 계획이 가장 도움이 돼요. '참으세요'는 말을 막고, '거의 못 느낄 거예요'는 간호사가 보장할 수 없는 약속이에요.
+  example: "Tell us your pain level, and we'll adjust the plan."
+  exKo: 통증 정도를 말씀해 주시면 계획을 조절해 드릴게요.
+- kind: context
+  words: [w-pain]
+  word: pain
+  ko: 통증
+  scenes:
+  - {who: 환자에게, icon: me, en: "We have a plan to keep your pain under control after surgery.", ok: true}
+  - {who: 같은 환자에게 (차트 투로), icon: me, en: "Pain is 7 out of 10, expected post-op; PRN opioids will be titrated.", ok: false, fix: "We'll ask about your pain often, and we'll adjust your medicine if it's too much."}
+  - {who: 간호사 → 마취팀 (환자 없는 곳), icon: speech, en: "Her pain was a 6 out of 10 last time, so she's worried about it.", ok: true}
+  why: 뜻은 셋 다 '통증'이에요. 팀에는 점수와 이력을 짧게 전하지만, 환자에게 수치와 약 용어를 차트처럼 읊으면 무슨 계획인지 알 수 없고 차갑게 들려요. 얼마나 자주 확인하고 어떻게 조절하는지를 쉬운 말로 말해요.
+- kind: swap
+  words: [w-pain, w-start, w-hurt]
+  who: 간호사 → 환자 · 통증 안내
+  icon: me
+  before: ["", "Pain is nothing to worry about.", ""]
+  options: ["Please tell us as soon as pain starts.", "Pain is nothing to worry about.", "You can handle a little pain."]
+  answer: "Please tell us as soon as pain starts."
+  notes: {"Please tell us as soon as pain starts.": "아프면 바로 말해도 된다고 요청해서 환자가 참지 않게 하고, 대응할 시간을 준다.", "Pain is nothing to worry about.": "걱정을 하찮게 만들고, 통증을 말해도 되는지 알려 주지 않는다.", "You can handle a little pain.": "참으라는 뜻으로 들려 환자가 통증을 숨기게 한다."}
+  why: 통증을 두려워하는 환자에게는 참지 말고 바로 말해도 된다는 허락이 도움이 돼요.
+  ko: 아프기 시작하면 바로 말씀해 주세요
+마취 각성 못할까 두려움:
+- kind: slider
+  words: [w-monitor, w-anesthesia, w-team]
+  cue: 'Patient: "What if I don''t wake up?"'
+  scale: ["I hear you, and the anesthesia team monitors you throughout", "That simply can't happen here, and I promise you that for sure", "Honestly, there is truly nothing at all for you to worry about"]
+  answerAt: 0
+  why: 간호사는 '절대 그런 일은 없다'고 보장할 수 없어요. 두려움을 인정하고, 마취팀이 계속 지켜본다는 사실만 말해요. 위험에 대한 구체적인 설명은 마취과 의사가 해요.
+  example: "The anesthesia team will monitor you the whole time."
+  exKo: 마취팀이 내내 환자님을 지켜볼 거예요.
+- kind: context
+  words: [w-monitor]
+  word: monitor
+  ko: 감시하다
+  scenes:
+  - {who: 환자에게, icon: me, en: "The anesthesia team will monitor your breathing and heart the whole time you're asleep.", ok: true}
+  - {who: 차트 기록, icon: board, en: "Anesthesia team to monitor continuously; pt reassured about monitoring.", ok: true}
+  - {who: 불안한 환자에게 (겁 주듯), icon: me, en: "We'll monitor you for cardiac arrest, hypoxia, and anaphylaxis.", ok: false, fix: "The team will monitor your heart and breathing the whole time you're asleep."}
+  why: 뜻은 셋 다 '지켜보다'예요. 차트에는 간단히 적지만, 환자에게 심정지·저산소증 같은 최악의 목록을 대면 두려움만 커져요. 무엇을 계속 지켜보는지를 쉬운 말로 말해요.
+- kind: swap
+  words: [w-team, w-monitor]
+  who: 간호사 → 환자 · 마취 걱정
+  icon: me
+  before: ["", "Nothing bad ever happens.", ""]
+  options: ["Nothing bad ever happens.", "The team will be monitoring you the whole time.", "The machines do all the watching for us."]
+  answer: "The team will be monitoring you the whole time."
+  notes: {"The team will be monitoring you the whole time.": "사람이 계속 지켜본다는 사실을 말한다. 간호사가 지킬 수 있는 말이다.", "Nothing bad ever happens.": "'절대 없다'는 간호사가 보장할 수 없는 약속이고, 환자는 그만큼 믿지 않는다.", "The machines do all the watching for us.": "기계만 보는 것처럼 들려 사람이 지켜본다는 안심이 사라지고, 사실과도 다르다."}
+  why: 마취가 걱정인 환자에게는 결과를 보장하는 대신 사람이 계속 지켜본다는 사실을 말해요.
+  ko: 팀이 내내 지켜볼 거예요
+이전 나쁜 수술 경험:
+- kind: slider
+  words: [w-listen, w-closely, w-pain]
+  cue: 'Patient: "Last time I was in pain and nobody listened to me."'
+  scale: ["Hospitals can be very busy, so that kind of thing happens sometimes", "I'm sorry that happened. I'll listen closely this time.", "I promise you that will never, ever happen again here"]
+  answerAt: 1
+  why: 사과하고 이번에는 어떻게 다르게 할지를 구체적으로 말해요. 바빠서 그렇다는 변명은 환자의 경험을 가볍게 만들고, '절대 다시는'은 간호사가 보장할 수 없는 약속이에요.
+  example: "I'll listen closely and check on your pain often."
+  exKo: 귀 기울여 듣고 통증을 자주 확인할게요.
+- kind: context
+  words: [w-experience]
+  word: experience
+  ko: 경험
+  scenes:
+  - {who: 환자에게, icon: me, en: "Your last experience was a bad one, but that's in the past, so let's move on.", ok: false, fix: "That sounds like a really hard experience, and I want to hear about it."}
+  - {who: 차트 기록, icon: board, en: "Pt reports a distressing prior surgical experience; pain was undertreated per pt.", ok: true}
+  - {who: 간호사 → 마취팀 (환자 없는 곳), icon: speech, en: "She had a bad experience with pain last time, so she's anxious this time.", ok: true}
+  why: 뜻은 셋 다 '경험'이에요. 차트와 팀에는 사실만 간단히 전해요. 하지만 환자에게 '지나간 일이니 넘어가자'고 말하면 겪은 일을 지워 버리는 거예요. 어떤 일이었는지 듣고 싶다고 말해요.
+- kind: swap
+  words: [w-thank, w-care, w-help]
+  who: 간호사 → 환자 · 지난 경험을 들은 뒤
+  icon: me
+  before: ["", "That's in the past now.", ""]
+  options: ["That's in the past now.", "At least it all worked out in the end.", "Thank you for telling me. It helps us care for you."]
+  answer: "Thank you for telling me. It helps us care for you."
+  notes: {"Thank you for telling me. It helps us care for you.": "말해 준 것에 감사하고 그것이 돌봄에 쓰인다고 알려 줘서 환자가 존중받는다고 느낀다.", "That's in the past now.": "겪은 일을 접어 두라는 말로 들려 환자가 말을 이어 가기 어렵다.", "At least it all worked out in the end.": "그때 힘들었던 일을 결과로 덮어 버려 환자가 이해받지 못한다고 느낀다."}
+  why: 나쁜 경험을 꺼낸 환자에게는 말해 준 것에 감사하고, 그것을 돌봄에 쓰겠다고 말해요.
+  ko: 말씀해 주셔서 감사해요. 돌봐 드리는 데 도움이 돼요
+종교·문화적 요구:
+- kind: slider
+  words: [w-pray, w-privacy, w-need]
+  cue: 'Patient: "Could I have a few quiet minutes to pray before we go back?"'
+  scale: ["Sorry, we're on a tight schedule and can't wait today", "Maybe, but only if the team isn't ready for you yet", "Of course. I'll give you privacy and tell the team"]
+  answerAt: 2
+  why: 기도 시간은 환자에게 중요한 요구예요. 간호사가 일정을 이유로 바로 거절하지 않고, 사생활을 마련해 주며 팀에 전달해요. 수술 일정을 조정할 수 있는지는 팀이 판단해요.
+  example: "Of course, I'll give you some privacy to pray."
+  exKo: 물론이죠. 기도하실 수 있게 자리를 비켜 드릴게요.
+- kind: context
+  words: [w-respect]
+  word: respect
+  ko: 존중하다
+  scenes:
+  - {who: 환자에게, icon: me, en: "We respect your beliefs, so please tell us what you need.", ok: true}
+  - {who: 같은 환자에게 (선을 그으며), icon: me, en: "We respect all religions, but we treat everyone the same here, so no special requests.", ok: false, fix: "We respect what matters to you, so tell me how we can help."}
+  - {who: 간호사 → 동료 (환자 없는 곳), icon: speech, en: "Please respect her request for a few minutes of privacy to pray.", ok: true}
+  why: 뜻은 셋 다 '존중하다'예요. 동료에게는 요청을 지켜 달라고 말하면 되지만, 환자에게 '모두 똑같이 대한다'며 요구를 막으면 존중이 아니라 거절로 들려요. 필요한 것을 물어 도울 길을 열어요.
+- kind: swap
+  words: [w-pray, w-privacy]
+  who: 간호사 → 환자 · 기도하고 싶다는 요청
+  icon: me
+  before: ["", "Make it quick, we're short on time.", ""]
+  options: ["Of course. I'll tell the team you'd like privacy to pray.", "Make it quick, we're short on time.", "We can't really fit that in today."]
+  answer: "Of course. I'll tell the team you'd like privacy to pray."
+  notes: {"Of course. I'll tell the team you'd like privacy to pray.": "요청을 받아들이고 팀에 전하겠다는, 간호사가 지킬 수 있는 행동을 말한다.", "Make it quick, we're short on time.": "기도를 서두르게 해서 존중받지 못한다고 느끼게 한다.", "We can't really fit that in today.": "간호사가 단정해 거절할 일이 아니고, 환자에게 중요한 요구를 일정 때문에 밀어낸다."}
+  why: 종교적 요구에는 먼저 받아들이고 팀에 전달하는 행동으로 답해요.
+  ko: 물론이죠. 기도하실 수 있게 팀에 말해 둘게요
+정보 과다 요구 환자:
+- kind: slider
+  words: [w-surgeon, w-answer, w-question]
+  cue: 'Patient, holding a printout: "I read this surgery has a 3% complication rate. Is that true?"'
+  scale: ["That's a great question for your surgeon to answer", "Yes, that sounds about right for this kind of surgery", "No, that's too high and the real number is much lower"]
+  answerAt: 0
+  why: 합병증 비율 같은 의학 정보는 간호사가 맞다 틀리다 확인해 줄 일이 아니에요. 질문을 인정하고 집도의에게 묻도록 이어 줘요. 틀린 숫자를 말하면 환자가 잘못된 기대를 하게 돼요.
+  example: "Your surgeon can answer that in more detail."
+  exKo: 그건 집도의가 더 자세히 답해 드릴 수 있어요.
+- kind: context
+  words: [w-detail]
+  word: detail
+  ko: 세부 사항
+  scenes:
+  - {who: 환자에게, icon: me, en: "I can see you want every detail, so let's write your questions down for your surgeon.", ok: true}
+  - {who: 차트 기록, icon: board, en: "Pt requesting more detail on the procedure; surgeon notified.", ok: true}
+  - {who: 같은 환자에게 (잘라 말하듯), icon: me, en: "That's too much detail for me. I'm a nurse, so stop asking me.", ok: false, fix: "Those are good details to ask about, and your surgeon is the best person to go through them."}
+  why: 뜻은 셋 다 '세부 사항'이에요. 차트에는 요청과 조치를 적으면 되지만, 환자에게 '나한테 그만 물으라'고 잘라 말하면 질문이 막혀요. 질문을 인정하고 알맞은 사람에게 이어 줘요.
+- kind: swap
+  words: [w-surgeon, w-answer, w-detail]
+  who: 간호사 → 환자 · 자세한 의학 질문
+  icon: me
+  before: ["", "I can't answer that, ask someone else.", ""]
+  options: ["I can't answer that, ask someone else.", "Your surgeon can answer that in more detail.", "I'm sure the numbers are fine."]
+  answer: "Your surgeon can answer that in more detail."
+  notes: {"Your surgeon can answer that in more detail.": "누가 더 정확히 답해 줄 수 있는지 알려 줘서 질문이 이어진다.", "I can't answer that, ask someone else.": "'누군가'라고만 해서 어디로 가야 하는지 알려 주지 않고 떠넘기는 느낌이다.", "I'm sure the numbers are fine.": "확인하지 않은 수치를 괜찮다고 단정해서 의사의 설명을 대신하는 말이다."}
+  why: 의학적으로 자세한 질문은 알맞은 사람에게 이어 주고, 간호사가 대신 확인하거나 단정하지 않아요.
+  ko: 그건 집도의가 더 자세히 답해 드릴 수 있어요
+침묵·회피 불안 환자:
+- kind: slider
+  words: [w-talk, w-feel, w-quiet]
+  cue: 'A patient is silent and gripping the blanket. Which response fits?'
+  scale: ["Don't be nervous, it's no big deal", "I'm here whenever you feel like talking", "Please tell me what you're worried about right now"]
+  answerAt: 1
+  why: 말을 하지 않는 환자에게는 말하라고 압박하지 않고 이야기하고 싶을 때 곁에 있겠다고 열어 줘요. '별일 아니다'는 감정을 지우고, 당장 말하라는 요구는 더 닫히게 해요.
+  example: "I'm here whenever you feel like talking."
+  exKo: 이야기하고 싶으실 때 언제든 제가 여기 있어요.
+- kind: context
+  words: [w-quiet]
+  word: quiet
+  ko: 조용한
+  scenes:
+  - {who: 환자에게 (다그치듯), icon: me, en: "Why are you so quiet? You need to start talking.", ok: false, fix: "You seem a little quiet, and that's okay. I'm here when you're ready."}
+  - {who: 차트 기록, icon: board, en: "Pt quiet, hands shaking; reassured and stayed at bedside.", ok: true}
+  - {who: 간호사 → 동료 (환자 없는 곳), icon: speech, en: "She's been very quiet since I got here, so please check in on her gently.", ok: true}
+  why: 뜻은 셋 다 '조용한'이에요. 차트와 동료에게는 관찰한 사실을 말하지만, 환자에게 '왜 말이 없냐, 말해야 한다'고 다그치면 입을 더 다물어요. 조용해도 괜찮다고 먼저 말해요.
+- kind: swap
+  words: [w-say, w-shake]
+  who: 간호사 → 환자 · 손을 떨며 말이 없을 때
+  icon: me
+  before: ["", "You have to say something.", ""]
+  options: ["You have to say something.", "Just try to relax and stop shaking.", "You don't have to say anything right now."]
+  answer: "You don't have to say anything right now."
+  notes: {"You don't have to say anything right now.": "말을 강요하지 않는다고 알려 줘서 부담을 덜고, 환자가 준비되면 말할 수 있다.", "You have to say something.": "의무처럼 말해서 압박이 되고 환자가 더 닫힌다.", "Just try to relax and stop shaking.": "몸의 반응을 멈추라는 말이라 환자가 통제할 수 없는 것을 요구한다."}
+  why: 말이 없는 환자에게는 꼭 말하지 않아도 된다는 허락이 말문을 여는 첫걸음이에요.
+  ko: 지금 아무 말씀 안 하셔도 돼요
+소아 놀이 통한 안심:
+- kind: slider
+  words: [w-smell, w-funny, w-hurt]
+  cue: 'A scared five-year-old asks, "Will it hurt?"'
+  scale: ["Yes, it hurts a lot, but you have to be brave", "No, nothing will hurt at all, and I promise", "It smells funny, but I'll stay with you"]
+  answerAt: 2
+  why: 아이에게 겁을 주거나 지킬 수 없는 '절대 안 아파'를 약속하지 않고, 느끼게 될 것(이상한 냄새)을 쉽게 말하고 곁에 있겠다고 해요. 아이가 한 질문의 의학적 세부는 마취팀이 맡아요.
+  example: "It smells a little funny, but I'll stay with you."
+  exKo: 냄새가 좀 이상하지만 제가 곁에 있을게요.
+- kind: context
+  words: [w-brave]
+  word: brave
+  ko: 용감한
+  scenes:
+  - {who: 아이에게, icon: baby, en: "You're being so brave right now.", ok: true}
+  - {who: 같은 아이에게 (차트 투로), icon: baby, en: "Pt is brave and cooperative; no behavioral concerns noted.", ok: false, fix: "You're being so brave. Do you want to hold your teddy bear?"}
+  - {who: 간호사 → 마취팀 (환자 없는 곳), icon: speech, en: "She's been very brave today, and she's ready for you.", ok: true}
+  why: 뜻은 셋 다 '용감한'이에요. 차트 용어와 '행동 문제 없음' 같은 표현은 의료진 사이에서 쓰는 말이에요. 아이에게는 쉬운 칭찬과 다음에 할 일을 말해요.
+- kind: swap
+  words: [w-hold, w-teddy]
+  who: 간호사 → 아이 · 울먹일 때
+  icon: baby
+  before: ["", "Big kids don't cry.", ""]
+  options: ["It's okay to be scared. You can hold your teddy bear.", "Big kids don't cry.", "Stop fussing so we can start."]
+  answer: "It's okay to be scared. You can hold your teddy bear."
+  notes: {"It's okay to be scared. You can hold your teddy bear.": "무서움을 인정하고 안심되는 물건을 안아도 된다고 하니 아이가 선택할 수 있다.", "Big kids don't cry.": "우는 걸 부끄럽게 만들어 감정을 숨기게 한다.", "Stop fussing so we can start.": "아이를 탓하고 서둘러서 더 무섭게 만든다."}
+  why: 겁먹은 아이에게는 감정이 괜찮다고 인정하고 안심되는 물건을 쓰게 해요.
+  ko: 무서워도 괜찮아. 곰인형을 안고 있어도 돼

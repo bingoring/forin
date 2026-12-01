@@ -1,0 +1,1538 @@
+
+######## S0 수술 전 인계 수신 | role=colleague persona=Megan Foster/병동 간호사/neutral acuity=routine collab=WARD
+   tagline: I'm the OR nurse, walk me through her preop handoff before we bring her back. | brief: 병동 간호사에게서 수술 전 인계를 SBAR로 수신하세요.
+[0.0] Give me the SBAR before she comes back.  || 돌아오기 전에 SBAR로 말씀해 주세요. (18)  tag=인계 요청 icon=speech
+     D1: 마취 전에 SBAR로 말씀해 주세요. (16)
+     D2: 보호자가 오기 전에 SBAR로 말씀해 주세요. (20)
+     why: Give me ~는 부탁보다 업무용 직설 요청이라 인계 자리에 맞아요. before she comes back으로 마감 시점도 함께 줘요.
+     B  Give me the SBAR [after] she comes back.
+     B* Give me the SBAR [before] she comes back.
+     B  Give me the SBAR [once] she comes back.
+     B  Give me the SBAR [until] she comes back.
+     chunks: Give me / the SBAR / before / she comes back / .   decoy=<the case starts>
+       ~0: THE CASE STARTS the SBAR before she comes back .
+       ~1: Give me THE CASE STARTS before she comes back .
+       ~2: Give me the SBAR THE CASE STARTS she comes back .
+       ~3: Give me the SBAR before THE CASE STARTS .
+[0.1] Confirm her NPO status and last vitals.  || 금식 상태와 최근 활력징후를 확인해 주세요. (19)  tag=확인 요청 icon=check
+     D1: 금식 상태와 활력징후를 확인하게 차트를 펴 주세요. (22)
+     D2: 금식 상태와 최근 활력징후는 모니터에 떠요. (19)
+     why: Confirm은 짧은 명령형이라 인계 속도에 맞아요. 두 항목을 and로 묶어 한 번에 요청하는 틀이에요.
+     B  Confirm her NPO status and [first] vitals.
+     B* Confirm her NPO status and [last] vitals.
+     B  Confirm her NPO status and [next] vitals.
+     B  Confirm her NPO status and [usual] vitals.
+     chunks: Confirm her / NPO status / and last vitals / .   decoy=<and bed number>
+       ~0: AND BED NUMBER NPO status and last vitals .
+       ~1: Confirm her AND BED NUMBER and last vitals .
+       ~2: Confirm her NPO status AND BED NUMBER .
+[0.2] Let me read that back to make sure I have it.  || 제가 이해한 게 맞는지 되읽어 볼게요. (16)  tag=복창 icon=redo
+     D1: 제가 이해한 걸 되읽으려고 메모부터 볼게요. (19)
+     D2: 되읽기는 받는 쪽이 하는 확인이에요. (16)
+     why: Let me ~로 허락을 구하면 상대 말을 끊는 느낌이 줄어요. to make sure로 되읽는 목적이 전해져요.
+     B  Let me [give] that back to make sure I have it.
+     B  Let me [take] that back to make sure I have it.
+     B* Let me [read] that back to make sure I have it.
+     B  Let me [send] that back to make sure I have it.
+     chunks: Let me read / that back / to make sure / I have it / .   decoy=<you have it>
+       ~0: YOU HAVE IT that back to make sure I have it .
+       ~1: Let me read YOU HAVE IT to make sure I have it .
+       ~2: Let me read that back YOU HAVE IT I have it .
+       ~3: Let me read that back to make sure YOU HAVE IT .
+[0.3] Tell me her allergy history before we start.  || 시작하기 전에 알레르기 이력을 말씀해 주세요. (20)  tag=이력 요청 icon=pill
+     D1: 알레르기 이력을 말씀하시기 전에 환자 밴드를 봐 주세요. (24)
+     D2: 시작 전에 알레르기 이력은 팔찌에도 나와요. (19)
+     why: Tell me ~는 정보를 내놓으라는 직접 요청이고, before we start가 시작 전이라는 마감을 못 박아요.
+     B* Tell me her [allergy] history before we start.
+     B  Tell me her [vaccine] history before we start.
+     B  Tell me her [work] history before we start.
+     B  Tell me her [travel] history before we start.
+     chunks: Tell me / her allergy history / before / we start / .   decoy=<her insurance plan>
+       ~0: HER INSURANCE PLAN her allergy history before we start .
+       ~1: Tell me HER INSURANCE PLAN before we start .
+       ~2: Tell me her allergy history HER INSURANCE PLAN we start .
+       ~3: Tell me her allergy history before HER INSURANCE PLAN .
+[0.4] I have her name confirmed against the chart.  || 이름을 차트와 대조해서 확인했어요. (16)  tag=대조 확인 icon=board
+     D1: 이름은 차트에 먼저 적혔어요. (13)
+     D2: 이름을 차트와 대조해서 고쳤어요. (15)
+     why: have + 목적어 + 과거분사(have her name confirmed)는 "이미 해 둔 상태"를 말해요. against the chart로 무엇과 대조했는지까지 밝혀 줘요.
+     B  I have her name confirmed against the [whiteboard].
+     B* I have her name confirmed against the [chart].
+     B  I have her name confirmed against the [roster].
+     B  I have her name confirmed against the [invoice].
+     chunks: I have / her name / confirmed against / the chart / .   decoy=<the door sign>
+       ~0: THE DOOR SIGN her name confirmed against the chart .
+       ~1: I have THE DOOR SIGN confirmed against the chart .
+       ~2: I have her name THE DOOR SIGN the chart .
+       ~3: I have her name confirmed against THE DOOR SIGN .
+  ORDER ko=수술 전 인계 수신 4문장 순서 | tag=대화 흐름 | why=SBAR를 먼저 요청하고, 그 안에서 금식·활력을 확인한 뒤 알레르기 이력을 듣고, 마지막에 전부 되읽어요. that SBAR·those·all of that이 앞 줄을 가리켜 순서를 잡아 줘요.
+    1. Give me the SBAR before she comes back.  (돌아오기 전에 SBAR로 말씀해 주세요/요청/speech)
+    2. In that SBAR, confirm her NPO status and last vitals.  (그 SBAR에서 금식 상태와 최근 활력징후를 확인해 주세요/확인/check)
+    3. After those, tell me her allergy history before we start.  (그다음 시작 전에 알레르기 이력을 말씀해 주세요/이력/pill)
+    4. Let me read all of that back to make sure I have it.  (전부 제가 맞게 이해했는지 되읽어 볼게요/복창/redo)
+    swap12: In that SBAR, confirm her NPO status and last vitals. | Give me the SBAR before she comes back. | After those, tell me her allergy history before we start. | Let me read all of that back to make sure I have it.
+    swap23: Give me the SBAR before she comes back. | After those, tell me her allergy history before we start. | In that SBAR, confirm her NPO status and last vitals. | Let me read all of that back to make sure I have it.
+    swap34: Give me the SBAR before she comes back. | In that SBAR, confirm her NPO status and last vitals. | Let me read all of that back to make sure I have it. | After those, tell me her allergy history before we start.
+
+######## S1 SBAR 구조 인계 | role=colleague persona=Daniel Price/순회간호사/neutral acuity=routine collab=None
+   tagline: Let's keep this handoff in SBAR so nothing gets missed. | brief: SBAR 형식에 맞춰 구조적으로 인계하세요.
+[1.0] Situation, background, assessment, recommendation.  || 상황, 배경, 평가, 권고입니다. (15)  tag=SBAR 약어 icon=board
+     D1: 상황, 배경, 평가, 결과입니다. (15)
+     D2: 목적, 배경, 평가, 권고입니다. (15)
+     why: 네 단어를 쉼표로 이어 말하면 SBAR의 뼈대가 순서대로 귀에 들어와요. 인계 맨 앞에서 틀을 알려 주는 말이에요.
+     B  Situation, background, [allergy], recommendation.
+     B  Situation, background, [incision], recommendation.
+     B* Situation, background, [assessment], recommendation.
+     B  Situation, background, [schedule], recommendation.
+     chunks: Situation / , background / , assessment / , recommendation / .   decoy=<, response>
+       ~0: , RESPONSE , background , assessment , recommendation .
+       ~1: Situation , RESPONSE , assessment , recommendation .
+       ~2: Situation , background , RESPONSE , recommendation .
+       ~3: Situation , background , assessment , RESPONSE .
+[1.1] I'll give you each part in order.  || 각 부분을 순서대로 말씀드릴게요. (15)  tag=진행 안내 icon=calendar
+     D1: 각 부분의 순서는 카드 뒷면에 있어요. (16)
+     D2: 각 부분을 따로따로 말씀드릴게요. (15)
+     why: I'll give you ~는 앞으로 할 일을 미리 알려 듣는 사람이 따라올 준비를 하게 해요. in order가 순서를 약속해 줘요.
+     B  I'll give you each part in [person].
+     B  I'll give you each part in [writing].
+     B  I'll give you each part in [advance].
+     B* I'll give you each part in [order].
+     chunks: I'll give you / each part / in order / .   decoy=<by phone>
+       ~0: BY PHONE each part in order .
+       ~1: I'll give you BY PHONE in order .
+       ~2: I'll give you each part BY PHONE .
+[1.2] Stop me if you need me to expand any section.  || 어느 항목이든 더 자세히 필요하면 멈춰 세워 주세요. (22)  tag=질문 허락 icon=handshake2
+     D1: 어느 항목이든 다시 들어야 하면 멈춰 세워 주세요. (21)
+     D2: 어느 항목이든 더 자세히 필요하면 손을 들어 주세요. (22)
+     why: Stop me if ~는 말을 끊어도 된다고 먼저 허락하는 인계 표현이라 받는 사람이 질문하기 편해요.
+     B  Stop me if you need me to [staple] any section.
+     B  Stop me if you need me to [laminate] any section.
+     B* Stop me if you need me to [expand] any section.
+     B  Stop me if you need me to [erase] any section.
+     chunks: Stop me / if you need me / to expand / any section / .   decoy=<the schedule>
+       ~0: THE SCHEDULE if you need me to expand any section .
+       ~1: Stop me THE SCHEDULE to expand any section .
+       ~2: Stop me if you need me THE SCHEDULE any section .
+       ~3: Stop me if you need me to expand THE SCHEDULE .
+[1.3] The situation comes first, then background.  || 상황을 먼저 말하고 그다음 배경입니다. (17)  tag=순서 설명 icon=chevronRight
+     D1: 상황은 먼저 말하고 그다음 평가입니다. (17)
+     D2: 상황을 먼저 말하고 그다음은 권고입니다. (18)
+     why: comes first와 then은 앞뒤를 말하는 짝이에요. 인계의 구조를 말로 풀어 줄 때 쓰는 틀이에요.
+     B  The situation comes [second], then background.
+     B  The situation comes [third], then background.
+     B* The situation comes [first], then background.
+     B  The situation comes [fourth], then background.
+     chunks: The situation / comes first / , then background / .   decoy=<, then plan>
+       ~0: , THEN PLAN comes first , then background .
+       ~1: The situation , THEN PLAN , then background .
+       ~2: The situation comes first , THEN PLAN .
+[1.4] Let me know which section needs the most detail.  || 어느 항목에 가장 자세한 설명이 필요한지 알려 주세요. (23)  tag=세부 요청 icon=magnify
+     D1: 어느 항목에 가장 시간이 많이 필요한지 알려 주세요. (22)
+     D2: 어느 항목을 가장 먼저 설명해야 하는지 알려 주세요. (22)
+     why: Let me know ~는 알려 달라는 부드러운 요청이에요. which section 같은 의문사절이 목적어로 와서 무엇을 알려 줄지 정해요.
+     B  Let me know which section needs the most [copies].
+     B  Let me know which section needs the most [signatures].
+     B  Let me know which section needs the most [stamps].
+     B* Let me know which section needs the most [detail].
+     chunks: Let me know / which section / needs the most / detail / .   decoy=<which drain>
+       ~0: WHICH DRAIN which section needs the most detail .
+       ~1: Let me know WHICH DRAIN needs the most detail .
+       ~2: Let me know which section WHICH DRAIN detail .
+       ~3: Let me know which section needs the most WHICH DRAIN .
+  ORDER ko=SBAR 인계 4문장 순서 | tag=대화 흐름 | why=틀을 먼저 알리고, 그 순서대로 하겠다고 한 뒤 상황부터 시작하고, 네 부분을 다 들은 뒤 더 필요한 곳을 물어요. that order·there·all four가 앞 줄을 가리켜 순서를 잡아 줘요.
+    1. Situation, background, assessment, recommendation.  (상황, 배경, 평가, 권고입니다/구조/board)
+    2. I'll give you each part in that order.  (그 순서대로 각 부분을 말씀드릴게요/약속/calendar)
+    3. The situation comes first, so I'll start there.  (상황이 먼저라서 거기서 시작할게요/시작/chevronRight)
+    4. Now that you've heard all four, which section needs the most detail?  (네 부분을 다 들으셨으니 어느 항목에 가장 자세한 설명이 필요한가요/요청/magnify)
+    swap12: I'll give you each part in that order. | Situation, background, assessment, recommendation. | The situation comes first, so I'll start there. | Now that you've heard all four, which section needs the most detail?
+    swap23: Situation, background, assessment, recommendation. | The situation comes first, so I'll start there. | I'll give you each part in that order. | Now that you've heard all four, which section needs the most detail?
+    swap34: Situation, background, assessment, recommendation. | I'll give you each part in that order. | Now that you've heard all four, which section needs the most detail? | The situation comes first, so I'll start there.
+
+######## S2 알레르기·금식 인계 | role=colleague persona=Olivia Grant/병동 간호사/neutral acuity=routine collab=WARD
+   tagline: Two things I need first, her allergies and her NPO time. | brief: 알레르기와 금식 상태 등 필수 정보를 인계하세요.
+[2.0] She's allergic to penicillin, no latex issues.  || 페니실린에 알레르기가 있고 라텍스 문제는 없어요. (22)  tag=알레르기 icon=pill
+     D1: 페니실린에 알레르기가 있고 라텍스 문제는 몰라요. (22)
+     D2: 페니실린에 알레르기가 있고 라텍스 문제는 마취과도 알아요. (26)
+     why: She's allergic to ~는 알레르기 인계의 기본 틀이에요. 쉼표 뒤 no latex issues는 동사 없이 줄여 말해 인계 속도를 맞춰요.
+     B  She's allergic to penicillin, no [iodine] issues.
+     B  She's allergic to penicillin, no [tape] issues.
+     B  She's allergic to penicillin, no [nickel] issues.
+     B* She's allergic to penicillin, no [latex] issues.
+     chunks: She's allergic / to penicillin / , no latex issues / .   decoy=<, no nut issues>
+       ~0: , NO NUT ISSUES to penicillin , no latex issues .
+       ~1: She's allergic , NO NUT ISSUES , no latex issues .
+       ~2: She's allergic to penicillin , NO NUT ISSUES .
+[2.1] NPO since midnight, confirmed with the patient.  || 자정부터 금식했고 환자에게 확인했어요. (18)  tag=금식 인계 icon=calendar
+     D1: 자정부터 금식했고 환자에게 설명했어요. (18)
+     D2: 자정부터 금식했고 환자도 알아요. (15)
+     why: since + 시점으로 금식이 시작된 때를 말해요. 뒤의 confirmed with the patient가 누구에게 확인했는지 밝혀 줘요.
+     B  NPO since [noon], confirmed with the patient.
+     B  NPO since [breakfast], confirmed with the patient.
+     B  NPO since [yesterday], confirmed with the patient.
+     B* NPO since [midnight], confirmed with the patient.
+     chunks: NPO since midnight / , confirmed / with the patient / .   decoy=<with the surgeon>
+       ~0: WITH THE SURGEON , confirmed with the patient .
+       ~1: NPO since midnight WITH THE SURGEON with the patient .
+       ~2: NPO since midnight , confirmed WITH THE SURGEON .
+[2.2] Any changes to her allergy list today?  || 오늘 알레르기 목록에 변동이 있나요? (16)  tag=변동 질문 icon=magnify
+     D1: 이번 주에 알레르기 목록에 변동이 있었나요? (19)
+     D2: 알레르기 목록은 인계 때마다 다시 물어요. (18)
+     why: Any changes to ~는 동사 없이 명사로 묻는 짧은 질문이라 인계 중 흐름을 끊지 않아요. today가 범위를 오늘로 좁혀요.
+     B  Any changes to her allergy list [tomorrow]?
+     B  Any changes to her allergy list [yesterday]?
+     B  Any changes to her allergy list [Monday]?
+     B* Any changes to her allergy list [today]?
+     chunks: Any changes / to her allergy list / today / ?   decoy=<this week>
+       ~0: THIS WEEK to her allergy list today ?
+       ~1: Any changes THIS WEEK today ?
+       ~2: Any changes to her allergy list THIS WEEK ?
+[2.3] Make sure the allergy band matches the list.  || 알레르기 밴드가 목록과 일치하는지 확인하세요. (21)  tag=일치 확인 icon=check
+     D1: 밴드가 일치하는지 확인하기 전에 목록을 주세요. (21)
+     D2: 알레르기 밴드는 병원에서 보통 빨간색이에요. (20)
+     why: Make sure 뒤에 절이 와서 확인할 내용을 통째로 말해요. matches the list가 비교 대상을 정해 줘요.
+     B  Make sure the allergy band [contradicts] the list.
+     B  Make sure the allergy band [replaces] the list.
+     B  Make sure the allergy band [overrides] the list.
+     B* Make sure the allergy band [matches] the list.
+     chunks: Make sure / the allergy band / matches / the list / .   decoy=<the tray>
+       ~0: THE TRAY the allergy band matches the list .
+       ~1: Make sure THE TRAY matches the list .
+       ~2: Make sure the allergy band THE TRAY the list .
+       ~3: Make sure the allergy band matches THE TRAY .
+[2.4] Let's update the chart if anything changed overnight.  || 밤사이 바뀐 게 있으면 차트를 갱신해요. (17)  tag=차트 갱신 icon=pencil
+     D1: 밤사이 바뀐 게 있으면 야간 간호사가 알려 줘요. (20)
+     D2: 아침에 바뀐 게 있으면 차트를 갱신해요. (17)
+     why: Let's ~는 같이 하자는 제안이라 동료에게 지시처럼 들리지 않아요. if anything changed가 갱신할 조건을 정해요.
+     B* Let's [update] the chart if anything changed overnight.
+     B  Let's [print] the chart if anything changed overnight.
+     B  Let's [scan] the chart if anything changed overnight.
+     B  Let's [copy] the chart if anything changed overnight.
+     chunks: Let's update / the chart / if anything changed / overnight / .   decoy=<this morning>
+       ~0: THIS MORNING the chart if anything changed overnight .
+       ~1: Let's update THIS MORNING if anything changed overnight .
+       ~2: Let's update the chart THIS MORNING overnight .
+       ~3: Let's update the chart if anything changed THIS MORNING .
+  ORDER ko=알레르기·금식 인계 4문장 순서 | tag=대화 흐름 | why=알레르기를 먼저, 금식을 두 번째로 알린 뒤 그 두 가지에 변동이 있는지 묻고, 답이 어떻든 밴드가 최종 목록과 맞는지 확인하며 닫아요. second·both of those·Either way가 앞 줄에 매여요.
+    1. Two things first, she's allergic to penicillin, no latex issues.  (먼저 두 가지, 페니실린에 알레르기가 있고 라텍스 문제는 없어요/알레르기/pill)
+    2. The second is NPO since midnight, confirmed with the patient.  (두 번째는 자정부터 금식했고 환자에게 확인했다는 거예요/금식/calendar)
+    3. Any changes to both of those since she was admitted?  (입원한 뒤로 그 두 가지에 변동이 있나요/질문/magnify)
+    4. Either way, make sure her allergy band matches the final list.  (어느 쪽이든 알레르기 밴드가 최종 목록과 맞는지 확인하세요/확인/check)
+    swap12: The second is NPO since midnight, confirmed with the patient. | Two things first, she's allergic to penicillin, no latex issues. | Any changes to both of those since she was admitted? | Either way, make sure her allergy band matches the final list.
+    swap23: Two things first, she's allergic to penicillin, no latex issues. | Any changes to both of those since she was admitted? | The second is NPO since midnight, confirmed with the patient. | Either way, make sure her allergy band matches the final list.
+    swap34: Two things first, she's allergic to penicillin, no latex issues. | The second is NPO since midnight, confirmed with the patient. | Either way, make sure her allergy band matches the final list. | Any changes to both of those since she was admitted?
+
+######## S3 수술 부위·동의 인계 | role=colleague persona=Henry Watts/순회간호사/neutral acuity=routine collab=None
+   tagline: Let's verify the surgical site and that consent is signed and matches. | brief: 수술 부위와 동의서를 인계하고 대조하세요.
+[3.0] The consent reads left knee, and the site is marked.  || 동의서에는 왼쪽 무릎이라고 적혀 있고 부위 표시도 돼 있어요. (26)  tag=부위·동의 icon=scalpel
+     D1: 동의서에는 왼쪽 무릎이라고 적혀 있고 부위 소독도 돼 있어요. (26)
+     D2: 동의서에는 왼쪽 무릎이라고 적혀 있고 부위 사진도 찍혀 있어요. (27)
+     why: 동의서 내용(reads left knee)과 피부의 부위 표시를 한 문장에 함께 말해 둘이 맞는다는 점을 알려요. reads는 문서에 적힌 내용을 말할 때 써요.
+     B  The consent reads left knee, and the site is [closed].
+     B  The consent reads left knee, and the site is [stapled].
+     B  The consent reads left knee, and the site is [splinted].
+     B* The consent reads left knee, and the site is [marked].
+     chunks: The consent reads / left knee / , and the site / is marked / .   decoy=<, and the date>
+       ~0: , AND THE DATE left knee , and the site is marked .
+       ~1: The consent reads , AND THE DATE , and the site is marked .
+       ~2: The consent reads left knee , AND THE DATE is marked .
+       ~3: The consent reads left knee , and the site , AND THE DATE .
+[3.1] Confirm the mark matches the consent and the schedule.  || 표시가 동의서와 일정표와 일치하는지 확인하세요. (22)  tag=일치 확인 icon=check
+     D1: 표시와 동의서에 맞춰 볼 일정표를 뽑아 올게요. (20)
+     D2: 동의서와 일정표는 수술장 앞에 놓였어요. (18)
+     why: Confirm + 절은 셋이 모두 같은지 따지는 틀이에요. and the schedule로 마지막 비교 대상을 덧붙여요.
+     B  Confirm the [scar] matches the consent and the schedule.
+     B  Confirm the [rash] matches the consent and the schedule.
+     B  Confirm the [bruise] matches the consent and the schedule.
+     B* Confirm the [mark] matches the consent and the schedule.
+     chunks: Confirm / the mark / matches the consent / and the schedule / .   decoy=<and the invoice>
+       ~0: AND THE INVOICE the mark matches the consent and the schedule .
+       ~1: Confirm AND THE INVOICE matches the consent and the schedule .
+       ~2: Confirm the mark AND THE INVOICE and the schedule .
+       ~3: Confirm the mark matches the consent AND THE INVOICE .
+[3.2] Any discrepancy, we stop and clarify.  || 불일치가 있으면 멈추고 확인합니다. (16)  tag=중단 원칙 icon=siren
+     D1: 지연이 있으면 멈추고 확인합니다. (15)
+     D2: 불일치가 있으면 멈추고 기다립니다. (16)
+     why: Any ~, we ...는 조건을 앞에 던지고 바로 규칙을 말하는 짧은 틀이에요. stop and clarify로 멈춘 뒤 할 일까지 한 번에 말해요.
+     B* Any discrepancy, we stop and [clarify].
+     B  Any discrepancy, we stop and [recount].
+     B  Any discrepancy, we stop and [relabel].
+     B  Any discrepancy, we stop and [repack].
+     chunks: Any discrepancy / , we stop / and clarify / .   decoy=<and recount>
+       ~0: AND RECOUNT , we stop and clarify .
+       ~1: Any discrepancy AND RECOUNT and clarify .
+       ~2: Any discrepancy , we stop AND RECOUNT .
+[3.3] I'll read the consent out loud so we both hear it.  || 동의서를 큰 소리로 읽어서 둘 다 듣도록 할게요. (20)  tag=소리 내어 확인 icon=mic
+     D1: 동의서를 큰 소리로 읽어서 둘 다 보도록 할게요. (20)
+     D2: 동의서를 큰 소리로 읽어서 서명도 받을게요. (19)
+     why: out loud는 눈으로만 읽지 않고 소리 내어 읽는다는 뜻이에요. so we both hear it로 동료와 함께 검증하는 목적을 밝혀요.
+     B  I'll read the consent out loud so we both [sign] it.
+     B* I'll read the consent out loud so we both [hear] it.
+     B  I'll read the consent out loud so we both [fold] it.
+     B  I'll read the consent out loud so we both [copy] it.
+     chunks: I'll read / the consent / out loud / so we both hear it / .   decoy=<line by line>
+       ~0: LINE BY LINE the consent out loud so we both hear it .
+       ~1: I'll read LINE BY LINE out loud so we both hear it .
+       ~2: I'll read the consent LINE BY LINE so we both hear it .
+       ~3: I'll read the consent out loud LINE BY LINE .
+[3.4] The site marking has to match what's on the schedule.  || 부위 표시는 일정표와 일치해야 해요. (16)  tag=일치 규칙 icon=lock
+     D1: 부위 표시는 소독 뒤에도 보여야 해요. (16)
+     D2: 부위 표시는 수술 전에 해야 해요. (14)
+     why: has to는 선택이 아니라 규칙이라는 강한 의무 표현이에요. what's on the schedule처럼 what절로 일정표 내용을 가리켜요.
+     B  The site marking has to [change] what's on the schedule.
+     B  The site marking has to [replace] what's on the schedule.
+     B* The site marking has to [match] what's on the schedule.
+     B  The site marking has to [override] what's on the schedule.
+     chunks: The site marking / has to match / what's on / the schedule / .   decoy=<the label>
+       ~0: THE LABEL has to match what's on the schedule .
+       ~1: The site marking THE LABEL what's on the schedule .
+       ~2: The site marking has to match THE LABEL the schedule .
+       ~3: The site marking has to match what's on THE LABEL .
+  ORDER ko=수술 부위·동의 인계 4문장 순서 | tag=대화 흐름 | why=동의서와 표시 상태를 말하고, 그것을 일정표와 맞춰 보라고 요청한 뒤, 소리 내어 읽고, 어긋나면 멈추는 규칙으로 닫는 순서예요. it과 that이 앞 줄을 가리켜 순서를 잡아 줘요.
+    1. The consent reads left knee, and the site is marked.  (동의서에는 왼쪽 무릎이라고 적혀 있고 부위 표시도 돼 있어요/상태/scalpel)
+    2. I'll read it out loud so we both hear it.  (소리 내어 읽어서 둘 다 듣도록 할게요/낭독/mic)
+    3. Now confirm the mark matches what we heard and the schedule.  (이제 표시가 들은 내용과 일정표에 일치하는지 확인하세요/확인/check)
+    4. If any of those don't match, we stop and clarify.  (어느 하나라도 안 맞으면 멈추고 확인합니다/중단/siren)
+    swap12: I'll read it out loud so we both hear it. | The consent reads left knee, and the site is marked. | Now confirm the mark matches what we heard and the schedule. | If any of those don't match, we stop and clarify.
+    swap23: The consent reads left knee, and the site is marked. | Now confirm the mark matches what we heard and the schedule. | I'll read it out loud so we both hear it. | If any of those don't match, we stop and clarify.
+    swap34: The consent reads left knee, and the site is marked. | I'll read it out loud so we both hear it. | If any of those don't match, we stop and clarify. | Now confirm the mark matches what we heard and the schedule.
+
+######## S4 활력·검사 인계 | role=colleague persona=Sophie Lane/병동 간호사/neutral acuity=routine collab=WARD
+   tagline: Here are her latest vitals and labs before we take her back. | brief: 활력징후와 검사 결과를 인계하세요.
+[4.0] Her last BP was 128 over 76, heart rate 72.  || 최근 혈압은 128에 76, 맥박은 72예요. (20)  tag=활력징후 icon=monitor
+     D1: 최근 혈압은 128에 76, 맥박은 82예요. (20)
+     D2: 최근 혈압은 118에 76, 맥박은 72예요. (20)
+     why: 숫자는 128 over 76처럼 over로 읽고, 맥박은 heart rate 72로 이어 말해요. 한 문장에 혈압과 맥박을 함께 전해요.
+     B  Her [first] BP was 128 over 76, heart rate 72.
+     B  Her [lowest] BP was 128 over 76, heart rate 72.
+     B* Her [last] BP was 128 over 76, heart rate 72.
+     B  Her [usual] BP was 128 over 76, heart rate 72.
+     chunks: Her last BP / was / 128 over 76 / , heart rate 72 / .   decoy=<, temp 98.6>
+       ~0: , TEMP 98.6 was 128 over 76 , heart rate 72 .
+       ~1: Her last BP , TEMP 98.6 128 over 76 , heart rate 72 .
+       ~2: Her last BP was , TEMP 98.6 , heart rate 72 .
+       ~3: Her last BP was 128 over 76 , TEMP 98.6 .
+[4.1] Hemoglobin and coags are within range.  || 혈색소와 응고 수치가 정상 범위예요. (16)  tag=검사 결과 icon=lab
+     D1: 혈색소와 응고 수치가 정상 범위에 가까워요. (19)
+     D2: 혈색소와 응고 수치는 오전 결과예요. (16)
+     why: within range는 수치가 기준 안에 있다는 인계 표준어예요. 검사 이름 둘을 and로 묶어 한꺼번에 알려요.
+     B  Hemoglobin and coags are [above] range.
+     B  Hemoglobin and coags are [below] range.
+     B* Hemoglobin and coags are [within] range.
+     B  Hemoglobin and coags are [outside] range.
+     chunks: Hemoglobin and coags / are within / range / .   decoy=<Sodium and potassium>
+       ~0: SODIUM AND POTASSIUM are within range .
+       ~1: Hemoglobin and coags SODIUM AND POTASSIUM range .
+       ~2: Hemoglobin and coags are within SODIUM AND POTASSIUM .
+[4.2] Type and screen is on file.  || 타입 앤 스크린 검사는 기록돼 있어요. (16)  tag=혈액형 검사 icon=lab
+     D1: 타입 앤 스크린 검사는 곧 나올 거예요. (16)
+     D2: 타입 앤 스크린 검사는 3일 동안 유효해요. (18)
+     why: on file은 서류나 기록에 이미 들어와 있다는 뜻이에요. 혈액 준비 여부를 짧게 알릴 때 쓰는 표준 표현이에요.
+     B  Type and screen is on [hold].
+     B* Type and screen is on [file].
+     B  Type and screen is on [call].
+     B  Type and screen is on [track].
+     chunks: Type and screen / is on / file / .   decoy=<the way>
+       ~0: THE WAY is on file .
+       ~1: Type and screen THE WAY file .
+       ~2: Type and screen is on THE WAY .
+[4.3] Let me flag that her hemoglobin is a little low.  || 혈색소 수치가 조금 낮다는 걸 표시할게요. (18)  tag=이상 표시 icon=pushpin
+     D1: 혈색소 수치가 조금 낮은 건 어제부터예요. (18)
+     D2: 혈색소 수치가 아주 낮다는 걸 표시할게요. (18)
+     why: Let me flag ~는 알리고 표시하겠다고 먼저 말하는 틀이에요. 뒤의 that절이 무엇이 문제인지 구체적으로 말해요.
+     B* Let me flag that her hemoglobin is a little [low].
+     B  Let me flag that her hemoglobin is a little [high].
+     B  Let me flag that her hemoglobin is a little [late].
+     B  Let me flag that her hemoglobin is a little [old].
+     chunks: Let me flag / that her hemoglobin / is a little / low / .   decoy=<was repeated>
+       ~0: WAS REPEATED that her hemoglobin is a little low .
+       ~1: Let me flag WAS REPEATED is a little low .
+       ~2: Let me flag that her hemoglobin WAS REPEATED low .
+       ~3: Let me flag that her hemoglobin is a little WAS REPEATED .
+[4.4] Coags came back a bit prolonged, so I noted it.  || 응고 수치가 조금 길게 나와서 기록해 뒀어요. (19)  tag=결과 기록 icon=pencil
+     D1: 응고 수치가 조금 길게 나온 건 어제 결과예요. (19)
+     D2: 응고 수치가 조금 길게 나와서 피를 다시 뽑았어요. (21)
+     why: came back은 검사 결과가 나왔다는 인계 표현이에요. so I noted it으로 이상 소견을 어떻게 처리했는지 이어 말해요.
+     B* Coags came back a bit [prolonged], so I noted it.
+     B  Coags came back a bit [shortened], so I noted it.
+     B  Coags came back a bit [delayed], so I noted it.
+     B  Coags came back a bit [clotted], so I noted it.
+     chunks: Coags came back / a bit prolonged / , so I / noted it / .   decoy=<sent it>
+       ~0: SENT IT a bit prolonged , so I noted it .
+       ~1: Coags came back SENT IT , so I noted it .
+       ~2: Coags came back a bit prolonged SENT IT noted it .
+       ~3: Coags came back a bit prolonged , so I SENT IT .
+  ORDER ko=활력·검사 인계 4문장 순서 | tag=대화 흐름 | why=활력징후를 먼저 알리고, 그에 이어 낮은 혈색소를 말하고, 그것을 표시한 뒤, 표시한 항목을 근거로 혈액 준비 상태를 알리는 순서예요. those와 that이 앞 줄을 가리켜요.
+    1. Her last BP was 128 over 76, heart rate 72.  (최근 혈압은 128에 76, 맥박은 72예요/활력/monitor)
+    2. Along with those, her hemoglobin is a little low.  (그와 함께 혈색소 수치가 조금 낮아요/검사/lab)
+    3. Let me flag that so the whole team sees it.  (팀 전체가 보도록 그걸 표시할게요/표시/pushpin)
+    4. With that flagged, type and screen is on file if she needs blood.  (표시했으니 혈액이 필요하면 타입 앤 스크린이 기록돼 있어요/혈액/lab)
+    swap12: Along with those, her hemoglobin is a little low. | Her last BP was 128 over 76, heart rate 72. | Let me flag that so the whole team sees it. | With that flagged, type and screen is on file if she needs blood.
+    swap23: Her last BP was 128 over 76, heart rate 72. | Let me flag that so the whole team sees it. | Along with those, her hemoglobin is a little low. | With that flagged, type and screen is on file if she needs blood.
+    swap34: Her last BP was 128 over 76, heart rate 72. | Along with those, her hemoglobin is a little low. | With that flagged, type and screen is on file if she needs blood. | Let me flag that so the whole team sees it.
+
+######## S5 인계 기록 작성 | role=colleague persona=Grace Miller/순회간호사/neutral acuity=routine collab=None
+   tagline: Let's document this handoff so it's all captured in the record. | brief: 인계 내용을 기록으로 남기세요.
+[5.0] I'll chart what we handed off and when.  || 무엇을 언제 인계했는지 차트에 기록할게요. (19)  tag=기록 약속 icon=pencil
+     D1: 인계 기록에는 인계한 시각이 꼭 들어가요. (18)
+     D2: 무엇을 언제 인계했는지 수기로 기록할게요. (19)
+     why: I'll chart ~는 기록하겠다는 약속이라 책임이 분명해져요. what ... and when으로 기록할 내용을 둘로 나눠 말해요.
+     B  I'll [copy] what we handed off and when.
+     B  I'll [print] what we handed off and when.
+     B  I'll [scan] what we handed off and when.
+     B* I'll [chart] what we handed off and when.
+     chunks: I'll chart / what we handed off / and when / .   decoy=<and why>
+       ~0: AND WHY what we handed off and when .
+       ~1: I'll chart AND WHY and when .
+       ~2: I'll chart what we handed off AND WHY .
+[5.1] Note who gave and who received the report.  || 누가 주고 누가 받았는지 기록하세요. (16)  tag=기록 지시 icon=pencil
+     D1: 인계는 주는 쪽과 받는 쪽이 함께 책임져요. (18)
+     D2: 받은 사람도 기록 끝에 서명해요. (14)
+     why: Note는 짧은 명령형이고 who ... and who 병렬로 두 사람을 모두 남기라고 해요. 인계는 주고받는 두 사람이 함께 책임져요.
+     B  Note who gave and who [reviewed] the report.
+     B  Note who gave and who [refused] the report.
+     B* Note who gave and who [received] the report.
+     B  Note who gave and who [returned] the report.
+     chunks: Note who gave / and who received / the report / .   decoy=<the supplies>
+       ~0: THE SUPPLIES and who received the report .
+       ~1: Note who gave THE SUPPLIES the report .
+       ~2: Note who gave and who received THE SUPPLIES .
+[5.2] Anything verbal also goes in the record.  || 구두로 전달한 것도 기록에 남습니다. (16)  tag=구두 정보 icon=speech
+     D1: 구두 전달은 받는 쪽이 되읽어 확인해요. (17)
+     D2: 기록은 말을 주고받은 직후에 남겨요. (16)
+     why: also는 문서뿐 아니라 말로 전한 것까지 범위를 넓혀요. goes in the record는 기록에 들어간다는 규칙을 현재형으로 말해요.
+     B  Anything [personal] also goes in the record.
+     B* Anything [verbal] also goes in the record.
+     B  Anything [rumored] also goes in the record.
+     B  Anything [unrelated] also goes in the record.
+     chunks: Anything verbal / also goes / in the record / .   decoy=<in the margin>
+       ~0: IN THE MARGIN also goes in the record .
+       ~1: Anything verbal IN THE MARGIN in the record .
+       ~2: Anything verbal also goes IN THE MARGIN .
+[5.3] I'll note the exact time we handed her off.  || 정확한 인계 시각을 기록할게요. (14)  tag=시각 기록 icon=calendar
+     D1: 정확한 인계 시각은 벽시계로 봐요. (15)
+     D2: 인계 시각은 차트 첫 칸에 적어요. (14)
+     why: the exact time 뒤에 we handed her off가 바로 붙어 시각을 꾸며 줘요. exact로 대략이 아니라 정확한 시각을 남긴다는 점을 강조해요.
+     B  I'll note the [usual] time we handed her off.
+     B  I'll note the [planned] time we handed her off.
+     B  I'll note the [approximate] time we handed her off.
+     B* I'll note the [exact] time we handed her off.
+     chunks: I'll note / the exact time / we handed / her off / .   decoy=<the exact place>
+       ~0: THE EXACT PLACE the exact time we handed her off .
+       ~1: I'll note THE EXACT PLACE we handed her off .
+       ~2: I'll note the exact time THE EXACT PLACE her off .
+       ~3: I'll note the exact time we handed THE EXACT PLACE .
+[5.4] I'll write down who gave the report and who took it.  || 인계한 사람과 받은 사람을 적어 둘게요. (17)  tag=담당자 기록 icon=pencil
+     D1: 인계한 사람 이름은 서명으로도 남아요. (17)
+     D2: 인계한 사람과 받은 사람을 적을 양식을 꺼낼게요. (21)
+     why: write down은 note보다 손으로 적어 두는 느낌의 구동사예요. who gave ... and who took로 주고받은 사람을 대칭으로 말해요.
+     B  I'll write down who [wrote] the report and who took it.
+     B  I'll write down who [lost] the report and who took it.
+     B* I'll write down who [gave] the report and who took it.
+     B  I'll write down who [filed] the report and who took it.
+     chunks: I'll write down / who gave the report / and who / took it / .   decoy=<printed it>
+       ~0: PRINTED IT who gave the report and who took it .
+       ~1: I'll write down PRINTED IT and who took it .
+       ~2: I'll write down who gave the report PRINTED IT took it .
+       ~3: I'll write down who gave the report and who PRINTED IT .
+  ORDER ko=인계 기록 4문장 순서 | tag=대화 흐름 | why=인계한 내용을 차트에 남기겠다고 하고, 주고받은 사람을 적고, 구두 정보도 같은 기록에 넣고, 마지막에 정확한 시각을 남기는 순서예요. it과 those names, Last가 앞뒤를 잡아 줘요.
+    1. I'll chart what we handed off.  (무엇을 인계했는지 차트에 기록할게요/약속/pencil)
+    2. Note who gave and who received it.  (누가 주고 누가 받았는지 기록하세요/담당자/pencil)
+    3. Anything verbal goes in the record next to those names.  (구두 내용도 그 이름들 옆 기록에 남습니다/구두/speech)
+    4. Last, I'll note the exact time we handed her off.  (마지막으로 정확한 인계 시각을 기록할게요/시각/calendar)
+    swap12: Note who gave and who received it. | I'll chart what we handed off. | Anything verbal goes in the record next to those names. | Last, I'll note the exact time we handed her off.
+    swap23: I'll chart what we handed off. | Anything verbal goes in the record next to those names. | Note who gave and who received it. | Last, I'll note the exact time we handed her off.
+    swap34: I'll chart what we handed off. | Note who gave and who received it. | Last, I'll note the exact time we handed her off. | Anything verbal goes in the record next to those names.
+
+######## S6 마취팀 인계 협조 | role=colleague persona=Mark Ellis/마취과 의사/neutral acuity=routine collab=None
+   tagline: Let's line up the nursing and anesthesia handoff so our stories match. | brief: 마취팀과 협조해 인계 정보를 맞추세요.
+[6.0] Let's confirm the airway plan and access together.  || 기도 유지 계획과 정맥 확보를 함께 확인해요. (19)  tag=마취 협조 icon=stetho
+     D1: 기도 유지 계획과 정맥 확보를 침상 옆에서 확인해요. (22)
+     D2: 기도 유지 계획은 입을 벌린 정도로도 가늠해요. (20)
+     why: Let's ~는 같이 하자는 제안이라 마취팀과 대등한 협조 톤이에요. together로 한쪽만이 아니라 함께 확인한다는 점을 붙여요.
+     B  Let's confirm the airway plan and access [separately].
+     B  Let's confirm the airway plan and access [remotely].
+     B* Let's confirm the airway plan and access [together].
+     B  Let's confirm the airway plan and access [silently].
+     chunks: Let's confirm / the airway plan / and access / together / .   decoy=<and monitors>
+       ~0: AND MONITORS the airway plan and access together .
+       ~1: Let's confirm AND MONITORS and access together .
+       ~2: Let's confirm the airway plan AND MONITORS together .
+       ~3: Let's confirm the airway plan and access AND MONITORS .
+[6.1] Our allergy and NPO info should match.  || 알레르기와 금식 정보가 일치해야 해요. (17)  tag=정보 일치 icon=handshake2
+     D1: 알레르기와 금식 정보는 점검표 맨 위 칸이에요. (20)
+     D2: 알레르기와 금식 정보가 정확해야 해요. (17)
+     why: should는 반드시보다 약한 당위라 동료에게 부드럽게 요청해요. our로 두 팀이 같은 정보를 공유한다는 점을 말해요.
+     B  Our allergy and NPO info should [differ].
+     B  Our allergy and NPO info should [conflict].
+     B  Our allergy and NPO info should [change].
+     B* Our allergy and NPO info should [match].
+     chunks: Our allergy / and NPO info / should match / .   decoy=<should be shared>
+       ~0: SHOULD BE SHARED and NPO info should match .
+       ~1: Our allergy SHOULD BE SHARED should match .
+       ~2: Our allergy and NPO info SHOULD BE SHARED .
+[6.2] Tell me the anesthetic plan for my notes.  || 제 기록을 위해 마취 계획을 알려 주세요. (17)  tag=계획 요청 icon=pencil
+     D1: 제 보고를 위해 마취 계획을 알려 주세요. (17)
+     D2: 저희 팀을 위해 마취 계획을 알려 주세요. (17)
+     why: for my notes로 요청하는 이유를 붙이면 캐묻는 느낌이 줄어요. Tell me ~는 정보를 직접 달라는 간결한 요청이에요.
+     B  Tell me the [surgical] plan for my notes.
+     B  Tell me the [nursing] plan for my notes.
+     B* Tell me the [anesthetic] plan for my notes.
+     B  Tell me the [discharge] plan for my notes.
+     chunks: Tell me / the anesthetic plan / for my notes / .   decoy=<for the family>
+       ~0: FOR THE FAMILY the anesthetic plan for my notes .
+       ~1: Tell me FOR THE FAMILY for my notes .
+       ~2: Tell me the anesthetic plan FOR THE FAMILY .
+[6.3] Let's line up our stories before we go back.  || 돌아가기 전에 서로 말을 맞춰 둡시다. (16)  tag=정보 맞추기 icon=handshake2
+     D1: 돌아가기 전에 서로 순서를 맞춰 둡시다. (17)
+     D2: 돌아가기 전에 서로 짐을 챙겨 둡시다. (16)
+     why: line up은 서로 어긋나지 않게 가지런히 맞춘다는 구동사예요. our stories는 두 팀이 같은 이야기를 하게 한다는 비유예요.
+     B  Let's line up our [shifts] before we go back.
+     B  Let's line up our [badges] before we go back.
+     B* Let's line up our [stories] before we go back.
+     B  Let's line up our [carts] before we go back.
+     chunks: Let's line up / our stories / before / we go back / .   decoy=<we scrub in>
+       ~0: WE SCRUB IN our stories before we go back .
+       ~1: Let's line up WE SCRUB IN before we go back .
+       ~2: Let's line up our stories WE SCRUB IN we go back .
+       ~3: Let's line up our stories before WE SCRUB IN .
+[6.4] I'll note the plan so anesthesia and nursing match.  || 간호와 마취 기록이 일치하도록 계획을 적어 둘게요. (22)  tag=기록 일치 icon=pencil
+     D1: 간호 기록과 마취 기록은 각자 따로 작성돼요. (19)
+     D2: 간호와 외과 기록이 일치하도록 계획을 적어 둘게요. (22)
+     why: so + 절은 앞 행동의 목적을 밝혀요. anesthesia and nursing match처럼 주어를 둘로 묶어 두 기록이 같아야 한다는 점을 말해요.
+     B  I'll note the plan so [surgery] and nursing match.
+     B* I'll note the plan so [anesthesia] and nursing match.
+     B  I'll note the plan so [pharmacy] and nursing match.
+     B  I'll note the plan so [radiology] and nursing match.
+     chunks: I'll note / the plan / so anesthesia and nursing / match / .   decoy=<so surgery and nursing>
+       ~0: SO SURGERY AND NURSING the plan so anesthesia and nursing match .
+       ~1: I'll note SO SURGERY AND NURSING so anesthesia and nursing match .
+       ~2: I'll note the plan SO SURGERY AND NURSING match .
+       ~3: I'll note the plan so anesthesia and nursing SO SURGERY AND NURSING .
+  ORDER ko=마취팀 인계 4문장 순서 | tag=대화 흐름 | why=기도·정맥 확보를 함께 확인한 뒤 나머지 마취 계획을 묻고, 들은 내용을 적어 기록을 맞춘 다음, 돌아가기 전에 서로 말을 맞추며 닫아요. the rest·what you just told me·that written이 앞 줄에 매여요.
+    1. Let's confirm the airway plan and access together.  (기도 유지 계획과 정맥 확보를 함께 확인해요/협조/stetho)
+    2. After that, tell me the rest of the anesthetic plan for my notes.  (그다음 제 기록을 위해 나머지 마취 계획을 알려 주세요/요청/pencil)
+    3. I'll note what you just told me so our records match.  (기록이 일치하도록 방금 말씀하신 걸 적어 둘게요/기록/pencil)
+    4. With that written, let's line up our stories before we go back.  (적어 뒀으니 돌아가기 전에 서로 말을 맞춰 둡시다/조율/handshake2)
+    swap12: After that, tell me the rest of the anesthetic plan for my notes. | Let's confirm the airway plan and access together. | I'll note what you just told me so our records match. | With that written, let's line up our stories before we go back.
+    swap23: Let's confirm the airway plan and access together. | I'll note what you just told me so our records match. | After that, tell me the rest of the anesthetic plan for my notes. | With that written, let's line up our stories before we go back.
+    swap34: Let's confirm the airway plan and access together. | After that, tell me the rest of the anesthetic plan for my notes. | With that written, let's line up our stories before we go back. | I'll note what you just told me so our records match.
+
+######## S7 OR→PACU 인계 | role=colleague persona=Grace Han/PACU 간호사/neutral acuity=urgent collab=None
+   tagline: Ready for the handoff? Let me give you SBAR before she wakes up. | brief: 수술 종료 후 PACU 간호사에게 SBAR로 마취와 수술 경과를 인계하세요.
+[7.0] Situation, she's post-op lap chole, extubated and stable.  || 환자는 복강경 담낭절제술 수술 후이고, 발관했고 안정적이에요. (28)  tag=상황 보고 icon=hospital
+     D1: 환자는 복강경 담낭절제술 수술 후이고, 발관했고 편안해요. (26)
+     D2: 환자는 복강경 담낭절제술 수술 후이고, 발관했고 깨어났어요. (27)
+     why: Situation으로 시작해 SBAR의 첫 칸을 열어요. post-op lap chole처럼 줄임말을 써서 PACU 간호사에게 한 줄로 전달해요.
+     B  Situation, she's post-op lap chole, [intubated] and stable.
+     B  Situation, she's post-op lap chole, [admitted] and stable.
+     B* Situation, she's post-op lap chole, [extubated] and stable.
+     B  Situation, she's post-op lap chole, [prepped] and stable.
+     chunks: Situation / , she's post-op / lap chole / , extubated and stable / .   decoy=<awake and calm>
+       ~0: AWAKE AND CALM , she's post-op lap chole , extubated and stable .
+       ~1: Situation AWAKE AND CALM lap chole , extubated and stable .
+       ~2: Situation , she's post-op AWAKE AND CALM , extubated and stable .
+       ~3: Situation , she's post-op lap chole AWAKE AND CALM .
+[7.1] General anesthesia, estimated blood loss was minimal.  || 전신마취였고 예상 출혈량은 최소였어요. (18)  tag=마취·출혈 icon=scalpel
+     D1: 전신마취였고 예상 출혈량은 중간이었어요. (19)
+     D2: 전신마취였고 예상 출혈량은 흡인통으로 쟀어요. (21)
+     why: 마취 종류와 estimated blood loss를 쉼표로 나열해 PACU가 먼저 알아야 할 두 가지를 전달해요. minimal은 거의 없다는 뜻이에요.
+     B* General anesthesia, estimated blood loss was [minimal].
+     B  General anesthesia, estimated blood loss was [moderate].
+     B  General anesthesia, estimated blood loss was [heavy].
+     B  General anesthesia, estimated blood loss was [unclear].
+     chunks: General anesthesia / , estimated blood loss / was minimal / .   decoy=<Spinal block>
+       ~0: SPINAL BLOCK , estimated blood loss was minimal .
+       ~1: General anesthesia SPINAL BLOCK was minimal .
+       ~2: General anesthesia , estimated blood loss SPINAL BLOCK .
+[7.2] Read back the drips and her last pain med.  || 투여 중인 약과 마지막 진통제를 되읽어 주세요. (20)  tag=복창 요청 icon=redo
+     D1: 약과 마지막 진통제를 되읽기 전에 투약표를 펴 주세요. (23)
+     D2: 투여 중인 약과 마지막 진통제는 펌프에 떠요. (19)
+     why: Read back은 들은 내용을 그대로 되읽어 확인하는 인계 표준 동작이에요. the drips and her last pain med로 되읽을 두 항목을 지정해요.
+     B* Read back the [drips] and her last pain med.
+     B  Read back the [labs] and her last pain med.
+     B  Read back the [vitals] and her last pain med.
+     B  Read back the [drapes] and her last pain med.
+     chunks: Read back / the drips / and her last / pain med / .   decoy=<antibiotic>
+       ~0: ANTIBIOTIC the drips and her last pain med .
+       ~1: Read back ANTIBIOTIC and her last pain med .
+       ~2: Read back the drips ANTIBIOTIC pain med .
+       ~3: Read back the drips and her last ANTIBIOTIC .
+[7.3] She's stable and breathing well on room air.  || 환자는 안정적이고 실내 공기로 잘 호흡하고 있어요. (22)  tag=호흡 상태 icon=stetho
+     D1: 환자는 안정적이고 실내 공기로 조용히 호흡하고 있어요. (24)
+     D2: 환자는 깨어 있고 실내 공기로 잘 호흡하고 있어요. (21)
+     why: on room air는 산소 보조 없이 숨 쉰다는 뜻이에요. stable and breathing well로 안정성과 호흡을 한 번에 전해요.
+     B* She's [stable] and breathing well on room air.
+     B  She's [febrile] and breathing well on room air.
+     B  She's [awake] and breathing well on room air.
+     B  She's [unstable] and breathing well on room air.
+     chunks: She's stable / and breathing well / on room air / .   decoy=<on the monitor>
+       ~0: ON THE MONITOR and breathing well on room air .
+       ~1: She's stable ON THE MONITOR on room air .
+       ~2: She's stable and breathing well ON THE MONITOR .
+[7.4] Confirm the pain med dose and the last time given.  || 진통제 용량과 마지막 투여 시각을 확인하세요. (20)  tag=투약 확인 icon=pill
+     D1: 용량과 마지막 투여 시각을 확인할 화면을 띄워 주세요. (23)
+     D2: 진통제 용량과 마지막 투여 시각은 앞 장에 붙었어요. (22)
+     why: Confirm 뒤에 용량(dose)과 마지막 투여 시각을 and로 묶어요. 진통제는 간격이 중요해서 마지막으로 준 시각까지 함께 확인해요.
+     B  Confirm the pain med [color] and the last time given.
+     B  Confirm the pain med [brand] and the last time given.
+     B* Confirm the pain med [dose] and the last time given.
+     B  Confirm the pain med [price] and the last time given.
+     chunks: Confirm the pain med / dose / and the last / time given / .   decoy=<allergy>
+       ~0: ALLERGY dose and the last time given .
+       ~1: Confirm the pain med ALLERGY and the last time given .
+       ~2: Confirm the pain med dose ALLERGY time given .
+       ~3: Confirm the pain med dose and the last ALLERGY .
+  ORDER ko=OR→PACU 인계 4문장 순서 | tag=대화 흐름 | why=Situation으로 열고, Background로 마취·출혈을 알린 뒤, 약을 되읽게 하고, 되읽은 진통제의 용량과 시각까지 확인하는 순서예요. Background, Now, that이 앞뒤를 잡아 줘요.
+    1. Situation, she's post-op lap chole, extubated and stable.  (환자는 복강경 담낭절제술 수술 후이고, 발관했고 안정적이에요/상황/hospital)
+    2. Background, general anesthesia, estimated blood loss was minimal.  (배경은 전신마취였고 예상 출혈량은 최소였어요/배경/scalpel)
+    3. Now read back the drips and her last pain med.  (이제 투여 중인 약과 마지막 진통제를 되읽어 주세요/복창/redo)
+    4. Confirm that pain med's dose and the last time given.  (그 진통제의 용량과 마지막 투여 시각을 확인하세요/확인/pill)
+    swap12: Background, general anesthesia, estimated blood loss was minimal. | Situation, she's post-op lap chole, extubated and stable. | Now read back the drips and her last pain med. | Confirm that pain med's dose and the last time given.
+    swap23: Situation, she's post-op lap chole, extubated and stable. | Now read back the drips and her last pain med. | Background, general anesthesia, estimated blood loss was minimal. | Confirm that pain med's dose and the last time given.
+    swap34: Situation, she's post-op lap chole, extubated and stable. | Background, general anesthesia, estimated blood loss was minimal. | Confirm that pain med's dose and the last time given. | Now read back the drips and her last pain med.
+
+######## S8 PACU→병동 인계 | role=colleague persona=Anna Reid/병동 간호사/neutral acuity=routine collab=WARD
+   tagline: She's ready for the floor, let me hand off her recovery course to you. | brief: 회복이 끝난 환자를 병동 간호사에게 인계하세요.
+[8.0] She met discharge criteria from PACU.  || 회복실 퇴실 기준을 충족했어요. (14)  tag=퇴실 기준 icon=check
+     D1: 회복실 퇴실 기준을 적었어요. (13)
+     D2: 회복실 퇴실 기준은 점수로 매겨요. (15)
+     why: met ~ criteria는 정해진 기준을 통과했다는 표준 표현이에요. from PACU로 어느 단계에서 나오는지 말해요.
+     B  She [read] discharge criteria from PACU.
+     B* She [met] discharge criteria from PACU.
+     B  She [wrote] discharge criteria from PACU.
+     B  She [sent] discharge criteria from PACU.
+     chunks: She met / discharge criteria / from PACU / .   decoy=<from triage>
+       ~0: FROM TRIAGE discharge criteria from PACU .
+       ~1: She met FROM TRIAGE from PACU .
+       ~2: She met discharge criteria FROM TRIAGE .
+[8.1] Pain's controlled, last dose was thirty minutes ago.  || 통증은 조절되고 있고 마지막 투여는 30분 전이에요. (23)  tag=통증 보고 icon=pill
+     D1: 통증 점수는 매시간 재고 있고 마지막 투여는 30분 전이에요. (26)
+     D2: 다음 진통제는 처방된 투여 간격을 꼭 지켜서 줘요. (21)
+     why: Pain's처럼 명사 + 's로 줄여 말하는 게 인계에서 흔해요. last dose was thirty minutes ago로 마지막 투약 시점을 바로 전달해요.
+     B  Pain's [reported], last dose was thirty minutes ago.
+     B  Pain's [recorded], last dose was thirty minutes ago.
+     B* Pain's [controlled], last dose was thirty minutes ago.
+     B  Pain's [reviewed], last dose was thirty minutes ago.
+     chunks: Pain's controlled / , last dose / was thirty minutes ago / .   decoy=<was charted>
+       ~0: WAS CHARTED , last dose was thirty minutes ago .
+       ~1: Pain's controlled WAS CHARTED was thirty minutes ago .
+       ~2: Pain's controlled , last dose WAS CHARTED .
+[8.2] Here are her lines, drains, and activity orders.  || 라인, 배액관, 활동 지시사항이에요. (17)  tag=인계 목록 icon=board
+     D1: 라인, 배액관, 활동 지시사항을 찾는 중이에요. (21)
+     D2: 라인과 배액관은 몸에 붙인 테이프에 날짜를 써요. (21)
+     why: Here are ~는 물건을 건네며 나열하는 틀이에요. 셋을 같은 자리에 쉼표로 나란히 세워 빠짐없이 짚어요.
+     B  Here are her lines, [stitches], and activity orders.
+     B  Here are her lines, [gowns], and activity orders.
+     B* Here are her lines, [drains], and activity orders.
+     B  Here are her lines, [blankets], and activity orders.
+     chunks: Here are her lines / , drains / , and activity orders / .   decoy=<and wound care>
+       ~0: AND WOUND CARE , drains , and activity orders .
+       ~1: Here are her lines AND WOUND CARE , and activity orders .
+       ~2: Here are her lines , drains AND WOUND CARE .
+[8.3] Her pain is controlled without needing anything extra.  || 추가 처치 없이 통증이 잘 조절되고 있어요. (18)  tag=통증 조절 icon=pill
+     D1: 추가 처치 없이 통증이 잘 조절되는지 지켜봐요. (20)
+     D2: 추가 진통제는 필요시 처방으로 걸려 있어요. (19)
+     why: without + needing으로 "추가가 필요 없이"라는 뜻을 만들어요. 현재 상태를 먼저 말하고 뒤에 이유를 덧붙여요.
+     B* Her pain is controlled without needing anything [extra].
+     B  Her pain is controlled without needing anything [urgent].
+     B  Her pain is controlled without needing anything [surgical].
+     B  Her pain is controlled without needing anything [written].
+     chunks: Her pain is controlled / without needing / anything extra / .   decoy=<any paperwork>
+       ~0: ANY PAPERWORK without needing anything extra .
+       ~1: Her pain is controlled ANY PAPERWORK anything extra .
+       ~2: Her pain is controlled without needing ANY PAPERWORK .
+[8.4] The activity order says ambulate with assistance today.  || 활동 지시는 오늘 부축해서 걷는 거예요. (17)  tag=활동 지시 icon=run
+     D1: 부축해서 걷는 건 낙상을 막으려는 거예요. (18)
+     D2: 활동 지시는 차트 지시란에 있어요. (15)
+     why: says는 서면 지시의 내용을 그대로 옮겨 말해요. with assistance는 혼자 걷지 않고 도움을 받아 걷는다는 안전 조건이에요.
+     B  The activity order says [sleep] with assistance today.
+     B* The activity order says [ambulate] with assistance today.
+     B  The activity order says [lift] with assistance today.
+     B  The activity order says [wait] with assistance today.
+     chunks: The activity order / says ambulate / with assistance / today / .   decoy=<with a walker>
+       ~0: WITH A WALKER says ambulate with assistance today .
+       ~1: The activity order WITH A WALKER with assistance today .
+       ~2: The activity order says ambulate WITH A WALKER today .
+       ~3: The activity order says ambulate with assistance WITH A WALKER .
+  ORDER ko=PACU→병동 인계 4문장 순서 | tag=대화 흐름 | why=퇴실 기준 통과를 알리고, 그 뒤의 통증 상태, 그다음 라인·배액관·활동 지시 목록, 마지막으로 그 목록 속 활동 지시의 내용을 말하는 순서예요. Since then, her pain covered, that list가 앞 줄을 가리켜요.
+    1. She met discharge criteria from PACU.  (회복실 퇴실 기준을 충족했어요/기준/check)
+    2. Since then, pain's controlled, last dose was thirty minutes ago.  (그 뒤로 통증은 조절되고 있고 마지막 투여는 30분 전이에요/통증/pill)
+    3. With her pain covered, here are her lines, drains, and activity orders.  (통증이 잡혔으니 라인, 배액관, 활동 지시사항이에요/목록/board)
+    4. The activity order on that list says ambulate with assistance today.  (그 목록의 활동 지시는 오늘 부축해서 걷는 거예요/활동/run)
+    swap12: Since then, pain's controlled, last dose was thirty minutes ago. | She met discharge criteria from PACU. | With her pain covered, here are her lines, drains, and activity orders. | The activity order on that list says ambulate with assistance today.
+    swap23: She met discharge criteria from PACU. | With her pain covered, here are her lines, drains, and activity orders. | Since then, pain's controlled, last dose was thirty minutes ago. | The activity order on that list says ambulate with assistance today.
+    swap34: She met discharge criteria from PACU. | Since then, pain's controlled, last dose was thirty minutes ago. | The activity order on that list says ambulate with assistance today. | With her pain covered, here are her lines, drains, and activity orders.
+
+######## S9 집도의 술중 소견 인계 | role=colleague persona=Robert Shaw/집도의/neutral acuity=routine collab=None
+   tagline: Give me the intraoperative findings so I can hand them off accurately. | brief: 집도의의 술중 소견을 인계에 반영하세요.
+[9.0] What were the key intraoperative findings?  || 핵심 술중 소견이 무엇이었나요? (14)  tag=소견 질문 icon=magnify
+     D1: 핵심 술중 소견은 어디에 적혀 있나요? (16)
+     D2: 핵심 술중 소견이 몇 개였나요? (13)
+     why: What were ~는 과거 사실을 묻는 의문사 질문이에요. key를 붙여 모든 소견이 아니라 인계에 꼭 필요한 것을 묻는다는 점을 짚어요.
+     B  What were the [final] intraoperative findings?
+     B* What were the [key] intraoperative findings?
+     B  What were the [first] intraoperative findings?
+     B  What were the [minor] intraoperative findings?
+     chunks: What were / the key intraoperative / findings / ?   decoy=<times>
+       ~0: TIMES the key intraoperative findings ?
+       ~1: What were TIMES findings ?
+       ~2: What were the key intraoperative TIMES ?
+[9.1] Any complications I should pass along?  || 제가 전달해야 할 합병증이 있나요? (15)  tag=합병증 질문 icon=magnify
+     D1: 제가 전달해야 할 합병증이 몇 가지인가요? (18)
+     D2: 제가 기록해야 할 합병증이 있나요? (15)
+     why: Any ~?는 동사 없이 명사로 묻는 짧은 질문이에요. I should pass along이 그 내용을 다음 사람에게 넘길 책임이 나에게 있다는 뜻을 밝혀요.
+     B  Any [rumors] I should pass along?
+     B  Any [greetings] I should pass along?
+     B  Any [congratulations] I should pass along?
+     B* Any [complications] I should pass along?
+     chunks: Any complications / I should pass / along / ?   decoy=<Any messages>
+       ~0: ANY MESSAGES I should pass along ?
+       ~1: Any complications ANY MESSAGES along ?
+       ~2: Any complications I should pass ANY MESSAGES ?
+[9.2] I'll include that in the PACU handoff.  || 회복실 인계에 그 내용을 포함시킬게요. (17)  tag=인계 포함 icon=speech
+     D1: 합병증은 회복실에서 다시 나타나기도 하죠. (19)
+     D2: 회복실 인계에 넣을 그 내용을 메모해 둘게요. (19)
+     why: include는 빠뜨리지 않고 함께 넣는다는 뜻이에요. that은 앞에서 들은 소견을 가리키고, in the PACU handoff로 어디에 넣을지 정해요.
+     B* I'll include that in the [PACU] handoff.
+     B  I'll include that in the [ICU] handoff.
+     B  I'll include that in the [clinic] handoff.
+     B  I'll include that in the [ward] handoff.
+     chunks: I'll include / that in the PACU / handoff / .   decoy=<that in the ICU>
+       ~0: THAT IN THE ICU that in the PACU handoff .
+       ~1: I'll include THAT IN THE ICU handoff .
+       ~2: I'll include that in the PACU THAT IN THE ICU .
+[9.3] Were there any unexpected findings during the case?  || 수술 중 예상치 못한 소견이 있었나요? (16)  tag=돌발 질문 icon=magnify
+     D1: 수술 중 예상보다 많은 소견이 있었나요? (17)
+     D2: 수술 전 예상치 못한 소견이 있었나요? (16)
+     why: Were there any ~?는 있었는지 과거 사실을 묻는 틀이에요. unexpected로 계획에 없던 소견만 따로 묻고, during the case로 시점을 좁혀요.
+     B  Were there any [routine] findings during the case?
+     B  Were there any [planned] findings during the case?
+     B* Were there any [unexpected] findings during the case?
+     B  Were there any [normal] findings during the case?
+     chunks: Were there any / unexpected findings / during the case / ?   decoy=<during rounds>
+       ~0: DURING ROUNDS unexpected findings during the case ?
+       ~1: Were there any DURING ROUNDS during the case ?
+       ~2: Were there any unexpected findings DURING ROUNDS ?
+[9.4] I'll pass the key findings straight to the PACU nurse.  || 핵심 소견을 회복실 간호사에게 바로 전달할게요. (21)  tag=직접 전달 icon=speech
+     D1: 핵심 소견은 회복실 간호사가 되읽어 확인해요. (20)
+     D2: 핵심 소견을 회복실 간호사에게 순서대로 전달할게요. (23)
+     why: straight to는 중간에 다른 사람을 거치지 않고 곧바로라는 뜻이에요. pass the key findings로 중요한 내용을 다음 사람에게 넘기겠다고 약속해요.
+     B* I'll pass the key findings [straight] to the PACU nurse.
+     B  I'll pass the key findings [slowly] to the PACU nurse.
+     B  I'll pass the key findings [quietly] to the PACU nurse.
+     B  I'll pass the key findings [twice] to the PACU nurse.
+     chunks: I'll pass / the key findings / straight to / the PACU nurse / .   decoy=<the front desk>
+       ~0: THE FRONT DESK the key findings straight to the PACU nurse .
+       ~1: I'll pass THE FRONT DESK straight to the PACU nurse .
+       ~2: I'll pass the key findings THE FRONT DESK the PACU nurse .
+       ~3: I'll pass the key findings straight to THE FRONT DESK .
+  ORDER ko=집도의 술중 소견 인계 4문장 순서 | tag=대화 흐름 | why=핵심 소견을 묻고, 그중 합병증을 물은 뒤, 답이 어떻든 인계에 넣고, 그걸 담아 회복실 간호사에게 바로 전해요. among those·Either way·that included가 앞 줄에 매여요.
+    1. What were the key intraoperative findings?  (핵심 술중 소견이 무엇이었나요/질문/magnify)
+    2. Any complications among those I should pass along?  (그중 제가 전달해야 할 합병증이 있나요/질문/magnify)
+    3. Either way, I'll include that answer in the PACU handoff.  (어느 쪽이든 그 답을 회복실 인계에 넣을게요/포함/speech)
+    4. With that included, I'll pass the key findings straight to the PACU nurse.  (그걸 넣어서 핵심 소견을 회복실 간호사에게 바로 전달할게요/전달/speech)
+    swap12: Any complications among those I should pass along? | What were the key intraoperative findings? | Either way, I'll include that answer in the PACU handoff. | With that included, I'll pass the key findings straight to the PACU nurse.
+    swap23: What were the key intraoperative findings? | Either way, I'll include that answer in the PACU handoff. | Any complications among those I should pass along? | With that included, I'll pass the key findings straight to the PACU nurse.
+    swap34: What were the key intraoperative findings? | Any complications among those I should pass along? | With that included, I'll pass the key findings straight to the PACU nurse. | Either way, I'll include that answer in the PACU handoff.
+
+######## S10 이식물·기기 정보 인계 | role=colleague persona=Laura Kim/스크럽테크/neutral acuity=routine collab=None
+   tagline: Let me hand off the implant details and the device card for her chart. | brief: 이식물과 기기 정보를 정확히 인계하세요.
+[10.0] Here's the implant type, size, and lot number.  || 이식물 종류, 크기, 로트번호예요. (16)  tag=이식물 정보 icon=gear
+     D1: 이식물 종류, 크기, 로트번호를 적었어요. (19)
+     D2: 로트번호는 이식물 상자 스티커에 있어요. (18)
+     why: Here's ~로 시작해 건네는 정보를 바로 소개해요. type, size, lot number 세 항목은 이식물 추적에 꼭 필요한 식별 정보예요.
+     B  Here's the implant type, size, and [room] number.
+     B  Here's the implant type, size, and [floor] number.
+     B  Here's the implant type, size, and [page] number.
+     B* Here's the implant type, size, and [lot] number.
+     chunks: Here's the implant type / , size / , and lot number / .   decoy=<, and color>
+       ~0: , AND COLOR , size , and lot number .
+       ~1: Here's the implant type , AND COLOR , and lot number .
+       ~2: Here's the implant type , size , AND COLOR .
+[10.1] The device card goes in her permanent record.  || 기기 카드는 영구 기록에 들어가요. (15)  tag=기기 카드 icon=pushpin
+     D1: 기기 카드는 환자에게 전달돼요. (14)
+     D2: 포장 스티커는 영구 기록에 들어가요. (16)
+     why: goes in은 어디에 보관하는지 말하는 간단한 동사구예요. permanent는 잠깐 쓰는 기록이 아니라 계속 남는 기록이라는 뜻이에요.
+     B* The device card goes in her [permanent] record.
+     B  The device card goes in her [temporary] record.
+     B  The device card goes in her [daily] record.
+     B  The device card goes in her [shared] record.
+     chunks: The device card / goes in / her permanent record / .   decoy=<her shift notes>
+       ~0: HER SHIFT NOTES goes in her permanent record .
+       ~1: The device card HER SHIFT NOTES her permanent record .
+       ~2: The device card goes in HER SHIFT NOTES .
+[10.2] Note the manufacturer for future imaging.  || 향후 영상 촬영을 위해 제조사를 기록하세요. (19)  tag=제조사 기록 icon=pencil
+     D1: 향후 재수술을 위해 제조사를 기록하세요. (18)
+     D2: 향후 수술 일정을 위해 제조사를 기록하세요. (19)
+     why: for + 명사로 기록하는 이유를 짧게 붙여요. future imaging은 나중 촬영 때 기기 정보가 필요하다는 뜻을 담아요.
+     B  Note the [surgeon] for future imaging.
+     B* Note the [manufacturer] for future imaging.
+     B  Note the [anesthetist] for future imaging.
+     B  Note the [pharmacist] for future imaging.
+     chunks: Note the manufacturer / for future / imaging / .   decoy=<billing>
+       ~0: BILLING for future imaging .
+       ~1: Note the manufacturer BILLING imaging .
+       ~2: Note the manufacturer for future BILLING .
+[10.3] Confirm the lot number matches the device card.  || 로트번호가 기기 카드와 일치하는지 확인하세요. (21)  tag=번호 대조 icon=check
+     D1: 로트번호를 기기 카드와 대조할 스티커를 떼 주세요. (22)
+     D2: 로트번호는 기기 카드와 상자에 모두 찍혀요. (19)
+     why: Confirm + 절로 무엇이 무엇과 같은지 확인하라고 해요. lot number는 같은 제품 묶음의 추적 번호라서 틀리면 안 돼요.
+     B  Confirm the lot number [repeats] the device card.
+     B  Confirm the lot number [precedes] the device card.
+     B* Confirm the lot number [matches] the device card.
+     B  Confirm the lot number [replaces] the device card.
+     chunks: Confirm the lot number / matches / the device card / .   decoy=<the shipping box>
+       ~0: THE SHIPPING BOX matches the device card .
+       ~1: Confirm the lot number THE SHIPPING BOX the device card .
+       ~2: Confirm the lot number matches THE SHIPPING BOX .
+[10.4] I'll chart the implant size for the permanent record.  || 이식물 크기를 영구 기록에 남길게요. (16)  tag=크기 기록 icon=pencil
+     D1: 이식물 크기는 영구 서류에도 나와요. (16)
+     D2: 이식물 크기를 영구 기록에 남길 칸을 열게요. (19)
+     why: chart는 명사지만 동사로 "기록하다"라는 뜻이에요. for the permanent record로 나중에도 찾아볼 수 있게 남긴다는 목적을 말해요.
+     B  I'll chart the implant [color] for the permanent record.
+     B* I'll chart the implant [size] for the permanent record.
+     B  I'll chart the implant [price] for the permanent record.
+     B  I'll chart the implant [weight] for the permanent record.
+     chunks: I'll chart / the implant size / for the permanent / record / .   decoy=<the implant brand>
+       ~0: THE IMPLANT BRAND the implant size for the permanent record .
+       ~1: I'll chart THE IMPLANT BRAND for the permanent record .
+       ~2: I'll chart the implant size THE IMPLANT BRAND record .
+       ~3: I'll chart the implant size for the permanent THE IMPLANT BRAND .
+  ORDER ko=이식물·기기 인계 4문장 순서 | tag=대화 흐름 | why=이식물 정보를 건네고, 로트번호와 기기 카드가 맞는지 확인하고, 맞으면 카드를 영구 기록에 넣고, 마지막으로 향후 촬영을 위해 제조사를 적는 순서예요. that, it, Last가 앞뒤를 잡아 줘요.
+    1. Here's the implant type, size, and lot number.  (이식물 종류, 크기, 로트번호예요/정보/gear)
+    2. Confirm that lot number matches the device card.  (그 로트번호가 기기 카드와 일치하는지 확인하세요/확인/check)
+    3. Once that matches, the device card goes in her permanent record.  (일치하면 기기 카드는 영구 기록에 들어가요/보관/pushpin)
+    4. Last, note the manufacturer on it for future imaging.  (마지막으로 향후 영상 촬영을 위해 제조사를 거기에 기록하세요/제조사/pencil)
+    swap12: Confirm that lot number matches the device card. | Here's the implant type, size, and lot number. | Once that matches, the device card goes in her permanent record. | Last, note the manufacturer on it for future imaging.
+    swap23: Here's the implant type, size, and lot number. | Once that matches, the device card goes in her permanent record. | Confirm that lot number matches the device card. | Last, note the manufacturer on it for future imaging.
+    swap34: Here's the implant type, size, and lot number. | Confirm that lot number matches the device card. | Last, note the manufacturer on it for future imaging. | Once that matches, the device card goes in her permanent record.
+
+######## S11 계수·검체 결과 인계 | role=colleague persona=Chris Dawson/순회간호사/neutral acuity=urgent collab=None
+   tagline: Counts are correct and here's how the specimens were sent. | brief: 계수 결과와 검체 처리 내용을 인계하세요.
+[11.0] Final count is correct, times two.  || 최종 계수는 두 번 다 맞아요. (12)  tag=계수 보고 icon=check
+     D1: 최종 계수는 세 번 다 맞아요. (12)
+     D2: 최종 계수는 두 번 다 끝났어요. (13)
+     why: Final count is correct는 수술 끝 계수가 맞다는 표준 보고예요. times two는 두 번 세었다는 뜻이에요.
+     B  [Initial] count is correct, times two.
+     B  [Partial] count is correct, times two.
+     B  [Rough] count is correct, times two.
+     B* [Final] count is correct, times two.
+     chunks: Final count / is correct / , times two / .   decoy=<, per protocol>
+       ~0: , PER PROTOCOL is correct , times two .
+       ~1: Final count , PER PROTOCOL , times two .
+       ~2: Final count is correct , PER PROTOCOL .
+[11.1] The specimen went to pathology, labeled and logged.  || 검체는 라벨이 붙고 기록된 채 병리과로 갔어요. (20)  tag=검체 인계 icon=lab
+     D1: 검체는 라벨이 붙고 포장된 채 병리과로 갔어요. (20)
+     D2: 검체는 봉투에 담기고 기록된 채 병리과로 갔어요. (21)
+     why: went to + 부서로 검체의 이동 경로를 말해요. labeled and logged는 분사로 이름표를 붙이고 기록했다는 두 단계를 덧붙여요.
+     B  The specimen went to [radiology], labeled and logged.
+     B  The specimen went to [pharmacy], labeled and logged.
+     B* The specimen went to [pathology], labeled and logged.
+     B  The specimen went to [billing], labeled and logged.
+     chunks: The specimen went / to pathology / , labeled and logged / .   decoy=<to the dock>
+       ~0: TO THE DOCK to pathology , labeled and logged .
+       ~1: The specimen went TO THE DOCK , labeled and logged .
+       ~2: The specimen went to pathology TO THE DOCK .
+[11.2] Confirm the specimen requisition matches.  || 검체 의뢰서가 일치하는지 확인하세요. (17)  tag=서류 대조 icon=lab
+     D1: 의뢰서가 맞는지 확인하기 전에 라벨을 주세요. (20)
+     D2: 검체 의뢰서가 병리과에 도착했어요. (16)
+     why: requisition은 검사를 의뢰하는 서류예요. Confirm ... matches로 서류와 검체가 같은지 확인하는 이중 점검 틀이에요.
+     B  Confirm the specimen [invoice] matches.
+     B* Confirm the specimen [requisition] matches.
+     B  Confirm the specimen [receipt] matches.
+     B  Confirm the specimen [schedule] matches.
+     chunks: Confirm / the specimen requisition / matches / .   decoy=<arrived>
+       ~0: ARRIVED the specimen requisition matches .
+       ~1: Confirm ARRIVED matches .
+       ~2: Confirm the specimen requisition ARRIVED .
+[11.3] We counted the sponges and needles twice.  || 거즈와 바늘을 두 번 세었어요. (13)  tag=계수 완료 icon=check
+     D1: 거즈와 바늘을 세 번 세었어요. (13)
+     D2: 거즈와 바늘을 따로 세었어요. (13)
+     why: We counted는 팀이 함께 했다는 느낌의 과거형이에요. twice로 한 번이 아니라 두 번 확인했다는 점을 문장 끝에 둬요.
+     B  We counted the sponges and needles [once].
+     B* We counted the sponges and needles [twice].
+     B  We counted the sponges and needles [daily].
+     B  We counted the sponges and needles [slowly].
+     chunks: We counted / the sponges / and needles twice / .   decoy=<and towels twice>
+       ~0: AND TOWELS TWICE the sponges and needles twice .
+       ~1: We counted AND TOWELS TWICE and needles twice .
+       ~2: We counted the sponges AND TOWELS TWICE .
+[11.4] Make sure the specimen label matches the requisition.  || 검체 라벨이 의뢰서와 일치하는지 확인하세요. (20)  tag=라벨 대조 icon=check
+     D1: 검체 라벨이 일치하는지 확인하러 의뢰서를 가져오세요. (24)
+     D2: 검체 라벨과 의뢰서는 같은 봉투에 담겨요. (18)
+     why: Make sure + 절로 확인할 내용을 통째로 말해요. label ... matches the requisition은 검체에 붙은 이름과 서류가 같은지 보는 거예요.
+     B  Make sure the specimen [lid] matches the requisition.
+     B  Make sure the specimen [bag] matches the requisition.
+     B  Make sure the specimen [cap] matches the requisition.
+     B* Make sure the specimen [label] matches the requisition.
+     chunks: Make sure / the specimen label / matches / the requisition / .   decoy=<the container>
+       ~0: THE CONTAINER the specimen label matches the requisition .
+       ~1: Make sure THE CONTAINER matches the requisition .
+       ~2: Make sure the specimen label THE CONTAINER the requisition .
+       ~3: Make sure the specimen label matches THE CONTAINER .
+  ORDER ko=계수·검체 인계 4문장 순서 | tag=대화 흐름 | why=두 번 센 사실을 말하고, 그래서 최종 계수가 맞다고 보고한 뒤, 검체 라벨이 의뢰서와 맞았음을 알리고, 그게 확인된 뒤 병리과로 보냈다고 닫아요. 라벨 대조는 검체가 방을 나가기 전에 해요.
+    1. We counted the sponges and needles twice.  (거즈와 바늘을 두 번 세었어요/계수/check)
+    2. So the final count is correct, times two.  (그래서 최종 계수는 두 번 다 맞아요/보고/check)
+    3. Separately, the specimen label matched the requisition.  (그와 별개로 검체 라벨은 의뢰서와 일치했어요/대조/check)
+    4. With that confirmed, it went to pathology, labeled and logged.  (그게 확인된 뒤 검체는 라벨이 붙고 기록된 채 병리과로 갔어요/검체/lab)
+    swap12: So the final count is correct, times two. | We counted the sponges and needles twice. | Separately, the specimen label matched the requisition. | With that confirmed, it went to pathology, labeled and logged.
+    swap23: We counted the sponges and needles twice. | Separately, the specimen label matched the requisition. | So the final count is correct, times two. | With that confirmed, it went to pathology, labeled and logged.
+    swap34: We counted the sponges and needles twice. | So the final count is correct, times two. | With that confirmed, it went to pathology, labeled and logged. | Separately, the specimen label matched the requisition.
+
+######## S12 통역 통한 인계 확인 | role=colleague persona=Emily Ross/순회간호사/neutral acuity=routine collab=None
+   tagline: Let's use the interpreter to confirm the handoff details with the patient. | brief: 통역을 통해 인계 정보를 환자와 확인하세요.
+[12.0] Let's get the interpreter on the line.  || 통역사를 전화로 연결합시다. (13)  tag=통역 연결 icon=speaker
+     D1: 통역사를 화상으로 연결합시다. (14)
+     D2: 통역사를 직접 만납시다. (11)
+     why: Let's get ~ on the line은 전화로 연결하자는 관용 표현이에요. 통역 연결을 같이 하자고 제안하는 부드러운 틀이에요.
+     B  Let's get the [chaplain] on the line.
+     B  Let's get the [porter] on the line.
+     B  Let's get the [surgeon] on the line.
+     B* Let's get the [interpreter] on the line.
+     chunks: Let's get / the interpreter / on the line / .   decoy=<in the room>
+       ~0: IN THE ROOM the interpreter on the line .
+       ~1: Let's get IN THE ROOM on the line .
+       ~2: Let's get the interpreter IN THE ROOM .
+[12.1] Ask her to confirm the surgery and site.  || 수술과 부위를 확인해 달라고 물어보세요. (18)  tag=환자 확인 icon=handshake2
+     D1: 수술과 부위를 확인하게 통역사를 불러 주세요. (20)
+     D2: 수술과 부위는 동의서에 먼저 나와요. (16)
+     why: Ask her to ~는 환자에게 직접 요청하라는 간접 명령이에요. surgery and site를 환자 입으로 확인받아 서류와 맞는지 보게 해요.
+     B  Ask her to confirm the [allergy] and site.
+     B  Ask her to confirm the [consent] and site.
+     B* Ask her to confirm the [surgery] and site.
+     B  Ask her to confirm the [weight] and site.
+     chunks: Ask her / to confirm / the surgery and site / .   decoy=<the room number>
+       ~0: THE ROOM NUMBER to confirm the surgery and site .
+       ~1: Ask her THE ROOM NUMBER the surgery and site .
+       ~2: Ask her to confirm THE ROOM NUMBER .
+[12.2] Have her repeat it back through the interpreter.  || 통역사를 통해 다시 말해 보도록 하세요. (17)  tag=되말하기 icon=redo
+     D1: 통역사를 통해 천천히 말해 보도록 하세요. (18)
+     D2: 통역사를 통해 먼저 말해 보도록 하세요. (17)
+     why: Have her repeat it back은 환자가 직접 되말하게 해 이해했는지 보는 방식이에요. through the interpreter로 환자의 언어로 이뤄지게 해요.
+     B* Have her [repeat] it back through the interpreter.
+     B  Have her [hand] it back through the interpreter.
+     B  Have her [send] it back through the interpreter.
+     B  Have her [bring] it back through the interpreter.
+     chunks: Have her repeat / it back / through the interpreter / .   decoy=<with the nurse>
+       ~0: WITH THE NURSE it back through the interpreter .
+       ~1: Have her repeat WITH THE NURSE through the interpreter .
+       ~2: Have her repeat it back WITH THE NURSE .
+[12.3] Let the interpreter know we need her allergy history too.  || 통역사에게도 알레르기 이력이 필요하다고 알려 주세요. (24)  tag=통역사 안내 icon=speaker
+     D1: 통역사에게도 알레르기 이력이 필요한 이유를 알려 주세요. (25)
+     D2: 통역사에게도 알레르기 이력이 급하다고 알려 주세요. (23)
+     why: Let ~ know는 알려 달라는 부드러운 부탁이에요. we need her allergy history too로 무엇이 더 필요한지 한 번에 말해요.
+     B  Let the interpreter know we need her [employment] history too.
+     B  Let the interpreter know we need her [travel] history too.
+     B  Let the interpreter know we need her [vaccine] history too.
+     B* Let the interpreter know we need her [allergy] history too.
+     chunks: Let the interpreter / know we need / her allergy history / too / .   decoy=<her phone number>
+       ~0: HER PHONE NUMBER know we need her allergy history too .
+       ~1: Let the interpreter HER PHONE NUMBER her allergy history too .
+       ~2: Let the interpreter know we need HER PHONE NUMBER too .
+       ~3: Let the interpreter know we need her allergy history HER PHONE NUMBER .
+[12.4] Ask her to say the surgery site back to us.  || 수술 부위를 다시 말해 보라고 해 주세요. (17)  tag=부위 되말하기 icon=redo
+     D1: 수술 부위를 크게 말해 보라고 해 주세요. (17)
+     D2: 수술 부위를 천천히 말해 보라고 해 주세요. (18)
+     why: say ... back to us는 환자가 들은 것을 우리에게 되말하게 한다는 뜻이에요. surgery site를 환자 입으로 한 번 더 확인받는 방법이에요.
+     B  Ask her to say the surgery [date] back to us.
+     B* Ask her to say the surgery [site] back to us.
+     B  Ask her to say the surgery [room] back to us.
+     B  Ask her to say the surgery [bill] back to us.
+     chunks: Ask her / to say / the surgery site / back to us / .   decoy=<to the doctor>
+       ~0: TO THE DOCTOR to say the surgery site back to us .
+       ~1: Ask her TO THE DOCTOR the surgery site back to us .
+       ~2: Ask her to say TO THE DOCTOR back to us .
+       ~3: Ask her to say the surgery site TO THE DOCTOR .
+  ORDER ko=통역 통한 인계 확인 4문장 순서 | tag=대화 흐름 | why=통역사를 먼저 연결하고, 수술과 부위를 확인해 달라고 하고, 그것을 통역사를 통해 되말하게 한 뒤, 마지막으로 알레르기 이력도 필요하다고 통역사에게 알리는 순서예요. it과 Last가 앞뒤를 잡아 줘요.
+    1. Let's get the interpreter on the line.  (통역사를 전화로 연결합시다/연결/speaker)
+    2. Ask her to confirm the surgery and site.  (수술과 부위를 확인해 달라고 물어보세요/확인/handshake2)
+    3. Have her repeat it back through the interpreter.  (통역사를 통해 다시 말해 보도록 하세요/되말하기/redo)
+    4. Last, let the interpreter know we need her allergy history.  (마지막으로 통역사에게 알레르기 이력이 필요하다고 알려 주세요/이력/speaker)
+    swap12: Ask her to confirm the surgery and site. | Let's get the interpreter on the line. | Have her repeat it back through the interpreter. | Last, let the interpreter know we need her allergy history.
+    swap23: Let's get the interpreter on the line. | Have her repeat it back through the interpreter. | Ask her to confirm the surgery and site. | Last, let the interpreter know we need her allergy history.
+    swap34: Let's get the interpreter on the line. | Ask her to confirm the surgery and site. | Last, let the interpreter know we need her allergy history. | Have her repeat it back through the interpreter.
+
+######## S13 인계 중 정보 누락 확인 | role=colleague persona=Nathan Cole/순회간호사/worried acuity=urgent collab=None
+   tagline: I don't see her anticoagulation on here, let's fill that gap before we proceed. | brief: 인계 중 누락된 정보를 찾아 보완하세요.
+[13.0] There's a gap, no mention of her blood thinners.  || 빠진 부분이 있어요, 혈액희석제 언급이 없어요. (21)  tag=누락 지적 icon=magnify
+     D1: 빠진 부분이 있어요, 혈액희석제 용량이 없어요. (21)
+     D2: 빠진 부분이 있어요, 혈액희석제 중단 언급이 없어요. (23)
+     why: There's a gap은 빠진 부분을 먼저 알리는 완곡한 지적이에요. no mention of ~로 구체적으로 무엇이 빠졌는지 이어 말해요.
+     B  There's a [typo], no mention of her blood thinners.
+     B* There's a [gap], no mention of her blood thinners.
+     B  There's a [glitch], no mention of her blood thinners.
+     B  There's a [conflict], no mention of her blood thinners.
+     chunks: There's / a gap / , no mention / of her blood thinners / .   decoy=<a delay>
+       ~0: A DELAY a gap , no mention of her blood thinners .
+       ~1: There's A DELAY , no mention of her blood thinners .
+       ~2: There's a gap A DELAY of her blood thinners .
+       ~3: There's a gap , no mention A DELAY .
+[13.1] When was the last dose held?  || 마지막 용량은 언제 보류됐나요? (14)  tag=시각 질문 icon=calendar
+     D1: 항응고제는 약마다 끊는 날짜가 달라요. (17)
+     D2: 보류 시각은 출혈 위험과 바로 이어져요. (17)
+     why: When was ~?는 시점을 묻는 의문사 질문이에요. last dose held는 마지막 용량을 보류한 때가 수술 안전과 직결돼서 묻는 거예요.
+     B  When was the [next] dose held?
+     B* When was the [last] dose held?
+     B  When was the [total] dose held?
+     B  When was the [daily] dose held?
+     chunks: When was / the last dose / held / ?   decoy=<labeled>
+       ~0: LABELED the last dose held ?
+       ~1: When was LABELED held ?
+       ~2: When was the last dose LABELED ?
+[13.2] Let's not proceed until that's clarified.  || 그게 확실해질 때까지 진행하지 맙시다. (17)  tag=진행 보류 icon=siren
+     D1: 항응고제 정보는 마취 방법 선택에도 쓰여요. (19)
+     D2: 보류 중에는 그 사유를 팀 전체에 알려요. (17)
+     why: Let's not ~는 같이 하지 말자는 완곡한 제동이에요. until + 절로 풀려야 할 조건을 못 박아 어디까지 멈추는지 알려요.
+     B* Let's not [proceed] until that's clarified.
+     B  Let's not [leave] until that's clarified.
+     B  Let's not [relax] until that's clarified.
+     B  Let's not [celebrate] until that's clarified.
+     chunks: Let's not proceed / until / that's clarified / .   decoy=<Let's not leave>
+       ~0: LET'S NOT LEAVE until that's clarified .
+       ~1: Let's not proceed LET'S NOT LEAVE that's clarified .
+       ~2: Let's not proceed until LET'S NOT LEAVE .
+[13.3] I don't see her anticoagulation mentioned anywhere.  || 항응고제에 대한 언급이 어디에도 안 보여요. (19)  tag=누락 발견 icon=magnify
+     D1: 항응고제 용량 언급이 어디에도 안 보여요. (18)
+     D2: 항응고제는 수술 전 인계의 필수 항목이에요. (19)
+     why: I don't see ~는 단정 대신 내 눈에 안 보인다고 말해 상대를 탓하지 않아요. mentioned anywhere로 어디에도 언급이 없다는 범위를 말해요.
+     B  I don't see her [hypertension] mentioned anywhere.
+     B* I don't see her [anticoagulation] mentioned anywhere.
+     B  I don't see her [anesthesia] mentioned anywhere.
+     B  I don't see her [immunization] mentioned anywhere.
+     chunks: I don't see / her anticoagulation / mentioned anywhere / .   decoy=<yet>
+       ~0: YET her anticoagulation mentioned anywhere .
+       ~1: I don't see YET mentioned anywhere .
+       ~2: I don't see her anticoagulation YET .
+[13.4] Let's call and fill the gap before we proceed.  || 진행하기 전에 전화해서 빈 부분을 채웁시다. (19)  tag=누락 보완 icon=pager
+     D1: 진행하기 전에 문자로 빈 부분을 채웁시다. (18)
+     D2: 항응고제 정보는 처방한 의사가 가장 정확해요. (20)
+     why: call and fill은 두 동작을 한 번에 묶은 제안이에요. before we proceed로 진행 전에 마치겠다는 순서를 약속해요.
+     B  Let's call and fill the gap before we [leave].
+     B* Let's call and fill the gap before we [proceed].
+     B  Let's call and fill the gap before we [chart].
+     B  Let's call and fill the gap before we [break].
+     chunks: Let's call / and fill / the gap / before we proceed / .   decoy=<the cart>
+       ~0: THE CART and fill the gap before we proceed .
+       ~1: Let's call THE CART the gap before we proceed .
+       ~2: Let's call and fill THE CART before we proceed .
+       ~3: Let's call and fill the gap THE CART .
+  ORDER ko=인계 중 정보 누락 확인 4문장 순서 | tag=대화 흐름 | why=항응고제 언급이 없다고 알리고, 빈 부분이라 짚으며 마지막 보류 시점을 묻고, 바로 전화로 채우자고 한 뒤, 그 통화로 확실해질 때까지 진행하지 않아요. That·that gap·that call이 앞 줄에 매여요.
+    1. I don't see her anticoagulation mentioned anywhere.  (항응고제에 대한 언급이 어디에도 안 보여요/발견/magnify)
+    2. That's a gap, so when was the last dose held?  (그건 빈 부분이에요, 마지막 용량은 언제 보류됐나요/질문/calendar)
+    3. Let's call and fill that gap now.  (그 빈 부분을 지금 전화해서 채웁시다/보완/pager)
+    4. Until that call clears it up, let's not proceed.  (그 통화로 확실해질 때까지 진행하지 맙시다/보류/siren)
+    swap12: That's a gap, so when was the last dose held? | I don't see her anticoagulation mentioned anywhere. | Let's call and fill that gap now. | Until that call clears it up, let's not proceed.
+    swap23: I don't see her anticoagulation mentioned anywhere. | Let's call and fill that gap now. | That's a gap, so when was the last dose held? | Until that call clears it up, let's not proceed.
+    swap34: I don't see her anticoagulation mentioned anywhere. | That's a gap, so when was the last dose held? | Until that call clears it up, let's not proceed. | Let's call and fill that gap now.
+
+######## S14 다과 인계 우선순위 | role=colleague persona=Diane Park/OR 차지널스/neutral acuity=urgent collab=None
+   tagline: We've got several handoffs stacking up, let's prioritize the unstable one first. | brief: 여러 인계가 겹칠 때 우선순위를 정하세요.
+[14.0] The unstable patient's handoff goes first.  || 불안정한 환자의 인계가 먼저예요. (15)  tag=우선순위 icon=siren
+     D1: 불안정한 환자의 인계가 길어요. (14)
+     D2: 불안정한 환자의 인계는 침상 옆에서 해요. (18)
+     why: goes first는 순서를 못 박는 짧은 규칙 표현이에요. 소유격 The unstable patient's로 누구의 인계인지 밝히고 가장 급한 사람을 앞에 세워요.
+     B  The unstable patient's [discharge] goes first.
+     B  The unstable patient's [admission] goes first.
+     B  The unstable patient's [billing] goes first.
+     B* The unstable patient's [handoff] goes first.
+     chunks: The unstable patient's / handoff / goes first / .   decoy=<is on paper>
+       ~0: IS ON PAPER handoff goes first .
+       ~1: The unstable patient's IS ON PAPER goes first .
+       ~2: The unstable patient's handoff IS ON PAPER .
+[14.1] Let's stagger these so nothing gets rushed.  || 서두르지 않도록 시차를 둡시다. (14)  tag=시차 제안 icon=calendar
+     D1: 서두르지 않도록 시간을 늘립시다. (15)
+     D2: 놓치지 않도록 시차를 둡시다. (13)
+     why: stagger는 여러 일을 시간 간격을 두고 나눠 처리한다는 단어예요. so nothing gets rushed로 목적을 밝혀 서로 이해하게 해요.
+     B  Let's [stack] these so nothing gets rushed.
+     B  Let's [merge] these so nothing gets rushed.
+     B* Let's [stagger] these so nothing gets rushed.
+     B  Let's [shuffle] these so nothing gets rushed.
+     chunks: Let's stagger / these / so nothing gets rushed / .   decoy=<the rounds>
+       ~0: THE ROUNDS these so nothing gets rushed .
+       ~1: Let's stagger THE ROUNDS so nothing gets rushed .
+       ~2: Let's stagger these THE ROUNDS .
+[14.2] Who can take the routine transfer?  || 일반 전동은 누가 맡을 수 있나요? (14)  tag=업무 분담 icon=handshake2
+     D1: 일반 전동은 언제 맡을 수 있나요? (14)
+     D2: 일반 전동은 어디서 맡을 수 있나요? (15)
+     why: Who can take ~?는 일을 나눌 사람을 찾는 질문이에요. routine transfer로 급하지 않은 일이라는 점을 밝혀 급한 환자에게 집중하게 해요.
+     B  Who can [cancel] the routine transfer?
+     B* Who can [take] the routine transfer?
+     B  Who can [bill] the routine transfer?
+     B  Who can [insure] the routine transfer?
+     chunks: Who can take / the routine / transfer / ?   decoy=<discharge>
+       ~0: DISCHARGE the routine transfer ?
+       ~1: Who can take DISCHARGE transfer ?
+       ~2: Who can take the routine DISCHARGE ?
+[14.3] The most unstable patient's report goes first, always.  || 가장 불안정한 환자의 보고가 항상 먼저예요. (19)  tag=우선 원칙 icon=siren
+     D1: 가장 불안정한 환자의 보고가 항상 길어요. (18)
+     D2: 가장 불안정한 환자의 보고는 항상 따로 해요. (19)
+     why: most + 형용사로 가장 위험한 사람을 지목해요. always가 예외 없는 원칙이라는 점을 마지막에 못 박아요.
+     B* The most unstable patient's [report] goes first, always.
+     B  The most unstable patient's [discharge] goes first, always.
+     B  The most unstable patient's [bath] goes first, always.
+     B  The most unstable patient's [billing] goes first, always.
+     chunks: The most unstable / patient's report / goes first / , always / .   decoy=<, alphabetically>
+       ~0: , ALPHABETICALLY patient's report goes first , always .
+       ~1: The most unstable , ALPHABETICALLY goes first , always .
+       ~2: The most unstable patient's report , ALPHABETICALLY , always .
+       ~3: The most unstable patient's report goes first , ALPHABETICALLY .
+[14.4] I'll take the routine transfer so you can focus on her.  || 제가 일반 전동을 맡을 테니 저 환자에게 집중하세요. (22)  tag=업무 대신 icon=handshake2
+     D1: 제가 일반 퇴원을 맡을 테니 저 환자에게 집중하세요. (22)
+     D2: 제가 일반 입원을 맡을 테니 저 환자에게 집중하세요. (22)
+     why: I'll take ~ so you can ...는 내가 맡을 테니 너는 이것에 집중하라는 도움 제안의 틀이에요. focus on her로 급한 환자에게 집중하게 해요.
+     B  I'll take the [urgent] transfer so you can focus on her.
+     B  I'll take the [critical] transfer so you can focus on her.
+     B  I'll take the [complex] transfer so you can focus on her.
+     B* I'll take the [routine] transfer so you can focus on her.
+     chunks: I'll take / the routine transfer / so you can focus / on her / .   decoy=<the paperwork>
+       ~0: THE PAPERWORK the routine transfer so you can focus on her .
+       ~1: I'll take THE PAPERWORK so you can focus on her .
+       ~2: I'll take the routine transfer THE PAPERWORK on her .
+       ~3: I'll take the routine transfer so you can focus THE PAPERWORK .
+  ORDER ko=다과 인계 우선순위 4문장 순서 | tag=대화 흐름 | why=가장 불안정한 환자의 인계가 먼저라고 하고, 일반 전동을 맡을 사람을 묻고, 맡겠다고 답한 뒤, 남은 인계를 시차로 나누는 순서예요. it, that covered가 앞 줄을 가리켜요.
+    1. The unstable patient's handoff goes first.  (불안정한 환자의 인계가 먼저예요/원칙/siren)
+    2. Since she goes first, who can take the routine transfer?  (저 환자가 먼저니 일반 전동은 누가 맡을 수 있나요/질문/handshake2)
+    3. I'll take it so you can focus on her.  (제가 맡을 테니 저 환자에게 집중하세요/분담/handshake2)
+    4. With that covered, let's stagger the rest so nothing gets rushed.  (그게 정리됐으니 나머지는 서두르지 않도록 시차를 둡시다/시차/calendar)
+    swap12: Since she goes first, who can take the routine transfer? | The unstable patient's handoff goes first. | I'll take it so you can focus on her. | With that covered, let's stagger the rest so nothing gets rushed.
+    swap23: The unstable patient's handoff goes first. | I'll take it so you can focus on her. | Since she goes first, who can take the routine transfer? | With that covered, let's stagger the rest so nothing gets rushed.
+    swap34: The unstable patient's handoff goes first. | Since she goes first, who can take the routine transfer? | With that covered, let's stagger the rest so nothing gets rushed. | I'll take it so you can focus on her.
+
+######## S15 응급 이송 신속 인계 | role=colleague persona=Alan Reeves/ICU 간호사/anxious acuity=critical collab=ICU
+   tagline: This is an emergency transfer, let me give you a fast focused SBAR to the ICU. | brief: 응급 이송 상황에서 신속하게 핵심만 인계하세요.
+[15.0] Situation, unstable post-op, heading to the ICU now.  || 상황: 불안정한 수술 후 환자, 지금 중환자실로 이동해요. (25)  tag=응급 상황 icon=siren
+     D1: 응급 이송 때는 SBAR의 상황부터 한 줄로 짧게 말해요. (24)
+     D2: 상황: 불안정한 외상 후 환자, 지금 중환자실로 이동해요. (25)
+     why: Situation으로 열고 unstable post-op처럼 핵심만 쉼표로 이어 SBAR의 S를 짧게 끝내요. heading to the ICU now로 목적지와 시급함을 함께 전해요.
+     B* Situation, [unstable] post-op, heading to the ICU now.
+     B  Situation, [awake] post-op, heading to the ICU now.
+     B  Situation, [sleepy] post-op, heading to the ICU now.
+     B  Situation, [calm] post-op, heading to the ICU now.
+     chunks: Situation / , unstable post-op / , heading to the ICU / now / .   decoy=<, heading to CT>
+       ~0: , HEADING TO CT , unstable post-op , heading to the ICU now .
+       ~1: Situation , HEADING TO CT , heading to the ICU now .
+       ~2: Situation , unstable post-op , HEADING TO CT now .
+       ~3: Situation , unstable post-op , heading to the ICU , HEADING TO CT .
+[15.1] Active drips, secured airway, two units hung.  || 투여 중인 약물이 있고, 기도를 확보했고, 두 팩이 걸려 있어요. (27)  tag=상태 요약 icon=monitor
+     D1: 투여 중인 약물이 있고, 기도를 확보했고, 두 팩을 기다리고 있어요. (29)
+     D2: 수혈 중인 환자는 이송하는 동안에도 활력징후를 자주 재요. (25)
+     why: 명사구를 쉼표로 이어 말하는 압축 인계예요. drips, airway, units를 한 줄씩 짧게 세워 급한 이송 중에도 놓치지 않게 해요.
+     B  Active drips, secured [drain], two units hung.
+     B  Active drips, secured [wound], two units hung.
+     B  Active drips, secured [limb], two units hung.
+     B* Active drips, secured [airway], two units hung.
+     chunks: Active drips / , secured airway / , two units hung / .   decoy=<two lines open>
+       ~0: TWO LINES OPEN , secured airway , two units hung .
+       ~1: Active drips TWO LINES OPEN , two units hung .
+       ~2: Active drips , secured airway TWO LINES OPEN .
+[15.2] Read back the critical items only.  || 중요한 항목만 되읽어 주세요. (13)  tag=핵심 복창 icon=redo
+     D1: 중요한 항목만 되읽게 목록을 주세요. (16)
+     D2: 중요한 항목은 위에 표시돼요. (13)
+     why: only는 범위를 줄이는 한정어예요. 급할 때는 전부가 아니라 critical items만 되읽어 시간을 아껴요.
+     B  [Hand] back the critical items only.
+     B* [Read] back the critical items only.
+     B  [Give] back the critical items only.
+     B  [Send] back the critical items only.
+     chunks: Read back / the critical items / only / .   decoy=<first>
+       ~0: FIRST the critical items only .
+       ~1: Read back FIRST only .
+       ~2: Read back the critical items FIRST .
+[15.3] She's unstable, so we're moving now, not later.  || 환자가 불안정해서 나중이 아니라 지금 바로 이동해요. (23)  tag=즉시 이송 icon=siren
+     D1: 환자가 요청해서 나중이 아니라 지금 바로 이동해요. (22)
+     D2: 병상이 나와서 나중이 아니라 지금 바로 이동해요. (21)
+     why: so는 앞의 이유가 뒤의 결정으로 이어진다는 뜻이에요. now, not later로 지금이라는 점을 대조로 강조해요.
+     B* She's [unstable], so we're moving now, not later.
+     B  She's [stable], so we're moving now, not later.
+     B  She's [allergic], so we're moving now, not later.
+     B  She's [fasting], so we're moving now, not later.
+     chunks: She's unstable / , so we're moving now / , not later / .   decoy=<with the bed>
+       ~0: WITH THE BED , so we're moving now , not later .
+       ~1: She's unstable WITH THE BED , not later .
+       ~2: She's unstable , so we're moving now WITH THE BED .
+[15.4] Just confirm the critical drips, skip the rest for now.  || 지금은 중요한 약물만 확인하고 나머지는 넘어가요. (22)  tag=핵심만 icon=check
+     D1: 지금은 중요한 약물만 확인하고 나머지는 모아 둬요. (22)
+     D2: 중요한 약물은 펌프에 붙은 라벨로 바로 확인돼요. (21)
+     why: Just가 범위를 critical drips로 좁혀요. skip the rest for now는 나머지는 지금 하지 않는다는 뜻이라 급할 때 우선순위를 말해요.
+     B* Just confirm the critical drips, [skip] the rest for now.
+     B  Just confirm the critical drips, [count] the rest for now.
+     B  Just confirm the critical drips, [bag] the rest for now.
+     B  Just confirm the critical drips, [tag] the rest for now.
+     chunks: Just confirm / the critical drips / , skip the rest / for now / .   decoy=<, label the rest>
+       ~0: , LABEL THE REST the critical drips , skip the rest for now .
+       ~1: Just confirm , LABEL THE REST , skip the rest for now .
+       ~2: Just confirm the critical drips , LABEL THE REST for now .
+       ~3: Just confirm the critical drips , skip the rest , LABEL THE REST .
+  ORDER ko=응급 이송 신속 인계 4문장 순서 | tag=대화 흐름 | why=상황을 짧게 알리고, 약물·기도·혈액 상태를 말한 뒤, 그것들을 단 채 바로 이동하고, 이동하는 동안 그 중요한 항목만 되읽게 해요. those running·On the way·those critical items가 앞 줄에 매여요.
+    1. Situation, unstable post-op, heading to the ICU now.  (상황: 불안정한 수술 후 환자, 지금 중환자실로 이동해요/상황/siren)
+    2. Active drips, secured airway, two units hung.  (투여 중인 약물이 있고, 기도를 확보했고, 두 팩이 걸려 있어요/상태/monitor)
+    3. With those running, we're moving now, not later.  (그것들을 단 채 나중이 아니라 지금 바로 이동해요/이동/siren)
+    4. On the way, read back those critical items only.  (이동하는 동안 그 중요한 항목만 되읽어 주세요/복창/redo)
+    swap12: Active drips, secured airway, two units hung. | Situation, unstable post-op, heading to the ICU now. | With those running, we're moving now, not later. | On the way, read back those critical items only.
+    swap23: Situation, unstable post-op, heading to the ICU now. | With those running, we're moving now, not later. | Active drips, secured airway, two units hung. | On the way, read back those critical items only.
+    swap34: Situation, unstable post-op, heading to the ICU now. | Active drips, secured airway, two units hung. | On the way, read back those critical items only. | With those running, we're moving now, not later.
+
+######## S16 불안정 환자 인계 | role=colleague persona=Karen Wells/ICU 간호사/worried acuity=critical collab=ICU
+   tagline: She's still unstable, so let's do this handoff carefully at the bedside together. | brief: 불안정한 환자를 신중하게 인계하세요.
+[16.0] Her pressure's labile, keep the pressor titrating.  || 혈압이 불안정하게 변동하니 승압제를 계속 조절하세요. (24)  tag=승압제 조절 icon=pill
+     D1: 혈압이 불안정하게 변동해서 모니터 알람이 울렸어요. (23)
+     D2: 승압제는 혈압이 불안정하게 변동할 때 쓰는 약이에요. (23)
+     why: keep + -ing는 하던 일을 멈추지 말고 계속하라는 뜻이에요. titrating은 약을 반응에 맞춰 조금씩 올리고 내리는 거예요.
+     B  Her pressure's [steady], keep the pressor titrating.
+     B* Her pressure's [labile], keep the pressor titrating.
+     B  Her pressure's [charted], keep the pressor titrating.
+     B  Her pressure's [flat], keep the pressor titrating.
+     chunks: Her pressure's labile / , keep / the pressor titrating / .   decoy=<the monitor alarm>
+       ~0: THE MONITOR ALARM , keep the pressor titrating .
+       ~1: Her pressure's labile THE MONITOR ALARM the pressor titrating .
+       ~2: Her pressure's labile , keep THE MONITOR ALARM .
+[16.1] Let's not disconnect anything mid-report.  || 인계 도중에는 아무것도 연결 해제하지 맙시다. (20)  tag=연결 유지 icon=lock
+     D1: 연결을 빼면 승압제 투여가 끊길 수 있어요. (18)
+     D2: 인계하는 중에도 펌프 경보가 울리면 바로 확인해요. (22)
+     why: Let's not ~는 같이 하지 말자는 완곡한 금지예요. mid-report는 보고 한가운데라는 뜻이라 인계가 끝나기 전까지의 범위를 정해요.
+     B  Let's not disconnect anything [mid-shift].
+     B  Let's not disconnect anything [mid-case].
+     B* Let's not disconnect anything [mid-report].
+     B  Let's not disconnect anything [mid-meal].
+     chunks: Let's not disconnect / anything / mid-report / .   decoy=<mid-shift>
+       ~0: MID-SHIFT anything mid-report .
+       ~1: Let's not disconnect MID-SHIFT mid-report .
+       ~2: Let's not disconnect anything MID-SHIFT .
+[16.2] I'll stay until you're comfortable with her.  || 당신이 편안해질 때까지 함께 있을게요. (17)  tag=곁 지킴 icon=handshake2
+     D1: 질문할 게 있으면 언제든 물어보세요. (16)
+     D2: 당신이 퇴근할 때까지 함께 있을게요. (16)
+     why: I'll stay는 떠나지 않고 곁에 있겠다는 약속이에요. until you're comfortable로 받는 사람이 준비될 때까지라는 끝 조건을 줘요.
+     B* I'll stay until you're [comfortable] with her.
+     B  I'll stay until you're [impatient] with her.
+     B  I'll stay until you're [bored] with her.
+     B  I'll stay until you're [frustrated] with her.
+     chunks: I'll stay / until you're comfortable / with her / .   decoy=<until you're back>
+       ~0: UNTIL YOU'RE BACK until you're comfortable with her .
+       ~1: I'll stay UNTIL YOU'RE BACK with her .
+       ~2: I'll stay until you're comfortable UNTIL YOU'RE BACK .
+[16.3] Keep titrating the pressor until her pressure's stable.  || 혈압이 안정될 때까지 승압제를 계속 조절하세요. (21)  tag=조절 지속 icon=pill
+     D1: 혈압이 안정되는 시간은 환자마다 달라요. (18)
+     D2: 승압제는 펌프로 천천히 조절하는 약이에요. (19)
+     why: until + 절은 계속할 기간의 끝을 정해요. her pressure's stable이라는 목표 상태가 곧 멈추는 기준이 돼요.
+     B  Keep titrating the pressor [since] her pressure's stable.
+     B* Keep titrating the pressor [until] her pressure's stable.
+     B  Keep titrating the pressor [though] her pressure's stable.
+     B  Keep titrating the pressor [because] her pressure's stable.
+     chunks: Keep titrating / the pressor / until her pressure's stable / .   decoy=<on the pump>
+       ~0: ON THE PUMP the pressor until her pressure's stable .
+       ~1: Keep titrating ON THE PUMP until her pressure's stable .
+       ~2: Keep titrating the pressor ON THE PUMP .
+[16.4] Don't disconnect any lines while she's this unstable.  || 이렇게 불안정한 동안에는 라인을 빼지 마세요. (20)  tag=라인 유지 icon=lock
+     D1: 라인 교체는 혈압이 안정된 뒤로 미뤄서 해요. (19)
+     D2: 이렇게 불안정한 동안에는 라인을 꺾지 마세요. (20)
+     why: Don't는 금지를 가장 직접 말하는 명령형이에요. while she's this unstable로 금지가 유효한 기간을 정해 줘요.
+     B  Don't disconnect any [calls] while she's this unstable.
+     B* Don't disconnect any [lines] while she's this unstable.
+     B  Don't disconnect any [chargers] while she's this unstable.
+     B  Don't disconnect any [speakers] while she's this unstable.
+     chunks: Don't disconnect / any lines / while she's this unstable / .   decoy=<any chairs>
+       ~0: ANY CHAIRS any lines while she's this unstable .
+       ~1: Don't disconnect ANY CHAIRS while she's this unstable .
+       ~2: Don't disconnect any lines ANY CHAIRS .
+  ORDER ko=불안정 환자 인계 4문장 순서 | tag=대화 흐름 | why=혈압이 흔들리니 승압제 조절을 계속하라고 하고, 그래서 인계 중 연결을 건드리지 말자고 하고, 받는 사람이 편해질 때까지 곁에 있겠다고 하고, 편해지면 조절을 넘기는 순서예요. So, When이 앞뒤를 잡아 줘요.
+    1. Her pressure's labile, keep the pressor titrating.  (혈압이 불안정하게 변동하니 승압제를 계속 조절하세요/지시/pill)
+    2. So let's not disconnect anything mid-report.  (그러니 인계 도중에는 아무것도 연결 해제하지 맙시다/금지/lock)
+    3. While we do that, I'll stay until you're comfortable with her.  (그러는 동안 당신이 편안해질 때까지 함께 있을게요/곁 지킴/handshake2)
+    4. When you're comfortable, you take over the titration.  (편안해지면 승압제 조절은 당신이 이어받아요/인수/pill)
+    swap12: So let's not disconnect anything mid-report. | Her pressure's labile, keep the pressor titrating. | While we do that, I'll stay until you're comfortable with her. | When you're comfortable, you take over the titration.
+    swap23: Her pressure's labile, keep the pressor titrating. | While we do that, I'll stay until you're comfortable with her. | So let's not disconnect anything mid-report. | When you're comfortable, you take over the titration.
+    swap34: Her pressure's labile, keep the pressor titrating. | So let's not disconnect anything mid-report. | When you're comfortable, you take over the titration. | While we do that, I'll stay until you're comfortable with her.
+
+######## S17 인계 오류 환자 위험 | role=colleague persona=Steven Marsh/PACU 간호사/worried acuity=critical collab=None
+   tagline: The handoff I got doesn't match the chart, we need to stop and reconcile this. | brief: 인계 오류로 인한 환자 위험을 차단하세요.
+[17.0] What you told me conflicts with her orders.  || 말씀하신 내용이 처방과 상충해요. (15)  tag=불일치 지적 icon=siren
+     D1: 말씀하신 내용이 검사 결과와 상충해요. (17)
+     D2: 처방과 다른 말은 그 자리에서 짚어요. (16)
+     why: conflicts with는 서로 부딪쳐 맞지 않는다는 뜻이에요. What you told me로 상대를 탓하기보다 들은 내용이라고 중립적으로 시작해요.
+     B* What you told me conflicts with her [orders].
+     B  What you told me conflicts with her [wishes].
+     B  What you told me conflicts with her [insurance].
+     B  What you told me conflicts with her [schedule].
+     chunks: What you told me / conflicts / with her orders / .   decoy=<hospital policy>
+       ~0: HOSPITAL POLICY conflicts with her orders .
+       ~1: What you told me HOSPITAL POLICY with her orders .
+       ~2: What you told me conflicts HOSPITAL POLICY .
+[17.1] We can't proceed on mismatched information.  || 정보가 불일치하는 상태로는 진행할 수 없어요. (20)  tag=진행 불가 icon=siren
+     D1: 정보가 불완전한 상태로는 진행할 수 없어요. (19)
+     D2: 정보가 맞지 않으면 받는 쪽이 그 자리에서 먼저 짚어요. (23)
+     why: can't proceed는 진행할 수 없다는 단호한 한계 표현이에요. on mismatched information으로 어떤 상태에서 멈추는지 이유를 달아요.
+     B  We can't proceed on [handwritten] information.
+     B  We can't proceed on [verbal] information.
+     B  We can't proceed on [printed] information.
+     B* We can't proceed on [mismatched] information.
+     chunks: We can't proceed / on mismatched / information / .   decoy=<on old>
+       ~0: ON OLD on mismatched information .
+       ~1: We can't proceed ON OLD information .
+       ~2: We can't proceed on mismatched ON OLD .
+[17.2] Let's reconcile the chart before anything else.  || 다른 무엇보다 먼저 차트를 대조해서 맞춥시다. (20)  tag=대조 제안 icon=check
+     D1: 차트를 대조하기 전에 처방 화면부터 띄웁시다. (20)
+     D2: 차트 대조는 두 사람이 같이 해야 정확해요. (18)
+     why: reconcile은 서로 다른 기록을 대조해 하나로 맞춘다는 뜻이에요. before anything else로 이것이 최우선이라는 순서를 정해요.
+     B  Let's [reprint] the chart before anything else.
+     B  Let's [relabel] the chart before anything else.
+     B* Let's [reconcile] the chart before anything else.
+     B  Let's [reshelve] the chart before anything else.
+     chunks: Let's reconcile / the chart / before anything else / .   decoy=<the room>
+       ~0: THE ROOM the chart before anything else .
+       ~1: Let's reconcile THE ROOM before anything else .
+       ~2: Let's reconcile the chart THE ROOM .
+[17.3] Her chart says one thing and you're telling me another.  || 차트에는 다르게 적혀 있는데 다르게 말씀하시네요. (22)  tag=불일치 표현 icon=magnify
+     D1: 차트에는 다르게 적혀 있는데 이미 말씀하셨네요. (21)
+     D2: 차트와 말이 서로 다를 때는 두 내용을 다 메모해 둬요. (22)
+     why: one thing ... another는 서로 다른 둘을 대비하는 짝이에요. 상대를 탓하지 않고 두 기록이 어긋난 사실만 차분히 짚어요.
+     B  Her chart says one thing and you're telling me [nothing].
+     B  Her chart says one thing and you're telling me [everything].
+     B* Her chart says one thing and you're telling me [another].
+     B  Her chart says one thing and you're telling me [twice].
+     chunks: Her chart says / one thing / and you're telling me / another / .   decoy=<nothing>
+       ~0: NOTHING one thing and you're telling me another .
+       ~1: Her chart says NOTHING and you're telling me another .
+       ~2: Her chart says one thing NOTHING another .
+       ~3: Her chart says one thing and you're telling me NOTHING .
+[17.4] We stop until we reconcile the conflicting information.  || 충돌하는 정보를 대조할 때까지 멈춥니다. (18)  tag=중단 규칙 icon=siren
+     D1: 충돌하는 정보는 처방한 의사에게 확인해요. (19)
+     D2: 충돌했던 정보는 나중에 사건 보고로도 남겨요. (20)
+     why: We stop until ...은 조건이 풀릴 때까지 멈춘다는 간단한 규칙 문장이에요. conflicting information은 서로 어긋난 정보를 가리켜요.
+     B* We stop until we reconcile the [conflicting] information.
+     B  We stop until we reconcile the [outdated] information.
+     B  We stop until we reconcile the [verbal] information.
+     B  We stop until we reconcile the [printed] information.
+     chunks: We stop / until we reconcile / the conflicting information / .   decoy=<the billing codes>
+       ~0: THE BILLING CODES until we reconcile the conflicting information .
+       ~1: We stop THE BILLING CODES the conflicting information .
+       ~2: We stop until we reconcile THE BILLING CODES .
+  ORDER ko=인계 오류 환자 위험 4문장 순서 | tag=대화 흐름 | why=들은 내용이 처방과 어긋난다고 알리고, 그런 정보로는 진행할 수 없다고 한 뒤, 그러니 차트 대조를 먼저 하자고 하고, 그 대조가 끝날 때까지 멈춰요. like that·Since we can't·that reconciliation이 앞 줄에 매여요.
+    1. What you told me conflicts with her orders.  (말씀하신 내용이 처방과 상충해요/지적/siren)
+    2. We can't proceed on mismatched information like that.  (그렇게 불일치하는 정보로는 진행할 수 없어요/진행 불가/siren)
+    3. Since we can't, let's reconcile the chart before anything else.  (진행할 수 없으니 다른 무엇보다 먼저 차트를 대조해서 맞춥시다/제안/check)
+    4. We stop until that reconciliation is done.  (그 대조가 끝날 때까지 멈춥니다/중단/siren)
+    swap12: We can't proceed on mismatched information like that. | What you told me conflicts with her orders. | Since we can't, let's reconcile the chart before anything else. | We stop until that reconciliation is done.
+    swap23: What you told me conflicts with her orders. | Since we can't, let's reconcile the chart before anything else. | We can't proceed on mismatched information like that. | We stop until that reconciliation is done.
+    swap34: What you told me conflicts with her orders. | We can't proceed on mismatched information like that. | We stop until that reconciliation is done. | Since we can't, let's reconcile the chart before anything else.
+
+######## S18 술중 합병증 인계 | role=colleague persona=Angela Ford/PACU 간호사/worried acuity=critical collab=None
+   tagline: There was a complication during the case, let me hand off exactly what happened. | brief: 술중 합병증을 다음 팀에 정확히 인계하세요.
+[18.0] We had significant bleeding that we controlled.  || 출혈이 심했지만 조절했어요. (13)  tag=출혈 보고 icon=scalpel
+     D1: 출혈이 심했고 아직 조절 중이에요. (15)
+     D2: 출혈은 처음부터 계속 봤어요. (13)
+     why: had significant bleeding처럼 had + 명사로 있었던 일을 담담히 말해요. that we controlled로 조절했다는 결과를 바로 붙여 안심할 근거를 줘요.
+     B* We had [significant] bleeding that we controlled.
+     B  We had [occasional] bleeding that we controlled.
+     B  We had [irregular] bleeding that we controlled.
+     B  We had [superficial] bleeding that we controlled.
+     chunks: We had / significant bleeding / that we controlled / .   decoy=<that we noted>
+       ~0: THAT WE NOTED significant bleeding that we controlled .
+       ~1: We had THAT WE NOTED that we controlled .
+       ~2: We had significant bleeding THAT WE NOTED .
+[18.1] Here's what we did and the response.  || 저희가 한 일과 그 대응이에요. (13)  tag=조치 요약 icon=board
+     D1: 저희가 한 일과 그 시각이에요. (13)
+     D2: 저희가 한 일과 그 이유예요. (12)
+     why: Here's ~로 건네듯 소개해 지금부터 정리해 준다고 알려요. what we did and the response처럼 한 일과 환자 반응을 짝으로 묶어요.
+     B* Here's what we did and the [response].
+     B  Here's what we did and the [reason].
+     B  Here's what we did and the [rate].
+     B  Here's what we did and the [paperwork].
+     chunks: Here's / what we did / and the response / .   decoy=<and the cost>
+       ~0: AND THE COST what we did and the response .
+       ~1: Here's AND THE COST and the response .
+       ~2: Here's what we did AND THE COST .
+[18.2] Watch closely for signs it recurs.  || 재발 징후가 있는지 자세히 지켜보세요. (17)  tag=관찰 지시 icon=magnify
+     D1: 재발 징후가 있는지 밤새 지켜보세요. (16)
+     D2: 재발 징후가 있는지 함께 지켜보세요. (16)
+     why: Watch closely for ~는 무엇을 유심히 봐야 하는지 말하는 지시예요. signs it recurs는 같은 일이 다시 생기는 신호를 뜻해요.
+     B  Watch closely for signs it [heals].
+     B  Watch closely for signs it [fades].
+     B* Watch closely for signs it [recurs].
+     B  Watch closely for signs it [dries].
+     chunks: Watch closely / for signs / it recurs / .   decoy=<it improves>
+       ~0: IT IMPROVES for signs it recurs .
+       ~1: Watch closely IT IMPROVES it recurs .
+       ~2: Watch closely for signs IT IMPROVES .
+[18.3] The bleeding was significant, but we got it controlled.  || 출혈이 심했지만 조절했어요. (13)  tag=결과 보고 icon=scalpel
+     D1: 출혈이 심했고 지금도 조금씩 나요. (15)
+     D2: 출혈 양은 거즈 개수로 쟀어요. (13)
+     why: but이 나쁜 소식과 좋은 소식을 나눠 줘요. got it controlled는 상황이 수습됐다는 결과를 말해요.
+     B* The bleeding was significant, but we got it [controlled].
+     B  The bleeding was significant, but we got it [counted].
+     B  The bleeding was significant, but we got it [charted].
+     B  The bleeding was significant, but we got it [cleaned].
+     chunks: The bleeding was / significant / , but we got it / controlled / .   decoy=<sudden>
+       ~0: SUDDEN significant , but we got it controlled .
+       ~1: The bleeding was SUDDEN , but we got it controlled .
+       ~2: The bleeding was significant SUDDEN controlled .
+       ~3: The bleeding was significant , but we got it SUDDEN .
+[18.4] Tell the next nurse exactly what to watch for.  || 다음 간호사에게 무엇을 지켜봐야 하는지 정확히 말해 주세요. (26)  tag=다음 팀 전달 icon=speech
+     D1: 다음 간호사에게 무엇을 지켜봐야 하는지 침상 옆에서 말해 주세요. (28)
+     D2: 지켜볼 징후는 배액량과 혈압, 맥박의 변화 같은 것들이에요. (26)
+     why: Tell + 사람 + what to ...는 무엇을 해야 하는지 알려 주라는 명령 틀이에요. exactly로 막연히가 아니라 구체적으로 말하라고 요구해요.
+     B* Tell the next nurse [exactly] what to watch for.
+     B  Tell the next nurse [vaguely] what to watch for.
+     B  Tell the next nurse [quietly] what to watch for.
+     B  Tell the next nurse [slowly] what to watch for.
+     chunks: Tell the next nurse / exactly / what to watch / for / .   decoy=<again>
+       ~0: AGAIN exactly what to watch for .
+       ~1: Tell the next nurse AGAIN what to watch for .
+       ~2: Tell the next nurse exactly AGAIN for .
+       ~3: Tell the next nurse exactly what to watch AGAIN .
+  ORDER ko=술중 합병증 인계 4문장 순서 | tag=대화 흐름 | why=출혈이 있었다고 알리고, 그에 대한 조치와 반응을 말하고, 재발 징후를 지켜보라고 하고, 그 징후를 다음 간호사에게 정확히 전하라고 하는 순서예요. it, those signs가 앞 줄을 가리켜요.
+    1. We had significant bleeding that we controlled.  (출혈이 심했지만 조절했어요/경과/scalpel)
+    2. Here's what we did about it and the response.  (그에 대해 저희가 한 일과 그 대응이에요/조치/board)
+    3. Given the response, watch closely for signs it recurs.  (그 대응을 감안해 재발 징후가 있는지 자세히 지켜보세요/관찰/magnify)
+    4. Tell the next nurse exactly what you just heard about those signs.  (그 징후에 대해 방금 들은 것을 다음 간호사에게 정확히 말해 주세요/전달/speech)
+    swap12: Here's what we did about it and the response. | We had significant bleeding that we controlled. | Given the response, watch closely for signs it recurs. | Tell the next nurse exactly what you just heard about those signs.
+    swap23: We had significant bleeding that we controlled. | Given the response, watch closely for signs it recurs. | Here's what we did about it and the response. | Tell the next nurse exactly what you just heard about those signs.
+    swap34: We had significant bleeding that we controlled. | Here's what we did about it and the response. | Tell the next nurse exactly what you just heard about those signs. | Given the response, watch closely for signs it recurs.
+
+######## S19 인계 누락 사고 대응 | role=colleague persona=Diane Foster/PACU 간호사/angry acuity=critical collab=None
+   tagline: A key detail got dropped in handoff and it affected her care, let's address it now. | brief: 인계 누락으로 발생한 사고에 대응하세요.
+[19.0] Her allergy wasn't passed along and she got the drug.  || 알레르기가 전달되지 않아서 그 약을 투여받았어요. (22)  tag=사고 설명 icon=siren
+     D1: 알레르기 정보 누락은 인계 오류 가운데 흔한 편에 속해요. (24)
+     D2: 알레르기가 기록되지 않아서 그 약을 투여받았어요. (22)
+     why: wasn't passed along는 수동태로 누가 빠뜨렸는지 탓하지 않고 사실만 말해요. and she got the drug로 그 결과를 이어 붙여요.
+     B  Her allergy wasn't passed along and she got the [bed].
+     B  Her allergy wasn't passed along and she got the [room].
+     B* Her allergy wasn't passed along and she got the [drug].
+     B  Her allergy wasn't passed along and she got the [bill].
+     chunks: Her allergy wasn't / passed along / and she got / the drug / .   decoy=<a new gown>
+       ~0: A NEW GOWN passed along and she got the drug .
+       ~1: Her allergy wasn't A NEW GOWN and she got the drug .
+       ~2: Her allergy wasn't passed along A NEW GOWN the drug .
+       ~3: Her allergy wasn't passed along and she got A NEW GOWN .
+[19.1] Let's manage the patient first, then report it.  || 환자를 먼저 안정시키고 그다음 보고합시다. (19)  tag=우선순위 icon=siren
+     D1: 사고 보고는 비난이 아니라 개선을 위한 거예요. (20)
+     D2: 환자를 안정시키는 방법은 병동마다 달라요. (19)
+     why: first ... then ...으로 순서를 못 박은 제안이에요. 사고 때는 환자 안전이 먼저고 보고는 그다음이라는 원칙을 말해요.
+     B  Let's manage the patient first, then [frame] it.
+     B  Let's manage the patient first, then [laminate] it.
+     B  Let's manage the patient first, then [staple] it.
+     B* Let's manage the patient first, then [report] it.
+     chunks: Let's manage / the patient first / , then report it / .   decoy=<, then relabel it>
+       ~0: , THEN RELABEL IT the patient first , then report it .
+       ~1: Let's manage , THEN RELABEL IT , then report it .
+       ~2: Let's manage the patient first , THEN RELABEL IT .
+[19.2] We need a handoff process fix so this can't repeat.  || 이런 일이 되풀이되지 않도록 인계 절차를 고쳐야 해요. (23)  tag=재발 방지 icon=gear
+     D1: 이런 일이 되풀이되지 않도록 인계 절차를 점검해야 해요. (24)
+     D2: 이런 일이 되풀이되지 않도록 인계 서식을 고쳐야 해요. (23)
+     why: We need ~는 필요를 말하는 직접 표현이라 개선을 제안할 때 써요. so this can't repeat로 이유를 달아 비난이 아닌 시스템 문제로 만들어요.
+     B* We need a handoff process fix so this can't [repeat].
+     B  We need a handoff process fix so this can't [improve].
+     B  We need a handoff process fix so this can't [matter].
+     B  We need a handoff process fix so this can't [count].
+     chunks: We need / a handoff process fix / so this / can't repeat / .   decoy=<a staffing review>
+       ~0: A STAFFING REVIEW a handoff process fix so this can't repeat .
+       ~1: We need A STAFFING REVIEW so this can't repeat .
+       ~2: We need a handoff process fix A STAFFING REVIEW can't repeat .
+       ~3: We need a handoff process fix so this A STAFFING REVIEW .
+[19.3] Watch her closely for a reaction to the drug.  || 약물 반응이 있는지 자세히 관찰하세요. (17)  tag=반응 관찰 icon=stetho
+     D1: 약물 반응이 있는지 밤새 관찰하세요. (16)
+     D2: 약물 반응이 있는지 직접 관찰하세요. (16)
+     why: Watch ~ for a reaction은 반응이 나타나는지 지켜보라는 지시예요. closely로 눈을 떼지 말라는 강도를 더하고 to the drug로 무엇에 대한 반응인지 밝혀요.
+     B  Watch her closely for a reaction to the [news].
+     B  Watch her closely for a reaction to the [noise].
+     B  Watch her closely for a reaction to the [diet].
+     B* Watch her closely for a reaction to the [drug].
+     chunks: Watch her / closely / for a reaction / to the drug / .   decoy=<tonight>
+       ~0: TONIGHT closely for a reaction to the drug .
+       ~1: Watch her TONIGHT for a reaction to the drug .
+       ~2: Watch her closely TONIGHT to the drug .
+       ~3: Watch her closely for a reaction TONIGHT .
+[19.4] I'll report this so we can fix the process.  || 과정을 고칠 수 있도록 이 일을 보고할게요. (18)  tag=보고 약속 icon=pager
+     D1: 교육을 할 수 있도록 이 일을 보고할게요. (17)
+     D2: 비용을 줄일 수 있도록 이 일을 보고할게요. (18)
+     why: I'll report this는 내가 보고하겠다는 약속이에요. so we can fix the process로 보고의 목적이 비난이 아닌 개선이라는 점을 밝혀요.
+     B  I'll report this so we can fix the [budget].
+     B* I'll report this so we can fix the [process].
+     B  I'll report this so we can fix the [printer].
+     B  I'll report this so we can fix the [parking].
+     chunks: I'll report this / so we can / fix / the process / .   decoy=<the plan>
+       ~0: THE PLAN so we can fix the process .
+       ~1: I'll report this THE PLAN fix the process .
+       ~2: I'll report this so we can THE PLAN the process .
+       ~3: I'll report this so we can fix THE PLAN .
+  ORDER ko=인계 누락 사고 대응 4문장 순서 | tag=대화 흐름 | why=누락 사고를 알리고, 그 약이 들어갔으니 환자 안정을 먼저 하고, 그 일환으로 약물 반응을 지켜본 뒤, 안정되면 절차 개선을 위해 보고해요. that drug·As part of that·Once she's stable이 앞 줄에 매여요.
+    1. Her allergy wasn't passed along and she got the drug.  (알레르기가 전달되지 않아서 그 약을 투여받았어요/사고/siren)
+    2. With that drug in her, let's manage the patient first.  (그 약이 들어갔으니 환자를 먼저 안정시킵시다/우선/siren)
+    3. As part of that, watch her closely for a reaction to the drug.  (그 일환으로 약물 반응이 있는지 자세히 관찰하세요/관찰/stetho)
+    4. Once she's stable, I'll report this so we can fix the process.  (안정되면 과정을 고칠 수 있도록 이 일을 보고할게요/보고/pager)
+    swap12: With that drug in her, let's manage the patient first. | Her allergy wasn't passed along and she got the drug. | As part of that, watch her closely for a reaction to the drug. | Once she's stable, I'll report this so we can fix the process.
+    swap23: Her allergy wasn't passed along and she got the drug. | As part of that, watch her closely for a reaction to the drug. | With that drug in her, let's manage the patient first. | Once she's stable, I'll report this so we can fix the process.
+    swap34: Her allergy wasn't passed along and she got the drug. | With that drug in her, let's manage the patient first. | Once she's stable, I'll report this so we can fix the process. | As part of that, watch her closely for a reaction to the drug.
+
+######## S20 위기 폐쇄루프 인계 | role=colleague persona=Brian Kelly/ICU 간호사/anxious acuity=critical collab=ICU
+   tagline: This is a critical transfer, so every item gets a read-back and a confirmation. | brief: 위기 상황에서 폐쇄루프(closed-loop)로 인계하세요.
+[20.0] I'll say it, you read it back, I'll confirm.  || 제가 말하면 되읽고, 제가 확인할게요. (17)  tag=폐쇄루프 icon=redo
+     D1: 제가 말하는 건 한 번에 하나씩이에요. (16)
+     D2: 제가 말한 건 차트에도 적어 둘게요. (15)
+     why: 세 동작을 I'll say, you read back, I'll confirm 순서로 짧게 나열해 closed-loop의 고리를 한 줄에 보여 줘요. 같은 틀이 순서를 귀에 박아요.
+     B* I'll [say] it, you read it back, I'll confirm.
+     B  I'll [stamp] it, you read it back, I'll confirm.
+     B  I'll [fold] it, you read it back, I'll confirm.
+     B  I'll [mail] it, you read it back, I'll confirm.
+     chunks: I'll say / it / , you read it back / , I'll confirm / .   decoy=<, I'll chart>
+       ~0: , I'LL CHART it , you read it back , I'll confirm .
+       ~1: I'll say , I'LL CHART , you read it back , I'll confirm .
+       ~2: I'll say it , I'LL CHART , I'll confirm .
+       ~3: I'll say it , you read it back , I'LL CHART .
+[20.1] Epi drip at ten, read that back to me.  || 에피 점적은 10, 되읽어 주세요. (15)  tag=용량 복창 icon=redo
+     D1: 에피는 단위를 함께 말해야 해요. (14)
+     D2: 에피는 작은 용량 차이도 크게 작용해요. (17)
+     why: Epi drip at ten처럼 약과 수치를 붙여 말하고 read that back to me로 바로 되읽게 해요. 실제 인계에서는 단위까지 함께 말해야 숫자가 헷갈리지 않아요.
+     B  Epi drip at ten, [pass] that back to me.
+     B  Epi drip at ten, [bring] that back to me.
+     B  Epi drip at ten, [play] that back to me.
+     B* Epi drip at ten, [read] that back to me.
+     chunks: Epi drip / at ten / , read that back / to me / .   decoy=<at the pump>
+       ~0: AT THE PUMP at ten , read that back to me .
+       ~1: Epi drip AT THE PUMP , read that back to me .
+       ~2: Epi drip at ten AT THE PUMP to me .
+       ~3: Epi drip at ten , read that back AT THE PUMP .
+[20.2] Nothing moves until each item is confirmed.  || 각 항목이 확인될 때까지 아무것도 움직이지 않아요. (22)  tag=확인 전 정지 icon=lock
+     D1: 확인하는 동안에도 환자 감시는 멈추지 않아요. (20)
+     D2: 폐쇄루프는 되읽기를 들은 쪽이 확인해 줘야 닫혀요. (22)
+     why: Nothing ~ until ...은 조건이 풀리기 전엔 아무것도 하지 않는다는 부정 주어 문형이에요. each item is confirmed로 항목 하나하나 확인되어야 한다는 기준을 말해요.
+     B  Nothing [prints] until each item is confirmed.
+     B  Nothing [rings] until each item is confirmed.
+     B  Nothing [ships] until each item is confirmed.
+     B* Nothing [moves] until each item is confirmed.
+     chunks: Nothing moves / until each item / is confirmed / .   decoy=<No one panics>
+       ~0: NO ONE PANICS until each item is confirmed .
+       ~1: Nothing moves NO ONE PANICS is confirmed .
+       ~2: Nothing moves until each item NO ONE PANICS .
+[20.3] Say each number back to me before I confirm it.  || 제가 확인하기 전에 각 숫자를 저에게 다시 말해 주세요. (23)  tag=숫자 되말하기 icon=redo
+     D1: 숫자는 열다섯을 일오처럼 끊어 말해야 덜 헷갈려요. (22)
+     D2: 제가 확인하기 전에 각 숫자를 저에게 크게 말해 주세요. (23)
+     why: Say ... back to me는 들은 숫자를 그대로 되말하게 하는 명령형이에요. before I confirm으로 되말하기가 내 확인보다 먼저라는 순서를 못 박아요.
+     B  Say each [color] back to me before I confirm it.
+     B  Say each [price] back to me before I confirm it.
+     B  Say each [page] back to me before I confirm it.
+     B* Say each [number] back to me before I confirm it.
+     chunks: Say each number / back to me / before I confirm / it / .   decoy=<to the family>
+       ~0: TO THE FAMILY back to me before I confirm it .
+       ~1: Say each number TO THE FAMILY before I confirm it .
+       ~2: Say each number back to me TO THE FAMILY it .
+       ~3: Say each number back to me before I confirm TO THE FAMILY .
+[20.4] I'll say the item, and you read it back to me.  || 제가 항목을 말하면 되읽어 주세요. (15)  tag=역할 분담 icon=speech
+     D1: 제가 항목을 말할 테니 메모지를 꺼내요. (17)
+     D2: 되읽은 숫자가 틀리면 다시 말해요. (15)
+     why: I'll say ..., and you read it back은 각자의 역할을 and로 나란히 말해요. 이 한 문장이 폐쇄루프의 말하기와 되읽기를 나눠 맡는 약속이에요.
+     B  I'll say the [page], and you read it back to me.
+     B* I'll say the [item], and you read it back to me.
+     B  I'll say the [badge], and you read it back to me.
+     B  I'll say the [bed], and you read it back to me.
+     chunks: I'll say / the item / , and you read it / back to me / .   decoy=<to the room>
+       ~0: TO THE ROOM the item , and you read it back to me .
+       ~1: I'll say TO THE ROOM , and you read it back to me .
+       ~2: I'll say the item TO THE ROOM back to me .
+       ~3: I'll say the item , and you read it TO THE ROOM .
+  ORDER ko=위기 폐쇄루프 인계 4문장 순서 | tag=대화 흐름 | why=방식을 먼저 알리고, 항목 하나를 말해 되읽게 한 뒤, 맞으면 확인하고, 그 항목이 닫혔으니 나머지도 닫힐 때까지 움직이지 않는다고 해요. Here's how·That matches·one item closed가 앞 줄에 매여요.
+    1. Here's how we do it, I'll say it, you read it back, I'll confirm.  (이렇게 해요, 제가 말하면 되읽고, 제가 확인할게요/방식/redo)
+    2. Epi drip at ten, read that back to me.  (에피 점적은 10, 되읽어 주세요/항목/redo)
+    3. That matches what I said, so I confirm it.  (제가 말한 것과 맞으니 확인합니다/확인/check)
+    4. That's one item closed; nothing moves until the rest are too.  (항목 하나가 닫혔어요, 나머지도 그렇게 될 때까지 아무것도 움직이지 않아요/규칙/lock)
+    swap12: Epi drip at ten, read that back to me. | Here's how we do it, I'll say it, you read it back, I'll confirm. | That matches what I said, so I confirm it. | That's one item closed; nothing moves until the rest are too.
+    swap23: Here's how we do it, I'll say it, you read it back, I'll confirm. | That matches what I said, so I confirm it. | Epi drip at ten, read that back to me. | That's one item closed; nothing moves until the rest are too.
+    swap34: Here's how we do it, I'll say it, you read it back, I'll confirm. | Epi drip at ten, read that back to me. | That's one item closed; nothing moves until the rest are too. | That matches what I said, so I confirm it.

@@ -1,0 +1,448 @@
+theme: core-handoff-or
+changes:
+- kind: word
+  id: w-chart
+  fields:
+  - ko
+  - example
+  why: 문장 0.4가 바뀌어 예문을 새 문장으로 (식별자 두 가지)
+- kind: word
+  id: w-line
+  fields:
+  - ko
+  - example
+  why: ko를 `라인(줄)`로 맞췄으므로 옛 문장(line up)을 가리키던 예문도 8.2로 옮긴다
+- kind: word
+  id: w-pass
+  fields:
+  - ko
+  why: give와 ko(전달하다)가 같아 듣고 뜻 고르기에서 정답이 둘이 된다
+- kind: word
+  id: w-tell
+  fields:
+  - ko
+  why: say와 ko(말하다)가 같아 정답이 둘이 된다
+- kind: word
+  id: w-item
+  fields:
+  - ko
+  why: section과 ko(항목)가 같아 정답이 둘이 된다
+- kind: sentence
+  situation: 수술 전 인계 수신
+  index: 2
+  fields:
+  - words
+  why: 쉬운 단어 태그를 뺀다
+- kind: sentence
+  situation: 수술 전 인계 수신
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 쉬운 단어 태그를 뺀다 · 이름 하나만 확인했다고 말하지 않도록 이름과 생년월일 두 가지 식별자로 (Joint Commission NPSG.01.01.01)
+- kind: sentence
+  situation: SBAR 구조 인계
+  index: 4
+  fields:
+  - chunks
+  - words
+  why: 쉬운 단어 태그를 뺀다 · chunks를 구 경계에서 다시 자름
+- kind: sentence
+  situation: 알레르기·금식 인계
+  index: 1
+  fields:
+  - words
+  why: 쉬운 단어 태그를 뺀다
+- kind: sentence
+  situation: 알레르기·금식 인계
+  index: 2
+  fields:
+  - words
+  why: 쉬운 단어 태그를 뺀다
+- kind: sentence
+  situation: 인계 기록 작성
+  index: 3
+  fields:
+  - words
+  why: 쉬운 단어 태그를 뺀다
+- kind: sentence
+  situation: 마취팀 인계 협조
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: w-line 태그를 뺀다(이 문장의 line은 다른 뜻) 및 쉬운 단어 태그를 뺀다 · `line up our stories`는 입을 맞춘다는 어감이고 ko `돌아가기 전에`는 오역(go back은 수술실 입실)
+- kind: sentence
+  situation: OR→PACU 인계
+  index: 4
+  fields:
+  - chunks
+  - words
+  why: 쉬운 단어 태그를 뺀다 · chunks를 구 경계에서 다시 자름
+- kind: sentence
+  situation: PACU→병동 인계
+  index: 1
+  fields:
+  - words
+  why: 쉬운 단어 태그를 뺀다
+- kind: sentence
+  situation: PACU→병동 인계
+  index: 4
+  fields:
+  - words
+  why: 쉬운 단어 태그를 뺀다
+- kind: sentence
+  situation: 집도의 술중 소견 인계
+  index: 4
+  fields:
+  - chunks
+  - words
+  why: 쉬운 단어 태그를 뺀다 · chunks를 구 경계에서 다시 자름
+- kind: sentence
+  situation: 계수·검체 결과 인계
+  index: 1
+  fields:
+  - words
+  why: 쉬운 단어 태그를 뺀다
+- kind: sentence
+  situation: 통역 통한 인계 확인
+  index: 0
+  fields:
+  - words
+  why: w-line 태그를 뺀다(이 문장의 line은 다른 뜻) 및 쉬운 단어 태그를 뺀다
+- kind: sentence
+  situation: 통역 통한 인계 확인
+  index: 2
+  fields:
+  - words
+  why: 쉬운 단어 태그를 뺀다
+- kind: sentence
+  situation: 통역 통한 인계 확인
+  index: 3
+  fields:
+  - ko
+  - chunks
+  - words
+  why: 쉬운 단어 태그를 뺀다 · too는 allergy history에 걸린다
+- kind: sentence
+  situation: 다과 인계 우선순위
+  index: 0
+  fields:
+  - words
+  why: 쉬운 단어 태그를 뺀다
+- kind: sentence
+  situation: 다과 인계 우선순위
+  index: 3
+  fields:
+  - chunks
+  - words
+  why: 쉬운 단어 태그를 뺀다 · chunks를 구 경계에서 다시 자름
+- kind: sentence
+  situation: 응급 이송 신속 인계
+  index: 0
+  fields:
+  - words
+  why: 쉬운 단어 태그를 뺀다
+- kind: sentence
+  situation: 응급 이송 신속 인계
+  index: 2
+  fields:
+  - words
+  why: 쉬운 단어 태그를 뺀다
+- kind: sentence
+  situation: 응급 이송 신속 인계
+  index: 3
+  fields:
+  - words
+  why: 쉬운 단어 태그를 뺀다
+- kind: sentence
+  situation: 응급 이송 신속 인계
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 쉬운 단어 태그를 뺀다 · 위기 인계에서 나머지를 건너뛰지 않고 도착 뒤 침상에서 마저 넘긴다고
+- kind: sentence
+  situation: 인계 오류 환자 위험
+  index: 2
+  fields:
+  - words
+  why: 쉬운 단어 태그를 뺀다
+- kind: sentence
+  situation: 인계 오류 환자 위험
+  index: 3
+  fields:
+  - ko
+  - words
+  why: 쉬운 단어 태그를 뺀다 · ko에 `다르게`가 두 번
+- kind: sentence
+  situation: 술중 합병증 인계
+  index: 0
+  fields:
+  - ko
+  - words
+  why: 쉬운 단어 태그를 뺀다 · 18.3과 ko가 글자까지 같아 듣고 뜻 고르기에서 구별되지 않는다
+- kind: sentence
+  situation: 술중 합병증 인계
+  index: 4
+  fields:
+  - chunks
+  - words
+  why: 쉬운 단어 태그를 뺀다 · chunks를 구 경계에서 다시 자름
+- kind: sentence
+  situation: 인계 누락 사고 대응
+  index: 0
+  fields:
+  - words
+  why: 쉬운 단어 태그를 뺀다
+- kind: sentence
+  situation: 인계 누락 사고 대응
+  index: 1
+  fields:
+  - words
+  why: 쉬운 단어 태그를 뺀다
+- kind: word-remove
+  id: w-ago
+  why: 너무 쉬운 단어 — 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-another
+  why: 너무 쉬운 단어 — 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-else
+  why: 너무 쉬운 단어 — 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-get
+  why: 너무 쉬운 단어 — 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-go
+  why: 너무 쉬운 단어 — 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-have
+  why: 너무 쉬운 단어 — 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-know
+  why: 너무 쉬운 단어 — 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-minute
+  why: 너무 쉬운 단어 — 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-name
+  why: 너무 쉬운 단어 — 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-now
+  why: 너무 쉬운 단어 — 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-nurse
+  why: 너무 쉬운 단어 — 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-only
+  why: 너무 쉬운 단어 — 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-patient
+  why: 너무 쉬운 단어 — 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-thing
+  why: 너무 쉬운 단어 — 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-thirty
+  why: 너무 쉬운 단어 — 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-time
+  why: 너무 쉬운 단어 — 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-today
+  why: 너무 쉬운 단어 — 어느 문장도 태그하지 않게 됐다
+- kind: word
+  id: w-sure
+  fields:
+  - en
+  - ko
+  - ipa
+  why: 태그한 세 문장이 모두 `make sure`라 구 단위 헤드워드로
+- kind: word
+  id: w-mark
+  fields:
+  - ko
+  why: 문장의 mark는 명사 용법(the mark, marking)이라 명·동을 함께 담는다
+- kind: word
+  id: w-file
+  fields:
+  - en
+  - ko
+  - ipa
+  why: 유일한 문장이 `on file`이라 구 단위 헤드워드로
+- kind: word
+  id: w-flag
+  fields:
+  - example
+  why: 문장 4.3이 바뀌어 예문을 새 문장으로 (KP 4.1 혈색소 정상과 모순 해소)
+- kind: word
+  id: w-low
+  fields:
+  - example
+  why: 문장 4.3이 바뀌어 예문을 새 문장으로
+- kind: word
+  id: w-note
+  fields:
+  - example
+  why: 문장 4.4가 바뀌어 예문을 새 문장으로
+- kind: word
+  id: w-report
+  fields:
+  - ko
+  why: 문장의 report는 사건을 알리는 동사 용법이라 카드 ko를 맞춘다
+- kind: word
+  id: w-take
+  fields:
+  - ko
+  why: receive(받다)와 ko가 같아 듣고 뜻 고르기에서 정답이 둘이 된다
+- kind: word
+  id: w-anesthesia
+  fields:
+  - example
+  why: 문장 6.4에서 3인칭 마취 언급을 뺐으므로 예문을 7.1로
+- kind: word
+  id: w-log
+  fields:
+  - ko
+  why: chart(기록하다)와 ko가 같아 정답이 둘이 된다
+- kind: word-remove
+  id: w-skip
+  why: 문장 15.4를 고치면서 skip을 쓰지 않게 됐다
+- kind: word
+  id: w-rest
+  fields:
+  - example
+  why: 문장 15.4가 바뀌어 예문을 새 문장으로
+- kind: word
+  id: w-bleeding
+  fields:
+  - en
+  - ko
+  - ipa
+  why: 태그한 문장 18.0·18.3과 뉘앙스가 모두 명사(bleeding)라 헤드워드를 맞춘다
+- kind: word
+  id: w-response
+  fields:
+  - ko
+  why: 18.1의 response는 처치에 대한 환자의 반응이라 `대응`(우리의 조치)이 아니다 — 문장 ko·예문도 같이
+- kind: sentence
+  situation: 수술 전 인계 수신
+  index: 0
+  fields:
+  - ko
+  why: 'KP ko 오역: comes back은 수술실로 들어온다는 뜻'
+- kind: sentence
+  situation: SBAR 구조 인계
+  index: 2
+  fields:
+  - ko
+  why: KP ko 번역투 `멈춰 세워 주세요`
+- kind: sentence
+  situation: 수술 부위·동의 인계
+  index: 4
+  fields:
+  - chunks
+  why: chunks를 구 경계에서 다시 자름
+- kind: sentence
+  situation: 활력·검사 인계
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: KP 4.1이 혈색소·응고를 정상 범위라고 하므로 부딪히지 않는 다른 검사(칼륨)로
+- kind: sentence
+  situation: 활력·검사 인계
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: KP 4.1이 응고를 정상 범위라고 하므로 부딪히지 않는 다른 검사(혈당)로
+- kind: sentence
+  situation: 인계 기록 작성
+  index: 4
+  fields:
+  - chunks
+  why: chunks를 구 경계에서 다시 자름
+- kind: sentence
+  situation: 마취팀 인계 협조
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 대화 상대(마취과 의사) 앞에서 마취를 3인칭으로 부르지 않게
+- kind: sentence
+  situation: OR→PACU 인계
+  index: 1
+  fields:
+  - ko
+  why: 'KP ko 오역: estimated blood loss는 추정 출혈량'
+- kind: sentence
+  situation: 이식물·기기 정보 인계
+  index: 4
+  fields:
+  - chunks
+  why: chunks를 구 경계에서 다시 자름
+- kind: sentence
+  situation: 계수·검체 결과 인계
+  index: 3
+  fields:
+  - chunks
+  why: chunks를 구 경계에서 다시 자름
+- kind: sentence
+  situation: 응급 이송 신속 인계
+  index: 1
+  fields:
+  - ko
+  why: 'KP ko: 무엇이 두 팩인지(혈액) 빠졌다'
+- kind: sentence
+  situation: 불안정 환자 인계
+  index: 2
+  fields:
+  - ko
+  why: 'KP ko: 동료에게 `당신`은 어색하고 comfortable with her는 환자를 맡는 것'
+- kind: sentence
+  situation: 불안정 환자 인계
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 조절 목표는 오더 — 간호사가 `안정될 때까지`로 정하지 않게
+- kind: sentence
+  situation: 불안정 환자 인계
+  index: 4
+  fields:
+  - ko
+  why: disconnect는 분리하다(빼다는 제거)
+- kind: sentence
+  situation: 술중 합병증 인계
+  index: 1
+  fields:
+  - ko
+  why: 'KP ko 오역: response는 처치에 대한 환자의 반응'
+- kind: sentence
+  situation: 인계 누락 사고 대응
+  index: 4
+  fields:
+  - chunks
+  why: chunks를 구 경계에서 다시 자름
+- kind: sentence
+  situation: 위기 폐쇄루프 인계
+  index: 3
+  fields:
+  - chunks
+  why: chunks를 구 경계에서 다시 자름

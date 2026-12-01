@@ -1,0 +1,42 @@
+# S6~S8 — 원래 모양(SH)과 제안값(P·O)
+SH.update({f'6.{j}':'SS' for j in range(5)})
+SH.update({'7.0':'SS','7.1':'SS','7.2':'SS','7.3':'SF','7.4':'FF','8.0':'SS','8.1':'SS','8.2':'SS','8.3':'SS','8.4':'SF'})
+P.update({
+'6.0': {'blank': dict(new=['plan','rule','form','record'], cat='기타',
+        why="price·story — '통증을 조절할 분명한 가격/이야기'는 동떨어져 걸러짐. 같은 분야(병원 문서)의 틀린 명사로")},
+'6.1': {'blank': dict(new=['diary','name','level','pill'], cat='기타',
+        why="color·price — '통증 색깔/가격'은 우스운 말이라 걸러짐. 같은 분야의 틀린 명사로(통증 일지·약)")},
+'6.2': {'decoy': dict(new='and go home', cat='기타',
+        why="`talk and laugh` — 'and heal' 자리에 넣으면 'rest talk and laugh'가 되어 어느 자리에도 안 맞음(모양). 'and heal'과 같은 모양의 틀린 구로")},
+'7.0': {'blank': dict(new=['wakes','monitors','turns','bathes'], cat='기타',
+        why="greets·dresses·weighs — '잠든 매초 인사/옷 입히기/몸무게'는 우스운 말이라 걸러짐. 같은 분야(간호 동작)의 틀린 동사로")},
+'7.1': {'why': dict(new="very safe는 완전 무위험이 아니라 매우 안전하다는 정도 표현이에요. 다만 마취의 위험을 설명하는 건 마취과 의사의 몫이라, 더 물으면 마취팀과 직접 이야기하도록 이어 줘요.", cat='기타',
+        why="'very safe·carefully controlled가 근거를 준다'고만 설명 — 간호사가 마취 안전성을 단언하는 말(마취과 몫, A 메모)을 그대로 칭찬함. 역할 경계를 덧붙임")},
+'7.2': {'blank': dict(new=['trained','paid','asked','told'], cat='기타',
+        why="born·dressed — '태어나서/옷을 입어서 보장한다'는 우스운 말이라 걸러짐. 'what they're ___ to ensure'가 문법상 되는 틀린 말로")},
+'7.3': {'d2': dict(new='궁금한 건 마취과 선생님께 직접 여쭤봐도 돼요.', cat='정답둘',
+        why="'마취가 진행되는 동안 마취팀이 곁에서 계속 지켜봐요' — 같은 상황 7.0·7.4의 정답(마취팀이 계속 감시)과 같은 말. 해 없는 다른 사실로(위험 질문은 마취과로)"),
+        'why': dict(new="extremely rare는 불가능하다고 단정하지 않는 정도 표현이고, with modern monitoring이 그 근거예요. 위험이 얼마나 드문지 더 묻는다면 마취과 의사가 설명하도록 이어 줘요.", cat='기타',
+        why="'극히 드물다고 정직하게 안심시켜요' — 위험의 크기를 간호사가 말하게 가르침(마취과 몫, A 메모). 역할 경계를 덧붙임")},
+'8.0': {'blank': dict(new=['last','next','this','every'], cat='정답둘',
+        why="that — 'a really frightening experience that time'(그때)은 환자가 말한 지난번을 가리켜 정답과 같은 뜻")},
+'8.2': {'decoy': dict(new='quietly', cat='안전',
+        why="`next week` — 2번 자리에 넣으면 'We'll listen to you next week and stay ahead of your pain' — 통증을 들어 주는 일을 다음 주로 미루는 문장(처치를 늦추는 시각 decoy)")},
+'8.4': {'blank': dict(new=['often','loudly','quietly','politely'], cat='기타',
+        why="weekly·monthly·yearly — 모두 뒤의 today와 어긋나 논리로 걸러짐. once·later는 넣어 읽으면 통증 확인을 줄이거나 미루는 지시가 되어 피함. 같은 자리의 해 없는 틀린 부사로")},
+})
+O.update({
+6: dict(cat='기타', why="2↔3('계획이 있어요 → 그래서 아프면 바로 말해 달라는 거예요 → 통증 정도를 말하는 데서 시작해요'), 3↔4(With that·That's why가 어느 줄 뒤에나 붙음) 교환이 자연스러움. 3줄이 2줄의 '통증 정도'를, 4줄이 3줄의 '일찍 알리기'를 가리키게",
+   lines={2:{'en':"Please tell us the moment that level starts to rise.",'ko':'그 정도가 오르기 시작하면 바로 말씀해 주세요'},
+          3:{'en':"Catching it early like that keeps you comfortable enough to rest and heal.",'ko':'그렇게 일찍 잡으면 쉬고 회복할 만큼 편안하실 수 있어요'}},
+   why_new="통증을 조절할 계획이 있다고 먼저 알리고, 그 계획이 환자가 말하는 통증 정도에서 시작된다고 설명하고, 그 정도가 오르면 바로 말해 달라고 청한 뒤, 그렇게 일찍 잡을 때 얻는 목표로 맺어요."),
+7: dict(cat='안전', why="3줄 'That's why modern anesthesia is very safe and carefully controlled'는 간호사가 마취 안전성을 결론처럼 단언하는 말(마취과 몫, 주제 기준). 또 2↔3('매초 지켜봐요 → 그래서 아주 안전해요 → 심장과 호흡을 봐요'), 3↔4 교환이 자연스러움. 3줄은 2줄을 가리키는 말로, 4줄은 위험 이야기를 마취과로 잇는 맺음으로",
+   lines={2:{'en':"Watching that closely is how they keep you safe.",'ko':'그렇게 가까이 지켜보는 게 환자님을 안전하게 지키는 방법이에요','note':'이유'},
+          3:{'en':"Your anesthesiologist will talk with you about all of this before surgery.",'ko':'수술 전에 마취과 선생님이 이 모든 걸 직접 이야기해 드릴 거예요','note':'연결','icon':'speech'}},
+   why_new="마취팀이 잠든 동안 매초 지켜본다고 시작하고, 심장과 호흡을 본다고 구체화한 뒤, 그렇게 지켜보는 것이 안전을 지키는 방법이라고 잇고, 자세한 이야기는 마취과 선생님이 직접 한다고 맺어요."),
+8: dict(cat='기타', why="1↔2 교환이 자연스러움('이야기해 주셔서 감사해요 → 정말 무서운 경험이셨겠어요' — 감사가 먼저 와도 됨). 감사 줄을 빼고, 2줄이 1줄의 last time을 this time으로 받고, 3줄이 2줄의 약속을, 4줄이 3줄의 '들르기'를 가리키게",
+   lines={1:{'en':"This time, we'll listen to you closely and stay ahead of your pain.",'ko':'이번에는 가까이서 귀 기울이고 통증보다 앞서 대비할게요','note':'약속','icon':'shield'},
+          2:{'en':"That means I'll check on your pain often today.",'ko':'그러니 오늘은 통증을 자주 확인하러 올게요','note':'실행','icon':'bell'},
+          3:{'en':"Each time I come by, tell me honestly how much it hurts.",'ko':'제가 들를 때마다 얼마나 아픈지 솔직하게 말씀해 주세요','note':'요청','icon':'speech'}},
+   why_new="지난 경험에 먼저 공감하고, 이번에는 귀 기울이며 통증보다 앞서 대비하겠다고 약속한 뒤, 그 약속을 자주 확인하러 오는 것으로 구체화하고, 들를 때마다 솔직하게 말해 달라고 청해요."),
+})

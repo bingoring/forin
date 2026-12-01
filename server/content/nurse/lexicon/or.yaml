@@ -1,7 +1,7 @@
 # 커리큘럼 v3 / lesson-four-steps-v44 — OR 부서 단어 은행.
 # 주제 1건당 은행 1건. STEP 1은 이 은행을 직접 읽지 않고, 상황의
 # sentences 가 참조한 id 를 거슬러 올라가 만들어진다.
-# 35 themes · 6206 words.
+# 35 themes · 6164 words.
 
 - theme: core-family-or
   words:
@@ -2418,1176 +2418,2314 @@
       ko: "인계 형식(SBAR)"
       icon: "board"
       example: "Give me the SBAR before she comes back."
+      exKo: "수술실로 들어오기 전에 SBAR로 말씀해 주세요."
+      cue: "상황·배경·평가·권고, 네 칸으로 정보를 정리해 넘기는 말하기 틀"
+      tag: "인계"
+      distractorsEn: ["SOAP", "SCAR"]
+      distractorsKo: ["경과 기록(SOAP)", "필요시 처방(PRN)"]
+      chips: [["SBAR"]]
+      decoyChips: ["SO", "AP"]
     - id: w-before
       en: "before"
       ipa: "/bɪˈfɔːr/"
       ko: "~하기 전에"
       icon: "calendar"
       example: "Tell me her allergy history before we start."
+      exKo: "시작하기 전에 알레르기 이력을 말씀해 주세요."
+      cue: "일이 시작되기에 앞서 정보를 달라고 부탁하거나 순서를 정할 때 붙이는 말"
+      tag: "인계"
+      distractorsEn: ["after", "during"]
+      distractorsKo: ["~한 뒤에", "~하는 동안"]
+      chips: [["be", "fore"]]
+      decoyChips: ["for", "af"]
     - id: w-confirm
       en: "confirm"
       ipa: "/kənˈfɜːrm/"
       ko: "확인하다"
       icon: "check"
       example: "Confirm her NPO status and last vitals."
+      exKo: "금식 상태와 최근 활력징후를 확인해 주세요."
+      cue: "상대가 한 말이나 기록이 맞는지 다시 짚어 보는 동작 — 인계를 주는 쪽도 받는 쪽도 쓴다"
+      tag: "확인"
+      distractorsEn: ["conform", "confine"]
+      distractorsKo: ["취소하다", "연기하다"]
+      chips: [["con", "firm"]]
+      decoyChips: ["form", "fir"]
     - id: w-npo
       en: "NPO"
       ipa: "/ˌɛn piː ˈoʊ/"
       ko: "금식(NPO)"
       icon: "cross"
       example: "NPO since midnight, confirmed with the patient."
+      exKo: "자정부터 금식했고 환자에게 확인했어요."
+      cue: "마취 전에 음식과 물을 입으로 먹지 않은 상태를 알파벳 세 글자로 줄여 부르는 말"
+      tag: "금식"
+      distractorsEn: ["PRN", "NGT"]
+      distractorsKo: ["필요시 투여(PRN)", "비위관 삽입(NGT)"]
+      chips: [["NPO"]]
+      decoyChips: ["PRN", "NGT"]
     - id: w-status
       en: "status"
       ipa: "/ˈsteɪtəs/"
       ko: "상태"
       icon: "monitor"
       example: "Confirm her NPO status and last vitals."
+      exKo: "금식 상태와 최근 활력징후를 확인해 주세요."
+      cue: "금식 여부나 활력징후처럼 지금 환자가 어떤 상태에 놓여 있는지를 가리키는 말"
+      tag: "확인"
+      distractorsEn: ["statue", "stature"]
+      distractorsKo: ["증상", "진단"]
+      chips: [["sta", "tus"]]
+      decoyChips: ["stu", "tas"]
     - id: w-last
       en: "last"
       ipa: "/læst/"
       ko: "최근의"
       icon: "calendar"
       example: "Her last BP was 128 over 76, heart rate 72."
+      exKo: "최근 혈압은 128에 76, 맥박은 72예요."
+      cue: "활력징후나 투약처럼 가장 마지막으로 잰 값, 마지막으로 준 용량 앞에 붙는 말"
+      tag: "수치"
+      distractorsEn: ["least", "lost"]
+      distractorsKo: ["처음의", "평균의"]
+      chips: [["last"]]
+      decoyChips: ["list", "lest"]
     - id: w-vitals
       en: "vitals"
       ipa: "/ˈvaɪtəlz/"
       ko: "활력징후"
       icon: "monitor"
       example: "Confirm her NPO status and last vitals."
+      exKo: "금식 상태와 최근 활력징후를 확인해 주세요."
+      cue: "혈압·맥박·호흡·체온·산소포화도를 묶어 부르는 말 — 인계에서 빠지지 않는 수치"
+      tag: "수치"
+      distractorsEn: ["vitamins", "vials"]
+      distractorsKo: ["검사 결과", "투약 기록"]
+      chips: [["vi", "tals"]]
+      decoyChips: ["vit", "tail"]
     - id: w-read
       en: "read"
       ipa: "/riːd/"
       ko: "읽다"
       icon: "speech"
       example: "Let me read that back to make sure I have it."
+      exKo: "제가 이해한 게 맞는지 되읽어 볼게요."
+      cue: "받은 내용을 소리 내어 그대로 다시 말해 주는 것, 문서를 읽는 일에도 쓰는 말"
+      tag: "확인"
+      distractorsEn: ["lead", "rear"]
+      distractorsKo: ["쓰다", "외우다"]
+      chips: [["read"]]
+      decoyChips: ["reed", "red"]
     - id: w-sure
-      en: "sure"
-      ipa: "/ʃʊr/"
-      ko: "확실한"
+      en: "make sure"
+      ipa: "/meɪk ʃʊr/"
+      ko: "확실히 하다"
       icon: "check"
       example: "Let me read that back to make sure I have it."
-    - id: w-have
-      en: "have"
-      ipa: "/hæv/"
-      ko: "가지고 있다"
-      icon: "board"
-      example: "Let me read that back to make sure I have it."
+      exKo: "제가 이해한 게 맞는지 되읽어 볼게요."
+      cue: "내가 잘못 알아듣지 않았는지, 두 가지가 서로 맞는지 분명히 해 두려 할 때 쓰는 동사구"
+      tag: "확인"
+      distractorsEn: ["make sense", "make way"]
+      distractorsKo: ["짐작하다", "미루다"]
+      chips: [["make"], ["sure"]]
+      decoyChips: ["made", "shore"]
     - id: w-allergy
       en: "allergy"
       ipa: "/ˈælərdʒi/"
       ko: "알레르기"
       icon: "bell"
       example: "Tell me her allergy history before we start."
-    - id: w-name
-      en: "name"
-      ipa: "/neɪm/"
-      ko: "이름"
-      icon: "board"
-      example: "I have her name confirmed against the chart."
+      exKo: "시작하기 전에 알레르기 이력을 말씀해 주세요."
+      cue: "수술 전에 가장 먼저 묻고 넘기는 정보 — 약이나 재료에 몸이 과민하게 반응하는 병력"
+      tag: "금식"
+      distractorsEn: ["energy", "allergen"]
+      distractorsKo: ["감염증", "면역력"]
+      chips: [["al", "ler", "gy"]]
+      decoyChips: ["ar", "gie"]
     - id: w-chart
       en: "chart"
       ipa: "/tʃɑːrt/"
-      ko: "차트에 기록하다"
+      ko: "차트(기록하다)"
       icon: "chartup"
-      example: "I have her name confirmed against the chart."
+      example: "I've confirmed her name and date of birth against the chart."
+      exKo: "이름과 생년월일을 차트와 대조해서 확인했어요."
+      cue: "환자 기록지를 가리키는 말이자, 그 기록지에 적어 넣는 동작에도 쓰는 말"
+      tag: "기록"
+      distractorsEn: ["charm", "chat"]
+      distractorsKo: ["(차트를) 복사하다", "(차트를) 삭제하다"]
+      chips: [["chart"]]
+      decoyChips: ["chat", "cart"]
     - id: w-situation
       en: "situation"
       ipa: "/ˌsɪtʃuˈeɪʃən/"
       ko: "상황"
       icon: "speech"
       example: "Situation, background, assessment, recommendation."
+      exKo: "상황, 배경, 평가, 권고입니다."
+      cue: "SBAR의 첫 칸 — 지금 무슨 일이 벌어지고 있는지를 한마디로 말하는 부분"
+      tag: "인계"
+      distractorsEn: ["station", "citation"]
+      distractorsKo: ["위치", "순서"]
+      chips: [["sit", "ua", "tion"]]
+      decoyChips: ["set", "shun"]
     - id: w-background
       en: "background"
       ipa: "/ˈbækɡraʊnd/"
       ko: "배경"
       icon: "board"
       example: "Situation, background, assessment, recommendation."
+      exKo: "상황, 배경, 평가, 권고입니다."
+      cue: "SBAR의 둘째 칸 — 환자의 과거 병력과 오기까지의 경위"
+      tag: "인계"
+      distractorsEn: ["backlog", "foreground"]
+      distractorsKo: ["전망", "결과"]
+      chips: [["back", "ground"]]
+      decoyChips: ["pack", "grown"]
     - id: w-assessment
       en: "assessment"
       ipa: "/əˈsɛsmənt/"
       ko: "평가"
       icon: "magnify"
       example: "Situation, background, assessment, recommendation."
+      exKo: "상황, 배경, 평가, 권고입니다."
+      cue: "SBAR의 셋째 칸 — 방금 살펴본 내용으로 내가 파악한 환자의 지금 상태"
+      tag: "인계"
+      distractorsEn: ["assignment", "assistance"]
+      distractorsKo: ["진단", "처방"]
+      chips: [["as", "sess", "ment"]]
+      decoyChips: ["ses", "mant"]
     - id: w-recommendation
       en: "recommendation"
       ipa: "/ˌrɛkəmɛnˈdeɪʃən/"
       ko: "권고"
       icon: "speech"
       example: "Situation, background, assessment, recommendation."
+      exKo: "상황, 배경, 평가, 권고입니다."
+      cue: "SBAR의 마지막 칸 — 내가 필요하다고 보는 다음 조치를 제안하는 부분"
+      tag: "인계"
+      distractorsEn: ["recognition", "reconciliation"]
+      distractorsKo: ["결과", "변경"]
+      chips: [["re", "com", "mend", "ation"]]
+      decoyChips: ["ric", "ten"]
     - id: w-give
       en: "give"
       ipa: "/ɡɪv/"
       ko: "전달하다"
       icon: "speech"
       example: "I'll give you each part in order."
+      exKo: "각 부분을 순서대로 말씀드릴게요."
+      cue: "내가 가진 정보를 받는 사람에게 넘겨 줄 때 쓰는 가장 기본 동사"
+      tag: "인계"
+      distractorsEn: ["live", "dive"]
+      distractorsKo: ["보관하다", "거절하다"]
+      chips: [["give"]]
+      decoyChips: ["gave", "live"]
     - id: w-part
       en: "part"
       ipa: "/pɑːrt/"
       ko: "부분"
       icon: "board"
       example: "I'll give you each part in order."
+      exKo: "각 부분을 순서대로 말씀드릴게요."
+      cue: "SBAR의 칸 하나처럼 전체를 이루는 한 덩어리를 가리키는 말"
+      tag: "인계"
+      distractorsEn: ["port", "pact"]
+      distractorsKo: ["전체", "순서"]
+      chips: [["part"]]
+      decoyChips: ["pat", "art"]
     - id: w-each
       en: "each"
       ipa: "/iːtʃ/"
       ko: "각각의"
       icon: "board"
       example: "I'll give you each part in order."
+      exKo: "각 부분을 순서대로 말씀드릴게요."
+      cue: "네 칸 하나하나에 같은 방식을 적용할 때 낱개를 짚는 말"
+      tag: "인계"
+      distractorsEn: ["either", "such"]
+      distractorsKo: ["일부의", "서로의"]
+      chips: [["each"]]
+      decoyChips: ["reach", "ear"]
     - id: w-stop
       en: "stop"
       ipa: "/stɑːp/"
       ko: "멈추다"
       icon: "shield"
       example: "Stop me if you need me to expand any section."
+      exKo: "어느 항목이든 더 자세히 들어야 하면 중간에 끊어 주세요."
+      cue: "듣던 사람이 이해 안 되는 곳에서 말을 끊어 달라고 부탁할 때 쓰는 동사"
+      tag: "인계"
+      distractorsEn: ["step", "shop"]
+      distractorsKo: ["시작하다", "되돌리다"]
+      chips: [["stop"]]
+      decoyChips: ["step", "top"]
     - id: w-need
       en: "need"
       ipa: "/niːd/"
       ko: "필요하다"
       icon: "bulb"
       example: "Stop me if you need me to expand any section."
+      exKo: "어느 항목이든 더 자세히 들어야 하면 중간에 끊어 주세요."
+      cue: "더 자세한 설명이 있어야 한다고 알릴 때 쓰는 동사"
+      tag: "인계"
+      distractorsEn: ["feed", "heed"]
+      distractorsKo: ["원하다", "제공하다"]
+      chips: [["need"]]
+      decoyChips: ["feed", "heed"]
     - id: w-expand
       en: "expand"
       ipa: "/ɪkˈspænd/"
       ko: "자세히 설명하다"
       icon: "magnify"
       example: "Stop me if you need me to expand any section."
+      exKo: "어느 항목이든 더 자세히 들어야 하면 중간에 끊어 주세요."
+      cue: "한 항목을 짧게 넘기지 않고 세부까지 풀어서 더 말해 주는 일"
+      tag: "인계"
+      distractorsEn: ["expect", "expend"]
+      distractorsKo: ["간단히 줄이다", "다시 읽어 주다"]
+      chips: [["ex", "pand"]]
+      decoyChips: ["pend", "bond"]
     - id: w-section
       en: "section"
       ipa: "/ˈsɛkʃən/"
       ko: "항목"
       icon: "board"
       example: "Let me know which section needs the most detail."
+      exKo: "어느 항목에 가장 자세한 설명이 필요한지 알려 주세요."
+      cue: "SBAR처럼 나뉜 인계에서 한 칸을 가리키는 말 — 어느 ○○이 더 필요한지 물을 때 쓴다"
+      tag: "인계"
+      distractorsEn: ["selection", "session"]
+      distractorsKo: ["쪽수", "서명란"]
+      chips: [["sec", "tion"]]
+      decoyChips: ["sect", "ton"]
     - id: w-first
       en: "first"
       ipa: "/fɜːrst/"
       ko: "첫 번째로"
       icon: "star"
       example: "The situation comes first, then background."
-    - id: w-know
-      en: "know"
-      ipa: "/noʊ/"
-      ko: "알다"
-      icon: "bulb"
-      example: "Let me know which section needs the most detail."
+      exKo: "상황을 먼저 말하고 그다음 배경입니다."
+      cue: "순서를 말할 때 맨 앞에 오는 것 — 상황 다음에 배경이 온다고 말할 때 쓴다"
+      tag: "인계"
+      distractorsEn: ["fast", "last"]
+      distractorsKo: ["마지막으로", "동시에"]
+      chips: [["first"]]
+      decoyChips: ["fist", "third"]
     - id: w-allergic
       en: "allergic"
       ipa: "/əˈlɜːrdʒɪk/"
       ko: "알레르기가 있는"
       icon: "bell"
       example: "She's allergic to penicillin, no latex issues."
+      exKo: "페니실린에 알레르기가 있고 라텍스 문제는 없어요."
+      cue: "특정 약이나 재료에 몸이 과민하게 반응하는 환자를 설명하는 말"
+      tag: "금식"
+      distractorsEn: ["allergenic", "energetic"]
+      distractorsKo: ["면역이 있는", "감염이 있는"]
+      chips: [["al", "ler", "gic"]]
+      decoyChips: ["gec", "ar"]
     - id: w-penicillin
       en: "penicillin"
       ipa: "/ˌpɛnɪˈsɪlɪn/"
       ko: "페니실린"
       icon: "pill"
       example: "She's allergic to penicillin, no latex issues."
+      exKo: "페니실린에 알레르기가 있고 라텍스 문제는 없어요."
+      cue: "알레르기를 가장 흔히 묻는 항생제 — 인계 때 이 약을 먼저 짚는다"
+      tag: "금식"
+      distractorsEn: ["penicillamine", "pentamidine"]
+      distractorsKo: ["헤파린", "인슐린"]
+      chips: [["pen", "i", "cil", "lin"]]
+      decoyChips: ["pan", "cel"]
     - id: w-latex
       en: "latex"
       ipa: "/ˈleɪtɛks/"
       ko: "라텍스"
       icon: "shield"
       example: "She's allergic to penicillin, no latex issues."
+      exKo: "페니실린에 알레르기가 있고 라텍스 문제는 없어요."
+      cue: "고무장갑이나 카테터 재료로 쓰이고 과민 반응을 일으킬 수 있어 수술실에서 따로 확인하는 재료"
+      tag: "금식"
+      distractorsEn: ["lattice", "laxative"]
+      distractorsKo: ["나일론", "실리콘"]
+      chips: [["la", "tex"]]
+      decoyChips: ["lac", "text"]
     - id: w-issue
       en: "issue"
       ipa: "/ˈɪʃuː/"
       ko: "문제"
       icon: "board"
       example: "She's allergic to penicillin, no latex issues."
+      exKo: "페니실린에 알레르기가 있고 라텍스 문제는 없어요."
+      cue: "따로 챙겨야 할 거리가 있는지 말할 때 쓰는 말 — 알레르기가 없을 때도 'no ○○'로 쓴다"
+      tag: "금식"
+      distractorsEn: ["tissue", "issuance"]
+      distractorsKo: ["결과", "순서"]
+      chips: [["is", "sue"]]
+      decoyChips: ["tis", "sew"]
     - id: w-since
       en: "since"
       ipa: "/sɪns/"
       ko: "~부터"
       icon: "calendar"
       example: "NPO since midnight, confirmed with the patient."
+      exKo: "자정부터 금식했고 환자에게 확인했어요."
+      cue: "금식을 언제 시작했는지처럼 어느 시점에서 지금까지를 말할 때 붙이는 말"
+      tag: "금식"
+      distractorsEn: ["until", "around"]
+      distractorsKo: ["~까지", "~동안"]
+      chips: [["since"]]
+      decoyChips: ["sense", "sine"]
     - id: w-midnight
       en: "midnight"
       ipa: "/ˈmɪdnaɪt/"
       ko: "자정"
       icon: "calendar"
       example: "NPO since midnight, confirmed with the patient."
-    - id: w-patient
-      en: "patient"
-      ipa: "/ˈpeɪʃənt/"
-      ko: "환자"
-      icon: "me"
-      example: "NPO since midnight, confirmed with the patient."
+      exKo: "자정부터 금식했고 환자에게 확인했어요."
+      cue: "금식 시작 시각으로 가장 흔히 쓰이는, 하루가 바뀌는 시각"
+      tag: "금식"
+      distractorsEn: ["midday", "midwife"]
+      distractorsKo: ["정오", "새벽"]
+      chips: [["mid", "night"]]
+      decoyChips: ["mad", "light"]
     - id: w-change
       en: "change"
       ipa: "/tʃeɪndʒ/"
       ko: "변경(되다)"
       icon: "gear"
       example: "Any changes to her allergy list today?"
+      exKo: "오늘 알레르기 목록에 변동이 있나요?"
+      cue: "알레르기 목록이나 상태가 이전 인계 때와 달라졌는지 물을 때 쓰는 말"
+      tag: "금식"
+      distractorsEn: ["charge", "chance"]
+      distractorsKo: ["유지(되다)", "취소(되다)"]
+      chips: [["change"]]
+      decoyChips: ["chance", "charge"]
     - id: w-list
       en: "list"
       ipa: "/lɪst/"
       ko: "목록"
       icon: "board"
       example: "Any changes to her allergy list today?"
-    - id: w-today
-      en: "today"
-      ipa: "/təˈdeɪ/"
-      ko: "오늘"
-      icon: "calendar"
-      example: "Any changes to her allergy list today?"
+      exKo: "오늘 알레르기 목록에 변동이 있나요?"
+      cue: "알레르기를 한눈에 보도록 적어 둔 항목 모음"
+      tag: "금식"
+      distractorsEn: ["lift", "lint"]
+      distractorsKo: ["순서", "양식"]
+      chips: [["list"]]
+      decoyChips: ["lift", "lest"]
     - id: w-match
       en: "match"
       ipa: "/mætʃ/"
       ko: "일치하다"
       icon: "check"
       example: "Make sure the allergy band matches the list."
+      exKo: "알레르기 밴드가 목록과 일치하는지 확인하세요."
+      cue: "밴드와 목록, 동의서와 표시처럼 두 가지가 서로 어긋나지 않는지 맞춰 볼 때 쓰는 말"
+      tag: "확인"
+      distractorsEn: ["patch", "batch"]
+      distractorsKo: ["어긋나다", "합산하다"]
+      chips: [["match"]]
+      decoyChips: ["patch", "mat"]
     - id: w-update
       en: "update"
       ipa: "/ʌpˈdeɪt/"
       ko: "갱신하다"
       icon: "gear"
       example: "Let's update the chart if anything changed overnight."
+      exKo: "밤사이 바뀐 게 있으면 차트를 갱신해요."
+      cue: "밤사이 바뀐 내용을 기록에 새로 반영하는 일"
+      tag: "기록"
+      distractorsEn: ["upgrade", "upload"]
+      distractorsKo: ["삭제하다", "복사하다"]
+      chips: [["up", "date"]]
+      decoyChips: ["out", "data"]
     - id: w-consent
       en: "consent"
       ipa: "/kənˈsɛnt/"
       ko: "동의서"
       icon: "board"
       example: "The consent reads left knee, and the site is marked."
+      exKo: "동의서에는 왼쪽 무릎이라고 적혀 있고 부위 표시도 돼 있어요."
+      cue: "환자가 수술에 동의한다고 서명해 둔 서류 — 부위와 수술명이 적혀 있다"
+      tag: "부위"
+      distractorsEn: ["content", "consult"]
+      distractorsKo: ["진단서", "처방전"]
+      chips: [["con", "sent"]]
+      decoyChips: ["cent", "scent"]
     - id: w-knee
       en: "knee"
       ipa: "/niː/"
       ko: "무릎"
       icon: "bandage"
       example: "The consent reads left knee, and the site is marked."
+      exKo: "동의서에는 왼쪽 무릎이라고 적혀 있고 부위 표시도 돼 있어요."
+      cue: "허벅지와 종아리를 이어 주는 관절 — 수술 부위가 좌우 어느 쪽인지 문제 되는 곳"
+      tag: "부위"
+      distractorsEn: ["knuckle", "neck"]
+      distractorsKo: ["팔꿈치", "발목"]
+      chips: [["knee"]]
+      decoyChips: ["kneel", "keen"]
     - id: w-site
       en: "site"
       ipa: "/saɪt/"
       ko: "부위"
       icon: "pushpin"
       example: "The consent reads left knee, and the site is marked."
+      exKo: "동의서에는 왼쪽 무릎이라고 적혀 있고 부위 표시도 돼 있어요."
+      cue: "수술을 할 몸의 자리 — 펜으로 표시해 두고 동의서·일정표와 맞춰 보는 곳"
+      tag: "부위"
+      distractorsEn: ["sight", "side"]
+      distractorsKo: ["방향", "단계"]
+      chips: [["site"]]
+      decoyChips: ["sit", "sight"]
     - id: w-mark
       en: "mark"
       ipa: "/mɑːrk/"
-      ko: "표시하다"
+      ko: "표시(하다)"
       icon: "pushpin"
       example: "The consent reads left knee, and the site is marked."
+      exKo: "동의서에는 왼쪽 무릎이라고 적혀 있고 부위 표시도 돼 있어요."
+      cue: "수술 전에 수술할 자리에 펜으로 눈에 보이게 적어 두는 일"
+      tag: "부위"
+      distractorsEn: ["mask", "march"]
+      distractorsKo: ["지우다", "소독하다"]
+      chips: [["mark"]]
+      decoyChips: ["mask", "park"]
     - id: w-schedule
       en: "schedule"
       ipa: "/ˈskɛdʒuːl/"
       ko: "일정표"
       icon: "calendar"
       example: "Confirm the mark matches the consent and the schedule."
+      exKo: "표시가 동의서와 일정표와 일치하는지 확인하세요."
+      cue: "오늘 어떤 수술을 어느 쪽에 할지 적어 둔 수술실 목록 — 동의서·표시와 맞춰 본다"
+      tag: "부위"
+      distractorsEn: ["sketch", "scheduler"]
+      distractorsKo: ["영수증", "증명서"]
+      chips: [["sched", "ule"]]
+      decoyChips: ["shed", "yule"]
     - id: w-discrepancy
       en: "discrepancy"
       ipa: "/dɪˈskrɛpənsi/"
       ko: "불일치"
       icon: "magnify"
       example: "Any discrepancy, we stop and clarify."
+      exKo: "불일치가 있으면 멈추고 확인합니다."
+      cue: "동의서·일정표·표시처럼 맞아야 할 두 기록이 서로 다른 것 — 발견하면 멈춘다"
+      tag: "부위"
+      distractorsEn: ["discretion", "discipline"]
+      distractorsKo: ["불만", "지연"]
+      chips: [["dis", "crep", "an", "cy"]]
+      decoyChips: ["des", "ant"]
     - id: w-clarify
       en: "clarify"
       ipa: "/ˈklærəfaɪ/"
       ko: "명확히 하다"
       icon: "magnify"
       example: "Any discrepancy, we stop and clarify."
+      exKo: "불일치가 있으면 멈추고 확인합니다."
+      cue: "애매한 부분을 물어서 분명하게 만드는 일"
+      tag: "확인"
+      distractorsEn: ["classify", "calcify"]
+      distractorsKo: ["분류하다", "요약하다"]
+      chips: [["clar", "i", "fy"]]
+      decoyChips: ["class", "fi"]
     - id: w-hear
       en: "hear"
       ipa: "/hɪr/"
       ko: "듣다"
       icon: "mic"
       example: "I'll read the consent out loud so we both hear it."
+      exKo: "동의서를 큰 소리로 읽어서 둘 다 듣도록 할게요."
+      cue: "큰 소리로 읽어 줄 때 둘 다 귀로 받아들이는 일"
+      tag: "확인"
+      distractorsEn: ["heal", "heat"]
+      distractorsKo: ["보다", "외치다"]
+      chips: [["hear"]]
+      decoyChips: ["here", "heart"]
     - id: w-bp
       en: "BP"
       ipa: "/ˌbiː ˈpiː/"
       ko: "혈압(BP)"
       icon: "monitor"
       example: "Her last BP was 128 over 76, heart rate 72."
+      exKo: "최근 혈압은 128에 76, 맥박은 72예요."
+      cue: "혈관 벽이 받는 압력을 숫자 두 개(위·아래)로 적는 활력징후"
+      tag: "수치"
+      distractorsEn: ["BMI", "ABG"]
+      distractorsKo: ["체온(T)", "호흡(RR)"]
+      chips: [["BP"]]
+      decoyChips: ["PB", "BM"]
     - id: w-heartrate
       en: "heart rate"
       ipa: "/hɑːrt reɪt/"
       ko: "맥박"
       icon: "monitor"
       example: "Her last BP was 128 over 76, heart rate 72."
+      exKo: "최근 혈압은 128에 76, 맥박은 72예요."
+      cue: "1분에 심장이 뛰는 횟수를 센 활력징후"
+      tag: "수치"
+      distractorsEn: ["heart murmur", "heart failure"]
+      distractorsKo: ["호흡수", "체온"]
+      chips: [["heart"], ["rate"]]
+      decoyChips: ["hurt", "rat"]
     - id: w-hemoglobin
       en: "hemoglobin"
       ipa: "/ˈhiːməˌɡloʊbɪn/"
       ko: "혈색소"
       icon: "lab"
       example: "Hemoglobin and coags are within range."
+      exKo: "혈색소와 응고 수치가 정상 범위예요."
+      cue: "혈액 속에서 산소를 나르는 단백질 수치 — 수술 전 검사로 보는 값"
+      tag: "수치"
+      distractorsEn: ["hematocrit", "hemorrhage"]
+      distractorsKo: ["혈소판", "백혈구"]
+      chips: [["he", "mo", "glo", "bin"]]
+      decoyChips: ["ham", "globe"]
     - id: w-coags
       en: "coags"
       ipa: "/ˈkoʊæɡz/"
       ko: "응고 수치"
       icon: "lab"
       example: "Hemoglobin and coags are within range."
+      exKo: "혈색소와 응고 수치가 정상 범위예요."
+      cue: "피가 얼마나 잘 굳는지 보는 검사 수치 묶음 — 수술 전 출혈 위험을 가늠한다"
+      tag: "수치"
+      distractorsEn: ["clots", "cogs"]
+      distractorsKo: ["혈당 수치", "염증 수치"]
+      chips: [["coag", "s"]]
+      decoyChips: ["cog", "gas"]
     - id: w-range
       en: "range"
       ipa: "/reɪndʒ/"
       ko: "정상 범위"
       icon: "chartup"
       example: "Hemoglobin and coags are within range."
+      exKo: "혈색소와 응고 수치가 정상 범위예요."
+      cue: "검사 수치가 정상이라고 보는 위아래 한계 사이의 구간"
+      tag: "수치"
+      distractorsEn: ["rage", "orange"]
+      distractorsKo: ["최저치", "평균치"]
+      chips: [["range"]]
+      decoyChips: ["rage", "rang"]
     - id: w-typescreen
       en: "type and screen"
       ipa: "/taɪp ənd skriːn/"
       ko: "타입 앤 스크린 검사"
       icon: "lab"
       example: "Type and screen is on file."
+      exKo: "타입 앤 스크린 검사는 기록돼 있어요."
+      cue: "수혈이 필요해질 때를 대비해 혈액형과 항체를 미리 확인해 둔 검사"
+      tag: "수치"
+      distractorsEn: ["type and cross", "direct Coombs"]
+      distractorsKo: ["교차 적합 검사", "혈액 배양 검사"]
+      chips: [["type"], ["and"], ["screen"]]
+      decoyChips: ["tape", "scream"]
     - id: w-file
-      en: "file"
-      ipa: "/faɪl/"
-      ko: "(기록에) 등록되다"
+      en: "on file"
+      ipa: "/ɑn ˈfaɪl/"
+      ko: "기록에 올라 있는"
       icon: "board"
       example: "Type and screen is on file."
+      exKo: "타입 앤 스크린 검사는 기록돼 있어요."
+      cue: "검사나 서류가 기록 시스템에 들어가 있어 바로 찾아볼 수 있는 상태를 말하는 전치사구"
+      tag: "기록"
+      distractorsEn: ["on hold", "on call"]
+      distractorsKo: ["기록에서 빠진", "결과를 기다리는"]
+      chips: [["on"], ["file"]]
+      decoyChips: ["in", "fill"]
     - id: w-flag
       en: "flag"
       ipa: "/flæɡ/"
       ko: "표시해 두다"
       icon: "pushpin"
-      example: "Let me flag that her hemoglobin is a little low."
+      example: "Let me flag that her potassium is a little low."
+      exKo: "칼륨 수치가 조금 낮다는 걸 표시할게요."
+      cue: "상대가 놓치지 않게 눈에 띄도록 따로 짚어 두는 일 — 이상 수치를 강조할 때 쓴다"
+      tag: "수치"
+      distractorsEn: ["flap", "flash"]
+      distractorsKo: ["삭제해 두다", "무시해 두다"]
+      chips: [["flag"]]
+      decoyChips: ["flap", "flat"]
     - id: w-low
       en: "low"
       ipa: "/loʊ/"
       ko: "낮은"
       icon: "monitor"
-      example: "Let me flag that her hemoglobin is a little low."
+      example: "Let me flag that her potassium is a little low."
+      exKo: "칼륨 수치가 조금 낮다는 걸 표시할게요."
+      cue: "정상 범위보다 아래에 있는 수치를 말할 때 쓰는 말"
+      tag: "수치"
+      distractorsEn: ["slow", "loose"]
+      distractorsKo: ["높은", "정상인"]
+      chips: [["low"]]
+      decoyChips: ["law", "row"]
     - id: w-note
       en: "note"
       ipa: "/noʊt/"
       ko: "기록해 두다"
       icon: "pencil"
-      example: "Coags came back a bit prolonged, so I noted it."
+      example: "Her glucose came back a bit high, so I noted it."
+      exKo: "혈당이 조금 높게 나와서 기록해 뒀어요."
+      cue: "나중에 다시 볼 수 있도록 짧게 적어 두는 일"
+      tag: "기록"
+      distractorsEn: ["vote", "nod"]
+      distractorsKo: ["외워 두다", "숨겨 두다"]
+      chips: [["note"]]
+      decoyChips: ["nose", "not"]
     - id: w-when
       en: "when"
       ipa: "/wɛn/"
       ko: "언제"
       icon: "calendar"
       example: "I'll chart what we handed off and when."
+      exKo: "무엇을 언제 인계했는지 차트에 기록할게요."
+      cue: "인계가 몇 시에 일어났는지를 기록할 때, 시각을 묻는 의문사"
+      tag: "기록"
+      distractorsEn: ["where", "which"]
+      distractorsKo: ["어디서", "왜"]
+      chips: [["when"]]
+      decoyChips: ["then", "whom"]
     - id: w-receive
       en: "receive"
       ipa: "/rɪˈsiːv/"
       ko: "받다"
       icon: "check"
       example: "Note who gave and who received the report."
+      exKo: "누가 주고 누가 받았는지 기록하세요."
+      cue: "인계 보고를 듣고 넘겨받는 쪽이 하는 일 — 기록에는 주는 사람과 함께 남긴다"
+      tag: "기록"
+      distractorsEn: ["relieve", "deceive"]
+      distractorsKo: ["보내다", "거절하다"]
+      chips: [["re", "ceive"]]
+      decoyChips: ["rec", "vein"]
     - id: w-report
       en: "report"
       ipa: "/rɪˈpɔːrt/"
-      ko: "인계 보고"
+      ko: "보고(하다)"
       icon: "speech"
       example: "Note who gave and who received the report."
+      exKo: "누가 주고 누가 받았는지 기록하세요."
+      cue: "환자 상태나 일어난 일을 맡은 사람에게 알리는 일 — 인계 한 건을 가리키기도 하고 사건을 알릴 때도 쓴다"
+      tag: "기록"
+      distractorsEn: ["export", "resort"]
+      distractorsKo: ["환자 명단", "근무 일정"]
+      chips: [["re", "port"]]
+      decoyChips: ["rep", "sport"]
     - id: w-verbal
       en: "verbal"
       ipa: "/ˈvɜːrbəl/"
       ko: "구두의"
       icon: "mic"
       example: "Anything verbal also goes in the record."
+      exKo: "구두로 전달한 것도 기록에 남습니다."
+      cue: "글이 아니라 입으로 전달한 것 — 그래도 기록에 남겨야 하는 인계"
+      tag: "기록"
+      distractorsEn: ["herbal", "vertical"]
+      distractorsKo: ["서면의", "전자의"]
+      chips: [["ver", "bal"]]
+      decoyChips: ["her", "bell"]
     - id: w-record
       en: "record"
       ipa: "/ˈrɛkərd/"
       ko: "기록"
       icon: "board"
       example: "Anything verbal also goes in the record."
-    - id: w-time
-      en: "time"
-      ipa: "/taɪm/"
-      ko: "시각"
-      icon: "calendar"
-      example: "I'll note the exact time we handed her off."
+      exKo: "구두로 전달한 것도 기록에 남습니다."
+      cue: "환자에 관한 내용을 나중에 다시 볼 수 있게 남겨 두는 공식 문서"
+      tag: "기록"
+      distractorsEn: ["recall", "regard"]
+      distractorsKo: ["순서", "요금"]
+      chips: [["re", "cord"]]
+      decoyChips: ["wreck", "curd"]
     - id: w-take
       en: "take"
       ipa: "/teɪk/"
-      ko: "(인계를) 받다"
+      ko: "(인계를) 맡다"
       icon: "check"
       example: "I'll write down who gave the report and who took it."
+      exKo: "인계한 사람과 받은 사람을 적어 둘게요."
+      cue: "인계를 주는 사람의 반대편에서 환자와 업무를 넘겨받는 일"
+      tag: "기록"
+      distractorsEn: ["make", "tack"]
+      distractorsKo: ["(인계를) 거절하다", "(인계를) 미루다"]
+      chips: [["take"]]
+      decoyChips: ["tack", "tape"]
     - id: w-airway
       en: "airway"
       ipa: "/ˈɛrweɪ/"
       ko: "기도"
       icon: "stetho"
       example: "Let's confirm the airway plan and access together."
+      exKo: "기도 유지 계획과 정맥 확보를 함께 확인해요."
+      cue: "공기가 입과 코에서 폐까지 지나가는 길 — 마취 중 가장 먼저 확보하고 지키는 것"
+      tag: "마취"
+      distractorsEn: ["hallway", "airwave"]
+      distractorsKo: ["식도", "혈관"]
+      chips: [["air", "way"]]
+      decoyChips: ["fair", "wave"]
     - id: w-plan
       en: "plan"
       ipa: "/plæn/"
       ko: "계획"
       icon: "board"
       example: "Let's confirm the airway plan and access together."
+      exKo: "기도 유지 계획과 정맥 확보를 함께 확인해요."
+      cue: "마취나 수술을 어떻게 진행할지 미리 정해 둔 방침"
+      tag: "마취"
+      distractorsEn: ["plant", "plum"]
+      distractorsKo: ["결과", "기록"]
+      chips: [["plan"]]
+      decoyChips: ["plane", "plant"]
     - id: w-access
       en: "access"
       ipa: "/ˈæksɛs/"
       ko: "(정맥) 확보"
       icon: "pushpin"
       example: "Let's confirm the airway plan and access together."
+      exKo: "기도 유지 계획과 정맥 확보를 함께 확인해요."
+      cue: "약과 수액이 들어갈 수 있게 미리 잡아 둔 혈관 통로 — 마취 전에 기도와 함께 짚는다"
+      tag: "마취"
+      distractorsEn: ["excess", "abscess"]
+      distractorsKo: ["(정맥) 제거", "(정맥) 세척"]
+      chips: [["ac", "cess"]]
+      decoyChips: ["ex", "cease"]
     - id: w-info
       en: "info"
       ipa: "/ˈɪnfoʊ/"
       ko: "정보"
       icon: "board"
       example: "Our allergy and NPO info should match."
+      exKo: "알레르기와 금식 정보가 일치해야 해요."
+      cue: "알레르기나 금식 시각처럼 인계로 주고받는 내용을 두루 가리키는 말"
+      tag: "마취"
+      distractorsEn: ["intro", "inch"]
+      distractorsKo: ["지시", "결과"]
+      chips: [["in", "fo"]]
+      decoyChips: ["inn", "of"]
     - id: w-anesthetic
       en: "anesthetic"
       ipa: "/ˌænəsˈθɛtɪk/"
       ko: "마취의"
       icon: "pill"
       example: "Tell me the anesthetic plan for my notes."
+      exKo: "제 기록을 위해 마취 계획을 알려 주세요."
+      cue: "전신마취나 국소마취처럼 마취와 관련된 것을 꾸며 주는 말 — 계획 앞에 붙는다"
+      tag: "마취"
+      distractorsEn: ["aesthetic", "synthetic"]
+      distractorsKo: ["미용의", "염증의"]
+      chips: [["an", "es", "thet", "ic"]]
+      decoyChips: ["aes", "tic"]
     - id: w-line
       en: "line"
       ipa: "/laɪn/"
-      ko: "(말을) 맞추다"
+      ko: "라인(줄)"
       icon: "board"
-      example: "Let's line up our stories before we go back."
+      example: "Here are her lines, drains, and activity orders."
+      exKo: "라인, 배액관, 활동 지시사항이에요."
+      cue: "몸에 연결된 정맥 줄이나 모니터 선 — 인계 때 하나씩 짚어 넘기고 함부로 빼지 않는 것"
+      tag: "회복"
+      distractorsEn: ["lane", "lime"]
+      distractorsKo: ["침대 난간", "환자 밴드"]
+      chips: [["line"]]
+      decoyChips: ["lane", "lime"]
     - id: w-anesthesia
       en: "anesthesia"
       ipa: "/ˌænəsˈθiːʒə/"
       ko: "마취"
       icon: "pill"
-      example: "I'll note the plan so anesthesia and nursing match."
+      example: "General anesthesia, estimated blood loss was minimal."
+      exKo: "전신마취였고 추정 출혈량은 최소였어요."
+      cue: "수술을 받는 동안 통증과 의식을 없애 주는 처치"
+      tag: "마취"
+      distractorsEn: ["analgesia", "amnesia"]
+      distractorsKo: ["진통", "기억상실"]
+      chips: [["an", "es", "the", "sia"]]
+      decoyChips: ["aes", "zia"]
     - id: w-postop
       en: "post-op"
       ipa: "/poʊst ɑːp/"
       ko: "수술 후"
       icon: "hospital"
       example: "Situation, she's post-op lap chole, extubated and stable."
+      exKo: "환자는 복강경 담낭절제술 수술 후이고, 발관했고 안정적이에요."
+      cue: "수술을 마친 뒤의 시기를 가리키는 말 — 회복실 인계의 상황 칸에 흔히 나온다"
+      tag: "회복"
+      distractorsEn: ["preop", "post-it"]
+      distractorsKo: ["수술 전", "수술 중"]
+      chips: [["post-", "op"]]
+      decoyChips: ["pre-", "up"]
     - id: w-lapchole
       en: "lap chole"
       ipa: "/læp ˈkoʊli/"
       ko: "복강경 담낭절제술"
       icon: "scalpel"
       example: "Situation, she's post-op lap chole, extubated and stable."
+      exKo: "환자는 복강경 담낭절제술 수술 후이고, 발관했고 안정적이에요."
+      cue: "배에 작은 구멍을 내고 카메라로 담낭을 떼어 내는 수술을 줄여 부르는 말"
+      tag: "회복"
+      distractorsEn: ["lap appy", "lap band"]
+      distractorsKo: ["복강경 충수절제술", "복강경 위밴드술"]
+      chips: [["lap"], ["cho", "le"]]
+      decoyChips: ["lip", "cole"]
     - id: w-extubate
       en: "extubate"
       ipa: "/ɛksˈtjuːbeɪt/"
       ko: "발관하다"
       icon: "stetho"
       example: "Situation, she's post-op lap chole, extubated and stable."
+      exKo: "환자는 복강경 담낭절제술 수술 후이고, 발관했고 안정적이에요."
+      cue: "수술이 끝난 뒤 기관 안에 넣었던 관을 빼내는 일"
+      tag: "회복"
+      distractorsEn: ["intubate", "exhibit"]
+      distractorsKo: ["삽관하다", "흡인하다"]
+      chips: [["ex", "tu", "bate"]]
+      decoyChips: ["ax", "bait"]
     - id: w-stable
       en: "stable"
       ipa: "/ˈsteɪbəl/"
       ko: "안정적인"
       icon: "monitor"
       example: "She's stable and breathing well on room air."
+      exKo: "환자는 안정적이고 실내 공기로 잘 호흡하고 있어요."
+      cue: "활력징후가 크게 흔들리지 않고 일정하게 유지되는 상태"
+      tag: "회복"
+      distractorsEn: ["sterile", "stale"]
+      distractorsKo: ["위독한", "불안한"]
+      chips: [["sta", "ble"]]
+      decoyChips: ["sti", "bel"]
     - id: w-general
       en: "general"
       ipa: "/ˈdʒɛnərəl/"
       ko: "전신의"
       icon: "pill"
       example: "General anesthesia, estimated blood loss was minimal."
+      exKo: "전신마취였고 추정 출혈량은 최소였어요."
+      cue: "마취 종류를 가를 때 몸 전체와 의식을 다 재우는 쪽을 가리키는 말"
+      tag: "마취"
+      distractorsEn: ["generous", "generic"]
+      distractorsKo: ["국소의", "척추의"]
+      chips: [["gen", "er", "al"]]
+      decoyChips: ["gem", "ral"]
     - id: w-estimated
       en: "estimated"
       ipa: "/ˈɛstɪmeɪtɪd/"
       ko: "추정된"
       icon: "chartup"
       example: "General anesthesia, estimated blood loss was minimal."
+      exKo: "전신마취였고 추정 출혈량은 최소였어요."
+      cue: "정확히 재지 못해 어림잡아 적은 값 앞에 붙는 말 — 출혈량 기록에 흔하다"
+      tag: "회복"
+      distractorsEn: ["evaluated", "eliminated"]
+      distractorsKo: ["확인된", "측정된"]
+      chips: [["es", "ti", "mat", "ed"]]
+      decoyChips: ["is", "tid"]
     - id: w-blood
       en: "blood"
       ipa: "/blʌd/"
       ko: "혈액"
       icon: "siren"
       example: "General anesthesia, estimated blood loss was minimal."
+      exKo: "전신마취였고 추정 출혈량은 최소였어요."
+      cue: "수술 중 얼마나 잃었는지 가늠해 인계에 적는 붉은 체액"
+      tag: "회복"
+      distractorsEn: ["flood", "brood"]
+      distractorsKo: ["체액", "소변"]
+      chips: [["blood"]]
+      decoyChips: ["flood", "bloom"]
     - id: w-loss
       en: "loss"
       ipa: "/lɔːs/"
       ko: "손실량"
       icon: "chartup"
       example: "General anesthesia, estimated blood loss was minimal."
+      exKo: "전신마취였고 추정 출혈량은 최소였어요."
+      cue: "수술 중 몸에서 빠져나간 피의 양을 말할 때 blood 뒤에 붙는 말"
+      tag: "회복"
+      distractorsEn: ["lots", "moss"]
+      distractorsKo: ["증가량", "잔량"]
+      chips: [["loss"]]
+      decoyChips: ["lose", "mess"]
     - id: w-minimal
       en: "minimal"
       ipa: "/ˈmɪnɪməl/"
       ko: "최소한의"
       icon: "chartup"
       example: "General anesthesia, estimated blood loss was minimal."
+      exKo: "전신마취였고 추정 출혈량은 최소였어요."
+      cue: "양이나 정도가 아주 적어서 문제 삼을 만하지 않을 때 쓰는 말"
+      tag: "회복"
+      distractorsEn: ["maximal", "medial"]
+      distractorsKo: ["최대한의", "상당한"]
+      chips: [["min", "i", "mal"]]
+      decoyChips: ["man", "mel"]
     - id: w-drip
       en: "drip"
       ipa: "/drɪp/"
       ko: "점적 주입"
       icon: "pill"
       example: "Read back the drips and her last pain med."
+      exKo: "투여 중인 약과 마지막 진통제를 되읽어 주세요."
+      cue: "수액이나 약을 한 방울씩 일정 속도로 혈관에 넣는 방식, 또는 그렇게 걸어 둔 약"
+      tag: "회복"
+      distractorsEn: ["drop", "trip"]
+      distractorsKo: ["경구약", "좌약"]
+      chips: [["drip"]]
+      decoyChips: ["drop", "trip"]
     - id: w-pain
       en: "pain"
       ipa: "/peɪn/"
       ko: "통증"
       icon: "siren"
       example: "Read back the drips and her last pain med."
+      exKo: "투여 중인 약과 마지막 진통제를 되읽어 주세요."
+      cue: "환자가 아프다고 호소하는 느낌 — 마지막 약을 언제 줬는지와 함께 넘긴다"
+      tag: "회복"
+      distractorsEn: ["paint", "pane"]
+      distractorsKo: ["어지럼", "가려움"]
+      chips: [["pain"]]
+      decoyChips: ["paint", "pan"]
     - id: w-med
       en: "med"
       ipa: "/mɛd/"
       ko: "약(물)"
       icon: "pill"
       example: "Read back the drips and her last pain med."
+      exKo: "투여 중인 약과 마지막 진통제를 되읽어 주세요."
+      cue: "약을 줄여 부르는 말 — 통증 약처럼 앞에 종류를 붙여 쓴다"
+      tag: "회복"
+      distractorsEn: ["meal", "mesh"]
+      distractorsKo: ["수액", "소독"]
+      chips: [["med"]]
+      decoyChips: ["mad", "mend"]
     - id: w-breathe
       en: "breathe"
       ipa: "/briːð/"
       ko: "호흡하다"
       icon: "stetho"
       example: "She's stable and breathing well on room air."
+      exKo: "환자는 안정적이고 실내 공기로 잘 호흡하고 있어요."
+      cue: "숨을 들이쉬고 내쉬는 일 — 환자가 편하게 하는지를 인계에서 말한다"
+      tag: "회복"
+      distractorsEn: ["bathe", "breed"]
+      distractorsKo: ["기침하다", "삼키다"]
+      chips: [["breathe"]]
+      decoyChips: ["breath", "bleed"]
     - id: w-air
       en: "air"
       ipa: "/ɛr/"
       ko: "공기"
       icon: "stetho"
       example: "She's stable and breathing well on room air."
+      exKo: "환자는 안정적이고 실내 공기로 잘 호흡하고 있어요."
+      cue: "산소 보조 없이 방 안에서 그냥 들이마시는 기체"
+      tag: "회복"
+      distractorsEn: ["hair", "ear"]
+      distractorsKo: ["물", "연기"]
+      chips: [["air"]]
+      decoyChips: ["hair", "aid"]
     - id: w-dose
       en: "dose"
       ipa: "/doʊs/"
       ko: "용량"
       icon: "pill"
       example: "Confirm the pain med dose and the last time given."
+      exKo: "진통제 용량과 마지막 투여 시각을 확인하세요."
+      cue: "약을 한 번에 얼마나 주었는지를 나타내는 양"
+      tag: "회복"
+      distractorsEn: ["rose", "dove"]
+      distractorsKo: ["횟수", "간격"]
+      chips: [["dose"]]
+      decoyChips: ["rose", "doze"]
     - id: w-meet
       en: "meet"
       ipa: "/miːt/"
       ko: "(기준을) 충족하다"
       icon: "check"
       example: "She met discharge criteria from PACU."
+      exKo: "회복실 퇴실 기준을 충족했어요."
+      cue: "회복실에서 병동으로 나가기 위해 정해진 조건을 만족하는 일"
+      tag: "회복"
+      distractorsEn: ["melt", "meld"]
+      distractorsKo: ["(기준에) 미달하다", "(기준을) 초과하다"]
+      chips: [["meet"]]
+      decoyChips: ["meat", "melt"]
     - id: w-discharge
       en: "discharge"
       ipa: "/dɪsˈtʃɑːrdʒ/"
       ko: "퇴실"
       icon: "plane"
       example: "She met discharge criteria from PACU."
+      exKo: "회복실 퇴실 기준을 충족했어요."
+      cue: "회복실에서 병동으로 내보내는 것 — 병원에서 집으로 보내는 퇴원에도 쓰는 말"
+      tag: "회복"
+      distractorsEn: ["discount", "disclosure"]
+      distractorsKo: ["입실", "대기"]
+      chips: [["dis", "charge"]]
+      decoyChips: ["dish", "large"]
     - id: w-criteria
       en: "criteria"
       ipa: "/kraɪˈtɪriə/"
       ko: "기준"
       icon: "chartup"
       example: "She met discharge criteria from PACU."
+      exKo: "회복실 퇴실 기준을 충족했어요."
+      cue: "회복실에서 나가도 되는지 판단하는 점수나 조건들의 묶음"
+      tag: "회복"
+      distractorsEn: ["criminal", "critique"]
+      distractorsKo: ["결과", "절차"]
+      chips: [["cri", "te", "ria"]]
+      decoyChips: ["cry", "tea"]
     - id: w-pacu
       en: "PACU"
       ipa: "/ˈpækjuː/"
       ko: "회복실(PACU)"
       icon: "hospital"
       example: "She met discharge criteria from PACU."
+      exKo: "회복실 퇴실 기준을 충족했어요."
+      cue: "수술이 끝난 환자가 마취에서 깨어날 때까지 지켜보는 병원 안의 공간 이름을 줄인 말"
+      tag: "회복"
+      distractorsEn: ["PICU", "NICU"]
+      distractorsKo: ["수술실(OR)", "외래(OPD)"]
+      chips: [["PACU"]]
+      decoyChips: ["PE", "CC"]
     - id: w-control
       en: "control"
       ipa: "/kənˈtroʊl/"
       ko: "조절되다"
       icon: "check"
       example: "Pain's controlled, last dose was thirty minutes ago."
-    - id: w-thirty
-      en: "thirty"
-      ipa: "/ˈθɜːrti/"
-      ko: "서른(30)"
-      icon: "calendar"
-      example: "Pain's controlled, last dose was thirty minutes ago."
-    - id: w-minute
-      en: "minute"
-      ipa: "/ˈmɪnɪt/"
-      ko: "분"
-      icon: "calendar"
-      example: "Pain's controlled, last dose was thirty minutes ago."
-    - id: w-ago
-      en: "ago"
-      ipa: "/əˈɡoʊ/"
-      ko: "~전에"
-      icon: "calendar"
-      example: "Pain's controlled, last dose was thirty minutes ago."
+      exKo: "통증은 조절되고 있고 마지막 투여는 30분 전이에요."
+      cue: "통증이나 출혈이 심해지지 않게 잡아 두는 일"
+      tag: "회복"
+      distractorsEn: ["contact", "contrast"]
+      distractorsKo: ["악화되다", "무시되다"]
+      chips: [["con", "trol"]]
+      decoyChips: ["can", "troll"]
     - id: w-drain
       en: "drain"
       ipa: "/dreɪn/"
       ko: "배액관"
       icon: "pushpin"
       example: "Here are her lines, drains, and activity orders."
+      exKo: "라인, 배액관, 활동 지시사항이에요."
+      cue: "수술 부위에 고인 피나 진물을 밖으로 빼내려고 꽂아 둔 관"
+      tag: "회복"
+      distractorsEn: ["grain", "brain"]
+      distractorsKo: ["봉합사", "압박대"]
+      chips: [["drain"]]
+      decoyChips: ["grain", "train"]
     - id: w-activity
       en: "activity"
       ipa: "/ækˈtɪvəti/"
       ko: "활동"
       icon: "chartup"
       example: "Here are her lines, drains, and activity orders."
+      exKo: "라인, 배액관, 활동 지시사항이에요."
+      cue: "누워 있어야 하는지 걸어도 되는지처럼 환자가 얼마나 움직여도 되는지에 대한 지시"
+      tag: "회복"
+      distractorsEn: ["creativity", "capacity"]
+      distractorsKo: ["식사", "체위"]
+      chips: [["ac", "tiv", "i", "ty"]]
+      decoyChips: ["ec", "ite"]
     - id: w-order
       en: "order"
       ipa: "/ˈɔːrdər/"
       ko: "지시(처방)"
       icon: "board"
       example: "Here are her lines, drains, and activity orders."
+      exKo: "라인, 배액관, 활동 지시사항이에요."
+      cue: "의사가 환자에게 해도 되는 처치나 활동을 정해서 내는 공식 지시"
+      tag: "회복"
+      distractorsEn: ["border", "odor"]
+      distractorsKo: ["보고서", "소견서"]
+      chips: [["or", "der"]]
+      decoyChips: ["bor", "dear"]
     - id: w-extra
       en: "extra"
       ipa: "/ˈɛkstrə/"
       ko: "추가의"
       icon: "pill"
       example: "Her pain is controlled without needing anything extra."
+      exKo: "추가 처치 없이 통증이 잘 조절되고 있어요."
+      cue: "이미 하고 있는 것 말고 따로 더하는 약이나 처치 앞에 붙는 말"
+      tag: "회복"
+      distractorsEn: ["extreme", "external"]
+      distractorsKo: ["필수의", "기본의"]
+      chips: [["ex", "tra"]]
+      decoyChips: ["ax", "tray"]
     - id: w-ambulate
       en: "ambulate"
       ipa: "/ˈæmbjəleɪt/"
       ko: "보행하다"
-      icon: board
+      icon: "board"
       example: "The activity order says ambulate with assistance today."
+      exKo: "활동 지시는 오늘 부축해서 걷는 거예요."
+      cue: "수술 뒤 침대에서 일어나 두 발로 걷는 일을 임상에서 부르는 말"
+      tag: "회복"
+      distractorsEn: ["amputate", "emulate"]
+      distractorsKo: ["눕다", "앉다"]
+      chips: [["am", "bu", "late"]]
+      decoyChips: ["an", "lake"]
     - id: w-assist
       en: "assistance"
       ipa: "/əˈsɪstəns/"
       ko: "도움"
-      icon: board
+      icon: "board"
       example: "The activity order says ambulate with assistance today."
+      exKo: "활동 지시는 오늘 부축해서 걷는 거예요."
+      cue: "혼자 하기 어려운 사람 곁에서 손이나 몸을 빌려 주는 일"
+      tag: "회복"
+      distractorsEn: ["resistance", "assistant"]
+      distractorsKo: ["저항", "방해"]
+      chips: [["as", "sis", "tance"]]
+      decoyChips: ["re", "tense"]
     - id: w-key
       en: "key"
       ipa: "/kiː/"
       ko: "핵심적인"
       icon: "star"
       example: "What were the key intraoperative findings?"
+      exKo: "핵심 술중 소견이 무엇이었나요?"
+      cue: "여러 내용 중 꼭 짚어야 할 가장 중요한 것을 꾸미는 말"
+      tag: "소견"
+      distractorsEn: ["keen", "kind"]
+      distractorsKo: ["사소한", "예외적인"]
+      chips: [["key"]]
+      decoyChips: ["kit", "keg"]
     - id: w-intraoperative
       en: "intraoperative"
       ipa: "/ˌɪntrəˈɑːpərətɪv/"
       ko: "수술 중의"
       icon: "scalpel"
       example: "What were the key intraoperative findings?"
+      exKo: "핵심 술중 소견이 무엇이었나요?"
+      cue: "수술이 진행되는 동안 일어난 것을 가리키는 임상 용어"
+      tag: "소견"
+      distractorsEn: ["preoperative", "postoperative"]
+      distractorsKo: ["수술 전의", "수술 후의"]
+      chips: [["intra", "oper", "a", "tive"]]
+      decoyChips: ["im", "pre"]
     - id: w-finding
       en: "finding"
       ipa: "/ˈfaɪndɪŋ/"
       ko: "소견"
       icon: "magnify"
       example: "What were the key intraoperative findings?"
+      exKo: "핵심 술중 소견이 무엇이었나요?"
+      cue: "수술 중 집도의가 직접 보고 알아낸 사실 — 예상과 달랐는지 인계에서 묻는다"
+      tag: "소견"
+      distractorsEn: ["funding", "fitting"]
+      distractorsKo: ["처치", "시술"]
+      chips: [["find", "ing"]]
+      decoyChips: ["fund", "ding"]
     - id: w-complication
       en: "complication"
       ipa: "/ˌkɑːmplɪˈkeɪʃən/"
       ko: "합병증"
       icon: "siren"
       example: "Any complications I should pass along?"
+      exKo: "제가 전달해야 할 합병증이 있나요?"
+      cue: "수술 중이나 후에 계획에 없던 문제가 생긴 것 — 회복실 인계에 꼭 전한다"
+      tag: "소견"
+      distractorsEn: ["compilation", "application"]
+      distractorsKo: ["적응증", "금기증"]
+      chips: [["com", "pli", "ca", "tion"]]
+      decoyChips: ["cam", "ple"]
     - id: w-pass
       en: "pass"
       ipa: "/pæs/"
-      ko: "전달하다"
+      ko: "(정보를) 넘기다"
       icon: "speech"
       example: "Any complications I should pass along?"
+      exKo: "제가 전달해야 할 합병증이 있나요?"
+      cue: "들은 정보를 다음 담당자에게 그대로 전해 주는 일 — 합병증이 있었다면 꼭 이렇게 한다"
+      tag: "소견"
+      distractorsEn: ["pace", "pause"]
+      distractorsKo: ["(정보를) 숨기다", "(정보를) 묻다"]
+      chips: [["pass"]]
+      decoyChips: ["past", "pace"]
     - id: w-include
       en: "include"
       ipa: "/ɪnˈkluːd/"
       ko: "포함시키다"
       icon: "board"
       example: "I'll include that in the PACU handoff."
+      exKo: "회복실 인계에 그 내용을 포함시킬게요."
+      cue: "빠뜨리지 않고 인계 내용 안에 같이 넣는 일"
+      tag: "소견"
+      distractorsEn: ["exclude", "conclude"]
+      distractorsKo: ["제외하다", "요약하다"]
+      chips: [["in", "clude"]]
+      decoyChips: ["ex", "glue"]
     - id: w-handoff
       en: "handoff"
       ipa: "/ˈhændɔːf/"
       ko: "인계"
       icon: "board"
       example: "I'll include that in the PACU handoff."
+      exKo: "회복실 인계에 그 내용을 포함시킬게요."
+      cue: "한 간호사가 환자와 정보를 다음 담당자에게 넘기는 일 전체"
+      tag: "인계"
+      distractorsEn: ["handout", "standoff"]
+      distractorsKo: ["퇴원", "입원"]
+      chips: [["hand", "off"]]
+      decoyChips: ["hang", "of"]
     - id: w-unexpected
       en: "unexpected"
       ipa: "/ˌʌnɪkˈspɛktɪd/"
       ko: "예상치 못한"
       icon: "magnify"
       example: "Were there any unexpected findings during the case?"
+      exKo: "수술 중 예상치 못한 소견이 있었나요?"
+      cue: "수술 전에 짐작하지 못했던 것을 꾸며 주는 말 — 소견이나 합병증 앞에 붙는다"
+      tag: "소견"
+      distractorsEn: ["unaffected", "unexplained"]
+      distractorsKo: ["예정되어 있는", "이미 알려진"]
+      chips: [["un", "ex", "pect", "ed"]]
+      decoyChips: ["in", "spec"]
     - id: w-case
       en: "case"
       ipa: "/keɪs/"
       ko: "수술 건"
       icon: "scalpel"
       example: "Were there any unexpected findings during the case?"
-    - id: w-nurse
-      en: "nurse"
-      ipa: "/nɜːrs/"
-      ko: "간호사"
-      icon: "me"
-      example: "I'll pass the key findings straight to the PACU nurse."
+      exKo: "수술 중 예상치 못한 소견이 있었나요?"
+      cue: "수술실에서 한 번의 수술을 가리킬 때 쓰는 말"
+      tag: "소견"
+      distractorsEn: ["cast", "cash"]
+      distractorsKo: ["외래 방문", "병동 회진"]
+      chips: [["case"]]
+      decoyChips: ["cast", "cane"]
     - id: w-implant
       en: "implant"
       ipa: "/ˈɪmplænt/"
       ko: "이식물"
       icon: "gear"
       example: "Here's the implant type, size, and lot number."
+      exKo: "이식물 종류, 크기, 로트번호예요."
+      cue: "수술 중 몸속에 넣어 그대로 두는 인공물 — 관절이나 판 같은 것"
+      tag: "기기"
+      distractorsEn: ["import", "implement"]
+      distractorsKo: ["봉합사", "압박대"]
+      chips: [["im", "plant"]]
+      decoyChips: ["in", "plan"]
     - id: w-type
       en: "type"
       ipa: "/taɪp/"
       ko: "종류"
       icon: "board"
       example: "Here's the implant type, size, and lot number."
+      exKo: "이식물 종류, 크기, 로트번호예요."
+      cue: "이식물이 어떤 모델이나 분류인지를 말할 때 쓰는 말"
+      tag: "기기"
+      distractorsEn: ["tape", "typo"]
+      distractorsKo: ["등급", "이름"]
+      chips: [["type"]]
+      decoyChips: ["tape", "tide"]
     - id: w-size
       en: "size"
       ipa: "/saɪz/"
       ko: "크기"
       icon: "board"
       example: "Here's the implant type, size, and lot number."
+      exKo: "이식물 종류, 크기, 로트번호예요."
+      cue: "이식물이 얼마나 큰지 — 기록에 반드시 남기는 규격"
+      tag: "기기"
+      distractorsEn: ["sign", "sieve"]
+      distractorsKo: ["무게", "모양"]
+      chips: [["size"]]
+      decoyChips: ["seize", "sire"]
     - id: w-lot
       en: "lot"
       ipa: "/lɑːt/"
       ko: "로트(제조번호)"
       icon: "board"
       example: "Here's the implant type, size, and lot number."
+      exKo: "이식물 종류, 크기, 로트번호예요."
+      cue: "같은 공정으로 만든 제품 묶음마다 붙는 번호 — 문제가 생기면 이것으로 추적한다"
+      tag: "기기"
+      distractorsEn: ["lock", "slot"]
+      distractorsKo: ["(유효기간) 날짜", "(제품가격) 금액"]
+      chips: [["lot"]]
+      decoyChips: ["lost", "lock"]
     - id: w-number
       en: "number"
       ipa: "/ˈnʌmbər/"
       ko: "번호"
       icon: "board"
       example: "Here's the implant type, size, and lot number."
+      exKo: "이식물 종류, 크기, 로트번호예요."
+      cue: "로트나 제품에 붙은 숫자 식별 표시를 가리키는 말"
+      tag: "기기"
+      distractorsEn: ["member", "lumber"]
+      distractorsKo: ["이름", "날짜"]
+      chips: [["num", "ber"]]
+      decoyChips: ["nam", "bur"]
     - id: w-device
       en: "device"
       ipa: "/dɪˈvaɪs/"
       ko: "기기"
       icon: "gear"
       example: "The device card goes in her permanent record."
+      exKo: "기기 카드는 영구 기록에 들어가요."
+      cue: "몸속이나 몸에 붙여 쓰는 의료 장치를 두루 가리키는 말"
+      tag: "기기"
+      distractorsEn: ["advice", "decoy"]
+      distractorsKo: ["약물", "재료"]
+      chips: [["de", "vice"]]
+      decoyChips: ["di", "vise"]
     - id: w-card
       en: "card"
       ipa: "/kɑːrd/"
       ko: "카드"
       icon: "board"
       example: "The device card goes in her permanent record."
+      exKo: "기기 카드는 영구 기록에 들어가요."
+      cue: "이식물 정보를 적어 환자에게 주고 기록에도 남기는 납작한 증서"
+      tag: "기기"
+      distractorsEn: ["cart", "care"]
+      distractorsKo: ["봉투", "상자"]
+      chips: [["card"]]
+      decoyChips: ["cart", "hard"]
     - id: w-permanent
       en: "permanent"
       ipa: "/ˈpɜːrmənənt/"
       ko: "영구적인"
       icon: "lock"
       example: "The device card goes in her permanent record."
+      exKo: "기기 카드는 영구 기록에 들어가요."
+      cue: "일시적이지 않고 오래 남겨 두는 것을 꾸미는 말 — 기록 앞에 붙는다"
+      tag: "기기"
+      distractorsEn: ["prominent", "pertinent"]
+      distractorsKo: ["임시의", "부분적인"]
+      chips: [["per", "ma", "nent"]]
+      decoyChips: ["pro", "nant"]
     - id: w-manufacturer
       en: "manufacturer"
       ipa: "/ˌmænjəˈfæktʃərər/"
       ko: "제조사"
       icon: "gear"
       example: "Note the manufacturer for future imaging."
+      exKo: "향후 영상 촬영을 위해 제조사를 기록하세요."
+      cue: "이식물이나 기기를 만든 회사 — 나중에 영상 검사를 할 때 안전 여부를 알아보려고 적어 둔다"
+      tag: "기기"
+      distractorsEn: ["manuscript", "maintainer"]
+      distractorsKo: ["구매자", "사용자"]
+      chips: [["manu", "fac", "tur", "er"]]
+      decoyChips: ["men", "fit"]
     - id: w-future
       en: "future"
       ipa: "/ˈfjuːtʃər/"
       ko: "향후의"
       icon: "calendar"
       example: "Note the manufacturer for future imaging."
+      exKo: "향후 영상 촬영을 위해 제조사를 기록하세요."
+      cue: "지금이 아니라 앞으로 올 때를 가리키는 말"
+      tag: "기기"
+      distractorsEn: ["feature", "fixture"]
+      distractorsKo: ["과거의", "현재의"]
+      chips: [["fu", "ture"]]
+      decoyChips: ["fa", "tour"]
     - id: w-imaging
       en: "imaging"
       ipa: "/ˈɪmɪdʒɪŋ/"
       ko: "영상 촬영"
       icon: "monitor"
       example: "Note the manufacturer for future imaging."
+      exKo: "향후 영상 촬영을 위해 제조사를 기록하세요."
+      cue: "MRI나 CT처럼 몸속을 영상으로 찍는 검사를 두루 부르는 말"
+      tag: "기기"
+      distractorsEn: ["staging", "managing"]
+      distractorsKo: ["혈액 검사", "소변 검사"]
+      chips: [["im", "ag", "ing"]]
+      decoyChips: ["in", "eng"]
     - id: w-final
       en: "final"
       ipa: "/ˈfaɪnəl/"
       ko: "최종의"
       icon: "check"
       example: "Final count is correct, times two."
+      exKo: "최종 계수는 두 번 다 맞아요."
+      cue: "마지막으로 끝나고 나서 확정하는 것 — 수술 후 계수 앞에 붙는다"
+      tag: "계수"
+      distractorsEn: ["fiscal", "finite"]
+      distractorsKo: ["중간의", "예비의"]
+      chips: [["fi", "nal"]]
+      decoyChips: ["fin", "nail"]
     - id: w-count
       en: "count"
       ipa: "/kaʊnt/"
       ko: "계수"
       icon: "chartup"
       example: "Final count is correct, times two."
+      exKo: "최종 계수는 두 번 다 맞아요."
+      cue: "거즈와 바늘이 몸속에 남지 않았는지 수를 세어 맞추는 일"
+      tag: "계수"
+      distractorsEn: ["court", "mount"]
+      distractorsKo: ["세척", "소독"]
+      chips: [["count"]]
+      decoyChips: ["court", "cart"]
     - id: w-correct
       en: "correct"
       ipa: "/kəˈrɛkt/"
       ko: "맞는"
       icon: "check"
       example: "Final count is correct, times two."
+      exKo: "최종 계수는 두 번 다 맞아요."
+      cue: "센 수와 기록된 수가 어긋나지 않고 맞을 때 쓰는 말"
+      tag: "계수"
+      distractorsEn: ["current", "direct"]
+      distractorsKo: ["빠진", "남은"]
+      chips: [["cor", "rect"]]
+      decoyChips: ["cur", "direct"]
     - id: w-times
       en: "times"
       ipa: "/taɪmz/"
       ko: "~번(횟수)"
       icon: "chartup"
       example: "Final count is correct, times two."
+      exKo: "최종 계수는 두 번 다 맞아요."
+      cue: "계수를 몇 차례 했는지처럼 횟수를 셀 때 숫자 뒤에 붙는 말"
+      tag: "계수"
+      distractorsEn: ["tides", "timer"]
+      distractorsKo: ["~명(인원)", "~개(수량)"]
+      chips: [["times"]]
+      decoyChips: ["tides", "tomes"]
     - id: w-specimen
       en: "specimen"
       ipa: "/ˈspɛsɪmən/"
       ko: "검체"
       icon: "lab"
       example: "The specimen went to pathology, labeled and logged."
-    - id: w-go
-      en: "go"
-      ipa: "/ɡoʊ/"
-      ko: "가다"
-      icon: "plane"
-      example: "The specimen went to pathology, labeled and logged."
+      exKo: "검체는 라벨이 붙고 기록된 채 병리과로 갔어요."
+      cue: "수술 중 떼어 낸 조직을 병리 검사하려고 따로 담아 두는 것"
+      tag: "계수"
+      distractorsEn: ["spectrum", "specialty"]
+      distractorsKo: ["처방", "시약"]
+      chips: [["spec", "i", "men"]]
+      decoyChips: ["sec", "mean"]
     - id: w-pathology
       en: "pathology"
       ipa: "/pəˈθɑːlədʒi/"
       ko: "병리과"
       icon: "lab"
       example: "The specimen went to pathology, labeled and logged."
+      exKo: "검체는 라벨이 붙고 기록된 채 병리과로 갔어요."
+      cue: "떼어 낸 조직을 현미경으로 보고 어떤 병인지 판독하는 과"
+      tag: "계수"
+      distractorsEn: ["psychology", "pathogen"]
+      distractorsKo: ["피부과", "외과"]
+      chips: [["pa", "thol", "o", "gy"]]
+      decoyChips: ["par", "ogi"]
     - id: w-label
       en: "label"
       ipa: "/ˈleɪbəl/"
       ko: "라벨(표기하다)"
       icon: "pushpin"
       example: "The specimen went to pathology, labeled and logged."
+      exKo: "검체는 라벨이 붙고 기록된 채 병리과로 갔어요."
+      cue: "검체 용기에 환자 이름 같은 정보를 적어 붙이는 일, 또는 그 붙임표"
+      tag: "계수"
+      distractorsEn: ["level", "lapel"]
+      distractorsKo: ["(라벨을) 떼다", "(라벨을) 숨기다"]
+      chips: [["la", "bel"]]
+      decoyChips: ["lo", "bell"]
     - id: w-log
       en: "log"
       ipa: "/lɔːɡ/"
-      ko: "기록하다"
+      ko: "장부에 적다"
       icon: "pencil"
       example: "The specimen went to pathology, labeled and logged."
+      exKo: "검체는 라벨이 붙고 기록된 채 병리과로 갔어요."
+      cue: "검체가 어디로 언제 나갔는지 목록에 한 줄씩 남겨 추적하게 하는 일"
+      tag: "계수"
+      distractorsEn: ["lock", "lag"]
+      distractorsKo: ["읽어 주다", "서명하다"]
+      chips: [["log"]]
+      decoyChips: ["lock", "lag"]
     - id: w-requisition
       en: "requisition"
       ipa: "/ˌrɛkwɪˈzɪʃən/"
       ko: "의뢰서"
       icon: "board"
       example: "Confirm the specimen requisition matches."
+      exKo: "검체 의뢰서가 일치하는지 확인하세요."
+      cue: "병리과에 어떤 검사를 해 달라고 검체와 함께 보내는 요청 서식"
+      tag: "계수"
+      distractorsEn: ["acquisition", "registration"]
+      distractorsKo: ["청구서", "보험증"]
+      chips: [["re", "qui", "si", "tion"]]
+      decoyChips: ["ra", "sit"]
     - id: w-sponge
       en: "sponge"
       ipa: "/spʌndʒ/"
       ko: "거즈"
       icon: "bandage"
       example: "We counted the sponges and needles twice."
+      exKo: "거즈와 바늘을 두 번 세었어요."
+      cue: "수술 중 피와 체액을 닦고 막는 흡수성 천 — 몸속에 남지 않도록 수를 센다"
+      tag: "계수"
+      distractorsEn: ["sponsor", "splint"]
+      distractorsKo: ["붕대", "장갑"]
+      chips: [["sponge"]]
+      decoyChips: ["span", "gee"]
     - id: w-needle
       en: "needle"
       ipa: "/ˈniːdəl/"
       ko: "바늘"
       icon: "pushpin"
       example: "We counted the sponges and needles twice."
+      exKo: "거즈와 바늘을 두 번 세었어요."
+      cue: "봉합이나 주사에 쓰는 뾰족한 금속 — 몸속에 남지 않도록 수를 센다"
+      tag: "계수"
+      distractorsEn: ["noodle", "nozzle"]
+      distractorsKo: ["주사기", "메스"]
+      chips: [["nee", "dle"]]
+      decoyChips: ["net", "dull"]
     - id: w-twice
       en: "twice"
       ipa: "/twaɪs/"
       ko: "두 번"
       icon: "chartup"
       example: "We counted the sponges and needles twice."
-    - id: w-get
-      en: "get"
-      ipa: "/ɡɛt/"
-      ko: "구하다"
-      icon: "board"
-      example: "Let's get the interpreter on the line."
+      exKo: "거즈와 바늘을 두 번 세었어요."
+      cue: "같은 일을 두 번 되풀이한 횟수를 나타내는 말 — 계수를 두 번 했다고 할 때 쓴다"
+      tag: "계수"
+      distractorsEn: ["thrice", "once"]
+      distractorsKo: ["세 번", "한 번"]
+      chips: [["twice"]]
+      decoyChips: ["twin", "wise"]
     - id: w-interpreter
       en: "interpreter"
       ipa: "/ɪnˈtɜːrprɪtər/"
       ko: "통역사"
       icon: "mic"
       example: "Let's get the interpreter on the line."
+      exKo: "통역사를 전화로 연결합시다."
+      cue: "환자와 말이 통하지 않을 때 전화나 현장에서 말을 옮겨 주는 사람"
+      tag: "확인"
+      distractorsEn: ["interviewer", "interceptor"]
+      distractorsKo: ["보호자", "상담사"]
+      chips: [["in", "ter", "pret", "er"]]
+      decoyChips: ["en", "prit"]
     - id: w-ask
       en: "ask"
       ipa: "/æsk/"
       ko: "묻다"
       icon: "speech"
       example: "Ask her to confirm the surgery and site."
+      exKo: "수술과 부위를 확인해 달라고 물어보세요."
+      cue: "환자에게 확인해 달라고 청하거나 정보를 물을 때 쓰는 가장 기본 동사"
+      tag: "확인"
+      distractorsEn: ["bask", "mask"]
+      distractorsKo: ["대답하다", "가르치다"]
+      chips: [["ask"]]
+      decoyChips: ["task", "ash"]
     - id: w-surgery
       en: "surgery"
       ipa: "/ˈsɜːrdʒəri/"
       ko: "수술"
       icon: "scalpel"
       example: "Ask her to confirm the surgery and site."
+      exKo: "수술과 부위를 확인해 달라고 물어보세요."
+      cue: "환자가 오늘 받는 수술 자체를 가리키는 말 — 수술명과 부위를 함께 확인한다"
+      tag: "확인"
+      distractorsEn: ["surgeon", "sergeant"]
+      distractorsKo: ["마취", "회복"]
+      chips: [["sur", "gery"]]
+      decoyChips: ["sir", "gear"]
     - id: w-repeat
       en: "repeat"
       ipa: "/rɪˈpiːt/"
       ko: "다시 말하다"
       icon: "speaker"
       example: "Have her repeat it back through the interpreter."
+      exKo: "통역사를 통해 다시 말해 보도록 하세요."
+      cue: "환자가 들은 내용을 자기 입으로 되풀이하게 해서 이해했는지 보는 일"
+      tag: "확인"
+      distractorsEn: ["repeal", "repent"]
+      distractorsKo: ["생략하다", "정정하다"]
+      chips: [["re", "peat"]]
+      decoyChips: ["rep", "beat"]
     - id: w-through
       en: "through"
       ipa: "/θruː/"
       ko: "~을 통해"
       icon: "board"
       example: "Have her repeat it back through the interpreter."
+      exKo: "통역사를 통해 다시 말해 보도록 하세요."
+      cue: "통역사가 사이에서 말을 옮기는 경로를 가리킬 때 붙는 말"
+      tag: "확인"
+      distractorsEn: ["throughout", "toward"]
+      distractorsKo: ["~없이", "~대신"]
+      chips: [["through"]]
+      decoyChips: ["tr", "ugh"]
     - id: w-say
       en: "say"
       ipa: "/seɪ/"
       ko: "말하다"
       icon: "speech"
       example: "Ask her to say the surgery site back to us."
+      exKo: "수술 부위를 다시 말해 보라고 해 주세요."
+      cue: "환자에게 직접 입으로 말해 보라고 시킬 때 쓰는 가장 기본 동사"
+      tag: "확인"
+      distractorsEn: ["saw", "sway"]
+      distractorsKo: ["적다", "숨기다"]
+      chips: [["say"]]
+      decoyChips: ["saw", "sag"]
     - id: w-gap
       en: "gap"
       ipa: "/ɡæp/"
       ko: "빠진 부분"
       icon: "magnify"
       example: "There's a gap, no mention of her blood thinners."
+      exKo: "빠진 부분이 있어요, 혈액희석제 언급이 없어요."
+      cue: "있어야 할 정보가 인계에서 빠져 있는 자리"
+      tag: "오류"
+      distractorsEn: ["gasp", "cap"]
+      distractorsKo: ["중복된 곳", "지운 곳"]
+      chips: [["gap"]]
+      decoyChips: ["gasp", "cap"]
     - id: w-mention
       en: "mention"
       ipa: "/ˈmɛnʃən/"
       ko: "언급하다"
       icon: "speech"
       example: "There's a gap, no mention of her blood thinners."
+      exKo: "빠진 부분이 있어요, 혈액희석제 언급이 없어요."
+      cue: "어떤 것에 대해 한마디라도 말하거나 적어 두는 일 — 인계에 없으면 빠졌다고 본다"
+      tag: "오류"
+      distractorsEn: ["mansion", "motion"]
+      distractorsKo: ["부인하다", "반복하다"]
+      chips: [["men", "tion"]]
+      decoyChips: ["man", "shun"]
     - id: w-thinner
       en: "blood thinner"
       ipa: "/blʌd ˈθɪnər/"
       ko: "혈액희석제"
       icon: "pill"
       example: "There's a gap, no mention of her blood thinners."
+      exKo: "빠진 부분이 있어요, 혈액희석제 언급이 없어요."
+      cue: "피를 묽게 해서 굳지 않게 하는 약 — 수술 전에 중단했는지 꼭 확인한다"
+      tag: "오류"
+      distractorsEn: ["blood sugar", "blood product"]
+      distractorsKo: ["혈당 강하제", "혈압 강하제"]
+      chips: [["blood"], ["thin", "ner"]]
+      decoyChips: ["flood", "tin"]
     - id: w-hold
       en: "hold"
       ipa: "/hoʊld/"
       ko: "보류하다"
       icon: "shield"
       example: "When was the last dose held?"
+      exKo: "마지막 용량은 언제 보류됐나요?"
+      cue: "정해진 약을 일정 기간 주지 않고 멈춰 두는 일"
+      tag: "오류"
+      distractorsEn: ["fold", "mold"]
+      distractorsKo: ["시작하다", "늘리다"]
+      chips: [["hold"]]
+      decoyChips: ["fold", "hole"]
     - id: w-proceed
       en: "proceed"
       ipa: "/prəˈsiːd/"
       ko: "진행하다"
-      icon: board
+      icon: "board"
       example: "Let's not proceed until that's clarified."
+      exKo: "그게 확실해질 때까지 진행하지 맙시다."
+      cue: "확인을 마치고 수술이나 다음 단계로 넘어가는 일"
+      tag: "오류"
+      distractorsEn: ["precede", "produce"]
+      distractorsKo: ["중단하다", "되돌아가다"]
+      chips: [["pro", "ceed"]]
+      decoyChips: ["per", "seed"]
     - id: w-until
       en: "until"
       ipa: "/ənˈtɪl/"
       ko: "~할 때까지"
       icon: "calendar"
       example: "Let's not proceed until that's clarified."
+      exKo: "그게 확실해질 때까지 진행하지 맙시다."
+      cue: "어떤 일이 끝나야 다음으로 넘어간다고 할 때 붙이는 말 — 확인 전에는 진행하지 않는다는 뜻으로 쓴다"
+      tag: "오류"
+      distractorsEn: ["since", "once"]
+      distractorsKo: ["~한 뒤부터", "~하는 대신"]
+      chips: [["un", "til"]]
+      decoyChips: ["in", "tail"]
     - id: w-anticoagulation
       en: "anticoagulation"
       ipa: "/ˌæntikoʊˌæɡjəˈleɪʃən/"
       ko: "항응고 요법"
       icon: "pill"
       example: "I don't see her anticoagulation mentioned anywhere."
+      exKo: "항응고제에 대한 언급이 어디에도 안 보여요."
+      cue: "피가 굳는 것을 막으려고 쓰는 약물 치료 — 수술 전 출혈 위험 때문에 꼭 물어본다"
+      tag: "오류"
+      distractorsEn: ["anticipation", "articulation"]
+      distractorsKo: ["항생제 요법", "항구토 요법"]
+      chips: [["anti", "coag", "u", "lation"]]
+      decoyChips: ["ante", "cog"]
     - id: w-call
       en: "call"
       ipa: "/kɔːl/"
       ko: "전화하다"
       icon: "mic"
       example: "Let's call and fill the gap before we proceed."
+      exKo: "진행하기 전에 전화해서 빈 부분을 채웁시다."
+      cue: "빠진 정보를 직접 물어보려고 다른 곳에 연락하는 일"
+      tag: "오류"
+      distractorsEn: ["cull", "haul"]
+      distractorsKo: ["문자 보내다", "방문하다"]
+      chips: [["call"]]
+      decoyChips: ["calf", "tall"]
     - id: w-fill
       en: "fill"
       ipa: "/fɪl/"
       ko: "채우다"
       icon: "board"
       example: "Let's call and fill the gap before we proceed."
+      exKo: "진행하기 전에 전화해서 빈 부분을 채웁시다."
+      cue: "비어 있는 칸에 필요한 내용을 채워 넣는 일"
+      tag: "오류"
+      distractorsEn: ["fell", "fall"]
+      distractorsKo: ["비우다", "섞다"]
+      chips: [["fill"]]
+      decoyChips: ["fell", "file"]
     - id: w-unstable
       en: "unstable"
       ipa: "/ʌnˈsteɪbəl/"
       ko: "불안정한"
       icon: "siren"
       example: "The unstable patient's handoff goes first."
+      exKo: "불안정한 환자의 인계가 먼저예요."
+      cue: "활력징후가 계속 흔들리고 바로 나빠질 수 있는 상태 — 인계에서 가장 먼저 다루는 환자"
+      tag: "우선"
+      distractorsEn: ["unusable", "unsuitable"]
+      distractorsKo: ["탈수된", "안정된"]
+      chips: [["un", "sta", "ble"]]
+      decoyChips: ["in", "bale"]
     - id: w-stagger
       en: "stagger"
       ipa: "/ˈstæɡər/"
       ko: "시차를 두다"
       icon: "calendar"
       example: "Let's stagger these so nothing gets rushed."
+      exKo: "서두르지 않도록 시차를 둡시다."
+      cue: "여러 일을 한꺼번에 몰지 않고 시간 간격을 두고 나눠 하는 일"
+      tag: "우선"
+      distractorsEn: ["swagger", "stagnate"]
+      distractorsKo: ["미리 하다", "한꺼번에 하다"]
+      chips: [["stag", "ger"]]
+      decoyChips: ["sag", "gear"]
     - id: w-rush
       en: "rush"
       ipa: "/rʌʃ/"
       ko: "서두르다"
-      icon: board
+      icon: "board"
       example: "Let's stagger these so nothing gets rushed."
+      exKo: "서두르지 않도록 시차를 둡시다."
+      cue: "시간에 쫓겨 필요한 확인을 거르고 급하게 처리하는 일"
+      tag: "우선"
+      distractorsEn: ["rust", "brush"]
+      distractorsKo: ["미루다", "쉬다"]
+      chips: [["rush"]]
+      decoyChips: ["rust", "brush"]
     - id: w-routine
       en: "routine"
       ipa: "/ruːˈtiːn/"
       ko: "일상적인"
       icon: "board"
       example: "Who can take the routine transfer?"
+      exKo: "일반 전동은 누가 맡을 수 있나요?"
+      cue: "응급이 아니고 늘 하던 대로 처리하는 일을 꾸미는 말"
+      tag: "우선"
+      distractorsEn: ["rotating", "remote"]
+      distractorsKo: ["응급의", "특별한"]
+      chips: [["rou", "tine"]]
+      decoyChips: ["row", "tin"]
     - id: w-transfer
       en: "transfer"
       ipa: "/ˈtrænsfɜːr/"
       ko: "전동"
       icon: "plane"
       example: "Who can take the routine transfer?"
+      exKo: "일반 전동은 누가 맡을 수 있나요?"
+      cue: "환자를 한 병동이나 부서에서 다른 곳으로 옮기는 일"
+      tag: "우선"
+      distractorsEn: ["transform", "transplant"]
+      distractorsKo: ["입원", "퇴원"]
+      chips: [["trans", "fer"]]
+      decoyChips: ["tran", "fur"]
     - id: w-focus
       en: "focus"
       ipa: "/ˈfoʊkəs/"
       ko: "집중하다"
       icon: "magnify"
       example: "I'll take the routine transfer so you can focus on her."
+      exKo: "제가 일반 전동을 맡을 테니 저 환자에게 집중하세요."
+      cue: "다른 일에 신경 쓰지 않고 한 환자에게 주의를 모으는 일"
+      tag: "우선"
+      distractorsEn: ["fuss", "foster"]
+      distractorsKo: ["쉬다", "떠나다"]
+      chips: [["fo", "cus"]]
+      decoyChips: ["fa", "bus"]
     - id: w-icu
       en: "ICU"
       ipa: "/ˌaɪ siː ˈjuː/"
       ko: "중환자실(ICU)"
       icon: "hospital"
       example: "Situation, unstable post-op, heading to the ICU now."
+      exKo: "상황: 불안정한 수술 후 환자, 지금 중환자실로 이동해요."
+      cue: "생명이 위태로운 환자를 집중해서 돌보는 병동을 알파벳 세 글자로 줄인 말"
+      tag: "우선"
+      distractorsEn: ["CCU", "ICE"]
+      distractorsKo: ["수술실(OR)", "응급실(ER)"]
+      chips: [["ICU"]]
+      decoyChips: ["CCU", "ICE"]
     - id: w-active
       en: "active"
       ipa: "/ˈæktɪv/"
       ko: "투여 중인"
       icon: "pill"
       example: "Active drips, secured airway, two units hung."
+      exKo: "점적 약물이 들어가고 있고, 기도는 확보됐고, 혈액 두 팩을 걸었어요."
+      cue: "지금 실제로 들어가고 있는 약이나 수액을 꾸미는 말"
+      tag: "우선"
+      distractorsEn: ["actual", "acting"]
+      distractorsKo: ["중단된", "예정된"]
+      chips: [["ac", "tive"]]
+      decoyChips: ["ec", "tide"]
     - id: w-secure
       en: "secure"
       ipa: "/sɪˈkjʊr/"
       ko: "확보하다"
       icon: "shield"
       example: "Active drips, secured airway, two units hung."
+      exKo: "점적 약물이 들어가고 있고, 기도는 확보됐고, 혈액 두 팩을 걸었어요."
+      cue: "기도나 라인이 빠지거나 움직이지 않게 단단히 해 둔 상태 — 응급 이송 전에 짚는다"
+      tag: "우선"
+      distractorsEn: ["secret", "severe"]
+      distractorsKo: ["해제하다", "교체하다"]
+      chips: [["se", "cure"]]
+      decoyChips: ["sea", "cue"]
     - id: w-unit
       en: "unit"
       ipa: "/ˈjuːnɪt/"
       ko: "단위(수혈 팩)"
       icon: "siren"
       example: "Active drips, secured airway, two units hung."
+      exKo: "점적 약물이 들어가고 있고, 기도는 확보됐고, 혈액 두 팩을 걸었어요."
+      cue: "혈액 한 팩을 셀 때 숫자 뒤에 붙는 말 — 수혈을 몇 개 했는지 말할 때"
+      tag: "우선"
+      distractorsEn: ["union", "onion"]
+      distractorsKo: ["용량(혈액량)", "번호(수혈 팩)"]
+      chips: [["unit"]]
+      decoyChips: ["union", "unite"]
     - id: w-hang
       en: "hang"
       ipa: "/hæŋ/"
       ko: "(수액을) 걸다"
       icon: "pill"
       example: "Active drips, secured airway, two units hung."
+      exKo: "점적 약물이 들어가고 있고, 기도는 확보됐고, 혈액 두 팩을 걸었어요."
+      cue: "수혈 팩이나 수액 백을 폴대에 매달아 들어가게 하는 일"
+      tag: "우선"
+      distractorsEn: ["hand", "bang"]
+      distractorsKo: ["(수액을) 떼다", "(수액을) 섞다"]
+      chips: [["hang"]]
+      decoyChips: ["hand", "hung"]
     - id: w-critical
       en: "critical"
       ipa: "/ˈkrɪtɪkəl/"
       ko: "중요한"
       icon: "star"
       example: "Read back the critical items only."
+      exKo: "중요한 항목만 되읽어 주세요."
+      cue: "빠뜨리면 환자 안전에 바로 영향을 주는 것을 꾸며 주는 말"
+      tag: "우선"
+      distractorsEn: ["typical", "clinical"]
+      distractorsKo: ["사소한", "일반적인"]
+      chips: [["crit", "i", "cal"]]
+      decoyChips: ["cut", "kal"]
     - id: w-item
       en: "item"
       ipa: "/ˈaɪtəm/"
-      ko: "항목"
+      ko: "사항"
       icon: "board"
       example: "Read back the critical items only."
-    - id: w-only
-      en: "only"
-      ipa: "/ˈoʊnli/"
-      ko: "~만"
-      icon: "board"
-      example: "Read back the critical items only."
-    - id: w-now
-      en: "now"
-      ipa: "/naʊ/"
-      ko: "지금"
-      icon: "calendar"
-      example: "Situation, unstable post-op, heading to the ICU now."
+      exKo: "중요한 항목만 되읽어 주세요."
+      cue: "되읽기 할 때 하나씩 짚어 가는 낱개의 내용"
+      tag: "위기"
+      distractorsEn: ["iron", "stem"]
+      distractorsKo: ["분량", "날짜"]
+      chips: [["item"]]
+      decoyChips: ["iron", "stem"]
     - id: w-move
       en: "move"
       ipa: "/muːv/"
       ko: "움직이다"
-      icon: board
+      icon: "board"
       example: "Nothing moves until each item is confirmed."
+      exKo: "각 항목이 확인될 때까지 아무것도 움직이지 않아요."
+      cue: "환자나 장비가 있던 자리에서 다른 곳으로 옮겨 가는 일"
+      tag: "위기"
+      distractorsEn: ["mope", "mow"]
+      distractorsKo: ["고정하다", "취소하다"]
+      chips: [["move"]]
+      decoyChips: ["mode", "movie"]
     - id: w-later
       en: "later"
       ipa: "/ˈleɪtər/"
       ko: "나중에"
       icon: "calendar"
       example: "She's unstable, so we're moving now, not later."
-    - id: w-skip
-      en: "skip"
-      ipa: "/skɪp/"
-      ko: "건너뛰다"
-      icon: board
-      example: "Just confirm the critical drips, skip the rest for now."
+      exKo: "환자가 불안정해서 나중이 아니라 지금 바로 이동해요."
+      cue: "지금이 아니라 조금 뒤로 미룰 때 쓰는 말"
+      tag: "우선"
+      distractorsEn: ["sooner", "earlier"]
+      distractorsKo: ["곧바로", "이미"]
+      chips: [["la", "ter"]]
+      decoyChips: ["lat", "tear"]
     - id: w-rest
       en: "rest"
       ipa: "/rɛst/"
       ko: "나머지"
       icon: "board"
-      example: "Just confirm the critical drips, skip the rest for now."
+      example: "Confirm the critical drips now, and we'll cover the rest at the bedside."
+      exKo: "지금은 중요한 약물을 확인하고, 나머지는 침상에서 이어서 넘길게요."
+      cue: "중요한 것을 먼저 다루고 남은 것들 전부 — 이송 뒤 침상에서 이어서 넘긴다"
+      tag: "우선"
+      distractorsEn: ["rust", "west"]
+      distractorsKo: ["처음", "전체"]
+      chips: [["rest"]]
+      decoyChips: ["rust", "nest"]
     - id: w-pressure
       en: "pressure"
       ipa: "/ˈprɛʃər/"
       ko: "혈압"
       icon: "monitor"
       example: "Her pressure's labile, keep the pressor titrating."
+      exKo: "혈압이 불안정하게 변동하니 승압제를 계속 조절하세요."
+      cue: "동맥 벽이 받는 힘을 활력징후로 말할 때 쓰는 말"
+      tag: "우선"
+      distractorsEn: ["pleasure", "pressing"]
+      distractorsKo: ["체온", "체중"]
+      chips: [["pres", "sure"]]
+      decoyChips: ["pleas", "shore"]
     - id: w-labile
       en: "labile"
       ipa: "/ˈleɪbaɪl/"
       ko: "불안정하게 변동하는"
       icon: "monitor"
       example: "Her pressure's labile, keep the pressor titrating."
+      exKo: "혈압이 불안정하게 변동하니 승압제를 계속 조절하세요."
+      cue: "수치가 한 방향으로 가지 않고 오르내리며 흔들리는 상태를 가리키는 임상 용어"
+      tag: "우선"
+      distractorsEn: ["fragile", "liable"]
+      distractorsKo: ["꾸준히 상승하는", "서서히 하강하는"]
+      chips: [["la", "bile"]]
+      decoyChips: ["lo", "bill"]
     - id: w-pressor
       en: "pressor"
       ipa: "/ˈprɛsər/"
       ko: "승압제"
       icon: "pill"
       example: "Her pressure's labile, keep the pressor titrating."
+      exKo: "혈압이 불안정하게 변동하니 승압제를 계속 조절하세요."
+      cue: "떨어진 혈압을 끌어올리려고 점적으로 주는 약"
+      tag: "우선"
+      distractorsEn: ["processor", "professor"]
+      distractorsKo: ["진정제", "이뇨제"]
+      chips: [["pres", "sor"]]
+      decoyChips: ["press", "sir"]
     - id: w-titrate
       en: "titrate"
       ipa: "/ˈtaɪtreɪt/"
       ko: "용량을 조절하다"
       icon: "gear"
       example: "Her pressure's labile, keep the pressor titrating."
+      exKo: "혈압이 불안정하게 변동하니 승압제를 계속 조절하세요."
+      cue: "환자의 반응을 보며 약의 속도나 용량을 조금씩 올리거나 내리는 일"
+      tag: "우선"
+      distractorsEn: ["irritate", "tolerate"]
+      distractorsKo: ["용량을 고정하다", "용량을 중단하다"]
+      chips: [["ti", "trate"]]
+      decoyChips: ["tri", "rate"]
     - id: w-disconnect
       en: "disconnect"
       ipa: "/ˌdɪskəˈnɛkt/"
       ko: "연결을 끊다"
       icon: "gear"
       example: "Let's not disconnect anything mid-report."
+      exKo: "인계 도중에는 아무것도 연결 해제하지 맙시다."
+      cue: "라인이나 장비의 연결을 풀어서 떼어 내는 일"
+      tag: "우선"
+      distractorsEn: ["reconnect", "disinfect"]
+      distractorsKo: ["연결하다", "교체하다"]
+      chips: [["dis", "con", "nect"]]
+      decoyChips: ["de", "neck"]
     - id: w-stay
       en: "stay"
       ipa: "/steɪ/"
       ko: "머무르다"
-      icon: board
+      icon: "board"
       example: "I'll stay until you're comfortable with her."
+      exKo: "선생님이 이 환자를 맡는 게 괜찮아질 때까지 곁에 있을게요."
+      cue: "자리를 뜨지 않고 환자 곁에 그대로 있는 일"
+      tag: "우선"
+      distractorsEn: ["stray", "stall"]
+      distractorsKo: ["떠나다", "돌아오다"]
+      chips: [["stay"]]
+      decoyChips: ["stray", "say"]
     - id: w-comfortable
       en: "comfortable"
       ipa: "/ˈkʌmftərbəl/"
       ko: "편안한"
-      icon: board
+      icon: "board"
       example: "I'll stay until you're comfortable with her."
+      exKo: "선생님이 이 환자를 맡는 게 괜찮아질 때까지 곁에 있을게요."
+      cue: "새 환자를 맡고도 불안하지 않고 마음이 놓인 상태"
+      tag: "우선"
+      distractorsEn: ["comparable", "conformable"]
+      distractorsKo: ["불안한", "피곤한"]
+      chips: [["com", "fort", "a", "ble"]]
+      decoyChips: ["cam", "port"]
     - id: w-tell
       en: "tell"
       ipa: "/tɛl/"
-      ko: "말하다"
+      ko: "알려 주다"
       icon: "speech"
       example: "What you told me conflicts with her orders."
+      exKo: "말씀하신 내용이 처방과 상충해요."
+      cue: "들은 내용이나 알아야 할 것을 상대에게 말로 전하는 동사 — 인계에서 누가 무엇을 말했는지 짚을 때도 쓴다"
+      tag: "오류"
+      distractorsEn: ["yell", "sell"]
+      distractorsKo: ["감추다", "되묻다"]
+      chips: [["tell"]]
+      decoyChips: ["tall", "till"]
     - id: w-conflict
       en: "conflict"
       ipa: "/ˈkɑːnflɪkt/"
       ko: "상충하다"
       icon: "magnify"
       example: "What you told me conflicts with her orders."
+      exKo: "말씀하신 내용이 처방과 상충해요."
+      cue: "두 가지 내용이 서로 맞지 않고 부딪히는 것"
+      tag: "오류"
+      distractorsEn: ["conflate", "confide"]
+      distractorsKo: ["부합하다", "반복하다"]
+      chips: [["con", "flict"]]
+      decoyChips: ["can", "flip"]
     - id: w-mismatch
       en: "mismatch"
       ipa: "/ˌmɪsˈmætʃ/"
       ko: "불일치하다"
       icon: "magnify"
       example: "We can't proceed on mismatched information."
+      exKo: "정보가 불일치하는 상태로는 진행할 수 없어요."
+      cue: "맞아야 할 두 정보가 서로 어긋나 있는 상태"
+      tag: "오류"
+      distractorsEn: ["mistaken", "misplace"]
+      distractorsKo: ["적합하다", "해당하다"]
+      chips: [["mis", "match"]]
+      decoyChips: ["mix", "watch"]
     - id: w-information
       en: "information"
       ipa: "/ˌɪnfərˈmeɪʃən/"
       ko: "정보"
       icon: "board"
       example: "We can't proceed on mismatched information."
+      exKo: "정보가 불일치하는 상태로는 진행할 수 없어요."
+      cue: "인계로 주고받는 알레르기·금식 같은 내용을 두루 가리키는 말"
+      tag: "오류"
+      distractorsEn: ["formation", "confirmation"]
+      distractorsKo: ["지시", "보고"]
+      chips: [["in", "for", "ma", "tion"]]
+      decoyChips: ["on", "ten"]
     - id: w-reconcile
       en: "reconcile"
       ipa: "/ˈrɛkənsaɪl/"
       ko: "대조해 맞추다"
       icon: "magnify"
       example: "Let's reconcile the chart before anything else."
-    - id: w-else
-      en: "else"
-      ipa: "/ɛls/"
-      ko: "그 밖의"
-      icon: "board"
-      example: "Let's reconcile the chart before anything else."
-    - id: w-thing
-      en: "thing"
-      ipa: "/θɪŋ/"
-      ko: "것"
-      icon: "board"
-      example: "Her chart says one thing and you're telling me another."
-    - id: w-another
-      en: "another"
-      ipa: "/əˈnʌðər/"
-      ko: "다른 것"
-      icon: "board"
-      example: "Her chart says one thing and you're telling me another."
+      exKo: "다른 무엇보다 먼저 차트를 대조해서 맞춥시다."
+      cue: "서로 다른 두 기록을 비교해서 하나로 맞춰 놓는 일"
+      tag: "오류"
+      distractorsEn: ["recognize", "reconsider"]
+      distractorsKo: ["분리하다", "폐기하다"]
+      chips: [["re", "con", "cile"]]
+      decoyChips: ["rick", "tile"]
     - id: w-significant
       en: "significant"
       ipa: "/sɪɡˈnɪfɪkənt/"
       ko: "심각한"
       icon: "siren"
       example: "We had significant bleeding that we controlled."
+      exKo: "상당한 출혈이 있었지만 조절했어요."
+      cue: "무시하기 어려울 만큼 정도가 큰 것을 꾸며 주는 말"
+      tag: "오류"
+      distractorsEn: ["magnificent", "signified"]
+      distractorsKo: ["경미한", "일시적인"]
+      chips: [["sig", "nif", "i", "cant"]]
+      decoyChips: ["sag", "nef"]
     - id: w-bleeding
-      en: "bleed"
-      ipa: "/bliːd/"
-      ko: "출혈되다"
+      en: "bleeding"
+      ipa: "/ˈbliːdɪŋ/"
+      ko: "출혈"
       icon: "siren"
       example: "We had significant bleeding that we controlled."
+      exKo: "상당한 출혈이 있었지만 조절했어요."
+      cue: "혈관에서 피가 새어 나오는 일을 가리키는 명사 — 수술 중 합병증으로 인계에 자주 나온다"
+      tag: "오류"
+      distractorsEn: ["breeding", "blending"]
+      distractorsKo: ["응고", "부종"]
+      chips: [["bleed", "ing"]]
+      decoyChips: ["blend", "ink"]
     - id: w-response
       en: "response"
       ipa: "/rɪˈspɑːns/"
-      ko: "대응"
+      ko: "치료 반응"
       icon: "board"
       example: "Here's what we did and the response."
+      exKo: "저희가 한 처치와 그에 대한 반응이에요."
+      cue: "처치를 한 뒤 환자 몸에 나타난 변화 — 합병증 인계에서 '무엇을 했는지' 다음에 붙여 말한다"
+      tag: "오류"
+      distractorsEn: ["resource", "resort"]
+      distractorsKo: ["원인", "위험"]
+      chips: [["re", "sponse"]]
+      decoyChips: ["ra", "spouse"]
     - id: w-watch
       en: "watch"
       ipa: "/wɑːtʃ/"
       ko: "지켜보다"
       icon: "magnify"
       example: "Watch closely for signs it recurs."
+      exKo: "재발 징후가 있는지 자세히 지켜보세요."
+      cue: "눈을 떼지 않고 환자 상태가 변하는지 살펴보는 일"
+      tag: "오류"
+      distractorsEn: ["wash", "wait"]
+      distractorsKo: ["외면하다", "기억하다"]
+      chips: [["watch"]]
+      decoyChips: ["wash", "wat"]
     - id: w-closely
       en: "closely"
       ipa: "/ˈkloʊsli/"
       ko: "자세히"
       icon: "magnify"
       example: "Watch closely for signs it recurs."
+      exKo: "재발 징후가 있는지 자세히 지켜보세요."
+      cue: "대충 보지 않고 가까이서 세심하게 보는 방식을 꾸며 주는 말"
+      tag: "오류"
+      distractorsEn: ["loosely", "cleanly"]
+      distractorsKo: ["대충", "가끔"]
+      chips: [["close", "ly"]]
+      decoyChips: ["clothe", "my"]
     - id: w-sign
       en: "sign"
       ipa: "/saɪn/"
       ko: "징후"
       icon: "siren"
       example: "Watch closely for signs it recurs."
+      exKo: "재발 징후가 있는지 자세히 지켜보세요."
+      cue: "문제가 다시 생기려 한다는 걸 알려 주는 몸의 변화 — 지켜볼 대상"
+      tag: "오류"
+      distractorsEn: ["sigh", "sine"]
+      distractorsKo: ["원인", "결과"]
+      chips: [["sign"]]
+      decoyChips: ["sing", "sigh"]
     - id: w-recur
       en: "recur"
       ipa: "/rɪˈkɜːr/"
       ko: "재발하다"
       icon: "siren"
       example: "Watch closely for signs it recurs."
+      exKo: "재발 징후가 있는지 자세히 지켜보세요."
+      cue: "한 번 잡힌 문제가 시간이 지나 다시 생기는 일"
+      tag: "오류"
+      distractorsEn: ["occur", "incur"]
+      distractorsKo: ["호전되다", "전이되다"]
+      chips: [["re", "cur"]]
+      decoyChips: ["ra", "cure"]
     - id: w-drug
       en: "drug"
       ipa: "/drʌɡ/"
       ko: "약물"
       icon: "pill"
       example: "Her allergy wasn't passed along and she got the drug."
+      exKo: "알레르기가 전달되지 않아서 그 약을 투여받았어요."
+      cue: "환자에게 주거나 알레르기를 일으킬 수 있는 약을 두루 가리키는 말"
+      tag: "오류"
+      distractorsEn: ["drag", "drum"]
+      distractorsKo: ["음식", "수액"]
+      chips: [["drug"]]
+      decoyChips: ["drag", "rug"]
     - id: w-manage
       en: "manage"
       ipa: "/ˈmænɪdʒ/"
       ko: "관리하다"
       icon: "gear"
       example: "Let's manage the patient first, then report it."
+      exKo: "환자를 먼저 안정시키고 그다음 보고합시다."
+      cue: "문제가 생긴 환자를 안정되도록 돌보고 수습하는 일"
+      tag: "오류"
+      distractorsEn: ["damage", "massage"]
+      distractorsKo: ["방치하다", "이송하다"]
+      chips: [["man", "age"]]
+      decoyChips: ["men", "ace"]
     - id: w-process
       en: "process"
       ipa: "/ˈprɑːsɛs/"
       ko: "절차"
       icon: "gear"
       example: "We need a handoff process fix so this can't repeat."
+      exKo: "이런 일이 되풀이되지 않도록 인계 절차를 고쳐야 해요."
+      cue: "인계가 어떤 단계와 방식으로 이뤄지는지를 정해 놓은 일의 순서"
+      tag: "오류"
+      distractorsEn: ["progress", "profile"]
+      distractorsKo: ["순번", "담당"]
+      chips: [["pro", "cess"]]
+      decoyChips: ["per", "cease"]
     - id: w-fix
       en: "fix"
       ipa: "/fɪks/"
       ko: "고치다"
       icon: "gear"
       example: "We need a handoff process fix so this can't repeat."
+      exKo: "이런 일이 되풀이되지 않도록 인계 절차를 고쳐야 해요."
+      cue: "잘못된 것을 바로잡아 다시 생기지 않게 하는 일"
+      tag: "오류"
+      distractorsEn: ["mix", "fax"]
+      distractorsKo: ["깨뜨리다", "미루다"]
+      chips: [["fix"]]
+      decoyChips: ["fox", "fit"]
     - id: w-reaction
       en: "reaction"
       ipa: "/riˈækʃən/"
       ko: "반응"
       icon: "siren"
       example: "Watch her closely for a reaction to the drug."
+      exKo: "약물 반응이 있는지 자세히 관찰하세요."
+      cue: "약을 투여한 뒤 몸에 나타나는 변화 — 알레르기 징후를 지켜볼 때 쓴다"
+      tag: "오류"
+      distractorsEn: ["reduction", "relaxation"]
+      distractorsKo: ["원인", "치료"]
+      chips: [["re", "ac", "tion"]]
+      decoyChips: ["ra", "shun"]
     - id: w-epi
       en: "epi"
       ipa: "/ˈɛpi/"
       ko: "에피네프린(약칭)"
       icon: "pill"
-      example: "Epi drip at ten, read that back to me."
+      example: "Epi drip at ten micrograms a minute, read that back to me."
+      exKo: "에피 점적은 분당 10마이크로그램이에요, 저에게 되읽어 주세요."
+      cue: "심정지나 중증 알레르기에 쓰는 약을 짧게 줄여 부르는 말"
+      tag: "위기"
+      distractorsEn: ["EPO", "levo"]
+      distractorsKo: ["헤파린(약칭)", "인슐린(약칭)"]
+      chips: [["epi"]]
+      decoyChips: ["EPO", "ape"]
 - theme: core-language-or
   words:
     - id: w-professional
@@ -34487,1260 +35625,2418 @@
       ko: "안내하다"
       icon: "compass"
       example: "Let me walk you through what happens step by step."
+      exKo: "무슨 일이 일어날지 단계별로 안내해 드릴게요."
+      cue: "처음 겪는 사람 곁에서 순서를 하나씩 짚으며 길을 이끌듯 설명할 때"
+      tag: "절차·순서"
+      distractorsEn: ["wait", "work"]
+      distractorsKo: ["보고하다", "요약하다"]
+      chips: [["walk"]]
+      decoyChips: ["talk"]
     - id: w-happen
       en: "happen"
       ipa: "/ˈhæpən/"
       ko: "일어나다"
       icon: "gear"
       example: "Let me walk you through what happens step by step."
+      exKo: "무슨 일이 일어날지 단계별로 안내해 드릴게요."
+      cue: "앞으로 벌어질 일을 설명하거나 '무슨 …가 있나요?' 하고 물을 때"
+      tag: "절차·순서"
+      distractorsEn: ["appear", "handle"]
+      distractorsKo: ["사라지다", "이어지다"]
+      chips: [["hap", "pen"]]
+      decoyChips: ["pin"]
     - id: w-step
       en: "step"
       ipa: "/stɛp/"
       ko: "단계"
       icon: "pushpin"
       example: "Let me walk you through what happens step by step."
-    - id: w-take
-      en: "take"
-      ipa: "/teɪk/"
-      ko: "데려가다"
-      icon: "compass"
-      example: "First we'll take you back, then the anesthesia team will get you comfortable."
+      exKo: "무슨 일이 일어날지 단계별로 안내해 드릴게요."
+      cue: "한 걸음씩 나아가듯 일의 마디를 하나씩 셀 때"
+      tag: "절차·순서"
+      distractorsEn: ["stem", "steep"]
+      distractorsKo: ["시작", "속도"]
+      chips: [["step"]]
+      decoyChips: ["stem"]
     - id: w-back
       en: "back"
       ipa: "/bæk/"
       ko: "안쪽으로"
       icon: "compass"
       example: "First we'll take you back, then the anesthesia team will get you comfortable."
+      exKo: "먼저 안으로 모시고, 그다음 마취팀이 편안하게 해 드릴 거예요."
+      cue: "대기 구역에서 수술 구역 깊숙이 들어가는 방향을 가리킬 때"
+      tag: "절차·순서"
+      distractorsEn: ["aside", "ahead"]
+      distractorsKo: ["바깥으로", "위쪽으로"]
+      chips: [["back"]]
+      decoyChips: ["pack"]
     - id: w-anesthesia
       en: "anesthesia"
       ipa: "/ˌænəsˈθiːʒə/"
       ko: "마취"
       icon: "pill"
       example: "First we'll take you back, then the anesthesia team will get you comfortable."
+      exKo: "먼저 안으로 모시고, 그다음 마취팀이 편안하게 해 드릴 거예요."
+      cue: "수술하는 동안 아픔 없이 잠들도록 약으로 관리하는 전문 분야"
+      tag: "마취·안전"
+      distractorsEn: ["analgesia", "amnesia"]
+      distractorsKo: ["진통", "수혈"]
+      chips: [["an", "es", "the", "sia"]]
+      decoyChips: ["in", "thy"]
     - id: w-team
       en: "team"
       ipa: "/tiːm/"
       ko: "팀"
       icon: "board"
       example: "The team is finishing the case before yours right now."
+      exKo: "지금 팀이 환자님 앞 수술을 마무리하고 있어요."
+      cue: "같은 일을 나눠 맡아 함께 움직이는 의료진 무리"
+      tag: "절차·순서"
+      distractorsEn: ["teen", "term"]
+      distractorsKo: ["환자", "병동"]
+      chips: [["team"]]
+      decoyChips: ["tea"]
     - id: w-comfortable
       en: "comfortable"
       ipa: "/ˈkʌmftərbəl/"
       ko: "편안한"
       icon: "home"
       example: "First we'll take you back, then the anesthesia team will get you comfortable."
+      exKo: "먼저 안으로 모시고, 그다음 마취팀이 편안하게 해 드릴 거예요."
+      cue: "아프거나 불안하지 않고 몸과 마음이 느긋한 상태를 말할 때"
+      tag: "감정·마음"
+      distractorsEn: ["comparable", "controllable"]
+      distractorsKo: ["긴박한", "어색한"]
+      chips: [["com", "fort", "a", "ble"]]
+      decoyChips: ["for", "ple"]
     - id: w-wake
       en: "wake"
       ipa: "/weɪk/"
       ko: "깨어나다"
       icon: "bulb"
       example: "You'll wake up in the recovery room when it's all done."
+      exKo: "다 끝나면 회복실에서 깨어나실 거예요."
+      cue: "마취나 잠에서 정신이 돌아오는 순간을 말할 때 — 보통 up과 함께 쓴다"
+      tag: "회복·통증"
+      distractorsEn: ["wait", "wave"]
+      distractorsKo: ["잠들다", "기억하다"]
+      chips: [["wake"]]
+      decoyChips: ["wade"]
     - id: w-recovery
       en: "recovery"
       ipa: "/rɪˈkʌvəri/"
       ko: "회복"
       icon: "chartup"
       example: "You'll wake up in the recovery room when it's all done."
-    - id: w-room
-      en: "room"
-      ipa: "/ruːm/"
-      ko: "방"
-      icon: "home"
-      example: "You'll wake up in the recovery room when it's all done."
+      exKo: "다 끝나면 회복실에서 깨어나실 거예요."
+      cue: "수술이 끝난 뒤 몸이 서서히 제 상태를 되찾는 시간과 그 구역"
+      tag: "회복·통증"
+      distractorsEn: ["discovery", "delivery"]
+      distractorsKo: ["수술", "마취"]
+      chips: [["re", "cov", "er", "y"]]
+      decoyChips: ["dis", "ner"]
     - id: w-done
       en: "done"
       ipa: "/dʌn/"
       ko: "끝난"
       icon: "check"
       example: "You'll wake up in the recovery room when it's all done."
+      exKo: "다 끝나면 회복실에서 깨어나실 거예요."
+      cue: "해야 할 일이 모두 마무리되어 더 남은 것이 없을 때"
+      tag: "기본 표현"
+      distractorsEn: ["due", "dense"]
+      distractorsKo: ["시작된", "미뤄진"]
+      chips: [["done"]]
+      decoyChips: ["dome"]
     - id: w-question
       en: "question"
       ipa: "/ˈkwɛstʃən/"
       ko: "질문"
       icon: "speech"
       example: "Do you have any questions so far?"
-    - id: w-time
-      en: "time"
-      ipa: "/taɪm/"
-      ko: "시간"
-      icon: "calendar"
-      example: "I'll be right here with you the whole time."
+      exKo: "지금까지 궁금한 점 있으세요?"
+      cue: "궁금하거나 잘 모르는 것을 상대에게 물어볼 때 꺼내는 말"
+      tag: "존중·소통"
+      distractorsEn: ["quotation", "quarantine"]
+      distractorsKo: ["대답", "설명"]
+      chips: [["ques", "tion"]]
+      decoyChips: ["qua", "sion"]
     - id: w-finish
       en: "finish"
       ipa: "/ˈfɪnɪʃ/"
       ko: "끝내다"
       icon: "check"
       example: "The team is finishing the case before yours right now."
+      exKo: "지금 팀이 환자님 앞 수술을 마무리하고 있어요."
+      cue: "하던 일을 끝까지 해서 마무리 짓는다는 뜻"
+      tag: "대기·일정"
+      distractorsEn: ["varnish", "finger"]
+      distractorsKo: ["시작하다", "취소하다"]
+      chips: [["fin", "ish"]]
+      decoyChips: ["fan"]
     - id: w-case
       en: "case"
       ipa: "/keɪs/"
       ko: "수술 건"
       icon: "board"
       example: "The team is finishing the case before yours right now."
-    - id: w-minute
-      en: "minute"
-      ipa: "/ˈmɪnɪt/"
-      ko: "분"
-      icon: "calendar"
-      example: "It should be about another thirty minutes or so."
-    - id: w-come
-      en: "come"
-      ipa: "/kʌm/"
-      ko: "오다"
-      icon: "compass"
-      example: "I'll come right back and update you if anything changes."
+      exKo: "지금 팀이 환자님 앞 수술을 마무리하고 있어요."
+      cue: "수술실에서 환자 한 명의 수술 하나를 일 단위로 세는 말"
+      tag: "대기·일정"
+      distractorsEn: ["cage", "cast"]
+      distractorsKo: ["병실", "서류"]
+      chips: [["case"]]
+      decoyChips: ["cave"]
     - id: w-update
       en: "update"
       ipa: "/ˌʌpˈdeɪt/"
       ko: "알려주다"
       icon: "chartup"
       example: "I'll come right back and update you if anything changes."
+      exKo: "바뀌는 게 있으면 바로 와서 알려 드릴게요."
+      cue: "달라진 소식을 새로 받아 알려 줄 때"
+      tag: "대기·일정"
+      distractorsEn: ["upgrade", "uptake"]
+      distractorsKo: ["기록하다", "확인하다"]
+      chips: [["up", "date"]]
+      decoyChips: ["grade"]
     - id: w-change
       en: "change"
       ipa: "/tʃeɪndʒ/"
       ko: "바뀌다"
       icon: "gear"
       example: "I'll come right back and update you if anything changes."
+      exKo: "바뀌는 게 있으면 바로 와서 알려 드릴게요."
+      cue: "지금과 달라지거나 다르게 되는 일이 생길 때"
+      tag: "대기·일정"
+      distractorsEn: ["charge", "chance"]
+      distractorsKo: ["멈추다", "늦어지다"]
+      chips: [["change"]]
+      decoyChips: ["charge"]
     - id: w-next
       en: "next"
       ipa: "/nɛkst/"
       ko: "다음의"
       icon: "pushpin"
       example: "You're next in line after this case."
+      exKo: "이번 수술 다음이 환자님 차례예요."
+      cue: "지금 것 바로 다음 순서에 오는 것을 가리킬 때"
+      tag: "대기·일정"
+      distractorsEn: ["neat", "near"]
+      distractorsKo: ["마지막의", "이전의"]
+      chips: [["next"]]
+      decoyChips: ["neat"]
     - id: w-wait
       en: "wait"
       ipa: "/weɪt/"
       ko: "기다리다"
       icon: "calendar"
       example: "He'll wait in the family lounge and we'll update him during surgery."
+      exKo: "남편분은 가족 대기실에서 기다리시고, 수술 중에 저희가 소식을 전해 드릴게요."
+      cue: "원하는 일이 일어나거나 차례가 올 때까지 시간을 보내는 일"
+      tag: "대기·일정"
+      distractorsEn: ["wake", "wade"]
+      distractorsKo: ["서두르다", "떠나다"]
+      chips: [["wait"]]
+      decoyChips: ["wail"]
     - id: w-check
       en: "check"
       ipa: "/tʃɛk/"
       ko: "확인하다"
       icon: "check"
       example: "I'll check on you again soon."
+      exKo: "곧 다시 와서 살펴볼게요."
+      cue: "상태가 괜찮은지 직접 들러서 살펴보는 일"
+      tag: "대기·일정"
+      distractorsEn: ["chuck", "cheer"]
+      distractorsKo: ["기록하다", "바꾸다"]
+      chips: [["check"]]
+      decoyChips: ["chuck"]
     - id: w-soon
       en: "soon"
       ipa: "/suːn/"
       ko: "곧"
       icon: "calendar"
       example: "I'll check on you again soon."
+      exKo: "곧 다시 와서 살펴볼게요."
+      cue: "시간이 오래 걸리지 않아 머지않은 때를 가리킬 때"
+      tag: "대기·일정"
+      distractorsEn: ["once", "still"]
+      distractorsKo: ["아직", "방금"]
+      chips: [["soon"]]
+      decoyChips: ["moon"]
     - id: w-mind
       en: "mind"
       ipa: "/maɪnd/"
       ko: "마음"
       icon: "board"
       example: "It sounds like a lot is on your mind right now."
+      exKo: "지금 마음에 걸리는 게 많으신가 봐요."
+      cue: "여러 생각과 걱정이 오가는 머릿속을 가리킬 때 — '마음에 걸리다'"
+      tag: "감정·마음"
+      distractorsEn: ["mine", "mint"]
+      distractorsKo: ["기억", "의지"]
+      chips: [["mind"]]
+      decoyChips: ["mint"]
     - id: w-feeling
       en: "feeling"
       ipa: "/ˈfiːlɪŋ/"
       ko: "감정"
       icon: "speech"
       example: "Those feelings are completely understandable before surgery."
+      exKo: "수술 전에 그런 감정을 느끼는 건 당연해요."
+      cue: "기쁨·불안처럼 마음속에서 일어나는 느낌 하나하나"
+      tag: "감정·마음"
+      distractorsEn: ["feeding", "filling"]
+      distractorsKo: ["생각", "기억"]
+      chips: [["feel", "ing"]]
+      decoyChips: ["fill"]
     - id: w-understandable
       en: "understandable"
       ipa: "/ˌʌndərˈstændəbəl/"
       ko: "이해할 만한"
       icon: "speech"
       example: "Those feelings are completely understandable before surgery."
+      exKo: "수술 전에 그런 감정을 느끼는 건 당연해요."
+      cue: "그럴 만하다고 고개가 끄덕여질 만큼 납득이 가는 것"
+      tag: "감정·마음"
+      distractorsEn: ["understated", "understaffed"]
+      distractorsKo: ["불가능한", "놀라운"]
+      chips: [["un", "der", "stand", "able"]]
+      decoyChips: ["ner", "ible"]
     - id: w-surgery
       en: "surgery"
       ipa: "/ˈsɜːrdʒəri/"
       ko: "수술"
       icon: "scalpel"
       example: "Those feelings are completely understandable before surgery."
+      exKo: "수술 전에 그런 감정을 느끼는 건 당연해요."
+      cue: "칼과 기구로 몸을 직접 치료하는 큰 처치"
+      tag: "절차·순서"
+      distractorsEn: ["surgeon", "urgency"]
+      distractorsKo: ["검사", "입원"]
+      chips: [["sur", "ger", "y"]]
+      decoyChips: ["ser", "jer"]
     - id: w-tell
       en: "tell"
       ipa: "/tɛl/"
       ko: "말하다"
       icon: "speech"
       example: "I'm right here, and you can tell me whatever you're feeling."
+      exKo: "제가 여기 있으니, 느끼는 걸 뭐든 말씀해 주세요."
+      cue: "알고 있는 것이나 느낌을 상대에게 입으로 전할 때"
+      tag: "존중·소통"
+      distractorsEn: ["sell", "yell"]
+      distractorsKo: ["숨기다", "묻다"]
+      chips: [["tell"]]
+      decoyChips: ["toll"]
     - id: w-okay
       en: "okay"
       ipa: "/ˌoʊˈkeɪ/"
       ko: "괜찮은"
       icon: "check"
       example: "It's okay to feel scared before an operation."
+      exKo: "수술 전에 무서운 건 괜찮아요."
+      cue: "문제없다고 인정해 주거나 상대를 안심시킬 때 쓰는 말"
+      tag: "감정·마음"
+      distractorsEn: ["okra", "oval"]
+      distractorsKo: ["위험한", "어려운"]
+      chips: [["o", "kay"]]
+      decoyChips: ["ko", "ray"]
     - id: w-scared
       en: "scared"
       ipa: "/skɛrd/"
-      ko: "무서운"
+      ko: "겁먹은"
       icon: "siren"
       example: "It's okay to feel scared before an operation."
-    - id: w-operation
-      en: "operation"
-      ipa: "/ˌɒpəˈreɪʃən/"
-      ko: "수술"
-      icon: "scalpel"
-      example: "It's okay to feel scared before an operation."
+      exKo: "수술 전에 무서운 건 괜찮아요."
+      cue: "무언가가 닥칠까 봐 몸이 움츠러들 만큼 겁이 나는 상태"
+      tag: "감정·마음"
+      distractorsEn: ["sacred", "scarce"]
+      distractorsKo: ["화난", "지루한"]
+      chips: [["scared"]]
+      decoyChips: ["scare"]
     - id: w-hide
       en: "hide"
       ipa: "/haɪd/"
       ko: "숨기다"
       icon: "lock"
       example: "You don't have to hide what you're feeling from me."
+      exKo: "저한테는 느끼는 걸 숨기지 않으셔도 돼요."
+      cue: "남이 알아채지 못하게 감추거나 숨겨 둘 때"
+      tag: "감정·마음"
+      distractorsEn: ["hire", "hike"]
+      distractorsKo: ["밝히다", "잊다"]
+      chips: [["hide"]]
+      decoyChips: ["hive"]
     - id: w-share
       en: "share"
       ipa: "/ʃɛr/"
       ko: "나누다"
       icon: "speech"
       example: "Thank you for sharing that with me."
+      exKo: "그렇게 말씀해 주셔서 감사해요."
+      cue: "혼자 품은 마음이나 이야기를 다른 사람과 나눌 때"
+      tag: "존중·소통"
+      distractorsEn: ["shame", "shore"]
+      distractorsKo: ["빼앗다", "모으다"]
+      chips: [["share"]]
+      decoyChips: ["shape"]
     - id: w-thank
       en: "thank"
       ipa: "/θæŋk/"
       ko: "감사하다"
       icon: "star"
       example: "Thank you for sharing that with me."
+      exKo: "그렇게 말씀해 주셔서 감사해요."
+      cue: "도움이나 배려를 받고 고마운 마음을 말로 전할 때"
+      tag: "존중·소통"
+      distractorsEn: ["think", "thick"]
+      distractorsKo: ["사과하다", "부탁하다"]
+      chips: [["thank"]]
+      decoyChips: ["tank"]
     - id: w-slow
       en: "slow"
       ipa: "/sloʊ/"
       ko: "느린"
-      icon: board
+      icon: "board"
       example: "Let's take a slow breath in together through your nose."
+      exKo: "코로 함께 천천히 숨을 들이마셔 봐요."
+      cue: "속도가 빠르지 않은 모양, 또는 속도를 줄이는 일"
+      tag: "호흡·이완"
+      distractorsEn: ["slot", "slim"]
+      distractorsKo: ["빠른", "얕은"]
+      chips: [["slow"]]
+      decoyChips: ["slip"]
     - id: w-breathe
       en: "breathe"
       ipa: "/briːð/"
       ko: "숨쉬다"
       icon: "monitor"
-      example: "Let's take a slow breath in together through your nose."
+      example: "Let's breathe together slowly, in and out."
+      exKo: "천천히, 들이쉬고 내쉬면서 함께 숨을 쉬어 봐요."
+      cue: "공기를 코나 입으로 들이쉬고 내쉬는 동작을 가리키는 동사"
+      tag: "호흡·이완"
+      distractorsEn: ["bathe", "bleed"]
+      distractorsKo: ["기침하다", "삼키다"]
+      chips: [["breathe"]]
+      decoyChips: ["bath"]
     - id: w-together
       en: "together"
       ipa: "/təˈɡɛðər/"
       ko: "함께"
       icon: "me"
       example: "Let's take a slow breath in together through your nose."
+      exKo: "코로 함께 천천히 숨을 들이마셔 봐요."
+      cue: "혼자가 아니라 같은 시간에 같은 일을 맞춰 할 때"
+      tag: "존중·소통"
+      distractorsEn: ["altogether", "further"]
+      distractorsKo: ["따로", "차례로"]
+      chips: [["to", "geth", "er"]]
+      decoyChips: ["tag", "ner"]
     - id: w-nose
       en: "nose"
       ipa: "/noʊz/"
       ko: "코"
       icon: "board"
       example: "Let's take a slow breath in together through your nose."
+      exKo: "코로 함께 천천히 숨을 들이마셔 봐요."
+      cue: "얼굴 한가운데에서 숨을 들이쉬고 냄새를 맡는 부분"
+      tag: "호흡·이완"
+      distractorsEn: ["noise", "note"]
+      distractorsKo: ["입", "눈"]
+      chips: [["nose"]]
+      decoyChips: ["nosy"]
     - id: w-gently
       en: "gently"
       ipa: "/ˈdʒɛntli/"
       ko: "부드럽게"
       icon: "bulb"
       example: "Now breathe out gently, like you're blowing out a candle."
+      exKo: "이제 촛불을 끄듯이 부드럽게 숨을 내쉬어 봐요."
+      cue: "세게 하지 않고 살살 조심스럽게 움직이는 모양"
+      tag: "호흡·이완"
+      distractorsEn: ["gladly", "mostly"]
+      distractorsKo: ["거칠게", "서둘러"]
+      chips: [["gen", "tly"]]
+      decoyChips: ["jen", "tle"]
     - id: w-blow
       en: "blow"
       ipa: "/bloʊ/"
       ko: "불다"
       icon: "mic"
       example: "Now breathe out gently, like you're blowing out a candle."
+      exKo: "이제 촛불을 끄듯이 부드럽게 숨을 내쉬어 봐요."
+      cue: "입술을 모아 공기를 밖으로 내보낼 때"
+      tag: "호흡·이완"
+      distractorsEn: ["blue", "flow"]
+      distractorsKo: ["들이쉬다", "삼키다"]
+      chips: [["blow"]]
+      decoyChips: ["blot"]
     - id: w-candle
       en: "candle"
       ipa: "/ˈkændl/"
       ko: "촛불"
       icon: "bulb"
       example: "Now breathe out gently, like you're blowing out a candle."
+      exKo: "이제 촛불을 끄듯이 부드럽게 숨을 내쉬어 봐요."
+      cue: "불을 붙이면 작은 불꽃이 흔들리는, 밀랍으로 만든 불빛"
+      tag: "호흡·이완"
+      distractorsEn: ["handle", "kennel"]
+      distractorsKo: ["성냥", "전구"]
+      chips: [["can", "dle"]]
+      decoyChips: ["han", "tle"]
     - id: w-great
       en: "great"
       ipa: "/ɡreɪt/"
       ko: "훌륭한"
       icon: "star"
-      example: "You're doing great, let's do that a few more times."
+      example: "You're doing great — let's do that a few more times."
+      exKo: "아주 잘하고 계세요 — 몇 번만 더 해 봐요."
+      cue: "잘하고 있는 사람에게 힘을 북돋우려고 크게 칭찬할 때"
+      tag: "존중·소통"
+      distractorsEn: ["grave", "grim"]
+      distractorsKo: ["서툰", "평범한"]
+      chips: [["great"]]
+      decoyChips: ["groat"]
     - id: w-few
       en: "few"
       ipa: "/fjuː/"
       ko: "몇몇의"
-      icon: board
-      example: "You're doing great, let's do that a few more times."
+      icon: "board"
+      example: "You're doing great — let's do that a few more times."
+      exKo: "아주 잘하고 계세요 — 몇 번만 더 해 봐요."
+      cue: "많지 않은 적은 수를 가리킬 때 — '몇 번만 더'"
+      tag: "기본 표현"
+      distractorsEn: ["new", "free"]
+      distractorsKo: ["수많은", "아무"]
+      chips: [["few"]]
+      decoyChips: ["fez"]
     - id: w-more
       en: "more"
       ipa: "/mɔːr/"
       ko: "더"
       icon: "chartup"
-      example: "You're doing great, let's do that a few more times."
+      example: "You're doing great — let's do that a few more times."
+      exKo: "아주 잘하고 계세요 — 몇 번만 더 해 봐요."
+      cue: "지금보다 양이나 횟수가 늘어나는 것을 가리킬 때"
+      tag: "기본 표현"
+      distractorsEn: ["mere", "major"]
+      distractorsKo: ["덜", "겨우"]
+      chips: [["more"]]
+      decoyChips: ["mere"]
     - id: w-heart
       en: "heart"
       ipa: "/hɑːrt/"
       ko: "심장"
       icon: "monitor"
       example: "Your heart is racing, but we can slow it down together."
+      exKo: "심장이 빨리 뛰고 있지만, 우리 함께 천천히 가라앉혀 봐요."
+      cue: "가슴 안에서 쉬지 않고 뛰며 피를 보내는 기관"
+      tag: "호흡·이완"
+      distractorsEn: ["heard", "heat"]
+      distractorsKo: ["폐", "혈관"]
+      chips: [["heart"]]
+      decoyChips: ["hearth"]
     - id: w-relax
       en: "relax"
       ipa: "/rɪˈlæks/"
       ko: "긴장을 풀다"
       icon: "bulb"
       example: "Each breath will help your body relax a little more."
-    - id: w-body
-      en: "body"
-      ipa: "/ˈbɒdi/"
-      ko: "몸"
-      icon: "board"
-      example: "Each breath will help your body relax a little more."
+      exKo: "숨을 쉴 때마다 몸이 조금씩 더 편안해질 거예요."
+      cue: "굳은 몸과 마음의 힘을 스르르 빼는 일"
+      tag: "호흡·이완"
+      distractorsEn: ["relate", "release"]
+      distractorsKo: ["긴장하다", "집중하다"]
+      chips: [["re", "lax"]]
+      decoyChips: ["rel", "lex"]
     - id: w-husband
       en: "husband"
       ipa: "/ˈhʌzbənd/"
       ko: "남편"
       icon: "me"
       example: "Your husband can stay with you right up until we head to the OR."
+      exKo: "수술실로 가기 직전까지 남편분이 함께 계실 수 있어요."
+      cue: "결혼한 사이에서 환자의 배우자인 남자를 가리킬 때"
+      tag: "가족·면회"
+      distractorsEn: ["brother", "neighbor"]
+      distractorsKo: ["아들", "형제"]
+      chips: [["hus", "band"]]
+      decoyChips: ["bend"]
     - id: w-stay
       en: "stay"
       ipa: "/steɪ/"
       ko: "머무르다"
       icon: "home"
       example: "Your husband can stay with you right up until we head to the OR."
+      exKo: "수술실로 가기 직전까지 남편분이 함께 계실 수 있어요."
+      cue: "자리를 뜨지 않고 한곳에 그대로 곁에 남아 있을 때"
+      tag: "가족·면회"
+      distractorsEn: ["stop", "stage"]
+      distractorsKo: ["떠나다", "돌아오다"]
+      chips: [["stay"]]
+      decoyChips: ["stray"]
     - id: w-head
       en: "head"
       ipa: "/hɛd/"
       ko: "향하다"
       icon: "compass"
       example: "Your husband can stay with you right up until we head to the OR."
+      exKo: "수술실로 가기 직전까지 남편분이 함께 계실 수 있어요."
+      cue: "목적지를 향해 그쪽으로 걸음을 옮기기 시작할 때 — 'to the OR'처럼 쓴다"
+      tag: "가족·면회"
+      distractorsEn: ["heat", "heap"]
+      distractorsKo: ["돌아오다", "멈추다"]
+      chips: [["head"]]
+      decoyChips: ["heap"]
     - id: w-or
       en: "OR"
       ipa: "/ˌoʊˈɑːr/"
       ko: "수술실"
       icon: "hospital"
       example: "Your husband can stay with you right up until we head to the OR."
-    - id: w-family
-      en: "family"
-      ipa: "/ˈfæməli/"
-      ko: "가족"
-      icon: "me"
-      example: "He'll wait in the family lounge and we'll update him during surgery."
+      exKo: "수술실로 가기 직전까지 남편분이 함께 계실 수 있어요."
+      cue: "수술팀이 소독된 환경에서 수술을 하는 곳을 줄여 부르는 말"
+      tag: "절차·순서"
+      distractorsEn: ["ER", "ICU"]
+      distractorsKo: ["응급실", "중환자실"]
+      chips: [["OR"]]
+      decoyChips: ["ER"]
     - id: w-lounge
       en: "lounge"
       ipa: "/laʊndʒ/"
       ko: "대기실"
       icon: "home"
       example: "He'll wait in the family lounge and we'll update him during surgery."
+      exKo: "남편분은 가족 대기실에서 기다리시고, 수술 중에 저희가 소식을 전해 드릴게요."
+      cue: "가족이 편히 앉아 기다리도록 마련된 넓은 휴게 공간"
+      tag: "가족·면회"
+      distractorsEn: ["launch", "lunge"]
+      distractorsKo: ["병실", "주차장"]
+      chips: [["lounge"]]
+      decoyChips: ["lunge"]
     - id: w-during
       en: "during"
       ipa: "/ˈdʊrɪŋ/"
       ko: "~동안"
       icon: "calendar"
       example: "He'll wait in the family lounge and we'll update him during surgery."
+      exKo: "남편분은 가족 대기실에서 기다리시고, 수술 중에 저희가 소식을 전해 드릴게요."
+      cue: "어떤 일이 진행되는 시간 내내를 가리키는 말 — 그 일 '중에'"
+      tag: "대기·일정"
+      distractorsEn: ["until", "within"]
+      distractorsKo: ["~이후에", "~이전에"]
+      chips: [["dur", "ing"]]
+      decoyChips: ["dar", "ign"]
     - id: w-bring
       en: "bring"
       ipa: "/brɪŋ/"
       ko: "데려오다"
       icon: "compass"
-      example: "As soon as you're in recovery, we'll bring him to see you."
-    - id: w-see
-      en: "see"
-      ipa: "/siː/"
-      ko: "보다"
-      icon: "magnify"
-      example: "As soon as you're in recovery, we'll bring him to see you."
+      example: "Once you're settled in recovery, we'll bring him to see you."
+      exKo: "회복실에서 안정되시면 남편분을 모셔 올게요."
+      cue: "어떤 사람이나 물건을 지금 있는 곳으로 함께 데리고 올 때"
+      tag: "가족·면회"
+      distractorsEn: ["brush", "build"]
+      distractorsKo: ["내보내다", "맡기다"]
+      chips: [["bring"]]
+      decoyChips: ["brink"]
     - id: w-give
       en: "give"
       ipa: "/ɡɪv/"
       ko: "주다"
       icon: "check"
       example: "We'll give him updates at certain points during the surgery."
+      exKo: "수술 중 정해진 시점마다 남편분께 소식을 전해 드릴게요."
+      cue: "무언가를 상대의 손이나 입장에 넘겨줄 때"
+      tag: "대기·일정"
+      distractorsEn: ["live", "drive"]
+      distractorsKo: ["받다", "빼앗다"]
+      chips: [["give"]]
+      decoyChips: ["gift"]
     - id: w-certain
       en: "certain"
       ipa: "/ˈsɜːrtn/"
       ko: "특정한"
       icon: "star"
       example: "We'll give him updates at certain points during the surgery."
+      exKo: "수술 중 정해진 시점마다 남편분께 소식을 전해 드릴게요."
+      cue: "전부가 아니라 따로 정해진 몇몇을 콕 집어 가리킬 때"
+      tag: "대기·일정"
+      distractorsEn: ["cautious", "constant"]
+      distractorsKo: ["모든", "수많은"]
+      chips: [["cer", "tain"]]
+      decoyChips: ["con", "ten"]
     - id: w-point
       en: "point"
       ipa: "/pɔɪnt/"
       ko: "시점"
       icon: "pushpin"
       example: "We'll give him updates at certain points during the surgery."
+      exKo: "수술 중 정해진 시점마다 남편분께 소식을 전해 드릴게요."
+      cue: "일이 진행되는 중 딱 짚이는 한 순간이나 지점"
+      tag: "대기·일정"
+      distractorsEn: ["paint", "print"]
+      distractorsKo: ["분량", "구간"]
+      chips: [["point"]]
+      decoyChips: ["joint"]
     - id: w-pacu
       en: "PACU"
       ipa: "/ˈpækjuː/"
-      ko: "회복실(PACU)"
+      ko: "마취 후 회복실"
       icon: "hospital"
       example: "You'll wake up in the recovery room, or PACU, right after surgery."
-    - id: w-nurse
-      en: "nurse"
-      ipa: "/nɜːrs/"
-      ko: "간호사"
-      icon: "me"
-      example: "A nurse will be watching you closely as the anesthesia wears off."
+      exKo: "수술 직후에는 회복실, 즉 PACU에서 깨어나실 거예요."
+      cue: "수술이 끝난 환자가 마취에서 깨어나 안정될 때까지 머무는 구역의 약칭"
+      tag: "회복·통증"
+      distractorsEn: ["PICU", "NICU"]
+      distractorsKo: ["응급실", "중환자실"]
+      chips: [["PACU"]]
+      decoyChips: ["ICU"]
     - id: w-watch
       en: "watch"
       ipa: "/wɒtʃ/"
       ko: "지켜보다"
       icon: "magnify"
       example: "A nurse will be watching you closely as the anesthesia wears off."
+      exKo: "마취가 풀리는 동안 간호사가 주의 깊게 계속 지켜볼 거예요."
+      cue: "회복실 간호사가 깨어나는 환자 곁에서 눈을 떼지 않고 하는 일"
+      tag: "회복·통증"
+      distractorsEn: ["wash", "match"]
+      distractorsKo: ["잊어버리다", "기록하다"]
+      chips: [["watch"]]
+      decoyChips: ["match"]
     - id: w-closely
       en: "closely"
       ipa: "/ˈkloʊsli/"
-      ko: "가까이서"
+      ko: "주의 깊게"
       icon: "magnify"
       example: "A nurse will be watching you closely as the anesthesia wears off."
+      exKo: "마취가 풀리는 동안 간호사가 주의 깊게 계속 지켜볼 거예요."
+      cue: "놓치는 것이 없도록 신경을 바짝 기울여 살피거나 들을 때"
+      tag: "회복·통증"
+      distractorsEn: ["slightly", "loosely"]
+      distractorsKo: ["대충", "가끔"]
+      chips: [["close", "ly"]]
+      decoyChips: ["clos"]
     - id: w-wear
-      en: "wear"
-      ipa: "/wɛr/"
+      en: "wear off"
+      ipa: "/wɛr ɔf/"
       ko: "(효과가) 사라지다"
       icon: "gear"
       example: "A nurse will be watching you closely as the anesthesia wears off."
+      exKo: "마취가 풀리는 동안 간호사가 주의 깊게 계속 지켜볼 거예요."
+      cue: "약이나 마취의 힘이 시간이 지나며 옅어져 없어질 때 쓰는 구동사"
+      tag: "회복·통증"
+      distractorsEn: ["wear on", "ward off"]
+      distractorsKo: ["(효과가) 심해지다", "(효과가) 시작되다"]
+      chips: [["wear"], ["off"]]
+      decoyChips: ["bear"]
     - id: w-stable
       en: "stable"
       ipa: "/ˈsteɪbəl/"
       ko: "안정된"
       icon: "chartup"
       example: "Once you're stable and awake, we'll move you to your room."
+      exKo: "상태가 안정되고 깨어나시면 병실로 옮겨 드릴게요."
+      cue: "더 나빠지지 않고 일정하게 유지되는 상태"
+      tag: "회복·통증"
+      distractorsEn: ["staple", "subtle"]
+      distractorsKo: ["위급한", "불안한"]
+      chips: [["sta", "ble"]]
+      decoyChips: ["bul", "tle"]
     - id: w-awake
       en: "awake"
       ipa: "/əˈweɪk/"
       ko: "깨어 있는"
       icon: "bulb"
       example: "Once you're stable and awake, we'll move you to your room."
+      exKo: "상태가 안정되고 깨어나시면 병실로 옮겨 드릴게요."
+      cue: "잠들어 있지 않고 눈이 뜨여 의식이 또렷한 상태"
+      tag: "회복·통증"
+      distractorsEn: ["aware", "awhile"]
+      distractorsKo: ["잠든", "졸린"]
+      chips: [["a", "wake"]]
+      decoyChips: ["wave"]
     - id: w-move
       en: "move"
       ipa: "/muːv/"
       ko: "옮기다"
       icon: "compass"
       example: "Once you're stable and awake, we'll move you to your room."
+      exKo: "상태가 안정되고 깨어나시면 병실로 옮겨 드릴게요."
+      cue: "있던 자리에서 다른 자리로 옮겨 갈 때"
+      tag: "회복·통증"
+      distractorsEn: ["remove", "mount"]
+      distractorsKo: ["멈추다", "기다리다"]
+      chips: [["move"]]
+      decoyChips: ["mope"]
     - id: w-notice
       en: "notice"
       ipa: "/ˈnoʊtɪs/"
       ko: "알아차리다"
       icon: "magnify"
       example: "The first thing you'll notice is a nurse checking on you."
+      exKo: "가장 먼저 알아차리실 건 간호사가 살펴보고 있다는 거예요."
+      cue: "주의 깊게 보다가 달라진 점이 문득 눈에 들어올 때"
+      tag: "회복·통증"
+      distractorsEn: ["notify", "nourish"]
+      distractorsKo: ["잊어버리다", "기록하다"]
+      chips: [["no", "tice"]]
+      decoyChips: ["not", "tis"]
     - id: w-let
       en: "let"
       ipa: "/lɛt/"
       ko: "~하게 하다"
       icon: "check"
       example: "We'll let you know each step as it happens."
-    - id: w-know
-      en: "know"
-      ipa: "/noʊ/"
-      ko: "알다"
-      icon: "bulb"
-      example: "We'll let you know each step as it happens."
+      exKo: "각 단계가 진행될 때마다 알려 드릴게요."
+      cue: "하고 싶은 대로 하도록 허락하거나 그렇게 되게 둘 때"
+      tag: "존중·소통"
+      distractorsEn: ["lot", "lit"]
+      distractorsKo: ["막다", "미루다"]
+      chips: [["let"]]
+      decoyChips: ["lit"]
     - id: w-clear
       en: "clear"
       ipa: "/klɪr/"
       ko: "명확한"
       icon: "board"
       example: "We have a clear plan to keep your pain under control."
+      exKo: "통증을 조절할 명확한 계획이 있어요."
+      cue: "헷갈릴 구석 없이 분명히 알아볼 수 있는 모양"
+      tag: "회복·통증"
+      distractorsEn: ["clean", "clever"]
+      distractorsKo: ["복잡한", "모호한"]
+      chips: [["clear"]]
+      decoyChips: ["clean"]
     - id: w-plan
       en: "plan"
       ipa: "/plæn/"
       ko: "계획"
       icon: "board"
       example: "We have a clear plan to keep your pain under control."
+      exKo: "통증을 조절할 명확한 계획이 있어요."
+      cue: "앞으로 어떻게 할지 순서와 방법을 미리 정해 둔 것"
+      tag: "회복·통증"
+      distractorsEn: ["plank", "plant"]
+      distractorsKo: ["결과", "기록"]
+      chips: [["plan"]]
+      decoyChips: ["plane"]
     - id: w-keep
       en: "keep"
       ipa: "/kiːp/"
       ko: "유지하다"
       icon: "lock"
       example: "We have a clear plan to keep your pain under control."
+      exKo: "통증을 조절할 명확한 계획이 있어요."
+      cue: "그대로 지니거나 어떤 상태가 이어지게 할 때"
+      tag: "회복·통증"
+      distractorsEn: ["weep", "seep"]
+      distractorsKo: ["놓치다", "바꾸다"]
+      chips: [["keep"]]
+      decoyChips: ["deep"]
     - id: w-pain
       en: "pain"
       ipa: "/peɪn/"
       ko: "통증"
       icon: "siren"
       example: "We have a clear plan to keep your pain under control."
+      exKo: "통증을 조절할 명확한 계획이 있어요."
+      cue: "몸이 다쳤거나 아플 때 느끼는 괴로운 감각"
+      tag: "회복·통증"
+      distractorsEn: ["paint", "plain"]
+      distractorsKo: ["온도", "어지러움"]
+      chips: [["pain"]]
+      decoyChips: ["paint"]
     - id: w-control
       en: "control"
       ipa: "/kənˈtroʊl/"
       ko: "조절"
       icon: "gear"
       example: "We have a clear plan to keep your pain under control."
+      exKo: "통증을 조절할 명확한 계획이 있어요."
+      cue: "일이 제멋대로 흘러가지 않게 다잡아 다루는 힘"
+      tag: "회복·통증"
+      distractorsEn: ["contrast", "console"]
+      distractorsKo: ["발생", "중단"]
+      chips: [["con", "trol"]]
+      decoyChips: ["com", "tral"]
     - id: w-able
       en: "able"
       ipa: "/ˈeɪbəl/"
       ko: "~할 수 있는"
       icon: "check"
       example: "You'll be able to tell us your pain level, and we'll adjust the medication."
+      exKo: "통증 정도를 말씀해 주시면 약을 조절해 드릴게요."
+      cue: "해낼 만한 힘이나 형편이 갖춰져 있을 때"
+      tag: "회복·통증"
+      distractorsEn: ["ample", "idle"]
+      distractorsKo: ["부족한", "불가능한"]
+      chips: [["able"]]
+      decoyChips: ["ably"]
     - id: w-level
       en: "level"
       ipa: "/ˈlɛvəl/"
       ko: "정도"
       icon: "chartup"
       example: "You'll be able to tell us your pain level, and we'll adjust the medication."
+      exKo: "통증 정도를 말씀해 주시면 약을 조절해 드릴게요."
+      cue: "통증이 0부터 10까지 어디쯤인지 나타내는 값"
+      tag: "회복·통증"
+      distractorsEn: ["lever", "label"]
+      distractorsKo: ["종류", "장소"]
+      chips: [["level"]]
+      decoyChips: ["lever"]
     - id: w-adjust
       en: "adjust"
       ipa: "/əˈdʒʌst/"
       ko: "조절하다"
       icon: "gear"
       example: "You'll be able to tell us your pain level, and we'll adjust the medication."
+      exKo: "통증 정도를 말씀해 주시면 약을 조절해 드릴게요."
+      cue: "알맞게 되도록 조금씩 고쳐서 맞출 때"
+      tag: "회복·통증"
+      distractorsEn: ["adopt", "adjoin"]
+      distractorsKo: ["중단하다", "처방하다"]
+      chips: [["ad", "just"]]
+      decoyChips: ["add", "jest"]
     - id: w-medication
       en: "medication"
       ipa: "/ˌmɛdɪˈkeɪʃən/"
       ko: "약물"
       icon: "pill"
       example: "You'll be able to tell us your pain level, and we'll adjust the medication."
+      exKo: "통증 정도를 말씀해 주시면 약을 조절해 드릴게요."
+      cue: "병을 다스리려고 정해진 때에 먹거나 주사로 맞는 약"
+      tag: "회복·통증"
+      distractorsEn: ["meditation", "mediation"]
+      distractorsKo: ["처방전", "진료"]
+      chips: [["med", "i", "ca", "tion"]]
+      decoyChips: ["mud", "sion"]
     - id: w-goal
       en: "goal"
       ipa: "/ɡoʊl/"
       ko: "목표"
       icon: "star"
       example: "The goal is to keep you comfortable enough to rest and heal."
+      exKo: "목표는 편안하게 쉬고 회복하실 수 있게 하는 거예요."
+      cue: "애써서 이루고 싶은 마지막 도달점"
+      tag: "회복·통증"
+      distractorsEn: ["coal", "gold"]
+      distractorsKo: ["시작", "방법"]
+      chips: [["goal"]]
+      decoyChips: ["coal"]
     - id: w-enough
       en: "enough"
       ipa: "/ɪˈnʌf/"
       ko: "충분히"
       icon: "check"
       example: "The goal is to keep you comfortable enough to rest and heal."
+      exKo: "목표는 편안하게 쉬고 회복하실 수 있게 하는 거예요."
+      cue: "모자라지 않고 필요한 만큼 넉넉한 정도"
+      tag: "회복·통증"
+      distractorsEn: ["roughly", "though"]
+      distractorsKo: ["겨우", "가끔"]
+      chips: [["e", "nough"]]
+      decoyChips: ["dough"]
     - id: w-rest
       en: "rest"
       ipa: "/rɛst/"
       ko: "쉬다"
       icon: "home"
       example: "The goal is to keep you comfortable enough to rest and heal."
+      exKo: "목표는 편안하게 쉬고 회복하실 수 있게 하는 거예요."
+      cue: "일을 멈추고 몸을 느긋하게 눕히거나 쉬게 할 때"
+      tag: "회복·통증"
+      distractorsEn: ["rust", "rent"]
+      distractorsKo: ["움직이다", "걷다"]
+      chips: [["rest"]]
+      decoyChips: ["rust"]
     - id: w-heal
       en: "heal"
       ipa: "/hiːl/"
       ko: "회복하다(낫다)"
       icon: "cross"
       example: "The goal is to keep you comfortable enough to rest and heal."
+      exKo: "목표는 편안하게 쉬고 회복하실 수 있게 하는 거예요."
+      cue: "아프던 곳이 시간이 지나 서서히 나아질 때"
+      tag: "회복·통증"
+      distractorsEn: ["heel", "hear"]
+      distractorsKo: ["악화되다(도지다)", "감염되다(퍼지다)"]
+      chips: [["heal"]]
+      decoyChips: ["heel"]
     - id: w-normal
       en: "normal"
       ipa: "/ˈnɔːrməl/"
       ko: "정상적인"
       icon: "check"
       example: "It's normal to worry about pain before surgery."
+      exKo: "수술 전에 통증이 걱정되는 건 자연스러운 거예요."
+      cue: "특별히 이상할 것 없이 흔히 있는 평소의 상태"
+      tag: "감정·마음"
+      distractorsEn: ["formal", "nominal"]
+      distractorsKo: ["위험한", "드문"]
+      chips: [["nor", "mal"]]
+      decoyChips: ["for", "mil"]
     - id: w-worry
       en: "worry"
       ipa: "/ˈwɜːri/"
       ko: "걱정하다"
       icon: "siren"
       example: "It's normal to worry about pain before surgery."
+      exKo: "수술 전에 통증이 걱정되는 건 자연스러운 거예요."
+      cue: "나쁜 일이 생길까 봐 마음이 자꾸 쓰이는 것"
+      tag: "감정·마음"
+      distractorsEn: ["hurry", "carry"]
+      distractorsKo: ["서두르다", "숨기다"]
+      chips: [["wor", "ry"]]
+      decoyChips: ["wo", "rie"]
     - id: w-moment
       en: "moment"
       ipa: "/ˈmoʊmənt/"
       ko: "순간"
       icon: "calendar"
       example: "Please tell us the moment something starts to hurt."
+      exKo: "아프기 시작하는 순간 바로 말씀해 주세요."
+      cue: "아프기 시작한 바로 그때를 짚어 말할 때 — 그때 곧바로 알려 달라고 한다"
+      tag: "대기·일정"
+      distractorsEn: ["movement", "monument"]
+      distractorsKo: ["하루", "내내"]
+      chips: [["mo", "ment"]]
+      decoyChips: ["mu", "mont"]
     - id: w-start
       en: "start"
       ipa: "/stɑːrt/"
       ko: "시작되다"
       icon: "gear"
       example: "Please tell us the moment something starts to hurt."
+      exKo: "아프기 시작하는 순간 바로 말씀해 주세요."
+      cue: "통증이 처음 생겨날 때를 가리키는 동사 — 그때 바로 말해 달라고 한다"
+      tag: "회복·통증"
+      distractorsEn: ["stare", "smart"]
+      distractorsKo: ["끝나다", "줄어들다"]
+      chips: [["start"]]
+      decoyChips: ["stare"]
     - id: w-hurt
       en: "hurt"
       ipa: "/hɜːrt/"
       ko: "아프다"
       icon: "siren"
       example: "Please tell us the moment something starts to hurt."
+      exKo: "아프기 시작하는 순간 바로 말씀해 주세요."
+      cue: "몸의 어느 곳이 쑤시거나 욱신거려 괴로울 때"
+      tag: "회복·통증"
+      distractorsEn: ["hunt", "heart"]
+      distractorsKo: ["가렵다", "붓다"]
+      chips: [["hurt"]]
+      decoyChips: ["hunt"]
     - id: w-monitor
       en: "monitor"
       ipa: "/ˈmɒnɪtər/"
       ko: "감시하다"
       icon: "monitor"
       example: "The anesthesia team monitors you every second you're asleep."
+      exKo: "잠드신 동안 마취팀이 매 순간 지켜봐요."
+      cue: "장비와 눈으로 상태를 계속 지켜보며 살피는 일"
+      tag: "마취·안전"
+      distractorsEn: ["mentor", "minor"]
+      distractorsKo: ["처방하다", "진단하다"]
+      chips: [["mon", "i", "tor"]]
+      decoyChips: ["men", "ter"]
     - id: w-second
       en: "second"
       ipa: "/ˈsɛkənd/"
       ko: "초"
       icon: "calendar"
       example: "The anesthesia team monitors you every second you're asleep."
+      exKo: "잠드신 동안 마취팀이 매 순간 지켜봐요."
+      cue: "1분을 다시 쪼갠 아주 짧은 시간 단위"
+      tag: "마취·안전"
+      distractorsEn: ["secret", "section"]
+      distractorsKo: ["분", "시간"]
+      chips: [["sec", "ond"]]
+      decoyChips: ["sac", "und"]
     - id: w-asleep
       en: "asleep"
       ipa: "/əˈsliːp/"
       ko: "잠든"
       icon: "bulb"
       example: "The anesthesia team monitors you every second you're asleep."
-    - id: w-modern
-      en: "modern"
-      ipa: "/ˈmɒdərn/"
-      ko: "현대의"
-      icon: "board"
-      example: "Modern anesthesia is very safe and carefully controlled."
+      exKo: "잠드신 동안 마취팀이 매 순간 지켜봐요."
+      cue: "눈을 감고 의식 없이 깊이 자고 있는 상태"
+      tag: "마취·안전"
+      distractorsEn: ["awake", "aware"]
+      distractorsKo: ["깨어난", "졸린"]
+      chips: [["a", "sleep"]]
+      decoyChips: ["slip"]
     - id: w-safe
       en: "safe"
       ipa: "/seɪf/"
       ko: "안전한"
       icon: "shield"
-      example: "Modern anesthesia is very safe and carefully controlled."
-    - id: w-carefully
-      en: "carefully"
-      ipa: "/ˈkɛrfəli/"
-      ko: "신중하게"
-      icon: "magnify"
-      example: "Modern anesthesia is very safe and carefully controlled."
+      example: "Your anesthesia team can explain how they keep you safe."
+      exKo: "마취팀이 어떻게 안전하게 지켜 드리는지 직접 설명해 드릴 수 있어요."
+      cue: "다치거나 해를 입을 위험이 없는 상태"
+      tag: "마취·안전"
+      distractorsEn: ["save", "same"]
+      distractorsKo: ["위험한", "불편한"]
+      chips: [["safe"]]
+      decoyChips: ["save"]
     - id: w-smoothly
       en: "smoothly"
       ipa: "/ˈsmuːðli/"
       ko: "순조롭게"
       icon: "chartup"
-      example: "Waking up smoothly is exactly what they're trained to ensure."
-    - id: w-exactly
-      en: "exactly"
-      ipa: "/ɪɡˈzæktli/"
-      ko: "정확히"
-      icon: "check"
-      example: "Waking up smoothly is exactly what they're trained to ensure."
+      example: "They're trained to help you wake up as smoothly as possible."
+      exKo: "그분들은 최대한 순조롭게 깨어나시도록 돕는 훈련을 받았어요."
+      cue: "막힘이나 흔들림 없이 매끄럽게 잘 이어지는 모양"
+      tag: "마취·안전"
+      distractorsEn: ["softly", "swiftly"]
+      distractorsKo: ["갑자기", "어렵게"]
+      chips: [["smooth", "ly"]]
+      decoyChips: ["smart"]
     - id: w-train
       en: "train"
       ipa: "/treɪn/"
       ko: "훈련하다"
       icon: "star"
-      example: "Waking up smoothly is exactly what they're trained to ensure."
-    - id: w-ensure
-      en: "ensure"
-      ipa: "/ɪnˈʃʊr/"
-      ko: "보장하다"
-      icon: "check"
-      example: "Waking up smoothly is exactly what they're trained to ensure."
-    - id: w-extremely
-      en: "extremely"
-      ipa: "/ɪkˈstriːmli/"
-      ko: "극히"
-      icon: board
-      example: "Not waking up is extremely rare with modern monitoring."
-    - id: w-rare
-      en: "rare"
-      ipa: "/rɛr/"
-      ko: "드문"
-      icon: board
-      example: "Not waking up is extremely rare with modern monitoring."
+      example: "They're trained to help you wake up as smoothly as possible."
+      exKo: "그분들은 최대한 순조롭게 깨어나시도록 돕는 훈련을 받았어요."
+      cue: "반복해서 익혀 일을 능숙하게 해낼 수 있도록 길러 낼 때"
+      tag: "마취·안전"
+      distractorsEn: ["trial", "strain"]
+      distractorsKo: ["고용하다", "평가하다"]
+      chips: [["train"]]
+      decoyChips: ["trail"]
     - id: w-sound
       en: "sound"
       ipa: "/saʊnd/"
       ko: "~처럼 들리다"
       icon: "speech"
       example: "That sounds like a really frightening experience last time."
+      exKo: "지난번엔 정말 무서운 경험이셨겠어요."
+      cue: "듣기에 그런 느낌이나 인상을 준다고 말할 때 — 뒤에 like를 붙인다"
+      tag: "감정·마음"
+      distractorsEn: ["found", "soak"]
+      distractorsKo: ["~처럼 만져지다", "~처럼 냄새나다"]
+      chips: [["sound"]]
+      decoyChips: ["found"]
     - id: w-frighten
       en: "frighten"
       ipa: "/ˈfraɪtn/"
       ko: "겁먹게 하다"
       icon: "siren"
       example: "That sounds like a really frightening experience last time."
+      exKo: "지난번엔 정말 무서운 경험이셨겠어요."
+      cue: "누군가를 몹시 무섭게 만들어 소스라치게 할 때"
+      tag: "감정·마음"
+      distractorsEn: ["tighten", "brighten"]
+      distractorsKo: ["위로하다", "재우다"]
+      chips: [["fright", "en"]]
+      decoyChips: ["bright"]
     - id: w-experience
       en: "experience"
       ipa: "/ɪkˈspɪriəns/"
       ko: "경험"
       icon: "board"
       example: "That sounds like a really frightening experience last time."
+      exKo: "지난번엔 정말 무서운 경험이셨겠어요."
+      cue: "직접 겪어 보고 몸으로 알게 된 일"
+      tag: "감정·마음"
+      distractorsEn: ["experiment", "expertise"]
+      distractorsKo: ["상상", "소문"]
+      chips: [["ex", "pe", "ri", "ence"]]
+      decoyChips: ["ix", "ran"]
     - id: w-last
       en: "last"
       ipa: "/læst/"
       ko: "지난"
       icon: "calendar"
       example: "That sounds like a really frightening experience last time."
+      exKo: "지난번엔 정말 무서운 경험이셨겠어요."
+      cue: "바로 앞에 지나간 가장 가까운 때를 말할 때"
+      tag: "대기·일정"
+      distractorsEn: ["lost", "least"]
+      distractorsKo: ["다음의", "처음의"]
+      chips: [["last"]]
+      decoyChips: ["past"]
     - id: w-help
       en: "help"
       ipa: "/hɛlp/"
       ko: "돕다"
       icon: "check"
       example: "Thank you for telling me — it helps us take better care of you."
+      exKo: "말씀해 주셔서 감사해요 — 그래야 저희가 더 잘 돌봐 드릴 수 있어요."
+      cue: "곤란한 사람의 일이 덜어지도록 힘을 보태 줄 때"
+      tag: "존중·소통"
+      distractorsEn: ["hope", "hurt"]
+      distractorsKo: ["방해하다", "거절하다"]
+      chips: [["help"]]
+      decoyChips: ["held"]
     - id: w-better
       en: "better"
       ipa: "/ˈbɛtər/"
       ko: "더 나은"
       icon: "chartup"
       example: "Thank you for telling me — it helps us take better care of you."
+      exKo: "말씀해 주셔서 감사해요 — 그래야 저희가 더 잘 돌봐 드릴 수 있어요."
+      cue: "이전이나 다른 것보다 한결 낫고 좋은"
+      tag: "존중·소통"
+      distractorsEn: ["bitter", "batter"]
+      distractorsKo: ["더 나쁜", "더 느린"]
+      chips: [["bet", "ter"]]
+      decoyChips: ["bit", "tar"]
     - id: w-care
       en: "care"
       ipa: "/kɛr/"
       ko: "돌봄"
       icon: "cross"
       example: "Thank you for telling me — it helps us take better care of you."
+      exKo: "말씀해 주셔서 감사해요 — 그래야 저희가 더 잘 돌봐 드릴 수 있어요."
+      cue: "아픈 사람을 마음 써서 보살피는 일"
+      tag: "존중·소통"
+      distractorsEn: ["core", "cure"]
+      distractorsKo: ["처방", "접수"]
+      chips: [["care"]]
+      decoyChips: ["cure"]
     - id: w-listen
       en: "listen"
       ipa: "/ˈlɪsən/"
       ko: "귀 기울이다"
       icon: "mic"
       example: "We'll listen to you closely and stay ahead of your pain this time."
+      exKo: "귀 기울여 잘 듣고, 이번에는 통증이 심해지기 전에 미리 대비할게요."
+      cue: "소리나 말에 주의를 기울여 들어 주는 일"
+      tag: "존중·소통"
+      distractorsEn: ["lessen", "glisten"]
+      distractorsKo: ["말하다", "무시하다"]
+      chips: [["lis", "ten"]]
+      decoyChips: ["les", "tin"]
     - id: w-ahead
       en: "ahead"
       ipa: "/əˈhɛd/"
       ko: "앞서서"
       icon: "compass"
       example: "We'll listen to you closely and stay ahead of your pain this time."
+      exKo: "귀 기울여 잘 듣고, 이번에는 통증이 심해지기 전에 미리 대비할게요."
+      cue: "다가올 일에 대비하려고 앞쪽에 미리 서 있는 모양"
+      tag: "회복·통증"
+      distractorsEn: ["aside", "abroad"]
+      distractorsKo: ["뒤에서", "옆에서"]
+      chips: [["a", "head"]]
+      decoyChips: ["an", "heed"]
     - id: w-often
       en: "often"
       ipa: "/ˈɔːfən/"
       ko: "자주"
       icon: "calendar"
       example: "I'm going to check on your pain often today."
-    - id: w-today
-      en: "today"
-      ipa: "/təˈdeɪ/"
-      ko: "오늘"
-      icon: "calendar"
-      example: "I'm going to check on your pain often today."
-    - id: w-course
-      en: "course"
-      ipa: "/kɔːrs/"
-      ko: "당연히(of course)"
-      icon: "check"
-      example: "Of course — please take the time you need to pray."
+      exKo: "오늘은 통증을 자주 확인하러 올게요."
+      cue: "통증을 한두 번이 아니라 여러 차례 되풀이해 살피겠다고 할 때"
+      tag: "대기·일정"
+      distractorsEn: ["seldom", "rarely"]
+      distractorsKo: ["가끔", "절대"]
+      chips: [["of", "ten"]]
+      decoyChips: ["off", "tin"]
     - id: w-need
       en: "need"
       ipa: "/niːd/"
       ko: "필요하다"
       icon: "check"
       example: "Of course — please take the time you need to pray."
+      exKo: "물론이죠 — 기도하는 데 필요한 시간을 가지세요."
+      cue: "없어서는 안 되어 꼭 있어야 할 때"
+      tag: "존중·소통"
+      distractorsEn: ["seed", "heed"]
+      distractorsKo: ["원하다", "버리다"]
+      chips: [["need"]]
+      decoyChips: ["feed"]
     - id: w-pray
       en: "pray"
       ipa: "/preɪ/"
       ko: "기도하다"
       icon: "star"
       example: "Of course — please take the time you need to pray."
-    - id: w-make
-      en: "make"
-      ipa: "/meɪk/"
-      ko: "만들다"
-      icon: "gear"
-      example: "Is there anything I can do to make that easier for you?"
+      exKo: "물론이죠 — 기도하는 데 필요한 시간을 가지세요."
+      cue: "믿는 존재에게 마음을 모아 간절히 비는 일"
+      tag: "존중·소통"
+      distractorsEn: ["play", "prey"]
+      distractorsKo: ["노래하다", "명상하다"]
+      chips: [["pray"]]
+      decoyChips: ["play"]
     - id: w-easy
       en: "easy"
       ipa: "/ˈiːzi/"
       ko: "쉬운"
       icon: "check"
       example: "Is there anything I can do to make that easier for you?"
+      exKo: "그걸 좀 더 편하게 해 드리려면 제가 뭘 하면 될까요?"
+      cue: "힘들이지 않아도 쉽게 해낼 수 있는"
+      tag: "존중·소통"
+      distractorsEn: ["east", "edgy"]
+      distractorsKo: ["힘든", "위험한"]
+      chips: [["ea", "sy"]]
+      decoyChips: ["ee", "zi"]
     - id: w-respect
       en: "respect"
       ipa: "/rɪˈspɛkt/"
       ko: "존중하다"
       icon: "star"
       example: "We want to respect what's important to you today."
+      exKo: "오늘 환자님께 중요한 것을 존중하고 싶어요."
+      cue: "상대의 뜻과 입장을 귀하게 여겨 함부로 하지 않는 일"
+      tag: "존중·소통"
+      distractorsEn: ["expect", "inspect"]
+      distractorsKo: ["의심하다", "따르다"]
+      chips: [["re", "spect"]]
+      decoyChips: ["ri", "speck"]
     - id: w-important
       en: "important"
       ipa: "/ɪmˈpɔːrtənt/"
       ko: "중요한"
       icon: "star"
       example: "We want to respect what's important to you today."
+      exKo: "오늘 환자님께 중요한 것을 존중하고 싶어요."
+      cue: "그냥 넘기지 못할 만큼 값어치와 무게가 큰"
+      tag: "존중·소통"
+      distractorsEn: ["impatient", "imported"]
+      distractorsKo: ["사소한", "흔한"]
+      chips: [["im", "por", "tant"]]
+      decoyChips: ["in", "par"]
     - id: w-privacy
       en: "privacy"
       ipa: "/ˈpraɪvəsi/"
       ko: "사생활"
       icon: "lock"
       example: "Please let me know if you'd like some privacy to pray."
+      exKo: "기도하실 때 혼자 계실 공간이 필요하면 알려 주세요."
+      cue: "남의 눈에 띄지 않고 혼자 있을 수 있는 사적인 자리"
+      tag: "존중·소통"
+      distractorsEn: ["piracy", "primacy"]
+      distractorsKo: ["공개", "보안"]
+      chips: [["pri", "va", "cy"]]
+      decoyChips: ["pra", "vy"]
     - id: w-belief
       en: "belief"
       ipa: "/bɪˈliːf/"
       ko: "신념"
       icon: "star"
       example: "Your beliefs matter to us just as much as your care."
+      exKo: "환자님의 신념도 치료만큼이나 저희에게 중요해요."
+      cue: "마음속에서 옳다고 굳게 믿는 생각"
+      tag: "존중·소통"
+      distractorsEn: ["relief", "brief"]
+      distractorsKo: ["의심", "소문"]
+      chips: [["be", "lief"]]
+      decoyChips: ["bi", "leaf"]
     - id: w-matter
       en: "matter"
       ipa: "/ˈmætər/"
       ko: "중요하다"
       icon: "star"
       example: "Your beliefs matter to us just as much as your care."
+      exKo: "환자님의 신념도 치료만큼이나 저희에게 중요해요."
+      cue: "마음에 두고 신경 쓸 만큼 값이 있다고 할 때"
+      tag: "존중·소통"
+      distractorsEn: ["master", "mutter"]
+      distractorsKo: ["무시하다", "의심하다"]
+      chips: [["mat", "ter"]]
+      decoyChips: ["mut", "tar"]
     - id: w-much
       en: "much"
       ipa: "/mʌtʃ/"
       ko: "많이"
       icon: "chartup"
       example: "Your beliefs matter to us just as much as your care."
+      exKo: "환자님의 신념도 치료만큼이나 저희에게 중요해요."
+      cue: "양이나 정도가 크게 많을 때 as와 함께 쓴다"
+      tag: "기본 표현"
+      distractorsEn: ["such", "mulch"]
+      distractorsKo: ["적게", "가끔"]
+      chips: [["much"]]
+      decoyChips: ["such"]
     - id: w-research
       en: "research"
       ipa: "/rɪˈsɜːrtʃ/"
       ko: "조사"
       icon: "magnify"
       example: "I can tell you've done a lot of research — that's good."
-    - id: w-good
-      en: "good"
-      ipa: "/ɡʊd/"
-      ko: "좋은"
-      icon: "star"
-      example: "I can tell you've done a lot of research — that's good."
+      exKo: "조사를 많이 하신 걸 알겠어요 — 좋은 일이에요."
+      cue: "어떤 것을 알아내려고 자료를 찾아 꼼꼼히 파헤치는 일"
+      tag: "존중·소통"
+      distractorsEn: ["reserve", "resource"]
+      distractorsKo: ["치료", "상담"]
+      chips: [["re", "search"]]
+      decoyChips: ["ri", "serge"]
     - id: w-focus
       en: "focus"
       ipa: "/ˈfoʊkəs/"
       ko: "집중하다"
       icon: "magnify"
       example: "Let me focus on what matters most for you today."
+      exKo: "오늘은 환자님께 가장 중요한 것에 집중할게요."
+      cue: "다른 것에 흩어지지 않고 한 곳에 마음을 모을 때"
+      tag: "존중·소통"
+      distractorsEn: ["fuss", "focal"]
+      distractorsKo: ["포기하다", "상상하다"]
+      chips: [["fo", "cus"]]
+      decoyChips: ["fa", "cas"]
     - id: w-most
       en: "most"
       ipa: "/moʊst/"
       ko: "가장"
       icon: "chartup"
       example: "Let me focus on what matters most for you today."
+      exKo: "오늘은 환자님께 가장 중요한 것에 집중할게요."
+      cue: "여럿 중에서 가장 많거나 가장 큰 쪽"
+      tag: "기본 표현"
+      distractorsEn: ["least", "almost"]
+      distractorsKo: ["가장 적은", "가장 먼"]
+      chips: [["most"]]
+      decoyChips: ["mist"]
     - id: w-surgeon
       en: "surgeon"
       ipa: "/ˈsɜːrdʒən/"
       ko: "외과의"
       icon: "scalpel"
       example: "Your surgeon can answer the more detailed medical questions."
+      exKo: "더 자세한 의학적 질문은 집도의가 답해 드릴 수 있어요."
+      cue: "수술을 직접 맡아 집도하는 의사"
+      tag: "절차·순서"
+      distractorsEn: ["surgery", "sergeant"]
+      distractorsKo: ["마취과 의사", "약사"]
+      chips: [["sur", "geon"]]
+      decoyChips: ["ser", "jin"]
     - id: w-answer
       en: "answer"
       ipa: "/ˈænsər/"
       ko: "대답하다"
       icon: "speech"
       example: "Your surgeon can answer the more detailed medical questions."
+      exKo: "더 자세한 의학적 질문은 집도의가 답해 드릴 수 있어요."
+      cue: "물음에 대해 아는 바를 말로 되돌려 주는 일"
+      tag: "존중·소통"
+      distractorsEn: ["anchor", "angle"]
+      distractorsKo: ["질문하다", "부탁하다"]
+      chips: [["an", "swer"]]
+      decoyChips: ["un", "sir"]
     - id: w-detail
       en: "detail"
       ipa: "/ˈdiːteɪl/"
       ko: "세부 사항"
       icon: "magnify"
       example: "Your surgeon can answer the more detailed medical questions."
+      exKo: "더 자세한 의학적 질문은 집도의가 답해 드릴 수 있어요."
+      cue: "전체가 아니라 하나하나의 자잘한 부분이나 내용"
+      tag: "존중·소통"
+      distractorsEn: ["detain", "retail"]
+      distractorsKo: ["전체", "요약"]
+      chips: [["de", "tail"]]
+      decoyChips: ["di", "tale"]
     - id: w-medical
       en: "medical"
       ipa: "/ˈmɛdɪkəl/"
       ko: "의학의"
       icon: "cross"
       example: "Your surgeon can answer the more detailed medical questions."
+      exKo: "더 자세한 의학적 질문은 집도의가 답해 드릴 수 있어요."
+      cue: "병을 보고 고치는 의학에 관한 것"
+      tag: "존중·소통"
+      distractorsEn: ["medial", "medicinal"]
+      distractorsKo: ["법률의", "경제의"]
+      chips: [["med", "i", "cal"]]
+      decoyChips: ["mud", "kal"]
     - id: w-smart
       en: "smart"
       ipa: "/smɑːrt/"
       ko: "현명한"
       icon: "bulb"
       example: "It's smart to come prepared with questions."
+      exKo: "질문을 준비해 오시는 건 현명한 일이에요."
+      cue: "머리가 잘 돌아가 판단이 똑똑하고 영리한"
+      tag: "존중·소통"
+      distractorsEn: ["smug", "small"]
+      distractorsKo: ["어리석은", "서툰"]
+      chips: [["smart"]]
+      decoyChips: ["smash"]
     - id: w-prepare
       en: "prepare"
       ipa: "/prɪˈpɛr/"
       ko: "준비하다"
       icon: "check"
       example: "It's smart to come prepared with questions."
+      exKo: "질문을 준비해 오시는 건 현명한 일이에요."
+      cue: "미리 필요한 것을 갖추어 놓고 대비할 때"
+      tag: "존중·소통"
+      distractorsEn: ["prefer", "prepaid"]
+      distractorsKo: ["취소하다", "정리하다"]
+      chips: [["pre", "pare"]]
+      decoyChips: ["pro", "pair"]
     - id: w-cover
       en: "cover"
       ipa: "/ˈkʌvər/"
       ko: "다루다"
       icon: "board"
       example: "We'll cover the most important points together first."
+      exKo: "가장 중요한 것부터 먼저 함께 다뤄 볼게요."
+      cue: "어떤 내용을 빠짐없이 훑고 지나가며 이야기에 담을 때"
+      tag: "존중·소통"
+      distractorsEn: ["hover", "cower"]
+      distractorsKo: ["피하다", "미루다"]
+      chips: [["cover"]]
+      decoyChips: ["cove"]
     - id: w-first
       en: "first"
       ipa: "/fɜːrst/"
       ko: "처음"
       icon: "pushpin"
       example: "We'll cover the most important points together first."
+      exKo: "가장 중요한 것부터 먼저 함께 다뤄 볼게요."
+      cue: "순서에서 맨 앞에 오는 것을 가리킬 때"
+      tag: "대기·일정"
+      distractorsEn: ["fifth", "firm"]
+      distractorsKo: ["마지막", "다음"]
+      chips: [["first"]]
+      decoyChips: ["fist"]
     - id: w-seem
       en: "seem"
       ipa: "/siːm/"
       ko: "~처럼 보이다"
       icon: "board"
       example: "You seem a little quiet — that's okay."
-    - id: w-little
-      en: "little"
-      ipa: "/ˈlɪtl/"
-      ko: "조금"
-      icon: board
-      example: "You seem a little quiet — that's okay."
+      exKo: "좀 조용해 보이세요 — 괜찮아요."
+      cue: "겉으로 보기에 그렇게 느껴진다고 말할 때"
+      tag: "감정·마음"
+      distractorsEn: ["seek", "sweep"]
+      distractorsKo: ["~처럼 변하다", "~일 수 없다"]
+      chips: [["seem"]]
+      decoyChips: ["deem"]
     - id: w-quiet
       en: "quiet"
       ipa: "/ˈkwaɪət/"
       ko: "조용한"
       icon: "board"
       example: "You seem a little quiet — that's okay."
-    - id: w-hand
-      en: "hand"
-      ipa: "/hænd/"
-      ko: "손"
-      icon: "me"
-      example: "I noticed your hands are shaking a bit."
+      exKo: "좀 조용해 보이세요 — 괜찮아요."
+      cue: "소리가 거의 없이 잠잠하거나 말수가 적을 때"
+      tag: "감정·마음"
+      distractorsEn: ["quite", "quit"]
+      distractorsKo: ["시끄러운", "활발한"]
+      chips: [["qui", "et"]]
+      decoyChips: ["que", "ik"]
     - id: w-shake
       en: "shake"
       ipa: "/ʃeɪk/"
       ko: "떨리다"
       icon: "monitor"
       example: "I noticed your hands are shaking a bit."
+      exKo: "손이 조금 떨리는 걸 봤어요."
+      cue: "긴장해서 손이 가늘게 바들바들하는 모양"
+      tag: "감정·마음"
+      distractorsEn: ["shape", "shade"]
+      distractorsKo: ["붓다", "굳다"]
+      chips: [["shake"]]
+      decoyChips: ["shape"]
     - id: w-bit
       en: "bit"
       ipa: "/bɪt/"
       ko: "조금"
-      icon: board
+      icon: "board"
       example: "I noticed your hands are shaking a bit."
+      exKo: "손이 조금 떨리는 걸 봤어요."
+      cue: "아주 약간을 부드럽게 말할 때 a와 함께 쓴다"
+      tag: "기본 표현"
+      distractorsEn: ["bat", "bid"]
+      distractorsKo: ["아주 많이", "전혀"]
+      chips: [["bit"]]
+      decoyChips: ["bat"]
     - id: w-feel
       en: "feel"
       ipa: "/fiːl/"
       ko: "느끼다"
       icon: "speech"
       example: "I'm here whenever you feel like talking."
+      exKo: "이야기하고 싶어지시면 언제든 제가 여기 있을게요."
+      cue: "몸이나 마음에 어떤 느낌을 받아들일 때"
+      tag: "감정·마음"
+      distractorsEn: ["fell", "fuel"]
+      distractorsKo: ["참다", "잊다"]
+      chips: [["feel"]]
+      decoyChips: ["fuel"]
     - id: w-talk
       en: "talk"
       ipa: "/tɔːk/"
       ko: "이야기하다"
       icon: "speech"
       example: "I'm here whenever you feel like talking."
+      exKo: "이야기하고 싶어지시면 언제든 제가 여기 있을게요."
+      cue: "말없이 있던 환자가 마음이 내킬 때 꺼내는 대화"
+      tag: "존중·소통"
+      distractorsEn: ["tack", "chalk"]
+      distractorsKo: ["침묵하다", "걷다"]
+      chips: [["talk"]]
+      decoyChips: ["tack"]
     - id: w-say
       en: "say"
       ipa: "/seɪ/"
-      ko: "말하다"
+      ko: "(말을) 하다"
       icon: "speech"
       example: "You don't have to say anything right now."
+      exKo: "지금 당장 무슨 말씀을 하지 않으셔도 돼요."
+      cue: "생각이나 느낌을 소리 내어 입 밖으로 내놓을 때"
+      tag: "존중·소통"
+      distractorsEn: ["sad", "saw"]
+      distractorsKo: ["(말을) 숨기다", "(말을) 멈추다"]
+      chips: [["say"]]
+      decoyChips: ["sad"]
     - id: w-sit
       en: "sit"
       ipa: "/sɪt/"
       ko: "앉다"
       icon: "home"
       example: "I'll just sit here with you for a while."
+      exKo: "잠시 동안 그냥 옆에 앉아 있을게요."
+      cue: "의자나 바닥에 엉덩이를 대고 몸을 내려놓을 때"
+      tag: "감정·마음"
+      distractorsEn: ["set", "sip"]
+      distractorsKo: ["서다", "눕다"]
+      chips: [["sit"]]
+      decoyChips: ["sip"]
     - id: w-while
       en: "while"
       ipa: "/waɪl/"
-      ko: "동안"
+      ko: "한동안"
       icon: "calendar"
       example: "I'll just sit here with you for a while."
+      exKo: "잠시 동안 그냥 옆에 앉아 있을게요."
+      cue: "잠깐 이어지는 시간을 막연히 가리킬 때 a와 함께 쓴다"
+      tag: "대기·일정"
+      distractorsEn: ["white", "whale"]
+      distractorsKo: ["그 직후", "그 이전"]
+      chips: [["while"]]
+      decoyChips: ["whale"]
     - id: w-sleepy
       en: "sleepy"
       ipa: "/ˈsliːpi/"
       ko: "졸린"
       icon: "bulb"
       example: "The sleepy air smells a little funny, but it doesn't hurt at all."
+      exKo: "잠 오는 공기는 냄새가 좀 이상하지만, 전혀 아프지 않아요."
+      cue: "눈꺼풀이 무겁고 자고 싶은 느낌"
+      tag: "소아 놀이"
+      distractorsEn: ["sloppy", "slippery"]
+      distractorsKo: ["배고픈", "아픈"]
+      chips: [["sleep", "y"]]
+      decoyChips: ["steep"]
     - id: w-air
       en: "air"
       ipa: "/ɛr/"
       ko: "공기"
       icon: "monitor"
       example: "The sleepy air smells a little funny, but it doesn't hurt at all."
+      exKo: "잠 오는 공기는 냄새가 좀 이상하지만, 전혀 아프지 않아요."
+      cue: "눈에 보이지 않지만 숨 쉴 때 들이마시는 기체"
+      tag: "소아 놀이"
+      distractorsEn: ["hair", "aid"]
+      distractorsKo: ["물", "불"]
+      chips: [["air"]]
+      decoyChips: ["hair"]
     - id: w-smell
       en: "smell"
       ipa: "/smɛl/"
       ko: "냄새가 나다"
       icon: "board"
       example: "The sleepy air smells a little funny, but it doesn't hurt at all."
+      exKo: "잠 오는 공기는 냄새가 좀 이상하지만, 전혀 아프지 않아요."
+      cue: "코로 맡거나 냄새를 풍길 때"
+      tag: "소아 놀이"
+      distractorsEn: ["smile", "spell"]
+      distractorsKo: ["맛이 나다", "소리가 나다"]
+      chips: [["smell"]]
+      decoyChips: ["spell"]
     - id: w-funny
       en: "funny"
       ipa: "/ˈfʌni/"
       ko: "이상한(웃긴)"
-      icon: board
+      icon: "board"
       example: "The sleepy air smells a little funny, but it doesn't hurt at all."
+      exKo: "잠 오는 공기는 냄새가 좀 이상하지만, 전혀 아프지 않아요."
+      cue: "평소와 달리 어딘가 묘하게 낯선 느낌이 날 때"
+      tag: "소아 놀이"
+      distractorsEn: ["sunny", "runny"]
+      distractorsKo: ["익숙한(편안한)", "슬픈(우울한)"]
+      chips: [["fun", "ny"]]
+      decoyChips: ["fon", "ni"]
     - id: w-hold
       en: "hold"
       ipa: "/hoʊld/"
       ko: "안다(잡다)"
       icon: "me"
       example: "You can hold your teddy bear the whole time."
+      exKo: "계속 곰인형을 안고 있어도 돼요."
+      cue: "팔로 감싸 안거나 손으로 쥐고 놓지 않을 때"
+      tag: "소아 놀이"
+      distractorsEn: ["fold", "mold"]
+      distractorsKo: ["던지다(내던지다)", "숨기다(감추다)"]
+      chips: [["hold"]]
+      decoyChips: ["hole"]
     - id: w-teddy
       en: "teddy bear"
       ipa: "/ˈtɛdi bɛr/"
       ko: "곰인형"
       icon: "baby"
       example: "You can hold your teddy bear the whole time."
+      exKo: "계속 곰인형을 안고 있어도 돼요."
+      cue: "아이가 껴안고 자는 털이 보송한 동물 모양 인형"
+      tag: "소아 놀이"
+      distractorsEn: ["bunny rabbit", "picture book"]
+      distractorsKo: ["장난감 기차", "그림책"]
+      chips: [["ted", "dy"], ["bear"]]
+      decoyChips: ["tad", "bore"]
     - id: w-pretend
       en: "pretend"
       ipa: "/prɪˈtɛnd/"
       ko: "~인 척하다"
       icon: "bulb"
       example: "Let's pretend we're blowing up a big balloon together."
+      exKo: "우리 함께 큰 풍선을 부는 척해 봐요."
+      cue: "실제와 다르다는 걸 알면서 그런 것처럼 흉내 낼 때"
+      tag: "소아 놀이"
+      distractorsEn: ["prevent", "protend"]
+      distractorsKo: ["믿다", "숨다"]
+      chips: [["pre", "tend"]]
+      decoyChips: ["pro", "send"]
     - id: w-big
       en: "big"
       ipa: "/bɪɡ/"
       ko: "큰"
-      icon: board
+      icon: "board"
       example: "Let's pretend we're blowing up a big balloon together."
+      exKo: "우리 함께 큰 풍선을 부는 척해 봐요."
+      cue: "크기가 보통보다 커서 눈에 띌 때"
+      tag: "소아 놀이"
+      distractorsEn: ["brisk", "bold"]
+      distractorsKo: ["작은", "얇은"]
+      chips: [["big"]]
+      decoyChips: ["bag"]
     - id: w-balloon
       en: "balloon"
       ipa: "/bəˈluːn/"
       ko: "풍선"
-      icon: board
+      icon: "board"
       example: "Let's pretend we're blowing up a big balloon together."
+      exKo: "우리 함께 큰 풍선을 부는 척해 봐요."
+      cue: "공기를 불어 넣으면 둥글게 부풀어 오르는 얇은 고무주머니"
+      tag: "소아 놀이"
+      distractorsEn: ["ballot", "baboon"]
+      distractorsKo: ["비눗방울", "연"]
+      chips: [["bal", "loon"]]
+      decoyChips: ["bel", "lawn"]
     - id: w-brave
       en: "brave"
       ipa: "/breɪv/"
       ko: "용감한"
       icon: "star"
       example: "You're being so brave right now."
+      exKo: "지금 정말 용감하게 잘하고 있어요."
+      cue: "무서워도 물러서지 않고 맞서는 씩씩한 마음"
+      tag: "소아 놀이"
+      distractorsEn: ["grave", "brief"]
+      distractorsKo: ["겁 많은", "수줍은"]
+      chips: [["brave"]]
+      decoyChips: ["crave"]
     - id: w-nap
       en: "nap"
       ipa: "/næp/"
       ko: "낮잠"
       icon: "bulb"
       example: "After your nap, your favorite toy will be waiting for you."
+      exKo: "낮잠에서 깨면 제일 좋아하는 장난감이 기다리고 있을 거예요."
+      cue: "한낮에 잠깐 눈을 붙이는 짧은 잠"
+      tag: "소아 놀이"
+      distractorsEn: ["map", "nip"]
+      distractorsKo: ["밤잠", "숙면"]
+      chips: [["nap"]]
+      decoyChips: ["map"]
     - id: w-favorite
       en: "favorite"
       ipa: "/ˈfeɪvərɪt/"
       ko: "가장 좋아하는"
       icon: "star"
       example: "After your nap, your favorite toy will be waiting for you."
+      exKo: "낮잠에서 깨면 제일 좋아하는 장난감이 기다리고 있을 거예요."
+      cue: "여럿 중에서 가장 마음에 들어 아끼는 것"
+      tag: "소아 놀이"
+      distractorsEn: ["familiar", "forgotten"]
+      distractorsKo: ["가장 싫어하는", "가장 무서워하는"]
+      chips: [["fa", "vor", "ite"]]
+      decoyChips: ["fo", "vir"]
     - id: w-toy
       en: "toy"
       ipa: "/tɔɪ/"
       ko: "장난감"
       icon: "baby"
       example: "After your nap, your favorite toy will be waiting for you."
+      exKo: "낮잠에서 깨면 제일 좋아하는 장난감이 기다리고 있을 거예요."
+      cue: "아이가 가지고 노는 물건"
+      tag: "소아 놀이"
+      distractorsEn: ["boy", "tool"]
+      distractorsKo: ["책", "옷"]
+      chips: [["toy"]]
+      decoyChips: ["boy"]
     - id: w-interpreter
       en: "interpreter"
       ipa: "/ɪnˈtɜːrprɪtər/"
       ko: "통역사"
       icon: "speech"
       example: "I'm going to bring an interpreter so we understand each other clearly."
+      exKo: "통역사를 모셔와서 서로 명확하게 이해할 수 있게 할게요."
+      cue: "서로 다른 언어를 쓰는 두 사람 사이에서 말을 옮겨 주는 사람"
+      tag: "존중·소통"
+      distractorsEn: ["interrupter", "instructor"]
+      distractorsKo: ["간병인", "상담사"]
+      chips: [["in", "ter", "pre", "ter"]]
+      decoyChips: ["en", "tur"]
     - id: w-understand
       en: "understand"
       ipa: "/ˌʌndərˈstænd/"
       ko: "이해하다"
       icon: "bulb"
       example: "I'm going to bring an interpreter so we understand each other clearly."
+      exKo: "통역사를 모셔와서 서로 명확하게 이해할 수 있게 할게요."
+      cue: "상대가 한 말의 뜻을 머릿속에서 알아듣고 파악할 때"
+      tag: "존중·소통"
+      distractorsEn: ["understate", "undertake"]
+      distractorsKo: ["외우다", "동의하다"]
+      chips: [["un", "der", "stand"]]
+      decoyChips: ["or", "nar"]
     - id: w-each
-      en: "each"
-      ipa: "/iːtʃ/"
-      ko: "각자"
-      icon: board
-      example: "I'm going to bring an interpreter so we understand each other clearly."
-    - id: w-other
-      en: "other"
-      ipa: "/ˈʌðər/"
+      en: "each other"
+      ipa: "/iːtʃ ˈʌðər/"
       ko: "서로"
-      icon: board
+      icon: "board"
       example: "I'm going to bring an interpreter so we understand each other clearly."
+      exKo: "통역사를 모셔와서 서로 명확하게 이해할 수 있게 할게요."
+      cue: "둘 이상이 주고받는 사이를 가리키는 말 — 통역사를 두고 환자와 간호사가 이렇게 알아듣는다"
+      tag: "기본 표현"
+      distractorsEn: ["each one", "every other"]
+      distractorsKo: ["혼자", "모두"]
+      chips: [["each"], ["oth", "er"]]
+      decoyChips: ["eech", "ath"]
     - id: w-clearly
       en: "clearly"
       ipa: "/ˈklɪrli/"
       ko: "명확하게"
       icon: "speech"
       example: "I'm going to bring an interpreter so we understand each other clearly."
+      exKo: "통역사를 모셔와서 서로 명확하게 이해할 수 있게 할게요."
+      cue: "헷갈리지 않고 또렷하게 분명한 모양"
+      tag: "존중·소통"
+      distractorsEn: ["cleanly", "cleverly"]
+      distractorsKo: ["흐릿하게", "서둘러"]
+      chips: [["clear", "ly"]]
+      decoyChips: ["clean"]
     - id: w-rush
       en: "rush"
       ipa: "/rʌʃ/"
       ko: "서두름"
-      icon: board
+      icon: "board"
       example: "Please take your time — we're in no rush."
+      exKo: "천천히 하세요 — 저희는 서두르지 않아요."
+      cue: "시간에 쫓겨 허둥지둥 서두르는 상황"
+      tag: "대기·일정"
+      distractorsEn: ["crush", "rash"]
+      distractorsKo: ["휴식", "실수"]
+      chips: [["rush"]]
+      decoyChips: ["crush"]
     - id: w-sure
       en: "sure"
       ipa: "/ʃʊr/"
       ko: "확실한"
       icon: "check"
       example: "I want to make sure you feel safe and informed."
+      exKo: "환자님이 안전하고 잘 안내받았다고 느끼셨으면 해요."
+      cue: "의심할 여지 없이 틀림없다고 굳게 믿는 상태 — make와 함께 쓴다"
+      tag: "존중·소통"
+      distractorsEn: ["sore", "shore"]
+      distractorsKo: ["궁금한", "불안한"]
+      chips: [["sure"]]
+      decoyChips: ["pure"]
     - id: w-inform
       en: "informed"
       ipa: "/ɪnˈfɔːrmd/"
       ko: "안내받은"
       icon: "speech"
       example: "I want to make sure you feel safe and informed."
+      exKo: "환자님이 안전하고 잘 안내받았다고 느끼셨으면 해요."
+      cue: "필요한 사실을 충분히 전해 들어 알고 있는 상태"
+      tag: "존중·소통"
+      distractorsEn: ["uniformed", "inferred"]
+      distractorsKo: ["오해한", "숨겨진"]
+      chips: [["in", "formed"]]
+      decoyChips: ["un", "farmed"]
     - id: w-explain
       en: "explain"
       ipa: "/ɪkˈspleɪn/"
       ko: "설명하다"
       icon: "speech"
-      example: "The interpreter will explain everything in your language."
+      example: "I'll explain everything, and the interpreter will tell you in your language."
+      exKo: "제가 모두 설명하면 통역사가 환자님 언어로 전해 드릴 거예요."
+      cue: "이해하기 쉽도록 풀어서 알려 줄 때"
+      tag: "존중·소통"
+      distractorsEn: ["explore", "expand"]
+      distractorsKo: ["숨기다", "요구하다"]
+      chips: [["ex", "plain"]]
+      decoyChips: ["ox", "plane"]
     - id: w-language
       en: "language"
       ipa: "/ˈlæŋɡwɪdʒ/"
       ko: "언어"
       icon: "speech"
-      example: "The interpreter will explain everything in your language."
+      example: "I'll explain everything, and the interpreter will tell you in your language."
+      exKo: "제가 모두 설명하면 통역사가 환자님 언어로 전해 드릴 거예요."
+      cue: "사람들이 생각을 주고받는 데 쓰는 말과 글의 체계"
+      tag: "존중·소통"
+      distractorsEn: ["luggage", "languish"]
+      distractorsKo: ["나라", "문화"]
+      chips: [["lan", "guage"]]
+      decoyChips: ["lin", "gauge"]
     - id: w-ask
       en: "ask"
       ipa: "/æsk/"
       ko: "물어보다"
       icon: "speech"
       example: "It's okay to ask us to slow down or repeat things."
+      exKo: "천천히 해 달라거나 다시 말해 달라고 요청하셔도 괜찮아요."
+      cue: "궁금한 것을 상대에게 말로 물어 알아보려 할 때"
+      tag: "존중·소통"
+      distractorsEn: ["add", "aim"]
+      distractorsKo: ["대답하다", "거절하다"]
+      chips: [["ask"]]
+      decoyChips: ["ash"]
     - id: w-repeat
       en: "repeat"
       ipa: "/rɪˈpiːt/"
       ko: "반복하다"
-      icon: board
+      icon: "board"
       example: "It's okay to ask us to slow down or repeat things."
+      exKo: "천천히 해 달라거나 다시 말해 달라고 요청하셔도 괜찮아요."
+      cue: "같은 말이나 일을 한 번 더 되풀이할 때"
+      tag: "존중·소통"
+      distractorsEn: ["repeal", "repent"]
+      distractorsKo: ["잊다", "생략하다"]
+      chips: [["re", "peat"]]
+      decoyChips: ["ri", "pet"]
     - id: w-cancel
       en: "cancel"
       ipa: "/ˈkænsəl/"
       ko: "취소하다"
       icon: "siren"
       example: "Your surgery isn't cancelled — the schedule just shifted a bit."
+      exKo: "수술이 취소된 게 아니라 일정이 조금 밀린 거예요."
+      cue: "예정된 일을 없던 것으로 하기로 할 때"
+      tag: "대기·일정"
+      distractorsEn: ["channel", "counsel"]
+      distractorsKo: ["연기하다", "확정하다"]
+      chips: [["can", "cel"]]
+      decoyChips: ["con", "sal"]
     - id: w-schedule
       en: "schedule"
       ipa: "/ˈskɛdʒuːl/"
       ko: "일정"
       icon: "calendar"
       example: "Your surgery isn't cancelled — the schedule just shifted a bit."
+      exKo: "수술이 취소된 게 아니라 일정이 조금 밀린 거예요."
+      cue: "언제 무엇을 할지 시간표로 짜 놓은 것"
+      tag: "대기·일정"
+      distractorsEn: ["scheme", "scandal"]
+      distractorsKo: ["예산", "규칙"]
+      chips: [["sched", "ule"]]
+      decoyChips: ["skid", "ole"]
     - id: w-shift
       en: "shift"
       ipa: "/ʃɪft/"
-      ko: "바뀌다"
+      ko: "(일정이) 밀리다"
       icon: "gear"
       example: "Your surgery isn't cancelled — the schedule just shifted a bit."
+      exKo: "수술이 취소된 게 아니라 일정이 조금 밀린 거예요."
+      cue: "정해진 자리나 시간이 조금씩 옮겨 가거나 밀릴 때"
+      tag: "대기·일정"
+      distractorsEn: ["sift", "shirk"]
+      distractorsKo: ["(일정이) 앞당겨지다", "(일정이) 사라지다"]
+      chips: [["shift"]]
+      decoyChips: ["shaft"]
     - id: w-delay
       en: "delay"
       ipa: "/dɪˈleɪ/"
       ko: "지연"
       icon: "calendar"
       example: "The delay is because the previous case ran longer than expected."
+      exKo: "앞선 수술이 예상보다 길어져서 지연되고 있어요."
+      cue: "정해진 때보다 늦어져 지체되는 일"
+      tag: "대기·일정"
+      distractorsEn: ["relay", "decay"]
+      distractorsKo: ["단축", "확인"]
+      chips: [["de", "lay"]]
+      decoyChips: ["di", "lie"]
     - id: w-previous
       en: "previous"
       ipa: "/ˈpriːviəs/"
       ko: "이전의"
       icon: "calendar"
       example: "The delay is because the previous case ran longer than expected."
+      exKo: "앞선 수술이 예상보다 길어져서 지연되고 있어요."
+      cue: "바로 앞에 있던 이전 차례의"
+      tag: "대기·일정"
+      distractorsEn: ["precious", "pervious"]
+      distractorsKo: ["다음의", "최종의"]
+      chips: [["pre", "vi", "ous"]]
+      decoyChips: ["pro", "va"]
     - id: w-run
       en: "run"
       ipa: "/rʌn/"
       ko: "진행되다"
       icon: "gear"
       example: "The delay is because the previous case ran longer than expected."
+      exKo: "앞선 수술이 예상보다 길어져서 지연되고 있어요."
+      cue: "일이나 시간이 길게 이어지며 흘러갈 때"
+      tag: "대기·일정"
+      distractorsEn: ["rub", "rug"]
+      distractorsKo: ["멈추다", "취소되다"]
+      chips: [["run"]]
+      decoyChips: ["rug"]
     - id: w-long
       en: "long"
       ipa: "/lɔːŋ/"
       ko: "긴(오래)"
       icon: "calendar"
       example: "The delay is because the previous case ran longer than expected."
+      exKo: "앞선 수술이 예상보다 길어져서 지연되고 있어요."
+      cue: "시간이나 길이가 오래 길게 이어지는"
+      tag: "대기·일정"
+      distractorsEn: ["lung", "lone"]
+      distractorsKo: ["짧은", "얕은"]
+      chips: [["long"]]
+      decoyChips: ["lung"]
     - id: w-expect
       en: "expect"
       ipa: "/ɪkˈspɛkt/"
       ko: "예상하다"
       icon: "chartup"
       example: "The delay is because the previous case ran longer than expected."
+      exKo: "앞선 수술이 예상보다 길어져서 지연되고 있어요."
+      cue: "앞으로 그럴 것이라고 미리 짐작해 기대할 때"
+      tag: "대기·일정"
+      distractorsEn: ["expert", "export"]
+      distractorsKo: ["놀라다", "후회하다"]
+      chips: [["ex", "pect"]]
+      decoyChips: ["ix", "pact"]
     - id: w-fast
       en: "fast"
       ipa: "/fæst/"
       ko: "금식하다"
       icon: "calendar"
       example: "Fasting overnight doesn't mean your surgery will be cancelled."
+      exKo: "밤새 금식했다고 수술이 취소되는 건 아니에요."
+      cue: "수술이나 검사에 앞서 음식 먹는 것을 일정 시간 삼가는 일"
+      tag: "대기·일정"
+      distractorsEn: ["fasten", "feast"]
+      distractorsKo: ["복용하다", "운동하다"]
+      chips: [["fast"]]
+      decoyChips: ["fist"]
     - id: w-overnight
       en: "overnight"
       ipa: "/ˌoʊvərˈnaɪt/"
       ko: "밤새"
       icon: "calendar"
       example: "Fasting overnight doesn't mean your surgery will be cancelled."
+      exKo: "밤새 금식했다고 수술이 취소되는 건 아니에요."
+      cue: "저녁부터 다음 날 아침까지 밤 사이 내내"
+      tag: "대기·일정"
+      distractorsEn: ["overhead", "overweight"]
+      distractorsKo: ["종일", "한낮"]
+      chips: [["over", "night"]]
+      decoyChips: ["ever", "light"]
     - id: w-mean
       en: "mean"
       ipa: "/miːn/"
       ko: "의미하다"
       icon: "board"
       example: "Fasting overnight doesn't mean your surgery will be cancelled."
+      exKo: "밤새 금식했다고 수술이 취소되는 건 아니에요."
+      cue: "말이나 일이 어떤 뜻을 담고 있다고 설명할 때"
+      tag: "존중·소통"
+      distractorsEn: ["mend", "moan"]
+      distractorsKo: ["바라다", "숨기다"]
+      chips: [["mean"]]
+      decoyChips: ["meal"]
     - id: w-quickly
       en: "quickly"
       ipa: "/ˈkwɪkli/"
       ko: "빠르게"
-      icon: board
+      icon: "board"
       example: "The team is moving as quickly as they safely can."
+      exKo: "팀은 안전한 범위에서 최대한 빠르게 움직이고 있어요."
+      cue: "팀이 지체 없이 서둘러 움직이는 모양 — 안전한 범위 안에서"
+      tag: "대기·일정"
+      distractorsEn: ["quietly", "quirkily"]
+      distractorsKo: ["천천히", "조용히"]
+      chips: [["quick", "ly"]]
+      decoyChips: ["quit"]
     - id: w-safely
       en: "safely"
       ipa: "/ˈseɪfli/"
       ko: "안전하게"
       icon: "shield"
       example: "The team is moving as quickly as they safely can."
+      exKo: "팀은 안전한 범위에서 최대한 빠르게 움직이고 있어요."
+      cue: "다치거나 사고 나지 않도록 위험 없이"
+      tag: "마취·안전"
+      distractorsEn: ["simply", "surely"]
+      distractorsKo: ["위험하게", "몰래"]
+      chips: [["safe", "ly"]]
+      decoyChips: ["sane"]
     - id: w-slowly
       en: "slowly"
       ipa: "/ˈsloʊli/"
       ko: "천천히"
-      icon: board
+      icon: "board"
       example: "Let's breathe together slowly, in and out."
+      exKo: "천천히, 들이쉬고 내쉬면서 함께 숨을 쉬어 봐요."
+      cue: "속도를 늦추어 느긋하게"
+      tag: "호흡·이완"
+      distractorsEn: ["slightly", "sloppily"]
+      distractorsKo: ["갑자기", "크게"]
+      chips: [["slow", "ly"]]
+      decoyChips: ["slot"]
     - id: w-voice
       en: "voice"
       ipa: "/vɔɪs/"
       ko: "목소리"
       icon: "mic"
       example: "Focus on my voice — this feeling will pass."
+      exKo: "제 목소리에 집중하세요 — 이 느낌은 지나갈 거예요."
+      cue: "말할 때 목에서 나오는 소리"
+      tag: "위기·지지"
+      distractorsEn: ["vice", "choice"]
+      distractorsKo: ["표정", "몸짓"]
+      chips: [["voice"]]
+      decoyChips: ["choice"]
     - id: w-pass
       en: "pass"
       ipa: "/pæs/"
       ko: "지나가다"
-      icon: board
+      icon: "board"
       example: "Focus on my voice — this feeling will pass."
+      exKo: "제 목소리에 집중하세요 — 이 느낌은 지나갈 거예요."
+      cue: "어떤 느낌이나 시간이 흘러 사라질 때"
+      tag: "위기·지지"
+      distractorsEn: ["past", "pace"]
+      distractorsKo: ["시작되다", "반복되다"]
+      chips: [["pass"]]
+      decoyChips: ["past"]
     - id: w-alone
       en: "alone"
       ipa: "/əˈloʊn/"
       ko: "혼자"
       icon: "me"
-      example: "You're not alone, and this will pass soon."
+      example: "You're not alone, and this will pass."
+      exKo: "혼자가 아니에요, 이건 지나갈 거예요."
+      cue: "곁에 아무도 없이 홀로 견디는 처지 — 그렇지 않다고 안심시킬 때"
+      tag: "위기·지지"
+      distractorsEn: ["along", "atone"]
+      distractorsKo: ["함께", "가까이"]
+      chips: [["a", "lone"]]
+      decoyChips: ["in", "loan"]
     - id: w-right
       en: "right"
       ipa: "/raɪt/"
       ko: "권리"
       icon: "shield"
       example: "It's your right to change your mind, and I'll respect that."
+      exKo: "마음을 바꾸는 건 환자님의 권리이고, 저는 그걸 존중할게요."
+      cue: "누구나 마땅히 누리고 요구할 수 있는 것"
+      tag: "위기·지지"
+      distractorsEn: ["rate", "rite"]
+      distractorsKo: ["의무", "혜택"]
+      chips: [["right"]]
+      decoyChips: ["rigid"]
     - id: w-hesitate
       en: "hesitate"
       ipa: "/ˈhɛzɪteɪt/"
       ko: "망설이다"
       icon: "board"
       example: "Can you help me understand what's making you hesitate?"
+      exKo: "무엇이 망설이게 하는지 제가 이해하도록 도와주시겠어요?"
+      cue: "결정이나 행동을 앞에 두고 선뜻 하지 못하고 머뭇거릴 때"
+      tag: "위기·지지"
+      distractorsEn: ["hibernate", "initiate"]
+      distractorsKo: ["서두르다", "결심하다"]
+      chips: [["hes", "i", "tate"]]
+      decoyChips: ["his", "tute"]
     - id: w-decision
       en: "decision"
       ipa: "/dɪˈsɪʒən/"
       ko: "결정"
       icon: "board"
       example: "This is completely your decision to make."
+      exKo: "이건 온전히 환자님의 결정이에요."
+      cue: "여럿 가운데 하나를 골라 마음을 굳히는 일"
+      tag: "위기·지지"
+      distractorsEn: ["division", "derision"]
+      distractorsKo: ["소문", "약속"]
+      chips: [["de", "ci", "sion"]]
+      decoyChips: ["di", "ze"]
     - id: w-report
       en: "report"
       ipa: "/rɪˈpɔːrt/"
       ko: "보고하다"
       icon: "speech"
       example: "I need to report this to the team right away."
+      exKo: "이걸 바로 팀에 보고할게요."
+      cue: "일어난 일을 책임 있는 사람에게 알려서 전하는 일"
+      tag: "위기·지지"
+      distractorsEn: ["resort", "import"]
+      distractorsKo: ["숨기다", "기록하다"]
+      chips: [["re", "port"]]
+      decoyChips: ["ri", "part"]
     - id: w-away
-      en: "away"
-      ipa: "/əˈweɪ/"
-      ko: "즉시(right away)"
-      icon: board
+      en: "right away"
+      ipa: "/raɪt əˈweɪ/"
+      ko: "즉시"
+      icon: "board"
       example: "I need to report this to the team right away."
+      exKo: "이걸 바로 팀에 보고할게요."
+      cue: "미루지 않고 지금 당장 — 팀에 알리는 일을 늦추지 않을 때"
+      tag: "위기·지지"
+      distractorsEn: ["right there", "far away"]
+      distractorsKo: ["나중에", "천천히"]
+      chips: [["right"], ["a", "way"]]
+      decoyChips: ["an", "wag"]
     - id: w-glad
       en: "glad"
       ipa: "/ɡlæd/"
       ko: "기쁜"
       icon: "star"
       example: "I'm really glad you told me how you're feeling."
+      exKo: "느끼는 걸 말씀해 주셔서 정말 다행이에요."
+      cue: "반가운 일이 있어 마음이 흐뭇한 상태"
+      tag: "위기·지지"
+      distractorsEn: ["glum", "grand"]
+      distractorsKo: ["슬픈", "화난"]
+      chips: [["glad"]]
+      decoyChips: ["glass"]
     - id: w-support
       en: "support"
       ipa: "/səˈpɔːrt/"
       ko: "지지"
       icon: "shield"
       example: "I want to make sure you have the support you need right now."
+      exKo: "지금 필요한 지지를 꼭 받으셨으면 해요."
+      cue: "힘든 사람 곁에서 버팀목이 되어 주는 도움 — 원목·상담팀이 주는 것"
+      tag: "위기·지지"
+      distractorsEn: ["suppose", "sport"]
+      distractorsKo: ["반대", "비판"]
+      chips: [["sup", "port"]]
+      decoyChips: ["sap", "part"]
     - id: w-safety
       en: "safety"
       ipa: "/ˈseɪfti/"
       ko: "안전"
       icon: "shield"
       example: "Your safety matters more than anything right now."
+      exKo: "지금은 환자님의 안전이 무엇보다 중요해요."
+      cue: "위험이나 사고에서 몸을 지켜 주는 상태"
+      tag: "위기·지지"
+      distractorsEn: ["sanity", "severity"]
+      distractorsKo: ["위험", "비용"]
+      chips: [["safe", "ty"]]
+      decoyChips: ["save", "ri"]
     - id: w-ease
       en: "ease"
       ipa: "/iːz/"
       ko: "가라앉다"
       icon: "chartup"
       example: "The tingling will ease as your breathing settles."
+      exKo: "숨이 안정되면 저린 느낌도 가라앉을 거예요."
+      cue: "아픔이나 긴장이 서서히 누그러질 때"
+      tag: "호흡·이완"
+      distractorsEn: ["erase", "tease"]
+      distractorsKo: ["심해지다", "번지다"]
+      chips: [["ease"]]
+      decoyChips: ["east"]
     - id: w-settle
       en: "settle"
       ipa: "/ˈsɛtl/"
       ko: "진정되다"
       icon: "chartup"
       example: "The tingling will ease as your breathing settles."
+      exKo: "숨이 안정되면 저린 느낌도 가라앉을 거예요."
+      cue: "흔들리던 것이 가라앉아 제자리를 찾고 안정될 때"
+      tag: "호흡·이완"
+      distractorsEn: ["startle", "suffer"]
+      distractorsKo: ["들썩이다", "폭발하다"]
+      chips: [["set", "tle"]]
+      decoyChips: ["sit", "til"]
     - id: w-finger
       en: "finger"
       ipa: "/ˈfɪŋɡər/"
       ko: "손가락"
       icon: "me"
-      example: "Your fingers tingle because you're breathing fast."
+      example: "Breathing fast can make your fingers tingle."
+      exKo: "숨을 빠르게 쉬면 손가락이 저릴 수 있어요."
+      cue: "손 끝에 다섯 갈래로 달린 마디가 있는 부분"
+      tag: "호흡·이완"
+      distractorsEn: ["fringe", "hunger"]
+      distractorsKo: ["발가락", "손목"]
+      chips: [["fin", "ger"]]
+      decoyChips: ["fan", "gar"]
     - id: w-tingle
       en: "tingle"
       ipa: "/ˈtɪŋɡəl/"
       ko: "저리다"
       icon: "monitor"
-      example: "Your fingers tingle because you're breathing fast."
+      example: "Breathing fast can make your fingers tingle."
+      exKo: "숨을 빠르게 쉬면 손가락이 저릴 수 있어요."
+      cue: "살짝 찌릿하게 따끔거리거나 저린 감각이 느껴질 때"
+      tag: "호흡·이완"
+      distractorsEn: ["tangle", "jingle"]
+      distractorsKo: ["붓다", "가렵다"]
+      chips: [["tin", "gle"]]
+      decoyChips: ["ton", "gal"]
     - id: w-get
       en: "get"
       ipa: "/ɡɛt/"
-      ko: "잡다(got you)"
+      ko: "붙잡다"
       icon: "check"
       example: "I've got you — you're safe, just look at me."
+      exKo: "제가 잡고 있어요 — 안전해요, 저만 보세요."
+      cue: "상대를 붙잡았으니 놓치지 않겠다는 뜻으로 쓰는 말 — 'I've … you'"
+      tag: "위기·지지"
+      distractorsEn: ["set", "bet"]
+      distractorsKo: ["놓치다", "내보내다"]
+      chips: [["get"]]
+      decoyChips: ["gut"]
     - id: w-look
       en: "look"
       ipa: "/lʊk/"
       ko: "보다"
       icon: "magnify"
       example: "I've got you — you're safe, just look at me."
+      exKo: "제가 잡고 있어요 — 안전해요, 저만 보세요."
+      cue: "시선을 어느 쪽으로 돌려서 눈으로 바라볼 때"
+      tag: "위기·지지"
+      distractorsEn: ["lock", "loop"]
+      distractorsKo: ["듣다", "만지다"]
+      chips: [["look"]]
+      decoyChips: ["lock"]
     - id: w-mask
       en: "mask"
       ipa: "/mæsk/"
       ko: "마스크"
       icon: "shield"
       example: "The mask is only oxygen to help you rest."
+      exKo: "이 마스크는 그냥 산소예요, 편히 쉬시라고요."
+      cue: "코와 입을 덮어 씌우는 장비"
+      tag: "마취·안전"
+      distractorsEn: ["task", "mark"]
+      distractorsKo: ["장갑", "가운"]
+      chips: [["mask"]]
+      decoyChips: ["task"]
     - id: w-oxygen
       en: "oxygen"
       ipa: "/ˈɒksɪdʒən/"
       ko: "산소"
       icon: "lab"
       example: "The mask is only oxygen to help you rest."
-    - id: w-fight
-      en: "fight"
-      ipa: "/faɪt/"
-      ko: "저항하다"
-      icon: "siren"
-      example: "You don't have to fight it, just let it happen."
+      exKo: "이 마스크는 그냥 산소예요, 편히 쉬시라고요."
+      cue: "숨 쉴 때 몸이 꼭 필요로 하는 공기 속 기체"
+      tag: "마취·안전"
+      distractorsEn: ["hydrogen", "nitrogen"]
+      distractorsKo: ["수소", "질소"]
+      chips: [["ox", "y", "gen"]]
+      decoyChips: ["ix", "jen"]
     - id: w-beside
       en: "beside"
       ipa: "/bɪˈsaɪd/"
       ko: "옆에"
       icon: "me"
       example: "We're staying right beside you the whole time."
+      exKo: "저희가 계속 바로 옆에 있을 거예요."
+      cue: "바로 곁, 나란히 붙어 있는 자리"
+      tag: "위기·지지"
+      distractorsEn: ["inside", "behind"]
+      distractorsKo: ["뒤에", "건너편에"]
+      chips: [["be", "side"]]
+      decoyChips: ["bi", "sigh"]
     - id: w-hear
       en: "hear"
       ipa: "/hɪr/"
       ko: "듣다"
       icon: "mic"
       example: "I can hear how much pain you're carrying right now."
+      exKo: "지금 얼마나 큰 아픔을 짊어지고 계신지 들려요."
+      cue: "귀로 소리를 들어서 알아챌 때"
+      tag: "위기·지지"
+      distractorsEn: ["heal", "here"]
+      distractorsKo: ["말하다", "보다"]
+      chips: [["hear"]]
+      decoyChips: ["heal"]
     - id: w-carry
       en: "carry"
       ipa: "/ˈkæri/"
       ko: "짊어지다"
       icon: "board"
       example: "I can hear how much pain you're carrying right now."
+      exKo: "지금 얼마나 큰 아픔을 짊어지고 계신지 들려요."
+      cue: "무거운 것이나 마음의 짐을 지고 나를 때"
+      tag: "위기·지지"
+      distractorsEn: ["hurry", "tarry"]
+      distractorsKo: ["내려놓다", "던지다"]
+      chips: [["car", "ry"]]
+      decoyChips: ["kar", "ri"]
     - id: w-face
       en: "face"
       ipa: "/feɪs/"
       ko: "마주하다"
       icon: "shield"
       example: "You don't have to face this alone."
+      exKo: "이걸 혼자 마주하지 않으셔도 돼요."
+      cue: "피하지 않고 어려운 일 앞에 정면으로 맞설 때"
+      tag: "위기·지지"
+      distractorsEn: ["fade", "fact"]
+      distractorsKo: ["돌아서다", "감추다"]
+      chips: [["face"]]
+      decoyChips: ["fade"]
     - id: w-chaplain
       en: "chaplain"
       ipa: "/ˈtʃæplɪn/"
       ko: "원목(성직자)"
       icon: "star"
       example: "I'd like to bring in our chaplain and support team to be with you."
+      exKo: "원목님과 지원팀을 이리 불러, 곁에 함께 있게 하고 싶어요."
+      cue: "병원에서 환자와 가족의 마음과 믿음을 돌보는 성직자"
+      tag: "위기·지지"
+      distractorsEn: ["champion", "chaperone"]
+      distractorsKo: ["사회복지사(상담)", "약사(조제)"]
+      chips: [["chap", "lain"]]
+      decoyChips: ["chip", "lane"]
+    - id: w-breath
+      en: "breath"
+      ipa: "/brɛθ/"
+      ko: "숨"
+      icon: "monitor"
+      example: "Let's slow everything down, one breath at a time."
+      exKo: "한 번에 하나씩, 천천히 가라앉혀 봐요."
+      cue: "들이쉬고 내쉬는 한 번의 공기 — 하나씩 세며 천천히 쉰다"
+      tag: "호흡·이완"
+      distractorsEn: ["breadth", "birth"]
+      distractorsKo: ["맥박", "기침"]
+      chips: [["breath"]]
+      decoyChips: ["bath"]
 - theme: or-preop-assessment
   words:
     - id: w-last

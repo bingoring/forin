@@ -1,0 +1,716 @@
+w-sbar | SBAR | 인계 형식(SBAR) | icon=board | tag=인계
+   cue=상황·배경·평가·권고, 네 칸으로 정보를 정리해 넘기는 말하기 틀
+   dEn=['SOAP', 'SCAR'] dKo=['간호 경과 기록 형식', '퇴원 간호 요약 형식'] chips=[['SB', 'AR']] decoy=['SO', 'AP']
+   ex=Give me the SBAR before she comes back. / 돌아오기 전에 SBAR로 말씀해 주세요.
+w-before | before | ~하기 전에 | icon=calendar | tag=인계
+   cue=일이 시작되기에 앞서 정보를 달라고 부탁하거나 순서를 정할 때 붙이는 말
+   dEn=['after', 'during'] dKo=['~한 뒤에', '~하는 동안'] chips=[['be', 'fore']] decoy=['for', 'af']
+   ex=Tell me her allergy history before we start. / 시작하기 전에 알레르기 이력을 말씀해 주세요.
+w-confirm | confirm | 확인하다 | icon=check | tag=확인
+   cue=상대가 한 말이나 기록이 맞는지 다시 짚어 보는 동작 — 인계를 주는 쪽도 받는 쪽도 쓴다
+   dEn=['conform', 'confine'] dKo=['취소하다', '연기하다'] chips=[['con', 'firm']] decoy=['form', 'fir']
+   ex=Confirm her NPO status and last vitals. / 금식 상태와 최근 활력징후를 확인해 주세요.
+w-npo | NPO | 금식(NPO) | icon=cross | tag=금식
+   cue=마취 전에 음식과 물을 입으로 먹지 않은 상태를 알파벳 세 글자로 줄여 부르는 말
+   dEn=['PRN', 'NGT'] dKo=['필요시 투여', '비위관 삽입'] chips=[['NPO']] decoy=['PRN', 'NGT']
+   ex=NPO since midnight, confirmed with the patient. / 자정부터 금식했고 환자에게 확인했어요.
+w-status | status | 상태 | icon=monitor | tag=확인
+   cue=금식 여부나 활력징후처럼 지금 환자가 어떤 상태에 놓여 있는지를 가리키는 말
+   dEn=['statue', 'stature'] dKo=['증상', '진단'] chips=[['sta', 'tus']] decoy=['stu', 'tas']
+   ex=Confirm her NPO status and last vitals. / 금식 상태와 최근 활력징후를 확인해 주세요.
+w-last | last | 최근의 | icon=calendar | tag=수치
+   cue=활력징후나 투약처럼 가장 마지막으로 잰 값, 마지막으로 준 용량 앞에 붙는 말
+   dEn=['least', 'lost'] dKo=['처음의', '평균의'] chips=[['last']] decoy=['list', 'lest']
+   ex=Her last BP was 128 over 76, heart rate 72. / 최근 혈압은 128에 76, 맥박은 72예요.
+w-vitals | vitals | 활력징후 | icon=monitor | tag=수치
+   cue=혈압·맥박·호흡·체온·산소포화도를 묶어 부르는 말 — 인계에서 빠지지 않는 수치
+   dEn=['vitamins', 'vials'] dKo=['검사 결과', '투약 기록'] chips=[['vi', 'tals']] decoy=['vit', 'tail']
+   ex=Confirm her NPO status and last vitals. / 금식 상태와 최근 활력징후를 확인해 주세요.
+w-read | read | 읽다 | icon=speech | tag=확인
+   cue=받은 내용을 소리 내어 그대로 다시 말해 주는 것, 문서를 읽는 일에도 쓰는 말
+   dEn=['lead', 'rear'] dKo=['쓰다', '외우다'] chips=[['read']] decoy=['reed', 'red']
+   ex=Let me read that back to make sure I have it. / 제가 이해한 게 맞는지 되읽어 볼게요.
+w-sure | sure | 확실한 | icon=check | tag=확인
+   cue=내가 틀리게 이해하지 않았다는 걸 분명히 하려는 마음을 나타내는 말
+   dEn=['shore', 'sour'] dKo=['불확실한', '불가능한'] chips=[['sure']] decoy=['pure', 'sore']
+   ex=Let me read that back to make sure I have it. / 제가 이해한 게 맞는지 되읽어 볼게요.
+w-allergy | allergy | 알레르기 | icon=bell | tag=금식
+   cue=수술 전에 가장 먼저 묻고 넘기는 정보 — 약이나 재료에 몸이 과민하게 반응하는 병력
+   dEn=['energy', 'allergen'] dKo=['감염증', '면역력'] chips=[['al', 'ler', 'gy']] decoy=['ar', 'gie']
+   ex=Tell me her allergy history before we start. / 시작하기 전에 알레르기 이력을 말씀해 주세요.
+w-chart | chart | 차트(기록하다) | icon=chartup | tag=기록
+   cue=환자 기록지를 가리키는 말이자, 그 기록지에 적어 넣는 동작에도 쓰는 말
+   dEn=['charm', 'chat'] dKo=['(차트를) 복사하다', '(차트를) 삭제하다'] chips=[['chart']] decoy=['chat', 'cart']
+   ex=I have her name confirmed against the chart. / 이름을 차트와 대조해서 확인했어요.
+w-situation | situation | 상황 | icon=speech | tag=인계
+   cue=SBAR의 첫 칸 — 지금 무슨 일이 벌어지고 있는지를 한마디로 말하는 부분
+   dEn=['station', 'citation'] dKo=['위치', '순서'] chips=[['sit', 'ua', 'tion']] decoy=['set', 'shun']
+   ex=Situation, background, assessment, recommendation. / 상황, 배경, 평가, 권고입니다.
+w-background | background | 배경 | icon=board | tag=인계
+   cue=SBAR의 둘째 칸 — 환자의 과거 병력과 오기까지의 경위
+   dEn=['backlog', 'foreground'] dKo=['전망', '결과'] chips=[['back', 'ground']] decoy=['pack', 'grown']
+   ex=Situation, background, assessment, recommendation. / 상황, 배경, 평가, 권고입니다.
+w-assessment | assessment | 평가 | icon=magnify | tag=인계
+   cue=SBAR의 셋째 칸 — 방금 살펴본 내용으로 내가 파악한 환자의 지금 상태
+   dEn=['assignment', 'assistance'] dKo=['진단', '처방'] chips=[['as', 'sess', 'ment']] decoy=['ses', 'mant']
+   ex=Situation, background, assessment, recommendation. / 상황, 배경, 평가, 권고입니다.
+w-recommendation | recommendation | 권고 | icon=speech | tag=인계
+   cue=SBAR의 마지막 칸 — 내가 필요하다고 보는 다음 조치를 제안하는 부분
+   dEn=['recognition', 'reconciliation'] dKo=['결과', '변경'] chips=[['rec', 'om', 'mend', 'ation']] decoy=['ric', 'ten']
+   ex=Situation, background, assessment, recommendation. / 상황, 배경, 평가, 권고입니다.
+w-give | give | 전달하다 | icon=speech | tag=인계
+   cue=내가 가진 정보를 받는 사람에게 넘겨 줄 때 쓰는 가장 기본 동사
+   dEn=['live', 'gift'] dKo=['보관하다', '거절하다'] chips=[['give']] decoy=['gave', 'live']
+   ex=I'll give you each part in order. / 각 부분을 순서대로 말씀드릴게요.
+w-part | part | 부분 | icon=board | tag=인계
+   cue=SBAR의 칸 하나처럼 전체를 이루는 한 덩어리를 가리키는 말
+   dEn=['port', 'pact'] dKo=['전체', '순서'] chips=[['part']] decoy=['pat', 'art']
+   ex=I'll give you each part in order. / 각 부분을 순서대로 말씀드릴게요.
+w-each | each | 각각의 | icon=board | tag=인계
+   cue=네 칸 하나하나에 같은 방식을 적용할 때 낱개를 짚는 말
+   dEn=['reach', 'ease'] dKo=['일부의', '서로의'] chips=[['each']] decoy=['reach', 'ear']
+   ex=I'll give you each part in order. / 각 부분을 순서대로 말씀드릴게요.
+w-stop | stop | 멈추다 | icon=shield | tag=인계
+   cue=듣던 사람이 이해 안 되는 곳에서 말을 끊어 달라고 부탁할 때 쓰는 동사
+   dEn=['step', 'shop'] dKo=['시작하다', '되돌리다'] chips=[['stop']] decoy=['step', 'top']
+   ex=Stop me if you need me to expand any section. / 어느 항목이든 더 자세히 필요하면 멈춰 세워 주세요.
+w-need | need | 필요하다 | icon=bulb | tag=인계
+   cue=더 자세한 설명이 있어야 한다고 알릴 때 쓰는 동사
+   dEn=['feed', 'nerd'] dKo=['원하다', '제공하다'] chips=[['need']] decoy=['feed', 'heed']
+   ex=Stop me if you need me to expand any section. / 어느 항목이든 더 자세히 필요하면 멈춰 세워 주세요.
+w-expand | expand | 자세히 설명하다 | icon=magnify | tag=인계
+   cue=한 항목을 짧게 넘기지 않고 세부까지 풀어서 더 말해 주는 일
+   dEn=['expect', 'expense'] dKo=['간단히 줄이다', '요약해 말하다'] chips=[['ex', 'pand']] decoy=['pend', 'bond']
+   ex=Stop me if you need me to expand any section. / 어느 항목이든 더 자세히 필요하면 멈춰 세워 주세요.
+w-section | section | 항목 | icon=board | tag=인계
+   cue=SBAR처럼 나뉜 인계에서 한 칸을 가리키는 말 — 어느 ○○이 더 필요한지 물을 때 쓴다
+   dEn=['selection', 'session'] dKo=['쪽수', '단계'] chips=[['sec', 'tion']] decoy=['sect', 'ton']
+   ex=Let me know which section needs the most detail. / 어느 항목에 가장 자세한 설명이 필요한지 알려 주세요.
+w-first | first | 첫 번째로 | icon=star | tag=인계
+   cue=순서를 말할 때 맨 앞에 오는 것 — 상황 다음에 배경이 온다고 말할 때 쓴다
+   dEn=['fist', 'forest'] dKo=['마지막으로', '동시에'] chips=[['first']] decoy=['fist', 'third']
+   ex=The situation comes first, then background. / 상황을 먼저 말하고 그다음 배경입니다.
+w-allergic | allergic | 알레르기가 있는 | icon=bell | tag=금식
+   cue=특정 약이나 재료에 몸이 과민하게 반응하는 환자를 설명하는 말
+   dEn=['allergen', 'energetic'] dKo=['면역이 있는', '감염이 있는'] chips=[['al', 'ler', 'gic']] decoy=['gec', 'ar']
+   ex=She's allergic to penicillin, no latex issues. / 페니실린에 알레르기가 있고 라텍스 문제는 없어요.
+w-penicillin | penicillin | 페니실린 | icon=pill | tag=금식
+   cue=알레르기를 가장 흔히 묻는 항생제 — 인계 때 이 약을 먼저 짚는다
+   dEn=['penicillamine', 'pentamidine'] dKo=['헤파린', '인슐린'] chips=[['pen', 'i', 'cil', 'lin']] decoy=['pan', 'cel']
+   ex=She's allergic to penicillin, no latex issues. / 페니실린에 알레르기가 있고 라텍스 문제는 없어요.
+w-latex | latex | 라텍스 | icon=shield | tag=금식
+   cue=고무장갑이나 카테터 재료로 쓰이고 과민 반응을 일으킬 수 있어 수술실에서 따로 확인하는 재료
+   dEn=['lattice', 'lateral'] dKo=['나일론', '실리콘'] chips=[['la', 'tex']] decoy=['lac', 'text']
+   ex=She's allergic to penicillin, no latex issues. / 페니실린에 알레르기가 있고 라텍스 문제는 없어요.
+w-issue | issue | 문제 | icon=board | tag=금식
+   cue=문제 될 만한 것이 있는지 물을 때 쓰는 말 — 알레르기가 없을 때도 쓴다
+   dEn=['tissue', 'assure'] dKo=['결과', '순서'] chips=[['is', 'sue']] decoy=['tis', 'sew']
+   ex=She's allergic to penicillin, no latex issues. / 페니실린에 알레르기가 있고 라텍스 문제는 없어요.
+w-since | since | ~부터 | icon=calendar | tag=금식
+   cue=금식을 언제 시작했는지처럼 어느 시점에서 지금까지를 말할 때 붙이는 말
+   dEn=['sense', 'once'] dKo=['~까지', '~동안'] chips=[['since']] decoy=['sense', 'sine']
+   ex=NPO since midnight, confirmed with the patient. / 자정부터 금식했고 환자에게 확인했어요.
+w-midnight | midnight | 자정 | icon=calendar | tag=금식
+   cue=금식 시작 시각으로 가장 흔히 쓰이는, 하루가 바뀌는 시각
+   dEn=['midday', 'midwife'] dKo=['정오', '새벽'] chips=[['mid', 'night']] decoy=['mad', 'light']
+   ex=NPO since midnight, confirmed with the patient. / 자정부터 금식했고 환자에게 확인했어요.
+w-change | change | 변경(되다) | icon=gear | tag=금식
+   cue=알레르기 목록이나 상태가 이전 인계 때와 달라졌는지 물을 때 쓰는 말
+   dEn=['charge', 'chance'] dKo=['유지(되다)', '취소(되다)'] chips=[['change']] decoy=['chance', 'charge']
+   ex=Any changes to her allergy list today? / 오늘 알레르기 목록에 변동이 있나요?
+w-list | list | 목록 | icon=board | tag=금식
+   cue=알레르기를 한눈에 보도록 적어 둔 항목 모음
+   dEn=['lift', 'lost'] dKo=['순서', '양식'] chips=[['list']] decoy=['lift', 'lest']
+   ex=Any changes to her allergy list today? / 오늘 알레르기 목록에 변동이 있나요?
+w-match | match | 일치하다 | icon=check | tag=확인
+   cue=밴드와 목록, 동의서와 표시처럼 두 가지가 서로 어긋나지 않는지 맞춰 볼 때 쓰는 말
+   dEn=['patch', 'batch'] dKo=['어긋나다', '합산하다'] chips=[['match']] decoy=['patch', 'mat']
+   ex=Make sure the allergy band matches the list. / 알레르기 밴드가 목록과 일치하는지 확인하세요.
+w-update | update | 갱신하다 | icon=gear | tag=기록
+   cue=밤사이 바뀐 내용을 기록에 새로 반영하는 일
+   dEn=['upstate', 'upright'] dKo=['삭제하다', '복사하다'] chips=[['up', 'date']] decoy=['out', 'data']
+   ex=Let's update the chart if anything changed overnight. / 밤사이 바뀐 게 있으면 차트를 갱신해요.
+w-consent | consent | 동의서 | icon=board | tag=부위
+   cue=환자가 수술에 동의한다고 서명해 둔 서류 — 부위와 수술명이 적혀 있다
+   dEn=['content', 'consult'] dKo=['진단서', '처방전'] chips=[['con', 'sent']] decoy=['cent', 'scent']
+   ex=The consent reads left knee, and the site is marked. / 동의서에는 왼쪽 무릎이라고 적혀 있고 부위 표시도 돼 있어요.
+w-knee | knee | 무릎 | icon=bandage | tag=부위
+   cue=허벅지와 종아리를 이어 주는 관절 — 수술 부위가 좌우 어느 쪽인지 문제 되는 곳
+   dEn=['kneel', 'knew'] dKo=['팔꿈치', '발목'] chips=[['knee']] decoy=['kneel', 'keen']
+   ex=The consent reads left knee, and the site is marked. / 동의서에는 왼쪽 무릎이라고 적혀 있고 부위 표시도 돼 있어요.
+w-site | site | 부위 | icon=pushpin | tag=부위
+   cue=수술을 할 몸의 자리 — 좌우를 틀리지 않으려 펜으로 표시해 두는 곳
+   dEn=['sight', 'side'] dKo=['방향', '단계'] chips=[['site']] decoy=['sit', 'sight']
+   ex=The consent reads left knee, and the site is marked. / 동의서에는 왼쪽 무릎이라고 적혀 있고 부위 표시도 돼 있어요.
+w-mark | mark | 표시하다 | icon=pushpin | tag=부위
+   cue=수술 전에 수술할 자리에 펜으로 눈에 보이게 적어 두는 일
+   dEn=['mask', 'march'] dKo=['지우다', '소독하다'] chips=[['mark']] decoy=['mask', 'park']
+   ex=The consent reads left knee, and the site is marked. / 동의서에는 왼쪽 무릎이라고 적혀 있고 부위 표시도 돼 있어요.
+w-schedule | schedule | 일정표 | icon=calendar | tag=부위
+   cue=오늘 수술이 어떤 수술명과 부위로 잡혀 있는지 적힌 수술실 일정표
+   dEn=['sketch', 'scheduler'] dKo=['영수증', '증명서'] chips=[['sched', 'ule']] decoy=['shed', 'yule']
+   ex=Confirm the mark matches the consent and the schedule. / 표시가 동의서와 일정표와 일치하는지 확인하세요.
+w-discrepancy | discrepancy | 불일치 | icon=magnify | tag=부위
+   cue=동의서·일정표·표시처럼 맞아야 할 두 기록이 서로 다른 것 — 발견하면 멈춘다
+   dEn=['discretion', 'discipline'] dKo=['불만', '지연'] chips=[['dis', 'crep', 'an', 'cy']] decoy=['des', 'ant']
+   ex=Any discrepancy, we stop and clarify. / 불일치가 있으면 멈추고 확인합니다.
+w-clarify | clarify | 명확히 하다 | icon=magnify | tag=확인
+   cue=애매한 부분을 물어서 분명하게 만드는 일
+   dEn=['classify', 'clarity'] dKo=['분류하다', '요약하다'] chips=[['clar', 'i', 'fy']] decoy=['class', 'fi']
+   ex=Any discrepancy, we stop and clarify. / 불일치가 있으면 멈추고 확인합니다.
+w-hear | hear | 듣다 | icon=mic | tag=확인
+   cue=큰 소리로 읽어 줄 때 둘 다 귀로 받아들이는 일
+   dEn=['here', 'hair'] dKo=['보다', '외치다'] chips=[['hear']] decoy=['here', 'heart']
+   ex=I'll read the consent out loud so we both hear it. / 동의서를 큰 소리로 읽어서 둘 다 듣도록 할게요.
+w-bp | BP | 혈압(BP) | icon=monitor | tag=수치
+   cue=혈관 벽이 받는 압력을 숫자 두 개(위·아래)로 적는 활력징후
+   dEn=['BMI', 'ABG'] dKo=['체온(T)', '호흡(RR)'] chips=[['BP']] decoy=['PB', 'BM']
+   ex=Her last BP was 128 over 76, heart rate 72. / 최근 혈압은 128에 76, 맥박은 72예요.
+w-heartrate | heart rate | 맥박 | icon=monitor | tag=수치
+   cue=1분에 심장이 뛰는 횟수를 센 활력징후
+   dEn=['heart murmur', 'heart failure'] dKo=['호흡수', '체온'] chips=[['heart'], ['rate']] decoy=['hurt', 'rat']
+   ex=Her last BP was 128 over 76, heart rate 72. / 최근 혈압은 128에 76, 맥박은 72예요.
+w-hemoglobin | hemoglobin | 혈색소 | icon=lab | tag=수치
+   cue=혈액 속에서 산소를 나르는 단백질 수치 — 수술 전 검사로 보는 값
+   dEn=['hematocrit', 'hemorrhage'] dKo=['혈소판', '백혈구'] chips=[['he', 'mo', 'glo', 'bin']] decoy=['ham', 'globe']
+   ex=Hemoglobin and coags are within range. / 혈색소와 응고 수치가 정상 범위예요.
+w-coags | coags | 응고 수치 | icon=lab | tag=수치
+   cue=피가 얼마나 잘 굳는지 보는 검사 수치 묶음 — 수술 전 출혈 위험을 가늠한다
+   dEn=['clots', 'cogs'] dKo=['혈당 수치', '염증 수치'] chips=[['co', 'ags']] decoy=['cog', 'gas']
+   ex=Hemoglobin and coags are within range. / 혈색소와 응고 수치가 정상 범위예요.
+w-range | range | 정상 범위 | icon=chartup | tag=수치
+   cue=검사 수치가 정상이라고 보는 위아래 한계 사이의 구간
+   dEn=['rage', 'orange'] dKo=['최저치', '평균치'] chips=[['range']] decoy=['rage', 'rang']
+   ex=Hemoglobin and coags are within range. / 혈색소와 응고 수치가 정상 범위예요.
+w-typescreen | type and screen | 타입 앤 스크린 검사 | icon=lab | tag=수치
+   cue=수혈이 필요해질 때를 대비해 혈액형과 항체를 미리 확인해 둔 검사
+   dEn=['type and cross', 'type and hold'] dKo=['교차 적합 검사', '혈액 배양 검사'] chips=[['type'], ['and'], ['screen']] decoy=['tape', 'scream']
+   ex=Type and screen is on file. / 타입 앤 스크린 검사는 기록돼 있어요.
+w-file | file | (기록에) 등록되다 | icon=board | tag=기록
+   cue=검사 결과가 기록 시스템에 올라가 있어 바로 볼 수 있는 상태
+   dEn=['fire', 'fine'] dKo=['(기록에) 삭제되다', '(기록에) 누락되다'] chips=[['file']] decoy=['fill', 'fin']
+   ex=Type and screen is on file. / 타입 앤 스크린 검사는 기록돼 있어요.
+w-flag | flag | 표시해 두다 | icon=pushpin | tag=수치
+   cue=상대가 놓치지 않게 눈에 띄도록 따로 짚어 두는 일 — 이상 수치를 강조할 때 쓴다
+   dEn=['flap', 'flaw'] dKo=['삭제해 두다', '무시해 두다'] chips=[['flag']] decoy=['flap', 'flat']
+   ex=Let me flag that her hemoglobin is a little low. / 혈색소 수치가 조금 낮다는 걸 표시할게요.
+w-low | low | 낮은 | icon=monitor | tag=수치
+   cue=정상 범위보다 아래에 있는 수치를 말할 때 쓰는 말
+   dEn=['law', 'flow'] dKo=['높은', '정상인'] chips=[['low']] decoy=['law', 'row']
+   ex=Let me flag that her hemoglobin is a little low. / 혈색소 수치가 조금 낮다는 걸 표시할게요.
+w-note | note | 기록해 두다 | icon=pencil | tag=기록
+   cue=나중에 다시 볼 수 있도록 짧게 적어 두는 일
+   dEn=['nose', 'node'] dKo=['외워 두다', '숨겨 두다'] chips=[['note']] decoy=['nose', 'not']
+   ex=Coags came back a bit prolonged, so I noted it. / 응고 수치가 조금 길게 나와서 기록해 뒀어요.
+w-when | when | 언제 | icon=calendar | tag=기록
+   cue=인계가 몇 시에 일어났는지를 기록할 때, 시각을 묻는 의문사
+   dEn=['where', 'then'] dKo=['어디서', '왜'] chips=[['when']] decoy=['then', 'whom']
+   ex=I'll chart what we handed off and when. / 무엇을 언제 인계했는지 차트에 기록할게요.
+w-receive | receive | 받다 | icon=check | tag=기록
+   cue=인계 보고를 듣고 넘겨받는 쪽이 하는 일 — 기록에는 주는 사람과 함께 남긴다
+   dEn=['relieve', 'deceive'] dKo=['보내다', '거절하다'] chips=[['re', 'ceive']] decoy=['rec', 'vein']
+   ex=Note who gave and who received the report. / 누가 주고 누가 받았는지 기록하세요.
+w-report | report | 인계 보고 | icon=speech | tag=기록
+   cue=환자 상태를 다음 담당자에게 말로 넘기는 인계 한 건
+   dEn=['export', 'resort'] dKo=['환자 명단', '근무 일정'] chips=[['re', 'port']] decoy=['rep', 'sport']
+   ex=Note who gave and who received the report. / 누가 주고 누가 받았는지 기록하세요.
+w-verbal | verbal | 구두의 | icon=mic | tag=기록
+   cue=글이 아니라 입으로 전달한 것 — 그래도 기록에 남겨야 하는 인계
+   dEn=['herbal', 'vertical'] dKo=['서면의', '전자의'] chips=[['ver', 'bal']] decoy=['her', 'bell']
+   ex=Anything verbal also goes in the record. / 구두로 전달한 것도 기록에 남습니다.
+w-record | record | 기록 | icon=board | tag=기록
+   cue=환자에 관한 내용을 나중에 다시 볼 수 있게 남겨 두는 공식 문서
+   dEn=['recall', 'regard'] dKo=['순서', '요금'] chips=[['rec', 'ord']] decoy=['wreck', 'cord']
+   ex=Anything verbal also goes in the record. / 구두로 전달한 것도 기록에 남습니다.
+w-take | take | (인계를) 받다 | icon=check | tag=기록
+   cue=인계를 주는 사람의 반대편에서 환자와 업무를 넘겨받는 일
+   dEn=['make', 'tack'] dKo=['(인계를) 거절하다', '(인계를) 미루다'] chips=[['take']] decoy=['tack', 'tape']
+   ex=I'll write down who gave the report and who took it. / 인계한 사람과 받은 사람을 적어 둘게요.
+w-airway | airway | 기도 | icon=stetho | tag=마취
+   cue=공기가 입과 코에서 폐까지 지나가는 길 — 마취 중 가장 먼저 확보하고 지키는 것
+   dEn=['anyway', 'hallway'] dKo=['식도', '혈관'] chips=[['air', 'way']] decoy=['fair', 'wave']
+   ex=Let's confirm the airway plan and access together. / 기도 유지 계획과 정맥 확보를 함께 확인해요.
+w-plan | plan | 계획 | icon=board | tag=마취
+   cue=마취나 수술을 어떻게 진행할지 미리 정해 둔 방침
+   dEn=['plant', 'plum'] dKo=['결과', '기록'] chips=[['plan']] decoy=['plane', 'plant']
+   ex=Let's confirm the airway plan and access together. / 기도 유지 계획과 정맥 확보를 함께 확인해요.
+w-access | access | (정맥) 확보 | icon=pushpin | tag=마취
+   cue=약과 수액을 넣을 수 있도록 확보해 둔 정맥 통로
+   dEn=['assess', 'excess'] dKo=['(정맥) 제거', '(정맥) 세척'] chips=[['ac', 'cess']] decoy=['ex', 'cease']
+   ex=Let's confirm the airway plan and access together. / 기도 유지 계획과 정맥 확보를 함께 확인해요.
+w-info | info | 정보 | icon=board | tag=마취
+   cue=알레르기나 금식 시각처럼 인계로 주고받는 내용을 두루 가리키는 말
+   dEn=['into', 'inch'] dKo=['지시', '결과'] chips=[['in', 'fo']] decoy=['inn', 'of']
+   ex=Our allergy and NPO info should match. / 알레르기와 금식 정보가 일치해야 해요.
+w-anesthetic | anesthetic | 마취의 | icon=pill | tag=마취
+   cue=전신마취나 국소마취처럼 마취와 관련된 것을 꾸며 주는 말 — 계획 앞에 붙는다
+   dEn=['aesthetic', 'synthetic'] dKo=['미용의', '염증의'] chips=[['an', 'es', 'thet', 'ic']] decoy=['aes', 'tic']
+   ex=Tell me the anesthetic plan for my notes. / 제 기록을 위해 마취 계획을 알려 주세요.
+w-line | line | 라인(줄) | icon=board | tag=회복
+   cue=몸에 연결된 정맥 줄이나 모니터 선, 또는 전화로 연결된 통로를 가리키는 말
+   dEn=['lane', 'lime'] dKo=['침대 난간', '환자 밴드'] chips=[['line']] decoy=['lane', 'lime']
+   ex=Let's line up our stories before we go back. / 돌아가기 전에 서로 말을 맞춰 둡시다.
+w-anesthesia | anesthesia | 마취 | icon=pill | tag=마취
+   cue=수술을 받는 동안 통증과 의식을 없애 주는 처치
+   dEn=['analgesia', 'amnesia'] dKo=['진통', '기억상실'] chips=[['an', 'es', 'the', 'sia']] decoy=['aes', 'zia']
+   ex=I'll note the plan so anesthesia and nursing match. / 간호와 마취 기록이 일치하도록 계획을 적어 둘게요.
+w-postop | post-op | 수술 후 | icon=hospital | tag=회복
+   cue=수술을 마친 뒤의 시기를 가리키는 말 — 회복실 인계의 상황 칸에 흔히 나온다
+   dEn=['preop', 'post-it'] dKo=['수술 전', '수술 중'] chips=[['post-', 'op']] decoy=['pre-', 'pot']
+   ex=Situation, she's post-op lap chole, extubated and stable. / 환자는 복강경 담낭절제술 수술 후이고, 발관했고 안정적이에요.
+w-lapchole | lap chole | 복강경 담낭절제술 | icon=scalpel | tag=회복
+   cue=배에 작은 구멍을 내고 카메라로 담낭을 떼어 내는 수술을 줄여 부르는 말
+   dEn=['lap appy', 'lap band'] dKo=['복강경 충수절제술', '복강경 위밴드술'] chips=[['lap'], ['cho', 'le']] decoy=['lip', 'cole']
+   ex=Situation, she's post-op lap chole, extubated and stable. / 환자는 복강경 담낭절제술 수술 후이고, 발관했고 안정적이에요.
+w-extubate | extubate | 발관하다 | icon=stetho | tag=회복
+   cue=수술이 끝난 뒤 기관 안에 넣었던 관을 빼내는 일
+   dEn=['intubate', 'exhibit'] dKo=['삽관하다', '흡인하다'] chips=[['ex', 'tu', 'bate']] decoy=['ax', 'bait']
+   ex=Situation, she's post-op lap chole, extubated and stable. / 환자는 복강경 담낭절제술 수술 후이고, 발관했고 안정적이에요.
+w-stable | stable | 안정적인 | icon=monitor | tag=회복
+   cue=활력징후가 크게 흔들리지 않고 일정하게 유지되는 상태
+   dEn=['table', 'staple'] dKo=['위독한', '불안한'] chips=[['sta', 'ble']] decoy=['sti', 'bel']
+   ex=She's stable and breathing well on room air. / 환자는 안정적이고 실내 공기로 잘 호흡하고 있어요.
+w-general | general | 전신의 | icon=pill | tag=마취
+   cue=마취 종류를 가를 때 몸 전체와 의식을 다 재우는 쪽을 가리키는 말
+   dEn=['generous', 'generic'] dKo=['국소의', '척추의'] chips=[['gen', 'er', 'al']] decoy=['gem', 'ral']
+   ex=General anesthesia, estimated blood loss was minimal. / 전신마취였고 예상 출혈량은 최소였어요.
+w-estimated | estimated | 추정된 | icon=chartup | tag=회복
+   cue=정확히 재지 못해 어림잡아 적은 값 앞에 붙는 말 — 출혈량 기록에 흔하다
+   dEn=['evaluated', 'eliminated'] dKo=['확인된', '측정된'] chips=[['es', 'ti', 'ma', 'ted']] decoy=['is', 'tid']
+   ex=General anesthesia, estimated blood loss was minimal. / 전신마취였고 예상 출혈량은 최소였어요.
+w-blood | blood | 혈액 | icon=siren | tag=회복
+   cue=수술 중 얼마나 잃었는지 가늠해 인계에 적는 붉은 체액
+   dEn=['flood', 'blond'] dKo=['체액', '소변'] chips=[['blood']] decoy=['flood', 'bloom']
+   ex=General anesthesia, estimated blood loss was minimal. / 전신마취였고 예상 출혈량은 최소였어요.
+w-loss | loss | 손실량 | icon=chartup | tag=회복
+   cue=수술 중 몸에서 빠져나간 피의 양을 말할 때 blood 뒤에 붙는 말
+   dEn=['lots', 'moss'] dKo=['증가량', '잔량'] chips=[['loss']] decoy=['lose', 'mess']
+   ex=General anesthesia, estimated blood loss was minimal. / 전신마취였고 예상 출혈량은 최소였어요.
+w-minimal | minimal | 최소한의 | icon=chartup | tag=회복
+   cue=양이나 정도가 아주 적어서 문제 삼을 만하지 않을 때 쓰는 말
+   dEn=['maximal', 'marginal'] dKo=['최대한의', '상당한'] chips=[['min', 'i', 'mal']] decoy=['man', 'mel']
+   ex=General anesthesia, estimated blood loss was minimal. / 전신마취였고 예상 출혈량은 최소였어요.
+w-drip | drip | 점적 주입 | icon=pill | tag=회복
+   cue=수액이나 약을 한 방울씩 일정 속도로 혈관에 넣는 방식, 또는 그렇게 걸어 둔 약
+   dEn=['drop', 'trip'] dKo=['경구약', '좌약'] chips=[['drip']] decoy=['drop', 'trip']
+   ex=Read back the drips and her last pain med. / 투여 중인 약과 마지막 진통제를 되읽어 주세요.
+w-pain | pain | 통증 | icon=siren | tag=회복
+   cue=환자가 아프다고 호소하는 느낌 — 마지막 약을 언제 줬는지와 함께 넘긴다
+   dEn=['paint', 'plain'] dKo=['어지럼', '가려움'] chips=[['pain']] decoy=['paint', 'pan']
+   ex=Read back the drips and her last pain med. / 투여 중인 약과 마지막 진통제를 되읽어 주세요.
+w-med | med | 약(물) | icon=pill | tag=회복
+   cue=약을 줄여 부르는 말 — 통증 약처럼 앞에 종류를 붙여 쓴다
+   dEn=['mad', 'meal'] dKo=['수액', '소독'] chips=[['med']] decoy=['mad', 'mend']
+   ex=Read back the drips and her last pain med. / 투여 중인 약과 마지막 진통제를 되읽어 주세요.
+w-breathe | breathe | 호흡하다 | icon=stetho | tag=회복
+   cue=숨을 들이쉬고 내쉬는 일 — 환자가 편하게 하는지를 인계에서 말한다
+   dEn=['bathe', 'breeze'] dKo=['기침하다', '삼키다'] chips=[['breathe']] decoy=['breath', 'bleed']
+   ex=She's stable and breathing well on room air. / 환자는 안정적이고 실내 공기로 잘 호흡하고 있어요.
+w-air | air | 공기 | icon=stetho | tag=회복
+   cue=산소 보조 없이 방 안에서 그냥 들이마시는 기체
+   dEn=['hair', 'ear'] dKo=['물', '연기'] chips=[['air']] decoy=['hair', 'aid']
+   ex=She's stable and breathing well on room air. / 환자는 안정적이고 실내 공기로 잘 호흡하고 있어요.
+w-dose | dose | 용량 | icon=pill | tag=회복
+   cue=약을 한 번에 얼마나 주었는지를 나타내는 양
+   dEn=['rose', 'dove'] dKo=['횟수', '간격'] chips=[['dose']] decoy=['rose', 'doze']
+   ex=Confirm the pain med dose and the last time given. / 진통제 용량과 마지막 투여 시각을 확인하세요.
+w-meet | meet | (기준을) 충족하다 | icon=check | tag=회복
+   cue=회복실에서 병동으로 나가기 위해 정해진 조건을 만족하는 일
+   dEn=['meat', 'melt'] dKo=['(기준에) 미달하다', '(기준을) 초과하다'] chips=[['meet']] decoy=['meat', 'melt']
+   ex=She met discharge criteria from PACU. / 회복실 퇴실 기준을 충족했어요.
+w-discharge | discharge | 퇴실 | icon=plane | tag=회복
+   cue=회복실에서 병동으로 내보내는 것 — 병원에서 집으로 보내는 퇴원에도 쓰는 말
+   dEn=['discourage', 'discount'] dKo=['입실', '대기'] chips=[['dis', 'charge']] decoy=['dish', 'large']
+   ex=She met discharge criteria from PACU. / 회복실 퇴실 기준을 충족했어요.
+w-criteria | criteria | 기준 | icon=chartup | tag=회복
+   cue=회복실에서 나가도 되는지 판단하는 점수나 조건들의 묶음
+   dEn=['criminal', 'critique'] dKo=['결과', '절차'] chips=[['cri', 'te', 'ria']] decoy=['cry', 'tea']
+   ex=She met discharge criteria from PACU. / 회복실 퇴실 기준을 충족했어요.
+w-pacu | PACU | 회복실(PACU) | icon=hospital | tag=회복
+   cue=수술이 끝난 환자가 마취에서 깨어날 때까지 지켜보는 병원 안의 공간 이름을 줄인 말
+   dEn=['PICU', 'NICU'] dKo=['소아 중환자실', '신생아 중환자실'] chips=[['PA', 'CU']] decoy=['PE', 'CC']
+   ex=She met discharge criteria from PACU. / 회복실 퇴실 기준을 충족했어요.
+w-control | control | 조절되다 | icon=check | tag=회복
+   cue=통증이나 출혈이 심해지지 않게 잡아 두는 일
+   dEn=['contact', 'contrast'] dKo=['악화되다', '무시되다'] chips=[['con', 'trol']] decoy=['can', 'troll']
+   ex=Pain's controlled, last dose was thirty minutes ago. / 통증은 조절되고 있고 마지막 투여는 30분 전이에요.
+w-drain | drain | 배액관 | icon=pushpin | tag=회복
+   cue=수술 부위에 고인 피나 진물을 밖으로 빼내려고 꽂아 둔 관
+   dEn=['grain', 'brain'] dKo=['봉합사', '압박대'] chips=[['drain']] decoy=['grain', 'train']
+   ex=Here are her lines, drains, and activity orders. / 라인, 배액관, 활동 지시사항이에요.
+w-activity | activity | 활동 | icon=chartup | tag=회복
+   cue=누워 있어야 하는지 걸어도 되는지처럼 환자가 얼마나 움직여도 되는지에 대한 지시
+   dEn=['creativity', 'capacity'] dKo=['식사', '체위'] chips=[['ac', 'tiv', 'i', 'ty']] decoy=['ec', 'ite']
+   ex=Here are her lines, drains, and activity orders. / 라인, 배액관, 활동 지시사항이에요.
+w-order | order | 지시(처방) | icon=board | tag=회복
+   cue=의사가 환자에게 해도 되는 처치나 활동을 정해서 내는 공식 지시
+   dEn=['border', 'older'] dKo=['보고서', '소견서'] chips=[['or', 'der']] decoy=['bor', 'dear']
+   ex=Here are her lines, drains, and activity orders. / 라인, 배액관, 활동 지시사항이에요.
+w-extra | extra | 추가의 | icon=pill | tag=회복
+   cue=이미 하고 있는 것 말고 따로 더하는 약이나 처치 앞에 붙는 말
+   dEn=['extreme', 'exit'] dKo=['필수의', '기본의'] chips=[['ex', 'tra']] decoy=['ax', 'tray']
+   ex=Her pain is controlled without needing anything extra. / 추가 처치 없이 통증이 잘 조절되고 있어요.
+w-ambulate | ambulate | 보행하다 | icon=board | tag=회복
+   cue=수술 뒤 침대에서 일어나 두 발로 걷는 일을 임상에서 부르는 말
+   dEn=['ambulance', 'amputate'] dKo=['눕다', '앉다'] chips=[['am', 'bu', 'late']] decoy=['an', 'lake']
+   ex=The activity order says ambulate with assistance today. / 활동 지시는 오늘 부축해서 걷는 거예요.
+w-assist | assistance | 도움 | icon=board | tag=회복
+   cue=혼자 하기 어려운 사람 곁에서 손이나 몸을 빌려 주는 일
+   dEn=['resistance', 'assistant'] dKo=['저항', '방해'] chips=[['as', 'sis', 'tance']] decoy=['re', 'tense']
+   ex=The activity order says ambulate with assistance today. / 활동 지시는 오늘 부축해서 걷는 거예요.
+w-key | key | 핵심적인 | icon=star | tag=소견
+   cue=여러 내용 중 꼭 짚어야 할 가장 중요한 것을 꾸미는 말
+   dEn=['kit', 'keen'] dKo=['사소한', '예외적인'] chips=[['key']] decoy=['kit', 'keg']
+   ex=What were the key intraoperative findings? / 핵심 술중 소견이 무엇이었나요?
+w-intraoperative | intraoperative | 수술 중의 | icon=scalpel | tag=소견
+   cue=수술이 진행되는 동안 일어난 것을 가리키는 임상 용어
+   dEn=['preoperative', 'postoperative'] dKo=['수술 전의', '수술 후의'] chips=[['intra', 'oper', 'a', 'tive']] decoy=['im', 'pre']
+   ex=What were the key intraoperative findings? / 핵심 술중 소견이 무엇이었나요?
+w-finding | finding | 소견 | icon=magnify | tag=소견
+   cue=수술 중 집도의가 직접 보고 알아낸 사실 — 예상과 달랐는지 인계에서 묻는다
+   dEn=['funding', 'fitting'] dKo=['처치', '시술'] chips=[['find', 'ing']] decoy=['fund', 'ding']
+   ex=What were the key intraoperative findings? / 핵심 술중 소견이 무엇이었나요?
+w-complication | complication | 합병증 | icon=siren | tag=소견
+   cue=수술 중이나 후에 계획에 없던 문제가 생긴 것 — 회복실 인계에 꼭 전한다
+   dEn=['compilation', 'application'] dKo=['적응증', '금기증'] chips=[['com', 'pli', 'ca', 'tion']] decoy=['cam', 'ple']
+   ex=Any complications I should pass along? / 제가 전달해야 할 합병증이 있나요?
+w-pass | pass | (정보를) 넘기다 | icon=speech | tag=소견
+   cue=들은 정보를 다음 사람에게 넘기는 일 — 합병증이 있으면 이렇게 한다
+   dEn=['past', 'pace'] dKo=['(정보를) 숨기다', '(정보를) 묻다'] chips=[['pass']] decoy=['past', 'pace']
+   ex=Any complications I should pass along? / 제가 전달해야 할 합병증이 있나요?
+w-include | include | 포함시키다 | icon=board | tag=소견
+   cue=빠뜨리지 않고 인계 내용 안에 같이 넣는 일
+   dEn=['exclude', 'conclude'] dKo=['제외하다', '삭제하다'] chips=[['in', 'clude']] decoy=['ex', 'glue']
+   ex=I'll include that in the PACU handoff. / 회복실 인계에 그 내용을 포함시킬게요.
+w-handoff | handoff | 인계 | icon=board | tag=인계
+   cue=한 간호사가 환자와 정보를 다음 담당자에게 넘기는 일 전체
+   dEn=['handout', 'hangover'] dKo=['퇴원', '입원'] chips=[['hand', 'off']] decoy=['hang', 'of']
+   ex=I'll include that in the PACU handoff. / 회복실 인계에 그 내용을 포함시킬게요.
+w-unexpected | unexpected | 예상치 못한 | icon=magnify | tag=소견
+   cue=수술 전에 짐작하지 못했던 것을 꾸며 주는 말 — 소견이나 합병증 앞에 붙는다
+   dEn=['unaffected', 'unexplained'] dKo=['예정되어 있는', '이미 알려진'] chips=[['un', 'ex', 'pec', 'ted']] decoy=['in', 'spec']
+   ex=Were there any unexpected findings during the case? / 수술 중 예상치 못한 소견이 있었나요?
+w-case | case | 수술 건 | icon=scalpel | tag=소견
+   cue=수술실에서 한 번의 수술을 가리킬 때 쓰는 말
+   dEn=['cast', 'cash'] dKo=['외래 방문', '병동 회진'] chips=[['case']] decoy=['cast', 'cane']
+   ex=Were there any unexpected findings during the case? / 수술 중 예상치 못한 소견이 있었나요?
+w-implant | implant | 이식물 | icon=gear | tag=기기
+   cue=수술 중 몸속에 넣어 그대로 두는 인공물 — 관절이나 판 같은 것
+   dEn=['implicit', 'import'] dKo=['봉합사', '압박대'] chips=[['im', 'plant']] decoy=['in', 'plan']
+   ex=Here's the implant type, size, and lot number. / 이식물 종류, 크기, 로트번호예요.
+w-type | type | 종류 | icon=board | tag=기기
+   cue=이식물이 어떤 모델이나 분류인지를 말할 때 쓰는 말
+   dEn=['tape', 'typo'] dKo=['등급', '이름'] chips=[['type']] decoy=['tape', 'tide']
+   ex=Here's the implant type, size, and lot number. / 이식물 종류, 크기, 로트번호예요.
+w-size | size | 크기 | icon=board | tag=기기
+   cue=이식물이 얼마나 큰지 — 기록에 반드시 남기는 규격
+   dEn=['seize', 'sign'] dKo=['무게', '모양'] chips=[['size']] decoy=['seize', 'sire']
+   ex=Here's the implant type, size, and lot number. / 이식물 종류, 크기, 로트번호예요.
+w-lot | lot | 로트(제조번호) | icon=board | tag=기기
+   cue=같은 공정으로 만든 제품 묶음마다 붙는 번호 — 문제가 생기면 이것으로 추적한다
+   dEn=['lost', 'lock'] dKo=['(유효기간) 날짜', '(제품가격) 금액'] chips=[['lot']] decoy=['lost', 'lock']
+   ex=Here's the implant type, size, and lot number. / 이식물 종류, 크기, 로트번호예요.
+w-number | number | 번호 | icon=board | tag=기기
+   cue=로트나 제품에 붙은 숫자 식별 표시를 가리키는 말
+   dEn=['member', 'nimble'] dKo=['이름', '날짜'] chips=[['num', 'ber']] decoy=['nam', 'bar']
+   ex=Here's the implant type, size, and lot number. / 이식물 종류, 크기, 로트번호예요.
+w-device | device | 기기 | icon=gear | tag=기기
+   cue=몸속이나 몸에 붙여 쓰는 의료 장치를 두루 가리키는 말
+   dEn=['devise', 'advice'] dKo=['약물', '재료'] chips=[['de', 'vice']] decoy=['di', 'vise']
+   ex=The device card goes in her permanent record. / 기기 카드는 영구 기록에 들어가요.
+w-card | card | 카드 | icon=board | tag=기기
+   cue=이식물 정보를 적어 환자에게 주고 기록에도 남기는 납작한 증서
+   dEn=['cart', 'care'] dKo=['봉투', '상자'] chips=[['card']] decoy=['cart', 'hard']
+   ex=The device card goes in her permanent record. / 기기 카드는 영구 기록에 들어가요.
+w-permanent | permanent | 영구적인 | icon=lock | tag=기기
+   cue=일시적이지 않고 오래 남겨 두는 것을 꾸미는 말 — 기록 앞에 붙는다
+   dEn=['prominent', 'pertinent'] dKo=['임시의', '부분적인'] chips=[['per', 'ma', 'nent']] decoy=['pro', 'nant']
+   ex=The device card goes in her permanent record. / 기기 카드는 영구 기록에 들어가요.
+w-manufacturer | manufacturer | 제조사 | icon=gear | tag=기기
+   cue=이식물이나 기기를 만든 회사 — 나중에 영상 검사를 할 때 안전 여부를 알아보려고 적어 둔다
+   dEn=['manuscript', 'maintainer'] dKo=['구매자', '사용자'] chips=[['manu', 'fac', 'tur', 'er']] decoy=['men', 'fat']
+   ex=Note the manufacturer for future imaging. / 향후 영상 촬영을 위해 제조사를 기록하세요.
+w-future | future | 향후의 | icon=calendar | tag=기기
+   cue=지금이 아니라 앞으로 올 때를 가리키는 말
+   dEn=['feature', 'fixture'] dKo=['과거의', '현재의'] chips=[['fu', 'ture']] decoy=['fa', 'True']
+   ex=Note the manufacturer for future imaging. / 향후 영상 촬영을 위해 제조사를 기록하세요.
+w-imaging | imaging | 영상 촬영 | icon=monitor | tag=기기
+   cue=MRI나 CT처럼 몸속을 영상으로 찍는 검사를 두루 부르는 말
+   dEn=['imagine', 'damaging'] dKo=['혈액 검사', '소변 검사'] chips=[['im', 'ag', 'ing']] decoy=['in', 'eng']
+   ex=Note the manufacturer for future imaging. / 향후 영상 촬영을 위해 제조사를 기록하세요.
+w-final | final | 최종의 | icon=check | tag=계수
+   cue=마지막으로 끝나고 나서 확정하는 것 — 수술 후 계수 앞에 붙는다
+   dEn=['fiscal', 'finish'] dKo=['중간의', '예비의'] chips=[['fi', 'nal']] decoy=['fin', 'nail']
+   ex=Final count is correct, times two. / 최종 계수는 두 번 다 맞아요.
+w-count | count | 계수 | icon=chartup | tag=계수
+   cue=거즈와 바늘이 몸속에 남지 않았는지 수를 세어 맞추는 일
+   dEn=['court', 'mount'] dKo=['세척', '소독'] chips=[['count']] decoy=['court', 'cart']
+   ex=Final count is correct, times two. / 최종 계수는 두 번 다 맞아요.
+w-correct | correct | 맞는 | icon=check | tag=계수
+   cue=센 수와 기록된 수가 어긋나지 않고 맞을 때 쓰는 말
+   dEn=['collect', 'connect'] dKo=['빠진', '남은'] chips=[['cor', 'rect']] decoy=['cur', 'direct']
+   ex=Final count is correct, times two. / 최종 계수는 두 번 다 맞아요.
+w-times | times | ~번(횟수) | icon=chartup | tag=계수
+   cue=계수를 몇 차례 했는지처럼 횟수를 셀 때 숫자 뒤에 붙는 말
+   dEn=['tides', 'timer'] dKo=['~명(인원)', '~개(수량)'] chips=[['times']] decoy=['tides', 'tomes']
+   ex=Final count is correct, times two. / 최종 계수는 두 번 다 맞아요.
+w-specimen | specimen | 검체 | icon=lab | tag=계수
+   cue=수술 중 떼어 낸 조직을 병리 검사하려고 따로 담아 두는 것
+   dEn=['spectrum', 'specialty'] dKo=['처방', '시약'] chips=[['spec', 'i', 'men']] decoy=['sec', 'mean']
+   ex=The specimen went to pathology, labeled and logged. / 검체는 라벨이 붙고 기록된 채 병리과로 갔어요.
+w-pathology | pathology | 병리과 | icon=lab | tag=계수
+   cue=떼어 낸 조직을 현미경으로 보고 어떤 병인지 판독하는 과
+   dEn=['psychology', 'pathogen'] dKo=['피부과', '외과'] chips=[['pa', 'thol', 'o', 'gy']] decoy=['par', 'ogi']
+   ex=The specimen went to pathology, labeled and logged. / 검체는 라벨이 붙고 기록된 채 병리과로 갔어요.
+w-label | label | 라벨(표기하다) | icon=pushpin | tag=계수
+   cue=검체 용기에 환자 이름 같은 정보를 적어 붙이는 일, 또는 그 붙임표
+   dEn=['liable', 'level'] dKo=['(라벨을) 떼다', '(라벨을) 숨기다'] chips=[['la', 'bel']] decoy=['lo', 'bell']
+   ex=The specimen went to pathology, labeled and logged. / 검체는 라벨이 붙고 기록된 채 병리과로 갔어요.
+w-log | log | 기록하다 | icon=pencil | tag=계수
+   cue=검체가 어디로 언제 갔는지 장부에 한 줄 남기는 일
+   dEn=['lock', 'leg'] dKo=['읽어 주다', '서명하다'] chips=[['log']] decoy=['lock', 'lag']
+   ex=The specimen went to pathology, labeled and logged. / 검체는 라벨이 붙고 기록된 채 병리과로 갔어요.
+w-requisition | requisition | 의뢰서 | icon=board | tag=계수
+   cue=병리과에 어떤 검사를 해 달라고 검체와 함께 보내는 요청 서식
+   dEn=['acquisition', 'registration'] dKo=['청구서', '보험증'] chips=[['re', 'qui', 'si', 'tion']] decoy=['ra', 'sit']
+   ex=Confirm the specimen requisition matches. / 검체 의뢰서가 일치하는지 확인하세요.
+w-sponge | sponge | 거즈 | icon=bandage | tag=계수
+   cue=수술 중 피를 닦거나 부위를 막아 주려고 쓰는 거즈 — 몸속에 남지 않도록 수를 센다
+   dEn=['sponsor', 'splint'] dKo=['붕대', '장갑'] chips=[['spon', 'ge']] decoy=['span', 'gee']
+   ex=We counted the sponges and needles twice. / 거즈와 바늘을 두 번 세었어요.
+w-needle | needle | 바늘 | icon=pushpin | tag=계수
+   cue=봉합이나 주사에 쓰는 뾰족한 금속 — 몸속에 남지 않도록 수를 센다
+   dEn=['noodle', 'needy'] dKo=['주사기', '메스'] chips=[['nee', 'dle']] decoy=['net', 'dull']
+   ex=We counted the sponges and needles twice. / 거즈와 바늘을 두 번 세었어요.
+w-twice | twice | 두 번 | icon=chartup | tag=계수
+   cue=같은 일을 두 번 되풀이한 횟수를 나타내는 말 — 계수를 두 번 했다고 할 때 쓴다
+   dEn=['twist', 'thrice'] dKo=['세 번', '한 번'] chips=[['twice']] decoy=['twin', 'wise']
+   ex=We counted the sponges and needles twice. / 거즈와 바늘을 두 번 세었어요.
+w-interpreter | interpreter | 통역사 | icon=mic | tag=확인
+   cue=환자와 말이 통하지 않을 때 전화나 현장에서 말을 옮겨 주는 사람
+   dEn=['interviewer', 'interceptor'] dKo=['보호자', '상담사'] chips=[['in', 'ter', 'pret', 'er']] decoy=['en', 'prat']
+   ex=Let's get the interpreter on the line. / 통역사를 전화로 연결합시다.
+w-ask | ask | 묻다 | icon=speech | tag=확인
+   cue=환자에게 확인해 달라고 청하거나 정보를 물을 때 쓰는 가장 기본 동사
+   dEn=['task', 'ash'] dKo=['대답하다', '가르치다'] chips=[['ask']] decoy=['task', 'ash']
+   ex=Ask her to confirm the surgery and site. / 수술과 부위를 확인해 달라고 물어보세요.
+w-surgery | surgery | 수술 | icon=scalpel | tag=확인
+   cue=환자가 오늘 받는 수술 자체를 가리키는 말 — 수술명과 부위를 함께 확인한다
+   dEn=['surgeon', 'sergeant'] dKo=['마취', '회복'] chips=[['sur', 'gery']] decoy=['sir', 'gear']
+   ex=Ask her to confirm the surgery and site. / 수술과 부위를 확인해 달라고 물어보세요.
+w-repeat | repeat | 다시 말하다 | icon=speaker | tag=확인
+   cue=환자가 방금 들은 내용을 자기 입으로 다시 말하게 해서 이해했는지 보는 일
+   dEn=['repeal', 'repent'] dKo=['생략하다', '정정하다'] chips=[['re', 'peat']] decoy=['rep', 'beat']
+   ex=Have her repeat it back through the interpreter. / 통역사를 통해 다시 말해 보도록 하세요.
+w-through | through | ~을 통해 | icon=board | tag=확인
+   cue=통역사가 사이에서 말을 옮기는 경로를 가리킬 때 붙는 말
+   dEn=['though', 'thorough'] dKo=['~없이', '~대신'] chips=[['thr', 'ough']] decoy=['tr', 'ugh']
+   ex=Have her repeat it back through the interpreter. / 통역사를 통해 다시 말해 보도록 하세요.
+w-say | say | 말하다 | icon=speech | tag=확인
+   cue=환자에게 직접 입으로 말해 보라고 시킬 때 쓰는 가장 기본 동사
+   dEn=['saw', 'sway'] dKo=['적다', '숨기다'] chips=[['say']] decoy=['saw', 'sag']
+   ex=Ask her to say the surgery site back to us. / 수술 부위를 다시 말해 보라고 해 주세요.
+w-gap | gap | 빠진 부분 | icon=magnify | tag=오류
+   cue=있어야 할 정보가 인계에서 빠져 있는 자리
+   dEn=['gasp', 'cap'] dKo=['중복된 곳', '지운 곳'] chips=[['gap']] decoy=['gasp', 'cap']
+   ex=There's a gap, no mention of her blood thinners. / 빠진 부분이 있어요, 혈액희석제 언급이 없어요.
+w-mention | mention | 언급하다 | icon=speech | tag=오류
+   cue=어떤 것에 대해 한마디라도 말하거나 적어 두는 일 — 인계에 없으면 빠졌다고 본다
+   dEn=['mansion', 'motion'] dKo=['부인하다', '반복하다'] chips=[['men', 'tion']] decoy=['man', 'shun']
+   ex=There's a gap, no mention of her blood thinners. / 빠진 부분이 있어요, 혈액희석제 언급이 없어요.
+w-thinner | blood thinner | 혈액희석제 | icon=pill | tag=오류
+   cue=피를 묽게 해서 굳지 않게 하는 약 — 수술 전에 중단했는지 꼭 확인한다
+   dEn=['blood sugar', 'blood product'] dKo=['혈당 강하제', '혈압 강하제'] chips=[['blood'], ['thin', 'ner']] decoy=['flood', 'tin']
+   ex=There's a gap, no mention of her blood thinners. / 빠진 부분이 있어요, 혈액희석제 언급이 없어요.
+w-hold | hold | 보류하다 | icon=shield | tag=오류
+   cue=정해진 약을 일정 기간 주지 않고 멈춰 두는 일
+   dEn=['fold', 'hole'] dKo=['시작하다', '늘리다'] chips=[['hold']] decoy=['fold', 'hole']
+   ex=When was the last dose held? / 마지막 용량은 언제 보류됐나요?
+w-proceed | proceed | 진행하다 | icon=board | tag=오류
+   cue=확인을 마치고 수술이나 다음 단계로 넘어가는 일
+   dEn=['precede', 'procedure'] dKo=['중단하다', '되돌아가다'] chips=[['pro', 'ceed']] decoy=['per', 'seed']
+   ex=Let's not proceed until that's clarified. / 그게 확실해질 때까지 진행하지 맙시다.
+w-until | until | ~할 때까지 | icon=calendar | tag=오류
+   cue=어떤 일이 끝나는 때까지 다른 일을 미룰 때 쓰는 말
+   dEn=['untie', 'unit'] dKo=['~한 뒤부터', '~하는 대신'] chips=[['un', 'til']] decoy=['in', 'tail']
+   ex=Let's not proceed until that's clarified. / 그게 확실해질 때까지 진행하지 맙시다.
+w-anticoagulation | anticoagulation | 항응고 요법 | icon=pill | tag=오류
+   cue=피가 굳는 것을 막으려고 쓰는 약물 치료 — 수술 전 출혈 위험 때문에 꼭 물어본다
+   dEn=['anticipation', 'articulation'] dKo=['항생제 요법', '항구토 요법'] chips=[['anti', 'coag', 'u', 'lation']] decoy=['ante', 'cog']
+   ex=I don't see her anticoagulation mentioned anywhere. / 항응고제에 대한 언급이 어디에도 안 보여요.
+w-call | call | 전화하다 | icon=mic | tag=오류
+   cue=빠진 정보를 직접 물어보려고 다른 곳에 연락하는 일
+   dEn=['calf', 'cell'] dKo=['문자 보내다', '방문하다'] chips=[['call']] decoy=['calf', 'tall']
+   ex=Let's call and fill the gap before we proceed. / 진행하기 전에 전화해서 빈 부분을 채웁시다.
+w-fill | fill | 채우다 | icon=board | tag=오류
+   cue=비어 있는 칸에 필요한 내용을 채워 넣는 일
+   dEn=['fell', 'fall'] dKo=['비우다', '막다'] chips=[['fill']] decoy=['fell', 'file']
+   ex=Let's call and fill the gap before we proceed. / 진행하기 전에 전화해서 빈 부분을 채웁시다.
+w-unstable | unstable | 불안정한 | icon=siren | tag=우선
+   cue=활력징후가 계속 흔들리고 바로 나빠질 수 있는 상태 — 인계에서 가장 먼저 다루는 환자
+   dEn=['unusable', 'unsuitable'] dKo=['위독한', '안정된'] chips=[['un', 'sta', 'ble']] decoy=['in', 'bale']
+   ex=The unstable patient's handoff goes first. / 불안정한 환자의 인계가 먼저예요.
+w-stagger | stagger | 시차를 두다 | icon=calendar | tag=우선
+   cue=여러 일을 한꺼번에 몰지 않고 시간 간격을 두고 나눠 하는 일
+   dEn=['swagger', 'stagnate'] dKo=['미리 하다', '한꺼번에 하다'] chips=[['stag', 'ger']] decoy=['sag', 'gear']
+   ex=Let's stagger these so nothing gets rushed. / 서두르지 않도록 시차를 둡시다.
+w-rush | rush | 서두르다 | icon=board | tag=우선
+   cue=시간에 쫓겨 필요한 확인을 거르고 급하게 처리하는 일
+   dEn=['rust', 'brush'] dKo=['미루다', '쉬다'] chips=[['rush']] decoy=['rust', 'brush']
+   ex=Let's stagger these so nothing gets rushed. / 서두르지 않도록 시차를 둡시다.
+w-routine | routine | 일상적인 | icon=board | tag=우선
+   cue=응급이 아니고 늘 하던 대로 처리하는 일을 꾸미는 말
+   dEn=['routing', 'roughly'] dKo=['응급의', '특별한'] chips=[['rou', 'tine']] decoy=['row', 'tin']
+   ex=Who can take the routine transfer? / 일반 전동은 누가 맡을 수 있나요?
+w-transfer | transfer | 전동 | icon=plane | tag=우선
+   cue=환자를 한 병동이나 부서에서 다른 곳으로 옮기는 일
+   dEn=['transform', 'transplant'] dKo=['입원', '퇴원'] chips=[['trans', 'fer']] decoy=['tran', 'fur']
+   ex=Who can take the routine transfer? / 일반 전동은 누가 맡을 수 있나요?
+w-focus | focus | 집중하다 | icon=magnify | tag=우선
+   cue=다른 일에 신경 쓰지 않고 한 환자에게 주의를 모으는 일
+   dEn=['fossil', 'locus'] dKo=['쉬다', '떠나다'] chips=[['fo', 'cus']] decoy=['fa', 'bus']
+   ex=I'll take the routine transfer so you can focus on her. / 제가 일반 전동을 맡을 테니 저 환자에게 집중하세요.
+w-icu | ICU | 중환자실(ICU) | icon=hospital | tag=우선
+   cue=생명이 위태로운 환자를 집중해서 돌보는 병동을 알파벳 세 글자로 줄인 말
+   dEn=['CCU', 'ICE'] dKo=['수술 전 대기실(PRE)', '응급 처치실(ER)'] chips=[['ICU']] decoy=['CCU', 'ICE']
+   ex=Situation, unstable post-op, heading to the ICU now. / 상황: 불안정한 수술 후 환자, 지금 중환자실로 이동해요.
+w-active | active | 투여 중인 | icon=pill | tag=우선
+   cue=지금 실제로 들어가고 있는 약이나 수액을 꾸미는 말
+   dEn=['actual', 'acting'] dKo=['중단된', '예정된'] chips=[['ac', 'tive']] decoy=['ec', 'tide']
+   ex=Active drips, secured airway, two units hung. / 투여 중인 약물이 있고, 기도를 확보했고, 두 팩이 걸려 있어요.
+w-secure | secure | 확보하다 | icon=shield | tag=우선
+   cue=기도나 라인이 빠지지 않게 단단히 확보해 둔 상태
+   dEn=['secret', 'severe'] dKo=['해제하다', '제거하다'] chips=[['se', 'cure']] decoy=['sea', 'cue']
+   ex=Active drips, secured airway, two units hung. / 투여 중인 약물이 있고, 기도를 확보했고, 두 팩이 걸려 있어요.
+w-unit | unit | 단위(수혈 팩) | icon=siren | tag=우선
+   cue=혈액 한 팩처럼 수혈이 한 번에 세는 단위
+   dEn=['union', 'onion'] dKo=['용량(혈액량)', '번호(수혈 팩)'] chips=[['unit']] decoy=['union', 'unite']
+   ex=Active drips, secured airway, two units hung. / 투여 중인 약물이 있고, 기도를 확보했고, 두 팩이 걸려 있어요.
+w-hang | hang | (수액을) 걸다 | icon=pill | tag=우선
+   cue=수혈 팩이나 수액 백을 폴대에 걸어 연결하는 일
+   dEn=['hand', 'bang'] dKo=['(수액을) 떼다', '(수액을) 섞다'] chips=[['hang']] decoy=['hand', 'hung']
+   ex=Active drips, secured airway, two units hung. / 투여 중인 약물이 있고, 기도를 확보했고, 두 팩이 걸려 있어요.
+w-critical | critical | 중요한 | icon=star | tag=우선
+   cue=빠뜨리면 환자 안전에 바로 영향을 주는 것을 꾸며 주는 말
+   dEn=['typical', 'critique'] dKo=['사소한', '일반적인'] chips=[['crit', 'i', 'cal']] decoy=['cut', 'kal']
+   ex=Read back the critical items only. / 중요한 항목만 되읽어 주세요.
+w-item | item | 사항 | icon=board | tag=위기
+   cue=되읽기 할 때 하나씩 짚어 가는 낱개의 내용
+   dEn=['iron', 'stem'] dKo=['분량', '날짜'] chips=[['item']] decoy=['iron', 'stem']
+   ex=Read back the critical items only. / 중요한 항목만 되읽어 주세요.
+w-move | move | 움직이다 | icon=board | tag=위기
+   cue=환자나 장비가 있던 자리에서 다른 곳으로 옮겨 가는 일
+   dEn=['mode', 'movie'] dKo=['고정하다', '취소하다'] chips=[['move']] decoy=['mode', 'movie']
+   ex=Nothing moves until each item is confirmed. / 각 항목이 확인될 때까지 아무것도 움직이지 않아요.
+w-later | later | 나중에 | icon=calendar | tag=우선
+   cue=지금이 아니라 조금 뒤로 미룰 때 쓰는 말
+   dEn=['latter', 'layer'] dKo=['곧바로', '이미'] chips=[['la', 'ter']] decoy=['lat', 'tear']
+   ex=She's unstable, so we're moving now, not later. / 환자가 불안정해서 나중이 아니라 지금 바로 이동해요.
+w-skip | skip | 건너뛰다 | icon=board | tag=우선
+   cue=해야 할 것을 하지 않고 넘어가는 일
+   dEn=['slip', 'ship'] dKo=['보충하다', '되풀이하다'] chips=[['skip']] decoy=['slip', 'skid']
+   ex=Just confirm the critical drips, skip the rest for now. / 지금은 중요한 약물만 확인하고 나머지는 넘어가요.
+w-rest | rest | 나머지 | icon=board | tag=우선
+   cue=중요한 것을 빼고 남은 나머지 전부
+   dEn=['rust', 'west'] dKo=['처음', '전체'] chips=[['rest']] decoy=['rust', 'nest']
+   ex=Just confirm the critical drips, skip the rest for now. / 지금은 중요한 약물만 확인하고 나머지는 넘어가요.
+w-pressure | pressure | 혈압 | icon=monitor | tag=우선
+   cue=동맥 벽이 받는 힘을 활력징후로 말할 때 쓰는 말
+   dEn=['pleasure', 'pressing'] dKo=['체온', '체중'] chips=[['pres', 'sure']] decoy=['pleas', 'shore']
+   ex=Her pressure's labile, keep the pressor titrating. / 혈압이 불안정하게 변동하니 승압제를 계속 조절하세요.
+w-labile | labile | 불안정하게 변동하는 | icon=monitor | tag=우선
+   cue=수치가 한 방향으로 가지 않고 오르내리며 흔들리는 상태를 가리키는 임상 용어
+   dEn=['fragile', 'liable'] dKo=['꾸준히 상승하는', '서서히 하강하는'] chips=[['la', 'bile']] decoy=['lo', 'bill']
+   ex=Her pressure's labile, keep the pressor titrating. / 혈압이 불안정하게 변동하니 승압제를 계속 조절하세요.
+w-pressor | pressor | 승압제 | icon=pill | tag=우선
+   cue=떨어진 혈압을 끌어올리려고 점적으로 주는 약
+   dEn=['processor', 'professor'] dKo=['진정제', '이뇨제'] chips=[['pres', 'sor']] decoy=['press', 'sir']
+   ex=Her pressure's labile, keep the pressor titrating. / 혈압이 불안정하게 변동하니 승압제를 계속 조절하세요.
+w-titrate | titrate | 용량을 조절하다 | icon=gear | tag=우선
+   cue=환자의 반응을 보며 약의 속도나 용량을 조금씩 올리거나 내리는 일
+   dEn=['irritate', 'tolerate'] dKo=['용량을 고정하다', '용량을 중단하다'] chips=[['ti', 'trate']] decoy=['tri', 'rate']
+   ex=Her pressure's labile, keep the pressor titrating. / 혈압이 불안정하게 변동하니 승압제를 계속 조절하세요.
+w-disconnect | disconnect | 연결을 끊다 | icon=gear | tag=우선
+   cue=라인이나 장비의 연결을 풀어서 떼어 내는 일
+   dEn=['reconnect', 'discontent'] dKo=['연결하다', '교체하다'] chips=[['dis', 'con', 'nect']] decoy=['de', 'neck']
+   ex=Let's not disconnect anything mid-report. / 인계 도중에는 아무것도 연결 해제하지 맙시다.
+w-stay | stay | 머무르다 | icon=board | tag=우선
+   cue=자리를 뜨지 않고 환자 곁에 그대로 있는 일
+   dEn=['stray', 'stairs'] dKo=['떠나다', '돌아오다'] chips=[['stay']] decoy=['stray', 'say']
+   ex=I'll stay until you're comfortable with her. / 당신이 편안해질 때까지 함께 있을게요.
+w-comfortable | comfortable | 편안한 | icon=board | tag=우선
+   cue=새 환자를 맡고도 불안하지 않고 마음이 놓인 상태
+   dEn=['comparable', 'conformable'] dKo=['불안한', '피곤한'] chips=[['com', 'fort', 'a', 'ble']] decoy=['cam', 'port']
+   ex=I'll stay until you're comfortable with her. / 당신이 편안해질 때까지 함께 있을게요.
+w-tell | tell | 알려 주다 | icon=speech | tag=오류
+   cue=알고 있는 내용을 상대에게 알려 주는 일 — 인계에서 들은 말을 가리킬 때도 쓴다
+   dEn=['tall', 'till'] dKo=['감추다', '되묻다'] chips=[['tell']] decoy=['tall', 'till']
+   ex=What you told me conflicts with her orders. / 말씀하신 내용이 처방과 상충해요.
+w-conflict | conflict | 상충하다 | icon=magnify | tag=오류
+   cue=두 가지 내용이 서로 맞지 않고 부딪히는 것
+   dEn=['conflate', 'confide'] dKo=['부합하다', '동의하다'] chips=[['con', 'flict']] decoy=['can', 'flip']
+   ex=What you told me conflicts with her orders. / 말씀하신 내용이 처방과 상충해요.
+w-mismatch | mismatch | 불일치하다 | icon=magnify | tag=오류
+   cue=맞아야 할 두 정보가 서로 어긋나 있는 상태
+   dEn=['mistaken', 'misplace'] dKo=['적합하다', '해당하다'] chips=[['mis', 'match']] decoy=['mix', 'watch']
+   ex=We can't proceed on mismatched information. / 정보가 불일치하는 상태로는 진행할 수 없어요.
+w-information | information | 정보 | icon=board | tag=오류
+   cue=인계로 주고받는 알레르기·금식 같은 내용을 두루 가리키는 말
+   dEn=['formation', 'confirmation'] dKo=['지시', '보고'] chips=[['in', 'for', 'ma', 'tion']] decoy=['on', 'ten']
+   ex=We can't proceed on mismatched information. / 정보가 불일치하는 상태로는 진행할 수 없어요.
+w-reconcile | reconcile | 대조해 맞추다 | icon=magnify | tag=오류
+   cue=서로 다른 두 기록을 비교해서 하나로 맞춰 놓는 일
+   dEn=['recognize', 'reconsider'] dKo=['분리하다', '폐기하다'] chips=[['rec', 'on', 'cile']] decoy=['rick', 'tile']
+   ex=Let's reconcile the chart before anything else. / 다른 무엇보다 먼저 차트를 대조해서 맞춥시다.
+w-significant | significant | 심각한 | icon=siren | tag=오류
+   cue=무시하기 어려울 만큼 정도가 큰 것을 꾸며 주는 말
+   dEn=['magnificent', 'signified'] dKo=['경미한', '일시적인'] chips=[['sig', 'nif', 'i', 'cant']] decoy=['sag', 'nef']
+   ex=We had significant bleeding that we controlled. / 출혈이 심했지만 조절했어요.
+w-bleeding | bleed | 출혈되다 | icon=siren | tag=오류
+   cue=혈관이 터져 피가 나는 일 — 수술 중 합병증으로 인계에 자주 나온다
+   dEn=['breed', 'blend'] dKo=['응고되다', '부어오르다'] chips=[['bleed']] decoy=['bleak', 'bled']
+   ex=We had significant bleeding that we controlled. / 출혈이 심했지만 조절했어요.
+w-response | response | 대응 | icon=board | tag=오류
+   cue=한 처치에 환자가 어떻게 반응했는지, 또는 그에 맞춘 우리의 조치
+   dEn=['resource', 'resort'] dKo=['원인', '위험'] chips=[['re', 'sponse']] decoy=['ra', 'spouse']
+   ex=Here's what we did and the response. / 저희가 한 일과 그 대응이에요.
+w-watch | watch | 지켜보다 | icon=magnify | tag=오류
+   cue=눈을 떼지 않고 환자 상태가 변하는지 살펴보는 일
+   dEn=['wash', 'wrath'] dKo=['외면하다', '기억하다'] chips=[['watch']] decoy=['wash', 'wat']
+   ex=Watch closely for signs it recurs. / 재발 징후가 있는지 자세히 지켜보세요.
+w-closely | closely | 자세히 | icon=magnify | tag=오류
+   cue=대충 보지 않고 가까이서 세심하게 보는 방식을 꾸며 주는 말
+   dEn=['loosely', 'cleanly'] dKo=['대충', '가끔'] chips=[['close', 'ly']] decoy=['clothe', 'my']
+   ex=Watch closely for signs it recurs. / 재발 징후가 있는지 자세히 지켜보세요.
+w-sign | sign | 징후 | icon=siren | tag=오류
+   cue=문제가 다시 생기려 한다는 걸 알려 주는 몸의 변화 — 지켜볼 대상
+   dEn=['sing', 'sigh'] dKo=['원인', '증상'] chips=[['sign']] decoy=['sing', 'sigh']
+   ex=Watch closely for signs it recurs. / 재발 징후가 있는지 자세히 지켜보세요.
+w-recur | recur | 재발하다 | icon=siren | tag=오류
+   cue=한 번 잡힌 문제가 시간이 지나 다시 생기는 일
+   dEn=['occur', 'return'] dKo=['호전되다', '사라지다'] chips=[['re', 'cur']] decoy=['ra', 'cure']
+   ex=Watch closely for signs it recurs. / 재발 징후가 있는지 자세히 지켜보세요.
+w-drug | drug | 약물 | icon=pill | tag=오류
+   cue=환자에게 주거나 알레르기를 일으킬 수 있는 약을 두루 가리키는 말
+   dEn=['drag', 'drum'] dKo=['음식', '수액'] chips=[['drug']] decoy=['drag', 'rug']
+   ex=Her allergy wasn't passed along and she got the drug. / 알레르기가 전달되지 않아서 그 약을 투여받았어요.
+w-manage | manage | 관리하다 | icon=gear | tag=오류
+   cue=문제가 생긴 환자를 안정되도록 돌보고 수습하는 일
+   dEn=['damage', 'message'] dKo=['방치하다', '포기하다'] chips=[['man', 'age']] decoy=['men', 'ace']
+   ex=Let's manage the patient first, then report it. / 환자를 먼저 안정시키고 그다음 보고합시다.
+w-process | process | 절차 | icon=gear | tag=오류
+   cue=인계가 어떤 단계와 방식으로 이뤄지는지를 정해 놓은 일의 순서
+   dEn=['profess', 'progress'] dKo=['순번', '담당'] chips=[['pro', 'cess']] decoy=['per', 'cease']
+   ex=We need a handoff process fix so this can't repeat. / 이런 일이 되풀이되지 않도록 인계 절차를 고쳐야 해요.
+w-fix | fix | 고치다 | icon=gear | tag=오류
+   cue=잘못된 것을 바로잡아 다시 생기지 않게 하는 일
+   dEn=['fox', 'mix'] dKo=['깨뜨리다', '미루다'] chips=[['fix']] decoy=['fox', 'fit']
+   ex=We need a handoff process fix so this can't repeat. / 이런 일이 되풀이되지 않도록 인계 절차를 고쳐야 해요.
+w-reaction | reaction | 반응 | icon=siren | tag=오류
+   cue=약을 투여한 뒤 몸에 나타나는 변화 — 알레르기 징후를 지켜볼 때 쓴다
+   dEn=['reduction', 'relaxation'] dKo=['원인', '치료'] chips=[['re', 'ac', 'tion']] decoy=['ra', 'shun']
+   ex=Watch her closely for a reaction to the drug. / 약물 반응이 있는지 자세히 관찰하세요.
+w-epi | epi | 에피네프린(약칭) | icon=pill | tag=위기
+   cue=심정지나 중증 알레르기에 쓰는 약을 짧게 줄여 부르는 말
+   dEn=['EPO', 'epic'] dKo=['헤파린(약칭)', '인슐린(약칭)'] chips=[['epi']] decoy=['EPO', 'ape']
+   ex=Epi drip at ten, read that back to me. / 에피 점적은 10, 되읽어 주세요.

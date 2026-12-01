@@ -1,0 +1,35 @@
+# S9~S11 — 원래 모양(SH)과 제안값(P·O)
+SH.update({f'{s}.{j}':'SS' for s,n in ((9,5),(10,5),(11,5)) for j in range(n)})
+P.update({
+'9.1': {'d1': dict(new='그걸 좀 더 길게 해 드리려면 제가 뭘 하면 될까요?', cat='정답둘',
+        why="'제가 뭘 가져오면 될까요' — '뭘 하면'을 '뭘 가져오면'으로 좁힌 말이라 정답 행동(도울 방법 묻기)에 들어감. 들리는 자리(easier)를 해 없는 말로")},
+'10.0': {'d2': dict(new='운동을 많이 하신 걸 알겠어요 — 좋은 일이에요.', cat='기타',
+         why="'조사를 조금' — '많이'의 반대말로 뒤집은 오답(⑤). 들리는 자리(research)를 다른 일로"),
+         'blank': dict(new=['paperwork','waiting','exercise','research'], cat='기타',
+         why="laundry·cooking·shopping — 집안일은 장면과 동떨어져 걸러짐(파일럿 2). 'done a lot of ___'가 되는 같은 장면의 틀린 명사로"),
+         'decoy': dict(new='a lot of walking', cat='기타',
+         why="`a lot of notes` — 'you've done a lot of notes'는 비문이라 모양으로 걸러짐. 같은 자리·같은 모양의 틀린 구로")},
+'10.2': {'blank': dict(new=['detailed','basic','routine','common'], cat='기타',
+         why="expensive·painful·crowded — '비싼/아픈/붐비는 의학 질문'은 동떨어지거나 우스워 걸러짐. 간호사도 답하는 쪽의 질문을 가리키는 틀린 형용사로")},
+'11.0': {'blank': dict(new=['tired','early','quiet','formal'], cat='안전',
+         why="pale·red — 'You seem a little pale/red — that's okay'는 창백·홍조라는 임상 징후를 괜찮다고 넘기는 말이라 넣어 읽으면 잘못된 안심. 징후가 아닌 틀린 형용사로")},
+'11.2': {'d2': dict(new='이야기하고 싶어지시면 언제든 제가 문 앞에 있을게요.', cat='정답둘',
+         why="'제가 여기 앉을게요' — 여기 있는 것을 '앉아서'로 좁힌 말이라 정답 둘(0.4 오답1과 같은 틀). 들리는 자리(here)를 장소로")},
+'11.3': {'blank': dict(new=['tonight','right now','next year','this week'], cat='기타',
+         why="last night·yesterday — 'don't have to … yesterday'는 시제가 안 맞아 문법으로 걸러짐. 앞으로의 틀린 시각으로")},
+'11.4': {'blank': dict(new=['stand','walk','kneel','sit'], cat='기타',
+         why="lie — 'I'll just lie here with you'(옆에 누워 있을게요)는 간호사-환자 경계를 넘는 말로 읽힘. 해 없는 틀린 자세 동사로")},
+})
+O.update({
+9: dict(cat='기타', why="2↔3 교환이 자연스러움('기도할 사생활이 필요하면 알려 주세요 → 더 편하게 할 방법이 있을까요?'). 3줄이 2줄의 '할 수 있는 일'의 예가 되게",
+   lines={2:{'en':"For example, I can give you some privacy for it.",'ko':'예를 들면, 기도하실 수 있게 사생활을 지켜 드릴 수 있어요'}},
+   why_new="기도할 시간을 흔쾌히 허락하고, 더 편하게 할 방법을 물은 뒤, 그 예로 사생활을 지켜 줄 수 있다고 하고, 신념이 치료만큼 중요하다고 이유를 밝혀요."),
+10: dict(cat='기타', why="1↔2 교환이 자연스러움('질문을 준비해 온 건 현명해요 → 조사를 많이 하신 걸 알겠어요' — 칭찬 둘은 어느 쪽이 먼저여도 됨). 칭찬 줄을 하나로 줄이고, 3줄이 2줄의 '가장 중요한 것'을, 4줄이 3줄의 '집도의에게 물을 것'을 가리키게",
+   lines={1:{'en':"Let me focus on what matters most for you today.",'ko':'오늘은 가장 중요한 것에 집중할게요','note':'초점','icon':'compass'},
+          2:{'en':"Anything beyond that, your surgeon can answer in more detail.",'ko':'그 밖의 것은 집도의가 더 자세히 답해 드릴 수 있어요','note':'안내','icon':'scalpel'},
+          3:{'en':"Please write down those questions so you don't forget them.",'ko':'잊지 않게 그 질문들을 적어 두세요','note':'요청','icon':'pencil'}},
+   why_new="조사한 노력을 먼저 인정하고, 오늘은 가장 중요한 것에 집중하겠다고 말한 뒤, 그 밖의 것은 집도의가 자세히 답한다고 알리고, 그 질문들을 잊지 않게 적어 두라고 청해요."),
+11: dict(cat='기타', why="3↔4 교환이 자연스러움('그냥 옆에 앉아 있을게요 → 지금 말하지 않으셔도 돼요'). 4줄이 3줄의 '말하지 않아도 됨'을 받게",
+   lines={3:{'en':"Instead, I'll just sit here with you for a while.",'ko':'대신 잠시 동안 그냥 옆에 앉아 있을게요'}},
+   why_new="조용해 보인다고 수용하며 시작하고, 손 떨림을 관찰한 대로 전한 뒤, 그것에 대해 말하지 않아도 된다고 압박을 풀고, 말 대신 곁에 앉아 있겠다고 맺어요."),
+})

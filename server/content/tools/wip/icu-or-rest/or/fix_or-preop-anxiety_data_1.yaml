@@ -1,0 +1,157 @@
+# 문장 수정 데이터 — 키 "상황.문장"(0부터). 있는 필드만 덮어쓴다. blank는 {answer, options}(선택지 순서 = B 사본의 칸 자리 유지).
+# S1~S6: 문장 en·ko가 바뀌어 v46 필드를 새로 쓴 것(검토 B를 거치지 않은 값). KO1~KO7: ko만 바뀌어 distractorsKo 다시.
+sentences:
+  "19.3":    # S1 [안전] 거부 환자 앞의 just let it happen
+    en: It's okay to be scared — tell me what's scaring you.
+    ko: 무서우셔도 괜찮아요 — 뭐가 무서운지 말씀해 주세요.
+    chunks: ["It's okay", "to be scared", "— tell me", "what's scaring you", "."]
+    words: [w-okay, w-scared, w-tell]
+    tag: 두려움 인정
+    icon: faceWorried
+    why: It's okay to be scared로 두려움을 막지 않고 먼저 받아 줘요. tell me what's scaring you는 무엇이 무서운지 직접 말하게 청해요. 환자가 계속 마스크를 떼어 달라고 하면 그 말을 바로 마취팀에 전해요.
+    decoy: to be shy
+    distractorsKo:
+      - 무서우셔도 괜찮아요 — 뭐가 편한지 말씀해 주세요.
+      - 울어도 괜찮아요 — 뭐가 무서운지 말씀해 주세요.
+    blank:
+      answer: scared
+      options: [tired, cold, scared, late]
+  "18.3":    # S2 [범위] 원인 단정 -> 가능성
+    en: Breathing fast can make your fingers tingle.
+    ko: 숨을 빠르게 쉬면 손가락이 저릴 수 있어요.
+    chunks: [Breathing fast, can make, your fingers, tingle, "."]
+    words: [w-breathe, w-finger, w-tingle]
+    tag: 가능성 설명
+    icon: monitor
+    why: can make는 확정이 아니라 가능성을 말해 저림의 흔한 이유를 짚으면서도 원인을 단정하지 않아요. 호흡이 가라앉아도 저림이 남거나 가슴 통증이 있으면 바로 팀에 알려요.
+    decoy: Cold water
+    distractorsKo:
+      - 지금은 저와 눈을 맞춰 보는 게 좋아요.
+      - 손가락이 저린 건 많은 분이 겪는 일이에요.
+    blank:
+      answer: fast
+      options: [slowly, quietly, fast, gently]
+  "13.3":    # S3 [사실] 통역사는 설명하지 않고 옮긴다
+    en: I'll explain everything, and the interpreter will tell you in your language.
+    ko: 제가 모두 설명하면 통역사가 환자분 언어로 전해 드릴 거예요.
+    chunks: ["I'll explain", everything, ", and the interpreter", will tell you, in your language, "."]
+    words: [w-explain, w-interpreter, w-tell, w-language]
+    tag: 통역 역할
+    icon: speech
+    why: I'll explain everything으로 설명하는 사람은 간호사이고, the interpreter will tell you는 통역사가 그 말을 환자의 언어로 옮기는 역할이라는 뜻이에요. 통역사가 따로 설명한다고 하면 내용이 달라질 수 있어요.
+    decoy: in writing
+    distractorsKo:
+      - 제가 모두 설명하면 통역사가 환자분 언어로 읽어 드릴 거예요.
+      - 제가 핵심만 설명하면 통역사가 환자분 언어로 전해 드릴 거예요.
+    blank:
+      answer: language
+      options: [handwriting, chart, accent, language]
+  "7.3":     # S4 [범위] 마취 위험의 크기는 마취과 몫
+    en: I can ask the anesthesia team to come talk with you about it.
+    ko: 마취팀이 와서 그 이야기를 직접 해 드리도록 부탁할 수 있어요.
+    chunks: ["I can ask", the anesthesia team, to come talk with you, about it, "."]
+    words: [w-ask, w-anesthesia, w-team, w-talk]
+    tag: 마취팀 연결
+    icon: speech
+    why: I can ask…로 마취 위험의 설명은 간호사가 하지 않고 마취팀이 직접 하도록 이어 주겠다고 말해요. 위험이 얼마나 되는지는 마취과의 몫이에요.
+    decoy: the pharmacist
+    distractorsKo:
+      - 약사가 와서 그 이야기를 직접 해 드리도록 부탁할 수 있어요.
+      - 마취팀이 와서 그 이야기를 가족분께 해 드리도록 부탁할 수 있어요.
+    blank:
+      answer: ask
+      options: [force, forbid, require, ask]
+  "0.4":     # S5 [약속] 내내 곁에 -> 들어가기 전까지
+    en: I'll be right here with you until we go back.
+    ko: 들어가기 전까지 제가 바로 옆에 있을게요.
+    chunks: ["I'll be", right here, with you, until we go back, "."]
+    words: [w-back]
+    tag: 곁에 있기
+    icon: me
+    why: right here는 곁에 있다는 말을 위치로 구체화해 막연한 위로보다 믿음이 가요. until we go back이 곁에 있는 때를 수술실로 들어가기 전까지로 한정해 지킬 수 있는 약속이 돼요.
+    decoy: with your wife
+    distractorsKo:
+      - 들어가기 전까지 제가 바로 밖에 있을게요.
+      - 들어가기 전까지 아내분이 바로 옆에 계실 거예요.
+    blank:
+      answer: right here
+      options: [up there, over there, right here, out there]
+  "15.3":    # S6 [약속] soon 삭제
+    en: You're not alone, and this will pass.
+    ko: 혼자가 아니에요, 이건 지나갈 거예요.
+    chunks: ["You're not alone", ", and this", will pass, "."]
+    words: [w-alone, w-pass]
+    tag: 곁에 있음
+    icon: handshake2
+    why: You're not alone으로 고립감을 먼저 덜고, this will pass로 이 느낌이 지나간다고 알려요. 곧 지나간다는 시간 약속은 붙이지 않아요. 가슴 통증이나 숨참이 계속되면 공황으로 단정하지 말고 팀에 알려요.
+    decoy: You're not late
+    distractorsKo:
+      - 이상한 게 아니에요, 이건 지나갈 거예요.
+      - 이런 느낌은 많은 분이 겪는 일이에요.
+    blank:
+      answer: alone
+      options: [alone, angry, tired, lost]
+  "13.0":    # 검토 B가 넘긴 빈칸 — interpreter 대신 clearly(정답 칸은 넷째 유지)
+    blank:
+      answer: clearly
+      options: [barely, rarely, loudly, clearly]
+    words: [w-bring, w-interpreter, w-understand, w-each, w-clearly]   # W8
+  # ---- 문장 ko만(KP 포함) ----
+  "17.2":    # KO1 [안전] 모셔올게요 -> 곁에 있으면서 이리 부를게요
+    ko: 제가 곁에 있으면서, 도와줄 수 있는 분을 이리 부를게요.
+    distractorsKo:      # 새 ko(24자)에 맞춰 길이 유지(옛 둘째 오답 19자는 V20)
+      - 지금 환자님이 느끼는 감정은 충분히 이해가 돼요.
+      - 지금은 천천히 숨을 고르셔도 충분히 괜찮아요.
+  "20.2":    # KO2
+    ko: 원목님과 지원팀을 이리 불러, 곁에 함께 있게 하고 싶어요.
+    distractorsKo:
+      - 원목님과 지원팀을 이리 불러, 이야기 나누게 하고 싶어요.
+      - 원목님과 지원팀이 오면, 커튼을 쳐 드리고 싶어요.
+  "5.1":     # KO3 / W3
+    ko: 마취가 풀리는 동안 간호사가 주의 깊게 계속 지켜볼 거예요.
+    distractorsKo:
+      - 마취가 시작되는 동안 간호사가 주의 깊게 계속 지켜볼 거예요.
+      - 마취가 풀리는 동안 간호사가 주의 깊게 계속 기록할 거예요.
+  "8.2":     # KO4
+    ko: 귀 기울여 잘 듣고, 이번에는 통증이 심해지기 전에 미리 대비할게요.
+    distractorsKo:
+      - 귀 기울여 잘 지켜보고, 이번에는 통증이 심해지기 전에 미리 대비할게요.
+      - 귀 기울여 잘 듣고, 이번에는 통증이 심해지기 전에 미리 설명할게요.
+  "7.0":     # KO5
+    ko: 잠드신 동안 마취팀이 매 순간 지켜봐요.
+    distractorsKo:
+      - 잠드신 동안 마취팀이 매 순간 기록해요.
+      - 깨어 계신 동안 마취팀이 매 순간 지켜봐요.
+  "12.0":    # KO6
+    ko: 잠 오는 공기는 냄새가 좀 이상하지만, 전혀 아프지 않아요.
+    distractorsKo:
+      - 잠 오는 공기는 냄새가 좀 달콤하지만, 전혀 아프지 않아요.
+      - 잠 오는 공기는 냄새가 좀 이상하지만, 전혀 시끄럽지 않아요.
+  "9.3":     # KO7
+    ko: 기도하실 때 혼자 계실 공간이 필요하면 알려 주세요.
+    distractorsKo:
+      - 기도하실 때 함께할 분이 필요하면 알려 주세요.
+      - 독서하실 때 혼자 계실 공간이 필요하면 알려 주세요.
+  # ---- 청크 구 경계(S7, 비KP) ----
+  "0.5":  {chunks: ["We'll", take things, one step at a time, "."]}
+  "1.4":  {chunks: [I know, waiting, is the hardest part, "."]}
+  "3.5":  {chunks: [Each breath, will help your body, relax, a little more, "."], words: [w-relax, w-more, w-breath]}
+  "5.4":  {chunks: ["We'll", let you know, each step, as it happens, "."]}
+  "7.4":  {chunks: [Someone, is always watching, your heart, and your breathing, "."]}
+  "14.4": {chunks: [The team, is moving, as quickly, as they safely can, "."], words: [w-team, w-quickly, w-safely]}
+  "15.4": {chunks: [Let your body, relax, with each breath out, "."], words: [w-relax, w-breath]}
+  "18.4": {chunks: ["Let's", slow everything down, ", one breath", at a time, "."], words: [w-slow, w-breath]}
+  "6.4":  {chunks: [Please tell us, the moment, something, starts to hurt, "."]}
+  "8.4":  {chunks: ["I'm going to", check on your pain, often, today, "."]}
+  # ---- 태그(결정 11) ----
+  "3.0":  {words: [w-slow, w-breath, w-together, w-nose]}   # W10
+  "19.2": {words: [w-slow, w-breath]}                       # W10
+  "9.0":  {words: [w-need, w-pray]}                         # W6
+  "2.2":  {words: [w-tell, w-feel]}                         # W11
+  "2.4":  {words: [w-hide, w-feel]}
+  "8.3":  {words: [w-surgery, w-feel]}
+  "17.0": {words: [w-glad, w-tell, w-feel]}
+  "10.0": {words: [w-research]}                             # W12
+  "10.4": {words: [w-cover, w-most, w-important, w-together, w-first]}
+  "1.2":  {words: [w-update, w-change]}
+  "20.0": {words: [w-hear, w-much, w-carry]}

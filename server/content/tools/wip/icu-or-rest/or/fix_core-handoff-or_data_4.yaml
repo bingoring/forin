@@ -1,0 +1,149 @@
+# 부르는 쪽 추가 2번: 모든 decoy를 각 청크 자리에 넣어 읽어 다시 판정한 결과 바꾼 decoy (48문장).
+# 각 항목 주석 = 원래 값이 어느 자리에서 어떤 맞는 말이 됐는지 + 새 값 근거.
+# 기준: 문법은 맞지만 그 장면에서 틀린 말(병원 안의 틀린 대상)이면 통과. 같은 뜻이거나 그 장면에서 하는 다른 확인·행동이면 정답 둘.
+# 값 하나만 바꾼 사실 대비(4.0 `, temp 98.6`·5.0 `and why`·5.3 `the exact place`·7.1 `Spinal block`·9.2 `that in the ICU`·4.2 `the way`)는 ko가 값을 정해 주므로 유지.
+sentences:
+  # 원래 `the case starts` -> 4번 자리 'Give me the SBAR before the case starts.'가 ko와 거의 같은 뜻의 맞는 요청. 새 값은 1번 자리 'Give me the billing sheet before she comes back.'가 문법은 맞지만 수술 전 인계 장면에서 틀린 요청, 나머지 자리는 비문
+  "0.0":
+    decoy: "the billing sheet"
+  # 원래 `and bed number` -> 3번 자리 'Confirm her NPO status and bed number.'가 이 장면에서 하는 다른 확인. 새 값은 병원 안 말이지만 확인할 대상이 아님
+  "0.1":
+    decoy: "and visitor badge"
+  # 원래 `you have it` -> 4번 자리 'to make sure you have it.'이 되읽기 뒤의 맞는 말. 새 값은 4번 자리가 'to make sure for the chart'로 비문, 나머지 자리도 비문
+  "0.2":
+    decoy: "for the chart"
+  # 원래 `by phone` -> 3번 자리 'I'll give you each part by phone.'이 맞게 할 수 있는 말. 새 값은 'give you each part to the pharmacy'로 장면에 틀리고 1번·2번 자리는 비문
+  "1.1":
+    decoy: "to the pharmacy"
+  # 원래 `with the surgeon` -> 3번 자리 'NPO since midnight, confirmed with the surgeon.'이 확인 주체를 달리 한 맞는 말. 새 값은 검사실이 금식을 확인해 주는 말이 아님
+  "2.1":
+    decoy: "with the lab"
+  # 원래 `this week` -> 3번 자리 'Any changes to her allergy list this week?'가 맞는 질문. 새 값은 'Any changes to the unit census today?'로 장면에 틀리고 나머지 자리는 비문
+  "2.2":
+    decoy: "to the unit census"
+  # 원래 `this morning` -> 4번 자리 'Let's update the chart if anything changed this morning.'이 맞는 말. 새 값은 'if anything changed in the pharmacy'로 장면에 틀림
+  "2.4":
+    decoy: "in the pharmacy"
+  # 원래 `, and the date` -> 3번 자리 'The consent reads left knee, and the site, and the date.'가 맞는 열거. 새 값은 'and the cast is marked'로 부위 표시가 아님
+  "3.0":
+    decoy: ", and the cast"
+  # 원래 `line by line` -> 2번 자리 'I'll read the consent line by line so we both hear it.'가 방법만 더한 맞는 말. 새 값은 'read the consent out of order'로 맞는 방법이 아님
+  "3.3":
+    decoy: "out of order"
+  # 원래 `Sodium and potassium` -> 같은 상황 4.3이 칼륨이 낮다고 하므로 1번 자리 'Sodium and potassium are within range.'가 4.3과 부딪힘. 새 값은 칼륨을 건드리지 않는 검사 이름 바꾸기
+  "4.1":
+    decoy: "Sodium and chloride"
+  # 원래 `and monitors` -> 3번 자리 'Let's confirm the airway plan and monitors together.'가 이 장면에서 하는 다른 확인. 새 값은 병원 안 물건이지만 마취 협조 확인 대상이 아님
+  "6.0":
+    decoy: "and the bed linen"
+  # 원래 `should be shared` -> 3번 자리 'Our allergy and NPO info should be shared.'가 맞는 말. 새 값은 'info should be billed'로 장면에 틀림
+  "6.1":
+    decoy: "should be billed"
+  # 원래 `awake and calm` -> 4번 자리 'she's post-op lap chole, awake and calm.'이 맞는 상태 보고. 새 값은 'post-op ... in the waiting room'으로 PACU 인계에 틀림
+  "7.0":
+    decoy: "in the waiting room"
+  # 원래 `antibiotic` -> 2번·4번 자리 'Read back the drips and her last antibiotic.'이 맞는 되읽기. 새 값은 되읽을 대상이 아님
+  "7.2":
+    decoy: "her discharge papers"
+  # 원래 `on the monitor` -> 3번 자리 'breathing well on the monitor.'가 맞는 말. 새 값은 'breathing well at the front desk'로 장면에 틀림
+  "7.3":
+    decoy: "at the front desk"
+  # 원래 `allergy` -> 1번·3번 자리 'Confirm the pain med dose and allergy.'가 이 장면에서 하는 다른 확인. 새 값은 이 장면의 확인 항목이 아님
+  "7.4":
+    decoy: "insurance"
+  # 원래 `was charted` -> 3번 자리 'last dose was charted.'가 시각 없이도 맞는 인계. 새 값은 'last dose was billed'로 장면에 틀림
+  "8.1":
+    decoy: "was billed"
+  # 원래 `and wound care` -> 3번 자리 'Here are her lines, drains, and wound care.'가 맞는 목록. 새 값은 인계 항목이 아님
+  "8.2":
+    decoy: "and visiting rules"
+  # 원래 `with a walker` -> 3번 자리 'ambulate with a walker today.'가 맞는 활동 지시. 새 값은 'ambulate with the pharmacist'로 지시가 아님
+  "8.4":
+    decoy: "with the pharmacist"
+  # 원래 `Any messages` -> 1번 자리 'Any messages I should pass along?'가 맞는 질문. 새 값은 집도의에게 인계 장면에서 하지 않는 질문
+  "9.1":
+    decoy: "Any billing issues"
+  # 원래 `, and color` -> 3번 자리 'Here's the implant type, size, and color.'가 맞는 열거. 새 값은 인계 항목이 아님
+  "10.0":
+    decoy: ", and the price"
+  # 원래 `billing` -> 3번 자리 'Note the manufacturer for future billing.'이 맞는 목적. 새 값은 'for future staffing'으로 목적이 안 됨
+  "10.2":
+    decoy: "staffing"
+  # 원래 `the shipping box` -> 3번 자리 'Confirm the lot number matches the shipping box.'가 맞는 대조. 새 값은 대조 대상이 아님
+  "10.3":
+    decoy: "the visitor list"
+  # 원래 `the implant brand` -> 2번 자리 'I'll chart the implant brand for the permanent record.'가 맞는 기록. 새 값은 이식물 정보가 아님
+  "10.4":
+    decoy: "the bed alarm"
+  # 원래 `, per protocol` -> 3번 자리 'Final count is correct, per protocol.'가 맞는 말. 새 값은 'count is correct, in the hallway'로 비문에 가까움
+  "11.0":
+    decoy: ", in the hallway"
+  # 원래 `arrived` -> 3번 자리 'Confirm the specimen requisition arrived.'가 맞는 확인. 새 값은 'requisition is sterile'로 뜻이 안 됨
+  "11.2":
+    decoy: "is sterile"
+  # 원래 `and towels twice` -> 2번 자리 'We counted the sponges and needles and towels twice.'가 맞는 계수 보고. 새 값은 'sponges and needles and gowns'로 계수 대상이 아님
+  "11.3":
+    decoy: "and gowns twice"
+  # 원래 `the container` -> 3번 자리 'Make sure the container matches the requisition.'이 맞는 대조. 새 값은 대조 대상이 아님
+  "11.4":
+    decoy: "the gown"
+  # 원래 `in the room` -> 2번 자리 'Let's get the interpreter in the room.'이 맞는 말. 새 값은 'get the interpreter at the pharmacy'로 장면에 틀림
+  "12.0":
+    decoy: "at the pharmacy"
+  # 원래 `with the nurse` -> 2번 자리 'Have her repeat it back with the nurse.'가 맞는 말. 새 값은 'repeat it back with the chaplain'으로 장면에 틀림
+  "12.2":
+    decoy: "with the chaplain"
+  # 원래 `her phone number` -> 3번 자리 'we need her phone number too.'가 맞는 요청. 새 값은 필요한 정보가 아님
+  "12.3":
+    decoy: "her visiting hours"
+  # 원래 `to the doctor` -> 4번 자리 'say the surgery site to the doctor.'가 맞는 말. 새 값은 되말할 상대가 아님
+  "12.4":
+    decoy: "to the pharmacist"
+  # 원래 `Let's not leave` -> 1번 자리 'Let's not leave until that's clarified.'가 같은 뜻(멈춤)의 맞는 말. 새 값은 수술 전 인계 장면에 틀린 말이고 3번·1번 자리는 비문
+  "13.2":
+    decoy: "Let's not discharge"
+  # 원래 `yet` -> 3번 자리 'I don't see her anticoagulation yet.'가 거의 같은 뜻. 새 값은 'anticoagulation billed anywhere'로 장면에 틀림
+  "13.3":
+    decoy: "billed anywhere"
+  # 원래 `the rounds` -> 2번 자리 'Let's stagger the rounds so nothing gets rushed.'가 맞는 말. 새 값은 'stagger the fire drills'로 장면에 틀림
+  "14.1":
+    decoy: "the fire drills"
+  # 원래 `discharge` -> 2번 자리 'Who can take the routine discharge?'가 맞는 질문. 새 값은 비문
+  "14.2":
+    decoy: "the supply run"
+  # 원래 `the paperwork` -> 2번 자리 'I'll take the paperwork so you can focus on her.'가 맞는 제안. 새 값은 이 장면의 제안이 아님
+  "14.4":
+    decoy: "the weekend shift"
+  # 원래 `two lines open` -> 3번 자리 'Active drips, secured airway, two lines open.'이 위기 인계에서 할 수 있는 말. 새 값은 인계 항목이 아님
+  "15.1":
+    decoy: ", a parking permit"
+  # 원래 `first` -> 3번 자리 'Read back the critical items first.'가 맞는 말. 새 값은 'Read back the critical items by phone'으로 위기 이송에 틀림
+  "15.2":
+    decoy: "by phone"
+  # 원래 `mid-shift` -> 3번 자리 'Let's not disconnect anything mid-shift.'가 더 넓은 맞는 말. 새 값은 'mid-surgery'로 인계 장면이 아님
+  "16.1":
+    decoy: "mid-surgery"
+  # 원래 `until you're back` -> 2번 자리 'I'll stay until you're back with her.'가 맞는 말. 새 값은 'comfortable with the family'로 뜻이 달라짐
+  "16.2":
+    decoy: "with the family"
+  # 원래 `that we noted` -> 3번 자리 'significant bleeding that we noted.'가 맞는 말. 새 값은 'bleeding that we scheduled'로 뜻이 안 됨
+  "18.0":
+    decoy: "that we scheduled"
+  # 원래 `again` -> 2번 자리 'Tell the next nurse again what to watch for.'가 거의 같은 뜻. 새 값은 비문
+  "18.4":
+    decoy: "the visitor policy"
+  # 원래 `a staffing review` -> 2번 자리 'We need a staffing review so this can't repeat.'가 맞는 대책. 새 값은 대책이 아님
+  "19.2":
+    decoy: "a pharmacy refill"
+  # 원래 `in a hurry`(첫 수정값) -> 'closely' 자리에 넣으면 감시를 줄이는 말. 새 값은 2번 자리에서 'Watch her closely for a rash to the drug'로 비문이고 'closely'는 지워지지 않음
+  "19.3":
+    decoy: "for a rash"
+  # 원래 `the plan` -> 4번 자리 'I'll report this so we can fix the plan.'이 맞는 말. 새 값은 'fix the budget'으로 장면에 틀림
+  "19.4":
+    decoy: "the budget"
+  # 원래 `, I'll chart` -> 4번 자리가 확인 대신 기록으로 바뀌는 위험한 지시. 새 값은 어느 자리에 넣어도 비문
+  "20.0":
+    decoy: ", a quiet room"
+  # 원래 `at the pump` -> 2번 자리 'Epi drip at the pump, read that back to me.'가 용량을 뺀 위험한 말. 새 값은 어느 자리에 넣어도 비문
+  "20.1":
+    decoy: "the ward clerk"
