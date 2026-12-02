@@ -1,0 +1,217 @@
+- sit: 7
+  nuance:
+  - kind: slider
+    words: [w-assume, w-area, w-contaminate]
+    cue: "순회간호사의 멸균되지 않은 팔이 열린 멸균 필드 위를 방금 지나갔어요."
+    scale: ["Assume that area is contaminated.", "Assume that area is probably fine.", "Assume that area is still sterile."]
+    answerAt: 0
+    why: "멸균되지 않은 팔이 필드 위를 지나갔다면 그 구역은 오염된 것으로 봐요. 의심스러우면 오염으로 보는 것이 원칙이에요."
+    ex: 4
+  - kind: context
+    words: [w-reach]
+    word: reach
+    ko: 손을 뻗다
+    scenes:
+    - {who: 스크럽 → 순회간호사, icon: me, en: "Breach of the sterile field by unscrubbed reach, noted.", ok: false, fix: "You just reached across the sterile field, so please go around next time."}
+    - {who: 스크럽 → 순회간호사, icon: me, en: "You just reached across the sterile field.", ok: true}
+    - {who: 수술 기록, icon: board, en: "Unscrubbed staff reached over open field, area treated as contaminated.", ok: true}
+    why: "뜻은 셋 다 '손을 뻗다'예요. 기록에는 문어체로 적어도, 눈앞의 동료에게 말할 때는 무슨 일이 있었고 어떻게 하면 되는지 알려 줘야 해요."
+  - kind: swap
+    words: [w-around, w-over, w-area]
+    who: 스크럽 → 순회간호사 · 필드 위로 손이 넘어간 뒤
+    icon: me
+    before: ["", "Stop reaching over the field!", ""]
+    options: ["Stop reaching over the field!", "Please go around, not over the open area.", "Don't ever do that again."]
+    answer: "Please go around, not over the open area."
+    notes:
+      "Please go around, not over the open area.": "어떻게 하면 되는지(돌아서 가기)를 알려 주는 정중한 부탁이다."
+      "Stop reaching over the field!": "무엇을 하지 말라고만 외쳐서 대신 어떻게 해야 하는지 알려 주지 않고, 질책처럼 들린다."
+      "Don't ever do that again.": "훈계에 가까워 지금 필요한 행동을 알려 주지 못한다."
+    why: "필드 위로 넘어갔다고 알릴 때는 사실을 말하고 대안(돌아서 가기)을 함께 알려 주면 팀 분위기를 해치지 않고 행동이 바뀌어요."
+    ko: 그 위로 넘지 말고 돌아서 가 주세요
+- sit: 8
+  nuance:
+  - kind: slider
+    words: [w-guarantee, w-sterility, w-expiration]
+    cue: "순회간호사: \"이 팩은 유효기간이 지났는데, 겉은 멀쩡해요.\""
+    scale: ["It's sterile.", "Sterility isn't guaranteed.", "It's contaminated."]
+    answerAt: 1
+    why: "유효기간이 지나면 멸균을 보장할 수 없어서 쓰지 않아요. 오염이 확인된 것은 아니므로 '오염됐다'고 단정하지도, '멸균이다'라고 하지도 않아요."
+    ex: 1
+  - kind: context
+    words: [w-date]
+    word: date
+    ko: 날짜
+    scenes:
+    - {who: 순회간호사 → 스크럽, icon: me, en: "Always check the date before you open anything sterile.", ok: true}
+    - {who: 수술 기록, icon: board, en: "Pack date had passed, replaced with an in-date pack.", ok: true}
+    - {who: 순회간호사 → 처음 온 학생, icon: me, en: "Date's up, set it aside.", ok: false, fix: "The date on this pack has passed, so we can't use it and I'll set it aside."}
+    why: "뜻은 셋 다 '날짜'예요. 동료끼리는 짧게 말해도 통하지만, 처음 보는 학생에게는 무슨 날짜가 지났다는 건지 말해 줘야 해요."
+  - kind: swap
+    words: [w-grab, w-date, w-replacement]
+    who: 순회간호사 → 스크럽 · 유효기간 지난 팩을 따로 둔 뒤
+    icon: me
+    before: ["Let me grab ", "another one", "."]
+    options: ["a fresh-looking one", "another one", "an in-date replacement"]
+    answer: "an in-date replacement"
+    notes:
+      "an in-date replacement": "유효기간이 남은 교체품이라고 분명히 말한다."
+      "another one": "날짜를 확인하지 않은 팩을 집어 올 수도 있는 막연한 말이다."
+      "a fresh-looking one": "겉보기가 새것이어도 유효기간과는 상관이 없다."
+    why: "교체품은 겉모습이 아니라 유효기간이 남았는지로 골라요. 그래서 'in-date'라고 말해요."
+    ko: 유효기간이 남은 교체품을 집어 올게요
+- sit: 9
+  nuance:
+  - kind: slider
+    words: [w-doubt, w-treat, w-contaminate]
+    cue: "개봉하다가 장갑이 가장자리에 스쳤는지 확실하지 않아요."
+    scale: ["It's probably still fine.", "I'm not sure it's fine.", "Treat it as contaminated."]
+    answerAt: 2
+    why: "의심되면 오염된 것으로 봐요. '아마 괜찮다'거나 '잘 모르겠다'에서 멈추면 동료가 그대로 쓸 수 있어요."
+    ex: 1
+  - kind: context
+    words: [w-sure]
+    word: sure
+    ko: 확신하는
+    scenes:
+    - {who: 스크럽 → 순회간호사, icon: me, en: "I'm honestly not sure, and I keep going back and forth on whether my glove touched the edge, and I just can't decide.", ok: false, fix: "I'm not sure my glove stayed clear, so let me open a fresh one."}
+    - {who: 스크럽 → 순회간호사, icon: me, en: "I'm not sure it stayed sterile during opening.", ok: true}
+    - {who: 수술 기록, icon: board, en: "Not sure sterility was maintained during opening, item removed from use.", ok: true}
+    why: "뜻은 셋 다 '확신하는'이에요. 의심이 들면 길게 망설이지 말고 짧게 말한 뒤 새것으로 바꿔요. 알리는 것이 중요하고, 말을 길게 끌면 필드가 더 오래 열려 있어요."
+  - kind: swap
+    words: [w-report, w-risk, w-infection]
+    who: 스크럽 → 순회간호사 · 오염이 의심될 때
+    icon: me
+    before: ["I'd rather ", "keep quiet", " than risk an infection."]
+    options: ["report it", "keep quiet", "let it slide"]
+    answer: "report it"
+    notes:
+      "report it": "의심되는 일을 숨기지 않고 알려서 감염 위험을 팀이 함께 관리하게 한다."
+      "keep quiet": "알리지 않으면 아무도 모르는 채 오염된 물품이 쓰일 수 있다."
+      "let it slide": "그냥 넘기는 것이라 감염 위험을 그대로 안고 가게 된다."
+    why: "오염 판정은 누구든 말할 수 있고, 의심되면 오염으로 보고 알려요. 조용히 넘기면 감염 위험이 환자에게 남아요."
+    ko: 감염 위험을 감수하느니 보고하는 게 나아요
+- sit: 10
+  nuance:
+  - kind: slider
+    words: [w-step, w-back, w-sterile, w-field]
+    cue: "일상복 차림의 사람이 멸균 필드 쪽으로 다가와요."
+    scale: ["Please step back.", "You can stay there.", "You can come closer."]
+    answerAt: 0
+    why: "일상복 차림은 멸균이 아니니 필드에서 물러나 달라고 분명히 말해요. 정중하게 하되 '그냥 계셔도 된다'는 식으로 흐리면 안 돼요."
+    ex: 0
+  - kind: context
+    words: [w-close]
+    word: close
+    ko: 가까이
+    scenes:
+    - {who: 스크럽 → 일상복 차림 방문자, icon: me, en: "Street clothes can't come this close to the field.", ok: true}
+    - {who: 수술 기록, icon: board, en: "Unscrubbed visitor asked to move away, too close to the sterile field.", ok: true}
+    - {who: 순회간호사 → 견학 온 학생, icon: me, en: "You're in non-sterile attire and close to the drape, so you're within the contamination risk area.", ok: false, fix: "Could you step back a bit? You're a little too close to the sterile field."}
+    why: "뜻은 셋 다 '가까이'예요. 견학 온 사람에게는 전문어로 위험 구역을 설명하기보다 어디로 물러나면 되는지 쉬운 말로 부탁해요."
+  - kind: swap
+    words: [w-step, w-keep, w-field, w-clear]
+    who: 스크럽 → 물러서 준 사람 · 거리를 지켜 준 뒤
+    icon: me
+    before: ["", "About time you moved.", ""]
+    options: ["About time you moved.", "Thank you for stepping back and keeping the field clear.", "You should have done that sooner."]
+    answer: "Thank you for stepping back and keeping the field clear."
+    notes:
+      "Thank you for stepping back and keeping the field clear.": "한 행동을 구체적으로 짚어 고마움을 전해 다음에도 지키게 한다."
+      "About time you moved.": "비꼬는 말투라 상대가 다음에 말을 걸기 어려워진다."
+      "You should have done that sooner.": "탓하는 말이라 협조한 사람에게 맞지 않는다."
+    why: "협조해 준 사람에게는 무엇을 해 줘서 고마운지 구체적으로 말해요. 그래야 앞으로도 필드를 지켜 줘요."
+    ko: 물러서서 필드를 깨끗하게 유지해 주셔서 감사해요
+- sit: 11
+  nuance:
+  - kind: slider
+    words: [w-front, w-gown, w-contaminate]
+    cue: "동료의 가운 앞면이 멸균이 아닌 가장자리에 닿았어요. 그 사실을 알립니다."
+    scale: ["Your gown might have a problem.", "The front of your gown is contaminated.", "Look what you did to your gown!"]
+    answerAt: 1
+    why: "무엇이 오염됐는지 사실대로 분명히 말하면 동료가 바로 가운을 바꿔요. 막연하게 말하면 못 알아듣고, 탓하는 말투는 알리기 어렵게 만들어요."
+    ex: 0
+  - kind: context
+    words: [w-gown]
+    word: gown
+    ko: 가운
+    scenes:
+    - {who: 순회간호사 → 스크럽, icon: me, en: "Let me get you a fresh gown and gloves.", ok: true}
+    - {who: 수술 기록, icon: board, en: "Gown changed after the front touched the non-sterile edge.", ok: true}
+    - {who: 스크럽 → 순회간호사, icon: me, en: "Be advised, sterile gown integrity is compromised at the anterior surface and a replacement gown is requested.", ok: false, fix: "I need a fresh gown and gloves, because the front touched the edge."}
+    why: "뜻은 셋 다 '가운'이에요. 눈앞에서 바로 도움이 필요한데 문서 문체로 말하면 알아듣는 데 한참 걸려요. 필요한 물건과 이유만 짧게 말해요."
+  - kind: swap
+    words: [w-get, w-gown, w-quick]
+    who: 순회간호사 → 스크럽 · 새 가운을 준비하며
+    icon: me
+    before: ["We'll get a new gown on you ", "whenever we can", "."]
+    options: ["whenever we can", "in a few minutes", "quickly"]
+    answer: "quickly"
+    notes:
+      "quickly": "서두르겠다는 뜻을 전하면서 정확한 시간은 약속하지 않는다."
+      "in a few minutes": "시간을 못박아서 지키지 못하면 약속을 어기게 된다."
+      "whenever we can": "급하지 않은 것처럼 들려 재가운이 급하다는 느낌이 전해지지 않는다."
+    why: "급할 때는 '빨리 하겠다'는 뜻만 전하고 시간을 약속하지 않아요."
+    ko: 새 가운을 빠르게 입혀 드릴게요
+- sit: 12
+  nuance:
+  - kind: slider
+    words: [w-hold, w-drape, w-steady]
+    cue: "순회간호사가 C-arm을 테이블 쪽으로 밀어 넣으려 해요. 스크럽에게 멸균포를 어떻게 하라고 말할까요?"
+    scale: ["Just be careful here.", "Please watch the drape.", "Please hold the drape steady."]
+    answerAt: 2
+    why: "움직이는 장비 곁에서는 막연한 주의('조심해요')보다 무엇을 하면 되는지 구체적인 동작을 말해야 서로 같은 일을 해요."
+    ex: 2
+  - kind: context
+    words: [w-drape]
+    word: drape
+    ko: 멸균포
+    scenes:
+    - {who: 순회간호사 → 스크럽, icon: me, en: "As the C-arm approaches, kindly attend to the sterile drape in accordance with our policy on equipment movement.", ok: false, fix: "Watch the sterile drape as the C-arm moves in."}
+    - {who: 순회간호사 → 스크럽, icon: me, en: "I'll guide it in slowly, so hold the drape steady.", ok: true}
+    - {who: 수술 기록, icon: board, en: "C-arm draped, drape kept clear of the field during positioning.", ok: true}
+    why: "뜻은 셋 다 '멸균포'예요. 장비가 움직이는 동안에는 짧게 해야 할 일을 말해야 해요. 정책 문구를 읽어 주면 그 사이에 장비가 와 버려요."
+  - kind: swap
+    words: [w-move, w-slow, w-brush, w-drape]
+    who: 순회간호사 → 팀 · C-arm을 밀어 넣으며
+    icon: me
+    before: ["We'll move it ", "right away", " so nothing brushes the drape."]
+    options: ["slowly", "right away", "as quickly as possible"]
+    answer: "slowly"
+    notes:
+      "slowly": "천천히 옮겨야 멸균포에 스치지 않게 방향을 조절할 수 있다."
+      "right away": "서두르면 장비가 멸균포에 닿아도 알아채거나 멈추기 어렵다."
+      "as quickly as possible": "속도를 높이는 말이라 닿지 않게 하려는 목적과 어긋난다."
+    why: "무균이 목적일 때는 속도보다 닿지 않게 조절하는 것이 먼저예요."
+    ko: 아무것도 멸균포에 스치지 않게 천천히 옮길게요
+- sit: 13
+  nuance:
+  - kind: slider
+    words: [w-drop, w-below, w-contaminate]
+    cue: "스크럽이 쓰던 기구가 필드 아래로 떨어졌어요."
+    scale: ["It's contaminated now.", "It might still be okay.", "It's fine to use."]
+    answerAt: 0
+    why: "필드 아래로 떨어진 기구는 오염된 것으로 봐요. 다시 집어서 올리면 필드까지 오염돼요."
+    ex: 0
+  - kind: context
+    words: [w-contaminate]
+    word: contaminated
+    ko: 오염된
+    scenes:
+    - {who: 순회간호사 → 처음 온 학생, icon: me, en: "Contaminated, so don't touch it.", ok: false, fix: "That instrument fell below the field, so it's no longer sterile. Please leave it where it is."}
+    - {who: 스크럽 → 순회간호사, icon: me, en: "It dropped below the field, so that's contaminated.", ok: true}
+    - {who: 수술 기록, icon: board, en: "Instrument fell below the field, contaminated, replaced and noted in the count.", ok: true}
+    why: "뜻은 셋 다 '오염된'이에요. 동료끼리는 한마디로 통하지만, 처음 본 학생에게는 무엇이 왜 오염됐는지 설명이 없으면 알 수 없어요."
+  - kind: swap
+    words: [w-pick, w-back, w-onto, w-sterile, w-area]
+    who: 스크럽 → 순회간호사 · 기구가 떨어진 뒤
+    icon: me
+    before: ["", "Just put it back quickly.", ""]
+    options: ["Just put it back quickly.", "Don't pick it back up onto the sterile area.", "Maybe wipe it off first."]
+    answer: "Don't pick it back up onto the sterile area."
+    notes:
+      "Don't pick it back up onto the sterile area.": "떨어진 기구를 다시 필드에 올리지 말라는 분명한 지시다."
+      "Just put it back quickly.": "오염된 기구를 다시 쓰자는 말이다."
+      "Maybe wipe it off first.": "닦는다고 오염이 사라지지 않는다."
+    why: "필드 아래로 떨어진 것은 닦아도 다시 쓰지 않아요. 교체품을 열어요."
+    ko: 다시 집어서 멸균 구역 위로 올리지 마세요
