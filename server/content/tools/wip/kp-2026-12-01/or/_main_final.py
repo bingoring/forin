@@ -30,9 +30,24 @@ P = os.path.join(HERE, 'or-preop-meds.yaml'); d = load(P)
 x = d['situations'][13]['sentences'][1]
 assert x['en'] == 'Can you list everything you take, including vitamins and teas?'
 OLD = ['크림과 연고를 포함해서 쓰시는 걸 전부 말씀해 주시겠어요?', '비타민과 간식을 포함해서 드시는 걸 전부 말씀해 주시겠어요?']
-NEW = ['비타민과 차를 포함해서 드시는 걸 전부 적어 주시겠어요?', '은행잎이나 인삼 같은 보조제도 출혈을 늘릴 수 있어요.']
+MID = ['비타민과 차를 포함해서 드시는 걸 전부 적어 주시겠어요?', '은행잎이나 인삼 같은 보조제도 출혈을 늘릴 수 있어요.']
+NEW = ['비타민과 차를 포함해서 드시는 걸 전부 가져오셨어요?', '은행잎이나 인삼 같은 보조제도 출혈을 늘릴 수 있어요.']  # 사실 확인(Fable) MEDIUM — list는 '적다'로도 옮겨져 정답 둘
 if x['distractorsKo'] != NEW:
-    assert x['distractorsKo'] == OLD, x['distractorsKo']
+    assert x['distractorsKo'] in (OLD, MID), x['distractorsKo']
     x['distractorsKo'] = NEW
+# 검토 B가 쓴 사실문 오답의 사실 확인(Fable, REVIEW-fable-facts-or-preop-meds.md) — 리뷰어 값 그대로
+FACT = [((17, 3), '저혈당은 대개 교정하면 곧 깨요.', '저혈당이 오래가면 뇌가 다칠 수 있어요.'),          # LOW 잘못된 안심·과장
+        ((2, 1), '당뇨약을 거르는 건 저혈당을 막기 위해서예요.', '당뇨약을 거르는 건 주로 저혈당을 막기 위해서예요.'),  # LOW 과한 일반화
+        ((11, 4), '집도의 답을 듣고 다시 말씀드릴게요.', '집도의께 여쭐 내용을 먼저 정리할게요.')]       # LOW 정답 행동을 품음
+for (i, j), old, new in FACT:
+    dk = d['situations'][i]['sentences'][j]['distractorsKo']
+    if new in dk:
+        continue
+    assert old in dk, (i, j, dk)
+    dk[dk.index(old)] = new
+x = d['situations'][12]['sentences'][2]
+if x['decoy'] != 'with a bandage':
+    assert x['decoy'] == 'with juice', x['decoy']   # LOW 금식 환자에게 '주스로 처치' 조립
+    x['decoy'] = 'with a bandage'
 dump(d, P)
 print('ok')
