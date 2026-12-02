@@ -861,7 +861,7 @@ words:
   ko: 아스피린
   icon: pill
   example: Do you take aspirin or any other blood-thinning pill?
-  exKo: 아스피린이나 다른 피를 묽게 하는 약을 드시나요?
+  exKo: 아스피린이나 피를 묽게 하는 다른 약을 드시나요?
   cue: 열과 통증에도 쓰지만 소량은 혈소판이 뭉치는 걸 막아 혈전 예방에 쓰는 약
   tag: 출혈·응고
   distractorsEn:
@@ -882,7 +882,7 @@ words:
   ko: 피를 묽게 하는
   icon: pill
   example: Do you take aspirin or any other blood-thinning pill?
-  exKo: 아스피린이나 다른 피를 묽게 하는 약을 드시나요?
+  exKo: 아스피린이나 피를 묽게 하는 다른 약을 드시나요?
   cue: 혈전을 막으려고 먹는 약 앞에 붙어 그 약의 성질을 설명하는 말
   tag: 출혈·응고
   distractorsEn:
@@ -4194,7 +4194,7 @@ situations:
 - title: 항혈소판제 복용 확인
   sentences:
   - en: Do you take aspirin or any other blood-thinning pill?
-    ko: 아스피린이나 다른 피를 묽게 하는 약을 드시나요?
+    ko: 아스피린이나 피를 묽게 하는 다른 약을 드시나요?
     chunks:
     - Do you take
     - aspirin
@@ -4211,7 +4211,7 @@ situations:
     why: Do you take…로 지금 복용 중인지 묻고, any other로 아스피린 말고도 있는지 한 번에 넓게 확인해요.
     decoy: any other sleeping pill
     distractorsKo:
-    - 약 목록에 아스피린이나 다른 피를 묽게 하는 것이 있나요?
+    - 약 목록에 아스피린이나 피를 묽게 하는 다른 약도 있나요?
     - 아스피린은 처방 없이 사서 드시는 분도 많아요.
     blank:
       answer: take
@@ -4343,7 +4343,7 @@ situations:
     answerAt: 0
     why: 소량 아스피린도 혈소판에 작용하는 약이라 먹고 있다는 사실과 마지막 복용 시각을 팀이 알아야 해요. 계속할지 끊을지는 처방하는 쪽이 정하니, 간호사는 가볍게 넘기지 않고 적어서 전해요.
     example: Do you take aspirin or any other blood-thinning pill?
-    exKo: 아스피린이나 다른 피를 묽게 하는 약을 드시나요?
+    exKo: 아스피린이나 피를 묽게 하는 다른 약을 드시나요?
   - kind: context
     words:
     - w-aspirin
@@ -4394,7 +4394,7 @@ situations:
     lines:
     - en: Do you take aspirin or any other blood-thinning pill?
       icon: pill
-      ko: 아스피린이나 다른 피를 묽게 하는 약을 드시나요?
+      ko: 아스피린이나 피를 묽게 하는 다른 약을 드시나요?
       note: 질문
     - en: Is that a daily baby aspirin for your heart?
       icon: calendar
@@ -4479,7 +4479,7 @@ situations:
     goal: 2
     tag: 결과 안내
     icon: chartup
-    why: let me tell you은 결과를 숨기지 않고 바로 알려 주겠다는 말이고, looks good으로 결과가 괜찮다는 걸 먼저 전해 환자가 마음을 놓게 해요.
+    why: let me tell you는 결과를 숨기지 않고 바로 알려 주겠다는 말이고, looks good으로 결과가 괜찮다는 걸 먼저 전해 환자가 마음을 놓게 해요.
     decoy: looks high
     distractorsKo:
     - 수치가 조금 높아 보이네요 — 몇인지 말씀드릴게요.
@@ -4506,7 +4506,7 @@ situations:
     tag: 이유 설명
     icon: shield
     why: just a quick…으로 부담스럽지 않은 일이라고 알려요. before you go back은 입실 전에 하는 확인이라는 뜻이에요.
-    decoy: a quick blood draw
+    decoy: you go home
     distractorsKo:
     - 손가락 채혈에는 피 한 방울로 충분해요.
     - 채혈한 자리는 솜으로 잠깐 눌러 드려요.
@@ -5161,7 +5161,7 @@ situations:
     decoy: on the pump
     distractorsKo:
     - 메트포르민은 당뇨가 있는 분들이 흔히 처방받는 약이에요.
-    - 조영제는 엑스선 검사 영상을 더 선명하게 보이게 해 줘요.
+    - 조영제가 들어갈 때 몸이 잠깐 따뜻해질 수 있어요.
     blank:
       answer: kidneys
       options:
@@ -5631,7 +5631,7 @@ situations:
     tag: 위험 안내
     icon: shield
     why: If you need…로 필요한지는 아직 정해지지 않았다는 조건으로 말하고, could put you at risk로 놓쳤을 때의 결과를 가능성으로만 밝혀 겁주지 않아요.
-    decoy: at home
+    decoy: a test dose
     distractorsKo:
     - 스트레스 용량은 담당 팀이 상황에 맞춰 드려요.
     - 오래 드신 스테로이드는 몸의 스트레스 반응을 줄여요.
@@ -6613,9 +6613,9 @@ situations:
       icon: bell
       ko: 그 복용 때문에 수술 건이 진행되기 전에 알리고 싶었어요
       note: 목적
-    - en: Right after telling you, I'll let the surgeon know too.
+    - en: After flagging it to you, I'll let the surgeon know too.
       icon: siren
-      ko: 선생님께 말씀드리고 바로 집도의께도 알릴게요
+      ko: 선생님께 알렸으니 바로 집도의께도 알릴게요
       note: 보고
 - title: 항응고제 미중단 응급 출혈
   sentences:
@@ -6693,7 +6693,7 @@ situations:
     tag: 즉시 시행
     icon: lab
     why: I'll draw …and stay on it으로 내가 검사를 하고 결과를 놓치지 않겠다는 두 가지를 약속해요.
-    decoy: a stat CBC
+    decoy: I'll print
     distractorsKo:
     - 응고 패널은 혈액이 굳는 시간을 재요.
     - 응고 패널 뽑을 튜브를 바로 챙길게요.
@@ -7384,7 +7384,7 @@ situations:
     why: Let me confirm…으로 지금 확인해 보겠다고 약속하고, exactly when으로 대략이 아니라 정확한 시기를 확인한다고 해요. 시기에 따라 약 계획이 달라져서예요.
     decoy: exactly why
     distractorsKo:
-    - 스텐트를 정확히 언제 넣었는지 확인한 건 적을게요.
+    - 스텐트를 언제 넣었는지 확인하려고 기록을 열게요.
     - 스텐트 삽입 날짜는 카드에 쓰여 있기도 해요.
     blank:
       answer: exactly
@@ -7575,7 +7575,7 @@ situations:
     goal: 2
     tag: 즉시 보고
     icon: bell
-    why: as well은 지금 말씀드리는 집도의께 더해 마취팀에도 알린다는 뜻이라, 상대를 3인칭으로 부르지 않고도 두 곳 모두에 보고한다는 걸 밝혀요. I'm reporting this…now로 지금 하고 있다고 말해 지체 없이 올라간다는 걸 보여 줘요.
+    why: as well은 지금 듣고 있는 집도의께 더해 마취팀에도 알린다는 뜻이에요. I'm reporting this…now로 지금 하고 있다고 말해 지체 없이 올라간다는 걸 보여 줘요.
     decoy: by phone
     distractorsKo:
     - 보고한 시간은 차트에 남길게요.
