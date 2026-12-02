@@ -1,0 +1,160 @@
+# or-preop-meds — 검토 B가 새로 쓴 사실문 오답(최종에 그대로 남은 것)
+
+- 0.5 [항응고제 종류 확인] `I'll confirm this with the pharmacy before we start.` / ko 시작하기 전에 약국에 확인해 볼게요.
+  - 약국은 이름과 용량을 함께 살펴요.
+- 1.0 [마지막 복용 시각 확인] `When did you take your last dose?` / ko 마지막 복용은 언제 하셨어요?
+  - 복용 시각은 수술팀이 봐요.
+- 1.1 [마지막 복용 시각 확인] `Was that this morning, or yesterday?` / ko 그게 오늘 아침이었나요, 아니면 어제였나요?
+  - 아침인지 어제인지에 따라 준비가 달라져요.
+- 1.2 [마지막 복용 시각 확인] `Let me write down the exact time you remember.` / ko 기억하시는 정확한 시각을 적어 둘게요.
+  - 적어 둘 시각을 천천히 떠올려 보세요.
+- 1.3 [마지막 복용 시각 확인] `That helps me know exactly when your last dose was.` / ko 그러면 마지막 복용이 정확히 언제였는지 알 수 있어요.
+  - 복용 시각에 따라 수술 시작이 늦어질 수도 있어요.
+- 2.0 [경구 혈당약 중단 확인] `Did you take any of your diabetes pills this morning?` / ko 오늘 아침에 당뇨약을 드셨나요?
+  - 일부 당뇨약은 굶을 때 위험해요.
+- 2.1 [경구 혈당약 중단 확인] `The plan was to hold them today — is that what you did?` / ko 오늘은 중단하기로 되어 있었는데, 그렇게 하셨나요?
+  - 중단하셨는지 여쭙기 전에 약봉지를 보여 주시겠어요?
+  - 당뇨약을 거르는 건 저혈당을 막기 위해서예요.
+- 2.3 [경구 혈당약 중단 확인] `Let's check which pills you're supposed to hold on surgery day.` / ko 수술 당일에 어떤 약을 중단해야 하는지 확인해 봐요.
+  - 수술 당일 중단할 약은 약마다 기준이 달라요.
+- 2.4 [경구 혈당약 중단 확인] `I'll mark this as correctly held and note the time.` / ko 제대로 중단하신 걸로 표시하고 시각을 기록해 둘게요.
+  - 제가 표시한 시각은 마취팀도 입실할 때 확인해요.
+- 3.0 [수술일 인슐린 조정] `How much insulin did you take this morning?` / ko 오늘 아침에 인슐린을 얼마나 맞으셨어요?
+  - 아침 인슐린 양은 몇 단위인지로 말해요.
+- 3.1 [수술일 인슐린 조정] `Did you take your usual dose, or a smaller one?` / ko 평소 용량을 맞으셨나요, 아니면 더 적게 맞으셨나요?
+  - 평소 용량인지 줄인 용량인지 펜에 기록돼 있나요?
+  - 줄인 용량은 처방한 선생님이 미리 정해 드려요.
+- 3.2 [수술일 인슐린 조정] `Let's compare that with what your doctor asked you to do.` / ko 그걸 의사 선생님이 말씀하신 것과 비교해 봐요.
+  - 수술 날 인슐린 양은 사람마다 다르게 정해져요.
+- 4.0 [항혈소판제 복용 확인] `Do you take aspirin or any other blood-thinning pill?` / ko 아스피린이나 피를 묽게 하는 다른 약을 드시나요?
+  - 아스피린은 처방 없이 사서 드시는 분도 많아요.
+- 4.1 [항혈소판제 복용 확인] `Is that a daily baby aspirin for your heart?` / ko 그게 심장을 위한 매일 드시는 베이비 아스피린인가요?
+  - 그 베이비 아스피린은 심장내과에서 처방받으셨나요?
+  - 베이비 아스피린은 일반 아스피린보다 양이 적어요.
+- 4.2 [항혈소판제 복용 확인] `When was the last time you took it?` / ko 마지막으로 드신 게 언제였나요?
+  - 마지막 복용일을 가족분도 아세요?
+  - 아스피린도 출혈을 늘려요.
+- 4.4 [항혈소판제 복용 확인] `I'll write down exactly when you last took your aspirin.` / ko 아스피린을 마지막으로 드신 시각을 정확히 적어 둘게요.
+  - 아스피린 효과는 약을 끊어도 일주일쯤 남아요.
+- 5.0 [입실 전 혈당 측정] `I'm going to check your blood sugar before we go in.` / ko 들어가기 전에 혈당을 확인해 볼게요.
+  - 손끝 혈당 결과는 몇 초 만에 나와요.
+- 5.2 [입실 전 혈당 측정] `Your number looks good — let me tell you what it is.` / ko 수치가 좋아 보이네요 — 몇인지 말씀드릴게요.
+  - 혈당 수치는 기계 작은 화면에 금방 떠요.
+- 5.3 [입실 전 혈당 측정] `This is just a quick finger stick before you go back.` / ko 들어가시기 전에 간단한 손가락 채혈이에요.
+  - 손가락 채혈에는 피 한 방울로 충분해요.
+  - 채혈한 자리는 솜으로 잠깐 눌러 드려요.
+- 5.4 [입실 전 혈당 측정] `Your blood sugar number today is within a normal range.` / ko 오늘 혈당 수치는 정상 범위 안에 있어요.
+  - 혈당은 금식하는 동안에도 오르내려요.
+- 6.0 [와파린 중단 브릿징] `When did you take your last warfarin dose?` / ko 와파린 마지막 복용은 언제 하셨어요?
+  - 와파린은 피가 굳는 걸 늦춰요.
+- 6.1 [와파린 중단 브릿징] `Have you been giving yourself the heparin shots as planned?` / ko 계획대로 헤파린 주사를 스스로 놓고 계셨나요?
+  - 헤파린은 와파린을 끊은 사이 혈전을 막아요.
+- 6.2 [와파린 중단 브릿징] `When was your last injection?` / ko 마지막 주사는 언제였나요?
+  - 주사 시각, 휴대폰에 있나요?
+  - 주사 시각은 차트에 남겨요.
+- 6.4 [와파린 중단 브릿징] `I'll note the time of your last shot and check it against the order.` / ko 마지막 주사 시각을 기록하고 지시와 대조해 볼게요.
+  - 헤파린은 와파린보다 효과가 빨리 사라져요.
+- 7.1 [DOAC 중단 시점] `Because of your kidneys, the timing matters a lot.` / ko 신장 때문에 시점이 아주 중요해요.
+  - 신장 기능은 혈액 검사로 확인해요.
+  - 약을 끊는 날은 처방한 분이 정해요.
+- 7.2 [DOAC 중단 시점] `Let me confirm this with the anesthesia team.` / ko 이걸 마취팀과 확인해 볼게요.
+  - 확인하기 전에 메모부터 할게요.
+  - 마취팀이 끊은 시점을 봐요.
+- 8.0 [메트포르민 조영 병용] `When did you last take your metformin?` / ko 메트포르민을 마지막으로 언제 드셨어요?
+  - 메트포르민은 혈당을 낮추는 약이에요.
+- 8.2 [메트포르민 조영 병용] `I'll flag this with the team before we proceed.` / ko 진행하기 전에 팀에 알릴게요.
+  - 조영제는 신장으로 빠져요.
+- 8.3 [메트포르민 조영 병용] `Contrast dye can be hard on your kidneys, which clear metformin.` / ko 조영제는 메트포르민을 걸러 내는 신장에 부담이 될 수 있어요.
+  - 메트포르민은 당뇨가 있는 분들이 흔히 처방받는 약이에요.
+- 9.1 [인슐린 펌프 착용] `What's your current basal rate set to?` / ko 현재 기저 주입률이 어떻게 설정되어 있나요?
+  - 기저 주입률은 종일 조금씩 들어가요.
+- 9.2 [인슐린 펌프 착용] `The team will decide whether to keep it running or switch over.` / ko 계속 작동시킬지 다른 방법으로 바꿀지는 팀이 결정할 거예요.
+  - 펌프를 끄면 다른 방법으로 인슐린을 이어서 드려요.
+- 9.3 [인슐린 펌프 착용] `Let's check the pump site and make sure it's secure.` / ko 펌프 부위를 확인하고 잘 고정되어 있는지 볼게요.
+  - 확인할 펌프 부위가 보이게 옷을 걷을게요.
+  - 펌프 바늘 자리는 보통 이삼일마다 바꿔 꽂아요.
+- 10.0 [상시 스테로이드 복용] `How long have you been taking steroids?` / ko 스테로이드를 얼마나 오래 복용해 오셨어요?
+  - 스테로이드는 염증을 줄여 주는 약이에요.
+- 10.1 [상시 스테로이드 복용] `What's your usual daily dose?` / ko 평소 매일 드시는 용량이 어떻게 되나요?
+  - 스테로이드는 서서히 줄여서 끊어요.
+- 10.2 [상시 스테로이드 복용] `I'll let the team know you may need a stress dose.` / ko 스트레스 용량이 필요할 수도 있다고 팀에 알려 둘게요.
+  - 팀에 알릴 평소 용량과 기간을 메모해 둘게요.
+- 10.3 [상시 스테로이드 복용] `Tell me which steroid you take and for how long.` / ko 어떤 스테로이드를 얼마나 오래 드셨는지 말씀해 주세요.
+  - 프레드니손도 스테로이드에 속하는 약이에요.
+- 10.4 [상시 스테로이드 복용] `If you need a stress dose, missing it could put you at risk.` / ko 스트레스 용량이 필요한데 놓치면 위험해질 수 있어요.
+  - 오래 드신 스테로이드는 몸의 스트레스 반응을 줄여요.
+- 11.1 [항혈소판 중단 심장 위험] `The team weighs your clot risk against bleeding during surgery.` / ko 팀은 수술 중 혈전 위험과 출혈 위험을 함께 저울질해요.
+  - 혈전은 혈관 안에서 피가 굳어 생긴 덩어리예요.
+- 11.2 [항혈소판 중단 심장 위험] `Let me confirm the plan with your cardiologist and anesthesia.` / ko 심장내과 선생님과 마취팀에 계획을 확인해 볼게요.
+  - 심장내과에 확인하기 전에 복용약 목록을 챙길게요.
+  - 심장내과는 심장약과 스텐트를 맡는 과예요.
+- 11.4 [항혈소판 중단 심장 위험] `I'll check back with your surgeon before we change anything.` / ko 뭔가 바꾸기 전에 집도의께 다시 확인해 볼게요.
+  - 집도의 답을 듣고 다시 말씀드릴게요.
+  - 집도의는 수술을 직접 맡는 의사예요.
+- 12.0 [금식 중 저혈당 증상] `Tell me exactly how you're feeling right now.` / ko 지금 정확히 어떤 느낌인지 말씀해 주세요.
+  - 금식 중에는 혈당이 내려가기 쉬워요.
+- 12.1 [금식 중 저혈당 증상] `I'm going to check your blood sugar right away.` / ko 지금 바로 혈당을 확인해 볼게요.
+  - 혈당 잴 기계를 바로 가져올게요.
+- 13.0 [한약·보조제 출혈 위험] `Even herbal supplements can matter before surgery.` / ko 한약이나 보조제도 수술 전에는 중요할 수 있어요.
+  - 한약은 성분이 여러 가지라 하나씩 살펴요.
+- 13.2 [한약·보조제 출혈 위험] `Some of these can increase bleeding, so we need to know.` / ko 이 중 일부는 출혈을 늘릴 수 있어서 알아야 해요.
+  - 보조제는 복용 목록에서 빠지기 쉬워요.
+- 14.2 [약물 중단 지시 미이행] `I wanted to flag this before the case moves forward.` / ko 수술 건이 진행되기 전에 이걸 알리고 싶었어요.
+  - 항응고제 중단 지시는 대개 수술 며칠 전에 나가요.
+  - 이런 일은 나중에 사건 보고서로도 남겨요.
+- 14.3 [약물 중단 지시 미이행] `Let's confirm exactly when he took his last dose.` / ko 마지막 복용이 정확히 언제였는지 확인해 봐요.
+  - 복용한 지 얼마나 됐는지가 중요해요.
+- 14.4 [약물 중단 지시 미이행] `I'll also report this to the surgeon right now.` / ko 집도의께도 지금 바로 보고할게요.
+  - 보고는 미루지 않는 게 원칙이에요.
+- 15.0 [항응고제 미중단 응급 출혈] `He didn't hold his warfarin and he's bleeding more than expected.` / ko 와파린을 중단하지 않으셨고, 예상보다 출혈이 많아요.
+  - 와파린은 비타민 K에 기대는 응고 인자를 줄여요.
+  - 와파린 복용 중에는 응고 검사를 정기적으로 해요.
+- 15.1 [항응고제 미중단 응급 출혈] `Can we get vitamin K and reversal agent to the room now?` / ko 지금 비타민 K와 역전제를 방으로 가져올 수 있을까요?
+  - 비타민 K는 와파린의 작용을 천천히 되돌려요.
+- 16.0 [심한 고혈당·DKA 의심] `His glucose is over 400 with ketones and he's breathing fast.` / ko 혈당이 400을 넘고 케톤도 있고 숨을 빠르게 쉬고 있어요.
+  - 빠른 호흡은 몸이 산을 내보내려는 반응일 수 있어요.
+- 16.1 [심한 고혈당·DKA 의심] `I'm concerned this could be DKA.` / ko 이게 DKA일까 봐 걱정돼요.
+  - DKA는 당뇨 합병증이에요.
+  - 케톤은 소변으로도 재요.
+- 16.2 [심한 고혈당·DKA 의심] `Should we hold the case and start treatment first?` / ko 수술 건을 보류하고 먼저 치료를 시작할까요?
+  - DKA 치료는 보통 수액부터 시작하지 않나요?
+  - 케톤이 있으면 산증도 함께 확인해요.
+- 16.3 [심한 고혈당·DKA 의심] `I want the team to know about his glucose and ketones right away.` / ko 혈당과 케톤에 대해 팀이 바로 알았으면 해요.
+  - DKA는 혈당보다 케톤과 산증이 핵심이에요.
+- 16.4 [심한 고혈당·DKA 의심] `Let's decide together whether to treat first or proceed to surgery.` / ko 먼저 치료할지 수술로 진행할지 함께 결정해요.
+  - 결정한 내용은 제가 차트에 남겨 둘게요.
+  - DKA는 수액과 인슐린으로 교정해요.
+- 17.0 [저혈당 의식 저하] `Her blood sugar is 38 and she's not responding well.` / ko 혈당이 38이고 반응이 좋지 않아요.
+  - 뇌는 저혈당에 가장 약한 장기예요.
+  - 의식이 처지면 입으로는 당을 못 드려요.
+- 17.1 [저혈당 의식 저하] `Can we push D50 and recheck in a few minutes?` / ko D50을 주입하고 몇 분 뒤에 재확인할 수 있을까요?
+  - D50 주입할 정맥로가 잘 뚫려 있는지 볼까요?
+  - 정맥 포도당은 보통 몇 분 안에 혈당을 올려요.
+- 17.2 [저혈당 의식 저하] `I need another set of hands right now.` / ko 지금 바로 도와줄 손이 하나 더 필요해요.
+  - 저혈당 처치는 여럿이 나눠 맡아요.
+  - 의식이 처진 환자는 기도도 같이 살펴요.
+- 17.3 [저혈당 의식 저하] `She's barely responding, and that worries me.` / ko 거의 반응이 없으셔서 걱정돼요.
+  - 저혈당은 대개 교정하면 곧 깨요.
+  - 반응은 부르거나 만져서 봐요.
+- 18.0 [이중 항혈소판 스텐트 응급] `He had a drug-eluting stent placed just two months ago.` / ko 약물방출 스텐트를 두 달 전에 삽입하셨어요.
+  - 스텐트를 넣은 뒤에는 혈소판 약을 같이 써요.
+- 18.1 [이중 항혈소판 스텐트 응급] `Stopping both antiplatelets raises the risk of stent thrombosis.` / ko 이중 항혈소판제를 중단하면 스텐트 혈전증 위험이 높아져요.
+  - 항혈소판제는 혈소판이 뭉치는 걸 막아 주는 약이에요.
+- 18.2 [이중 항혈소판 스텐트 응급] `Can we loop in cardiology before we proceed?` / ko 진행하기 전에 심장내과를 참여시킬 수 있을까요?
+  - 심장내과에 연락할 번호를 찾아볼까요?
+  - 스텐트 환자의 항혈소판제는 심장내과가 관리해요.
+- 18.4 [이중 항혈소판 스텐트 응급] `Let's confirm the plan with cardiology before we change anything.` / ko 뭔가 바꾸기 전에 심장내과와 계획을 확인해 봐요.
+  - 심장내과는 스텐트 날짜와 약을 함께 따져요.
+- 19.0 [와파린 INR 위험 상승] `Her INR just resulted at 4.8.` / ko INR이 방금 4.8로 나왔어요.
+  - INR은 와파린 작용을 재요.
+- 19.2 [와파린 INR 위험 상승] `I'm reporting this to anesthesia now as well.` / ko 마취팀에도 지금 이걸 보고할게요.
+  - INR은 응고 인자가 줄면 올라가요.
+- 19.3 [와파린 INR 위험 상승] `A number that high means she's at risk of bleeding.` / ko 그 정도로 높은 수치는 출혈 위험이 있다는 뜻이에요.
+  - INR 결과를 보고 약 용량을 조절할 때가 많아요.
+- 19.4 [와파린 INR 위험 상승] `Let's talk about whether to delay the case today.` / ko 오늘 수술 건을 지연할지 이야기해 봐요.
+  - 지연 여부는 환자분께도 함께 설명드려요.
+  - 연기 여부는 INR 추이를 보고 정해요.
+- 20.0 [인슐린 펌프 오작동 고혈당] `Let's look at your pump and your last blood sugar together.` / ko 펌프와 마지막 혈당을 함께 살펴봐요.
+  - 같이 살펴볼 펌프 화면을 켜 봐요.
+- 20.1 [인슐린 펌프 오작동 고혈당] `I'm going to recheck your sugar and tell the team right away.` / ko 혈당을 재확인하고 바로 팀에 알릴게요.
+  - 혈당 다시 잴 채혈침을 꺼낼게요.

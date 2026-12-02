@@ -1,0 +1,163 @@
+theme: or-preop-special-age
+changes:
+- kind: word-remove
+  id: w-name
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(name); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-today
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(today); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-morning
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(morning); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-minute
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(minute); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-room
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(room); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-door
+  why: 간호사가 이미 아는 쉬운 말(isolette door의 door)이고 같은 문장에 배울 말이 많다; 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-arm
+  why: 간호사가 이미 아는 쉬운 신체 부위 말이고 두 문장 모두 다른 단어가 더 배울 만하다; 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-age
+  why: 간호사가 이미 아는 쉬운 말이고 같은 문장에 dose·calculate·weight가 있다; 어느 문장도 태그하지 않게 됐다
+- kind: word
+  id: w-dry
+  fields:
+  - ko
+  why: 문장은 'he's dry'(탈수 상태)인데 ko '건조한'은 피부가 마른 것으로 읽힌다
+- kind: word
+  id: w-double
+  fields:
+  - ko
+  why: 문장은 'gets missed or doubled'(약이 중복되다)인데 ko '두 번'은 맞지 않는다
+- kind: word
+  id: w-bleed
+  fields:
+  - ko
+  why: 문장은 'bleeding risk'(출혈 위험)인데 ko '출혈되다'는 어색하다
+- kind: word
+  id: w-numb
+  fields:
+  - ko
+  why: 문장은 'numbing cream'(감각을 둔하게 하는 크림)인데 ko '마비시키다'는 근육 마비로 읽힌다
+- kind: word
+  id: w-apply
+  fields:
+  - ko
+  why: 16-0 'apply positive pressure'(적용하다)와 14-2 'applies'가 있어 '적용되다'보다 '적용하다'가 두 문장에 맞는다
+- kind: word
+  id: w-file
+  fields:
+  - ko
+  why: w-record와 ko(기록)가 같아 듣고 뜻 고르기에서 정답이 둘이 된다. 문장은 on file(보관된 기록)
+- kind: word
+  id: w-temp
+  fields:
+  - ko
+  why: w-temperature와 ko(체온)가 같아 정답이 둘이 된다. temp는 체온의 줄임말
+- kind: sentence
+  situation: 소아 보호자 동반 안내
+  index: 1
+  fields:
+  - words
+  why: 뺌 w-room — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 노인 피부 상태 사정
+  index: 4
+  fields:
+  - words
+  why: 뺌 w-arm — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 소아 체중 기준 준비
+  index: 4
+  fields:
+  - words
+  why: 뺌 w-age — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 노인 인지 상태 확인
+  index: 0
+  fields:
+  - words
+  why: 뺌 w-name, w-today — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 노인 인지 상태 확인
+  index: 3
+  fields:
+  - words
+  why: 뺌 w-today — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 노인 다약제 정리
+  index: 1
+  fields:
+  - words
+  why: 뺌 w-morning — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 소아 정맥로 확보 배려
+  index: 2
+  fields:
+  - words
+  why: 뺌 w-quick; 더함 w-quickly — 'as quickly and gently'의 quickly는 부사라 헤드워드 quick(빠른)과 맞지 않아 부사 단어 quickly로 바꿔 태그한다
+- kind: sentence
+  situation: 소아 정맥로 확보 배려
+  index: 3
+  fields:
+  - words
+  why: 뺌 w-minute — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 소아 연령별 설명법
+  index: 3
+  fields:
+  - words
+  why: 뺌 w-arm — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 노인 사전연명의향 확인
+  index: 1
+  fields:
+  - words
+  why: 뺌 w-today — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 노인 사전연명의향 확인
+  index: 2
+  fields:
+  - words
+  why: 뺌 w-will — 'The team will discuss'의 will은 조동사라 헤드워드 will(유언장)과 맞지 않아 태그를 뺀다
+- kind: sentence
+  situation: 노인 응급 인지저하 동의
+  index: 4
+  fields:
+  - words
+  why: 뺌 w-minute — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 노쇠 환자 수술 위험 재논의
+  index: 4
+  fields:
+  - words
+  why: 뺌 w-push — 'push him into a bad outcome'의 push는 몰아가다라 헤드워드 push(투여하다)와 맞지 않아 태그를 뺀다
+- kind: sentence
+  situation: 미숙아 체온 위기
+  index: 0
+  fields:
+  - words
+  why: 뺌 w-room — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 미숙아 체온 위기
+  index: 2
+  fields:
+  - words
+  why: 뺌 w-minute — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 미숙아 체온 위기
+  index: 3
+  fields:
+  - words
+  why: 뺌 w-minute — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 미숙아 체온 위기
+  index: 4
+  fields:
+  - words
+  why: 뺌 w-door — 너무 쉬운 단어 정리

@@ -1,0 +1,196 @@
+노인 청력 고려 소통:
+- kind: slider
+  words: [w-repeat, w-slowly, w-face]
+  cue: 'Patient: "Pardon? I only caught part of what you said."'
+  scale: ["Repeat it slowly, facing them", "Repeat it again, very loudly", "Repeat it exactly as before"]
+  answerAt: 0
+  why: 귀가 어두운 분께는 소리를 키우기보다 마주 보고 천천히 또박또박 다시 말하는 것이 잘 들려요. 고함에 가까운 큰 소리는 불쾌하고 말소리가 더 뭉개져요. 같은 속도로 그대로 반복해도 못 알아듣기는 마찬가지예요.
+  example: "Let me say that again, a little more slowly."
+  exKo: 조금 더 천천히 다시 말씀드릴게요.
+- kind: context
+  words: [w-repeat]
+  word: repeat
+  ko: 반복하다
+  scenes:
+  - {who: 청력이 약한 환자에게, icon: me, en: "Let me repeat that more slowly so it's clear.", ok: true}
+  - {who: 같은 환자에게 (다그치듯), icon: me, en: "Repeat after me: NPO, NPO, NPO. Got it? Say it back.", ok: false, fix: "Would you like me to go over that again? I'm happy to say it more slowly."}
+  - {who: 간호사 → 마취팀 (환자 없는 곳), icon: speech, en: "I'll repeat the pre-op instructions once his hearing aids are in.", ok: true}
+  why: 뜻은 셋 다 '다시 말하다'예요. 동료에게는 짧게 전해도 되지만, 귀가 어두운 어르신께 '따라 해 보세요'라고 다그치면 아이 취급처럼 들리고 위축돼요. 다시 들려드릴지 정중히 묻고 천천히 말해요.
+- kind: swap
+  words: [w-repeat, w-slowly, w-hear]
+  who: 간호사 → 청력이 약한 환자 · 못 알아들었을 때
+  icon: me
+  before: ["", "I already said that. Weren't you listening?", ""]
+  options: ["I'm sorry, let me say that again more slowly.", "I already said that. Weren't you listening?", "SIR, DID YOU EAT ANYTHING THIS MORNING?!"]
+  answer: "I'm sorry, let me say that again more slowly."
+  notes: {"I'm sorry, let me say that again more slowly.": "잘 안 들린 책임을 환자에게 돌리지 않고 속도를 늦춰 다시 말한다. 존중하면서 이해를 돕는다.", "I already said that. Weren't you listening?": "청력 문제를 환자 태도로 돌려 탓하는 말이라 무시당한다고 느끼게 한다.", "SIR, DID YOU EAT ANYTHING THIS MORNING?!": "소리만 키우면 말소리가 더 뭉개지고 야단맞는 느낌을 준다. 마주 보고 또박또박 말하는 것이 우선이다."}
+  why: 청력이 약한 환자에게는 탓하거나 소리를 지르지 말고, 사과하듯 부드럽게 속도를 늦춰 다시 말해요.
+  ko: 죄송해요, 더 천천히 다시 말씀드릴게요
+소아 보호자 동반 안내:
+- kind: slider
+  words: [w-stay, w-asleep, w-team]
+  cue: 'Parent: "Can I stay with him the whole time? Please?"'
+  scale: ["Yes, you'll be there the whole surgery, I promise", "No, parents are never allowed in the OR area", "Let me confirm the plan with the anesthesia team"]
+  answerAt: 2
+  why: 보호자가 어디까지 함께할 수 있는지는 병원 방침과 마취팀의 계획에 달려 있어서 간호사가 약속하거나 일률적으로 거절하지 않고 확인해 알려 줘요. 병원에 따라 마취 유도 때까지 함께하게 하는 곳이 있지만, 수술 내내 곁에 있는 것은 간호사가 약속할 수 없어요.
+  example: "I'll check the plan with the anesthesia team and tell you."
+  exKo: 마취팀과 계획을 확인하고 말씀드릴게요.
+- kind: context
+  words: [w-safe]
+  word: safe
+  ko: 안전한
+  scenes:
+  - {who: 보호자에게 (불안한 부모), icon: me, en: "Anesthesia is never completely safe, so brace yourself.", ok: false, fix: "The anesthesia team will watch him closely, and they'll answer any questions you have."}
+  - {who: 간호사 → 마취팀, icon: speech, en: "Mom is gowned and masked, and it's safe for her to come in.", ok: true}
+  - {who: 보호자에게 (안내), icon: me, en: "Keeping him safe is our top priority, and we'll walk you through it.", ok: true}
+  why: 뜻은 셋 다 '안전하다'예요. 팀끼리는 입장 가능 여부를 짧게 말해도 되지만, 불안한 부모에게 '절대 안전하지 않다, 각오하라'는 식은 겁만 줘요. 마취의 위험 설명은 마취팀의 몫이라 간호사는 지켜본다는 점과 질문을 연결해 준다는 점을 말해요.
+- kind: swap
+  words: [w-walk, w-stay, w-asleep]
+  who: 간호사 → 보호자 · 동반이 걱정될 때
+  icon: me
+  before: ["", "I'm sure you can stay the whole time.", ""]
+  options: ["I'm sure you can stay the whole time.", "Let me walk you through what to expect with him.", "Parents just have to wait outside, I'm afraid."]
+  answer: "Let me walk you through what to expect with him."
+  notes: {"Let me walk you through what to expect with him.": "아는 만큼 순서를 설명해 불안을 줄이고, 동반 범위는 마취팀 계획에 맡긴다. 지킬 수 없는 약속을 하지 않는다.", "I'm sure you can stay the whole time.": "'내내'는 간호사가 약속할 수 없다. 나중에 못 지키면 신뢰를 잃는다.", "Parents just have to wait outside, I'm afraid.": "방침과 계획을 확인하기도 전에 단정해 거절하는 말이라 보호자를 밀어낸다."}
+  why: 보호자에게는 확실하지 않은 동반 약속 대신 앞으로 일어날 일을 알려 주는 것이 안심이 돼요.
+  ko: 아이와 어떻게 진행되는지 안내해 드릴게요
+노인 피부 상태 사정:
+- kind: slider
+  words: [w-gently, w-fragile, w-pull]
+  cue: 'Patient: "My skin bruises if you even look at it." You need to take off an old dressing tape.'
+  scale: ["Pull the tape off quickly to save time", "Peel the tape back slowly and gently", "Press the tape on harder so it holds"]
+  answerAt: 1
+  why: 나이 든 약한 피부는 테이프를 빨리 떼면 쉽게 찢어지고 멍이 들어요. 천천히 낮게 눕혀 떼며 부드럽게 다뤄요.
+  example: "I'll peel it back slowly, so tell me if it pulls."
+  exKo: 천천히 떼어 낼게요, 당기면 말씀해 주세요.
+- kind: context
+  words: [w-fragile]
+  word: fragile
+  ko: 약한
+  scenes:
+  - {who: 환자에게, icon: me, en: "Your skin is a little fragile, so I'll be extra gentle.", ok: true}
+  - {who: 차트 기록, icon: board, en: "Pt skin fragile, bruising L forearm; pressure points padded.", ok: true}
+  - {who: 같은 환자에게 (겁주듯), icon: me, en: "Your skin is so fragile it'll tear at the slightest touch.", ok: false, fix: "Your skin is a bit delicate, so I'll be extra gentle with it."}
+  why: 뜻은 셋 다 '피부가 약하다'예요. 차트에는 그대로 적어도 되지만, 환자에게 '살짝만 닿아도 찢어진다'고 하면 겁을 줘요. 사실은 부드럽게 말하고 조심하겠다는 행동을 함께 말해요.
+- kind: swap
+  words: [w-skin, w-fragile, w-gently]
+  who: 간호사 → 환자 · 피부를 살필 때
+  icon: me
+  before: ["", "Your skin is a mess, honestly.", ""]
+  options: ["Your skin is a mess, honestly.", "Skin integrity is compromised.", "Your skin looks a little thin, so I'll be gentle."]
+  answer: "Your skin looks a little thin, so I'll be gentle."
+  notes: {"Your skin looks a little thin, so I'll be gentle.": "상태를 사실대로 쉬운 말로 알리고 조심하겠다는 행동을 붙인다. 환자가 위축되지 않는다.", "Your skin is a mess, honestly.": "외모를 깎아내리는 말이라 환자가 부끄러워하고 불쾌해한다.", "Skin integrity is compromised.": "차트에는 맞는 표현이지만 환자에게는 무슨 뜻인지 알 수 없고 겁나게 들린다."}
+  why: 환자에게는 차트 용어나 부끄럽게 하는 말 대신 쉬운 말로 상태를 알리고 어떻게 다룰지 말해요.
+  ko: 피부가 조금 얇아 보여서 부드럽게 할게요
+소아 체중 기준 준비:
+- kind: slider
+  words: [w-weigh, w-weight, w-confirm]
+  cue: 'Parent: "He''s about thirty pounds, I think."'
+  scale: ["Weigh him now and confirm the number", "Use the parent's guess; it's close enough", "Go by his age instead of the scale"]
+  answerAt: 0
+  why: 아이의 약 용량은 체중을 기준으로 계산하므로 보호자의 짐작이나 나이로 대신하지 않고 실제로 재서 맞는지 확인해요. 용량을 정하고 계산하는 일은 처방과 마취팀의 몫이에요.
+  example: "Could we weigh him once more, to be sure?"
+  exKo: 확실히 하게 한 번 더 재 봐도 될까요?
+- kind: context
+  words: [w-weight]
+  word: weight
+  ko: 체중
+  scenes:
+  - {who: 보호자에게, icon: me, en: "Let me confirm his weight so the doses are right.", ok: true}
+  - {who: 불안한 보호자에게 (평가하듯), icon: me, en: "His weight is in the 95th percentile and his BMI is elevated.", ok: false, fix: "I'm just checking his weight so the doses are right for him."}
+  - {who: 간호사 → 마취팀, icon: speech, en: "Weight confirmed on the scale today and matches the chart.", ok: true}
+  why: 뜻은 셋 다 '체중'이에요. 팀에는 숫자와 일치 여부만 전하면 되지만, 보호자에게 백분위나 BMI로 평가하면 아이 체형을 판정하는 말처럼 들려요. 확인하는 이유(용량을 맞추려고)만 말해요.
+- kind: swap
+  words: [w-weigh, w-confirm, w-file]
+  who: 간호사 → 보호자 · 기록된 체중을 확인할 때
+  icon: me
+  before: ["", "He looks about thirty pounds to me.", ""]
+  options: ["Could we weigh him once more, to be sure?", "He looks about thirty pounds to me.", "Age is fine for dosing, we don't need his weight."]
+  answer: "Could we weigh him once more, to be sure?"
+  notes: {"Could we weigh him once more, to be sure?": "눈대중 대신 실제 체중으로 확인하겠다는 정중한 요청이다. 용량 안전과 정확성을 위한 이유가 분명하다.", "He looks about thirty pounds to me.": "눈대중 체중은 용량의 근거가 될 수 없다.", "Age is fine for dosing, we don't need his weight.": "아이의 용량은 체중으로 계산하므로 사실과 다르고, 안전한 확인을 건너뛰게 한다."}
+  why: 약 용량의 근거가 되는 체중은 눈대중이 아니라 재서 확인한 값이어야 해요.
+  ko: 확실히 하게 한 번 더 재 봐도 될까요
+노인 인지 상태 확인:
+- kind: slider
+  words: [w-wrong, w-note, w-compare]
+  cue: 'Patient: "Is it Tuesday? I... can''t remember what day it is."'
+  scale: ["No, that's wrong. Try again.", "Don't worry, you're doing fine, it's nothing.", "That's okay. I'll note it for the team."]
+  answerAt: 2
+  why: 날짜를 틀려도 다그치지 않고, 대수롭지 않다고 덮지도 않고, 있는 그대로 적어 두어 의료진이 나중에 비교하게 해요. 인지 상태를 판단하는 것은 의사의 몫이에요.
+  example: "That's okay. I'll just note how you're doing."
+  exKo: 괜찮아요. 지금 상태를 기록해 둘게요.
+- kind: context
+  words: [w-routine]
+  word: routine
+  ko: 일상적인
+  scenes:
+  - {who: 환자에게 (선별 질문 중), icon: me, en: "Routine dementia screening, standard for confused patients like you.", ok: false, fix: "These are routine questions we ask before surgery."}
+  - {who: 간호사 → 마취팀, icon: speech, en: "Routine orientation check done; patient missed the date.", ok: true}
+  - {who: 환자에게 (안내), icon: me, en: "This is just a routine check we do before surgery.", ok: true}
+  why: 뜻은 셋 다 '일상적인 절차'예요. 팀에는 짧게 결과를 전해도 되지만, 환자에게 '혼란스러운 환자용 치매 선별'이라고 하면 낙인처럼 들려요. 누구에게나 하는 수술 전 질문이라고 말해요.
+- kind: swap
+  words: [w-wrong, w-check, w-routine]
+  who: 간호사 → 환자 · 질문에 답이 틀렸을 때
+  icon: me
+  before: ["", "Wow, you got that one wrong.", ""]
+  options: ["Wow, you got that one wrong.", "There are no wrong answers. We ask everyone these.", "You really should know today's date by now."]
+  answer: "There are no wrong answers. We ask everyone these."
+  notes: {"There are no wrong answers. We ask everyone these.": "틀려도 평가받는 게 아니라는 안심과, 모두에게 묻는 절차라는 설명으로 위축을 막는다.", "Wow, you got that one wrong.": "틀린 것을 대놓고 지적해 환자가 부끄러워하고 다음 답을 피하게 만든다.", "You really should know today's date by now.": "질책하는 말이라 환자를 깎아내리고 정확한 상태 파악을 방해한다."}
+  why: 인지 확인 질문에서 틀린 답은 평가가 아니라 기록할 정보예요. 위축되지 않도록 말해요.
+  ko: 틀린 답은 없어요. 모든 분께 여쭙는 질문이에요
+소아 금식 시간 안내:
+- kind: slider
+  words: [w-juice, w-drink, w-anesthesia]
+  cue: 'Parent: "He had a little apple juice an hour ago. Is that okay?"'
+  scale: ["Don't worry, a sip never matters", "Tell anesthesia exactly what and when", "Don't mention it, the surgery might be delayed"]
+  answerAt: 1
+  why: 마지막으로 무엇을 언제 먹거나 마셨는지는 마취팀이 금식이 충분한지 판단하는 핵심 정보라 사실대로 정확히 전해요. 간호사가 괜찮다고 단정하거나 일정 때문에 숨기지 않아요.
+  example: "I'll tell the anesthesia team exactly what he had."
+  exKo: 무엇을 마셨는지 마취팀에 정확히 전할게요.
+- kind: context
+  words: [w-cutoff]
+  word: cutoff
+  ko: 제한 시간
+  scenes:
+  - {who: 보호자에게 (안내), icon: me, en: "Solids have an earlier cutoff than clear liquids, and I'll write his on this card.", ok: true}
+  - {who: 간호사 → 마취팀, icon: speech, en: "Past the solids cutoff; last clear liquid is documented.", ok: true}
+  - {who: 목말라하는 아이의 보호자에게, icon: me, en: "Cutoff has passed, so no water. Next question.", ok: false, fix: "I know he's thirsty. Let me check his cutoff time for clear liquids."}
+  why: 뜻은 셋 다 '금식 제한 시간'이에요. 팀에는 짧게 말해도 되지만, 목말라하는 아이의 보호자에게 '지났으니 안 돼요, 다음 질문'이라고 자르면 매정하게 들려요. 공감하고, 맑은 액체의 제한 시간은 확인해서 알려요.
+- kind: swap
+  words: [w-eat, w-drink, w-cutoff]
+  who: 간호사 → 보호자 · 마지막 섭취를 물을 때
+  icon: me
+  before: ["", "He can have whatever he wants until we call.", ""]
+  options: ["He can have whatever he wants until we call.", "It's probably fine; a little juice is a clear liquid.", "Please tell me exactly what he last had, and when."]
+  answer: "Please tell me exactly what he last had, and when."
+  notes: {"Please tell me exactly what he last had, and when.": "무엇을 언제 먹었는지 정확히 물어 마취팀이 판단할 정보를 얻는다. 안전의 출발점이다.", "He can have whatever he wants until we call.": "금식 지시를 무시하게 하는 말이라 마취 중 위험으로 이어질 수 있다.", "It's probably fine; a little juice is a clear liquid.": "주스의 종류에 따라 맑은 액체가 아닐 수 있고 판단은 마취팀의 몫이라 간호사가 단정하면 안 된다."}
+  why: 금식 확인은 판단이 아니라 사실 수집이에요. 정확히 묻고 마취팀에 전해요.
+  ko: 마지막으로 무엇을 언제 먹었는지 정확히 알려 주세요
+노인 다약제 정리:
+- kind: slider
+  words: [w-medication, w-flag, w-bleed]
+  cue: 'Patient: "I take a blood thinner, but I forgot its name and when I last took it."'
+  scale: ["Flag it; tell the team the name and last dose", "Say it's probably fine for surgery", "Tell them to stop all their pills right away today"]
+  answerAt: 0
+  why: 항응고제를 계속할지 중단할지는 처방한 의사와 마취과, 외과가 정해요. 간호사는 약 이름과 마지막 복용 시각을 확인해 표시하고 팀에 전달해요. 괜찮다고 단정하거나 중단을 지시하지 않아요.
+  example: "I'll flag it so the doctors can decide what to do."
+  exKo: 의사가 판단할 수 있게 표시해 둘게요.
+- kind: context
+  words: [w-flag]
+  word: flag
+  ko: 표시하다
+  scenes:
+  - {who: 간호사 → 마취팀, icon: speech, en: "Flagged: pt takes a blood thinner, last dose per patient.", ok: true}
+  - {who: 노인 환자에게 (설명), icon: me, en: "Flagged: nine meds, polypharmacy, high risk. Next.", ok: false, fix: "I'll mark any medicine the team needs to look at, so nothing gets missed."}
+  - {who: 차트 기록, icon: board, en: "Home meds reviewed; anticoagulant flagged for anesthesia.", ok: true}
+  why: 뜻은 셋 다 '표시해 두다'예요. 팀과 차트에서는 짧게 써도 되지만, 어르신께 '약 아홉 개, 다약제, 고위험, 다음'이라고 하면 병명 낙인처럼 들려 겁나요. 무엇을 왜 표시하는지 풀어 말해요.
+- kind: swap
+  words: [w-flag, w-medication, w-miss]
+  who: 간호사 → 환자 · 혈액 희석제를 말할 때
+  icon: me
+  before: ["", "Just keep taking everything as usual.", ""]
+  options: ["I'll flag it so the doctors can decide what to do.", "Just keep taking everything as usual.", "You should stop that one on your own now."]
+  answer: "I'll flag it so the doctors can decide what to do."
+  notes: {"I'll flag it so the doctors can decide what to do.": "표시해서 의사가 판단하게 한다. 약 조절은 간호사가 아닌 처방의의 몫이라는 선이 지켜진다.", "Just keep taking everything as usual.": "수술 전 계속할지는 의사가 정할 일인데 근거 없이 계속하라고 하면 출혈 위험을 키울 수 있다.", "You should stop that one on your own now.": "복용 중단은 처방의와 마취팀의 결정인데 환자에게 스스로 끊으라 하면 위험하다."}
+  why: 복용 약 조절은 의사의 몫이에요. 간호사는 확인하고 표시해 전달해요.
+  ko: 의사가 판단할 수 있게 표시해 둘게요

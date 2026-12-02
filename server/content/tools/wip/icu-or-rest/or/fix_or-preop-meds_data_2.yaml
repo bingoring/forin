@@ -1,0 +1,162 @@
+# or-preop-meds 수정 데이터 2 — 뉘앙스(N1~N10, C1~C19). 상황 번호는 0부터
+context:
+  0:
+    who: 환자에게 (차트 투로)
+    en: You need anticoagulant reconciliation completed before OR transfer.
+    fix: null
+    why: 뜻은 셋 다 '필요하다'예요. 차트에는 짧게 적어도 되지만, 환자에게 '항응고제 대조(reconciliation)·수술실 이송' 같은 말로 하면 무엇이 필요한지 알아듣기 어려워요. 정확한 이름이 필요하다고 쉬운 말로 하고, 약병이나 목록을 같이 찾아봐요.
+  2:
+    who: 환자에게 (차트 투로)
+    en: You skipped your oral hypoglycemics this AM per preop instructions.
+    fix: null
+    why: 뜻은 셋 다 '약을 걸렀다'예요. 차트에는 '경구 혈당강하제·AM'처럼 줄여 적지만, 환자에게 그대로 말하면 무슨 약 얘기인지 알아듣기 어려워요. 당뇨약이라고 쉬운 말로 하고, 말해 줘서 고맙다고 한 뒤 지시와 맞춰 봐요.
+  3:
+    who: 환자에게 (의료진 말투로)
+    en: Your dose needs reconciliation against the perioperative insulin order.
+    fix: null
+    why: 뜻은 셋 다 '용량'이에요. 차트와 팀에는 '감량·오더 대조' 같은 말로 짧게 적어요. 하지만 환자에게 '수술 전후 인슐린 오더와 대조(reconciliation)' 같은 말을 쓰면 무엇을 하려는지 몰라 불안해요. 맞은 양을 같이 보고 지시와 비교해 보자고 쉬운 말로 해요.
+  4:
+    who: 환자에게 (약리 설명 투로)
+    en: Aspirin irreversibly inhibits platelet aggregation for the platelets' lifespan.
+    fix: null
+    why: 뜻은 셋 다 '아스피린'이에요. 차트에는 복용 사실과 마지막 시각을 짧게 적어요. 하지만 환자에게 '혈소판 응집을 비가역적으로 억제한다' 같은 약리 설명을 하면 알아듣기 어렵고 겁만 나요. 소량도 중요해서 마지막으로 드신 때를 적는다고 쉬운 말로 해요.
+  5:
+    who: 환자에게 (의료진 말투로)
+    en: Your number is a point-of-care glucose within the reference range.
+    scene1:
+      who: 간호사 → 마취과
+      icon: speech
+      en: Her pre-op number came back within range.
+    fix: null
+    why: 뜻은 셋 다 '측정 수치'예요. 마취과에는 짧게 전해도 되지만, 환자에게 '현장 검사 혈당·참고 범위' 같은 말로 결과를 알리면 좋은 건지 나쁜 건지 알기 어려워요. 수치를 알려 주고 무슨 뜻인지 쉬운 말로 풀어 줘요.
+  6:
+    who: 환자에게 (의료진 말투로)
+    en: When was your last subcutaneous heparin shot per the bridging protocol?
+    fix: When did you give yourself your last shot? Tell me what you remember.
+    why: 뜻은 셋 다 '자가 주사'예요. 차트와 팀에는 정확한 말로 적어요. 하지만 환자에게 '피하·브릿징 프로토콜' 같은 말로 물으면 무엇을 묻는지 몰라 답하기 어려워요. 배에 놓던 주사를 마지막으로 언제 놓았는지 쉬운 말로 물어요.
+  7:
+    who: 환자에게 (의료진 말투로)
+    en: The timing of your DOAC hold depends on your creatinine clearance.
+    fix: null
+    why: 뜻은 셋 다 '복용 시점'이에요. 차트와 팀에는 'DOAC·크레아티닌 청소율' 같은 말로 정확히 적어요. 하지만 환자에게 그대로 말하면 무슨 뜻인지 몰라 불안만 커져요. 신장 때문에 시점이 중요하다고 쉬운 말로 하고 마취팀과 확인한다고 해요.
+  8:
+    who: 환자에게 (의료진 말투로)
+    en: I'll flag your metformin for lactic acidosis risk with iodinated contrast.
+    fix: null
+    why: 뜻은 셋 다 '팀에 짚어 알리다'예요. 차트와 팀에는 정확한 말로 적지만, 환자에게 '젖산산증·요오드 조영제' 같은 말을 쓰면 무섭게 들리고 무슨 뜻인지도 알기 어려워요. 팀에 알려서 팀이 정한다고 쉬운 말로 해요.
+  9:
+    who: 환자에게 (의료진 말투로)
+    en: What's the basal infusion on your CSII pump, and where's the cannula?
+    fix: null
+    why: 뜻은 셋 다 '인슐린 펌프'예요. 차트에는 기저 주입률과 부위를 적지만, 환자에게 'CSII·기저 주입·캐뉼라' 같은 말로 물으면 답하기 어려워요. 펌프가 어디 있고 어떻게 설정됐는지 쉬운 말로 물어요.
+  10:
+    who: 환자에게 (의료진 말투로)
+    en: Chronic steroid use can cause HPA axis suppression, so stress dosing may be indicated.
+    fix: Since you've taken steroids a long time, your body may need extra today — I'll tell the team.
+    why: 뜻은 셋 다 '스테로이드'예요. 차트에는 장기 복용 사실을 적어요. 하지만 환자에게 'HPA 축 억제·스트레스 용량' 같은 말을 쓰면 알아듣기 어렵고 겁이 나요. 오래 드셔서 오늘 추가가 필요할 수 있다고 쉬운 말로 하고, 정하는 것은 팀이라고 알려요.
+  11:
+    who: 환자에게 (차트 투로)
+    en: Your worry about the antiplatelet hold is noted for the cardiology consult.
+    fix: null
+    why: 뜻은 셋 다 '걱정'이에요. 차트에는 걱정을 말했다고 적지만, 환자에게 '기록됨·자문' 같은 말로 답하면 감정을 서류로 다루는 것처럼 들려요. 걱정이 당연하다고 먼저 인정하고 심장내과와 확인하겠다고 해요.
+  12:
+    who: 환자에게 (의료진 말투로)
+    en: Shaky and diaphoretic — possible hypoglycemia, so I'm getting a POC glucose.
+    fix: null
+    why: 뜻은 셋 다 '떨림'이에요. 차트와 팀에는 '발한·저혈당 의심·현장 혈당 검사'처럼 줄여 말해도 되지만, 환자에게 그대로 말하면 알아듣기 어렵고 겁이 나요. 떨리고 땀나는 게 혈당이 낮아서일 수 있으니 바로 재 보겠다고 쉬운 말로 해요.
+  13:
+    who: 환자에게 (의료진 말투로)
+    en: Some herbal supplements have antiplatelet effects that raise perioperative bleeding risk.
+    fix: Some herbal products can make you bleed more, so I'd like to write each one down.
+    why: 뜻은 셋 다 '한약·식물성의'예요. 차트에는 이름과 양을 적어요. 하지만 환자에게 '항혈소판 효과·수술 전후 출혈 위험' 같은 말로 설명하면 알아듣기 어려워요. 일부는 피가 더 나게 할 수 있어 하나씩 적겠다고 쉬운 말로 해요.
+  14:
+    who: 환자에게 (보고 말투로)
+    en: Your anticoagulant hold order wasn't followed; I'm escalating to anesthesia.
+    scene0_who: 간호사 → 마취과
+    fix: It looks like your blood thinner wasn't stopped as ordered, so I'm letting your anesthesia team know.
+    why: 뜻은 셋 다 '의사의 지시'예요. 동료와 차트에는 지시와 실제가 어떻게 다른지 사실만 짧게 전해요. 하지만 환자에게 '지시 미이행·상부 보고' 같은 보고 말투를 쓰면 꾸중을 듣는 것처럼 들려요. 약이 계획대로 중단되지 않았다고 쉬운 말로 하고, 마취팀에 알린다고 해요.
+  16:
+    who: 환자에게 (의료진 말투로)
+    en: Your glucose and ketones suggest DKA, so your case may be held.
+    fix: Your sugar is very high, so your team wants to check you closely before surgery.
+    why: 뜻은 셋 다 'DKA가 의심된다'예요. 마취과에는 걱정된다고 전하고 차트에는 '의심'이라고 적어요. 하지만 환자에게 'DKA·케톤·수술 보류' 같은 말을 그대로 하면 무슨 일인지 모른 채 겁만 나요. 진단과 수술 일정은 팀이 설명하고, 간호사는 혈당이 아주 높아 팀이 살핀다고 쉬운 말로 해요.
+  18:
+    who: 환자에게 (의료진 말투로)
+    en: With a DES this recent, holding DAPT raises your risk of stent thrombosis.
+    fix: Your stent is recent, so we're checking with your heart doctor before stopping any of your heart pills.
+    why: 뜻은 셋 다 '스텐트'예요. 마취과와 차트에는 'DES·DAPT·스텐트 혈전증'처럼 정확히 말해요. 하지만 환자에게 그대로 말하면 알아듣지 못하고 겁만 나요. 최근에 넣은 스텐트라 약을 끊기 전에 심장내과에 확인한다고 쉬운 말로 해요.
+  19:
+    who: 환자에게 (의료진 말투로)
+    en: Your INR is 4.8 — supratherapeutic, so the case may be delayed.
+    fix: Your blood test shows your blood is thinner than expected, so I'm telling your surgery team now.
+    why: 뜻은 셋 다 'INR'이에요. 차트와 마취과에는 수치를 그대로 전해요. 하지만 환자에게 '치료 범위 초과' 같은 말로 하면 무슨 뜻인지 알 수 없어 불안해요. 피가 예상보다 묽게 나왔고 수술팀에 바로 알린다고 쉬운 말로 해요.
+  20:
+    who: 환자에게 (의료진 말투로)
+    en: Pump alarm with hyperglycemia — rule out occlusion and impending DKA.
+    fix: null
+    why: 뜻은 셋 다 '펌프 경보'예요. 차트와 팀에는 '폐색·DKA 배제'처럼 줄여 말해도 되지만, 걱정하는 환자에게 그대로 말하면 무슨 뜻인지 모른 채 겁만 커져요. 무엇이 떴는지 묻고 팀에 전한다고 쉬운 말로 해요.
+context_17:
+  fix: Let's recheck her sugar a few minutes after we give the D50.
+  why_tail_old: 주입 직후라고 시점을 분명하게 말해요.
+  why_tail_new: 주입하고 몇 분 뒤라고 시점을 분명하게 말해요.
+slider:
+  1:
+    scale:
+    - Let's narrow it down with your last meal.
+    - Try hard to remember the exact hour for me.
+    - Please be certain and give me the minute.
+    answerAt: 0
+    why: 확실하지 않은 환자에게 정확한 시각을 떠올려 내라고 몰거나 분 단위까지 확신하라고 하면 부담만 커지고 틀린 기록이 남기 쉬워요. 식사나 일과 같은 다른 단서로 시각을 좁혀 가며 기억하는 만큼만 정확히 적어요.
+  10:
+    scale:
+    - You don't need anything extra today.
+    - I'll tell the team; they'll decide.
+    - You definitely need a stress dose.
+    answerAt: 1
+  15:
+    scale:
+    - I'll watch it and mention it to you later on.
+    - I'll draw a stat coag panel and get orders.
+    - I'll give a reversal agent on my own now.
+    answerAt: 1
+  17:
+    scale:
+    - Someone could look in on her soon.
+    - Let's recheck her sugar again in a while.
+    - Can we push D50 and recheck her sugar?
+    answerAt: 2
+    why: 혈당 38에 반응이 거의 없으면 누가 들여다보거나 나중에 다시 재기를 기다릴 때가 아니에요. 바로 정맥 포도당(D50)을 지시나 프로토콜에 따라 요청하고, 주입 뒤 혈당을 다시 재요. 반응이 떨어진 환자에게는 입으로 먹이지 않아요.
+  18:
+    scale:
+    - Let's stop both as planned and keep going.
+    - Let's ask him if his cardiologist agreed.
+    - Let's loop in cardiology before we go on.
+    answerAt: 2
+    why_append: ' 환자 말만 듣고 넘어가지도 않아요.'
+  19:
+    scale:
+    - I'm telling anesthesia and the surgeon now.
+    - I'll tell them once this next case is done.
+    - I'll mention it to someone at the end of the day.
+    answerAt: 0
+  9:
+    scale1: Turn the basal down a little for now.
+    why_append: ' 기저 주입률을 줄이라고 하는 것도 간호사가 정하지 않아요.'
+  14:
+    cue: 'Preop nurse: "The patient in bed 4 took his full dose of apixaban this morning; the hold order wasn''t followed."'
+    words_remove:
+    - w-anesthesia
+  0:
+    scale2: I need the exact name before surgery.
+swap_words:
+  17:
+  - w-need
+  13:
+  - w-increase
+  - w-bleed
+  - w-need
+  15:
+  - w-get
+  - w-vitamin
+  - w-reversal
+swap5_ko: 수치가 좋아 보이네요 — 몇인지 말씀드릴게요

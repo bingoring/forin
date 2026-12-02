@@ -1,0 +1,92 @@
+# or-preop-special-age — 검토 B가 새로 쓴 사실문 오답(최종에 그대로 남은 것)
+
+- 3.1 [소아 체중 기준 준비] `Let me confirm the weight we have on file.` / ko 기록된 체중이 맞는지 확인할게요.
+  - 체중은 킬로그램으로 기록해요.
+- 3.3 [소아 체중 기준 준비] `Can you tell me the last time he was weighed?` / ko 아이 체중을 마지막으로 잰 게 언제였나요?
+  - 체중을 다시 잴 테니 신발을 벗겨 주세요.
+- 5.0 [소아 금식 시간 안내] `When did she last have anything to eat or drink?` / ko 마지막으로 뭔가 먹거나 마신 게 언제였나요?
+  - 금식 시간은 마취팀이 정한 지침을 따라요.
+- 5.4 [소아 금식 시간 안내] `Clear liquids are allowed closer to surgery than solid food.` / ko 맑은 액체는 고형식보다 수술에 더 가까운 시간까지 허용됩니다.
+  - 맑은 액체에는 물과 과육 없는 사과 주스가 들어갑니다.
+- 6.0 [노인 다약제 정리] `Let's go through each medication one at a time.` / ko 약물을 하나씩 차례로 살펴볼게요.
+  - 가져오신 목록부터 받을게요.
+  - 다 살펴본 약은 봉투에 다시 넣을게요.
+- 6.2 [노인 다약제 정리] `I'll flag any that could interact with anesthesia.` / ko 마취와 상호작용할 수 있는 약은 표시해 둘게요.
+  - 표시해 둔 약은 마취과 선생님께 알릴게요.
+  - 약 이름을 하나씩 소리 내어 읽어 드릴게요.
+- 8.1 [노인 낙상 위험 이송] `Please don't try to move on your own — let us do the work.` / ko 혼자 움직이려 하지 마세요 — 저희가 할게요.
+  - 어지러우실 때 혼자 움직이면 넘어지기 쉬워요.
+  - 이송할 때는 저희가 침대째 밀어서 옮겨요.
+- 8.2 [노인 낙상 위험 이송] `We'll go slowly and keep you steady the whole way.` / ko 천천히 가면서 내내 안정되게 잡아드릴게요.
+  - 침대 높이를 낮추고 나서 천천히 갈게요.
+- 8.3 [노인 낙상 위험 이송] `Let me lock the wheels before you shift at all.` / ko 조금이라도 움직이시기 전에 바퀴부터 고정할게요.
+  - 바퀴를 고정하기 전에 두 침대를 나란히 댈게요.
+  - 바퀴가 풀려 있으면 침대가 밀려날 수 있어요.
+- 9.0 [소아 정맥로 확보 배려] `We'll use numbing cream before the IV.` / ko IV 넣기 전에 마취 크림을 발라드릴게요.
+  - 크림이 충분히 들면 그때 IV를 넣을게요.
+  - 마취 크림을 바르기 전에 손등을 닦아 드릴게요.
+- 9.4 [소아 정맥로 확보 배려] `She might feel a quick pinch, but it won't last long.` / ko 따끔할 수 있지만 오래가지는 않을 거예요.
+  - 크림을 발라도 누르는 느낌은 남을 수 있어요.
+  - IV를 넣으면 테이프로 고정해요.
+- 10.0 [노인 섬망 위험 선별] `Have you ever felt confused after surgery before?` / ko 예전 수술 후에 혼란스러웠던 적이 있으세요?
+  - 예전 수술 후 일을 가족분께도 여쭤봐도 될까요?
+  - 섬망은 수술 뒤 노인에게 흔히 생겨요.
+- 11.0 [소아 최근 감염·접종 확인] `Has she had any fever, cough, or cold recently?` / ko 최근에 열이나 기침, 감기 증상이 있었나요?
+  - 열이나 기침이 있었다면 날짜도 여쭤볼게요.
+- 11.1 [소아 최근 감염·접종 확인] `When did she get her last vaccination?` / ko 마지막 예방접종은 언제 맞았나요?
+  - 독감 주사는 해마다 새로 맞아요.
+- 14.1 [노인 사전연명의향 확인] `Let's make sure your wishes are on the record for today.` / ko 오늘 뜻을 기록에 정확히 남겨 둘게요.
+  - 기록에 남긴 뒤 사본을 한 장 드릴게요.
+- 14.2 [노인 사전연명의향 확인] `The team will discuss how this applies during surgery.` / ko 이게 수술 중 어떻게 적용될지 팀이 논의할 거예요.
+  - 논의할 수 있게 이 서류를 차트에 넣어 둘게요.
+  - 사전연명의향서는 언제든 바꿀 수 있어요.
+- 14.3 [노인 사전연명의향 확인] `Has anything changed about your wishes since you signed this?` / ko 이걸 서명하신 이후로 뜻이 바뀐 게 있나요?
+  - 뜻이 바뀌었다면 오늘 기록을 새로 고칠게요.
+- 15.1 [노인 응급 인지저하 동의] `I'll get the surgeon to explain the risks to you now.` / ko 외과의가 지금 위험성을 설명하도록 할게요.
+  - 외과의가 올 동안 동의서를 준비해 둘게요.
+  - 대리 동의도 위험 설명을 듣고 나서 해요.
+- 15.2 [노인 응급 인지저하 동의] `We need to move quickly, so let's confirm your authority.` / ko 신속히 움직여야 하니 권한부터 확인할게요.
+  - 대리인 권한은 병원 절차에 따라 확인해요.
+- 15.3 [노인 응급 인지저하 동의] `Do you have paperwork that shows you're his proxy?` / ko 대리인이라는 걸 보여줄 서류가 있으세요?
+  - 서류를 보면서 성함과 관계도 여쭐게요.
+- 16.0 [소아 유도 중 후두경련 위험] `I'm ready to help with positive pressure and jaw thrust.` / ko 양압 환기와 턱 밀어올리기를 도울 준비가 됐어요.
+  - 턱 밀어올리기는 혀를 들어 기도를 열어 줘요.
+- 16.2 [소아 유도 중 후두경련 위험] `I'm calling for backup and the difficult airway cart.` / ko 지원 인력과 어려운 기도용 카트를 부르고 있어요.
+  - 후두경련이 길어지면 손이 더 필요해요.
+  - 마스크 환기는 둘이서 할 때 훨씬 더 잘 돼요.
+- 16.4 [소아 유도 중 후두경련 위험] `Here's the succinylcholine — I'll note the time you push it.` / ko 석시닐콜린 여기 있어요 — 투여하시는 시각을 기록할게요.
+  - 석시닐콜린은 성대 근육을 풀어 주는 근이완제예요.
+- 17.0 [노쇠 환자 수술 위험 재논의] `His frailty markers put him at high risk today.` / ko 노쇠 지표를 보면 오늘 고위험군이에요.
+  - 노쇠는 나이보다 기능으로 판단해요.
+- 17.1 [노쇠 환자 수술 위험 재논의] `Let's page the surgeon to reassess before induction.` / ko 마취유도 전에 외과의를 호출해 재평가를 부탁하죠.
+  - 외과의를 호출하기 전에 노쇠 점수를 정리해 둘게요.
+- 17.4 [노쇠 환자 수술 위험 재논의] `I'd rather delay than push him into a bad outcome.` / ko 안 좋은 결과로 몰아가느니 차라리 미루는 게 나아요.
+  - 노쇠한 환자는 수술 뒤 합병증이 더 많아요.
+- 18.0 [소아 급성 탈수·저혈량] `I'll draw up a weight-based fluid bolus now.` / ko 체중 기반 수액 볼루스를 지금 뽑아둘게요.
+  - 소아 볼루스 양은 체중으로 계산해요.
+- 18.1 [소아 급성 탈수·저혈량] `His heart rate and cap refill say he's dry.` / ko 심박수와 모세혈관 재충전을 보면 탈수 상태예요.
+  - 탈수가 심해지면 아이는 심박수부터 올라요.
+  - 저혈량인 아이는 혈압이 늦게 떨어져요.
+- 18.2 [소아 급성 탈수·저혈량] `Let's hold induction until his volume improves.` / ko 혈량이 좋아질 때까지 마취유도를 미루죠.
+  - 마취유도 시점은 선생님이 정하시죠.
+  - 저혈량에 유도하면 혈압이 크게 떨어져요.
+- 19.0 [노인 심혈관 불안정 도착] `His blood pressure and rhythm are unstable.` / ko 혈압과 심장 리듬이 불안정해요.
+  - 노인은 증상이 늦게 보여요.
+  - 혈압이 떨어지면 장기 혈류가 줄어요.
+- 19.2 [노인 심혈관 불안정 도착] `Paging anesthesia and the surgeon to the bedside.` / ko 마취과와 외과의를 침상으로 호출하고 있어요.
+  - 불안정한 환자는 의사가 침상에서 직접 봐야 해요.
+  - 호출할 때는 환자 위치를 함께 말해요.
+- 19.3 [노인 심혈관 불안정 도착] `His rhythm looks irregular on the monitor right now.` / ko 지금 모니터에서 리듬이 불규칙해 보여요.
+  - 리듬이 불규칙하면 맥박도 손으로 짚어요.
+- 19.4 [노인 심혈관 불안정 도착] `Let's get him on oxygen and a stretcher immediately.` / ko 즉시 산소를 달고 이동식 침대에 옮기죠.
+  - 불안정한 환자는 여럿이 함께 옮겨요.
+- 20.0 [미숙아 체온 위기] `I'm raising the room and warmer temperature now.` / ko 지금 수술실과 보온기 온도를 올리고 있어요.
+  - 온도를 올릴 보온기 전원부터 볼게요.
+  - 미숙아는 피부가 얇아 열을 빨리 잃어요.
+- 20.1 [미숙아 체온 위기] `Let's wrap her and use warmed fluids and gases.` / ko 아이를 감싸고 데운 수액과 가스를 쓰죠.
+  - 감싸면 피부로 잃는 열이 줄어요.
+- 20.2 [미숙아 체온 위기] `I'll keep monitoring her temp every few minutes.` / ko 몇 분마다 체온을 계속 확인할게요.
+  - 체온을 계속 재려고 피부 센서를 붙일게요.
+  - 추우면 저혈당이 오기 쉬워요.
+- 20.4 [미숙아 체온 위기] `I'll grab the extra blankets and shut the isolette door.` / ko 여분의 담요를 가져오고 인큐베이터 문을 닫을게요.
+  - 미숙아는 큰 머리로 열을 특히 많이 잃어요.

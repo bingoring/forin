@@ -1,0 +1,252 @@
+금식 중 저혈당 증상:
+- kind: slider
+  words: [w-shaky, w-sweaty, w-bloodsugar, w-rightaway, w-check]
+  cue: "Patient: \"I've been fasting since midnight and now I feel shaky and sweaty.\""
+  scale: ["Let's wait a while and see if it passes.", "Let's check it when you've rested.", "I'll check your sugar right away."]
+  answerAt: 2
+  why: 금식 중 떨림과 식은땀은 저혈당 신호일 수 있어서 기다리지 않고 바로 혈당을 재요. 낮으면 처방이나 프로토콜대로 처치하고 팀에 보고해요.
+  example: "I'm going to check your blood sugar right away."
+  exKo: 지금 바로 혈당을 확인해 볼게요.
+- kind: context
+  words: [w-shaky]
+  word: shaky
+  ko: 떨리는
+  scenes:
+  - {who: 환자에게 (넘겨짚으며), icon: me, en: "You're shaky because you're nervous about surgery; it's nothing.", ok: false, fix: "Shaky and sweaty can mean your sugar is low, so I'm checking it right away."}
+  - {who: 환자에게, icon: me, en: "Shaky and sweaty can mean your sugar is dropping fast.", ok: true}
+  - {who: 차트 기록, icon: board, en: "Pt reports feeling shaky and sweaty while fasting; BG checked.", ok: true}
+  why: 뜻은 셋 다 '떨림'이에요. 차트에는 증상과 조치를 적지만, 환자에게 '긴장해서 그렇다'고 넘겨짚으면 진짜 저혈당을 놓칠 수 있어요. 떨림과 땀은 혈당을 먼저 확인해요.
+- kind: swap
+  words: [w-check, w-bloodsugar, w-rightaway]
+  who: 간호사 → 환자 · 증상을 호소할 때
+  icon: me
+  before: ["", "Try to relax, you're just nervous.", ""]
+  options: ["Try to relax, you're just nervous.", "I'm going to check your blood sugar right away.", "Let's see if it gets better on its own."]
+  answer: "I'm going to check your blood sugar right away."
+  notes: {"I'm going to check your blood sugar right away.": "증상을 가볍게 보지 않고 바로 측정으로 확인한다.", "Try to relax, you're just nervous.": "원인을 넘겨짚는 말이라 저혈당을 놓칠 수 있고, 증상을 무시하는 것처럼 들린다.", "Let's see if it gets better on its own.": "기다리면 낮은 혈당이 더 나빠질 수 있다."}
+  why: 저혈당이 의심되는 증상은 기다리지 말고 바로 측정해서 확인해요.
+  ko: 지금 바로 혈당을 확인해 볼게요
+한약·보조제 출혈 위험:
+- kind: slider
+  words: [w-herbal, w-supplement, w-list]
+  cue: "Patient: \"It's just herbal stuff — those don't really count, do they?\""
+  scale: ["They count, so please list them all.", "They may count, but only the big ones.", "No, they usually don't count at all."]
+  answerAt: 0
+  why: 일부 한약과 보조제는 출혈에 영향을 줄 수 있어서 처방약처럼 전부 말해야 해요. 간호사는 나온 것을 다 적어 팀에 전하고, 어떤 성분이 문제인지는 팀이 판단해요.
+  example: "Can you list everything you take, including vitamins and teas?"
+  exKo: 비타민과 차를 포함해서 드시는 걸 전부 말씀해 주시겠어요?
+- kind: context
+  words: [w-herbal]
+  word: herbal
+  ko: 한약의
+  scenes:
+  - {who: 환자에게, icon: me, en: "Even herbal supplements can matter before surgery.", ok: true}
+  - {who: 환자에게 (깎아내리며), icon: me, en: "Herbal stuff is basically junk. Why would you take that?", ok: false, fix: "Thanks for telling me about the herbal products — I'd like to write each one down."}
+  - {who: 차트 기록, icon: board, en: "Pt takes herbal supplements; names and amounts listed in record.", ok: true}
+  why: 뜻은 셋 다 '한약·식물성 제제'예요. 차트에는 이름과 양을 적지만, 환자가 먹는 한약을 '쓸모없다, 왜 먹냐'고 하면 다음부터 말하지 않아요. 말해 줘서 고맙다고 하고 하나씩 적어요.
+- kind: swap
+  words: [w-increase, w-bleed, w-need, w-supplement]
+  who: 간호사 → 환자 · 보조제를 말하기 꺼릴 때
+  icon: me
+  before: ["", "Those aren't real medicine, so skip them.", ""]
+  options: ["Those aren't real medicine, so skip them.", "Whatever you take at home is your business.", "Some of these can increase bleeding, so we need to know."]
+  answer: "Some of these can increase bleeding, so we need to know."
+  notes: {"Some of these can increase bleeding, so we need to know.": "왜 알아야 하는지 이유를 말해 환자가 편하게 털어놓게 한다.", "Those aren't real medicine, so skip them.": "환자가 먹는 것을 깎아내리고 말하지 않아도 된다고 하는 말이다.", "Whatever you take at home is your business.": "차갑게 선을 긋는 말이라 환자가 정보를 알려 줄 이유가 없어진다."}
+  why: 보조제를 물을 때는 출혈에 영향을 줄 수 있어서 알아야 한다는 이유를 함께 말해요.
+  ko: 이 중 일부는 출혈을 늘릴 수 있어서 알아야 해요
+약물 중단 지시 미이행:
+- kind: slider
+  words: [w-report, w-surgeon, w-anesthesia, w-hold]
+  cue: "Colleague: \"Bed 4 took his full dose of apixaban this morning; the hold order wasn't followed.\""
+  scale: ["I'll mention it if it comes up later on.", "I'll tell the surgeon and anesthesia now.", "I'll decide whether surgery gets canceled."]
+  answerAt: 1
+  why: 중단 지시가 지켜지지 않은 사실과 마지막 복용 시각은 간호사가 바로 보고해요. 수술을 진행할지 미룰지는 집도의와 마취팀이 정하고 간호사가 정하지 않아요.
+  example: "I'll report this to the surgeon and anesthesia right now."
+  exKo: 지금 바로 집도의와 마취팀에 보고할게요.
+- kind: context
+  words: [w-order]
+  word: order
+  ko: 지시
+  scenes:
+  - {who: 간호사 → 집도의, icon: speech, en: "The patient in bed 4 didn't hold his blood thinner as ordered.", ok: true}
+  - {who: 차트 기록, icon: board, en: "Hold order for anticoagulant not followed; last dose time pending.", ok: true}
+  - {who: 간호사 → 집도의 (빈정대며), icon: speech, en: "So the guy in bed 4 ignored the order again. Typical.", ok: false, fix: "Bed 4 didn't hold his blood thinner as ordered, and I wanted you to know before the case."}
+  why: 뜻은 셋 다 '의사의 지시'예요. 차트에는 사실만 적고 보고할 때도 사실만 전해요. 환자를 '또 그랬다, 늘 그렇다'고 빈정대면 보고가 아니라 험담이 돼요. 지시와 실제 차이만 전해요.
+- kind: swap
+  words: [w-flag, w-case, w-move, w-forward]
+  who: 간호사 → 집도의·마취팀 · 보고할 때
+  icon: speech
+  before: ["", "Bed 4 messed up and took his pills.", ""]
+  options: ["I wanted to flag this before the case moves forward.", "Bed 4 messed up and took his pills.", "I'll leave it for you to notice later."]
+  answer: "I wanted to flag this before the case moves forward."
+  notes: {"I wanted to flag this before the case moves forward.": "수술이 진행되기 전에 문제를 알리려고 왔다는 말이라 시점과 목적이 분명하다.", "Bed 4 messed up and took his pills.": "환자를 탓하는 말투이고 무엇이 문제인지 정확하지 않다.", "I'll leave it for you to notice later.": "알려야 할 문제를 알리지 않겠다는 말이라 안전하지 않다."}
+  why: 보고는 환자를 탓하지 않고 사실과 시점을 분명히 해요. 수술이 진행되기 전에 알려요.
+  ko: 수술 건이 진행되기 전에 이걸 알리고 싶었어요
+항응고제 미중단 응급 출혈:
+- kind: slider
+  words: [w-bleed, w-warfarin, w-reversal, w-draw, w-stat]
+  cue: "Anesthesiologist: \"He's bleeding more than expected, and he never held his warfarin.\""
+  scale: ["I'll watch it and mention it to you later on.", "I'll give a reversal agent on my own now.", "I'll draw a stat coag panel and get orders."]
+  answerAt: 2
+  why: 출혈 중에는 기다리지 않고 응고 검사를 바로 뽑고, 역전제는 마취과나 집도의 지시를 받아 준비해요. 간호사가 지시 없이 혼자 역전제를 쓰지 않고, 나중에 말하겠다고 미루지도 않아요.
+  example: "I'll draw a stat coag panel and stay on it."
+  exKo: 응고 패널을 즉시 뽑고 계속 지켜볼게요.
+- kind: context
+  words: [w-bleed]
+  word: bleeding
+  ko: 출혈
+  scenes:
+  - {who: 간호사 → 마취과 (모호하게), icon: speech, en: "He's kind of bleeding a bit, maybe, not sure if it's a lot.", ok: false, fix: "He's bleeding more than expected — he didn't hold his warfarin."}
+  - {who: 간호사 → 마취과, icon: speech, en: "He's bleeding more than we expected for this case.", ok: true}
+  - {who: 차트 기록, icon: board, en: "Pt bleeding more than expected; warfarin not held; team notified.", ok: true}
+  why: 뜻은 셋 다 '출혈'이에요. 급한 출혈을 보고할 때 '좀, 아마, 잘 모르겠지만'이라고 흐리면 위험이 전해지지 않아요. 평소보다 많다는 사실과 이유를 분명히 말해요.
+- kind: swap
+  words: [w-get, w-vitamin, w-reversal, w-agent]
+  who: 간호사 → 마취과 · 역전제를 요청할 때
+  icon: speech
+  before: ["", "I'll just give him vitamin K myself.", ""]
+  options: ["I'll just give him vitamin K myself.", "Can we get vitamin K and reversal agent to the room now?", "We should wait and see if he stops bleeding."]
+  answer: "Can we get vitamin K and reversal agent to the room now?"
+  notes: {"Can we get vitamin K and reversal agent to the room now?": "필요한 약을 방으로 가져오자고 묻는 말이라 투여는 지시에 맡기고 준비는 바로 한다.", "I'll just give him vitamin K myself.": "지시 없이 간호사가 약을 쓰겠다는 말이라 맞지 않다.", "We should wait and see if he stops bleeding.": "출혈 중에 기다리자는 말이라 응급 대응이 늦어진다."}
+  why: 역전제는 지시를 받아 쓰는 약이에요. 간호사는 바로 쓸 수 있게 준비하자고 요청해요.
+  ko: 지금 비타민 K와 역전제를 방으로 가져올 수 있을까요?
+심한 고혈당·DKA 의심:
+- kind: slider
+  words: [w-hold, w-case, w-dka]
+  cue: "Colleague: \"His sugar is over 400 and he's got ketones — I think we should hold the case.\""
+  scale: ["Let's talk about holding the case now.", "Let's recheck in an hour and see.", "Let's go ahead; the surgeon will handle it."]
+  answerAt: 0
+  why: 고혈당에 케톤이 있으면 DKA를 의심하는 응급 신호예요. 기다리지 않고 팀과 바로 수술 보류와 치료를 상의해요. 보류할지 정하는 것은 팀이고, 간호사는 위험을 알리고 논의를 제안해요.
+  example: "Should we hold the case and start treatment first?"
+  exKo: 수술 건을 보류하고 먼저 치료를 시작할까요?
+- kind: context
+  words: [w-dka]
+  word: DKA
+  ko: 당뇨병성 케톤산증
+  scenes:
+  - {who: 간호사 → 마취과, icon: speech, en: "I'm concerned this could be DKA.", ok: true}
+  - {who: 간호사 → 마취과 (진단하듯), icon: speech, en: "It's DKA. Hold the surgery. I've decided.", ok: false, fix: "I'm concerned this could be DKA — can we talk about holding the case?"}
+  - {who: 차트 기록, icon: board, en: "Glucose and ketones up; query DKA, team notified.", ok: true}
+  why: 뜻은 셋 다 'DKA가 의심된다'예요. 진단하고 수술을 중단시키는 것은 간호사 몫이 아니에요. 걱정된다고 전하고 논의를 요청해요. 차트에는 '의심'이라고 적어요.
+- kind: swap
+  words: [w-hold, w-case, w-start, w-treatment, w-first]
+  who: 간호사 → 마취과 · 수술을 논의할 때
+  icon: speech
+  before: ["", "We should cancel the surgery.", ""]
+  options: ["We should cancel the surgery.", "Let's just go ahead and see what happens.", "Should we hold the case and start treatment first?"]
+  answer: "Should we hold the case and start treatment first?"
+  notes: {"Should we hold the case and start treatment first?": "보류와 치료를 팀에 묻는 말이라 결정은 팀에 남기면서 치료를 먼저 하자고 제안한다.", "We should cancel the surgery.": "간호사가 취소를 정하는 말이라 맞지 않다. 결정은 팀이 한다.", "Let's just go ahead and see what happens.": "DKA가 의심되는데 그냥 진행하자는 말이라 안전하지 않다."}
+  why: 의심되는 응급에서는 간호사가 단정하지 않고 묻는 말투로 팀에 제안해요.
+  ko: 수술 건을 보류하고 먼저 치료를 시작할까요?
+저혈당 의식 저하:
+- kind: slider
+  words: [w-push, w-d50, w-recheck, w-bloodsugar]
+  cue: "Colleague: \"Her sugar is 38, and she's barely responding.\""
+  scale: ["Let's wait a few minutes and watch.", "Can we push D50 and recheck her sugar?", "Let's give her juice by mouth right away."]
+  answerAt: 1
+  why: 반응이 거의 없는 환자에게는 입으로 마실 것을 주면 안 되고 정맥으로 포도당(D50)을 지시에 따라 주입해요. 기다리지 않고 바로 요청하고, 주입 후 혈당을 다시 재요.
+  example: "Can we push D50 and recheck in a few minutes?"
+  exKo: D50을 주입하고 몇 분 뒤에 재확인할 수 있을까요?
+- kind: context
+  words: [w-recheck]
+  word: recheck
+  ko: 재확인하다
+  scenes:
+  - {who: 간호사 → 동료, icon: speech, en: "Can we push D50 and recheck in a few minutes?", ok: true}
+  - {who: 차트 기록, icon: board, en: "D50 given per order; BG to be rechecked in minutes.", ok: true}
+  - {who: 간호사 → 동료 (미적대며), icon: speech, en: "Maybe at some point someone could recheck her sugar, if it's not too much trouble.", ok: false, fix: "Let's recheck her sugar right after we give the D50."}
+  why: 뜻은 셋 다 '다시 확인하다'예요. 급한 저혈당에서 '언젠가 누가, 괜찮다면'처럼 돌려 말하면 재측정 시점이 흐려져요. 주입 직후라고 시점을 분명하게 말해요.
+- kind: swap
+  words: [w-need, w-respond]
+  who: 간호사 → 동료 · 도움을 요청할 때
+  icon: speech
+  before: ["", "Can someone maybe help me out sometime?", ""]
+  options: ["I need another set of hands right now.", "Can someone maybe help me out sometime?", "I've got it, no one needs to come."]
+  answer: "I need another set of hands right now."
+  notes: {"I need another set of hands right now.": "지금 당장 사람이 필요하다고 분명히 말해 동료가 바로 움직인다.", "Can someone maybe help me out sometime?": "언제든 괜찮다는 말투라 급한 상황이 전해지지 않는다.", "I've got it, no one needs to come.": "혼자 하겠다는 말이라 의식이 떨어진 환자를 혼자 돌보는 것은 위험하다."}
+  why: 응급에서는 도움을 요청하는 말이 분명하고 급해야 해요. 돌려 말하면 늦어요.
+  ko: 지금 바로 도와줄 손이 하나 더 필요해요
+이중 항혈소판 스텐트 응급:
+- kind: slider
+  words: [w-stop, w-both, w-antiplatelet, w-loopin, w-cardiology, w-proceed]
+  cue: "Colleague: \"He's on dual antiplatelets for a stent from two months ago, and stopping both worries me.\""
+  scale: ["Let's stop both as planned and move right on.", "Let's keep going and see how it goes.", "Let's loop in cardiology before we go on."]
+  answerAt: 2
+  why: 스텐트를 넣은 지 얼마 안 된 환자가 항혈소판제를 모두 끊으면 스텐트 혈전 위험이 커질 수 있어요. 진행하기 전에 심장내과를 포함해 함께 정하자고 요청해요. 끊을지 말지를 간호사가 정하지 않아요.
+  example: "Can we loop in cardiology before we proceed?"
+  exKo: 진행하기 전에 심장내과를 참여시킬 수 있을까요?
+- kind: context
+  words: [w-stent]
+  word: stent
+  ko: 스텐트
+  scenes:
+  - {who: 간호사 → 마취과 (가볍게), icon: speech, en: "Just a stent, nothing major — his antiplatelets can come off, right?", ok: false, fix: "He has a recent stent, so I'd like cardiology to weigh in before we stop anything."}
+  - {who: 간호사 → 마취과, icon: speech, en: "He had a drug-eluting stent placed just two months ago.", ok: true}
+  - {who: 차트 기록, icon: board, en: "Pt has recent coronary stent; on dual antiplatelets; cardiology to be looped in.", ok: true}
+  why: 뜻은 셋 다 '스텐트'예요. 최근 스텐트를 '별것 아니다'라고 하면서 약을 빼도 되느냐고 떠보면 위험이 가려져요. 최근 삽입했다는 사실을 말하고 심장내과의 의견을 요청해요.
+- kind: swap
+  words: [w-stop, w-both, w-antiplatelet, w-raise, w-risk, w-thrombosis]
+  who: 간호사 → 마취과 · 중단 위험을 전할 때
+  icon: speech
+  before: ["", "Stopping both is fine, it's just a precaution.", ""]
+  options: ["Stopping both is fine, it's just a precaution.", "Stopping both antiplatelets raises the risk of stent thrombosis.", "The stent doesn't matter that much anymore."]
+  answer: "Stopping both antiplatelets raises the risk of stent thrombosis."
+  notes: {"Stopping both antiplatelets raises the risk of stent thrombosis.": "위험이 무엇인지 구체적으로 말해 팀이 따져 볼 근거를 준다.", "Stopping both is fine, it's just a precaution.": "위험을 가볍게 만드는 말이라 사실과 다르다.", "The stent doesn't matter that much anymore.": "최근에 넣은 스텐트에는 맞지 않는 말이다."}
+  why: 위험은 줄이지도 부풀리지도 않고 구체적으로 말해요. 그래야 팀이 정확히 판단해요.
+  ko: 이중 항혈소판제를 중단하면 스텐트 혈전증 위험이 높아져요
+와파린 INR 위험 상승:
+- kind: slider
+  words: [w-inr, w-result, w-report, w-anesthesia, w-surgeon]
+  cue: "Lab: \"Her INR just resulted at 4.8.\""
+  scale: ["I'm telling anesthesia and the surgeon now.", "I'll mention it to someone at the end of the day.", "I'll cancel the case by myself right now."]
+  answerAt: 0
+  why: 와파린을 먹는 환자의 INR이 높게 나오면 출혈 위험이 커진다는 신호라 바로 보고해요. 수술을 미루거나 취소할지는 마취과와 집도의가 정하고, 간호사는 정하지 않아요.
+  example: "I'm reporting this to anesthesia and the surgeon now."
+  exKo: 지금 마취팀과 집도의께 이걸 보고할게요.
+- kind: context
+  words: [w-inr]
+  word: INR
+  ko: 국제표준화비율
+  scenes:
+  - {who: 차트 기록, icon: board, en: "INR 4.8 reported to anesthesia and surgeon.", ok: true}
+  - {who: 간호사 → 집도의 (가볍게), icon: speech, en: "INR is whatever, probably just a lab thing, so we can still go.", ok: false, fix: "Her INR just resulted at 4.8, and I'm reporting it to you now."}
+  - {who: 간호사 → 마취과, icon: speech, en: "Her INR just resulted at 4.8.", ok: true}
+  why: 뜻은 셋 다 'INR'이에요. 높게 나온 수치를 '아마 검사 문제, 그냥 진행해도 된다'고 가볍게 넘기면 위험한 수치가 묻혀요. 수치를 있는 그대로 전해요.
+- kind: swap
+  words: [w-talk, w-delay, w-case]
+  who: 간호사 → 마취과 · 수치를 보고한 뒤
+  icon: speech
+  before: ["", "The INR is high, so surgery is cancelled.", ""]
+  options: ["The INR is high, so surgery is cancelled.", "It's high, but I'm sure it's a lab error.", "Let's talk about whether to delay the case today."]
+  answer: "Let's talk about whether to delay the case today."
+  notes: {"Let's talk about whether to delay the case today.": "미룰지는 함께 상의하자고 해서 결정은 팀에 남긴다.", "The INR is high, so surgery is cancelled.": "간호사가 취소를 정하는 말이라 맞지 않다.", "It's high, but I'm sure it's a lab error.": "확인 없이 검사 오류로 단정하면 위험한 수치를 무시하게 된다."}
+  why: 위험한 수치를 보고한 뒤에는 단정하지 않고 팀과 상의하자는 말투가 맞아요.
+  ko: 오늘 수술 건을 지연할지 이야기해 봐요
+인슐린 펌프 오작동 고혈당:
+- kind: slider
+  words: [w-recheck, w-sugar, w-tell, w-team, w-rightaway]
+  cue: "Patient: \"My pump's been alarming all morning, and now my sugar reading is really high.\""
+  scale: ["Don't worry, it's just the pump acting up again.", "I'll recheck your sugar, then tell the team.", "I'll fix the pump myself right away."]
+  answerAt: 1
+  why: 펌프 경보와 높은 혈당은 확인이 먼저예요. 혈당을 다시 재고 팀에 바로 알려요. 펌프 설정을 간호사가 임의로 바꾸지 않고, 별것 아니라고 넘기지도 않아요.
+  example: "I'm going to recheck your sugar and tell the team right away."
+  exKo: 혈당을 재확인하고 바로 팀에 알릴게요.
+- kind: context
+  words: [w-alarm]
+  word: alarm
+  ko: 경보
+  scenes:
+  - {who: 환자에게, icon: me, en: "Tell me exactly what your pump alarm has been showing.", ok: true}
+  - {who: 차트 기록, icon: board, en: "Pump alarm reported by pt; sugar rechecked and team notified.", ok: true}
+  - {who: 환자에게 (가볍게 넘기며), icon: me, en: "That alarm is probably nothing; they go off all the time.", ok: false, fix: "Tell me what the alarm has been showing, so I can tell the team."}
+  why: 뜻은 셋 다 '펌프 경보'예요. 차트에는 보고 사실만 적지만, 환자가 아침 내내 울렸다고 하는 경보를 '아무것도 아니다'라고 하면 고혈당 원인을 놓쳐요. 무엇이 떴는지 묻고 팀에 전해요.
+- kind: swap
+  words: [w-check, w-sugar, w-report, w-number, w-team]
+  who: 간호사 → 환자 · 펌프 경보가 울릴 때
+  icon: me
+  before: ["", "Don't worry about the alarm, it's nothing.", ""]
+  options: ["I'll check your sugar again and report the new number to the team.", "Don't worry about the alarm, it's nothing.", "Just ignore it until someone comes."]
+  answer: "I'll check your sugar again and report the new number to the team."
+  notes: {"I'll check your sugar again and report the new number to the team.": "다시 재고 새 수치를 팀에 보고하겠다는 말이라 해야 할 일이 분명하다.", "Don't worry about the alarm, it's nothing.": "확인하지 않고 괜찮다고 하는 말이라 지킬 수 없다.", "Just ignore it until someone comes.": "경보를 무시하라는 말이라 고혈당을 놓칠 수 있다."}
+  why: 경보가 울릴 때는 안심시키는 말보다 다시 재고 보고하는 행동을 알려 줘요.
+  ko: 혈당을 다시 확인하고 새 수치를 팀에 보고할게요

@@ -1,0 +1,139 @@
+# 단어 수정 (A W1~W19). id -> 바꿀 필드. remove = word-remove.
+remove: [w-living, w-heart, w-bag, w-hard, w-count, w-case]
+words:
+  w-will:
+    en: living will
+    ipa: /ˌlɪvɪŋ ˈwɪl/
+    ko: 생전 유언장
+    cue: 살아 있는 동안 연명 치료를 어디까지 받을지 미리 적어 둔 문서 — 수술 전에 꼭 확인한다
+    distractorsEn: [living trust, last will]
+    distractorsKo: [사망 진단서, 입원 약정서]
+    chips: [[liv, ing], [will]]
+    decoyChips: [lev, wall]
+  w-gently:
+    distractorsEn: [jointly, generally]
+  w-anesthesia:
+    decoyChips: [amn, thy]
+    cue: 수술 동안 약으로 의식과 통증을 없애 두는 것 — 그 일을 맡은 팀을 부를 때도 쓴다
+  w-glass:
+    en: glasses
+    ipa: /ˈɡlæsɪz/
+    chips: [[glass, es]]
+    decoyChips: [gloss]
+    distractorsEn: [classes, grasses]
+    cue: 눈이 잘 보이도록 얼굴에 쓰는 도구 — 섬망을 막으려고 곁에 둔다
+  w-vital:
+    en: vitals
+    ipa: /ˈvaɪtəlz/
+    chips: [[vi, tals]]
+    decoyChips: [vee, tells]
+    distractorsEn: [vials, vitamins]
+  w-pressure:
+    ko: 압력
+    cue: 어떤 면을 누르는 힘 — 오래 눌린 피부, 혈관 속, 기도로 넣는 공기를 말할 때 두루 쓴다
+  w-quick:
+    example: She might feel a quick pinch, but it won't last long.
+    exKo: 따끔할 수 있지만 오래가지는 않을 거예요.
+  w-bleed:
+    en: bleeding
+    ipa: /ˈbliːdɪŋ/
+    chips: [[bleed, ing]]
+    decoyChips: [blend]
+    distractorsEn: [breeding, blending]
+  w-back:
+    ko: 뒤로·다시
+  w-consent:
+    ko: 동의하다
+    distractorsKo: [거부하다, 위임하다]
+  w-temperature:
+    ko: 온도·체온
+  w-gas:
+    ko: 호흡 가스
+  w-game:
+    cue: 무서운 준비 과정을 아이가 즐겁게 받아들이도록 꾸민 것 — 차례와 규칙이 있다
+  w-fast:
+    cue: 열이 빠져나가는 속도가 예상보다 크다고 할 때 — 비교급으로 자주 쓴다
+  w-drink:
+    cue: 물·주스처럼 목으로 넘기는 것 — 금식을 확인할 때 먹는 것과 짝지어 묻는다
+  w-brave:
+    distractorsEn: [brash, bare]
+    decoyChips: [brake]
+  w-shift:
+    distractorsEn: [sift, shrink]
+    decoyChips: [sift]
+  w-confusion:
+    decoyChips: [ken, tion]
+  w-decision:
+    decoyChips: [di, tion]
+  w-isolette:
+    decoyChips: [icy, let]
+    distractorsEn: [isolation, bassinet]
+  w-accurate:
+    decoyChips: [ak, cue]
+  w-steady:
+    decoyChips: [steed]
+  w-check:
+    distractorsEn: [chess, cheek]
+  w-unstable:
+    distractorsKo: [안정된, 느린]
+  w-wrap:
+    distractorsKo: [풀다, 데우다]
+  w-double:
+    distractorsKo: [빠지다, 바뀌다]
+  w-immediately:
+    distractorsKo: [천천히, 가끔]
+  w-bedside:
+    distractorsEn: [bedrest, bedsore]
+  w-page:
+    distractorsKo: [방문하다, 기다리다]
+  # W17 구 헤드워드
+  w-draw:
+    en: draw up
+    ipa: /ˌdrɔː ˈʌp/
+    chips: [[draw], [up]]
+    decoyChips: [drag]
+    distractorsEn: [dry up, drag up]
+  w-rate:
+    en: heart rate
+    ko: 심박수
+    ipa: /ˈhɑːrt ˌreɪt/
+    chips: [[heart], [rate]]
+    decoyChips: [heard, rare]
+    distractorsEn: [heart sound, heart rhythm]
+    distractorsKo: [호흡수, 혈압]
+    cue: 1분에 심장이 몇 번 뛰는지 — 빠르면 빈맥, 느리면 서맥
+  w-own:
+    en: on your own
+    ipa: /ˌɑn jʊr ˈoʊn/
+    chips: [["on"], [your], [own]]
+    decoyChips: [owe]
+    distractorsEn: [on your way, on your mark]
+  w-positive:
+    en: positive pressure
+    ko: 양압
+    ipa: /ˌpɑːzətɪv ˈprɛʃər/
+    chips: [[pos, i, tive], [pres, sure]]
+    decoyChips: [pas]
+    distractorsEn: [negative pressure, passive pressure]
+    distractorsKo: [음압, 저압]
+    cue: 숨을 쉬게 할 때 공기를 폐 쪽으로 밀어 넣는 방향의 압력
+# W19 두 오답이 모두 품사가 달랐던 단어의 distractorsEn
+w19:
+  w-tell: [yell, spell]
+  w-close: [apart, aside]
+  w-write: [wipe, wire]
+  w-back: [ahead, away]
+  w-pull: [poll, push]
+  w-fine: [faint, firm]
+  w-eat: [heat, seat]
+  w-allow: [allot, avow]
+  w-calm: [clammy, plain]
+  w-soft: [sore, stiff]
+  w-cancel: [conceal, counsel]
+  w-warm: [worn, wary]
+  w-fresh: [frail, fierce]
+  w-high: [shy, dry]
+  w-shut: [shout, shun]
+  w-magic: [manic, tragic]
+  w-routine: [rough, remote]
+  w-skin: [skill, scan]

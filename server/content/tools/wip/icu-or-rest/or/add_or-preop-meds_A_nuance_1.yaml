@@ -1,0 +1,168 @@
+항응고제 종류 확인:
+- kind: slider
+  words: [w-need, w-exact, w-goback]
+  cue: "Patient: \"I take a blood thinner every morning, but I couldn't tell you the exact name.\""
+  scale: ["Do you maybe remember the name at all?", "It would be nice to know the name soon.", "I need the exact name before you go."]
+  answerAt: 2
+  why: 이름을 모르면 어떤 약이 몸에 남아 있는지 알 수 없어서, 수술실에 들어가기 전에 꼭 필요하다는 점을 분명하게 말해요. '기억나세요?'처럼 흐리게 물으면 환자가 그냥 넘겨 버려요. 필요성은 분명히 말하되 다그치지는 않아요.
+  example: "I need the exact name before you go back to surgery."
+  exKo: 수술실로 들어가시기 전에 정확한 이름이 필요해요.
+- kind: context
+  words: [w-need]
+  word: need
+  ko: 필요하다
+  scenes:
+  - {who: 환자에게 (다그치며), icon: me, en: "You need to remember the name right now, or we can't go on.", ok: false, fix: "I need the exact name, so let's look at the pill bottle or your list together."}
+  - {who: 환자에게, icon: me, en: "I need the exact name before you go back, so let's check the pill bottle.", ok: true}
+  - {who: 차트 기록, icon: board, en: "Pt needs exact blood thinner name verified before OR.", ok: true}
+  why: 뜻은 셋 다 '꼭 필요하다'예요. 차트에는 짧게 써도 되고 환자에게는 필요성을 말해도 되지만, 기억 안 나는 환자를 '지금 기억 못 하면 못 간다'고 몰아세우면 위축돼요. 같이 찾아보자고 말해요.
+- kind: swap
+  words: [w-tell, w-pillbottle, w-medlist]
+  who: 간호사 → 환자 · 약 이름이 가물가물할 때
+  icon: me
+  before: ["", "What's the blood thinner? You must know it.", ""]
+  options: ["What's the blood thinner? You must know it.", "Do you have the pill bottle or a medication list with you?", "I'll just guess from your pills, no need to tell me."]
+  answer: "Do you have the pill bottle or a medication list with you?"
+  notes: {"Do you have the pill bottle or a medication list with you?": "기억에 기대지 않고 약병이나 목록을 보며 정확한 이름을 찾게 한다. 환자도 부담이 적다.", "What's the blood thinner? You must know it.": "모른다는 환자를 탓하는 말투라 위축시킨다.", "I'll just guess from your pills, no need to tell me.": "간호사가 알약 모양으로 추측하는 건 안전하지 않다. 이름은 확인해서 적어야 한다."}
+  why: 이름이 기억나지 않으면 약병이나 복용약 목록이 가장 믿을 만한 단서예요. 추측하지 말고 확인해서 적어요.
+  ko: 약병이나 복용약 목록을 가지고 계신가요?
+마지막 복용 시각 확인:
+- kind: slider
+  words: [w-sure, w-last, w-meal]
+  cue: "Patient: \"I think it was yesterday morning, but I'm not totally sure.\""
+  scale: ["Let's narrow it down with your last meal.", "Please just guess the hour for me, any hour.", "Please be certain and give me the minute."]
+  answerAt: 0
+  why: 확실하지 않은 환자에게 시각을 찍어 달라고 하거나 분 단위까지 확신하라고 하면 틀린 기록이 남기 쉬워요. 식사나 일과 같은 다른 단서로 시각을 좁혀 가며 기억하는 만큼만 정확히 적어요.
+  example: "If you're not sure, think about your last meal too."
+  exKo: 확실하지 않으시면 마지막 식사도 함께 떠올려 보세요.
+- kind: context
+  words: [w-last]
+  word: last
+  ko: 마지막의
+  scenes:
+  - {who: 환자에게, icon: me, en: "When did you take your last dose of the blood thinner?", ok: true}
+  - {who: 환자에게 (몰아붙이듯), icon: me, en: "Your last dose. Last one. When? Come on, I need it now.", ok: false, fix: "When was your last dose? Take your time — even a rough time helps."}
+  - {who: 차트 기록, icon: board, en: "Last dose: pt reports yesterday AM, unsure of exact time.", ok: true}
+  why: 뜻은 셋 다 '마지막 복용'이에요. 차트에는 환자가 한 말과 불확실하다는 점까지 그대로 적지만, 환자에게 단어를 끊어 재촉하면 더 헷갈려요. 천천히 묻고 대략적인 시각도 도움이 된다고 말해요.
+- kind: swap
+  words: [w-sure, w-think, w-meal]
+  who: 간호사 → 환자 · 기억이 확실치 않을 때
+  icon: me
+  before: ["", "Think harder, you must remember.", ""]
+  options: ["Think harder, you must remember.", "Just give me any time, it doesn't matter.", "If you're not sure, think about your last meal too."]
+  answer: "If you're not sure, think about your last meal too."
+  notes: {"If you're not sure, think about your last meal too.": "식사 같은 다른 사건에 기대어 시각을 좁히게 도와준다. 환자가 스스로 떠올릴 수 있다.", "Think harder, you must remember.": "기억을 압박해 불안만 키우고 더 부정확해질 수 있다.", "Just give me any time, it doesn't matter.": "마지막 복용 시각은 수술 팀이 보는 정보라 아무 시각이나 적으면 안 된다."}
+  why: 기억이 흐릴 때는 압박하지 말고 다른 단서로 시각을 좁혀요. 아무 시각이나 적지는 않아요.
+  ko: 확실하지 않으시면 마지막 식사도 떠올려 보세요
+경구 혈당약 중단 확인:
+- kind: slider
+  words: [w-plan, w-skip, w-diabetespill]
+  cue: "Patient: \"The office told me to skip my diabetes pills this morning — did I do that right?\""
+  scale: ["Yes, you did exactly the right thing.", "Let me check what you were told.", "No, you should have taken the pills."]
+  answerAt: 1
+  why: 당뇨약을 수술 당일 끊는지는 지시에 달려 있어서, 간호사는 확인하기 전에 맞다거나 틀렸다고 단정하지 않아요. 받은 지시를 확인한 다음 말해 줘요.
+  example: "Let's check which pills you're supposed to hold on surgery day."
+  exKo: 수술 당일에 어떤 약을 중단해야 하는지 확인해 봐요.
+- kind: context
+  words: [w-skip]
+  word: skip
+  ko: 거르다
+  scenes:
+  - {who: 환자에게, icon: me, en: "Did you skip your diabetes pills this morning, as the office told you?", ok: true}
+  - {who: 차트 기록, icon: board, en: "Pt skipped oral diabetes meds this AM per instructions.", ok: true}
+  - {who: 환자에게 (겁주듯), icon: me, en: "You skipped the pills? I hope that didn't ruin everything.", ok: false, fix: "Thanks for telling me you skipped them. Let me check that against your instructions."}
+  why: 뜻은 셋 다 '약을 걸렀다'예요. 차트에는 사실만 적지만, 환자가 지시대로 했는데도 '다 망쳤을까 봐'라고 하면 겁만 줘요. 고마움을 먼저 말하고 지시와 대조해요.
+- kind: swap
+  words: [w-check, w-pill, w-surgery]
+  who: 간호사 → 환자 · 약을 먹었는지 확인할 때
+  icon: me
+  before: ["", "Did you mess up your pills this morning?", ""]
+  options: ["Let's check which pills you're supposed to hold on surgery day.", "Did you mess up your pills this morning?", "I'm sure you did it fine, so there's no need to check."]
+  answer: "Let's check which pills you're supposed to hold on surgery day."
+  notes: {"Let's check which pills you're supposed to hold on surgery day.": "함께 확인하자는 말이라 환자를 탓하지 않고 지시와 대조하게 된다.", "Did you mess up your pills this morning?": "처음부터 실수했다고 가정하는 말이라 환자가 방어적이 된다.", "I'm sure you did it fine, so there's no need to check.": "확인 없이 괜찮다고 넘기면 놓친 약을 못 잡는다."}
+  why: 약 복용 확인은 환자를 탓하지 않고 지시와 함께 맞춰 보는 태도로 해요. 괜찮을 거라고 넘기지도 않아요.
+  ko: 수술 당일에 어떤 약을 중단해야 하는지 확인해 봐요
+수술일 인슐린 조정:
+- kind: slider
+  words: [w-insulin, w-unit, w-compare, w-order]
+  cue: "Patient: \"I took a smaller dose than usual — maybe about half.\""
+  scale: ["Don't worry, whatever you took is just fine.", "I'll write down what you took this morning.", "I'll record the units and check the order."]
+  answerAt: 2
+  why: 인슐린은 실제로 맞은 단위를 정확히 적고 지시와 대조해야 해요. 얼마나 줄이는 게 맞는지는 처방의 몫이라 간호사가 '괜찮다'고 하지 않고, 어긋나면 보고해요.
+  example: "That matches the reduced dose your doctor ordered."
+  exKo: 그건 의사 선생님이 지시하신 줄인 용량과 일치해요.
+- kind: context
+  words: [w-dose]
+  word: dose
+  ko: 용량
+  scenes:
+  - {who: 환자에게 (단정하며), icon: me, en: "Your dose was wrong. You gave yourself too little, plain and simple.", ok: false, fix: "Let's look at the dose you took and compare it with your orders."}
+  - {who: 환자에게, icon: me, en: "Did you take your usual dose, or a smaller one?", ok: true}
+  - {who: 차트 기록, icon: board, en: "Pt took reduced insulin dose this AM; compared with order.", ok: true}
+  why: 뜻은 셋 다 '용량'이에요. 맞았는지는 지시와 대조해 봐야 아는 거라, 확인 전에 '틀렸다'고 단정하면 환자를 탓하는 말이 돼요. 먼저 대조하자고 해요.
+- kind: swap
+  words: [w-tell, w-exactly, w-unit]
+  who: 간호사 → 환자 · 용량이 지시와 다를 수 있을 때
+  icon: me
+  before: ["", "That doesn't look right, you took the wrong amount.", ""]
+  options: ["That doesn't look right, you took the wrong amount.", "Tell me exactly how many units you gave yourself.", "Don't worry about the units, it's close enough."]
+  answer: "Tell me exactly how many units you gave yourself."
+  notes: {"Tell me exactly how many units you gave yourself.": "정확한 단위를 물어 기록과 지시 대조의 바탕을 만든다.", "That doesn't look right, you took the wrong amount.": "확인 전에 틀렸다고 단정해 환자를 탓하게 된다.", "Don't worry about the units, it's close enough.": "인슐린 단위는 정확히 알아야 하므로 대충 넘기면 안 된다."}
+  why: 인슐린은 실제로 맞은 단위를 정확히 들어야 대조할 수 있어요. 먼저 묻고, 판단은 지시와 비교한 뒤에 해요.
+  ko: 정확히 몇 단위를 스스로 놓으셨는지 말씀해 주세요
+항혈소판제 복용 확인:
+- kind: slider
+  words: [w-aspirin, w-bloodthinning, w-take]
+  cue: "Patient: \"It's just a baby aspirin — that's not a real blood thinner, right?\""
+  scale: ["Baby aspirin counts too, so I'll note it.", "It's probably fine, so we can skip it for now.", "It's nothing, so you can ignore it completely."]
+  answerAt: 0
+  why: 소량 아스피린도 혈소판에 작용하는 약이라 먹고 있다는 사실과 마지막 복용 시각을 팀이 알아야 해요. 계속할지 끊을지는 처방하는 쪽이 정하니, 간호사는 가볍게 넘기지 않고 적어서 전해요.
+  example: "Do you take aspirin or any other blood-thinning pill?"
+  exKo: 아스피린이나 다른 항혈소판제를 복용하시나요?
+- kind: context
+  words: [w-aspirin]
+  word: aspirin
+  ko: 아스피린
+  scenes:
+  - {who: 환자에게, icon: me, en: "Do you take aspirin or any other blood-thinning pill?", ok: true}
+  - {who: 환자에게 (가볍게 넘기며), icon: me, en: "Oh, just an aspirin? That barely counts.", ok: false, fix: "Baby aspirin counts too, so I'd like to write down when you last took your aspirin."}
+  - {who: 차트 기록, icon: board, en: "Pt takes daily baby aspirin; last aspirin dose time documented.", ok: true}
+  why: 뜻은 셋 다 '아스피린'이에요. 차트에는 간결히 적지만, 환자가 말한 약을 '별것 아니다'라고 하면 다음부터 말하지 않게 돼요. 소량도 중요하다고 알려 줘요.
+- kind: swap
+  words: [w-people, w-heart, w-pain]
+  who: 간호사 → 환자 · 약을 먹는 이유를 물을 때
+  icon: me
+  before: ["", "Why would you take that? Are you sick?", ""]
+  options: ["Why would you take that? Are you sick?", "That's only a painkiller, so it doesn't matter here.", "Some people take it for their heart, not for pain."]
+  answer: "Some people take it for their heart, not for pain."
+  notes: {"Some people take it for their heart, not for pain.": "아스피린이 통증약만은 아니라고 알려 주어 환자가 복용 이유를 편하게 말하게 한다.", "Why would you take that? Are you sick?": "먹는 이유를 캐묻는 말투라 환자가 방어적이 된다.", "That's only a painkiller, so it doesn't matter here.": "사실과 다르다. 심장이나 혈관 때문에 먹는 경우도 있고, 수술 전에는 중요하다."}
+  why: 아스피린은 통증 때문만이 아니라 심장 때문에도 먹어요. 이유를 부드럽게 물으면 환자가 정확히 말해 줘요.
+  ko: 어떤 분들은 통증이 아니라 심장 때문에 이걸 드세요
+입실 전 혈당 측정:
+- kind: slider
+  words: [w-poke, w-finger, w-feel]
+  cue: "Patient: \"I hate needles. Is this going to hurt?\""
+  scale: ["It won't hurt at all, not even a little bit.", "You'll feel a quick poke on your finger.", "It will hurt a lot, but it's over very fast."]
+  answerAt: 1
+  why: 전혀 안 아프다는 말은 지킬 수 없는 약속이고, 많이 아프다는 말은 겁을 줘요. 짧게 따끔하다고 있는 그대로 말하면 환자가 마음의 준비를 해요.
+  example: "You'll feel a quick little poke on your finger."
+  exKo: 손가락에 살짝 콕 찌르는 느낌이 있을 거예요.
+- kind: context
+  words: [w-number]
+  word: number
+  ko: 수치
+  scenes:
+  - {who: 환자에게, icon: me, en: "Your number looks good — let me tell you what it is.", ok: true}
+  - {who: 차트 기록, icon: board, en: "Pre-op number documented and reported to the team.", ok: true}
+  - {who: 환자에게 (겁주듯), icon: me, en: "Your number is not good. Your number is scary.", ok: false, fix: "Let me tell you your number and what it means for today."}
+  why: 뜻은 셋 다 '측정 수치'예요. 팀에는 짧게 전해도 되지만, 환자에게 수치가 '무섭다'고만 하면 불안만 커져요. 수치를 알려 주고 그게 무슨 뜻인지 풀어 줘요.
+- kind: swap
+  words: [w-number, w-tell, w-look]
+  who: 간호사 → 환자 · 혈당 결과를 알릴 때
+  icon: me
+  before: ["", "Never mind the number, it's not for you.", ""]
+  options: ["Your number looks good — let me tell you what it is.", "Never mind the number, it's not for you.", "The result is in the chart, so ask someone else."]
+  answer: "Your number looks good — let me tell you what it is."
+  notes: {"Your number looks good — let me tell you what it is.": "결과를 숨기지 않고 직접 알려 준다. 환자가 자기 상태를 알게 된다.", "Never mind the number, it's not for you.": "환자 본인의 수치를 알려 주지 않는 말이라 무시당한다고 느낀다.", "The result is in the chart, so ask someone else.": "책임을 떠넘기는 말이라 환자가 답을 못 얻는다."}
+  why: 환자 본인의 수치는 간호사가 직접 알려 줄 수 있어요. 숨기거나 남에게 미루지 않아요.
+  ko: 수치가 좋아 보이네요 — 뭔지 말씀드릴게요
