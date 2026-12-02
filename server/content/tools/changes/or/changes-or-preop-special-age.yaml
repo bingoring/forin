@@ -1,0 +1,626 @@
+theme: or-preop-special-age
+changes:
+- kind: word-remove
+  id: w-name
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(name); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-today
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(today); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-morning
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(morning); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-minute
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(minute); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-room
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(room); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-door
+  why: 간호사가 이미 아는 쉬운 말(isolette door의 door)이고 같은 문장에 배울 말이 많다; 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-arm
+  why: 간호사가 이미 아는 쉬운 신체 부위 말이고 두 문장 모두 다른 단어가 더 배울 만하다; 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-age
+  why: 간호사가 이미 아는 쉬운 말이고 같은 문장에 dose·calculate·weight가 있다; 어느 문장도 태그하지 않게 됐다
+- kind: word
+  id: w-dry
+  fields:
+  - ko
+  why: 문장은 'he's dry'(탈수 상태)인데 ko '건조한'은 피부가 마른 것으로 읽힌다
+- kind: word
+  id: w-double
+  fields:
+  - ko
+  why: 문장은 'gets missed or doubled'(약이 중복되다)인데 ko '두 번'은 맞지 않는다
+- kind: word
+  id: w-bleed
+  fields:
+  - ko
+  - en
+  - ipa
+  why: '문장은 ''bleeding risk''(출혈 위험)인데 ko ''출혈되다''는 어색하다 / A·B 검토 반영: 동사 bleed 헤드워드에 명사 뜻이 붙어 있어 bleeding으로'
+- kind: word
+  id: w-numb
+  fields:
+  - ko
+  why: 문장은 'numbing cream'(감각을 둔하게 하는 크림)인데 ko '마비시키다'는 근육 마비로 읽힌다
+- kind: word
+  id: w-apply
+  fields:
+  - ko
+  why: 16-0 'apply positive pressure'(적용하다)와 14-2 'applies'가 있어 '적용되다'보다 '적용하다'가 두 문장에 맞는다
+- kind: word
+  id: w-file
+  fields:
+  - ko
+  why: w-record와 ko(기록)가 같아 듣고 뜻 고르기에서 정답이 둘이 된다. 문장은 on file(보관된 기록)
+- kind: word
+  id: w-temp
+  fields:
+  - ko
+  why: w-temperature와 ko(체온)가 같아 정답이 둘이 된다. temp는 체온의 줄임말
+- kind: sentence
+  situation: 소아 보호자 동반 안내
+  index: 1
+  fields:
+  - words
+  why: 뺌 w-room — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 노인 피부 상태 사정
+  index: 4
+  fields:
+  - words
+  why: 뺌 w-arm — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 소아 체중 기준 준비
+  index: 4
+  fields:
+  - words
+  - en
+  - ko
+  - chunks
+  why: '뺌 w-age — 너무 쉬운 단어 정리 / A·B 검토 반영: ''모든 아이·나이가 아니라'' 단정 — 대부분 체중 기준이지만 연령 등을 쓰는 약도 있음'
+- kind: sentence
+  situation: 노인 인지 상태 확인
+  index: 0
+  fields:
+  - words
+  why: 뺌 w-name, w-today — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 노인 인지 상태 확인
+  index: 3
+  fields:
+  - words
+  why: 뺌 w-today — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 노인 다약제 정리
+  index: 1
+  fields:
+  - words
+  why: 뺌 w-morning — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 소아 정맥로 확보 배려
+  index: 2
+  fields:
+  - words
+  why: 뺌 w-quick; 더함 w-quickly — 'as quickly and gently'의 quickly는 부사라 헤드워드 quick(빠른)과 맞지 않아 부사 단어 quickly로 바꿔 태그한다
+- kind: sentence
+  situation: 소아 정맥로 확보 배려
+  index: 3
+  fields:
+  - words
+  - en
+  - ko
+  - chunks
+  why: '뺌 w-minute — 너무 쉬운 단어 정리 / A·B 검토 반영: 국소 마취 크림은 효과가 나기까지 30~60분 — ''몇 분''은 틀림'
+- kind: sentence
+  situation: 소아 연령별 설명법
+  index: 3
+  fields:
+  - words
+  why: 뺌 w-arm — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 노인 사전연명의향 확인
+  index: 1
+  fields:
+  - words
+  why: 뺌 w-today — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 노인 사전연명의향 확인
+  index: 2
+  fields:
+  - words
+  why: 뺌 w-will — 'The team will discuss'의 will은 조동사라 헤드워드 will(유언장)과 맞지 않아 태그를 뺀다
+- kind: sentence
+  situation: 노인 응급 인지저하 동의
+  index: 4
+  fields:
+  - words
+  - en
+  - ko
+  - chunks
+  why: '뺌 w-minute — 너무 쉬운 단어 정리 / A·B 검토 반영: 같은 상황 context가 every minute counts를 재촉으로 가르침, 내내 곁을 지킬 수 없음'
+- kind: sentence
+  situation: 노쇠 환자 수술 위험 재논의
+  index: 4
+  fields:
+  - words
+  why: 뺌 w-push — 'push him into a bad outcome'의 push는 몰아가다라 헤드워드 push(투여하다)와 맞지 않아 태그를 뺀다
+- kind: sentence
+  situation: 미숙아 체온 위기
+  index: 0
+  fields:
+  - words
+  - ko
+  why: '뺌 w-room — 너무 쉬운 단어 정리 / A·B 검토 반영: 장소는 수술실(OR 4)이라 병실이 아님'
+- kind: sentence
+  situation: 미숙아 체온 위기
+  index: 2
+  fields:
+  - words
+  why: 뺌 w-minute — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 미숙아 체온 위기
+  index: 3
+  fields:
+  - words
+  - chunks
+  why: '뺌 w-minute — 너무 쉬운 단어 정리 / A·B 검토 반영: 구 경계에서 끊도록 chunks 정리'
+- kind: sentence
+  situation: 미숙아 체온 위기
+  index: 4
+  fields:
+  - words
+  - en
+  - ko
+  - chunks
+  why: '뺌 w-door — 너무 쉬운 단어 정리 / A·B 검토 반영: 마취과 의사에게 명령하는 말 — 하겠다는 말로'
+- kind: word
+  id: w-back
+  fields:
+  - ko
+  why: 도로(길)로 읽혀 뒤로·다시로
+- kind: word
+  id: w-pressure
+  fields:
+  - ko
+  why: positive·blood·pressure points 모두 '압력'
+- kind: word
+  id: w-calculate
+  fields:
+  - example
+  why: 바뀐 문장 예문에 맞춤 (example)
+- kind: word
+  id: w-own
+  fields:
+  - en
+  - ipa
+  why: 구 헤드워드 on your own
+- kind: word
+  id: w-quick
+  fields:
+  - example
+  why: 예문이 태그를 뺀 9.2라 9.4로 바꿈
+- kind: word
+  id: w-glass
+  fields:
+  - en
+  - ipa
+  why: 안경은 복수 glasses (단수 glass는 유리)
+- kind: word
+  id: w-sudden
+  fields:
+  - example
+  why: 바뀐 문장 예문에 맞춤 (example)
+- kind: word
+  id: w-confusion
+  fields:
+  - example
+  why: 바뀐 문장 예문에 맞춤 (example)
+- kind: word
+  id: w-temperature
+  fields:
+  - ko
+  - example
+  why: 실내·보온기 온도에도 쓰임
+- kind: word
+  id: w-will
+  fields:
+  - en
+  - ko
+  - ipa
+  why: will(유언장)과 living will(사전의료지시서)은 다른 문서 — 구 헤드워드 living will로 합침
+- kind: word
+  id: w-consent
+  fields:
+  - ko
+  why: 15.0은 동사 consent
+- kind: word
+  id: w-positive
+  fields:
+  - en
+  - ko
+  - ipa
+  why: 구 헤드워드 positive pressure(양압)
+- kind: word
+  id: w-draw
+  fields:
+  - en
+  - ipa
+  why: 구 헤드워드 draw up (16.1 drawn up, 18.0 draw up)
+- kind: word
+  id: w-push
+  fields:
+  - example
+  why: 바뀐 문장 예문에 맞춤 (example)
+- kind: word
+  id: w-lab
+  fields:
+  - example
+  why: 바뀐 문장 예문에 맞춤 (example)
+- kind: word
+  id: w-score
+  fields:
+  - example
+  why: 바뀐 문장 예문에 맞춤 (example)
+- kind: word
+  id: w-rate
+  fields:
+  - en
+  - ko
+  - ipa
+  why: heart rate 한 구 헤드워드로 (w-heart 삭제)
+- kind: word
+  id: w-vital
+  fields:
+  - en
+  - ipa
+  - example
+  why: 활력징후는 복수 명사 vitals
+- kind: word
+  id: w-recheck
+  fields:
+  - example
+  why: 바뀐 문장 예문에 맞춤 (example)
+- kind: word
+  id: w-gas
+  fields:
+  - ko
+  why: 데운 호흡 가스
+- kind: word
+  id: w-grab
+  fields:
+  - example
+  why: 바뀐 문장 예문에 맞춤 (example)
+- kind: word
+  id: w-shut
+  fields:
+  - example
+  why: 바뀐 문장 예문에 맞춤 (example)
+- kind: word
+  id: w-isolette
+  fields:
+  - example
+  why: 바뀐 문장 예문에 맞춤 (example)
+- kind: word-remove
+  id: w-living
+  why: 구 헤드워드 w-will(living will)로 합쳐 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-heart
+  why: heart rate 한 구(w-rate)로 합쳐 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-bag
+  why: 16.4를 간호사 역할 문장으로 바꿔 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-hard
+  why: 16.4를 간호사 역할 문장으로 바꿔 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-count
+  why: 15.4를 바꿔 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-case
+  why: 12.4를 바꿔 어느 문장도 태그하지 않게 됐다
+- kind: sentence
+  situation: 노인 청력 고려 소통
+  index: 4
+  fields:
+  - chunks
+  why: 구 경계에서 끊도록 chunks 정리
+- kind: sentence
+  situation: 노인 청력 고려 소통
+  index: 5
+  fields:
+  - chunks
+  why: 구 경계에서 끊도록 chunks 정리
+- kind: sentence
+  situation: 소아 보호자 동반 안내
+  index: 3
+  fields:
+  - chunks
+  why: 구 경계에서 끊도록 chunks 정리
+- kind: sentence
+  situation: 소아 보호자 동반 안내
+  index: 4
+  fields:
+  - chunks
+  why: 구 경계에서 끊도록 chunks 정리
+- kind: sentence
+  situation: 노인 피부 상태 사정
+  index: 3
+  fields:
+  - chunks
+  why: 구 경계에서 끊도록 chunks 정리
+- kind: sentence
+  situation: 소아 체중 기준 준비
+  index: 3
+  fields:
+  - chunks
+  why: 구 경계에서 끊도록 chunks 정리
+- kind: sentence
+  situation: 소아 분리 불안 완화
+  index: 3
+  fields:
+  - ko
+  - chunks
+  why: do better는 더 잘 견디다 / 구 경계
+- kind: sentence
+  situation: 소아 정맥로 확보 배려
+  index: 4
+  fields:
+  - chunks
+  why: 구 경계에서 끊도록 chunks 정리
+- kind: sentence
+  situation: 노인 섬망 위험 선별
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 동명사 주어에 소유격 없는 딱딱한 문장
+- kind: sentence
+  situation: 소아 최근 감염·접종 확인
+  index: 4
+  fields:
+  - chunks
+  why: 구 경계에서 끊도록 chunks 정리
+- kind: sentence
+  situation: 노인 저체온 취약성
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 환자에게 the case는 직원끼리 쓰는 말, 수술 중 체온 감시는 팀
+- kind: sentence
+  situation: 소아 연령별 설명법
+  index: 0
+  fields:
+  - ko
+  why: 7세 아이에게 하는 말이라 반말로
+- kind: sentence
+  situation: 소아 연령별 설명법
+  index: 1
+  fields:
+  - ko
+  why: 7세 아이에게 하는 말이라 반말로
+- kind: sentence
+  situation: 노인 사전연명의향 확인
+  index: 0
+  fields:
+  - words
+  why: 구 경계에서 끊도록 chunks 정리
+- kind: sentence
+  situation: 소아 유도 중 후두경련 위험
+  index: 0
+  fields:
+  - words
+  why: 구 경계에서 끊도록 chunks 정리
+- kind: sentence
+  situation: 소아 유도 중 후두경련 위험
+  index: 1
+  fields:
+  - ko
+  why: 수동태 문장에 간호사가 뽑았다는 ko가 맞지 않음
+- kind: sentence
+  situation: 소아 유도 중 후두경련 위험
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 마취과 의사에게 근이완제 투여·세게 백 환기를 지시하는 말 — 투여 시각을 기록하겠다는 간호사 역할 문장으로
+- kind: sentence
+  situation: 노쇠 환자 수술 위험 재논의
+  index: 1
+  fields:
+  - ko
+  why: 재평가는 외과의가 함 — 부탁하는 꼴로
+- kind: sentence
+  situation: 노쇠 환자 수술 위험 재논의
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 검사 수치가 서류 위 숫자라 'worse than on paper'가 말이 안 됨
+- kind: sentence
+  situation: 소아 급성 탈수·저혈량
+  index: 1
+  fields:
+  - words
+  why: 구 경계에서 끊도록 chunks 정리
+- kind: sentence
+  situation: 소아 급성 탈수·저혈량
+  index: 3
+  fields:
+  - words
+  why: 구 경계에서 끊도록 chunks 정리
+- kind: sentence
+  situation: 소아 급성 탈수·저혈량
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 마취과 의사에게 재확인을 지시하는 말, he's bolused는 은어
+- kind: sentence
+  situation: 소아 유도 중 후두경련 위험
+  index: 0
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): I''ll apply positive pressure and jaw thrust now → I''m ready to help with positive pressure and jaw thrust.(상대 마취과 의사가 기도를 잡고 있는데 간호사가 양압 환기·턱 밀어올리기를 하겠다고 함 — 마취과 몫의 처치는 돕는 꼴로; 검토 A K1); −w-apply 태그(14.2에 남음), +w-ready·w-help 태그'
+- kind: word
+  id: w-positive
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): 예문을 바꾼 문장으로'
+- kind: word
+  id: w-jaw
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): 예문을 바꾼 문장으로'
+- kind: word
+  id: w-thrust
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): 예문을 바꾼 문장으로'
+- kind: sentence
+  situation: 노쇠 환자 수술 위험 재논의
+  index: 2
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): I want anesthesia to weigh in on this plan → I want the whole team to weigh in on this plan.(상대 마취과 의사 앞에서 ''마취과''를 3인칭으로 부름; 검토 A K2); −w-anesthesia 태그(5.2·6.2·11.4·19.2에 남음), +w-team 태그'
+- kind: word
+  id: w-plan
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): 예문을 바꾼 문장으로'
+- kind: word
+  id: w-apply
+  fields:
+  - ko
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): 16.0을 돕는 꼴로 바꿔 apply는 14.2 ''how this applies''(적용되다)에만 남음 — ko를 정본 값 ''적용되다''로 되돌림(검토 A W18)'
+- kind: sentence
+  situation: 소아 보호자 동반 안내
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(I''ll walk you / through what / to expect / in the room) → I''ll / walk you through / what to expect / in the room — 문장은 그대로'
+- kind: sentence
+  situation: 노인 피부 상태 사정
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(I''m checking / your skin / for any fragile / or bruised areas) → I''m checking / your skin / for / any fragile or bruised areas — 문장은 그대로'
+- kind: sentence
+  situation: 소아 금식 시간 안내
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(Clear liquids / and solids have / different cutoff times) → Clear liquids and solids / have / different cutoff times — 문장은 그대로'
+- kind: sentence
+  situation: 노인 다약제 정리
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(Let''s go / through each / medication / one at a time) → Let''s / go through / each medication / one at a time — 문장은 그대로'
+- kind: sentence
+  situation: 노인 다약제 정리
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(I''ll flag / any that could / interact with anesthesia) → I''ll flag / any / that could interact / with anesthesia — 문장은 그대로'
+- kind: sentence
+  situation: 소아 분리 불안 완화
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(We can bring / his favorite / toy / into the room) → We / can bring / his favorite toy / into the room — 문장은 그대로'
+- kind: sentence
+  situation: 소아 분리 불안 완화
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(You''ll stay right / beside him / until he''s asleep) → You''ll stay / right beside him / until he''s asleep — 문장은 그대로'
+- kind: sentence
+  situation: 소아 분리 불안 완화
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(Let''s make this / feel like / a calm / , / safe game / for him) → Let''s make this / feel like / a calm, safe game / for him — 문장은 그대로'
+- kind: sentence
+  situation: 노인 섬망 위험 선별
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(We''ll take steps / to lower / the risk / of delirium) → We''ll / take steps / to lower / the risk of delirium — 문장은 그대로'
+- kind: sentence
+  situation: 노인 섬망 위험 선별
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(Keeping your glasses / and hearing aids / nearby helps) → Keeping / your glasses and hearing aids / nearby / helps — 문장은 그대로'
+- kind: sentence
+  situation: 소아 연령별 설명법
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(You''ll take a nap / and wake up / when it''s / all done) → You''ll take a nap / and wake up / when / it''s all done — 문장은 그대로'
+- kind: sentence
+  situation: 노인 사전연명의향 확인
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(Thank you / for telling me / about your / living will) → Thank you / for telling me / about / your living will — 문장은 그대로'
+- kind: sentence
+  situation: 노인 사전연명의향 확인
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(Let''s make sure / your wishes / are on / the record / for today) → Let''s make sure / your wishes / are / on the record / for today — 문장은 그대로'
+- kind: sentence
+  situation: 소아 유도 중 후두경련 위험
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(Succinylcholine is / drawn up / and ready) → Succinylcholine / is drawn up / and ready — 문장은 그대로'
+- kind: sentence
+  situation: 소아 유도 중 후두경련 위험
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(I''m calling / for backup / and the difficult airway / cart) → I''m calling / for backup / and / the difficult airway cart — 문장은 그대로'
+- kind: sentence
+  situation: 소아 급성 탈수·저혈량
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(Let''s hold / induction / until his volume / improves) → Let''s hold / induction / until / his volume improves — 문장은 그대로'
+- kind: sentence
+  situation: 노인 심혈관 불안정 도착
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(I''m getting / a fresh set / of vitals / and an EKG) → I''m getting / a fresh set of vitals / and / an EKG — 문장은 그대로'
+- kind: sentence
+  situation: 미숙아 체온 위기
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(I''m raising / the room and warmer / temperature now) → I''m raising / the room and warmer temperature / now — 문장은 그대로'
+- kind: sentence
+  situation: 미숙아 체온 위기
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(Let''s wrap her / and use / warmed fluids / and gases) → Let''s / wrap her / and use / warmed fluids and gases — 문장은 그대로'
