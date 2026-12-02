@@ -440,3 +440,164 @@ changes:
   fields:
   - example
   why: 예문으로 쓰던 8.3을 고쳐 20.0 문장으로
+- kind: sentence
+  situation: 와파린 INR 위험 상승
+  index: 2
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): I''m reporting this to anesthesia and the surgeon now → I''m reporting this to anesthesia now as well.(persona가 집도의 — 상대 앞에서 the surgeon을 3인칭으로; 검토 A K1); −w-surgeon 태그(상황 19에서 빠짐, 은행에는 11.4·14.4로 남음)'
+- kind: sentence
+  situation: 와파린 INR 위험 상승
+  index: 1
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): That''s too high to proceed safely today → I''m worried that''s too high to proceed safely today.(간호사가 집도의에게 진행 불가를 판정 — 우려 전달로 바꾸고 결정은 집도의에게; 검토 A K2); +w-worried 태그'
+- kind: word
+  id: w-high
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): 예문을 바꾼 문장으로'
+- kind: sentence
+  situation: 약물 중단 지시 미이행
+  index: 0
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): The patient in bed 4 didn''t hold his blood thinner as ordered → Mr. Hayes in bed 4 didn''t hold his blood thinner as ordered.(침상 번호만으로 환자를 가리킨 보고 — 이름을 함께; 검토 A K3, 이름은 오너 결정); words 그대로'
+- kind: word
+  id: w-bed
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): 예문을 바꾼 문장으로'
+- kind: word-remove
+  id: w-try
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): 20.2 문장(…— try not to worry)을 바꿔 어느 문장도 태그하지 않게 됨(상황 20 단어 19 → 18)'
+- kind: sentence
+  situation: 인슐린 펌프 오작동 고혈당
+  index: 2
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): We''ll manage this — try not to worry → We''ll manage this — I know it''s worrying.(같은 주제가 Don''t worry…를 틀린 말로 가르치는데 KP가 ''걱정하지 말라''로 끝남; 검토 A K4); −w-try 태그(은행에서 지움)'
+- kind: word
+  id: w-manage
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): 예문을 바꾼 문장으로'
+- kind: sentence
+  situation: 경구 혈당약 중단 확인
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(Did you take / any of your / diabetes pills / this morning) → Did you take / any / of your diabetes pills / this morning — 문장은 그대로'
+- kind: sentence
+  situation: 수술일 인슐린 조정
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(Did you / take your usual dose / , or a smaller / one) → Did you / take your usual dose / , or / a smaller one — 문장은 그대로'
+- kind: sentence
+  situation: 수술일 인슐린 조정
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(Let''s compare that / with what / your doctor asked / you to do) → Let''s compare that / with what / your doctor / asked you to do — 문장은 그대로'
+- kind: sentence
+  situation: 항혈소판제 복용 확인
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(Do you take / aspirin / or any other / blood-thinning pill) → Do you take / aspirin / or / any other blood-thinning pill — 문장은 그대로'
+- kind: sentence
+  situation: 항혈소판제 복용 확인
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(Is that / a daily / baby aspirin / for your heart) → Is / that / a daily baby aspirin / for your heart — 문장은 그대로'
+- kind: sentence
+  situation: 입실 전 혈당 측정
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(I''m going to check / your blood sugar / before we / go in) → I''m going to check / your blood sugar / before / we go in — 문장은 그대로'
+- kind: sentence
+  situation: 입실 전 혈당 측정
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(You''ll feel / a quick little / poke / on your finger) → You''ll / feel / a quick little poke / on your finger — 문장은 그대로'
+- kind: sentence
+  situation: 와파린 중단 브릿징
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(When did you / take / your last / warfarin dose) → When did you / take / your last warfarin dose — 문장은 그대로'
+- kind: sentence
+  situation: 와파린 중단 브릿징
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(When was / your last / injection) → When / was / your last injection — 문장은 그대로'
+- kind: sentence
+  situation: 메트포르민 조영 병용
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(I''ll flag this / with the team / before we / proceed) → I''ll flag this / with the team / before / we proceed — 문장은 그대로'
+- kind: sentence
+  situation: 인슐린 펌프 착용
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(What''s your current / basal rate / set to) → What''s / your current basal rate / set to — 문장은 그대로'
+- kind: sentence
+  situation: 상시 스테로이드 복용
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(What''s your usual / daily / dose) → What''s / your usual / daily dose — 문장은 그대로'
+- kind: sentence
+  situation: 약물 중단 지시 미이행
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(He took / a full dose / about six hours / ago) → He took / a full dose / about / six hours ago — 문장은 그대로'
+- kind: sentence
+  situation: 항응고제 미중단 응급 출혈
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(I''ll draw / a stat coag panel / and stay / on it) → I''ll draw / a stat coag panel / and / stay on it — 문장은 그대로'
+- kind: sentence
+  situation: 저혈당 의식 저하
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(Her blood sugar is 38 / and she''s not / responding / well) → Her blood sugar / is 38 / and / she''s not responding well — 문장은 그대로'
+- kind: sentence
+  situation: 저혈당 의식 저하
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(I need / another set / of hands / right now) → I need / another set of hands / right now — 문장은 그대로'
+- kind: sentence
+  situation: 이중 항혈소판 스텐트 응급
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(Stopping both antiplatelets / raises the risk / of stent / thrombosis) → Stopping both antiplatelets / raises / the risk / of stent thrombosis — 문장은 그대로'
+- kind: sentence
+  situation: 인슐린 펌프 오작동 고혈당
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-01 사용자 결정, 묶음 9): keyPhrase chunks가 구 경계를 끊음(Let''s look at / your pump / and your last / blood sugar / together) → Let''s look at / your pump / and your last blood sugar / together — 문장은 그대로'
