@@ -8,16 +8,17 @@ stage: 09-lesson-four-steps
 
 ## 검토 요약
 
-- **정할 것:** OR 묶음 8(core-handoff-or·or-preop-anxiety)을 담은 PR #46의 머지 여부. 머지 뒤 콘텐츠 배포 묶음은 OR 1~8이 된다(운영 배포는 쌓아서 한 번에). 남은 OR 17주제
-- 이번 결과: OR 묶음 8 두 주제 한 번에 저작(Sonnet)·검토(Opus)·수정(Sonnet), keyPhrase 4문장 교체와 chunks 37문장·seed 3곳(오너 '추천대로', Opus), 정본 합침, 독립 리뷰 반영
+- **정할 것:** OR 묶음 9(or-preop-special-age·or-preop-meds)를 담은 PR #47의 머지 여부. 머지 뒤 콘텐츠 배포 묶음은 OR 1~9가 된다(운영 배포는 쌓아서 한 번에). 남은 OR 15주제
+- 이번 결과: OR 묶음 9 두 주제 한 번에 저작(Sonnet)·검토(Opus)·수정(Sonnet), keyPhrase 6문장 교체와 chunks 39문장(오너 '추천대로', Opus), 정본 합침, 독립 리뷰 반영. special-age 16.1 「Succinylcholine is drawn up and ready.」 유지 결정은 or-induction-airway에도 그대로 쓴다(README에 적음)
 - 테스트: `verify_lesson_content.py --dept or --baseline origin/master --changes changes/or`(HEAD 기준도) → 위반 0(경고 21은 이전 주제 MH·timeout), `go test ./...` → 통과, `npx jest src/theme/contentIcons.test.ts` → 9 passed, `kpcheck.py` → 63/63 ×2
-- **독립 리뷰:** 검토 A 67·49건, 검토 B 124·172건을 반영했다. 검토 B를 거치지 않은 값은 결과 검토 전에 작성자와 다른 모델(Fable)로 다시 리뷰했다: 결함 57건(CRITICAL 0·HIGH 2) 가운데 수정 44건, 반박 6건, 그대로 7건. 반영값을 같은 리뷰어로 재확인: anxiety 2건(order 7·19 줄 4, 순서가 하나로 안 정해짐) 수정, handoff 지적 없음(아래 「독립 리뷰」)
-- **메인 세션이 직접 고친 곳:** 수정 담당이 바꾼 handoff decoy 46개를 검토 B 값으로 되돌림(장면과 동떨어진 말로 바뀜), anxiety 7.3·0.4·18.3 오답·decoy, handoff 0.0·20.0 decoy·6.3 빈칸, anxiety 7.2 빈칸·goal
+- **독립 리뷰:** 검토 A 72·59건, 검토 B 210·275건을 반영했다. 검토 B를 거치지 않은 값은 결과 검토 전에 작성자와 다른 모델(Fable)로 다시 리뷰했다: special-age HIGH 1·MEDIUM 6 등 24곳 반영·반박 1, meds MEDIUM 2·LOW 6·NIT 3 가운데 9곳 반영. 제안과 다르게 넣은 값 4개는 같은 리뷰어로 재확인해 모두 통과(아래 「독립 리뷰」)
+- **메인 세션이 직접 고친 곳:** meds 저작 B의 「오답 둘 다 사실문」 84/106(정답만 질문·요청 꼴, 오답에만 `~답니다·~랍니다` 30회)을 검토 B 재작성으로 넘김 → 26·어미 해요체. special-age 수정 뒤 오답 5곳(9.3 약 바꾸기, 12.4 감시를 한 번으로, 18.4 볼루스 결정·상대 앞 3인칭, 10.4 확인 대상 바꾸기), keyPhrase 교체 뒤 16.0 오답①(정답과 거의 같음)
 - **가정(오너 확인):**
-  - handoff 20.1 keyPhrase의 ko에 「저에게」를 넣었다(`…분당 10마이크로그램이에요, 저에게 되읽어 주세요.`). en·chunks는 결정 그대로이고, decoy `to the team`과 뜻을 가르려는 것이다.
-  - handoff 4.3·4.4(비KP)를 칼륨 낮음·혈당 높음으로 바꿨다. 같은 상황 keyPhrase 4.1 「혈색소와 응고 수치가 정상 범위예요」와 부딪혔다.
-  - anxiety order 19는 마스크 거부를 마취팀에 먼저 알리고 두려움을 듣는 순서다. 상황 19 brief는 「듣고 → 알리세요」, goals[1]은 「알리고 → 듣는다」로 어순이 다르다(brief를 맞출지). 상황 19 문장 다섯에는 「마취팀에 알린다」를 말하는 문장이 없고 order에만 있다. keyPhrase 19.0 `I've got you…`의 ko 「제가 잡고 있어요」는 거부 장면에서 붙드는 말로도 읽힌다(ko만 바꿀 수 있음, 이번에는 그대로).
-- 근거: `server/content/tools/wip/icu-or-rest/README.md`의 묶음 8, `server/content/tools/wip/kp-2026-11-30b/BRIEF.md`·`REVIEW-fable-*.md`
+  - keyPhrase의 ko만 고친 곳이 있다(en·chunks는 그대로): meds 12.2 「제 곁에 계세요」 → 「정신 놓지 마세요」(역할이 뒤집힌 오역), 4.0 「다른 피를 묽게 하는」 → 「피를 묽게 하는 다른 약」, 5.2, special-age 13.0·13.1(아이에게 반말)·20.0(병실 → 수술실)·17.1·16.1.
+  - meds 14.0의 환자 이름 「Mr. Hayes」(헤이스 씨)는 예시대로 썼다(오너 결정).
+  - slider 정답 칸이 special-age 4·10·7, meds 6·8·7이다(swap·context는 7·7·7). 검토 A가 약→강 축이 깨진 slider(special-age 14개·meds 6개)를 고친 결과라 칸만 옮기지 않았다.
+  - special-age 10.4는 goal 1 → 2, 15.4는 goal 2 → 1로 옮겼다(독립 리뷰).
+- 근거: `server/content/tools/wip/icu-or-rest/README.md`의 묶음 9, `server/content/tools/wip/kp-2026-12-01/BRIEF.md`·`REVIEW-fable-*.md`
 
 상황 하나를 `단어 → 문장 → 가이드 대화 → 자유 대화` 네 단계로 배우게 하는 작업이다. 화면·서버 구현과 29개 부서 콘텐츠 생산(한 번에 저작 파이프라인)을 함께 다룬다.
 
@@ -41,14 +42,13 @@ stage: 09-lesson-four-steps
 
 ## 독립 리뷰
 
-결과 검토 전, 검토 B를 거치지 않은 값(keyPhrase 교체분, 다시 자른 chunks의 decoy·빈칸, 수정 단계에서 문장이 바뀌어 새로 쓴 필드, order)을 작성자(Opus·Sonnet)와 다른 모델로 리뷰했다. 입력은 `server/content/tools/wip/kp-2026-11-30b/_review_input.py`가 만든 대조표, 결과는 같은 폴더의 `REVIEW-fable-<주제>.md`다.
+결과 검토 전, 검토 B를 거치지 않은 값(keyPhrase 교체분, 다시 자른 chunks의 decoy·빈칸, 수정 단계에서 문장이 바뀌어 새로 쓴 필드, 메인 손질, order)을 작성자(Opus·Sonnet)와 다른 모델로 리뷰했다. 입력은 `server/content/tools/wip/kp-2026-12-01/_review_input.py`가 만든 대조표, 결과는 같은 폴더의 `REVIEW-fable-<주제>.md`다(재확인 결과는 각 파일 끝).
 
 | 회차(head) | 리뷰어 | 대상 | 결함 | 수정 | 반박(근거) | 그대로 |
 |---|---|---|---|---|---|---|
-| a8b5da6 | Fable | or-preop-anxiety 문장 46·order 10 | 26(HIGH 1·MEDIUM 10) | 21 | 2 — 7.2 빈칸 allowed·reminded는 넣어도 말이 됨(asked·told를 뺀 이유와 같음), 18.3 decoy Feeling nervous는 장면에 맞는 참인 문장 | 3(7.1 빈칸·7.2 goal·상황 19 goals[1] 문장 — 리뷰어도 유지 또는 오너 확인) |
-| d175549 | Fable | core-handoff-or 문장 46·order 8 | 31(HIGH 1·MEDIUM 17) | 23 | 4 — 20.1 오답 같은 모양은 W19 '전에' 상한을 넘고 다른 안은 정답 둘, 16.3 오답 '조절하기 전에 목표를 봐'는 조절을 멈추게 읽힘, 0.4 오답 '일정표와 대조'는 대조 대상 바꾸기, 4.3·7.1 크기 바꾼 오답은 덜 안심되는 쪽이라 통과 | 4(7.2 decoy 대안 없음·4.3 빈칸 high 방향 허용·order 16·16.4 ko) |
-| 159e782 | Fable(재확인) | anxiety 반영값 문장 15·order 4 | 2(MEDIUM 1·LOW 1) — order 7·19 줄 4가 2→4→3으로도 읽힘 | 2 | 0 | 0 |
-| 159e782 | Fable(재확인) | handoff 반영값 문장 14·order 3 | 지적 없음 (Fable, 2026-12-01) | 0 | 0 | 0 |
+| e62305f | Fable | or-preop-special-age 문장 42·order 6 | HIGH 1·MEDIUM 6·LOW·NIT — 16.0 decoy 반대말(음압), 16.4 오답·decoy(hold)·빈칸(우스운 오답), 10.4 보고를 기록으로, 11.4 decoy 자리 없음, order 12 줄 3↔4 | 24 | 1 — 20.0 ko 「수술실」은 상황 20 room이 OR 4(리뷰어 수용) | 6(NIT 길이·9.3 오답② 사실문, 대안 없는 동떨어진 decoy 16.2·18.2·18.4·20.4) |
+| e62305f | Fable | or-preop-meds 문장 36·order 5 | MEDIUM 2·LOW 6·NIT 3 — 10.4 decoy 자리 없음, 15.2 decoy가 맞는 다른 처치 문장(a stat CBC), 18.3 정답에 덧붙인 오답, 8.3 같은 상황 오답과 같은 뜻, order 14 줄 3↔4, 4.0 ko 어순 | 9 | 0 | 2(19.2 오답① 제안 값 없음·해 없음, nuance 14·19 듣는 사람 — 범위 밖) |
+| 21ae345·996aa0b | Fable(재확인) | 제안과 다르게 넣은 값 4 — special-age 12.4 오답①(V20), meds 18.3·4.0 오답①(W19), 19.2 why | 지적 없음 (Fable, 2026-12-02) | 0 | 0 | 0 |
 
 ## 진행 기록
 
@@ -84,3 +84,4 @@ stage: 09-lesson-four-steps
 - 2026-12-01 meds Sonnet 수정(A 59·B 275 반영, changes 82, 단어 169 → 168, 사실문 둘 26). 검토 B를 거치지 않은 새 값(en 5·ko 4·decoy 3)을 판정해 고칠 곳 없음 — 4.0 오답1 「복용약 목록에 …이 있나요?」는 검토 B가 쓴 값이고 영어에 없는 「목록」을 묻는 다른 질문이라 둠. 검사 통과·keyPhrase 63/63 (ba078de). keyPhrase 교체 작업 폴더 `wip/kp-2026-12-01/` 준비(수정 결과 복사) / 다음: 오너 keyPhrase 결정 → Opus 교체 → 정본 합침 → 독립 리뷰
 - 2026-12-02 keyPhrase 결정: 오너 「추천대로」(중재자 경유). special-age 바꿈 2(16.0 「I'm ready to help with positive pressure and jaw thrust.」, 17.2 「the whole team」), meds 바꿈 4(19.2 「…to anesthesia now as well.」, 19.1 「I'm worried that's too high…」, 14.0 「Mr. Hayes in bed 4…」, 20.2 「…I know it's worrying.」), 나머지 유지 — special-age 16.1 「Succinylcholine is drawn up and ready.」 유지는 or-induction-airway의 같은 문장에도 그대로 씀. KP chunks 다시 자르기 39문장(special-age 20·meds 19), seed 바꿀 곳 없음. 작업 폴더 `wip/kp-2026-12-01/`, 결정 요점은 BRIEF.md / 다음: Opus keyPhrase 교체 → 정본 합침 → 독립 리뷰
 - 2026-12-02 keyPhrase 교체(Opus): special-age 2·chunks 19, decoy 8곳을 새 조각 모양에 맞춤, w-apply ko 「적용되다」로 되돌림. meds 4·chunks 18, decoy 9곳, w-try 삭제, order 14 줄 1·context 14·slider 14 cue를 「Mr. Hayes」로. 메인 세션이 KP en·chunks 변경 수를 따로 대조(2+19, 4+18)하고 새 값을 판정해 special-age 16.0 오답1 「…도우러 곁으로 갈게요」(정답 「도울 준비가 됐어요」와 거의 같음)를 사실문으로 바꿈(`_main_kp_or-preop-special-age.py`) (1ec8259). 정본 keyPhrases 6줄 교체와 합침: OR 위반 0(HEAD·origin/master 기준, 경고 21은 MH·timeout), Go 테스트 통과, 아이콘 테스트 9/9 (0a61538) / 다음: 독립 리뷰(Fable) — 검토 B를 거치지 않은 값(special-age 문장 42·order 6, meds 문장 36·order 5)
+- 2026-12-02 독립 리뷰(Fable, 결과 검토 전, 검토 B를 거치지 않은 값만): special-age 24곳 반영(HIGH 16.0 decoy 음압 → mask seal, MEDIUM 16.4 오답·decoy·빈칸 push로, 10.4 오답 2·goal, 11.4 decoy, order 12 줄 4, LOW decoy 9·15.4 빈칸·goal, 3.4 오답, 사실문 둘 12.4·18.4·20.4를 같은 모양으로, order 17 줄 3 ko), 반박 1(20.0 수술실). meds 9곳 반영(10.4·15.2·5.3 decoy, 18.3·8.3 오답, order 14 줄 4, 4.0 ko 어순·오답·order·예문, 5.2·19.2 why). 반영 스크립트 `kp-2026-12-01/or/_fable_<주제>.py`(교체 스크립트 다음), goal 변경 2건은 changes에 따로 적음(V16). 제안과 다르게 넣은 값 4(12.4 V20, meds 18.3·4.0 W19, 19.2 why)를 같은 리뷰어로 재확인해 모두 통과. 정본 다시 합침, OR 위반 0(HEAD·origin/master), Go 테스트·아이콘 테스트 9/9·keyPhrase 63/63 ×2 (996aa0b) / 다음: README 묶음 9 기록 → 오너 결과 검토(PR #47 머지)
