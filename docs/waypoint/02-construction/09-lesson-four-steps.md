@@ -42,6 +42,15 @@ stage: 09-lesson-four-steps
 
 운영 배포는 앞 묶음처럼 쌓아 두었다가 한 번에 한다(콘텐츠 배포 묶음 OR 1~8). 묶음 9는 새 작업 세션이 맡는다.
 
+#### 결과 승인 — OR 묶음 9, 중간 PR #47 (2026-12-02, 오너)
+
+| 질문 | 답 |
+|---|---|
+| OR 묶음 9(or-preop-special-age·or-preop-meds)를 담은 PR #47을 머지하는가 | 승인. 오너 답 「승인·묶음 10 시작」(중재자가 전함). 검수 판정 「바로 승인 가능」(head 31b023c, PR 댓글) |
+| 검토 요약의 가정(keyPhrase ko만 고친 곳, 「Mr. Hayes」, slider 정답 칸 4·10·7과 6·8·7, special-age 10.4·15.4 goal, 검토 B가 넘긴 판단 넷, 질문 문장의 같은 모양 오답) | 따로 말씀이 없어 적힌 그대로 둔다 |
+
+운영 배포는 앞 묶음처럼 쌓아 두었다가 한 번에 한다(콘텐츠 배포 묶음 OR 1~9). 묶음 10은 새 작업 세션이 맡는다.
+
 ## 독립 리뷰
 
 결과 검토 전, 검토 B를 거치지 않은 값(keyPhrase 교체분, 다시 자른 chunks의 decoy·빈칸, 수정 단계에서 문장이 바뀌어 새로 쓴 필드, 메인 손질, order)을 작성자(Opus·Sonnet)와 다른 모델로 리뷰했다. 입력은 `server/content/tools/wip/kp-2026-12-01/_review_input.py`가 만든 대조표, 결과는 같은 폴더의 `REVIEW-fable-<주제>.md`다(재확인 결과는 각 파일 끝).
@@ -90,3 +99,4 @@ stage: 09-lesson-four-steps
 - 2026-12-02 keyPhrase 교체(Opus): special-age 2·chunks 19, decoy 8곳을 새 조각 모양에 맞춤, w-apply ko 「적용되다」로 되돌림. meds 4·chunks 18, decoy 9곳, w-try 삭제, order 14 줄 1·context 14·slider 14 cue를 「Mr. Hayes」로. 메인 세션이 KP en·chunks 변경 수를 따로 대조(2+19, 4+18)하고 새 값을 판정해 special-age 16.0 오답1 「…도우러 곁으로 갈게요」(정답 「도울 준비가 됐어요」와 거의 같음)를 사실문으로 바꿈(`_main_kp_or-preop-special-age.py`) (cb87cce). 정본 keyPhrases 6줄 교체와 합침: OR 위반 0(HEAD·origin/master 기준, 경고 21은 MH·timeout), Go 테스트 통과, 아이콘 테스트 9/9 (2517b0d) / 다음: 독립 리뷰(Fable) — 검토 B를 거치지 않은 값(special-age 문장 42·order 6, meds 문장 36·order 5)
 - 2026-12-02 독립 리뷰(Fable, 결과 검토 전, 검토 B를 거치지 않은 값만): special-age 24곳 반영(HIGH 16.0 decoy 음압 → mask seal, MEDIUM 16.4 오답·decoy·빈칸 push로, 10.4 오답 2·goal, 11.4 decoy, order 12 줄 4, LOW decoy 9·15.4 빈칸·goal, 3.4 오답, 사실문 둘 12.4·18.4·20.4를 같은 모양으로, order 17 줄 3 ko), 반박 1(20.0 수술실). meds 9곳 반영(10.4·15.2·5.3 decoy, 18.3·8.3 오답, order 14 줄 4, 4.0 ko 어순·오답·order·예문, 5.2·19.2 why). 반영 스크립트 `kp-2026-12-01/or/_fable_<주제>.py`(교체 스크립트 다음), goal 변경 2건은 changes에 따로 적음(V16). 제안과 다르게 넣은 값 4(12.4 V20, meds 18.3·4.0 W19, 19.2 why)를 같은 리뷰어로 재확인해 모두 통과. 정본 다시 합침, OR 위반 0(HEAD·origin/master), Go 테스트·아이콘 테스트 9/9·keyPhrase 63/63 ×2 (7a4fd39) / 다음: README 묶음 9 기록 → 오너 결과 검토(PR #47 머지)
 - 2026-12-02 결과 검토 전 메인 점검(advisor 지적): ① 오너가 승인한 「유지」 keyPhrase의 조건(검토 A §9 K4·K5·K6)을 최종 파일에서 대조 — slider 1·13·order 1·order 15는 반영돼 있고 15.0 why만 빠져 있어 보탬 ② 검토 B가 직접 새로 쓴 값은 독립 리뷰 입력에서 빠지므로(meds는 약 260칸을 사실상 다시 씀) 사실문 오답만 뽑아(`kp-2026-12-01/_b_authored.py`) 같은 Fable 리뷰어들에게 사실·안전 확인 — 임상 오류·위해 0, 결함 9건 모두 제안 값으로 수정(`_main_final.py`), meds 13.1 오답(예시 바꾸기)은 메인이 먼저 고친 뒤 리뷰어 지적으로 다시 고침 ③ 표제 숫자를 최종 파일에서 다시 셈(오답 어미 `~답니다·~랍니다` 0, 정답과 같은 유형 오답이 없는 문장 meds 4·special-age 2) ④ `pipeline/TASK.md` B 절에 확인 질문 주제의 같은 모양 오답 꼴, README에 FDA 출처·meds 저작 B 지시문 재사용 주의. master(STATUS·pre-commit 훅만 바뀜)로 rebase한 뒤 정본 다시 합침: OR 위반 0(HEAD·origin/master), Go 테스트·아이콘 테스트 9/9·keyPhrase 63/63 ×2 (16cd071) / 다음: 오너 결과 검토(PR #47 머지)
+- 2026-12-02 결과 승인: 오너 「승인·묶음 10 시작」(중재자 경유, 검수 「바로 승인 가능」 head 31b023c). 「승인 결과」에 기록 / 다음: 머지 준비(master rebase → 검사 → push), 묶음 10은 새 작업 세션
