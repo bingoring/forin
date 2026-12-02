@@ -1,0 +1,228 @@
+바늘 자상 동시 오염:
+- kind: slider
+  words:
+  - w-needlestick
+  - w-injury
+  - w-page
+  cue: At the field, a contaminated needle pricks your finger.
+  scale:
+  - Just wipe it off on a towel and keep going.
+  - Finish the whole case first, then report it.
+  - Step out, wash with soap and water, report it.
+  answerAt: 2
+  why: CDC는 바늘에 찔린 곳을 비누와 물로 씻으라고 해요. 그리고 바로 보고해서 직원 건강팀 절차를 시작해요. 닦고 넘기거나 수술이 끝난 뒤로 미루면 안 돼요. 처치와 이후 결정은 직원 건강팀과 의사가 해요.
+  example: I got stuck by a needle, so I'm going to wash it and report it now.
+  exKo: 바늘에 찔려서 지금 씻고 보고할게요.
+- kind: context
+  words:
+  - w-injury
+  word: injury
+  ko: 부상
+  scenes:
+  - who: 순회간호사에게
+    icon: me
+    en: A sharps injury means getting stuck by a sharp item, so I'll explain what that means.
+    ok: false
+    fix: Sharps injury at the field, I'm stepping out to wash, so please page occupational health.
+  - who: 신규 간호사에게
+    icon: me
+    en: If you get a sharps injury, wash the area with soap and water and report it right away.
+    ok: true
+  - who: 수술 기록
+    icon: board
+    en: Sharps injury reported to occupational health, exposure form started.
+    ok: true
+  why: 뜻은 셋 다 '날카로운 물품에 다친 일'이에요. 신규에게는 어떻게 하는지부터 알려 주는 게 맞지만, 이미 아는 순회간호사에게 뜻을 풀어 설명하면 그 사이 보고가 늦어져요. 급할수록 필요한 말만 짧게 해요.
+- kind: swap
+  words:
+  - w-needlestick
+  - w-page
+  - w-occupational
+  who: 간호사 → 순회간호사 · 바늘에 찔린 직후
+  icon: me
+  before:
+  - ''
+  - I'm fine, it's only a small prick on my finger, so I'll keep going.
+  - ''
+  options:
+  - I got stuck, so I'm stepping out to wash it and report it now.
+  - I'm fine, it's only a small prick on my finger, so I'll keep going.
+  - I got stuck, so I'll report it after we close.
+  answer: I got stuck, so I'm stepping out to wash it and report it now.
+  notes:
+    I got stuck, so I'm stepping out to wash it and report it now.: 바늘에 찔리면 바로 나와 씻고 바로 보고해서 직원 건강팀 절차를 시작한다.
+    I'm fine, it's only a small prick on my finger, so I'll keep going.: 작아 보여도 오염된 바늘이면 노출이라 계속 일하면 안 된다.
+    I got stuck, so I'll report it after we close.: 보고를 수술이 끝난 뒤로 미루면 필요한 평가가 늦어진다.
+  why: 오염된 바늘에 찔리면 작아 보여도 바로 나와서 씻고 바로 보고해요. 끝난 뒤로 미루거나 그냥 넘기지 않아요.
+  ko: 찔렸어요, 지금 나가서 씻고 보고할게요
+무균 위반 은폐 목격:
+- kind: slider
+  words:
+  - w-call
+  - w-contamination
+  - w-safety
+  cue: You saw a teammate's glove brush the edge of the back table, and nobody else noticed.
+  scale:
+  - Say nothing, nobody else noticed.
+  - Say it now, calmly and clearly.
+  - Announce it loudly so everyone knows who did it.
+  answerAt: 1
+  why: 무균 위반을 본 사람이 말하지 않으면 환자가 감염 위험을 안게 돼요. 침묵도, 누구 탓인지 지목해 망신을 주는 것도 아니라 차분하고 분명하게 바로 짚어서 팀이 고칠 수 있게 해요.
+  example: I saw that touch, so I have to say it out loud.
+  exKo: 그 접촉을 봤으니 소리 내어 말해야 해요.
+- kind: context
+  words:
+  - w-contamination
+  word: contamination
+  ko: 오염
+  scenes:
+  - who: 신규 간호사에게
+    icon: me
+    en: If you see a contamination, even a small one, say it out loud so we can fix it.
+    ok: true
+  - who: 이송 직원에게
+    icon: me
+    en: There has been a contamination event, and per aseptic technique we must halt.
+    ok: false
+    fix: Something unsterile touched the field, so we have to stop and fix it before we go on.
+  - who: 스크럽테크에게
+    icon: me
+    en: That's a contamination, so let's pause and fix it together.
+    ok: true
+  why: 뜻은 셋 다 '무균이 깨졌다'예요. 팀 안에서는 짧게 오염이라고 말하면 되지만, 수술실 용어가 낯선 이송 직원에게 '오염 사건'이나 무균 기법 같은 말로 알리면 왜 멈추는지 몰라요. 무엇이 닿았고 왜 멈추는지를 쉬운 말로 풀어 줘요.
+- kind: swap
+  words:
+  - w-call
+  - w-safety
+  - w-face
+  who: 간호사 → 동료 · 위반을 못 본 척하자고 할 때
+  icon: me
+  before:
+  - ''
+  - Nobody saw it, so let's just keep going with the case.
+  - ''
+  options:
+  - Nobody saw it, so let's just keep going with the case.
+  - We'll mention it after the case is over.
+  - We saw it, so we speak up now and fix it.
+  answer: We saw it, so we speak up now and fix it.
+  notes:
+    We saw it, so we speak up now and fix it.: 본 사람이 있으면 환자 안전을 위해 지금 말하고 바로잡는다.
+    Nobody saw it, so let's just keep going with the case.: 아무도 못 봤다고 덮는 것은 환자를 위험에 두는 일이다.
+    We'll mention it after the case is over.: 끝난 뒤에 말하면 오염된 필드로 수술이 이어진다.
+  why: 보고하지 않으면 환자가 위험해져요. 못 본 척하자는 말에는 동조하지 않고, 끝난 뒤로 미루지도 않고 지금 말해요.
+  ko: 우리가 봤으니 지금 말하고 바로잡아요
+응급 신속 무균 착용:
+- kind: slider
+  words:
+  - w-crash
+  - w-fast
+  - w-skip
+  cue: Emergency laparotomy, the team is rushing you to gown and glove.
+  scale:
+  - Skip the sterile steps, we're in a hurry.
+  - Keep the key sterile steps, skip the rest.
+  - Keep every sterile step, just move fast.
+  answerAt: 2
+  why: 응급이어도 무균 단계는 건너뛰지 않아요. 서두를수록 접촉 위반이 생기기 쉬우니 모든 단계를 지키면서 빠르게 하고, 위반이 생기면 바로 말해서 고쳐요. 일부만 지키자거나 아예 건너뛰자는 말은 응급에도 맞지 않아요.
+  example: We move fast, but we don't skip a single sterile step.
+  exKo: 빠르게 움직이되 무균 단계는 하나도 건너뛰지 않아요.
+- kind: context
+  words:
+  - w-fast
+  word: fast
+  ko: 빠르게
+  scenes:
+  - who: 순회간호사에게
+    icon: me
+    en: Fast means we need to move quickly, so I'll explain how quickly I need the gown on.
+    ok: false
+    fix: Can you gown and glove me fast? I'll call out anything that touches.
+  - who: 신규 간호사에게
+    icon: me
+    en: In an emergency we go fast, but we still gown and glove the clean way.
+    ok: true
+  - who: 이송 직원에게
+    icon: me
+    en: This is an emergency, so I need to gown and glove fast, please stay back from the table.
+    ok: true
+  why: 뜻은 셋 다 '빠르게'예요. 신규에게는 빨리 하되 깨끗하게 하라고 알려 주고 이송 직원에게는 급하다는 이유와 떨어져 있으라는 말이면 충분하지만, 응급 순간에 이미 아는 순회간호사에게 '빠르게'가 무슨 뜻인지 풀어 설명하면 그 시간이 낭비돼요. 필요한 것만 짧게 요청해요.
+- kind: swap
+  words:
+  - w-fast
+  - w-gown
+  - w-glove
+  who: 간호사 → 순회간호사 · 응급 개복
+  icon: me
+  before:
+  - ''
+  - No time for the gown right now, just glove up and let's get going.
+  - ''
+  options:
+  - No time for the gown right now, just glove up and let's get going.
+  - Be quick with my gown and gloves, and keep every step clean.
+  - Gown me quickly and we'll deal with any breaks later on.
+  answer: Be quick with my gown and gloves, and keep every step clean.
+  notes:
+    Be quick with my gown and gloves, and keep every step clean.: 응급이어도 가운과 장갑의 단계를 모두 지키면서 빠르게 한다.
+    No time for the gown right now, just glove up and let's get going.: 가운을 건너뛰면 팔과 몸통이 비멸균으로 필드에 닿는다.
+    Gown me quickly and we'll deal with any breaks later on.: 위반은 생기는 즉시 말하고 고쳐야 하며 나중으로 미루지 않는다.
+  why: 응급일수록 빨리 하라는 말이 단계를 줄이라는 말로 들리지 않게 해요. 빠르게, 그러나 모든 무균 단계를 지키라고 말해요.
+  ko: 가운과 장갑을 빨리 해 주되 모든 단계는 깨끗하게 지켜 주세요
+미착용자 필드 진입:
+- kind: slider
+  words:
+  - w-away
+  - w-table
+  - w-unsterile
+  cue: A transport worker, not gowned, walks up to the sterile table to hand you a chart.
+  scale:
+  - Please stay back and leave it on the counter.
+  - Come a little closer, but don't touch.
+  - Come up to the table and set it down.
+  answerAt: 0
+  why: 가운을 입지 않은 사람은 멸균 필드에서 떨어져 있어야 해요. 조금만 가까이 오라는 말도 접촉할 위험을 키워요. 정중하되 분명하게 물러나 달라고 말해요.
+  example: Please stay back from the table, you're not sterile.
+  exKo: 테이블에서 떨어져 계세요, 멸균 상태가 아니시니까요.
+- kind: context
+  words:
+  - w-sterile
+  word: sterile
+  ko: 멸균된
+  scenes:
+  - who: 이송 직원에게
+    icon: me
+    en: This area is sterile, so please stay back and don't walk past the table.
+    ok: true
+  - who: 신규 간호사에게
+    icon: me
+    en: Sterile means free of germs, so only scrubbed people stand this close to the field.
+    ok: true
+  - who: 순회간호사에게
+    icon: me
+    en: Sterile means free of germs, so remember that nothing unsterile can cross the field.
+    ok: false
+    fix: Please keep anything unsterile off the field.
+  why: 뜻은 셋 다 '멸균된'이에요. 수술실 용어가 낯선 이송 직원에게는 어디까지 오면 안 되는지를 쉬운 말로 알려 주고 신규에게는 무슨 뜻인지부터 풀어 주지만, 매번 필드 옆에서 일하는 순회간호사에게 같은 설명을 되풀이하면 잔소리처럼 들려요. 필요한 것만 짧게 말해요.
+- kind: swap
+  words:
+  - w-stop
+  - w-step
+  - w-table
+  who: 간호사 → 가운을 입지 않은 이송 직원 · 테이블에 다가올 때
+  icon: me
+  before:
+  - ''
+  - It's fine, just don't touch the drapes.
+  - ''
+  options:
+  - Please stop here and step back from the table.
+  - It's fine, just don't touch the drapes.
+  - Come in quickly and we'll sort it out afterwards.
+  answer: Please stop here and step back from the table.
+  notes:
+    Please stop here and step back from the table.: 가운을 입지 않은 사람은 필드에 가까이 오지 않아야 해서 바로 멈추고 물러나게 한다.
+    It's fine, just don't touch the drapes.: 만지지 않아도 가까이 오는 것만으로 필드가 위험해진다.
+    Come in quickly and we'll sort it out afterwards.: 들어온 뒤에 정리하면 이미 오염된 뒤다.
+  why: 가운을 입지 않은 사람이 필드에 가까워지면 바로 멈추고 물러나게 해요. 괜찮다고 하거나 나중에 정리하자고 하지 않아요.
+  ko: 여기서 멈추고 테이블에서 물러나 주세요
