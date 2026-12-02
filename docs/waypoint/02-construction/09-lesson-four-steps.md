@@ -11,7 +11,7 @@ stage: 09-lesson-four-steps
 - **정할 것:** OR 묶음 9(or-preop-special-age·or-preop-meds)를 담은 PR #47의 머지 여부. 머지 뒤 콘텐츠 배포 묶음은 OR 1~9가 된다(운영 배포는 쌓아서 한 번에). 남은 OR 15주제
 - 이번 결과: OR 묶음 9 두 주제 한 번에 저작(Sonnet)·검토(Opus)·수정(Sonnet), keyPhrase 6문장 교체와 chunks 39문장(오너 '추천대로', Opus), 정본 합침, 독립 리뷰 반영. special-age 16.1 「Succinylcholine is drawn up and ready.」 유지 결정은 or-induction-airway에도 그대로 쓴다(README에 적음)
 - 테스트: `verify_lesson_content.py --dept or --baseline origin/master --changes changes/or`(HEAD 기준도) → 위반 0(경고 21은 이전 주제 MH·timeout), `go test ./...` → 통과, `npx jest src/theme/contentIcons.test.ts` → 9 passed, `kpcheck.py` → 63/63 ×2
-- **독립 리뷰:** 검토 A 72·59건, 검토 B 210·275건을 반영했다. 검토 B를 거치지 않은 값은 결과 검토 전에 작성자와 다른 모델(Fable)로 다시 리뷰했다: special-age HIGH 1·MEDIUM 6 등 24곳 반영·반박 1, meds MEDIUM 2·LOW 6·NIT 3 가운데 9곳 반영. 제안과 다르게 넣은 값 4개는 같은 리뷰어로 재확인해 모두 통과(아래 「독립 리뷰」)
+- **독립 리뷰:** 검토 A 72·59건, 검토 B 210·275건을 반영했다. 검토 B를 거치지 않은 값은 결과 검토 전에 작성자와 다른 모델(Fable)로 다시 리뷰했다: 결함 35건(CRITICAL 0·HIGH 1) 가운데 수정 30건(값 33곳), 반박 1건, 그대로 4건 — special-age 24건 중 수정 21·반박 1·그대로 2, meds 11건 중 수정 9·그대로 2. 제안과 다르게 넣은 값 4개는 같은 리뷰어로 재확인해 모두 통과(아래 「독립 리뷰」)
 - **메인 세션이 직접 고친 곳:** meds 저작 B의 「오답 둘 다 사실문」 84/106(정답만 질문·요청 꼴, 오답에만 `~답니다·~랍니다` 30회)을 검토 B 재작성으로 넘김 → 26·어미 해요체. special-age 수정 뒤 오답 5곳(9.3 약 바꾸기, 12.4 감시를 한 번으로, 18.4 볼루스 결정·상대 앞 3인칭, 10.4 확인 대상 바꾸기), keyPhrase 교체 뒤 16.0 오답①(정답과 거의 같음)
 - **가정(오너 확인):**
   - keyPhrase의 ko만 고친 곳이 있다(en·chunks는 그대로): meds 12.2 「제 곁에 계세요」 → 「정신 놓지 마세요」(역할이 뒤집힌 오역), 4.0 「다른 피를 묽게 하는」 → 「피를 묽게 하는 다른 약」, 5.2, special-age 13.0·13.1(아이에게 반말)·20.0(병실 → 수술실)·17.1·16.1.
@@ -46,8 +46,8 @@ stage: 09-lesson-four-steps
 
 | 회차(head) | 리뷰어 | 대상 | 결함 | 수정 | 반박(근거) | 그대로 |
 |---|---|---|---|---|---|---|
-| e62305f | Fable | or-preop-special-age 문장 42·order 6 | HIGH 1·MEDIUM 6·LOW·NIT — 16.0 decoy 반대말(음압), 16.4 오답·decoy(hold)·빈칸(우스운 오답), 10.4 보고를 기록으로, 11.4 decoy 자리 없음, order 12 줄 3↔4 | 24 | 1 — 20.0 ko 「수술실」은 상황 20 room이 OR 4(리뷰어 수용) | 6(NIT 길이·9.3 오답② 사실문, 대안 없는 동떨어진 decoy 16.2·18.2·18.4·20.4) |
-| e62305f | Fable | or-preop-meds 문장 36·order 5 | MEDIUM 2·LOW 6·NIT 3 — 10.4 decoy 자리 없음, 15.2 decoy가 맞는 다른 처치 문장(a stat CBC), 18.3 정답에 덧붙인 오답, 8.3 같은 상황 오답과 같은 뜻, order 14 줄 3↔4, 4.0 ko 어순 | 9 | 0 | 2(19.2 오답① 제안 값 없음·해 없음, nuance 14·19 듣는 사람 — 범위 밖) |
+| e62305f | Fable | or-preop-special-age 문장 42·order 6 | 24(HIGH 1·MEDIUM 6·LOW 13·NIT 4) — 16.0 decoy 반대말(음압), 16.4 오답·decoy(hold)·빈칸(우스운 오답), 10.4 보고를 기록으로, 11.4 decoy 자리 없음, order 12 줄 3↔4 | 21(값 24곳 — 동떨어진 decoy 6곳 지적 가운데 3.4·20.1만, 나머지 16.2·18.2·18.4·20.4는 위기 문장이라 대안이 없어 그대로) | 1 — 20.0 ko 「수술실」은 상황 20 room이 OR 4(리뷰어 수용) | 2(NIT 오답 길이 한두 자·9.3 오답② 사실문 — 둘 다 규칙 안) |
+| e62305f | Fable | or-preop-meds 문장 36·order 5 | 11(MEDIUM 2·LOW 6·NIT 3) — 10.4 decoy 자리 없음, 15.2 decoy가 맞는 다른 처치 문장(a stat CBC), 18.3 정답에 덧붙인 오답, 8.3 같은 상황 오답과 같은 뜻, order 14 줄 3↔4, 4.0 ko 어순 | 9 | 0 | 2(19.2 오답① 제안 값 없음·해 없음, nuance 14·19 듣는 사람 — 범위 밖) |
 | 21ae345·996aa0b | Fable(재확인) | 제안과 다르게 넣은 값 4 — special-age 12.4 오답①(V20), meds 18.3·4.0 오답①(W19), 19.2 why | 지적 없음 (Fable, 2026-12-02) | 0 | 0 | 0 |
 
 ## 진행 기록
