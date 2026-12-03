@@ -90,6 +90,7 @@ seed(메인 세션이 정본에서 고침, 값은 검토 A §9-1). 에이전트�
 - (가) 학습자 역할을 뒤집음: 1·2·3·5·12 — persona.sub·speakingStyle(12는 mood도)·tagline·brief·goals를 §9-1 값으로. 상황 5 제목은 중재자 답에 따른다(유지 권고).
 - (나) tagline을 상대의 말로: 0·4·11·20은 tagline만, 6·7·15·16·17·19는 persona.sub·personality·mood·speakingStyle도 §9-1 값으로.
 - 9 goals와 brief를 「이중 장갑 기본」으로(§9-1 끝), 17 goals 2를 「오염 경위를 보고하고 후속 검사는 산업보건팀에 연결한다」로(K5).
+- 14 tagline: 수정 단계의 S2로 14.0 en이 `This gown's too small to wrap fully, so let's regown before we go any further.`로 바뀐다. 지금 tagline은 옛 14.0과 같은 문자열이라 「가운 등이 멸균」이라는 사실 오류가 남으므로, tagline도 새 14.0과 같은 문자열로 바꾼다(검토 A §5 S2, 결정 2와 별개의 사실 고침). 6·15는 S3으로 X.0 en이 바뀌지만 tagline은 (나)의 새 값을 쓴다.
 - 에이전트 확인: seed가 바뀌는 15상황과 9의 nuance(context who·en, swap who·note, slider cue·why), order 줄·why, 문장 why·오답을 **모두 읽고**, 새 역할과 거꾸로 말하는 곳(예: 학습자가 장갑을 받는 쪽인데 why가 「끼워 주는 사람으로서」라고 함)이나 상대를 그 사람 앞에서 3인칭으로 부르는 곳을 고친다(lesson 파일만). 고친 곳은 모두 돌려줄 말에 적는다.
 
 ## 새 문장·다시 자른 문장의 v46 필드 기준(검토 B를 거치지 않으므로 메인 세션과 독립 리뷰가 다시 판정한다)
