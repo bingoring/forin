@@ -1,0 +1,69 @@
+# or-scrub-gowning — 검토 B가 새로 쓴 사실문 오답(최종에 그대로 남은 것)
+
+- 0.2 [외과적 손씻기 절차] `Scrub each finger, then the palm, then the forearm.` / ko 손가락 하나하나, 그다음 손바닥, 그다음 아래팔을 문질러 씻으세요.
+  - 손톱 밑은 손톱 청소 도구로 흐르는 물 아래에서 닦으세요.
+- 0.3 [외과적 손씻기 절차] `Don't let the lather run back down onto your hands.` / ko 거품이 다시 손 쪽으로 흘러내리지 않게 하세요.
+  - 거품은 솔의 스펀지 면으로 충분히 내요.
+- 1.0 [무균 가운 착용] `Let me open the gown for you so you only touch the inside.` / ko 안쪽만 만지도록 제가 가운을 열어 드릴게요.
+  - 가운 꾸러미가 젖거나 찢어졌는지 볼게요.
+- 1.4 [무균 가운 착용] `I've got the back, you keep your hands inside.` / ko 뒤는 제가 맡을 테니 손은 안쪽에 두세요.
+  - 뒤를 묶고 이어서 목 끈도 매 드릴게요.
+- 2.1 [폐쇄식 장갑 착용] `Keep your fingers inside the cuff, don't push through yet.` / ko 손가락은 소맷부리 안에 두고 아직 밀어내지 마세요.
+  - 소맷부리는 신축성 있는 천으로 돼 있어요.
+- 2.3 [폐쇄식 장갑 착용] `Now work your hand into the glove and unroll the cuff.` / ko 이제 손을 장갑 안으로 넣고 소맷부리를 펼치세요.
+  - 장갑 소맷부리를 소매 위로 뒤집어 씌우세요.
+  - 장갑을 낀 두 손은 허리 위 몸 앞에 두세요.
+- 2.4 [폐쇄식 장갑 착용] `Don't let your fingers show outside the cuff.` / ko 손가락이 소맷부리 밖으로 보이지 않게 하세요.
+  - 소맷부리가 장갑에 덮였는지 확인할게요.
+- 3.0 [손 무균 건조] `Blot from fingertips to elbow and toss the towel before it doubles back.` / ko 손끝에서 팔꿈치까지 눌러 닦고, 수건이 되돌아 닿기 전에 버리세요.
+  - 수건은 펼쳐 둔 가운 위에서 집어 몸에 닿지 않게 펼쳐 드세요.
+- 3.1 [손 무균 건조] `Blot, don't rub, and always move toward the elbow.` / ko 문지르지 말고 눌러 닦으며, 항상 팔꿈치 쪽으로 움직이세요.
+  - 받은 수건의 한쪽 끝을 첫 손 손끝에 대고 시작하세요.
+- 3.4 [손 무균 건조] `Move from fingertips down to the elbow, never back up.` / ko 손끝에서 팔꿈치 쪽으로만 움직이고, 절대 다시 위로 올리지 마세요.
+  - 수건은 몸에서 떨어뜨려 한 손으로 잡고 다른 손을 말리세요.
+- 4.0 [손톱·장신구 제거] `Rings, watch, and polish all come off before you touch the sink.` / ko 반지, 시계, 매니큐어는 싱크대를 만지기 전에 다 빼세요.
+  - 싱크대에 가기 전에 모자와 마스크를 다 쓰세요.
+- 5.1 [두 번째 착용자 보조] `Hold the glove open with your fingers under the cuff.` / ko 손가락을 소맷부리 아래에 두고 장갑을 벌려 잡아 주세요.
+  - 벌려 잡은 장갑에 제가 손을 아래로 곧장 넣을게요.
+- 5.3 [두 번째 착용자 보조] `Now stretch the cuff over my gown sleeve.` / ko 이제 소맷부리를 제 가운 소매 위로 늘려 주세요.
+  - 이제 왼쪽도 같은 방법으로 끼워 주세요.
+- 7.3 [손씻기 중 오염 재시작] `Grab me a new brush and sponge, please.` / ko 새 솔과 스펀지를 가져다주세요.
+  - 새 솔로 손끝에서 다시 시작할게요.
+- 8.0 [가운 소매 오염] `The sleeve dragged the back table, so that arm isn't sterile anymore.` / ko 소매가 뒤쪽 테이블에 스쳐서 그 팔은 더 이상 멸균 상태가 아니에요.
+  - 그 팔은 이제 멸균이 아니니 멸균 소매 덮개를 받을게요.
+- 8.2 [가운 소매 오염] `The forearm and cuff are the trickiest to keep sterile.` / ko 아래팔과 소맷부리가 멸균 상태로 유지하기 가장 까다로워요.
+  - 소매는 팔꿈치 위 5cm에서 소맷부리까지를 멸균으로 봐요.
+- 8.3 [가운 소매 오염] `I'll need a sterile sleeve cover or a regown.` / ko 멸균 소매 덮개나 재가운이 필요할 것 같아요.
+  - 덮개가 올 때까지 그 팔은 아무 데도 대지 않을게요.
+- 8.4 [가운 소매 오염] `Let's cover the sleeve or start a regown right now.` / ko 소매를 덮거나 지금 바로 재가운을 시작합시다.
+  - 일단 지금 바로 테이블에서 한 걸음 물러섭시다.
+  - 재가운을 마치면 바로 제자리로 돌아갑시다.
+- 9.1 [이중 장갑 착용 판단] `Sharp instruments and bone mean we double glove.` / ko 날카로운 기구와 뼈가 있으면 이중 장갑을 낀다는 뜻이에요.
+  - 이중 장갑은 바깥 장갑이 뚫려도 손에 닿는 피를 줄여 줘요.
+- 9.2 [이중 장갑 착용 판단] `Put a larger pair underneath for comfort.` / ko 편안함을 위해 안쪽에 더 큰 것을 넣으세요.
+  - 안쪽 것을 끼우고 겉에 한 켤레를 더 끼세요.
+- 9.3 [이중 장갑 착용 판단] `The colored indicator layer shows any perforation.` / ko 색이 있는 지시제 층이 천공을 보여줘요.
+  - 색이 비쳐 보이는 겉 장갑은 곧장 바꿔요.
+- 10.0 [라텍스 장갑 대체] `The patient has a latex allergy, so pull only latex-free gloves for this room.` / ko 환자가 라텍스 알레르기가 있어서 이 방에는 라텍스 프리 장갑만 꺼내세요.
+  - 라텍스 프리 장갑만 꺼내고 방 문에 알레르기 표시를 붙이세요.
+- 10.4 [라텍스 장갑 대체] `Let's swap the latex products for latex-free ones on this field.` / ko 이 필드의 라텍스 물품을 라텍스 프리 제품으로 교체합시다.
+  - 교체할 라텍스 프리 제품을 필드 옆에 열어 둡시다.
+  - 교체하고 라텍스 물품이 남았는지 함께 봅시다.
+- 12.0 [손 상처·피부염 상태] `You've got an open cut on your hand, so let's talk about whether you should scrub in.` / ko 손에 열린 상처가 있으니, 스크럽에 들어갈지 이야기해 봅시다.
+  - 손에 난 상처가 어디까지 벌어졌는지 저한테 보여 주세요.
+- 12.1 [손 상처·피부염 상태] `An open lesion is a route for contamination.` / ko 열린 병변은 오염의 경로가 돼요.
+  - 짓무른 피부도 열린 병변이에요.
+- 12.3 [손 상처·피부염 상태] `Let's check policy before you scrub in.` / ko 스크럽에 들어가기 전에 규정을 확인합시다.
+  - 규정에 맞춰 덮을지 빠질지 같이 정합시다.
+- 13.1 [장시간 수술 장갑 교체] `Gloves lose integrity after long wear, time to change.` / ko 장갑은 오래 착용하면 온전함을 잃으니 교체할 시간이에요.
+  - 이번 교체 시각과 다음 교체 시각을 함께 적어 둘게요.
+- 13.4 [장시간 수술 장갑 교체] `Let's swap to a fresh pair before we lose integrity.` / ko 온전함을 잃기 전에 새 장갑으로 바꿉시다.
+  - 바꿔 낄 새 장갑을 지금 열어 둡시다.
+- 15.1 [수술 중 장갑 관통] `My glove is torn, I need to reglove immediately.` / ko 장갑이 찢어져서 즉시 다시 껴야 해요.
+  - 다시 끼고 손에 상처가 있나 볼게요.
+- 16.3 [혈액 노출 사고] `Get someone to relieve me at the field.` / ko 필드에서 저를 교대해 줄 사람을 데려와 주세요.
+  - 들고 있던 기구는 내려놓고 필드를 떠날게요.
+- 18.3 [무균 위반 은폐 목격] `We need to break scrub and document it.` / ko 스크럽을 중단하고 기록해야 해요.
+  - 기록하고 케이스 후에 같이 검토해요.
+- 18.4 [무균 위반 은폐 목격] `I saw the contamination, so let's call it out and document it.` / ko 오염을 봤으니 지적하고 기록합시다.
+  - 지적하고 교대 때도 알려 줍시다.
