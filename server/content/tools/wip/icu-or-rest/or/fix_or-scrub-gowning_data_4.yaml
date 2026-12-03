@@ -1,0 +1,22 @@
+# order 수정 — 키 상황 번호, lines는 {줄 번호(1부터): 바꿀 필드}. 바탕은 B 사본의 order.
+# 12(줄 4와 why)는 B가 이미 「규정이 안 된다고 하면 빠지라」로 고쳐 둬 손댈 것이 없다.
+order:
+  "4":              # KO4 연쇄(주변 다시 읽기) — 손목 위쪽 → 손목 너머까지
+    lines:
+      3: {ko: 두 확인이 끝나면 손목 너머까지 남은 게 없는지 보세요}
+    why: 반지와 시계를 빼고, 반지를 뺀 상태로 손톱을 확인하고, 두 확인 뒤에 손목 너머까지 살피고, 싱크대로 가서 손씻기를 시작해요.
+  "11":             # KO5 연쇄(주변 다시 읽기) — 덮을게요 → 무균 상태로 되돌릴게요
+    lines:
+      3: {ko: 그동안 스친 자리는 저희가 다시 무균 상태로 되돌릴게요}
+  "15":             # S3 — breaking scrub → stepping back
+    lines:
+      1:
+        en: My glove just tore against the retractor, so I'm stepping back.
+        ko: 견인기에 장갑이 찢어져서 물러나요
+    why: 찢어졌다고 알리며 물러나고, 교체하는 동안 물러서게 하고, 다시 낀 뒤 복귀하게 하고, 복귀한 뒤 파손을 기록해요.
+  "17":             # S1 — 짜내기가 아니라 비누와 물
+    lines:
+      1:
+        en: I got a needlestick and it's contaminated, so I'm washing it with soap and water now.
+        ko: 바늘에 찔려 오염돼서 지금 비누와 물로 씻고 있어요
+    why_replace: ["찔렸다고 알리며 물로 씻고", "찔렸다고 알리며 비누와 물로 씻고"]

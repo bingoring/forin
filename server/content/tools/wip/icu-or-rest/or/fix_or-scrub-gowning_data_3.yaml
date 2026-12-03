@@ -1,0 +1,52 @@
+# 뉘앙스 수정 — 키 "상황:종류". scale_set·scene_set은 {자리: 값}, notes_set은 {옛 키: 새 note}, options_set은 {자리: 새 보기}.
+nuance:
+  "0:swap":         # N2 — 손끝 → 팔꿈치는 아래로 간다(손을 팔꿈치보다 높이 든 채 씻음)
+    answer_rename:
+      old: Fingers first, then up toward the elbow, one hand at a time.
+      new: Fingers first, then down toward the elbow, one hand at a time.
+    ko: 손가락부터 시작해서 팔꿈치 쪽으로 내려가요, 한 번에 한 손씩
+  "7:swap":         # N1 — 닿은 부위만 다시 씻는 것을 정책으로 둔 병원이 있어 정답이 둘
+    answer_rename:
+      old: Scrub only the fingers that you touched the faucet with.
+      new: Just dry that hand off and go straight to gowning.
+    notes_set:
+      "Just dry that hand off and go straight to gowning.": 씻지 않고 말리기만 하면 오염된 손으로 가운을 입게 된다.
+      "Please start the scrub over, that hand isn't clean anymore.": 어디까지 닿았는지 확실하지 않으면 처음부터 다시 씻는 것이 가장 안전하다.
+    why: 오염이 생기면 지름길 없이 처음부터 다시 시작해요. 기관 정책을 따르되, 서두르는 동료에게도 같은 기준으로 말해요.
+  "15:swap":        # 4-3 (약) — 정답은 요청이 아니라 상태 알림
+    ko: 필드에서 물러날게요, 지금 새 장갑이 필요해요
+  "15:slider":      # N4
+    why: 장갑이 찢어지면 짧고 분명하게 알리고 필드에서 물러나 갈아 껴요. 모두를 멈춰 세우거나 수술 전체를 멈추라고 외치는 것은 필요보다 커요.
+  "3:slider":       # N8
+    why: 수건이 팔꿈치에서 손 쪽으로 되돌아오면 씻은 곳이 다시 오염돼요. 빨리 말리고 싶어도 손끝에서 팔꿈치 쪽으로만 가요.
+  "9:slider":       # N7
+    why: 날카로운 금속 기구가 많은 수술은 장갑이 뚫릴 위험이 커서 이중 장갑을 써요. 한 겹으로 충분하다거나 자주 확인하면 된다고 위험을 낮춰 말하지 않아요. 구체적인 방식은 기관 정책과 제조사 설명을 따라요. 이중 장갑은 수술 종류와 관계없이 권장되고, 이런 수술에서는 더 빠뜨리면 안 돼요.
+  "10:slider":      # N5
+    scale_set: {1: "No, that's latex, you should know better than that."}
+  "11:slider":      # N9
+    why: 가운을 입기 전의 맨팔이 멸균 필드 위를 지나갔다면 그 필드는 오염으로 봐요. 아무 일 없다고 넘기지도, 수술 전체를 취소할 만큼 키우지도 않아요. 오염된 범위가 분명하지 않으면 기관 정책에 따라 필드를 다시 세팅해요.
+  "16:slider":      # N6
+    why: 눈에 혈액이 튀면 바로 물로 씻고 곧바로 보고해요. 깜빡여 넘기면 씻는 일도 보고도 늦어져요. 노출 뒤 약을 쓸지는 혼자 고르지 않고, 직원 건강팀·의사의 평가를 받아 함께 정해요.
+  "3:context":      # C1
+    scene_set:
+      2:
+        en: The towel has to stay sterile, so please open it without touching the inside and hold it away from your body.
+    why: 뜻은 셋 다 '멸균 수건'이에요. 신규에게는 어떻게 집는지부터 알려 주는 게 맞지만, 매번 수건을 열어 주는 순회간호사에게 수건을 다루는 법을 하나하나 늘어놓으면 어색해요. 필요한 것만 짧게 부탁해요.
+  "19:context":     # C2
+    scene_set:
+      0:
+        en: We need to go fast, so open the outer wrap away from you first, then the sides, then the near flap.
+    why: 뜻은 셋 다 '빠르게'예요. 신규에게는 빨리 하되 깨끗하게 하라고 알려 주고 이송 직원에게는 급하다는 이유와 떨어져 있으라는 말이면 충분하지만, 응급 순간에 이미 아는 순회간호사에게 포장 여는 순서까지 설명하면 그 시간이 낭비돼요. 필요한 것만 짧게 요청해요.
+  "8:context":      # C3
+    scene_set:
+      0:
+        en: Sleeve breach at the cuff-forearm junction, so we have to stop and fix it.
+  "7:context":      # C4
+    why: 뜻은 셋 다 '손씻기를 처음부터 다시 하다'예요. 숙련된 동료나 기록에서는 짧고 건조하게 써도 되지만, 신규 간호사에게 'non-sterile surface'·'full scrub restart' 같은 딱딱한 말로 말하면 무엇을 해야 하는지 와닿지 않아요. 무엇이 닿았고 어떻게 다시 하는지를 쉬운 말로 풀어 줘요.
+  "12:context":     # C5
+    why: 뜻은 셋 다 '기관의 규정'이에요. 숙련된 동료나 기록에서는 짧게 써도 통하지만, 신규 간호사에게 'non-intact skin(온전하지 않은 피부)'·'preclude' 같은 딱딱한 표현으로 말하면 무슨 뜻인지 와닿지 않아요. 상처가 있으면 어떻게 되는지를 쉬운 말로 풀어 줘요.
+  "4:context":      # C6
+    scene_set:
+      1:
+        who: 신규 간호사에게
+    why: 뜻은 셋 다 '반지를 빼다'예요. 숙련된 동료나 기록에서는 짧게 말하면 되지만, 아직 용어가 낯선 신규 간호사에게 '생물학적 부담' 같은 말로 지시하면 와닿지 않아요. 같은 이유를 쉬운 말로 풀어 줘요.
