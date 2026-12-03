@@ -1,0 +1,510 @@
+theme: or-scrub-gowning
+changes:
+- kind: word-remove
+  id: w-time
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(time); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-hand
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(hand); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-now
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(now); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-patient
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(patient); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-room
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(room); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-hour
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(hour); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-see
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(see); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-come
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(come); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-new
+  why: '''new glove/brush/pair'' 세 문장뿐인 아주 쉬운 말이고 w-fresh(새로운)와 뜻이 겹친다; 어느 문장도 태그하지 않게 됐다'
+- kind: word-remove
+  id: w-big
+  why: '''a bigger gown'' 한 문장뿐인 아주 쉬운 말이고 w-large와 ko(큰)가 같아 듣고 뜻 고르기에서 정답이 둘이 된다; 어느 문장도 태그하지 않게 됐다'
+- kind: word-remove
+  id: w-please
+  why: '''please'' 두 문장뿐인 아주 쉬운 말; 어느 문장도 태그하지 않게 됐다'
+- kind: word-remove
+  id: w-two
+  why: '''two hours'' 한 문장뿐인 아주 쉬운 숫자; 어느 문장도 태그하지 않게 됐다'
+- kind: word-remove
+  id: w-water
+  why: '''under water'' 한 문장뿐인 아주 쉬운 말; 어느 문장도 태그하지 않게 됐다'
+- kind: word
+  id: w-touch
+  fields:
+  - ko
+  why: ko(닿다)가 태그된 문장 대부분(안쪽만 만지다·피부를 만지다·필드를 만지다)과 맞지 않는다
+- kind: word
+  id: w-double
+  fields:
+  - example
+  why: 예문이 'doubles back'(되돌아오다) 문장이라 태그를 뺀 문장이다 — 이중 장갑 문장으로 바꾼다
+- kind: word
+  id: w-feel
+  fields:
+  - example
+  why: 예문 6.0을 물러나기 문장으로 고침(A S3)
+- kind: word
+  id: w-nick
+  fields:
+  - example
+  why: 예문 6.0을 물러나기 문장으로 고침(A S3)
+- kind: word
+  id: w-break
+  fields:
+  - example
+  why: 예문이 6.0(break scrub을 장갑 한 짝 교체에 씀)이었는데 그 문장을 물러나기로 고쳐 break scrub이 없어졌다 — 예문을 18.3으로(A S3)
+- kind: word
+  id: w-pair
+  fields:
+  - ko
+  why: '''fresh pair of gloves''는 한 켤레다. 한 짝이 아니다'
+- kind: word
+  id: w-get
+  fields:
+  - example
+  why: 예문 6.4를 물러나기 문장으로 고침(A S3)
+- kind: word
+  id: w-drag
+  fields:
+  - ko
+  why: ko(스치다(끌다))가 w-brush(스치다)와 거의 같아 정답이 둘로 읽힌다. 문장은 소매가 테이블에 끌려 닿다
+- kind: word
+  id: w-cover
+  fields:
+  - ko
+  - example
+  why: 태그된 문장 대부분이 동사(소매를 덮다·상처를 덮다)라 ko(덮개)와 맞지 않는다. 명사 문장(8.3)은 태그를 뺀다. 예문도 8.3(명사)에서 8.4로
+- kind: word
+  id: w-cut
+  fields:
+  - ko
+  why: w-wound와 ko(상처)가 같아 듣고 뜻 고르기에서 정답이 둘이 된다. 문장은 open cut(베인 상처)
+- kind: word
+  id: w-change
+  fields:
+  - ko
+  why: w-swap과 ko(교체하다)가 같아 정답이 둘이 된다. 문장은 장갑을 갈다
+- kind: word
+  id: w-too
+  fields:
+  - example
+  why: 예문 14.0에서 '뒤쪽 멸균'(등을 멸균으로 가르침)을 뺌(A S2)
+- kind: word
+  id: w-small
+  fields:
+  - example
+  why: 예문 14.0에서 '뒤쪽 멸균'을 뺌(A S2)
+- kind: word
+  id: w-wrap
+  fields:
+  - example
+  why: 예문 14.0에서 '뒤쪽 멸균'을 뺌(A S2)
+- kind: word
+  id: w-fully
+  fields:
+  - example
+  why: 예문 14.0에서 '뒤쪽 멸균'을 뺌(A S2)
+- kind: word
+  id: w-retractor
+  fields:
+  - example
+  why: 예문 15.0을 물러나기 문장으로 고침(A S3)
+- kind: word
+  id: w-immediate
+  fields:
+  - en
+  - ko
+  - ipa
+  why: 문장(15.1)은 부사 immediately인데 헤드워드가 형용사였다 — 부사 헤드워드로
+- kind: word
+  id: w-breach
+  fields:
+  - ko
+  why: 장갑이 뚫린 일(glove breach)인데 ko가 규칙 위반이라 틀렸다 — 파손으로(A W4)
+- kind: word
+  id: w-source
+  fields:
+  - ko
+  why: ko(근원)가 'source patient'(노출 원천 환자)와 맞지 않는다
+- kind: word
+  id: w-lab
+  fields:
+  - ko
+  why: ko(검사실)가 'source patient labs'(검사 결과)와 맞지 않는다
+- kind: sentence
+  situation: 외과적 손씻기 절차
+  index: 1
+  fields:
+  - words
+  why: 뺌 w-hand, w-time — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 외과적 손씻기 절차
+  index: 3
+  fields:
+  - words
+  why: 뺌 w-hand — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 외과적 손씻기 절차
+  index: 4
+  fields:
+  - words
+  why: 뺌 w-hand, w-time — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 무균 가운 착용
+  index: 4
+  fields:
+  - words
+  why: 뺌 w-hand — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 폐쇄식 장갑 착용
+  index: 0
+  fields:
+  - chunks
+  why: 청크가 through the closed-glove / technique으로 명사구를 끊음 — 구 경계로(A 청크)
+- kind: sentence
+  situation: 폐쇄식 장갑 착용
+  index: 3
+  fields:
+  - words
+  why: 뺌 w-hand — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 손 무균 건조
+  index: 0
+  fields:
+  - words
+  why: 뺌 w-double — 'doubles back'(되돌아오다)은 헤드워드 ko(두 겹의)와 맞지 않는다
+- kind: sentence
+  situation: 손 무균 건조
+  index: 2
+  fields:
+  - words
+  why: 뺌 w-hand — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 손톱·장신구 제거
+  index: 0
+  fields:
+  - words
+  why: 뺌 w-come — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 손톱·장신구 제거
+  index: 3
+  fields:
+  - ko
+  - words
+  why: 뺌 w-hand — 너무 쉬운 단어 정리 / ko가 손목 위쪽으로는이라 en(손부터 손목 너머까지)과 범위가 다름 — 손부터 손목 너머까지로, w-nothing·w-past·w-wrist 예문 ko 맞춤(A ko)
+- kind: sentence
+  situation: 손톱·장신구 제거
+  index: 4
+  fields:
+  - words
+  why: 뺌 w-please, w-come — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 두 번째 착용자 보조
+  index: 0
+  fields:
+  - words
+  why: 뺌 w-hand — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 두 번째 착용자 보조
+  index: 2
+  fields:
+  - words
+  why: 뺌 w-hand — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 두 번째 착용자 보조
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 뺌 w-hand — 너무 쉬운 단어 정리 / 장갑을 끼워 주는 사람은 이미 장갑을 껴 피부가 드러나지 않음 — 지킬 것은 착용자의 맨손이 멸균 장갑에 닿지 않는 것(A 사실). 당신 표현도 뺌
+- kind: sentence
+  situation: 장갑 천공 발견
+  index: 0
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 뺌 w-now — 너무 쉬운 단어 정리 / break scrub은 가운·장갑을 벗고 필드를 떠나는 큰 일(장갑 한 짝 교체가 아님) — 물러나서 다시 끼기로(A 사실, 같은 상황 swap·slider와 맞춤)
+- kind: sentence
+  situation: 장갑 천공 발견
+  index: 2
+  fields:
+  - words
+  why: 뺌 w-new — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 장갑 천공 발견
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 뺌 w-now — 너무 쉬운 단어 정리 / break scrub을 장갑 한 짝 교체에 씀 — 물러나서 새 장갑을 받기로(A 사실)
+- kind: sentence
+  situation: 손씻기 중 오염 재시작
+  index: 0
+  fields:
+  - words
+  why: 뺌 w-hand, w-over — 너무 쉬운 단어 정리; 'start over'(처음부터 다시)는 헤드워드 ko(~너머로)와 맞지 않는다
+- kind: sentence
+  situation: 손씻기 중 오염 재시작
+  index: 3
+  fields:
+  - words
+  why: 뺌 w-new, w-brush, w-please — 너무 쉬운 단어 정리; 명사 brush(솔)는 헤드워드 ko(스치다)와 맞지 않는다
+- kind: sentence
+  situation: 가운 소매 오염
+  index: 0
+  fields:
+  - chunks
+  why: 청크가 so that arm / isn't sterile anymore로 구를 끊음 — 구 경계로(A 청크)
+- kind: sentence
+  situation: 가운 소매 오염
+  index: 3
+  fields:
+  - words
+  why: 뺌 w-cover — 명사 cover(덮개)는 헤드워드 ko(덮다)와 맞지 않는다
+- kind: sentence
+  situation: 가운 소매 오염
+  index: 4
+  fields:
+  - words
+  why: 뺌 w-now — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 라텍스 장갑 대체
+  index: 0
+  fields:
+  - words
+  why: 뺌 w-patient, w-room — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 라텍스 장갑 대체
+  index: 1
+  fields:
+  - words
+  why: 뺌 w-patient — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 라텍스 장갑 대체
+  index: 2
+  fields:
+  - words
+  why: 뺌 w-double — 'Double-check'(재확인하다)는 헤드워드 ko(두 겹의)와 맞지 않는다
+- kind: sentence
+  situation: 라텍스 장갑 대체
+  index: 3
+  fields:
+  - words
+  why: swap out은 구동사라 w-out(밖으로) 태그와 뜻이 다름 — 태그를 뺌(A 권장)
+- kind: sentence
+  situation: 착용 중 필드 접촉
+  index: 0
+  fields:
+  - words
+  why: 뺌 w-reach — 'reached over'(손을 뻗다)는 헤드워드 ko(도달하다)와 맞지 않는다
+- kind: sentence
+  situation: 착용 중 필드 접촉
+  index: 3
+  fields:
+  - ko
+  why: ko의 당신·회복시키다를 무균 맥락으로 — 스친 자리는 저희가 다시 무균 상태로 되돌릴게요, w-recover·w-where 예문 ko 맞춤(A ko)
+- kind: sentence
+  situation: 손 상처·피부염 상태
+  index: 0
+  fields:
+  - words
+  why: 뺌 w-open, w-hand — 너무 쉬운 단어 정리; 'open cut'(열린 상처)은 헤드워드 ko(열다)와 맞지 않는다
+- kind: sentence
+  situation: 손 상처·피부염 상태
+  index: 1
+  fields:
+  - words
+  why: 뺌 w-open — 'open lesion'(열린 병변)은 헤드워드 ko(열다)와 맞지 않는다
+- kind: sentence
+  situation: 손 상처·피부염 상태
+  index: 2
+  fields:
+  - words
+  why: sit … out은 구동사라 w-out(밖으로) 태그와 뜻이 다름 — 태그를 뺌(A 권장)
+- kind: sentence
+  situation: 손 상처·피부염 상태
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 덮을 수 있으면 스크럽해도 되는 것으로 읽힘 — 손 상처로 스크럽에 들어갈지는 규정·담당자 판단이라 규정에 따라로(A 범위). sit … out 구동사의 w-out 태그도 뺌
+- kind: sentence
+  situation: 장시간 수술 장갑 교체
+  index: 0
+  fields:
+  - words
+  why: 뺌 w-two, w-hour, w-break — 너무 쉬운 단어 정리; 'barrier breaks down'(무너지다)은 헤드워드 ko(중단하다)와 맞지 않는다
+- kind: sentence
+  situation: 장시간 수술 장갑 교체
+  index: 1
+  fields:
+  - words
+  why: 뺌 w-time — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 가운 사이즈 부적합
+  index: 0
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 가운 등을 멸균으로 가르침(랩어라운드여도 등은 멸균으로 보지 않음) — before we go any further로, w-too·w-small·w-wrap·w-fully 예문 ko 맞춤(A 사실)
+- kind: sentence
+  situation: 가운 사이즈 부적합
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 뺌 w-big — 너무 쉬운 단어 정리 / 가운 등을 멸균으로 가르침 — 뒤가 끝까지 감싸지도록으로(A 사실)
+- kind: sentence
+  situation: 수술 중 장갑 관통
+  index: 0
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 뺌 w-new, w-now — 너무 쉬운 단어 정리 / break scrub을 장갑 한 짝 교체에 씀 — 물러나서 새 장갑을 요청하기로, w-retractor 예문 ko 맞춤(A 사실)
+- kind: sentence
+  situation: 수술 중 장갑 관통
+  index: 3
+  fields:
+  - ko
+  why: ko의 장갑 위반(glove breach)은 장갑이 뚫린 일 — 장갑 파손으로, w-document·w-breach 예문 ko 맞춤(A ko)
+- kind: sentence
+  situation: 수술 중 장갑 관통
+  index: 4
+  fields:
+  - ko
+  why: ko의 위반 사항을 파손으로(A ko)
+- kind: sentence
+  situation: 혈액 노출 사고
+  index: 1
+  fields:
+  - words
+  why: 뺌 w-now — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 혈액 노출 사고
+  index: 2
+  fields:
+  - ko
+  - words
+  why: 뺌 w-patient — 너무 쉬운 단어 정리 / ko의 공여 환자는 기증자라는 뜻 — 노출원 환자로, w-source·w-lab·w-form 예문 ko 맞춤(A ko)
+- kind: sentence
+  situation: 혈액 노출 사고
+  index: 4
+  fields:
+  - words
+  why: 뺌 w-now — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 바늘 자상 동시 오염
+  index: 0
+  fields:
+  - words
+  why: 뺌 w-get, w-sharp, w-step — 'got a needlestick'(찔리다)·'sharps injury steps'(절차)는 헤드워드 ko와 맞지 않는다
+- kind: sentence
+  situation: 바늘 자상 동시 오염
+  index: 1
+  fields:
+  - words
+  why: 뺌 w-sharp, w-water, w-now — 너무 쉬운 단어 정리; 'sharps injury'의 sharps는 명사(날카로운 물품)라 헤드워드 ko(날카로운)와 맞지 않는다 / 구동사 bleed it out의 out 태그를 뺌(A 권장)
+- kind: sentence
+  situation: 바늘 자상 동시 오염
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 뺌 w-water, w-now — 너무 쉬운 단어 정리 / 자상을 짜내는 처치를 가르침(CDC는 비누와 물로 씻기, 짜내기가 위험을 줄인다는 근거 없음) — 비누와 물로 씻기로(A 사실)
+- kind: sentence
+  situation: 무균 위반 은폐 목격
+  index: 0
+  fields:
+  - chunks
+  - words
+  why: 뺌 w-see, w-break, w-up — 너무 쉬운 단어 정리; 'break in technique'(위반)는 명사, 'cover it up'(덮어 버리다)은 헤드워드 ko와 맞지 않는다 / 청크가 I saw that break / in technique으로 break in technique을 끊음 — 구 경계로(A 청크)
+- kind: sentence
+  situation: 무균 위반 은폐 목격
+  index: 1
+  fields:
+  - words
+  why: call(ed) out은 구동사라 w-out(밖으로) 태그와 뜻이 다름 — 태그를 뺌(A 권장)
+- kind: sentence
+  situation: 무균 위반 은폐 목격
+  index: 2
+  fields:
+  - words
+  why: 뺌 w-patient, w-come — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 무균 위반 은폐 목격
+  index: 4
+  fields:
+  - chunks
+  - words
+  why: 뺌 w-see — 너무 쉬운 단어 정리 / 청크가 so let's call / it out으로 call it out을 끊음 — 구 경계로 / call it out의 w-out 태그를 뺌(A 청크·권장)
+- kind: sentence
+  situation: 응급 신속 무균 착용
+  index: 0
+  fields:
+  - words
+  why: 뺌 w-open — 'crash open'(응급 개복)은 헤드워드 ko(열다)와 맞지 않는다
+- kind: sentence
+  situation: 응급 신속 무균 착용
+  index: 2
+  fields:
+  - words
+  why: 뺌 w-break — 명사 break(위반)는 헤드워드 ko(중단하다)와 맞지 않는다 / call out은 구동사라 w-out(밖으로) 태그와 뜻이 다름 — 태그를 뺌(A 권장)
+- kind: sentence
+  situation: 응급 신속 무균 착용
+  index: 3
+  fields:
+  - words
+  why: 뺌 w-hand — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 응급 신속 무균 착용
+  index: 4
+  fields:
+  - words
+  why: 뺌 w-break — 명사 break(위반)는 헤드워드 ko(중단하다)와 맞지 않는다 / call out은 구동사라 w-out(밖으로) 태그와 뜻이 다름 — 태그를 뺌(A 권장)
+- kind: sentence
+  situation: 미착용자 필드 진입
+  index: 0
+  fields:
+  - words
+  why: 뺌 w-now — 너무 쉬운 단어 정리
+- kind: sentence
+  situation: 미착용자 필드 진입
+  index: 2
+  fields:
+  - ko
+  - words
+  why: 뺌 w-now — 너무 쉬운 단어 정리 / ko의 당신을 뺌(A ko)
+- kind: sentence
+  situation: 미착용자 필드 진입
+  index: 4
+  fields:
+  - ko
+  - words
+  why: 뺌 w-now — 너무 쉬운 단어 정리 / ko의 당신을 뺌(A ko)
