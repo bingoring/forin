@@ -684,3 +684,33 @@ changes:
   fields:
   - chunks
   why: 'keyPhrase 교체(2026-12-03 사용자 결정, 묶음 10): keyPhrase chunks가 구 경계를 끊음(Let''s check policy / before you / scrub in) → Let''s check policy / before / you scrub in — 문장은 그대로'
+- kind: sentence
+  situation: 응급 신속 무균 착용
+  index: 0
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: '독립 리뷰 반영(2026-12-03, 묶음 10): gown and glove me → help me gown up(상대가 순회간호사라 장갑을 끼워 달라는 말이 맞지 않음, 멸균 장갑은 손을 씻은 사람이 끼움; 독립 리뷰 HIGH); −w-glove 태그'
+- kind: sentence
+  situation: 무균 가운 착용
+  index: 0
+  fields:
+  - goal
+  why: '독립 리뷰 반영(2026-12-03, 묶음 10): 새 goals에서 가운 안쪽만 잡게 하는 문장은 goals[0]이라 goal 2 → 1(독립 리뷰 LOW)'
+- kind: word
+  id: w-crash
+  fields:
+  - example
+  why: '독립 리뷰 반영(2026-12-03, 묶음 10): 예문을 바꾼 19.0 문장으로'
+- kind: word
+  id: w-fast
+  fields:
+  - example
+  why: '독립 리뷰 반영(2026-12-03, 묶음 10): 예문을 바꾼 19.0 문장으로'
+- kind: word
+  id: w-skip
+  fields:
+  - example
+  why: '독립 리뷰 반영(2026-12-03, 묶음 10): 예문을 바꾼 19.0 문장으로'

@@ -84564,7 +84564,7 @@
       ko: "안쪽만 만지도록 제가 가운을 열어 드릴게요."
       chunks: ["Let me open", "the gown for you", "so you only touch", "the inside", "."]
       words: [w-open, w-gown, w-only, w-touch, w-inside]
-      goal: 2
+      goal: 1
       tag: "가운 개봉"
       icon: "shield"
       why: "so you only touch the inside로 내가 여는 이유를 밝혀요. 여는 사람은 포장 바깥만 만지고, 입는 사람은 가운 안쪽만 잡아요."
@@ -84751,7 +84751,7 @@
       tag: "안내 예고"
       icon: "handshake2"
       why: "I'll guide you through…로 내가 옆에서 단계를 안내하겠다고 미리 말해 처음 하는 사람의 부담을 덜어요."
-      decoy: "to the glove table"
+      decoy: "the open-glove technique"
       distractorsKo: ["개방식 장갑 착용법을 안내해 드릴게요.", "폐쇄식 장갑은 소매 안에서 손가락을 움직여 껴요."]
       blank:
         answer: "closed-glove"
@@ -85351,7 +85351,7 @@
       tag: "착용 단계"
       icon: "redo"
       why: "Now로 앞 단계 뒤의 다음 단계라는 걸 알려요. stretch A over B는 B를 덮도록 A를 늘리는 동작이에요."
-      decoy: "under my gown sleeve"
+      decoy: "over my other glove"
       distractorsKo: ["이제 손가락 쪽을 제 손가락에 맞춰 주세요.", "이제 왼쪽도 같은 방법으로 끼워 주세요."]
       blank:
         answer: "sleeve"
@@ -85516,9 +85516,9 @@
       goal: 1
       tag: "보조 재착용"
       icon: "handshake2"
-      why: "Open me A so…로 부탁할 일과 그 이유를 한 문장에 묶어요. 수술 중에는 가운 소맷부리가 멸균이 아니라서 폐쇄식으로 다시 끼지 않고, 멸균 상태인 사람이 끼워 줘요."
+      why: "Open me A so…로 부탁할 일과 그 이유를 한 문장에 묶어요. 가운을 입은 채 장갑만 바꿀 때는 가운 소맷부리가 멸균이 아니라서 폐쇄식으로 다시 끼지 않고, 멸균 상태인 사람이 끼워 줘요."
       decoy: "Show me"
-      distractorsKo: ["새 장갑을 열어 주세요, 멸균 상태인 사람이 곧 올 거예요.", "수술 중 장갑을 바꿀 때 가운 소맷부리는 멸균이 아니에요."]
+      distractorsKo: ["새 장갑을 열어 주세요, 멸균 상태인 사람이 곧 올 거예요.", "가운을 입은 채 장갑만 바꿀 때 소맷부리는 멸균이 아니에요."]
       blank:
         answer: "new"
         options:
@@ -85533,9 +85533,9 @@
       goal: 2
       tag: "금지 지시"
       icon: "shield"
-      why: "Don't touch A until B로 B가 끝나기까지의 금지를 말해요. 새 장갑을 끼기 전까지는 필드에 손이 닿으면 안 돼요."
+      why: "Don't touch A until B로 B가 끝나기까지의 금지를 말해요. 새 장갑을 끼기 전까지는 필드에 손이 닿으면 안 돼요. 순회간호사에게는 내가 다시 낄 때까지 필드에 새 물품을 올리거나 손대지 말아 달라는 뜻이에요."
       decoy: "the count is done"
-      distractorsKo: ["제가 장갑을 다시 낄 때까지 필드 가까이 오지 마세요.", "제가 장갑을 다시 낄 때까지 기구도 건네지 마세요."]
+      distractorsKo: ["제가 장갑을 다시 낄 때까지 필드 가까이 오지 마세요.", "제가 장갑을 다시 낄 때까지 물품도 열지 마세요."]
       blank:
         answer: "regloved"
         options:
@@ -85566,7 +85566,7 @@
     - w-nick
     - w-feel
     - w-glove
-    cue: Before the first cut, you feel a tiny scratch on your glove fingertip; you can barely see it.
+    cue: Before the first cut, you feel a tiny scratch on the fingertip of your glove; you can barely see it.
     scale:
     - It's a small nick.
     - It's a long tear.
@@ -85635,9 +85635,9 @@
       icon: redo
       ko: 제가 물러서 있는 동안 새 장갑을 열어 주세요
       note: 요청
-    - en: Okay, I'm regloved, so we can go back to the field.
+    - en: Okay, I'm regloved, so I'm coming back to the field.
       icon: check
-      ko: 다시 끼었으니 필드로 돌아가도 돼요
+      ko: 다시 꼈으니 필드로 돌아갈게요
       note: 복귀
 
 - theme: or-scrub-gowning
@@ -85684,7 +85684,7 @@
       icon: "siren"
       why: "that counts as…는 어떤 접촉을 어떻게 취급하는지 기준을 말해요. 싱크대는 멸균 구역이 아니라서 닿으면 오염이에요."
       decoy: "as a break"
-      distractorsKo: ["싱크대 선반의 일회용 솔을 하나 뜯어 써요.", "수도꼭지를 만졌으니 그건 오염된 걸로 칩니다."]
+      distractorsKo: ["싱크대 선반의 일회용 솔을 하나 뜯어 써요.", "문틀을 만졌으니 그건 오염된 걸로 칩니다."]
       blank:
         answer: "touched"
         options:
@@ -85796,7 +85796,7 @@
     answer: I'll start the scrub over, this hand isn't clean anymore.
     notes:
       I'll rinse this hand off again, then carry on from where I was.: 헹구기만 하고 넘어가면 오염된 손으로 이어 가는 지름길이 된다.
-      I'll start the scrub over, this hand isn't clean anymore.: 어디까지 닿았는지 확실하지 않으면 처음부터 다시 씻는 것이 가장 안전하다.
+      I'll start the scrub over, this hand isn't clean anymore.: 오염이 생기면 닿은 곳만 다시 하지 않고 처음부터 다시 씻는다.
       I'll just dry this hand off and go straight to gowning.: 씻지 않고 말리기만 하면 오염된 손으로 가운을 입게 된다.
     why: 오염이 생기면 지름길 없이 처음부터 다시 시작해요. 서두르는 동료가 그냥 하라고 해도 기관 정책대로 같은 기준을 지켜요.
     ko: 처음부터 다시 씻을게요, 이 손은 더 이상 깨끗하지 않아요
@@ -86633,7 +86633,7 @@
       icon: "pushpin"
       why: "Let's check…로 같이 확인하자는 권유예요. 덮어도 되는지는 개인이 아니라 정책이 정해요."
       decoy: "Let's check your schedule"
-      distractorsKo: ["스크럽에 들어가기 전에 일정을 확인합시다.", "규정에 맞춰 덮을지 빠질지 같이 정합시다."]
+      distractorsKo: ["스크럽에 들어가기 전에 일정을 확인합시다.", "규정은 수술실 게시판에 붙어 있어요."]
       blank:
         answer: "policy"
         options:
@@ -86650,7 +86650,7 @@
       icon: "shield"
       why: "If…, you should…로 조건에 따른 결론을 말해요. 손에 상처가 있을 때 스크럽에 들어갈 수 있는지는 규정과 담당자가 판단해요."
       decoy: "If the surgeon"
-      distractorsKo: ["시간상 안 된다고 하면 이번 케이스는 빠지셔야 해요.", "규정상 안 된다고 하면 이번 케이스는 제가 대신 들어갈게요."]
+      distractorsKo: ["규정상 안 된다고 하면 오전 케이스는 빠지셔야 해요.", "규정상 안 된다고 하면 이번 케이스는 제가 대신 들어갈게요."]
       blank:
         answer: "sit"
         options:
@@ -87131,7 +87131,7 @@
       icon: "siren"
       why: "My glove just tore…, I'm…, get me…로 일어난 일과 물러남, 바로 필요한 것을 차례로 이어요. now로 미루지 않는다는 점을 알려요."
       decoy: "a new drape now"
-      distractorsKo: ["겸자에 장갑이 찢어졌어요, 물러날 테니 지금 새 장갑을 주세요.", "견인기에 장갑이 젖었어요, 물러날 테니 지금 새 장갑을 주세요."]
+      distractorsKo: ["겸자에 장갑이 찢어졌어요, 물러날 테니 지금 새 장갑을 주세요.", "견인기에 장갑이 끼었어요, 물러날 테니 지금 새 장갑을 주세요."]
       blank:
         answer: "glove"
         options:
@@ -87148,7 +87148,7 @@
       icon: "siren"
       why: "I need to…immediately로 필요한 행동을 숨김없이 바로 말해요. 찢어진 장갑은 막이 끊겨서 즉시 바꿔요."
       decoy: "My mask is loose,"
-      distractorsKo: ["장갑에 피가 스며서 즉시 다시 껴야 해요.", "다시 끼고 손에 상처가 있나 볼게요."]
+      distractorsKo: ["장갑에 피가 스며서 즉시 다시 껴야 해요.", "벗은 손에 상처가 있나 먼저 볼게요."]
       blank:
         answer: "torn"
         options:
@@ -87165,7 +87165,7 @@
       icon: "shield"
       why: "I'll step back으로 물러나는 사람이 장갑을 바꾸는 나 자신이라고 밝혀요. while I change는 교체하는 동안만이라는 뜻이라 다시 끼면 돌아온다는 게 들려요."
       decoy: "from the monitor"
-      distractorsKo: ["교체하는 동안 저희 모두 상처에서 물러서 있을게요.", "장갑이 찢어지면 그 안의 손도 노출될 수 있어요."]
+      distractorsKo: ["교체하는 동안 저는 기구대에서 물러서 있을게요.", "장갑이 찢어지면 그 안의 손도 노출될 수 있어요."]
       blank:
         answer: "change"
         options:
@@ -87268,12 +87268,12 @@
     tag: 대화 흐름
     icon: compass
     ko: 수술 중 장갑 관통 4문장 순서
-    why: 찢어졌다고 알리며 물러나고, 교체하는 동안 상처에서 물러나 있고, 다시 낀 뒤 복귀하고, 복귀한 뒤 파손을 기록해요.
+    why: 찢어졌다고 알리며 새 장갑을 청하고, 교체하는 동안 상처에서 물러나 있고, 다시 낀 뒤 복귀하고, 복귀한 뒤 파손을 기록해요.
     lines:
-    - en: My glove just tore against the retractor, so I'm stepping back.
+    - en: My glove just tore against the retractor, so please open me a new pair.
       icon: siren
-      ko: 견인기에 장갑이 찢어져서 물러나요
-      note: 중단
+      ko: 견인기에 장갑이 찢어졌으니 새 장갑을 열어 주세요
+      note: 요청
     - en: I'll step back from the wound while I change.
       icon: shield
       ko: 교체하는 동안 저는 상처에서 물러서 있을게요
@@ -87331,7 +87331,7 @@
       icon: "siren"
       why: "I'm flushing now처럼 진행형으로 지금 하는 중이라고 알려요. 눈에 튄 혈액은 바로 물로 씻어 내는 것이 첫 처치예요."
       decoy: "to my glove,"
-      distractorsKo: ["눈에 혈액이 튀었는데 아직 세척을 못 했어요.", "입에 혈액이 튀어서 지금 헹구고 있어요."]
+      distractorsKo: ["눈에 소독약이 튀어서 지금 세척하고 있어요.", "입에 혈액이 튀어서 지금 헹구고 있어요."]
       blank:
         answer: "splash"
         options:
@@ -87451,7 +87451,7 @@
     tag: 대화 흐름
     icon: compass
     ko: 혈액 노출 사고 4문장 순서
-    why: 눈을 씻고 있다고 알리고, 씻는 동안 프로토콜을 같이 시작해 달라고 하고, 그 프로토콜에 쓸 검사 결과를 말한 뒤, 노출 양식도 가져오게 해요.
+    why: 눈을 씻고 있다고 알리고, 씻는 동안 프로토콜을 같이 시작해 달라고 하고, 그 프로토콜에 필요한 노출원 환자 검사를 말한 뒤, 노출 양식도 가져오게 해요.
     lines:
     - en: I had a blood splash to my eye, I'm flushing now.
       icon: siren
@@ -87463,11 +87463,11 @@
       note: 프로토콜
     - en: For that protocol, we need the source patient's labs.
       icon: lab
-      ko: 그 프로토콜에는 노출원 환자 검사 결과가 필요해요
+      ko: 그 프로토콜에는 노출원 환자 검사가 필요해요
       note: 검사
     - en: Along with those labs, bring the exposure form.
       icon: pencil
-      ko: 검사 결과와 함께 노출 양식도 가져와 주세요
+      ko: 그 검사와 함께 노출 보고 양식도 가져와 주세요
       note: 양식
 
 - theme: or-scrub-gowning
@@ -87513,7 +87513,7 @@
       tag: "사고와 세척"
       icon: "siren"
       why: "Sharps injury로 무슨 사고인지 먼저 짧게 알리고, I'm washing it…now처럼 진행형으로 지금 씻는 중이라고 전해요. 찔리거나 베인 곳은 비누와 물로 씻는 것이 첫 처치예요."
-      decoy: "under the light"
+      decoy: "at the scrub sink"
       distractorsKo: ["피부에 피가 튀었어요, 지금 비누와 물로 씻고 있어요.", "날카로운 물품 부상은 작은 상처라도 그냥 넘기지 않아요."]
       blank:
         answer: "injury"
@@ -87530,7 +87530,7 @@
       tag: "상황 설명"
       icon: "magnify"
       why: "That needle was in…으로 어디에 있던 바늘인지 사실을 알려요. 필드 안 바늘이라 오염 가능성이 있어요."
-      decoy: "in the waste"
+      decoy: "in the sharps bin"
       distractorsKo: ["그 바늘은 환자 상처 안에 있던 거예요.", "그 바늘은 환자 혈관에 들어갔던 거예요."]
       blank:
         answer: "needle"
@@ -87547,7 +87547,7 @@
       tag: "검사 연결"
       icon: "pager"
       why: "Page A about B로 부를 곳과 용건을 한 문장에 담아요. 노출원 환자 검사는 산업보건팀이 동의를 받아 진행해서, 간호사는 그쪽에 연결해요."
-      decoy: "the used needle"
+      decoy: "about scheduling"
       distractorsKo: ["부상 보고서 건으로 산업보건팀을 호출해 주세요.", "산업보건팀이 노출된 직원의 검사와 처치를 안내해요."]
       blank:
         answer: "testing"
@@ -87565,7 +87565,7 @@
       icon: "pager"
       why: "and page A now로 하던 일에 이어 바로 부르자는 권유예요. 호출 대상이 산업보건팀이에요."
       decoy: "and print the report"
-      distractorsKo: ["비누와 물로 씻고 지금 산업보건팀 번호를 찾읍시다.", "비누와 물로 씻고 지금 산업보건팀을 찾아갑시다."]
+      distractorsKo: ["씻고 나면 산업보건팀이 다음 절차를 안내해 줘요.", "비누와 물로 씻고 지금 산업보건팀을 찾아갑시다."]
       blank:
         answer: "page"
         options:
@@ -87636,9 +87636,9 @@
     ko: 바늘 자상 4문장 순서
     why: 찔렸다고 알리며 비누와 물로 씻고, 자리를 맡길 사람과 산업보건팀을 부르고, 노출원 환자 검사는 산업보건팀에 맡긴 뒤, 그 검사와 함께 낼 부상 보고서를 말해요.
     lines:
-    - en: I got a needlestick and it's contaminated, so I'm washing it with soap and water now.
+    - en: I got a needlestick, so I'm washing it with soap and water now.
       icon: siren
-      ko: 바늘에 찔려 오염돼서 지금 비누와 물로 씻고 있어요
+      ko: 바늘에 찔려서 지금 비누와 물로 씻고 있어요
       note: 세척
     - en: Get someone to take over my place and page occupational health.
       icon: pager
@@ -87679,7 +87679,7 @@
       tag: "입장 표명"
       icon: "shield"
       why: "I saw…, and we can't…로 본 사실과 하지 않을 일을 이어 말해요. cover it up은 사실을 덮어 감춘다는 관용구예요."
-      decoy: "and we can help"
+      decoy: "that tear in the glove,"
       distractorsKo: ["그 소매 오염을 봤고, 그냥 덮을 수는 없어요.", "그 기법 위반을 봤으니, 지금 바로 말씀드릴게요."]
       blank:
         answer: "saw"
@@ -87854,16 +87854,16 @@
   acuity: critical
   persona: { name: Ella Ward, ageRange: 30s, sub: "스크럽테크", mood: neutral, personality: 압박에도 정확함, speakingStyle: 빠르고 분명하게 지시한다, gender: female }
   sentences:
-    - en: "This is a crash open, gown and glove me fast but don't skip sterility."
-      ko: "이건 응급 개복이에요, 빨리 가운과 장갑을 입히되 멸균은 건너뛰지 마세요."
-      chunks: ["This is a crash open,", "gown and glove me", "fast", "but don't skip sterility", "."]
-      words: [w-crash, w-gown, w-glove, w-fast, w-skip, w-sterility]
+    - en: "This is a crash open, help me gown up fast but don't skip sterility."
+      ko: "이건 응급 개복이에요, 가운 입는 걸 빨리 도와주되 멸균은 건너뛰지 마세요."
+      chunks: ["This is a crash open,", "help me gown up", "fast", "but don't skip sterility", "."]
+      words: [w-crash, w-gown, w-fast, w-skip, w-sterility]
       goal: 1
       tag: "상황 선언"
       icon: "siren"
-      why: "This is a crash open으로 급박한 응급 개복이라는 상황을 먼저 알려요. but don't skip sterility로 빨라도 멸균은 지킨다는 한계를 정해요."
+      why: "This is a crash open으로 급박한 응급 개복이라는 상황을 먼저 알려요. but don't skip sterility로 빨라도 멸균은 지킨다는 한계를 정해요. help me gown up은 가운 뒤를 묶어 주는 일처럼 순회간호사가 할 수 있는 도움을 청하는 말이에요."
       decoy: "This is a long case,"
-      distractorsKo: ["이건 응급 제왕절개예요, 빨리 가운과 장갑을 입히되 멸균은 건너뛰지 마세요.", "이건 응급 개복이에요, 가운 포장은 빨리 열되 멸균은 건너뛰지 마세요."]
+      distractorsKo: ["이건 응급 제왕절개예요, 가운 입는 걸 빨리 도와주되 멸균은 건너뛰지 마세요.", "이건 응급 개복이에요, 가운 포장은 빨리 열되 멸균은 건너뛰지 마세요."]
       blank:
         answer: "crash"
         options:
@@ -87964,7 +87964,7 @@
       icon: me
       en: We need to go fast, so open the outer wrap away from you first, then the sides, then the near flap.
       ok: false
-      fix: Can you gown and glove me fast? I'll call out anything that touches.
+      fix: Can you open my gown and gloves fast? I'll call out anything that touches.
     - who: 신규 간호사에게
       icon: me
       en: In an emergency we go fast, but we still gown and glove the clean way.
@@ -88002,9 +88002,9 @@
     ko: 응급 신속 무균 착용 4문장 순서
     why: 응급이라 빨리 하되 멸균은 지키자고 하고, 가운과 장갑을 열어 달라고 하고, 다 끼면 메스를 건넬 준비가 됐다고 하고, 이후에도 위반을 지적하자고 해요.
     lines:
-    - en: This is a crash open, gown and glove me fast but don't skip sterility.
+    - en: This is a crash open, help me gown up fast but don't skip sterility.
       icon: siren
-      ko: 이건 응급 개복이에요, 빨리 입히되 멸균은 건너뛰지 마세요
+      ko: 이건 응급 개복이에요, 빨리 입는 걸 도와주되 멸균은 건너뛰지 마세요
       note: 선언
     - en: So open my gown and gloves, fast but clean.
       icon: handshake2
