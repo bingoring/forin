@@ -74,6 +74,8 @@ if x['en'] == OLD19:
         if w.get('example') == OLD19:
             w['example'], w['exKo'] = NEW19, KO19
 assert x['en'] == NEW19 and join_chunks(x['chunks']) == NEW19
+# 재확인(같은 리뷰어): 새 정답 ko와 19.1 정답(가운과 장갑을 열어 주세요)에 가까워진 오답② — 리뷰어 제안 값
+dk(x, 1, '이건 응급 개복이에요, 가운 포장은 빨리 열되 멸균은 건너뛰지 마세요.', '이건 응급 개복이에요, 가운 입는 걸 빨리 도와주되 카운트는 건너뛰지 마세요.')
 line(19, 0, OLD19, {'en': NEW19, 'ko': '이건 응급 개복이에요, 빨리 입는 걸 도와주되 멸균은 건너뛰지 마세요'})
 sc = S[19]['nuance'][1]['scenes'][0]
 assert sc['who'] == '순회간호사에게'
