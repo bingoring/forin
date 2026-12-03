@@ -1849,3 +1849,28 @@ validate`, YAML 파싱, **로컬 스모크 57/0**을 모두 통과한 구성에�
   입구 없이 둔다(화면·API 유지).
 - **결정자:** 사용자(①~⑥) / AI(링 = 부서 진도·5칸 = 주제 진도, 부서 코드는 서버가 싣기, 호출 배지는 수락 먼저, 나이트 라디오 화면·API 삭제는 별도).
 - 스펙: [`02-construction/home-calendar-v47/`](02-construction/home-calendar-v47/build-spec-index.md)
+
+## 2026-12-03 · tagline이 학습자 대사와 겹치면 keyPhrase는 두고 seed의 역할·persona를 고친다
+
+- **맥락:** OR 묶음 10(or-scrub-gowning)의 검토 A는 21상황 가운데 15상황에서 seed와 keyPhrase의 화자가 어긋난다고 보고했다.
+  - tagline은 롤플레이에서 상대(persona)가 먼저 하는 말이다. 그런데 19상황에서 tagline이 학습자의 첫 문장(X.0)과 같은 문자열이었다. OR 35주제 가운데 이런 주제는 이것 하나다. 그래서 상대 AI가 학습자의 대사를 말하고, persona의 성격·기분(16 anxious, 17 pain 등)도 학습자를 묘사했다.
+  - 상황 1·2·3·5·12는 keyPhrase 세 문장이 모두 상대의 목소리였고, brief·goals는 학습자를 반대 역할에 두었다.
+  - 같은 묶음의 or-sterile-field에서도 persona.sub가 keyPhrase 화자와 어긋난 곳이 6곳 나왔다.
+  - 앞 묶음들은 tagline·brief·goals·skills만 고쳤고, persona를 바꾼 적은 없다.
+- **결정:**
+  - keyPhrase와 seed의 화자가 어긋나면 keyPhrase en은 그대로 두고 seed 쪽을 고친다. tagline은 상대의 말로 바꾼다. persona(sub·personality·mood·speakingStyle)가 학습자를 묘사하면 상대에 맞게 바꾼다.
+  - keyPhrase가 상대의 목소리인 상황은 seed에서 학습자 역할을 뒤집는다(persona.sub·tagline·brief·goals, 필요하면 제목).
+  - tagline과 같은 문자열인 X.0 문장은 학습자의 말이므로 그대로 둔다.
+  - keyPhrase 자체에 사실·범위 문제가 있으면 이 기준과 따로 keyPhrase 결정으로 처리한다.
+  - 어긋남은 검토 A의 keyPhrase 화자 점검(63문장 전부)으로 찾고, 고칠 범위는 오너가 keyPhrase 결정과 함께 정한다.
+- **근거:**
+  - keyPhrase는 문장 카드 필드, 단어 예문, 뉘앙스, order가 모두 걸린 문장이다. 바꾸면 그것들을 함께 다시 써야 하고, 검토를 거친 값도 다시 검토해야 한다. seed를 고치면 롤플레이 시나리오만 바뀌고 학습 카드는 거의 그대로 남는다.
+  - 규모 차이가 크다. 상황 1·2·3·5·12를 keyPhrase 쪽에서 고치면 15문장과 그 연쇄가 바뀐다. seed 쪽에서 고치면 상황마다 필드 4~5개만 바뀐다.
+  - 앞 묶음에서 tagline·brief·goals를 고친 전례와 같은 방식이고, 범위를 persona까지 넓혔을 뿐이다.
+  - gencontent가 seed에서 시나리오(persona·tagline·제목)를 다시 만들므로, 시나리오를 따로 저작할 필요가 없다.
+- **대안(탈락):**
+  - ① keyPhrase를 학습자 목소리로 다시 쓰기: 15문장과 그 카드 필드·예문·뉘앙스·order가 모두 바뀌어 무겁다. 이미 검토를 거친 문장 품질도 다시 확인해야 한다.
+  - ② tagline만 고치고 persona는 두기: 노출된 사람(anxious·pain)으로 그려진 persona가 남아, 상대 AI의 말투와 기분이 장면과 어긋난다.
+  - ③ 그대로 두기: 롤플레이에서 AI가 학습자의 대사를 말한다.
+- **결정자:** 사용자(「추천대로」, 2026-12-03, 중재자 경유) / AI(권고와 판정 기준).
+- 기록: `docs/waypoint/02-construction/09-lesson-four-steps.md`의 진행 기록 2026-12-03, `server/content/tools/wip/icu-or-rest/prompts/batch10/owner-decisions.md`(PR #48 브랜치)
