@@ -3,11 +3,75 @@ changes:
 - kind: word-remove
   id: w-hand
   why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-everything
+  why: 너무 쉬움
+- kind: word-remove
+  id: w-body
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-patient
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-head
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-go
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-see
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-here
+  why: 너무 쉬움 — over here의 일부
+- kind: word-remove
+  id: w-come
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-thank
+  why: 너무 쉬움
+- kind: word-remove
+  id: w-everyone
+  why: 너무 쉬움
+- kind: word-remove
+  id: w-good
+  why: 너무 쉬움(공통 목록) — 문장에서는 for good(영구히)라 헤드워드 ko와도 어긋남
+- kind: word-remove
+  id: w-now
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-flash
+  why: flash sterilization은 낡은 용어 — 지금은 immediate-use steam sterilization(IUSS). 카드로 가르치지 않음
+- kind: word-remove
+  id: w-later
+  why: 너무 쉬움
+- kind: word-remove
+  id: w-know
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-up
+  why: 헤드워드 ko(위로)가 cover up(덮다)과 어긋나고 간호사가 이미 아는 말
+- kind: word-remove
+  id: w-something
+  why: 너무 쉬움
+- kind: word-remove
+  id: w-clothes
+  why: 쉬운 말 옷 — street clothes로 한 구 헤드워드가 되어 10.3 태그를 뺌(A 결정 11)
+- kind: word
+  id: w-clear
+  fields:
+  - ko
+  why: 네 문장 모두 닿지 않게 떨어진 상태(A W13)
 - kind: word
   id: w-pack
   fields:
   - ko
   why: w-package(포장)와 ko가 같음 — 개별 포장 한 개를 가리킴
+- kind: word
+  id: w-stay
+  fields:
+  - example
+  why: 2.2 새 ko에 유지되다가 없어 예문을 9.0으로(A KO1)
 - kind: word
   id: w-check
   fields:
@@ -24,63 +88,100 @@ changes:
   fields:
   - ko
   why: w-pick(집다)과 ko가 같음
-- kind: word-remove
-  id: w-everything
-  why: 너무 쉬움
+- kind: word
+  id: w-account
+  fields:
+  - en
+  - ipa
+  why: 구로 쓰이는 헤드워드를 account for로(A W9)
 - kind: word
   id: w-need
   fields:
   - ko
   why: 문장은 모두 동사 need라 명사 ko(필요)와 어긋남
-- kind: word-remove
-  id: w-body
-  why: 너무 쉬움(공통 목록)
-- kind: word-remove
-  id: w-patient
-  why: 너무 쉬움(공통 목록)
-- kind: word-remove
-  id: w-head
-  why: 너무 쉬움(공통 목록)
-- kind: word-remove
-  id: w-go
-  why: 너무 쉬움(공통 목록)
+- kind: word
+  id: w-full
+  fields:
+  - en
+  - ipa
+  why: 구로 쓰이는 헤드워드를 full-body로(A W9)
+- kind: word
+  id: w-toe
+  fields:
+  - en
+  - ko
+  - ipa
+  why: 구로 쓰이는 헤드워드를 head to toe로(A W9)
+- kind: word
+  id: w-put
+  fields:
+  - en
+  - ipa
+  why: 구로 쓰이는 헤드워드를 put on으로(A W9)
+- kind: word
+  id: w-strike
+  fields:
+  - en
+  - ko
+  - ipa
+  why: 구로 쓰이는 헤드워드를 strike-through로(A W9)
 - kind: word
   id: w-section
   fields:
   - ko
   why: w-area·w-zone과 ko(구역)가 같음
-- kind: word-remove
-  id: w-see
-  why: 너무 쉬움(공통 목록)
 - kind: word
   id: w-assume
   fields:
   - ko
   why: w-consider(간주하다)와 ko가 같음
-- kind: word-remove
-  id: w-here
-  why: 너무 쉬움 — over here의 일부
-- kind: word-remove
-  id: w-come
-  why: 너무 쉬움(공통 목록)
-- kind: word-remove
-  id: w-thank
-  why: 너무 쉬움
+- kind: word
+  id: w-risk
+  fields:
+  - example
+  why: 9.3·19.2 태그를 뺐으므로 예문을 명사 용법 14.1로(A W11)
+- kind: word
+  id: w-step
+  fields:
+  - ko
+  why: step 혼자는 물러서다가 아님 — back·out과 붙어 쓰임(A W12)
+- kind: word
+  id: w-least
+  fields:
+  - en
+  - ipa
+  why: 구로 쓰이는 헤드워드를 at least로(A W9)
+- kind: word
+  id: w-safe
+  fields:
+  - en
+  - ipa
+  why: 부사 문장(safely)에 맞춰 헤드워드를 부사로(A W10)
+- kind: word
+  id: w-street
+  fields:
+  - en
+  - ipa
+  why: 구로 쓰이는 헤드워드를 street clothes로(A W9)
 - kind: word
   id: w-quick
   fields:
-  - ko
   - en
+  - ko
   - ipa
   why: w-fast(빠르게)와 ko가 같음 / 부사 문장(quickly)에 붙은 형용사 헤드워드를 부사로
 - kind: word
   id: w-cover
   fields:
   - ko
-  why: 태그된 문장 4개 중 3개가 동사 cover — 명사 ko(덮개)만으로는 어긋남
-- kind: word-remove
-  id: w-everyone
-  why: 너무 쉬움
+  - example
+  why: 태그된 문장 4개 중 3개가 동사 cover — 명사 ko(덮개)만으로는 어긋남 / 태그된 문장 중 12.1은 명사 덮개라 태그를 빼고, 예문을 동사 용법(14.4)으로(A W7)
+- kind: word
+  id: w-slow
+  fields:
+  - en
+  - ipa
+  why: 부사 문장(slowly)에 맞춰 헤드워드를 부사로(A W10)
 - kind: word
   id: w-pick
   fields:
@@ -91,47 +192,59 @@ changes:
   fields:
   - ko
   why: w-document(기록하다)와 ko가 같음
-- kind: word-remove
-  id: w-good
-  why: 너무 쉬움(공통 목록) — 문장에서는 for good(영구히)라 헤드워드 ko와도 어긋남
 - kind: word
   id: w-prolong
   fields:
   - example
   why: 예문에 헤드워드(prolonged)가 없어 문장 14.1로 바꿈
-- kind: word-remove
-  id: w-now
-  why: 너무 쉬움(공통 목록)
+- kind: word
+  id: w-establish
+  fields:
+  - ko
+  why: 헤드워드는 establish — 재-는 문장의 re-(A W8)
 - kind: word
   id: w-turn
   fields:
   - ko
   why: turn it around의 뜻과 어긋남(회전시키다)
-- kind: word-remove
-  id: w-flash
-  why: flash sterilization은 낡은 용어 — 지금은 immediate-use steam sterilization(IUSS). 카드로 가르치지 않음
+- kind: word
+  id: w-work
+  fields:
+  - example
+  why: 17.3 문장이 바뀌어 예문도 새 문장으로(A S1)
+- kind: word
+  id: w-first
+  fields:
+  - example
+  why: 17.3 문장이 바뀌어 예문도 새 문장으로(A S1)
+- kind: word
+  id: w-choice
+  fields:
+  - example
+  why: 17.3 문장이 바뀌어 예문도 새 문장으로(A S1)
 - kind: word
   id: w-zone
   fields:
   - ko
   why: w-area·w-section과 ko(구역)가 같음
-- kind: word-remove
-  id: w-later
-  why: 너무 쉬움
-- kind: word-remove
-  id: w-know
-  why: 너무 쉬움(공통 목록)
 - kind: word
   id: w-document
   fields:
   - ko
   why: w-note와 ko가 같음
-- kind: word-remove
-  id: w-up
-  why: 헤드워드 ko(위로)가 cover up(덮다)과 어긋나고 간호사가 이미 아는 말
-- kind: word-remove
-  id: w-something
-  why: 너무 쉬움
+- kind: word
+  id: w-transparent
+  fields:
+  - en
+  - ko
+  - ipa
+  why: 부사 문장(transparently)에 맞춰 헤드워드를 부사로(A W10)
+- kind: sentence
+  situation: 멸균 필드 설정
+  index: 4
+  fields:
+  - ko
+  why: 멸균된 테이블의 쪽으로 읽힘 — 테이블의 멸균된 쪽으로(A ko)
 - kind: sentence
   situation: 멸균 경계 인식
   index: 1
@@ -144,6 +257,43 @@ changes:
   fields:
   - words
   why: 쉬운 말·낡은 용어·헤드워드와 뜻이 다른 태그를 뺌
+- kind: sentence
+  situation: 멸균 경계 인식
+  index: 4
+  fields:
+  - chunks
+  why: 청크가 marks the sterile / boundary로 끊김 — 구 경계로(A 청크)
+- kind: sentence
+  situation: 무균 물품 개봉
+  index: 0
+  fields:
+  - ko
+  why: w-pack ko를 멸균 팩으로 가르면서 예문 ko 맞춤(A ko)
+- kind: sentence
+  situation: 무균 물품 개봉
+  index: 2
+  fields:
+  - ko
+  why: clear는 닿지 않게 — 깨끗하게 유지는 오역(A ko)
+- kind: sentence
+  situation: 무균 물품 개봉
+  index: 3
+  fields:
+  - ko
+  - chunks
+  why: 청크가 before I peel / it open으로 끊김 — 구 경계로 / w-check ko를 점검하다로 가르면서 예문 ko 맞춤(A 청크·ko)
+- kind: sentence
+  situation: 멸균 포장 무결성 확인
+  index: 2
+  fields:
+  - words
+  why: is broken은 형용사라 명사 ko(깨짐)와 어긋남 — w-break 태그를 뺌(A 태그)
+- kind: sentence
+  situation: 멸균 포장 무결성 확인
+  index: 4
+  fields:
+  - ko
+  why: Let's grab을 명령으로 옮김 — 함께 챙기자는 청유로(A ko)
 - kind: sentence
   situation: 멸균 테이블 정돈
   index: 2
@@ -182,10 +332,17 @@ changes:
   why: 쉬운 말·낡은 용어·헤드워드와 뜻이 다른 태그를 뺌
 - kind: sentence
   situation: 필드 위로 손 넘어감
+  index: 2
+  fields:
+  - ko
+  why: 번역투 — 자연스러운 말로, w-section ko(부분)에 맞춤(A ko)
+- kind: sentence
+  situation: 필드 위로 손 넘어감
   index: 3
   fields:
+  - chunks
   - words
-  why: 쉬운 말·낡은 용어·헤드워드와 뜻이 다른 태그를 뺌
+  why: 쉬운 말·낡은 용어·헤드워드와 뜻이 다른 태그를 뺌 / 청크가 over the sterile / side로 끊김 — 구 경계로(A 청크)
 - kind: sentence
   situation: 유효기간 지난 멸균품
   index: 1
@@ -199,6 +356,12 @@ changes:
   - words
   why: 쉬운 말·낡은 용어·헤드워드와 뜻이 다른 태그를 뺌
 - kind: sentence
+  situation: 개봉 중 오염 의심
+  index: 3
+  fields:
+  - words
+  why: risk가 동사(무릅쓰다)라 카드 ko(위험)와 뜻이 다름 — w-risk 태그를 뺌(A 태그)
+- kind: sentence
   situation: 비멸균자 필드 접근
   index: 2
   fields:
@@ -209,13 +372,26 @@ changes:
   index: 3
   fields:
   - words
-  why: 쉬운 말·낡은 용어·헤드워드와 뜻이 다른 태그를 뺌
+  why: 쉬운 말·낡은 용어·헤드워드와 뜻이 다른 태그를 뺌 / street clothes를 한 구 헤드워드로 가르쳐 w-clothes를 지움 — 태그를 뺌(A 결정 11)
 - kind: sentence
   situation: 비멸균자 필드 접근
   index: 4
   fields:
+  - ko
   - words
-  why: 쉬운 말·낡은 용어·헤드워드와 뜻이 다른 태그를 뺌
+  why: 쉬운 말·낡은 용어·헤드워드와 뜻이 다른 태그를 뺌 / clear는 깨끗하게가 아니라 비워 둔(A ko)
+- kind: sentence
+  situation: 멸균 가운 앞면 오염
+  index: 4
+  fields:
+  - ko
+  why: w-quick ko를 신속히로 가르면서 예문 ko 맞춤(A ko)
+- kind: sentence
+  situation: 기기 이동 시 오염
+  index: 1
+  fields:
+  - words
+  why: the equipment cover는 명사 덮개라 카드 ko(덮다)와 다름 — w-cover 태그를 뺌(A 태그)
 - kind: sentence
   situation: 기기 이동 시 오염
   index: 3
@@ -224,10 +400,34 @@ changes:
   why: 쉬운 말·낡은 용어·헤드워드와 뜻이 다른 태그를 뺌
 - kind: sentence
   situation: 필드 위 물품 낙하
+  index: 1
+  fields:
+  - words
+  why: pick it back up의 back은 다시 — 카드 ko(뒤로)와 다름, w-back 태그를 뺌(A 태그)
+- kind: sentence
+  situation: 필드 위 물품 낙하
+  index: 2
+  fields:
+  - ko
+  why: w-note ko를 적어 두다로 가르면서 예문 ko 맞춤(A ko)
+- kind: sentence
+  situation: 필드 위 물품 낙하
   index: 3
   fields:
   - words
   why: 쉬운 말·낡은 용어·헤드워드와 뜻이 다른 태그를 뺌
+- kind: sentence
+  situation: 수술 중 대규모 필드 오염
+  index: 0
+  fields:
+  - ko
+  why: break를 붕괴로 옮김 — 무균이 깨졌다(A ko)
+- kind: sentence
+  situation: 수술 중 대규모 필드 오염
+  index: 1
+  fields:
+  - words
+  why: Hold the case는 보류하다라 카드 ko(잡다)와 다름 — w-hold 태그를 뺌(A 태그)
 - kind: sentence
   situation: 수술 중 대규모 필드 오염
   index: 2
@@ -238,8 +438,9 @@ changes:
   situation: 수술 중 대규모 필드 오염
   index: 3
   fields:
+  - ko
   - words
-  why: 쉬운 말·낡은 용어·헤드워드와 뜻이 다른 태그를 뺌
+  why: 쉬운 말·낡은 용어·헤드워드와 뜻이 다른 태그를 뺌 / break를 붕괴로 옮김 — 무균이 깨졌다(A ko)
 - kind: sentence
   situation: 멸균 지표 실패 확인
   index: 2
@@ -250,8 +451,17 @@ changes:
   situation: 멸균 지표 실패 확인
   index: 4
   fields:
+  - en
+  - ko
+  - chunks
   - words
-  why: 쉬운 말·낡은 용어·헤드워드와 뜻이 다른 태그를 뺌
+  why: 쉬운 말·낡은 용어·헤드워드와 뜻이 다른 태그를 뺌 / 지표가 실패한 이번 트레이를 바꾸는 장면인데 다음 케이스 전으로 읽혀 대체를 미루는 듯함 — 바로 꺼내는 문장으로(A 범위)
+- kind: sentence
+  situation: 오염 후 긴급 재멸균
+  index: 0
+  fields:
+  - ko
+  why: sterilize를 소독으로 오역 — 멸균, 용어 순서도 바로잡음(A ko)
 - kind: sentence
   situation: 오염 후 긴급 재멸균
   index: 2
@@ -262,8 +472,11 @@ changes:
   situation: 오염 후 긴급 재멸균
   index: 3
   fields:
+  - en
+  - ko
+  - chunks
   - words
-  why: 쉬운 말·낡은 용어·헤드워드와 뜻이 다른 태그를 뺌
+  why: 쉬운 말·낡은 용어·헤드워드와 뜻이 다른 태그를 뺌 / CMS가 낡은 말(outmoded)로 정한 flash를 문장으로 가르침 — immediate-use sterilization으로(A 사실)
 - kind: sentence
   situation: 오염 후 긴급 재멸균
   index: 4
@@ -272,22 +485,41 @@ changes:
   why: 쉬운 말·낡은 용어·헤드워드와 뜻이 다른 태그를 뺌
 - kind: sentence
   situation: 참관자 필드 오염
+  index: 1
+  fields:
+  - ko
+  why: w-zone ko를 영역으로 가르면서 예문 ko 맞춤(A ko)
+- kind: sentence
+  situation: 참관자 필드 오염
   index: 3
   fields:
   - words
   why: 쉬운 말·낡은 용어·헤드워드와 뜻이 다른 태그를 뺌
+- kind: sentence
+  situation: 응급 중 무균 유지 압박
+  index: 1
+  fields:
+  - ko
+  why: 유지할 잠깐만 주세요는 비문 — 지키게 잠깐만 시간을 주세요(A ko)
 - kind: sentence
   situation: 응급 중 무균 유지 압박
   index: 2
   fields:
   - words
-  why: 쉬운 말·낡은 용어·헤드워드와 뜻이 다른 태그를 뺌
+  why: 쉬운 말·낡은 용어·헤드워드와 뜻이 다른 태그를 뺌 / risk가 동사(무릅쓰다)라 카드 ko(위험)와 뜻이 다름 — w-risk 태그를 뺌(A 태그)
 - kind: sentence
   situation: 응급 중 무균 유지 압박
   index: 3
   fields:
   - words
   why: 쉬운 말·낡은 용어·헤드워드와 뜻이 다른 태그를 뺌
+- kind: sentence
+  situation: 응급 중 무균 유지 압박
+  index: 4
+  fields:
+  - chunks
+  - words
+  why: 청크가 than a fast, / contaminated one으로 명사구를 끊음 — 구 경계로 / safe·slow를 부사·구 헤드워드로 바꿔 태그를 뺌(A 청크·태그)
 - kind: sentence
   situation: 오염 은폐 압력 상황
   index: 1
@@ -298,5 +530,6 @@ changes:
   situation: 오염 은폐 압력 상황
   index: 3
   fields:
+  - ko
   - words
-  why: 쉬운 말·낡은 용어·헤드워드와 뜻이 다른 태그를 뺌
+  why: 쉬운 말·낡은 용어·헤드워드와 뜻이 다른 태그를 뺌 / break를 붕괴로 옮김 — 무균이 깨졌다(A ko)

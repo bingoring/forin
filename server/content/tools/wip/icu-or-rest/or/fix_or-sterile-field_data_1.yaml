@@ -1,0 +1,141 @@
+# 문장 수정 데이터 — 키 "상황.문장"(0부터). old = 고치기 전 en(검증용). 있는 필드만 덮어쓴다.
+# distractorsKo는 정답 ko의 틀에 맞춰 다시 쓴 것만 적는다(없으면 B 사본 값 그대로).
+sentences:
+  "0.4":    # KO9
+    old: Please keep clear of the sterile side of the table.
+    ko: 테이블의 멸균된 쪽에서 떨어져 있어 주세요.
+    distractorsKo:
+      - 테이블과 침대의 멸균된 쪽에서 떨어져 있어 주세요.
+      - 세팅된 멸균 테이블은 비워 두지 않아요.
+  "1.4":    # S3 chunks
+    old: The edge of the table marks the sterile boundary.
+    chunks: [The edge, of the table, marks, the sterile boundary, .]
+  "2.0":    # KO5
+    old: I'll peel the pack open away from the field.
+    ko: 필드에서 멀리 떨어져서 멸균 팩을 벗겨 열게요.
+    distractorsKo:
+      - 필드에서 떨어져서 벗겨 열 팩을 고를게요.
+      - 벗겨 여는 쪽은 팩에 화살표로 표시돼요.
+  "2.1":    # K4 — 오너 결정 조건
+    old: Drop it onto the sterile field without touching the edge.
+    why_append: 무겁거나 날카로운 것은 떨어뜨리지 말고 소독간호사에게 직접 건네요.
+  "2.2":    # KO1
+    old: Let me flip it in so my gloves stay clear.
+    ko: 제 장갑이 필드에 닿지 않게 뒤집어서 넣을게요.
+    distractorsKo:
+      - 제 소매가 필드에 닿지 않게 뒤집어서 넣을게요.
+      - 제 장갑이 젖지 않게 뒤집어서 넣을게요.
+  "2.3":    # S3 chunks + S4 ko
+    old: I'll check the seal before I peel it open.
+    ko: 벗겨 열기 전에 밀봉 상태를 점검할게요.
+    chunks: ["I'll check", the seal, before, I peel it open, .]
+  "3.2":    # W11
+    old: If the seal is broken, we can't use it.
+    words_remove: [w-break]
+  "3.4":    # S4
+    old: Let's grab a replacement if anything looks damaged.
+    ko: 손상돼 보이는 게 있으면 교체품을 챙겨 옵시다.
+    distractorsKo:
+      - 손상돼 보이는 게 있으면 처리실에 보냅시다.
+      - 손상돼 보이는 게 있으면 교체품 개수를 셉시다.
+  "7.2":    # KO6
+    old: Let's re-check that section for contamination.
+    ko: 그 부분이 오염됐는지 다시 확인합시다.
+    distractorsKo:
+      - 다시 확인할 부분에 조명을 맞춥시다.
+      - 그 부분을 새 멸균포로 다시 덮읍시다.
+  "7.3":    # S3 chunks
+    old: I saw your hand cross over the sterile side.
+    chunks: [I saw, your hand cross, over, the sterile side, .]
+  "9.3":    # W11
+    old: I'd rather report it than risk an infection.
+    words_remove: [w-risk]
+  "10.3":   # W9
+    old: Street clothes can't come this close to the field.
+    words_remove: [w-clothes]
+  "10.4":   # S4
+    old: Thank you for stepping back and keeping the field clear.
+    ko: 물러서서 필드 주변을 비워 주셔서 감사해요.
+  "11.4":   # S4
+    old: We'll get a new gown on you quickly.
+    ko: 새 가운을 신속히 입혀 드릴게요.
+    distractorsKo:
+      - 새 가운을 조용히 입혀 드릴게요.
+      - 새 가운을 신속히 펼쳐 드릴게요.
+  "12.1":   # W7
+    old: Keep the equipment cover from touching the field.
+    words_remove: [w-cover]
+  "13.1":   # W11
+    old: Don't pick it back up onto the sterile area.
+    words_remove: [w-back]
+  "13.2":   # KO7
+    old: I'll open a sterile replacement and note it in the count.
+    ko: 멸균 교체품을 열고 카운트에 적어 둘게요.
+    distractorsKo:
+      - 멸균 교체품을 열고 사용 일지에 적어 둘게요.
+      - 카운트 결과는 모두가 들을 수 있게 소리 내어 말해요.
+  "15.0":   # KO3
+    old: We have a major break in the sterile field.
+    ko: 멸균 필드의 무균 상태가 크게 깨졌어요.
+    distractorsKo:
+      - 멸균 필드에 큰 물기가 번졌어요.
+      - 무균이 깨진 곳 위의 물품은 오염으로 봐요.
+  "15.1":   # W11
+    old: Hold the case — we need to re-drape and re-gown.
+    words_remove: [w-hold]
+  "15.3":   # S4
+    old: This is a major break, so we stop right now.
+    ko: 무균이 크게 깨졌으니 지금 바로 멈춥니다.
+    why: so we stop right now로 이유(무균이 크게 깨짐)에서 결론(즉시 중단)으로 곧장 이어, 망설임 없이 멈춘다는 기준을 보여 줘요.
+  "16.4":   # S2
+    old: We'll pull a verified set before the next case.
+    en: We'll pull a verified set right away.
+    ko: 검증된 세트를 바로 꺼낼게요.
+    chunks: ["We'll pull", a verified set, right away, .]
+    words: [w-pull, w-verify]
+    why: right away를 문장 끝에 붙여 지체 없이 한다는 점을 분명히 하고, verified set은 검증이 끝난 세트라 지표가 실패한 것을 대신해요.
+    decoy: at the front desk
+    distractorsKo:
+      - 검증된 세트를 바로 반납할게요.
+      - 검증된 세트가 있나 바로 볼게요.
+    blank:
+      answer: verified
+      options: [verified, heavy, crowded, narrow]
+  "17.0":   # KO2
+    old: Can we immediate-use steam sterilize this one?
+    ko: 이걸 즉시 사용 증기멸균할 수 있을까요?
+    distractorsKo:
+      - 이걸 즉시 사용 증기멸균할 시간이 있을까요?
+      - 이걸 지금 처리실로 보내도 될까요?
+  "17.3":   # S1
+    old: Flash sterilizing works, but it's not our first choice.
+    en: Immediate-use sterilization works, but it's not our first choice.
+    ko: 즉시 사용 멸균도 되지만 첫 선택은 아니에요.
+    chunks: [Immediate-use sterilization, "works,", but it's not, our first choice, .]
+    words: [w-immediate, w-work, w-first, w-choice]
+    why: A works, but B로 가능은 인정하면서 우선순위는 아니라고 선을 그어요. flash 대신 지금 쓰는 말이고 정식 이름은 immediate-use steam sterilization(IUSS)이며, 쓸 수 있는지는 기관 정책과 제조사 설명서를 따라요.
+    distractorsKo:
+      - 즉시 사용 멸균도 되지만 이 기구에는 쓰지 않아요.
+      - 사용 가능 여부는 제조사 설명서에 나와요.
+  "18.1":   # KO8
+    old: I need you to step back out of the sterile zone.
+    ko: 멸균 영역 밖으로 물러서 주세요.
+  "19.1":   # KO4
+    old: Give me a second to keep this field sterile.
+    ko: 이 필드를 멸균 상태로 지키게 잠깐만 시간을 주세요.
+    distractorsKo:
+      - 이 스탠드를 멸균 상태로 지키게 잠깐만 시간을 주세요.
+      - 이 필드를 깔끔하게 정돈하게 잠깐만 시간을 주세요.
+  "19.2":   # W11
+    old: Rushing now risks a serious infection later.
+    words_remove: [w-risk]
+  "19.4":   # S3 chunks + W10
+    old: A slower, sterile start is safer than a fast, contaminated one.
+    chunks: ["A slower, sterile start", is safer, than, "a fast, contaminated one", .]
+    words_remove: [w-slow, w-safe]
+  "20.3":   # S4
+    old: I saw the break, so I have to say something.
+    ko: 무균이 깨진 걸 봤으니 뭔가 말해야 해요.
+    distractorsKo:
+      - 저는 그 순간 가까이서 보았어요.
+      - 깨졌다는 얘기를 들었으니 뭔가 말해야 해요.
