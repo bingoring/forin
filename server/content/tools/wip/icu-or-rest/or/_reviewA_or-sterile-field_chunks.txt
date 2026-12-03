@@ -1,0 +1,43 @@
+S1 17.3      V5=True V8=4>=4:True V9=ok
+S2 16.4      V5=True V8=3>=3:True V9=ok
+S2 16.4keep  V5=True V8=4>=4:True V9=ok
+S3 1.4       V5=True V8=4>=4:True V9=ok
+S3 7.3       V5=True V8=4>=4:True V9=ok
+S3 19.4      V5=True V8=4>=4:True V9=ok
+S3 2.3       V5=True V8=4>=4:True V9=ok
+K 11.1alt    V5=True V8=4>=4:True V9=ok
+K 7.2alt     V5=True V8=3>=3:True V9=ok
+K 2.1alt     V5=True V8=4>=4:True V9=ok
+K 10.1alt    V5=True V8=4>=4:True V9=ok
+C 5.0        V5=True V8=3>=4:False V9=ok
+C 6.0        V5=True V8=3>=3:True V9=ok
+C 10.0       V5=True V8=3>=3:True V9=ok
+C 13.1       V5=True V8=4>=4:True V9=ok
+C 15.0       V5=True V8=4>=4:True V9=ok
+C 17.0       V5=True V8=3>=3:True V9=ok
+C 18.1       V5=True V8=4>=4:True V9=['out of']
+C 19.1       V5=True V8=4>=4:True V9=ok
+C 19.2       V5=True V8=4>=3:True V9=ok
+C 2.0        V5=True V8=4>=4:True V9=ok
+C 5.1        V5=True V8=4>=4:True V9=ok
+
+'full-body'        in 'Cap, mask, sterile gown, gloves, and a full-body drape.': True
+'head to toe'      in "I'll drape the patient head to toe.": True
+'put on'           in "Let's put on our gowns and gloves before we start.": True
+'at least'         in 'We need at least a foot of clearance from the drapes.': True
+'account for'      in 'Everything on the field is accounted for.': True
+'strike-through'   in "There's a wet spot — that's strike-through contamination.": True
+'street clothes'   in "Street clothes can't come this close to the field.": True
+'turn around'      in 'How fast can we turn it around?': False
+'safely'           in 'You can observe from over here safely.': True
+'slowly'           in "We'll move it slowly so nothing brushes the drape.": True
+'transparently'    in 'We report it and manage the risk transparently.': True
+'immediate'        in "Immediate-use sterilization works, but it's not our first choice.": True
+'sterilize'        in "Immediate-use sterilization works, but it's not our first choice.": False
+'work'             in "Immediate-use sterilization works, but it's not our first choice.": True
+'table'            in 'Only the front from chest to table level stays sterile.': True
+'level'            in 'Only the front from chest to table level stays sterile.': True
+'establish'        in 'Everyone step back until the field is re-established.': True
+'contaminate'      in "Let's treat that section as contaminated.": True
+'verify'           in "We'll pull a verified set right away.": True
+'right'            in "We'll pull a verified set right away.": True
