@@ -1,0 +1,1545 @@
+
+######## S0 화재 삼각 요소 인지 | role=colleague persona=Sarah Klein/Circulating RN / Female/neutral acuity=routine
+   tagline: Before we start, let's make sure we're all aware of the oxygen, the Bovie, and the drapes as our fire triangle. | brief: 산소 발화원 연료의 화재 삼각 요소를 팀과 함께 인지하세요.
+[0.0] Let's identify our oxidizer, ignition source, and fuel.  || 산화제, 발화원, 그리고 가연물을 확인합시다. (21)  tag=삼각 요소 icon=fire  kind=vf 
+     D1: 산화제, 발화원, 그리고 가연물을 칠판에 적읍시다. (23)
+     D2: 산화제, 발화원, 그리고 가연물은 화재의 세 요소입니다. (25)
+     why: Let's...로 팀 전체의 일로 묶고, 세 요소를 나란히 불러 하나라도 빠지면 불이 나지 않는다는 화재 삼각의 틀을 줘요.
+     B* Let's identify our [oxidizer], ignition source, and fuel.
+     B  Let's identify our [extinguisher], ignition source, and fuel.
+     B  Let's identify our [sterilizer], ignition source, and fuel.
+     B  Let's identify our [anesthetic], ignition source, and fuel.
+     chunks: Let's identify / our oxidizer / , ignition source / , and fuel / .   decoy=<our suction canister>
+       ~0: OUR SUCTION CANISTER our oxidizer , ignition source , and fuel .
+       ~1: Let's identify OUR SUCTION CANISTER , ignition source , and fuel .
+       ~2: Let's identify our oxidizer OUR SUCTION CANISTER , and fuel .
+       ~3: Let's identify our oxidizer , ignition source OUR SUCTION CANISTER .
+[0.1] High oxygen plus the Bovie is our main fire risk here.  || 고농도 산소와 보비(전기소작기)가 이 자리의 주된 화재 위험입니다. (30)  tag=위험 지목 icon=siren  kind=ff 위험 판정 문장 - 위험 요소나 부위를 바꾸면 틀린 위험 안내가 됨
+     D1: 보비는 전기로 조직을 지지고 자르는 데 쓰는 기구입니다. (24)
+     D2: 산소 농도는 케이스 내내 모니터 화면의 한쪽에 계속 보입니다. (26)
+     why: plus로 두 요소를 더해 보여 줘서, 산소와 소작기가 만나는 지점이 위험임을 한 문장에 담아요.
+     B  High oxygen plus the [suction] is our main fire risk here.
+     B* High oxygen plus the [Bovie] is our main fire risk here.
+     B  High oxygen plus the [retractor] is our main fire risk here.
+     B  High oxygen plus the [stapler] is our main fire risk here.
+     chunks: High oxygen / plus the Bovie / is our main fire risk / here / .   decoy=<plus the lights>
+       ~0: PLUS THE LIGHTS plus the Bovie is our main fire risk here .
+       ~1: High oxygen PLUS THE LIGHTS is our main fire risk here .
+       ~2: High oxygen plus the Bovie PLUS THE LIGHTS here .
+       ~3: High oxygen plus the Bovie is our main fire risk PLUS THE LIGHTS .
+[0.2] Everyone should know where those three elements are.  || 이 세 요소가 어디 있는지 모두 알아야 합니다. (19)  tag=위치 공유 icon=pushpin  kind=vf 
+     D1: 이 세 요소가 어디 있는지 모두 적어 둡니다. (18)
+     D2: 이 세 요소는 항상 함께 있을 때 위험합니다. (18)
+     why: should로 단정 대신 팀의 기대를 말하고, where로 이름뿐 아니라 위치까지 알아야 한다고 요구해요.
+     B  Everyone should know where those three [exits] are.
+     B  Everyone should know where those three [alarms] are.
+     B* Everyone should know where those three [elements] are.
+     B  Everyone should know where those three [switches] are.
+     chunks: Everyone should know / where those three elements / are / .   decoy=<Everyone should see>
+       ~0: EVERYONE SHOULD SEE where those three elements are .
+       ~1: Everyone should know EVERYONE SHOULD SEE are .
+       ~2: Everyone should know where those three elements EVERYONE SHOULD SEE .
+[0.3] Let's stay aware of the fire triangle throughout the case.  || 케이스 내내 화재 삼각을 계속 인지합시다. (18)  tag=계속 인지 icon=bulb  kind=vv 
+     D1: 케이스 내내 화재 삼각을 계속 칠판에 그려 둡시다. (21)
+     D2: 케이스 내내 화재 삼각을 계속 팀원에게 설명합시다. (22)
+     why: throughout the case로 시작할 때 한 번이 아니라 수술이 끝날 때까지라는 기간을 못 박아요.
+     B  Let's stay aware of the fire triangle [before] the case.
+     B  Let's stay aware of the fire triangle [after] the case.
+     B  Let's stay aware of the fire triangle [outside] the case.
+     B* Let's stay aware of the fire triangle [throughout] the case.
+     chunks: Let's stay aware / of the fire triangle / throughout / the case / .   decoy=<of the surgical count>
+       ~0: OF THE SURGICAL COUNT of the fire triangle throughout the case .
+       ~1: Let's stay aware OF THE SURGICAL COUNT throughout the case .
+       ~2: Let's stay aware of the fire triangle OF THE SURGICAL COUNT the case .
+       ~3: Let's stay aware of the fire triangle throughout OF THE SURGICAL COUNT .
+[0.4] I'll point out the oxidizer, the ignition source, and the fuel.  || 산화제, 발화원, 가연물을 짚어 드릴게요. (19)  tag=직접 짚기 icon=pushpin  kind=vv 
+     D1: 산화제, 발화원, 가연물을 칠판에 적어 드릴게요. (22)
+     D2: 산화제, 발화원, 가연물을 하나씩 읽어 드릴게요. (22)
+     why: I'll point out은 말로만이 아니라 손으로 가리켜 위치를 보여 주겠다는 약속이라, 듣는 쪽이 눈으로 확인할 수 있어요.
+     B* I'll point out the oxidizer, the [ignition source], and the fuel.
+     B  I'll point out the oxidizer, the [fire blanket], and the fuel.
+     B  I'll point out the oxidizer, the [suction tubing], and the fuel.
+     B  I'll point out the oxidizer, the [light handle], and the fuel.
+     chunks: I'll point out / the oxidizer / , the ignition source / , and the fuel / .   decoy=<the anesthesia cart>
+       ~0: THE ANESTHESIA CART the oxidizer , the ignition source , and the fuel .
+       ~1: I'll point out THE ANESTHESIA CART , the ignition source , and the fuel .
+       ~2: I'll point out the oxidizer THE ANESTHESIA CART , and the fuel .
+       ~3: I'll point out the oxidizer , the ignition source THE ANESTHESIA CART .
+  ORDER ko=화재 삼각 공유 4문장 순서 | tag=대화 흐름 | why=세 요소를 먼저 이름 붙이고, 그중 가장 큰 위험을 짚은 뒤, 위치를 모두가 알게 하고, 마지막에 케이스 내내 인지하자고 닫아요.
+    1. Let's identify our oxidizer, ignition source, and fuel.  (산화제, 발화원, 가연물부터 확인합시다/요소/fire)
+    2. Of those, high oxygen plus the Bovie is our main risk.  (그중 고농도 산소와 보비가 가장 큰 위험이에요/위험/siren)
+    3. So everyone should know where both of them are.  (그러니 둘 다 어디 있는지 모두 알아야 해요/위치/pushpin)
+    4. That's why we stay aware of it all case long.  (그래서 케이스 내내 계속 인지하는 거예요/지속/bulb)
+    swap12: Of those, high oxygen plus the Bovie is our main risk. | Let's identify our oxidizer, ignition source, and fuel. | So everyone should know where both of them are. | That's why we stay aware of it all case long.
+    swap23: Let's identify our oxidizer, ignition source, and fuel. | So everyone should know where both of them are. | Of those, high oxygen plus the Bovie is our main risk. | That's why we stay aware of it all case long.
+    swap34: Let's identify our oxidizer, ignition source, and fuel. | Of those, high oxygen plus the Bovie is our main risk. | That's why we stay aware of it all case long. | So everyone should know where both of them are.
+
+######## S1 산소 농도 확인 | role=colleague persona=Anthony Russo/Anesthesiologist / Male/neutral acuity=routine
+   tagline: Can we confirm what FiO2 the patient's running at before the surgeon starts cutting? | brief: 수술 시작 전 고농도 산소 여부를 확인하세요.
+[1.0] What's the current oxygen concentration?  || 현재 산소 농도가 어떻게 되나요? (14)  tag=농도 질문 icon=monitor  kind=ss 
+     D1: 현재 산소 농도가 어디에 적혀 있나요? (16)
+     D2: 현재 산소 농도가 화면에 표시되나요? (16)
+     why: What's로 수치를 직접 묻는 열린 질문이라 '예·아니오'가 아니라 숫자가 대답으로 돌아와요.
+     B  What's the [previous] oxygen concentration?
+     B* What's the [current] oxygen concentration?
+     B  What's the [average] oxygen concentration?
+     B  What's the [maximum] oxygen concentration?
+     chunks: What's / the current / oxygen concentration / ?   decoy=<the alarm>
+       ~0: THE ALARM the current oxygen concentration ?
+       ~1: What's THE ALARM oxygen concentration ?
+       ~2: What's the current THE ALARM ?
+[1.1] Can we lower the FiO2 if it's clinically safe?  || 임상적으로 안전하다면 FiO2를 낮출 수 있을까요? (23)  tag=조정 요청 icon=gear  kind=pf 
+     D1: 임상적으로 안전한지 보고 FiO2를 낮출 시점을 같이 볼까요? (27)
+     D2: FiO2가 높으면 수술 부위 화재 위험이 커집니다. (22)
+     why: Can we...?로 마취과의 판단을 존중하는 공동 요청 꼴이고, if it's clinically safe가 환자 산소화가 먼저라는 단서예요.
+     B  Can we lower the FiO2 if it's [visibly] safe?
+     B  Can we lower the FiO2 if it's [technically] safe?
+     B* Can we lower the FiO2 if it's [clinically] safe?
+     B  Can we lower the FiO2 if it's [cosmetically] safe?
+     chunks: Can we lower / the FiO2 / if it's / clinically safe / ?   decoy=<the room temperature>
+       ~0: THE ROOM TEMPERATURE the FiO2 if it's clinically safe ?
+       ~1: Can we lower THE ROOM TEMPERATURE if it's clinically safe ?
+       ~2: Can we lower the FiO2 THE ROOM TEMPERATURE clinically safe ?
+       ~3: Can we lower the FiO2 if it's THE ROOM TEMPERATURE ?
+[1.2] Let's document the oxygen level before we begin.  || 시작 전에 산소 농도를 기록해 둡시다. (16)  tag=수치 기록 icon=pencil  kind=vv 
+     D1: 시작 전에 산소 농도를 팀에 공유해 둡시다. (18)
+     D2: 시작 전에 산소 농도 알람을 설정해 둡시다. (18)
+     why: before we begin이 기록 시점을 시작 전으로 고정해서, 나중에 비교할 기준값을 남겨요.
+     B  Let's [calibrate] the oxygen level before we begin.
+     B  Let's [replace] the oxygen level before we begin.
+     B  Let's [print] the oxygen level before we begin.
+     B* Let's [document] the oxygen level before we begin.
+     chunks: Let's document / the oxygen level / before we begin / .   decoy=<at the wall outlet>
+       ~0: AT THE WALL OUTLET the oxygen level before we begin .
+       ~1: Let's document AT THE WALL OUTLET before we begin .
+       ~2: Let's document the oxygen level AT THE WALL OUTLET .
+[1.3] I'll check the monitor and confirm the number.  || 모니터를 확인하고 수치를 확인할게요. (17)  tag=수치 확인 icon=monitor  kind=vv 
+     D1: 모니터를 확인하고 수치를 소리 내어 읽을게요. (20)
+     D2: 모니터를 확인하고 수치를 팀에 알릴게요. (18)
+     why: check와 confirm을 이어 붙여, 화면을 보는 일과 읽은 값을 맞춰 보는 일을 두 단계로 말해요.
+     B* I'll check the monitor and confirm the [number].
+     B  I'll check the monitor and confirm the [label].
+     B  I'll check the monitor and confirm the [valve].
+     B  I'll check the monitor and confirm the [tubing].
+     chunks: I'll check / the monitor / and confirm / the number / .   decoy=<on the cart>
+       ~0: ON THE CART the monitor and confirm the number .
+       ~1: I'll check ON THE CART and confirm the number .
+       ~2: I'll check the monitor ON THE CART the number .
+       ~3: I'll check the monitor and confirm ON THE CART .
+[1.4] We should confirm this before the surgeon starts cutting.  || 집도의가 절개를 시작하기 전에 이걸 확인해야 합니다. (23)  tag=시점 못박기 icon=bell  kind=vf 
+     D1: 집도의가 절개를 시작하기 전에 이걸 소리 내어 읽어야 합니다. (26)
+     D2: 집도의는 절개 전에 손 씻기를 이미 마쳤습니다. (20)
+     why: before the surgeon starts cutting으로 확인이 끝나야 하는 시점을 사건 기준으로 말해요.
+     B  We should confirm this before the surgeon starts [draping].
+     B* We should confirm this before the surgeon starts [cutting].
+     B  We should confirm this before the surgeon starts [scrubbing].
+     B  We should confirm this before the surgeon starts [charting].
+     chunks: We should confirm / this / before the surgeon / starts cutting / .   decoy=<that sign>
+       ~0: THAT SIGN this before the surgeon starts cutting .
+       ~1: We should confirm THAT SIGN before the surgeon starts cutting .
+       ~2: We should confirm this THAT SIGN starts cutting .
+       ~3: We should confirm this before the surgeon THAT SIGN .
+  ORDER ko=산소 농도 확인 4문장 순서 | tag=대화 흐름 | why=수치를 먼저 묻고, 모니터로 확인한 뒤, 낮출 수 있는지 마취과와 상의하고, 마지막으로 시작 전 값을 기록으로 남겨요.
+    1. What's the current oxygen concentration?  (현재 산소 농도가 어떻게 되나요?/질문/monitor)
+    2. I'll check the monitor and confirm that number.  (모니터를 확인하고 그 수치를 확인할게요/확인/magnify)
+    3. With that number, can we lower the FiO2 if it's clinically safe?  (그 수치를 보고 임상적으로 안전하면 FiO2를 낮출 수 있을까요?/조정/gear)
+    4. Let's document where it ends up before we begin.  (시작 전에 최종 수치를 기록해 둡시다/기록/pencil)
+    swap12: I'll check the monitor and confirm that number. | What's the current oxygen concentration? | With that number, can we lower the FiO2 if it's clinically safe? | Let's document where it ends up before we begin.
+    swap23: What's the current oxygen concentration? | With that number, can we lower the FiO2 if it's clinically safe? | I'll check the monitor and confirm that number. | Let's document where it ends up before we begin.
+    swap34: What's the current oxygen concentration? | I'll check the monitor and confirm that number. | Let's document where it ends up before we begin. | With that number, can we lower the FiO2 if it's clinically safe?
+
+######## S2 소독제 건조 대기 | role=colleague persona=Jessica Lane/Scrub Tech / Female/neutral acuity=routine
+   tagline: Let's give the alcohol prep the full three minutes to dry before we drape. | brief: 알코올 소독제가 완전히 건조되도록 대기 시간을 확보하세요.
+[2.0] The prep needs to be fully dry before draping.  || 소독제는 드레이프를 덮기 전에 완전히 말라야 합니다. (23)  tag=건조 기준 icon=check  kind=ef 
+     D1: 소독제는 가운을 입기 전에 완전히 말라야 합니다. (21)
+     D2: 소독제는 제조사 사용 설명서를 따라 발라야 합니다. (22)
+     why: needs to be는 권장이 아니라 필수 조건이고, fully가 거의 마른 상태로는 안 된다는 선을 그어 줘요.
+     B  The prep needs to be fully dry before [testing].
+     B  The prep needs to be fully dry before [counting].
+     B* The prep needs to be fully dry before [draping].
+     B  The prep needs to be fully dry before [closing].
+     chunks: The prep / needs to be / fully dry / before draping / .   decoy=<on the table>
+       ~0: ON THE TABLE needs to be fully dry before draping .
+       ~1: The prep ON THE TABLE fully dry before draping .
+       ~2: The prep needs to be ON THE TABLE before draping .
+       ~3: The prep needs to be fully dry ON THE TABLE .
+[2.1] Let's wait the full dry time the manufacturer recommends.  || 제조사가 권장하는 건조 시간을 온전히 기다립시다. (22)  tag=건조 대기 icon=calendar  kind=pf 
+     D1: 제조사가 권장하는 건조 시간을 사용 설명서에서 찾아봅시다. (26)
+     D2: 제조사마다 소독제의 건조 시간이 다릅니다. (19)
+     why: the full dry time에서 full은 중간에 끊지 말라는 뜻이고, 시간 길이는 제품마다 달라 제조사 사용 설명(IFU)을 따라요.
+     B  Let's wait the full dry time the [surgeon] recommends.
+     B  Let's wait the full dry time the [pharmacist] recommends.
+     B  Let's wait the full dry time the [resident] recommends.
+     B* Let's wait the full dry time the [manufacturer] recommends.
+     chunks: Let's wait / the full dry time / the manufacturer / recommends / .   decoy=<the full prep kit>
+       ~0: THE FULL PREP KIT the full dry time the manufacturer recommends .
+       ~1: Let's wait THE FULL PREP KIT the manufacturer recommends .
+       ~2: Let's wait the full dry time THE FULL PREP KIT recommends .
+       ~3: Let's wait the full dry time the manufacturer THE FULL PREP KIT .
+[2.2] Flammable vapors linger if we rush this step.  || 서두르면 인화성 증기가 남아 있습니다. (17)  tag=이유 설명 icon=fire  kind=ss 
+     D1: 서두르면 소독제 얼룩이 남아 있습니다. (17)
+     D2: 서두르면 피부 자극이 남아 있습니다. (16)
+     why: if we rush로 서두르는 경우만 조건으로 걸어, 기다리면 증기가 사라진다는 반대편도 알려 줘요.
+     B* Flammable vapors [linger] if we rush this step.
+     B  Flammable vapors [vanish] if we rush this step.
+     B  Flammable vapors [spill] if we rush this step.
+     B  Flammable vapors [freeze] if we rush this step.
+     chunks: Flammable vapors / linger if we rush / this step / .   decoy=<the prep pad>
+       ~0: THE PREP PAD linger if we rush this step .
+       ~1: Flammable vapors THE PREP PAD this step .
+       ~2: Flammable vapors linger if we rush THE PREP PAD .
+[2.3] A few more minutes now can prevent a fire later.  || 지금 몇 분 더 기다리면 나중에 화재를 막을 수 있습니다. (23)  tag=기다림 이득 icon=bulb  kind=ff 이유·결과 문장 - 기다림의 이유나 시점을 바꾸면 건조 대기의 필요성이 흐려지거나 화재 안전 실패
+     D1: 소독제 병은 쓰고 나면 바로 뚜껑을 닫습니다. (19)
+     D2: 소독제를 바른 자리는 만지지 않고 그대로 둡니다. (21)
+     why: A few more minutes now로 지금 드는 작은 비용을 먼저 말하고 later로 큰 이익을 맞세워 설득해요.
+     B  A few more minutes now can [cause] a fire later.
+     B* A few more minutes now can [prevent] a fire later.
+     B  A few more minutes now can [report] a fire later.
+     B  A few more minutes now can [detect] a fire later.
+     chunks: A few more minutes / now / can prevent / a fire later / .   decoy=<a few more drops>
+       ~0: A FEW MORE DROPS now can prevent a fire later .
+       ~1: A few more minutes A FEW MORE DROPS can prevent a fire later .
+       ~2: A few more minutes now A FEW MORE DROPS a fire later .
+       ~3: A few more minutes now can prevent A FEW MORE DROPS .
+[2.4] Let's check for any pooling before we drape.  || 드레이프를 덮기 전에 고인 곳이 없는지 확인합시다. (22)  tag=고임 점검 icon=magnify  kind=pf 
+     D1: 드레이프를 덮기 전에 고인 곳을 닦을 거즈를 챙깁시다. (23)
+     D2: 고인 소독제는 거즈로 흡수시켜 제거합니다. (19)
+     why: for any pooling의 any가 하나도 없어야 한다는 전수 점검의 뉘앙스를 줘요.
+     B  Let's check for any [wrinkles] before we drape.
+     B  Let's check for any [debris] before we drape.
+     B* Let's check for any [pooling] before we drape.
+     B  Let's check for any [tears] before we drape.
+     chunks: Let's check / for any pooling / before we drape / .   decoy=<for any stains>
+       ~0: FOR ANY STAINS for any pooling before we drape .
+       ~1: Let's check FOR ANY STAINS before we drape .
+       ~2: Let's check for any pooling FOR ANY STAINS .
+  ORDER ko=소독제 건조 4문장 순서 | tag=대화 흐름 | why=고인 곳부터 확인하고, 닦아 낸 뒤 제조사 건조 시간을 기다리고, 다 말랐는지 묻고, 그다음에야 덮을 수 있어요.
+    1. Let's check for any pooling before we do anything else.  (다른 걸 하기 전에 고인 곳이 없는지 확인합시다/점검/magnify)
+    2. Blot any of that up, then wait the full dry time.  (고인 건 닦아 내고, 건조 시간을 온전히 기다립시다/대기/calendar)
+    3. Is the prep fully dry now?  (이제 소독제가 완전히 말랐나요?/확인/check)
+    4. Once it's fully dry, it's safe to drape.  (완전히 마르면 덮어도 안전해요/진행/shield)
+    swap12: Blot any of that up, then wait the full dry time. | Let's check for any pooling before we do anything else. | Is the prep fully dry now? | Once it's fully dry, it's safe to drape.
+    swap23: Let's check for any pooling before we do anything else. | Is the prep fully dry now? | Blot any of that up, then wait the full dry time. | Once it's fully dry, it's safe to drape.
+    swap34: Let's check for any pooling before we do anything else. | Blot any of that up, then wait the full dry time. | Once it's fully dry, it's safe to drape. | Is the prep fully dry now?
+
+######## S3 소작기 안전 보관 | role=colleague persona=Mark Delgado/Surgical Tech / Male/neutral acuity=routine
+   tagline: When the Bovie's not in use, let's keep it in the holster, not on the drapes. | brief: 사용하지 않는 소작기를 holster에 안전하게 보관하세요.
+[3.0] Let's return the cautery to its holster between uses.  || 쓰지 않을 때는 소작기를 드레이프가 아니라 holster에 돌려놓읍시다. (33)  tag=홀스터 보관 icon=shield  kind=pf 
+     D1: 쓰지 않을 때 소작기를 돌려놓을 holster를 점검합시다. (27)
+     D2: 소작기 홀스터는 수술 부위 가까이에 고정해 두고 쓰는 것이 편합니다. (29)
+     why: between uses가 쓰는 순간만이 아니라 쉬는 틈마다 제자리로 돌린다는 습관을 짚어요.
+     B  Let's return the [retractor] to its holster between uses.
+     B  Let's return the [scalpel] to its holster between uses.
+     B  Let's return the [needle] to its holster between uses.
+     B* Let's return the [cautery] to its holster between uses.
+     chunks: Let's return / the cautery / to its holster / between uses / .   decoy=<to its box>
+       ~0: TO ITS BOX the cautery to its holster between uses .
+       ~1: Let's return TO ITS BOX to its holster between uses .
+       ~2: Let's return the cautery TO ITS BOX between uses .
+       ~3: Let's return the cautery to its holster TO ITS BOX .
+[3.1] An active tip on the drapes is a fire risk.  || 드레이프 위의 활성 팁은 화재 위험입니다. (18)  tag=위험 판정 icon=siren  kind=ss 
+     D1: 드레이프 위의 젖은 거즈는 감염 위험입니다. (19)
+     D2: 드레이프 위의 날카로운 팁은 찔림 위험입니다. (20)
+     why: on the drapes로 위치를, active로 상태를 짚어 위험이 두 조건이 겹칠 때 생김을 보여 줘요.
+     B* An [active] tip on the drapes is a fire risk.
+     B  An [angled] tip on the drapes is a fire risk.
+     B  An [aged] tip on the drapes is a fire risk.
+     B  An [oversized] tip on the drapes is a fire risk.
+     chunks: An active tip / on the drapes / is / a fire risk / .   decoy=<on the floor>
+       ~0: ON THE FLOOR on the drapes is a fire risk .
+       ~1: An active tip ON THE FLOOR is a fire risk .
+       ~2: An active tip on the drapes ON THE FLOOR a fire risk .
+       ~3: An active tip on the drapes is ON THE FLOOR .
+[3.2] Keeping it holstered protects the whole field.  || 홀스터에 넣어 두면 수술 부위 전체를 보호합니다. (21)  tag=보관 효과 icon=shield  kind=ss 
+     D1: 홀스터에 넣어 두면 수술 부위가 한눈에 정리됩니다. (22)
+     D2: 홀스터에 넣어 두면 전선이 덜 엉킵니다. (17)
+     why: protects의 주어를 '넣어 두는 일'로 잡아, 습관의 이익을 한 문장으로 설명해요.
+     B  Keeping it holstered [blocks] the whole field.
+     B* Keeping it holstered [protects] the whole field.
+     B  Keeping it holstered [covers] the whole field.
+     B  Keeping it holstered [hides] the whole field.
+     chunks: Keeping it holstered / protects / the whole field / .   decoy=<the back table>
+       ~0: THE BACK TABLE protects the whole field .
+       ~1: Keeping it holstered THE BACK TABLE the whole field .
+       ~2: Keeping it holstered protects THE BACK TABLE .
+[3.3] I'll holster the Bovie every time I set it down.  || 내려놓을 때마다 보비를 holster에 넣을게요. (23)  tag=습관 약속 icon=handshake2  kind=ss 
+     D1: 내려놓을 때마다 보비 선을 필드 가장자리에 고정할게요. (24)
+     D2: 보비 출력은 집도의가 말하는 대로 맞출게요. (19)
+     why: every time으로 예외 없이를, set it down으로 그 행동이 일어나는 순간을 짚어 반복 조건을 분명히 해요.
+     B  I'll [polish] the Bovie every time I set it down.
+     B  I'll [tape] the Bovie every time I set it down.
+     B* I'll [holster] the Bovie every time I set it down.
+     B  I'll [bag] the Bovie every time I set it down.
+     chunks: I'll holster / the Bovie / every time / I set it down / .   decoy=<at my station>
+       ~0: AT MY STATION the Bovie every time I set it down .
+       ~1: I'll holster AT MY STATION every time I set it down .
+       ~2: I'll holster the Bovie AT MY STATION I set it down .
+       ~3: I'll holster the Bovie every time AT MY STATION .
+[3.4] Let's remind each other to holster the cautery.  || 소작기를 holster에 넣자고 서로 상기시킵시다. (24)  tag=서로 상기 icon=speech  kind=ss 
+     D1: 소작기 선을 한쪽으로 정리하자고 서로 상기시킵시다. (23)
+     D2: 소작기 팁을 거즈로 닦자고 서로 상기시킵시다. (20)
+     why: Let's remind each other는 한 사람의 책임이 아니라 팀이 서로를 챙기는 상호 규칙으로 말해요.
+     B  Let's remind each other to [label] the cautery.
+     B  Let's remind each other to [charge] the cautery.
+     B  Let's remind each other to [count] the cautery.
+     B* Let's remind each other to [holster] the cautery.
+     chunks: Let's remind each other / to holster / the cautery / .   decoy=<of the count>
+       ~0: OF THE COUNT to holster the cautery .
+       ~1: Let's remind each other OF THE COUNT the cautery .
+       ~2: Let's remind each other to holster OF THE COUNT .
+  ORDER ko=소작기 보관 4문장 순서 | tag=대화 흐름 | why=위험을 먼저 말하고, 보관 규칙을 정한 뒤, 내가 지키겠다고 약속하고, 서로 상기시키자고 팀 습관으로 닫아요.
+    1. An active tip on the drapes is a fire risk.  (드레이프 위의 활성 팁은 화재 위험입니다/위험/siren)
+    2. So let's return the cautery to its holster between uses.  (그러니 쓰지 않을 때는 소작기를 holster에 돌려놓읍시다/규칙/shield)
+    3. I'll do that every time I set it down.  (내려놓을 때마다 저부터 그렇게 할게요/약속/handshake2)
+    4. Let's remind each other when one of us forgets.  (누가 깜빡하면 서로 상기시킵시다/상기/speech)
+    swap12: So let's return the cautery to its holster between uses. | An active tip on the drapes is a fire risk. | I'll do that every time I set it down. | Let's remind each other when one of us forgets.
+    swap23: An active tip on the drapes is a fire risk. | I'll do that every time I set it down. | So let's return the cautery to its holster between uses. | Let's remind each other when one of us forgets.
+    swap34: An active tip on the drapes is a fire risk. | So let's return the cautery to its holster between uses. | Let's remind each other when one of us forgets. | I'll do that every time I set it down.
+
+######## S4 드레이프 산소 고임 방지 | role=colleague persona=Rachel Kim/Circulating RN / Female/neutral acuity=routine
+   tagline: Let's tent the drapes so oxygen doesn't build up around the surgical site. | brief: 드레이프 아래 산소가 고이지 않도록 배치를 조정하세요.
+[4.0] Let's tent the drapes to prevent oxygen pooling.  || 산소가 수술 부위 주변에 고이지 않도록 드레이프를 텐트처럼 세웁시다. (30)  tag=텐트 세우기 icon=shield  kind=pf 
+     D1: 산소가 고이지 않도록 드레이프를 텐트처럼 세울 곳을 확인합시다. (28)
+     D2: 드레이프 위로 지나가는 줄과 선은 한쪽으로 모아 정리합시다. (26)
+     why: to prevent로 목적을 뒤에 붙여 왜 세우는지를 한 문장에 담고, 산소가 고이는 곳이 드레이프 아래임을 전제해요.
+     B* Let's [tent] the drapes to prevent oxygen pooling.
+     B  Let's [fold] the drapes to prevent oxygen pooling.
+     B  Let's [trim] the drapes to prevent oxygen pooling.
+     B  Let's [sketch] the drapes to prevent oxygen pooling.
+     chunks: Let's tent the drapes / to prevent / oxygen pooling / .   decoy=<oxygen leaking>
+       ~0: OXYGEN LEAKING to prevent oxygen pooling .
+       ~1: Let's tent the drapes OXYGEN LEAKING oxygen pooling .
+       ~2: Let's tent the drapes to prevent OXYGEN LEAKING .
+[4.1] Trapped oxygen under the drapes raises the fire risk.  || 드레이프 아래 갇힌 산소는 화재 위험을 높입니다. (21)  tag=위험 판정 icon=siren  kind=ss 
+     D1: 드레이프 아래 갇힌 열은 화상 위험을 높입니다. (20)
+     D2: 드레이프 아래 갇힌 습기는 피부 손상 위험을 높입니다. (23)
+     why: Trapped oxygen을 주어로 세워, 위험을 만드는 것이 산소가 갇힌 상태라는 점을 짚어요.
+     B  Trapped oxygen [beside] the drapes raises the fire risk.
+     B* Trapped oxygen [under] the drapes raises the fire risk.
+     B  Trapped oxygen [beyond] the drapes raises the fire risk.
+     B  Trapped oxygen [outside] the drapes raises the fire risk.
+     chunks: Trapped oxygen / under the drapes / raises / the fire risk / .   decoy=<on the table>
+       ~0: ON THE TABLE under the drapes raises the fire risk .
+       ~1: Trapped oxygen ON THE TABLE raises the fire risk .
+       ~2: Trapped oxygen under the drapes ON THE TABLE the fire risk .
+       ~3: Trapped oxygen under the drapes raises ON THE TABLE .
+[4.2] Good airflow keeps the concentration down.  || 공기 흐름이 좋으면 농도가 낮게 유지됩니다. (19)  tag=환기 효과 icon=chartup  kind=ss 
+     D1: 공기 흐름이 좋으면 온도가 낮게 유지됩니다. (19)
+     D2: 공기 흐름이 좋으면 습도가 낮게 유지됩니다. (19)
+     why: Good airflow를 주어로 세워 사람이 아니라 조건이 농도를 좌우함을 보여 주고, keeps...down은 낮은 채로 붙든다는 뜻이에요.
+     B  Good [lighting] keeps the concentration down.
+     B  Good [humidity] keeps the concentration down.
+     B* Good [airflow] keeps the concentration down.
+     B  Good [padding] keeps the concentration down.
+     chunks: Good airflow / keeps / the concentration down / .   decoy=<the volume down>
+       ~0: THE VOLUME DOWN keeps the concentration down .
+       ~1: Good airflow THE VOLUME DOWN the concentration down .
+       ~2: Good airflow keeps THE VOLUME DOWN .
+[4.3] Let's leave a small gap so oxygen can vent.  || 산소가 배출되도록 작은 틈을 남겨 둡시다. (18)  tag=틈 남기기 icon=compass  kind=ff 방법 판정 문장 - 틈을 없애는 쪽으로 바꾸면 산소가 고임, 바꿀 안전한 세부가 없음
+     D1: 산소 공급 선은 드레이프 밖으로 빼 둡니다. (18)
+     D2: 드레이프 틈은 시야를 가리지 않게 둡니다. (18)
+     why: so oxygen can vent로 틈을 남기는 목적을 붙여, 틈이 빈틈이 아니라 배출 통로임을 설명해요.
+     B  Let's leave a small [seam] so oxygen can vent.
+     B  Let's leave a small [fold] so oxygen can vent.
+     B  Let's leave a small [flap] so oxygen can vent.
+     B* Let's leave a small [gap] so oxygen can vent.
+     chunks: Let's leave / a small gap / so oxygen / can vent / .   decoy=<a small towel>
+       ~0: A SMALL TOWEL a small gap so oxygen can vent .
+       ~1: Let's leave A SMALL TOWEL so oxygen can vent .
+       ~2: Let's leave a small gap A SMALL TOWEL can vent .
+       ~3: Let's leave a small gap so oxygen A SMALL TOWEL .
+[4.4] I'll check the drapes for any tenting before we start.  || 시작 전에 드레이프가 텐트 모양인지 확인할게요. (21)  tag=사전 점검 icon=magnify  kind=vv 
+     D1: 시작 전에 드레이프가 텐트 모양인지 기록해 둘게요. (22)
+     D2: 시작 전에 드레이프가 텐트 모양인지 팀에 알릴게요. (22)
+     why: for any tenting으로 점검 대상을, before we start로 시점을 한 번에 말해 줘요.
+     B* I'll check the drapes for any [tenting] before we start.
+     B  I'll check the drapes for any [tearing] before we start.
+     B  I'll check the drapes for any [staining] before we start.
+     B  I'll check the drapes for any [fraying] before we start.
+     chunks: I'll check / the drapes / for any tenting / before we start / .   decoy=<for any smudges>
+       ~0: FOR ANY SMUDGES the drapes for any tenting before we start .
+       ~1: I'll check FOR ANY SMUDGES for any tenting before we start .
+       ~2: I'll check the drapes FOR ANY SMUDGES before we start .
+       ~3: I'll check the drapes for any tenting FOR ANY SMUDGES .
+  ORDER ko=산소 고임 방지 4문장 순서 | tag=대화 흐름 | why=갇힌 산소가 위험이라는 이유를 먼저 말하고, 텐트와 틈으로 해결하고, 공기 흐름의 효과를 설명한 뒤, 시작 전 점검으로 닫아요.
+    1. Trapped oxygen under the drapes raises the fire risk.  (드레이프 아래 갇힌 산소는 화재 위험을 높입니다/이유/siren)
+    2. So let's tent the drapes and leave a small gap so oxygen can vent.  (그러니 드레이프를 세우고 작은 틈을 남겨 둡시다/해결/shield)
+    3. With that gap, good airflow keeps the concentration down.  (그 틈 덕에 공기 흐름이 농도를 낮게 유지합니다/효과/chartup)
+    4. So I'll check that it's all in place before we start.  (그러니 시작 전에 다 제대로 됐는지 확인할게요/점검/magnify)
+    swap12: So let's tent the drapes and leave a small gap so oxygen can vent. | Trapped oxygen under the drapes raises the fire risk. | With that gap, good airflow keeps the concentration down. | So I'll check that it's all in place before we start.
+    swap23: Trapped oxygen under the drapes raises the fire risk. | With that gap, good airflow keeps the concentration down. | So let's tent the drapes and leave a small gap so oxygen can vent. | So I'll check that it's all in place before we start.
+    swap34: Trapped oxygen under the drapes raises the fire risk. | So let's tent the drapes and leave a small gap so oxygen can vent. | So I'll check that it's all in place before we start. | With that gap, good airflow keeps the concentration down.
+
+######## S5 소화 도구 위치 확인 | role=colleague persona=Steven Pierce/Charge Nurse / Male/neutral acuity=routine
+   tagline: Does everyone know where the saline and the fire extinguisher are before we start? | brief: 화재 대응 도구의 위치를 팀과 함께 확인하세요.
+[5.0] Let's confirm where the saline and extinguisher are.  || 생리식염수와 소화기가 어디 있는지 확인합시다. (21)  tag=도구 위치 icon=pushpin  kind=vf 
+     D1: 생리식염수와 소화기가 어디 있는지 벽 지도에 적읍시다. (24)
+     D2: 소화기는 압력 게이지가 초록색일 때 씁니다. (19)
+     why: where절로 '있는지'가 아니라 '어디 있는지'를 확인 대상으로 삼아서, 불이 났을 때 찾는 시간이 줄어요.
+     B  Let's confirm where the [gauze] and extinguisher are.
+     B* Let's confirm where the [saline] and extinguisher are.
+     B  Let's confirm where the [tape] and extinguisher are.
+     B  Let's confirm where the [scissors] and extinguisher are.
+     chunks: Let's confirm / where the saline / and extinguisher are / .   decoy=<where the stairs>
+       ~0: WHERE THE STAIRS where the saline and extinguisher are .
+       ~1: Let's confirm WHERE THE STAIRS and extinguisher are .
+       ~2: Let's confirm where the saline WHERE THE STAIRS .
+[5.1] Everyone should know our fire response plan.  || 모두가 우리 화재 대응 계획을 알아야 합니다. (19)  tag=계획 숙지 icon=board  kind=ss 
+     D1: 모두가 우리 소방 훈련 일정을 알아야 합니다. (19)
+     D2: 모두가 우리 비상 연락망을 알아야 합니다. (18)
+     why: Everyone이 특정 역할이 아니라 방 안의 모두에게 해당함을 못 박고, our로 계획이 팀 공동의 것임을 보여 줘요.
+     B  Everyone should [write] our fire response plan.
+     B  Everyone should [copy] our fire response plan.
+     B* Everyone should [know] our fire response plan.
+     B  Everyone should [sign] our fire response plan.
+     chunks: Everyone should know / our fire response / plan / .   decoy=<Everyone should print>
+       ~0: EVERYONE SHOULD PRINT our fire response plan .
+       ~1: Everyone should know EVERYONE SHOULD PRINT plan .
+       ~2: Everyone should know our fire response EVERYONE SHOULD PRINT .
+[5.2] Knowing the location saves seconds in an emergency.  || 위치를 알면 응급 상황에서 몇 초를 아낍니다. (19)  tag=아는 이점 icon=bulb  kind=ss 
+     D1: 위치를 알면 응급 상황에서 몇 걸음을 아낍니다. (20)
+     D2: 위치를 알면 응급 상황에서 몇 번의 질문을 아낍니다. (22)
+     why: Knowing...을 주어로 '아는 것'의 효과를 말하고, seconds로 응급 때 시간 단위가 얼마나 잘게 중요한지 실감시켜요.
+     B  Knowing the [shape] saves seconds in an emergency.
+     B  Knowing the [brand] saves seconds in an emergency.
+     B  Knowing the [price] saves seconds in an emergency.
+     B* Knowing the [location] saves seconds in an emergency.
+     chunks: Knowing the location / saves seconds / in an emergency / .   decoy=<in the hallway>
+       ~0: IN THE HALLWAY saves seconds in an emergency .
+       ~1: Knowing the location IN THE HALLWAY in an emergency .
+       ~2: Knowing the location saves seconds IN THE HALLWAY .
+[5.3] I'll point out the extinguisher on my way in.  || 들어오면서 소화기 위치를 짚어 드릴게요. (18)  tag=직접 안내 icon=pushpin  kind=vv 
+     D1: 들어오면서 소화기 위치를 벽에 표시해 드릴게요. (21)
+     D2: 들어오면서 소화기 위치를 크게 말해 드릴게요. (20)
+     why: on my way in으로 안내를 따로 시간을 내는 일이 아니라 이동 중에 하는 일로 만들어요.
+     B* I'll point out the [extinguisher] on my way in.
+     B  I'll point out the [crash cart] on my way in.
+     B  I'll point out the [scrub sink] on my way in.
+     B  I'll point out the [supply room] on my way in.
+     chunks: I'll point out / the extinguisher / on my way / in / .   decoy=<on my own>
+       ~0: ON MY OWN the extinguisher on my way in .
+       ~1: I'll point out ON MY OWN on my way in .
+       ~2: I'll point out the extinguisher ON MY OWN in .
+       ~3: I'll point out the extinguisher on my way ON MY OWN .
+[5.4] Let's make sure the saline is within reach.  || 생리식염수가 손 닿는 곳에 있는지 확인합시다. (20)  tag=접근성 확인 icon=check  kind=pf 
+     D1: 생리식염수를 손 닿는 곳에 둘 자리를 잡읍시다. (20)
+     D2: 생리식염수는 멸균 상태로 보관합니다. (17)
+     why: within reach는 위치가 있다는 것을 넘어 필요한 순간 팔만 뻗으면 닿는다는 접근성까지 말해요.
+     B  Let's make sure the saline is within [limits].
+     B* Let's make sure the saline is within [reach].
+     B  Let's make sure the saline is within [earshot].
+     B  Let's make sure the saline is within [hours].
+     chunks: Let's make sure / the saline / is within reach / .   decoy=<the scissors>
+       ~0: THE SCISSORS the saline is within reach .
+       ~1: Let's make sure THE SCISSORS is within reach .
+       ~2: Let's make sure the saline THE SCISSORS .
+  ORDER ko=소화 도구 위치 4문장 순서 | tag=대화 흐름 | why=계획을 모두가 알아야 한다는 원칙을 먼저 말하고, 위치를 확인하고, 위치를 아는 이점을 설명한 뒤, 그래서 직접 가리켜 보이겠다고 닫아요.
+    1. Everyone should know our fire response plan.  (모두가 우리 화재 대응 계획을 알아야 합니다/원칙/board)
+    2. So let's confirm where the saline and extinguisher are.  (그러니 생리식염수와 소화기가 어디 있는지 확인합시다/확인/pushpin)
+    3. Knowing where it is saves seconds in an emergency.  (위치를 알면 응급 때 몇 초를 아낍니다/이점/bulb)
+    4. That's why I'll point it out on my way in.  (그래서 들어오면서 제가 짚어 드릴게요/안내/speech)
+    swap12: So let's confirm where the saline and extinguisher are. | Everyone should know our fire response plan. | Knowing where it is saves seconds in an emergency. | That's why I'll point it out on my way in.
+    swap23: Everyone should know our fire response plan. | Knowing where it is saves seconds in an emergency. | So let's confirm where the saline and extinguisher are. | That's why I'll point it out on my way in.
+    swap34: Everyone should know our fire response plan. | So let's confirm where the saline and extinguisher are. | That's why I'll point it out on my way in. | Knowing where it is saves seconds in an emergency.
+
+######## S6 기도 수술 산소 저감 | role=colleague persona=Nathan Brooks/Anesthesiologist / Male/neutral acuity=urgent
+   tagline: For this airway case, can we bring the oxygen down before the surgeon uses cautery? | brief: 기도 수술 시 화재 위험을 줄이기 위해 산소를 저감하세요.
+[6.0] Airway cases carry a high fire risk with oxygen.  || 기도 수술은 산소로 인한 화재 위험이 높습니다. (20)  tag=위험 판정 icon=siren  kind=ss 
+     D1: 기도 수술은 레이저로 인한 화재 위험이 높습니다. (21)
+     D2: 기도 수술은 출혈로 인한 호흡 위험이 높습니다. (20)
+     why: Airway cases를 주어로 그 종류의 수술 전체에 해당하는 일반 규칙임을 말하고, with oxygen이 위험의 원인을 붙여요.
+     B  Airway cases carry a high fire risk with [gauze].
+     B  Airway cases carry a high fire risk with [tape].
+     B* Airway cases carry a high fire risk with [oxygen].
+     B  Airway cases carry a high fire risk with [gloves].
+     chunks: Airway cases / carry a high / fire risk / with oxygen / .   decoy=<carry a long>
+       ~0: CARRY A LONG carry a high fire risk with oxygen .
+       ~1: Airway cases CARRY A LONG fire risk with oxygen .
+       ~2: Airway cases carry a high CARRY A LONG with oxygen .
+       ~3: Airway cases carry a high fire risk CARRY A LONG .
+[6.1] Can we titrate the FiO2 down before cautery?  || 소작 전에 FiO2를 낮출 수 있을까요? (17)  tag=농도 조정 icon=gear  kind=ff 방향·시점 문장 - 낮추기를 올리기·유지로 바꾸거나 소작 뒤로 미루면 산소화 또는 화재 안전 실패
+     D1: 소작기를 쓰는 동안에도 FiO2 수치를 봅니다. (21)
+     D2: FiO2는 환자 상태에 따라 달라집니다. (18)
+     why: Can we titrate는 낮추는 속도와 정도를 마취과의 판단에 맡기는 말이고, down으로 방향을, before cautery로 시한을 정해요.
+     B  Can we titrate the FiO2 down before [incision]?
+     B  Can we titrate the FiO2 down before [draping]?
+     B  Can we titrate the FiO2 down before [prepping]?
+     B* Can we titrate the FiO2 down before [cautery]?
+     chunks: Can we titrate / the FiO2 down / before cautery / ?   decoy=<the table height down>
+       ~0: THE TABLE HEIGHT DOWN the FiO2 down before cautery ?
+       ~1: Can we titrate THE TABLE HEIGHT DOWN before cautery ?
+       ~2: Can we titrate the FiO2 down THE TABLE HEIGHT DOWN ?
+[6.2] Let's coordinate the oxygen level with the surgeon.  || 집도의와 산소 농도를 조율합시다. (15)  tag=공동 조율 icon=handshake2  kind=vf 
+     D1: 집도의와 산소 농도를 기록합시다. (15)
+     D2: 집도의는 시작 전에 미리 말해 줍니다. (16)
+     why: Let's coordinate ... with로 산소 농도는 한 사람이 정하는 일이 아니라 마취과와 집도의가 맞춰 가는 일임을 말해요.
+     B* Let's coordinate the [oxygen] level with the surgeon.
+     B  Let's coordinate the [lighting] level with the surgeon.
+     B  Let's coordinate the [noise] level with the surgeon.
+     B  Let's coordinate the [curtain] level with the surgeon.
+     chunks: Let's coordinate / the oxygen level / with the surgeon / .   decoy=<with the vendor>
+       ~0: WITH THE VENDOR the oxygen level with the surgeon .
+       ~1: Let's coordinate WITH THE VENDOR with the surgeon .
+       ~2: Let's coordinate the oxygen level WITH THE VENDOR .
+[6.3] This is an airway case, so let's be extra careful.  || 이건 기도 수술이니 각별히 조심합시다. (17)  tag=각별 주의 icon=bell  kind=ss 
+     D1: 이건 기도 수술이니 조명을 한 번 더 점검합시다. (20)
+     D2: 이건 기도 수술이니 흡인기를 가까이 둡시다. (19)
+     why: so로 앞의 사실과 뒤의 행동을 원인과 결과로 묶어서, 조심해야 하는 이유를 함께 말해요.
+     B  This is an [ankle] case, so let's be extra careful.
+     B* This is an [airway] case, so let's be extra careful.
+     B  This is an [elbow] case, so let's be extra careful.
+     B  This is an [abdominal] case, so let's be extra careful.
+     chunks: This is / an airway case / , so let's be / extra careful / .   decoy=<extra quiet>
+       ~0: EXTRA QUIET an airway case , so let's be extra careful .
+       ~1: This is EXTRA QUIET , so let's be extra careful .
+       ~2: This is an airway case EXTRA QUIET extra careful .
+       ~3: This is an airway case , so let's be EXTRA QUIET .
+[6.4] I'll let anesthesia know before the surgeon starts.  || 집도의가 시작하기 전에 마취과에 알릴게요. (19)  tag=미리 알림 icon=pager  kind=ss 
+     D1: 집도의가 시작하기 전에 보비 위치를 말씀드릴게요. (22)
+     D2: 집도의가 시작하기 전에 소작 준비를 말씀드릴게요. (22)
+     why: I'll let ... know는 허락을 구하지 않고 미리 알리겠다는 통보형이고, before the surgeon starts가 알림의 마감이에요.
+     B  I'll let anesthesia [wait] before the surgeon starts.
+     B  I'll let anesthesia [help] before the surgeon starts.
+     B* I'll let anesthesia [know] before the surgeon starts.
+     B  I'll let anesthesia [guess] before the surgeon starts.
+     chunks: I'll let anesthesia know / before the surgeon / starts / .   decoy=<before the circulator>
+       ~0: BEFORE THE CIRCULATOR before the surgeon starts .
+       ~1: I'll let anesthesia know BEFORE THE CIRCULATOR starts .
+       ~2: I'll let anesthesia know before the surgeon BEFORE THE CIRCULATOR .
+  ORDER ko=기도 수술 산소 4문장 순서 | tag=대화 흐름 | why=위험을 먼저 밝히고, 산소를 낮출 수 있는지 묻고, 집도의에게 정해진 값을 알린 뒤, 그에 맞춰 소작에 각별히 조심해요.
+    1. Airway cases carry a high fire risk with oxygen.  (기도 수술은 산소로 인한 화재 위험이 높습니다/위험/siren)
+    2. Can we titrate the FiO2 down before cautery?  (소작 전에 FiO2를 낮출 수 있을까요?/요청/gear)
+    3. I'll tell the surgeon whatever level you set before they start.  (정해 주신 농도가 얼마든 시작 전에 집도의에게 알릴게요/전달/speech)
+    4. With that settled, let's be extra careful with every cautery use.  (그렇게 정해졌으니 소작할 때마다 각별히 조심합시다/주의/bell)
+    swap12: Can we titrate the FiO2 down before cautery? | Airway cases carry a high fire risk with oxygen. | I'll tell the surgeon whatever level you set before they start. | With that settled, let's be extra careful with every cautery use.
+    swap23: Airway cases carry a high fire risk with oxygen. | I'll tell the surgeon whatever level you set before they start. | Can we titrate the FiO2 down before cautery? | With that settled, let's be extra careful with every cautery use.
+    swap34: Airway cases carry a high fire risk with oxygen. | Can we titrate the FiO2 down before cautery? | With that settled, let's be extra careful with every cautery use. | I'll tell the surgeon whatever level you set before they start.
+
+######## S7 소독제 고임 제거 | role=colleague persona=Emily Ross/Scrub Tech / Female/neutral acuity=urgent
+   tagline: There's some prep solution pooling under the patient's back — let's wick it out. | brief: 환자 아래 고인 소독제를 제거해 화재 위험을 낮추세요.
+[7.0] There's prep pooling under the patient.  || 환자 아래 소독제가 고여 있습니다. (15)  tag=상태 보고 icon=siren  kind=ff 상태 보고 문장 - 고임의 위치나 상태를 바꾸면 잘못된 안심이거나 엉뚱한 곳을 확인하게 됨
+     D1: 환자 아래 흡수 패드가 깔려 있습니다. (16)
+     D2: 환자 아래 접지 패드가 붙습니다. (14)
+     why: There's ...는 새로 발견한 것을 알리는 구문이고, under the patient가 눈에 잘 안 띄는 위치를 짚어요.
+     B  There's prep pooling [above] the patient.
+     B  There's prep pooling [beside] the patient.
+     B  There's prep pooling [behind] the patient.
+     B* There's prep pooling [under] the patient.
+     chunks: There's / prep pooling / under the patient / .   decoy=<behind the monitor>
+       ~0: BEHIND THE MONITOR prep pooling under the patient .
+       ~1: There's BEHIND THE MONITOR under the patient .
+       ~2: There's prep pooling BEHIND THE MONITOR .
+[7.1] Let's blot it out before we drape.  || 드레이프를 덮기 전에 흡수시켜 제거합시다. (19)  tag=고임 제거 icon=check  kind=ff 제거 시점 문장 - 덮기 전이라는 시점이나 제거 행동을 바꾸면 소독제가 남은 채 덮게 됨
+     D1: 고인 용액은 환자 등과 엉덩이 아래에 모입니다. (20)
+     D2: 흡수 패드는 젖으면 새것으로 갈아 줍니다. (18)
+     why: blot it out은 문질러 퍼뜨리지 않고 눌러서 흡수시키는 동작이고, before we drape가 덮기 전이 마감임을 알려요.
+     B* Let's [blot] it out before we drape.
+     B  Let's [spell] it out before we drape.
+     B  Let's [stretch] it out before we drape.
+     B  Let's [mark] it out before we drape.
+     chunks: Let's blot / it out / before we drape / .   decoy=<before we scrub>
+       ~0: BEFORE WE SCRUB it out before we drape .
+       ~1: Let's blot BEFORE WE SCRUB before we drape .
+       ~2: Let's blot it out BEFORE WE SCRUB .
+[7.2] Pooled solution can ignite with cautery.  || 고인 용액은 소작기와 만나 발화할 수 있습니다. (20)  tag=이유 설명 icon=fire  kind=ss 
+     D1: 고인 용액은 드레이프와 만나 스며들 수 있습니다. (21)
+     D2: 고인 용액은 피부와 만나 자극을 줄 수 있습니다. (20)
+     why: can은 항상이 아니라 조건이 갖춰지면 일어날 수 있다는 가능성이라, 위험을 과장하지 않고 정확히 전해요.
+     B  Pooled solution can [fade] with cautery.
+     B* Pooled solution can [ignite] with cautery.
+     B  Pooled solution can [dissolve] with cautery.
+     B  Pooled solution can [stain] with cautery.
+     chunks: Pooled solution / can ignite / with cautery / .   decoy=<with the gown>
+       ~0: WITH THE GOWN can ignite with cautery .
+       ~1: Pooled solution WITH THE GOWN with cautery .
+       ~2: Pooled solution can ignite WITH THE GOWN .
+[7.3] I'll check under the patient's back for any pooling.  || 환자 등 아래 고인 곳이 없는지 확인할게요. (18)  tag=점검 약속 icon=magnify  kind=pf 
+     D1: 환자 등 아래 고인 곳을 닦을 수건을 챙길게요. (19)
+     D2: 환자 등 아래 고인 곳은 눈에 잘 안 띄어요. (17)
+     why: I'll check ... for any pooling으로 하는 행동과 찾는 대상을 한 번에 말해서, 놓치기 쉬운 곳을 맡겠다는 말이에요.
+     B  I'll check under the patient's [head] for any pooling.
+     B  I'll check under the patient's [knee] for any pooling.
+     B* I'll check under the patient's [back] for any pooling.
+     B  I'll check under the patient's [arm] for any pooling.
+     chunks: I'll check / under the patient's back / for any / pooling / .   decoy=<under the stretcher>
+       ~0: UNDER THE STRETCHER under the patient's back for any pooling .
+       ~1: I'll check UNDER THE STRETCHER for any pooling .
+       ~2: I'll check under the patient's back UNDER THE STRETCHER pooling .
+       ~3: I'll check under the patient's back for any UNDER THE STRETCHER .
+[7.4] Let's make sure nothing is wet before we start.  || 시작 전에 젖은 곳이 없는지 확인합시다. (17)  tag=전체 점검 icon=magnify  kind=ff 전체 점검 문장 - 젖은 곳을 확인하는 대상이나 시점을 바꾸면 확인이 빠짐
+     D1: 젖은 거즈는 드레이프 위에 두지 않습니다. (18)
+     D2: 젖은 드레이프는 새것으로 바꿉니다. (16)
+     why: nothing is wet처럼 부정 주어를 쓰면 하나라도 젖었는지가 아니라 전부 마른 상태를 목표로 말하는 꼴이에요.
+     B  Let's make sure nothing is [loose] before we start.
+     B  Let's make sure nothing is [folded] before we start.
+     B  Let's make sure nothing is [tilted] before we start.
+     B* Let's make sure nothing is [wet] before we start.
+     chunks: Let's make sure / nothing is wet / before we / start / .   decoy=<before the case>
+       ~0: BEFORE THE CASE nothing is wet before we start .
+       ~1: Let's make sure BEFORE THE CASE before we start .
+       ~2: Let's make sure nothing is wet BEFORE THE CASE start .
+       ~3: Let's make sure nothing is wet before we BEFORE THE CASE .
+  ORDER ko=고인 소독제 4문장 순서 | tag=대화 흐름 | why=발견한 고임을 먼저 알리고, 왜 위험한지 설명하고, 흡수시켜 제거하자고 하고, 남은 곳이 없는지 확인하며 닫아요.
+    1. There's prep pooling under the patient.  (환자 아래 소독제가 고여 있습니다/발견/siren)
+    2. Pooled solution can ignite with cautery.  (고인 용액은 소작기와 만나 발화할 수 있습니다/이유/fire)
+    3. So let's blot it out before we drape.  (그러니 드레이프를 덮기 전에 흡수시켜 제거합시다/제거/check)
+    4. Let's make sure nothing else is wet before we start.  (시작 전에 다른 젖은 곳이 없는지 확인합시다/확인/magnify)
+    swap12: Pooled solution can ignite with cautery. | There's prep pooling under the patient. | So let's blot it out before we drape. | Let's make sure nothing else is wet before we start.
+    swap23: There's prep pooling under the patient. | So let's blot it out before we drape. | Pooled solution can ignite with cautery. | Let's make sure nothing else is wet before we start.
+    swap34: There's prep pooling under the patient. | Pooled solution can ignite with cautery. | Let's make sure nothing else is wet before we start. | So let's blot it out before we drape.
+
+######## S8 소작 전 산소 조정 요청 | role=colleague persona=Laura Whitfield/Circulating RN / Female/neutral acuity=urgent
+   tagline: Doctor's about to cauterize — can we confirm the oxygen's been adjusted first? | brief: 소작 전 산소 농도 조정 여부를 팀과 소통하세요.
+[8.0] Before cautery, let's confirm the oxygen level.  || 소작 전에 산소 농도를 확인합시다. (15)  tag=사전 확인 icon=monitor  kind=vv 
+     D1: 소작 전에 산소 농도를 기록합시다. (15)
+     D2: 소작 전에 산소 농도를 팀에 알립시다. (16)
+     why: Before cautery를 문장 맨 앞에 둬서 시점을 먼저 박고, let's confirm으로 혼자가 아닌 함께 하는 확인으로 묶어요.
+     B* Before [cautery], let's confirm the oxygen level.
+     B  Before [draping], let's confirm the oxygen level.
+     B  Before [incision], let's confirm the oxygen level.
+     B  Before [prepping], let's confirm the oxygen level.
+     chunks: Before cautery / , let's confirm / the oxygen level / .   decoy=<the oxygen label>
+       ~0: THE OXYGEN LABEL , let's confirm the oxygen level .
+       ~1: Before cautery THE OXYGEN LABEL the oxygen level .
+       ~2: Before cautery , let's confirm THE OXYGEN LABEL .
+[8.1] Can anesthesia adjust the FiO2 now?  || 마취과에서 지금 FiO2를 조정할 수 있을까요? (21)  tag=조정 요청 icon=pager  kind=pf 
+     D1: 마취과에서 지금 FiO2를 조정할 값을 알려 줄 수 있을까요? (26)
+     D2: FiO2는 흡입하는 산소의 비율을 뜻합니다. (20)
+     why: Can anesthesia adjust는 직접 조작하는 대신 조정 권한이 있는 쪽에 요청하는 꼴이고, now가 요청의 긴급성을 짚어요.
+     B  Can anesthesia [unplug] the FiO2 now?
+     B* Can anesthesia [adjust] the FiO2 now?
+     B  Can anesthesia [replace] the FiO2 now?
+     B  Can anesthesia [repair] the FiO2 now?
+     chunks: Can anesthesia / adjust the FiO2 / now / ?   decoy=<the humidifier>
+       ~0: THE HUMIDIFIER adjust the FiO2 now ?
+       ~1: Can anesthesia THE HUMIDIFIER now ?
+       ~2: Can anesthesia adjust the FiO2 THE HUMIDIFIER ?
+[8.2] Let's verbalize when the oxygen is safe.  || 산소가 안전할 때 말로 알립시다. (14)  tag=말로 알리기 icon=speech  kind=sf 
+     D1: 산소 농도가 바뀔 때 말로 알립시다. (15)
+     D2: 산소 농도는 마취과에서 맞춥니다. (15)
+     why: verbalize는 속으로 확인하고 끝내지 않고 소리 내어 말해 모두가 듣게 하는 동사예요.
+     B  Let's [memorize] when the oxygen is safe.
+     B  Let's [summarize] when the oxygen is safe.
+     B* Let's [verbalize] when the oxygen is safe.
+     B  Let's [visualize] when the oxygen is safe.
+     chunks: Let's verbalize / when the oxygen / is safe / .   decoy=<when the alarm>
+       ~0: WHEN THE ALARM when the oxygen is safe .
+       ~1: Let's verbalize WHEN THE ALARM is safe .
+       ~2: Let's verbalize when the oxygen WHEN THE ALARM .
+[8.3] I'll wait to hear it's safe before I start.  || 안전하다는 말을 듣고서 시작할게요. (16)  tag=확인 후 시작 icon=check  kind=vs 
+     D1: 안전하다는 표시를 보고서 시작할게요. (17)
+     D2: 안전하다는 말을 듣고서 장갑을 낄게요. (17)
+     why: I'll wait to hear로 승인을 받은 뒤 움직이겠다는 순서를 약속하고, before I start가 그 시점을 박아요.
+     B  I'll [hope] to hear it's safe before I start.
+     B  I'll [try] to hear it's safe before I start.
+     B  I'll [refuse] to hear it's safe before I start.
+     B* I'll [wait] to hear it's safe before I start.
+     chunks: I'll wait / to hear / it's safe / before I start / .   decoy=<before I scrub>
+       ~0: BEFORE I SCRUB to hear it's safe before I start .
+       ~1: I'll wait BEFORE I SCRUB it's safe before I start .
+       ~2: I'll wait to hear BEFORE I SCRUB before I start .
+       ~3: I'll wait to hear it's safe BEFORE I SCRUB .
+[8.4] Let's speak up so the whole team hears.  || 팀 전체가 듣도록 소리 내어 말합시다. (16)  tag=큰 소리로 icon=mic  kind=ss 
+     D1: 팀 전체가 듣도록 음악을 줄입시다. (15)
+     D2: 팀 전체가 듣도록 문을 닫읍시다. (14)
+     why: speak up은 목소리를 키우라는 뜻이고, so ... hears가 소리를 내는 이유를 팀 전체로 넓혀요.
+     B* Let's [speak up] so the whole team hears.
+     B  Let's [step back] so the whole team hears.
+     B  Let's [hold on] so the whole team hears.
+     B  Let's [stand by] so the whole team hears.
+     chunks: Let's speak up / so the whole team / hears / .   decoy=<so the front desk>
+       ~0: SO THE FRONT DESK so the whole team hears .
+       ~1: Let's speak up SO THE FRONT DESK hears .
+       ~2: Let's speak up so the whole team SO THE FRONT DESK .
+  ORDER ko=소작 전 산소 확인 4문장 순서 | tag=대화 흐름 | why=소작 전에 산소 농도를 확인하고, 조정을 요청하고, 안전해지면 말로 알리고, 그 말을 들은 뒤에야 시작해요.
+    1. Before cautery, let's confirm the oxygen level.  (소작 전에 산소 농도를 확인합시다/확인/monitor)
+    2. Can anesthesia adjust the FiO2 now?  (마취과에서 지금 FiO2를 조정할 수 있을까요?/요청/pager)
+    3. Let's verbalize when it's safe.  (안전해지면 말로 알립시다/알림/speech)
+    4. I'll wait to hear that before I start.  (그 말을 듣고서 시작할게요/시작/check)
+    swap12: Can anesthesia adjust the FiO2 now? | Before cautery, let's confirm the oxygen level. | Let's verbalize when it's safe. | I'll wait to hear that before I start.
+    swap23: Before cautery, let's confirm the oxygen level. | Let's verbalize when it's safe. | Can anesthesia adjust the FiO2 now? | I'll wait to hear that before I start.
+    swap34: Before cautery, let's confirm the oxygen level. | Can anesthesia adjust the FiO2 now? | I'll wait to hear that before I start. | Let's verbalize when it's safe.
+
+######## S9 레이저 사용 화재 예방 | role=colleague persona=Gregory Shaw/Surgical Tech / Male/neutral acuity=urgent
+   tagline: We're using the laser next — let's switch to laser-safe supplies and lower the oxygen. | brief: 레이저 사용 시 안전 물품과 산소 관리로 화재를 예방하세요.
+[9.0] Let's use laser-safe drapes and an appropriate tube.  || 레이저 안전 드레이프와 적절한 튜브를 씁시다. (20)  tag=레이저 물품 icon=shield  kind=pf 
+     D1: 레이저 안전 드레이프와 적절한 튜브를 챙깁시다. (21)
+     D2: 레이저마다 안전하게 쓰는 튜브가 다릅니다. (19)
+     why: laser-safe라는 합성 형용사로 레이저 열에 견디게 만든 물품임을 한 번에 말하고, appropriate로 튜브도 레이저에 맞아야 한다는 조건을 더해요.
+     B  Let's use [lead-lined] drapes and an appropriate tube.
+     B* Let's use [laser-safe] drapes and an appropriate tube.
+     B  Let's use [patterned] drapes and an appropriate tube.
+     B  Let's use [oversized] drapes and an appropriate tube.
+     chunks: Let's use / laser-safe drapes / and an appropriate tube / .   decoy=<and an extra tray>
+       ~0: AND AN EXTRA TRAY laser-safe drapes and an appropriate tube .
+       ~1: Let's use AND AN EXTRA TRAY and an appropriate tube .
+       ~2: Let's use laser-safe drapes AND AN EXTRA TRAY .
+[9.1] Can we lower the oxygen before the laser fires?  || 레이저를 쏘기 전에 산소를 낮출 수 있을까요? (19)  tag=농도 요청 icon=gear  kind=ff 방향·시점 문장 - 낮추기를 높이기로 바꾸거나 레이저 뒤로 미루면 화재 안전 실패
+     D1: 레이저는 쏘는 순간 강한 열을 냅니다. (16)
+     D2: 레이저 출력은 집도의가 정해서 알려 줍니다. (19)
+     why: Can we...?로 낮추는 일을 함께 의논하는 요청 꼴이고, before the laser fires로 레이저가 켜지기 전이라는 시한을 박아요.
+     B  Can we lower the oxygen before the laser [arrives]?
+     B  Can we lower the oxygen before the laser [breaks]?
+     B* Can we lower the oxygen before the laser [fires]?
+     B  Can we lower the oxygen before the laser [cools]?
+     chunks: Can we lower / the oxygen / before the laser / fires / ?   decoy=<the music>
+       ~0: THE MUSIC the oxygen before the laser fires ?
+       ~1: Can we lower THE MUSIC before the laser fires ?
+       ~2: Can we lower the oxygen THE MUSIC fires ?
+       ~3: Can we lower the oxygen before the laser THE MUSIC ?
+[9.2] Everyone should wear the right eye protection.  || 모두 알맞은 눈 보호 장비를 착용해야 합니다. (19)  tag=보호 장비 icon=shield  kind=pf 
+     D1: 모두 착용할 눈 보호 장비를 알맞게 챙겨야 합니다. (21)
+     D2: 눈 보호 장비는 레이저 종류마다 알맞은 것이 다릅니다. (23)
+     why: Everyone이 보는 사람뿐 아니라 방 안 모두에게 해당함을 말하고, the right으로 아무 안경이나 되는 것은 아니라는 조건을 더해요.
+     B  Everyone should wear the [spare] eye protection.
+     B  Everyone should wear the [new] eye protection.
+     B  Everyone should wear the [cheap] eye protection.
+     B* Everyone should wear the [right] eye protection.
+     chunks: Everyone should wear / the right / eye protection / .   decoy=<ear protection>
+       ~0: EAR PROTECTION the right eye protection .
+       ~1: Everyone should wear EAR PROTECTION eye protection .
+       ~2: Everyone should wear the right EAR PROTECTION .
+[9.3] I'll switch to laser-safe supplies before we start.  || 시작 전에 레이저 안전 물품으로 바꿀게요. (18)  tag=물품 교체 icon=redo  kind=pf 
+     D1: 시작 전에 레이저 안전 물품으로 바꿀 것을 적을게요. (22)
+     D2: 레이저 안전 물품은 포장에 따로 적혀요. (17)
+     why: I'll switch to는 쓰던 것에서 안전한 것으로 갈아탄다는 뜻이고, before we start가 교체의 마감이에요.
+     B* I'll switch to [laser-safe] supplies before we start.
+     B  I'll switch to [single-use] supplies before we start.
+     B  I'll switch to [colorful] supplies before we start.
+     B  I'll switch to [plain] supplies before we start.
+     chunks: I'll switch / to laser-safe supplies / before we start / .   decoy=<for the next case>
+       ~0: FOR THE NEXT CASE to laser-safe supplies before we start .
+       ~1: I'll switch FOR THE NEXT CASE before we start .
+       ~2: I'll switch to laser-safe supplies FOR THE NEXT CASE .
+[9.4] Let's put on eye protection before the laser fires.  || 레이저를 쏘기 전에 눈 보호 장비를 착용합시다. (20)  tag=착용 시점 icon=shield  kind=pf 
+     D1: 레이저를 쏘기 전에 눈 보호 장비를 보관함에서 꺼냅시다. (24)
+     D2: 레이저는 눈에 닿으면 손상을 줍니다. (16)
+     why: put on은 착용하는 동작 그 자체이고, before the laser fires가 늦어도 레이저가 켜지기 전이라는 시한이에요.
+     B  Let's put on [ear] protection before the laser fires.
+     B* Let's put on [eye] protection before the laser fires.
+     B  Let's put on [foot] protection before the laser fires.
+     B  Let's put on [head] protection before the laser fires.
+     chunks: Let's put on / eye protection / before the laser / fires / .   decoy=<a hair cover>
+       ~0: A HAIR COVER eye protection before the laser fires .
+       ~1: Let's put on A HAIR COVER before the laser fires .
+       ~2: Let's put on eye protection A HAIR COVER fires .
+       ~3: Let's put on eye protection before the laser A HAIR COVER .
+  ORDER ko=레이저 화재 예방 4문장 순서 | tag=대화 흐름 | why=레이저 안전 물품을 먼저 정하고, 산소를 낮출 수 있는지 묻고, 켜지기 전에 보호 장비를 착용한 뒤, 모두 착용했는지 확인하고 시작해요.
+    1. Let's use laser-safe drapes and an appropriate tube.  (레이저 안전 드레이프와 적절한 튜브를 씁시다/물품/shield)
+    2. Now can we lower the oxygen before the laser fires?  (이제 레이저를 쏘기 전에 산소를 낮출 수 있을까요?/산소/gear)
+    3. With that done, let's put on eye protection before it fires.  (그다음 쏘기 전에 눈 보호 장비를 착용합시다/착용/shield)
+    4. Let's check that everyone's eye protection is on before we start.  (시작 전에 모두 눈 보호 장비를 썼는지 확인합시다/확인/check)
+    swap12: Now can we lower the oxygen before the laser fires? | Let's use laser-safe drapes and an appropriate tube. | With that done, let's put on eye protection before it fires. | Let's check that everyone's eye protection is on before we start.
+    swap23: Let's use laser-safe drapes and an appropriate tube. | With that done, let's put on eye protection before it fires. | Now can we lower the oxygen before the laser fires? | Let's check that everyone's eye protection is on before we start.
+    swap34: Let's use laser-safe drapes and an appropriate tube. | Now can we lower the oxygen before the laser fires? | Let's check that everyone's eye protection is on before we start. | With that done, let's put on eye protection before it fires.
+
+######## S10 두경부 수술 산소 관리 | role=colleague persona=Diane Foster/Anesthesiologist / Female/neutral acuity=urgent
+   tagline: This is a head and neck case near the oxygen source — let's manage the FiO2 carefully. | brief: 두경부 수술에서 얼굴 주변 산소를 세심하게 관리하세요.
+[10.0] Oxygen near the face raises the fire risk here.  || 얼굴 근처의 산소는 이곳의 화재 위험을 높입니다. (21)  tag=위험 판정 icon=siren  kind=ss 
+     D1: 얼굴 근처의 튜브는 이곳의 욕창 위험을 높입니다. (21)
+     D2: 얼굴 근처의 조명은 이곳의 눈부심을 높입니다. (20)
+     why: near the face로 위험이 올라가는 위치 조건을 앞에 붙이고, raises로 원래 있던 위험에 더해진다는 방향을 말해요.
+     B  Oxygen near the [foot] raises the fire risk here.
+     B  Oxygen near the [hip] raises the fire risk here.
+     B* Oxygen near the [face] raises the fire risk here.
+     B  Oxygen near the [knee] raises the fire risk here.
+     chunks: Oxygen near the face / raises / the fire risk / here / .   decoy=<Oxygen near the floor>
+       ~0: OXYGEN NEAR THE FLOOR raises the fire risk here .
+       ~1: Oxygen near the face OXYGEN NEAR THE FLOOR the fire risk here .
+       ~2: Oxygen near the face raises OXYGEN NEAR THE FLOOR here .
+       ~3: Oxygen near the face raises the fire risk OXYGEN NEAR THE FLOOR .
+[10.1] Can we scavenge or lower the supplemental oxygen?  || 보충 산소를 배출하거나 낮출 수 있을까요? (18)  tag=산소 감소 icon=gear  kind=pf 
+     D1: 보충 산소를 배출하거나 낮출 방법이 있을까요? (20)
+     D2: 보충 산소는 마취 기계에서 공급합니다. (17)
+     why: scavenge or lower처럼 or로 두 방법을 나열해서, 마취과가 상황에 맞는 쪽을 고를 수 있게 열어 둬요.
+     B  Can we scavenge or lower the [portable] oxygen?
+     B  Can we scavenge or lower the [emergency] oxygen?
+     B  Can we scavenge or lower the [bottled] oxygen?
+     B* Can we scavenge or lower the [supplemental] oxygen?
+     chunks: Can we scavenge / or lower / the supplemental oxygen / ?   decoy=<the supplemental light>
+       ~0: THE SUPPLEMENTAL LIGHT or lower the supplemental oxygen ?
+       ~1: Can we scavenge THE SUPPLEMENTAL LIGHT the supplemental oxygen ?
+       ~2: Can we scavenge or lower THE SUPPLEMENTAL LIGHT ?
+[10.2] Let's keep the concentration as low as safely possible.  || 안전한 한도 안에서 농도를 최대한 낮게 유지합시다. (22)  tag=최소 유지 icon=chartup  kind=ff 방향·조건 문장 - 낮게를 높게·그대로로 바꾸거나 안전 하한을 빼면 안전 실패
+     D1: 안전한 한도는 환자마다 다르게 정해집니다. (19)
+     D2: 산소 농도 수치는 마취 차트에도 올라갑니다. (19)
+     why: as low as safely possible은 무조건 낮추라는 말이 아니라 환자 안전이 허락하는 만큼이라는 하한을 함께 말해요.
+     B* Let's keep the [concentration] as low as safely possible.
+     B  Let's keep the [volume] as low as safely possible.
+     B  Let's keep the [humidity] as low as safely possible.
+     B  Let's keep the [temperature] as low as safely possible.
+     chunks: Let's keep / the concentration / as low as / safely possible / .   decoy=<easily possible>
+       ~0: EASILY POSSIBLE the concentration as low as safely possible .
+       ~1: Let's keep EASILY POSSIBLE as low as safely possible .
+       ~2: Let's keep the concentration EASILY POSSIBLE safely possible .
+       ~3: Let's keep the concentration as low as EASILY POSSIBLE .
+[10.3] This is a head and neck case near the oxygen source.  || 이건 산소 공급원 근처의 두경부 수술입니다. (19)  tag=수술 종류 icon=pushpin  kind=sf 
+     D1: 이건 보비 근처의 두경부 수술입니다. (16)
+     D2: 두경부 수술은 머리를 고정하고 진행합니다. (19)
+     why: This is로 지금 하는 수술의 종류를 먼저 규정하고, near the oxygen source로 위험을 만드는 두 번째 조건을 붙여요.
+     B  This is a head and neck case near the [light] source.
+     B* This is a head and neck case near the [oxygen] source.
+     B  This is a head and neck case near the [water] source.
+     B  This is a head and neck case near the [sound] source.
+     chunks: This is / a head and neck case / near / the oxygen source / .   decoy=<inside>
+       ~0: INSIDE a head and neck case near the oxygen source .
+       ~1: This is INSIDE near the oxygen source .
+       ~2: This is a head and neck case INSIDE the oxygen source .
+       ~3: This is a head and neck case near INSIDE .
+[10.4] I'll manage the FiO2 carefully during this case.  || 이 케이스 동안 FiO2를 조심스럽게 관리할게요. (22)  tag=관리 약속 icon=handshake2  kind=vv 
+     D1: 이 케이스 동안 FiO2 수치를 틈틈이 소리 내어 알릴게요. (25)
+     D2: 이 케이스 동안 FiO2 기록을 꼼꼼히 남길게요. (21)
+     why: during this case로 관리하는 기간을 수술 전체로 잡고, carefully가 조심스러운 태도를 덧붙여요.
+     B  I'll manage the FiO2 [loudly] during this case.
+     B  I'll manage the FiO2 [slowly] during this case.
+     B* I'll manage the FiO2 [carefully] during this case.
+     B  I'll manage the FiO2 [cheaply] during this case.
+     chunks: I'll manage / the FiO2 carefully / during this case / .   decoy=<during this lunch>
+       ~0: DURING THIS LUNCH the FiO2 carefully during this case .
+       ~1: I'll manage DURING THIS LUNCH during this case .
+       ~2: I'll manage the FiO2 carefully DURING THIS LUNCH .
+  ORDER ko=두경부 수술 산소 4문장 순서 | tag=대화 흐름 | why=수술 종류와 위치를 먼저 밝히고, 그래서 위험이 커짐을 말한 뒤, 산소를 줄일 수 있는지 묻고, 가능한 한 낮게 유지하자고 닫아요.
+    1. This is a head and neck case near the oxygen source.  (이건 산소 공급원 근처의 두경부 수술입니다/종류/pushpin)
+    2. In this zone, oxygen near the face raises the fire risk.  (이 구역에서는 얼굴 근처의 산소가 화재 위험을 높입니다/위험/siren)
+    3. Can we scavenge or lower the supplemental oxygen?  (보충 산소를 배출하거나 낮출 수 있을까요?/요청/gear)
+    4. Whatever we set, let's keep that concentration as low as safely possible.  (어떻게 정하든 그 농도를 안전한 한도 안에서 최대한 낮게 유지합시다/유지/chartup)
+    swap12: In this zone, oxygen near the face raises the fire risk. | This is a head and neck case near the oxygen source. | Can we scavenge or lower the supplemental oxygen? | Whatever we set, let's keep that concentration as low as safely possible.
+    swap23: This is a head and neck case near the oxygen source. | Can we scavenge or lower the supplemental oxygen? | In this zone, oxygen near the face raises the fire risk. | Whatever we set, let's keep that concentration as low as safely possible.
+    swap34: This is a head and neck case near the oxygen source. | In this zone, oxygen near the face raises the fire risk. | Whatever we set, let's keep that concentration as low as safely possible. | Can we scavenge or lower the supplemental oxygen?
+
+######## S11 드레이프 아래 산소 환기 | role=colleague persona=Paul Jennings/Circulating RN / Male/neutral acuity=urgent
+   tagline: Let's open up the drapes a bit so trapped oxygen can escape before cautery. | brief: 드레이프 아래 고인 산소를 배출해 환기하세요.
+[11.0] Let's ventilate under the drapes before we start.  || 시작 전에 드레이프 아래를 환기시킵시다. (18)  tag=환기 시행 icon=compass  kind=pv 
+     D1: 시작 전에 드레이프 아래 환기시킬 방법을 정합시다. (22)
+     D2: 시작 전에 드레이프 아래를 정돈합시다. (17)
+     why: ventilate under the drapes는 갇힌 산소가 흩어지도록 공기를 통하게 하는 일이고, before we start가 시작 전이라는 시점이에요.
+     B  Let's [isolate] under the drapes before we start.
+     B  Let's [anchor] under the drapes before we start.
+     B  Let's [insulate] under the drapes before we start.
+     B* Let's [ventilate] under the drapes before we start.
+     chunks: Let's ventilate / under the drapes / before we start / .   decoy=<behind the drapes>
+       ~0: BEHIND THE DRAPES under the drapes before we start .
+       ~1: Let's ventilate BEHIND THE DRAPES before we start .
+       ~2: Let's ventilate under the drapes BEHIND THE DRAPES .
+[11.1] Trapped oxygen needs a path to escape.  || 갇힌 산소는 빠져나갈 경로가 필요합니다. (18)  tag=원리 설명 icon=bulb  kind=ss 
+     D1: 갇힌 습기는 빠져나갈 경로가 필요합니다. (18)
+     D2: 갇힌 열은 빠져나갈 경로가 필요합니다. (17)
+     why: needs a path to escape로 문제를 산소가 있다가 아니라 나갈 곳이 없다로 다시 정의해요.
+     B* Trapped oxygen needs a path to [escape].
+     B  Trapped oxygen needs a path to [enter].
+     B  Trapped oxygen needs a path to [hide].
+     B  Trapped oxygen needs a path to [freeze].
+     chunks: Trapped oxygen / needs a path / to escape / .   decoy=<to store>
+       ~0: TO STORE needs a path to escape .
+       ~1: Trapped oxygen TO STORE to escape .
+       ~2: Trapped oxygen needs a path TO STORE .
+[11.2] A minute of airflow lowers the concentration.  || 1분의 공기 흐름이 농도를 낮춥니다. (16)  tag=환기 효과 icon=chartup  kind=ss 
+     D1: 1분의 공기 흐름이 온도를 낮춥니다. (16)
+     D2: 1분의 공기 흐름이 습도를 낮춥니다. (16)
+     why: airflow를 주어로 효과를 말하는 문장이에요. 시간은 기관 정책과 상황에 따라 달라서 문장의 수치를 기준으로 외우지는 않아요.
+     B  A minute of [silence] lowers the concentration.
+     B* A minute of [airflow] lowers the concentration.
+     B  A minute of [padding] lowers the concentration.
+     B  A minute of [lighting] lowers the concentration.
+     chunks: A minute of airflow / lowers / the concentration / .   decoy=<A moment of calm>
+       ~0: A MOMENT OF CALM lowers the concentration .
+       ~1: A minute of airflow A MOMENT OF CALM the concentration .
+       ~2: A minute of airflow lowers A MOMENT OF CALM .
+[11.3] Let's open up the drapes a bit before cautery.  || 소작 전에 드레이프를 조금 열어 둡시다. (17)  tag=드레이프 열기 icon=chevronUp  kind=vv 
+     D1: 소작 전에 드레이프 가장자리를 정리해 둡시다. (20)
+     D2: 소작 전에 드레이프 위의 물건을 조금 치워 둡시다. (21)
+     why: open up과 a bit으로 완전히 걷어 내는 게 아니라 틈만 만드는 정도를 말해요.
+     B  Let's open up the [gowns] a bit before cautery.
+     B  Let's open up the [pockets] a bit before cautery.
+     B* Let's open up the [drapes] a bit before cautery.
+     B  Let's open up the [tubes] a bit before cautery.
+     chunks: Let's open up / the drapes / a bit / before cautery / .   decoy=<before transfer>
+       ~0: BEFORE TRANSFER the drapes a bit before cautery .
+       ~1: Let's open up BEFORE TRANSFER a bit before cautery .
+       ~2: Let's open up the drapes BEFORE TRANSFER before cautery .
+       ~3: Let's open up the drapes a bit BEFORE TRANSFER .
+[11.4] I'll check the airflow before we begin.  || 시작 전에 공기 흐름을 확인할게요. (15)  tag=흐름 점검 icon=magnify  kind=pf 
+     D1: 시작 전에 흐름 확인할 위치를 정할게요. (17)
+     D2: 공기 흐름은 틈에서 손으로 느껴요. (15)
+     why: check the airflow로 확인 대상이 공기의 흐름이고, before we begin이 점검의 시점이에요.
+     B  I'll [tie] the airflow before we begin.
+     B  I'll [dry] the airflow before we begin.
+     B  I'll [hide] the airflow before we begin.
+     B* I'll [check] the airflow before we begin.
+     chunks: I'll check / the airflow / before we begin / .   decoy=<before the huddle>
+       ~0: BEFORE THE HUDDLE the airflow before we begin .
+       ~1: I'll check BEFORE THE HUDDLE before we begin .
+       ~2: I'll check the airflow BEFORE THE HUDDLE .
+  ORDER ko=드레이프 아래 환기 4문장 순서 | tag=대화 흐름 | why=갇힌 산소가 문제라는 원리를 먼저 말하고, 환기하자고 정하고, 드레이프를 조금 열고, 그 공기 흐름을 확인해요.
+    1. Trapped oxygen needs a path to escape.  (갇힌 산소는 빠져나갈 경로가 필요합니다/원리/bulb)
+    2. So let's ventilate under the drapes before we start.  (그러니 시작 전에 드레이프 아래를 환기시킵시다/결정/compass)
+    3. To do that, let's open up the drapes a bit for airflow.  (그러려면 공기가 통하도록 드레이프를 조금 열어 둡시다/방법/chevronUp)
+    4. I'll check that airflow before we begin.  (시작 전에 그 공기 흐름을 확인할게요/점검/magnify)
+    swap12: So let's ventilate under the drapes before we start. | Trapped oxygen needs a path to escape. | To do that, let's open up the drapes a bit for airflow. | I'll check that airflow before we begin.
+    swap23: Trapped oxygen needs a path to escape. | To do that, let's open up the drapes a bit for airflow. | So let's ventilate under the drapes before we start. | I'll check that airflow before we begin.
+    swap34: Trapped oxygen needs a path to escape. | So let's ventilate under the drapes before we start. | I'll check that airflow before we begin. | To do that, let's open up the drapes a bit for airflow.
+
+######## S12 발화원 사용 팀 경고 | role=colleague persona=Karen Mills/Scrub Tech / Female/neutral acuity=urgent
+   tagline: Heads up, everyone — surgeon's activating the Bovie now, so watch the field. | brief: 발화원 사용 전 팀에게 명확히 고지하세요.
+[12.0] Announcing: cautery is going active now.  || 알립니다: 소작기가 지금 활성화됩니다. (18)  tag=작동 고지 icon=speaker  kind=ff 고지 문장 - 알리는 시점이나 내용을 바꾸면 발화원 고지가 빠지거나 늦어짐
+     D1: 소작기는 발 페달이나 손잡이 버튼으로 켭니다. (20)
+     D2: 소작기를 켜면 팁이 뜨거워집니다. (15)
+     why: Announcing:으로 문장 앞에서 알리는 행위를 이름 붙여, 듣는 사람이 곧 일어날 일에 대비하게 해요.
+     B* Announcing: cautery is going [active] now.
+     B  Announcing: cautery is going [cold] now.
+     B  Announcing: cautery is going [dull] now.
+     B  Announcing: cautery is going [slow] now.
+     chunks: Announcing: / cautery is going / active now / .   decoy=<to the back table>
+       ~0: TO THE BACK TABLE cautery is going active now .
+       ~1: Announcing: TO THE BACK TABLE active now .
+       ~2: Announcing: cautery is going TO THE BACK TABLE .
+[12.1] Everyone, be aware the ignition source is in use.  || 모두, 발화원이 사용 중임을 인지하세요. (18)  tag=인지 요청 icon=bell  kind=ff 고지 문장 - 발화원 사용 사실을 바꾸거나 빼면 고지가 사라짐
+     D1: 발화원에는 보비와 레이저가 해당돼요. (17)
+     D2: 발화원 사용 여부는 시술자가 가장 잘 압니다. (19)
+     why: Everyone을 먼저 부르고 be aware로 명령형을 써서, 하던 일을 멈추고 듣게 해요.
+     B  Everyone, be aware the [water] source is in use.
+     B* Everyone, be aware the [ignition] source is in use.
+     B  Everyone, be aware the [sound] source is in use.
+     B  Everyone, be aware the [traffic] source is in use.
+     chunks: Everyone / , be aware / the ignition source / is in use / .   decoy=<be seated>
+       ~0: BE SEATED , be aware the ignition source is in use .
+       ~1: Everyone BE SEATED the ignition source is in use .
+       ~2: Everyone , be aware BE SEATED is in use .
+       ~3: Everyone , be aware the ignition source BE SEATED .
+[12.2] Let's keep oxygen and fuel clear of the tip.  || 산소와 가연물을 팁에서 멀리 둡시다. (16)  tag=거리 두기 icon=shield  kind=sf 
+     D1: 산소와 가연물을 전선에서 멀리 둡시다. (17)
+     D2: 소작기 팁은 쓸 때만 뜨겁게 달아오릅니다. (18)
+     why: keep ... clear of는 치우는 게 아니라 일정한 거리를 유지한다는 뜻이고, 산소와 가연물을 묶어 두 요소를 한 번에 짚어요.
+     B  Let's keep oxygen and fuel clear of the [table].
+     B  Let's keep oxygen and fuel clear of the [door].
+     B* Let's keep oxygen and fuel clear of the [tip].
+     B  Let's keep oxygen and fuel clear of the [chart].
+     chunks: Let's keep / oxygen and fuel / clear / of the tip / .   decoy=<clear of the cord>
+       ~0: CLEAR OF THE CORD oxygen and fuel clear of the tip .
+       ~1: Let's keep CLEAR OF THE CORD clear of the tip .
+       ~2: Let's keep oxygen and fuel CLEAR OF THE CORD of the tip .
+       ~3: Let's keep oxygen and fuel clear CLEAR OF THE CORD .
+[12.3] I'll call it out every time before I activate it.  || 작동시킬 때마다 매번 소리 내어 알릴게요. (18)  tag=고지 습관 icon=speaker  kind=ff 고지 문장 - 소리로 알리는 것 자체가 안전 내용이라 알림을 다른 행동으로 바꾸거나 미루면 안전 실패
+     D1: 전기 기구는 발 페달로 켜는 경우가 많아요. (18)
+     D2: 출력은 집도의가 요청한 값에 맞춰요. (16)
+     why: every time ... before로 예외 없이 켜기 직전에 알린다는 규칙을 못 박아요.
+     B  I'll call it out every time before I [clean] it.
+     B  I'll call it out every time before I [drop] it.
+     B  I'll call it out every time before I [reset] it.
+     B* I'll call it out every time before I [activate] it.
+     chunks: I'll call it out / every time / before I / activate it / .   decoy=<every morning>
+       ~0: EVERY MORNING every time before I activate it .
+       ~1: I'll call it out EVERY MORNING before I activate it .
+       ~2: I'll call it out every time EVERY MORNING activate it .
+       ~3: I'll call it out every time before I EVERY MORNING .
+[12.4] Let's make sure the field is clear before cautery.  || 소작 전에 수술 부위가 비어 있는지 확인합시다. (20)  tag=부위 비우기 icon=check  kind=pf 
+     D1: 소작 전에 수술 부위를 비울 사람을 고릅시다. (19)
+     D2: 비워 둔 수술 부위에서 소작기를 안전하게 씁니다. (21)
+     why: make sure ... is clear는 눈으로 확인한 결과를 요구하고, before cautery가 켜기 전이라는 시점을 박아요.
+     B* Let's make sure the [field] is clear before cautery.
+     B  Let's make sure the [tray] is clear before cautery.
+     B  Let's make sure the [floor] is clear before cautery.
+     B  Let's make sure the [hallway] is clear before cautery.
+     chunks: Let's make sure / the field / is clear / before cautery / .   decoy=<before the huddle>
+       ~0: BEFORE THE HUDDLE the field is clear before cautery .
+       ~1: Let's make sure BEFORE THE HUDDLE is clear before cautery .
+       ~2: Let's make sure the field BEFORE THE HUDDLE before cautery .
+       ~3: Let's make sure the field is clear BEFORE THE HUDDLE .
+  ORDER ko=발화원 사용 4문장 순서 | tag=대화 흐름 | why=산소와 가연물을 팁에서 떨어뜨리고, 수술 부위가 비었는지 확인한 뒤, 켜기 직전에 알리고, 사용 중임을 모두에게 인지시켜요.
+    1. Let's keep oxygen and fuel clear of the tip.  (산소와 가연물을 팁에서 멀리 둡시다/거리/shield)
+    2. With that done, is the field clear before cautery?  (그렇게 했다면 소작 전에 수술 부위가 비었나요?/확인/check)
+    3. Announcing: cautery is going active now.  (알립니다: 소작기가 지금 활성화됩니다/고지/speaker)
+    4. Everyone, be aware the ignition source is in use.  (모두, 발화원이 사용 중임을 인지하세요/인지/bell)
+    swap12: With that done, is the field clear before cautery? | Let's keep oxygen and fuel clear of the tip. | Announcing: cautery is going active now. | Everyone, be aware the ignition source is in use.
+    swap23: Let's keep oxygen and fuel clear of the tip. | Announcing: cautery is going active now. | With that done, is the field clear before cautery? | Everyone, be aware the ignition source is in use.
+    swap34: Let's keep oxygen and fuel clear of the tip. | With that done, is the field clear before cautery? | Everyone, be aware the ignition source is in use. | Announcing: cautery is going active now.
+
+######## S13 상체 고위험 부위 확인 | role=colleague persona=Brian Foster/Circulating RN / Male/neutral acuity=urgent
+   tagline: This incision's above the xiphoid, so we're in a high-risk zone for fire — let's be careful. | brief: 상체 수술의 화재 고위험 부위를 팀과 확인하세요.
+[13.0] Surgery above the chest is higher fire risk.  || 가슴 위쪽 수술은 화재 위험이 더 높습니다. (18)  tag=고위험 부위 icon=siren  kind=ff 위험 부위 기준 문장 - 가슴 위쪽 기준을 바꾸면 위험 부위 기준 안내가 틀림
+     D1: 가슴 위쪽 수술은 머리맡에서 환자를 지켜봅니다. (21)
+     D2: 가슴 위쪽 수술은 환자의 팔을 몸 옆에 둡니다. (19)
+     why: above the chest로 위험이 높아지는 기준선을 몸의 위치로 정하고, higher로 비교급을 써서 다른 부위와의 상대 비교를 해요.
+     B  Surgery above the chest is higher [bleeding] risk.
+     B* Surgery above the chest is higher [fire] risk.
+     B  Surgery above the chest is higher [infection] risk.
+     B  Surgery above the chest is higher [fall] risk.
+     chunks: Surgery above the chest / is higher / fire risk / .   decoy=<above the door>
+       ~0: ABOVE THE DOOR is higher fire risk .
+       ~1: Surgery above the chest ABOVE THE DOOR fire risk .
+       ~2: Surgery above the chest is higher ABOVE THE DOOR .
+[13.1] Oxygen tends to collect near the head and neck.  || 산소는 머리와 목 근처에 모이는 경향이 있습니다. (21)  tag=산소 특성 icon=bulb  kind=ss 
+     D1: 습기는 머리와 목 근처에 곧잘 모이는 편입니다. (20)
+     D2: 땀은 등과 엉덩이 아래에 곧잘 모이는 편입니다. (20)
+     why: tends to로 항상은 아니지만 흔히 그렇다는 경향을 말하고, collect near가 머리와 목 쪽에 고이는 위치를 짚어요.
+     B  Oxygen tends to [drain] near the head and neck.
+     B  Oxygen tends to [sink] near the head and neck.
+     B* Oxygen tends to [collect] near the head and neck.
+     B  Oxygen tends to [dissolve] near the head and neck.
+     chunks: Oxygen tends / to collect / near the head / and neck / .   decoy=<near the hip>
+       ~0: NEAR THE HIP to collect near the head and neck .
+       ~1: Oxygen tends NEAR THE HIP near the head and neck .
+       ~2: Oxygen tends to collect NEAR THE HIP and neck .
+       ~3: Oxygen tends to collect near the head NEAR THE HIP .
+[13.2] Let's stay extra cautious with ignition here.  || 여기서는 발화원에 각별히 조심합시다. (17)  tag=각별 조심 icon=shield  kind=ff 주의 대상 문장 - 조심할 대상을 발화원 말고 다른 것으로 바꾸면 발화원 주의가 빠짐
+     D1: 이 부위는 수술 시야를 확보하기 어렵습니다. (19)
+     D2: 발화원은 소작기와 레이저가 대표적입니다. (19)
+     why: extra cautious는 평소 주의에 한 겹을 더하라는 뜻이고, with ignition으로 조심할 대상을 발화원으로 좁혀요.
+     B  Let's stay extra cautious with [paperwork] here.
+     B  Let's stay extra cautious with [charting] here.
+     B  Let's stay extra cautious with [scheduling] here.
+     B* Let's stay extra cautious with [ignition] here.
+     chunks: Let's stay extra cautious / with ignition / here / .   decoy=<with scissors>
+       ~0: WITH SCISSORS with ignition here .
+       ~1: Let's stay extra cautious WITH SCISSORS here .
+       ~2: Let's stay extra cautious with ignition WITH SCISSORS .
+[13.3] This incision's above the xiphoid, so we're in a high-risk zone.  || 이 절개 부위는 검상돌기보다 위라 고위험 구역입니다. (23)  tag=구역 판정 icon=pushpin  kind=ff 위험 구역 기준 문장 - 검상돌기 기준선과 위험 판정을 바꾸면 위험 부위 기준이 틀림
+     D1: 검상돌기는 가슴뼈 맨 아래에 있는 작은 뼈입니다. (21)
+     D2: 고위험 구역에서는 산소와 소작기를 함께 쓰는 일이 많습니다. (26)
+     why: above the xiphoid로 해부학적 기준선을 대고, so로 그 위치에서 곧바로 고위험이라는 결론을 이끌어 근거와 판정을 한 문장에 묶어요.
+     B* This incision's above the [xiphoid], so we're in a high-risk zone.
+     B  This incision's above the [navel], so we're in a high-risk zone.
+     B  This incision's above the [pelvis], so we're in a high-risk zone.
+     B  This incision's above the [groin], so we're in a high-risk zone.
+     chunks: This incision's / above the xiphoid / , so we're in / a high-risk zone / .   decoy=<a blue zone>
+       ~0: A BLUE ZONE above the xiphoid , so we're in a high-risk zone .
+       ~1: This incision's A BLUE ZONE , so we're in a high-risk zone .
+       ~2: This incision's above the xiphoid A BLUE ZONE a high-risk zone .
+       ~3: This incision's above the xiphoid , so we're in A BLUE ZONE .
+[13.4] Let's share this risk with the whole team.  || 이 위험을 팀 전체와 공유합시다. (14)  tag=위험 공유 icon=speech  kind=vv 
+     D1: 이 위험을 팀 전체와 함께 적어 둡시다. (16)
+     D2: 이 위험을 팀 전체에 문자로 보냅시다. (16)
+     why: share this risk with the whole team으로 혼자 알고 있지 않고 모두와 나눈다는 뜻이고, whole로 빠지는 사람이 없어야 한다는 범위를 밝혀요.
+     B  Let's [draw] this risk with the whole team.
+     B* Let's [share] this risk with the whole team.
+     B  Let's [paint] this risk with the whole team.
+     B  Let's [count] this risk with the whole team.
+     chunks: Let's share / this risk / with the whole / team / .   decoy=<with the front>
+       ~0: WITH THE FRONT this risk with the whole team .
+       ~1: Let's share WITH THE FRONT with the whole team .
+       ~2: Let's share this risk WITH THE FRONT team .
+       ~3: Let's share this risk with the whole WITH THE FRONT .
+  ORDER ko=상체 고위험 4문장 순서 | tag=대화 흐름 | why=위치로 고위험 구역임을 먼저 판정하고, 이 구역의 산소 특성을 설명하고, 발화원에 조심하자고 하고, 팀 전체와 공유해요.
+    1. This incision's above the xiphoid, so we're in a high-risk zone.  (이 절개 부위는 검상돌기보다 위라 고위험 구역입니다/판정/pushpin)
+    2. In this zone, oxygen tends to collect near the head and neck.  (이 구역에서는 산소가 머리와 목 근처에 모이는 경향이 있습니다/특성/bulb)
+    3. So let's stay extra cautious with ignition here.  (그러니 여기서는 발화원에 각별히 조심합시다/주의/shield)
+    4. Let's make sure everyone hears why we're being this cautious.  (우리가 왜 이렇게 조심하는지 모두가 듣게 합시다/공유/speech)
+    swap12: In this zone, oxygen tends to collect near the head and neck. | This incision's above the xiphoid, so we're in a high-risk zone. | So let's stay extra cautious with ignition here. | Let's make sure everyone hears why we're being this cautious.
+    swap23: This incision's above the xiphoid, so we're in a high-risk zone. | So let's stay extra cautious with ignition here. | In this zone, oxygen tends to collect near the head and neck. | Let's make sure everyone hears why we're being this cautious.
+    swap34: This incision's above the xiphoid, so we're in a high-risk zone. | In this zone, oxygen tends to collect near the head and neck. | Let's make sure everyone hears why we're being this cautious. | So let's stay extra cautious with ignition here.
+
+######## S14 화재 위험 사전 평가 | role=colleague persona=Olivia Barnes/Charge Nurse / Female/neutral acuity=routine
+   tagline: During time-out, let's score this case's fire risk before we begin. | brief: 수술 전 time-out에서 화재 위험을 사전 평가하세요.
+[14.0] Let's run our fire risk assessment now.  || 지금 화재 위험 평가를 실행합시다. (15)  tag=평가 실행 icon=check  kind=pf 
+     D1: 지금 평가를 실행할 사람을 뽑읍시다. (16)
+     D2: 화재 위험 평가에는 점수표를 씁니다. (16)
+     why: run은 항목을 하나씩 돌려 보며 실제로 수행한다는 뜻이고, now가 지금 이 자리에서 한다는 시점이에요.
+     B  Let's run our fire risk [alarm] now.
+     B  Let's run our fire risk [poster] now.
+     B* Let's run our fire risk [assessment] now.
+     B  Let's run our fire risk [equipment] now.
+     chunks: Let's run / our fire risk assessment / now / .   decoy=<our supply order>
+       ~0: OUR SUPPLY ORDER our fire risk assessment now .
+       ~1: Let's run OUR SUPPLY ORDER now .
+       ~2: Let's run our fire risk assessment OUR SUPPLY ORDER .
+[14.1] We have oxygen, an ignition source, and fuel — that's high risk.  || 산소, 발화원, 가연물이 다 있으니 고위험입니다. (22)  tag=위험 결론 icon=siren  kind=ff 위험 판정 문장 - 세 요소의 유무나 판정을 바꾸면 틀린 안심이 됨
+     D1: 위험이 낮아 보여도 평가는 시작 전에 마칩니다. (20)
+     D2: 고위험 케이스는 팀 전체에 미리 알립니다. (18)
+     why: 세 요소가 모였다는 사실을 먼저 나열하고, 대시 뒤에 판정을 붙여 결론을 한 호흡에 줘요.
+     B  We have oxygen, an ignition source, and [saline] — that's high risk.
+     B  We have oxygen, an ignition source, and [suction] — that's high risk.
+     B  We have oxygen, an ignition source, and [irrigation] — that's high risk.
+     B* We have oxygen, an ignition source, and [fuel] — that's high risk.
+     chunks: We have oxygen / , an ignition source / , and fuel / — that's high risk / .   decoy=<, and light>
+       ~0: , AND LIGHT , an ignition source , and fuel — that's high risk .
+       ~1: We have oxygen , AND LIGHT , and fuel — that's high risk .
+       ~2: We have oxygen , an ignition source , AND LIGHT — that's high risk .
+       ~3: We have oxygen , an ignition source , and fuel , AND LIGHT .
+[14.2] Let's agree on our precautions before starting.  || 시작 전에 예방 조치에 합의합시다. (15)  tag=조치 합의 icon=handshake2  kind=vv 
+     D1: 시작 전에 예방 조치를 기록합시다. (15)
+     D2: 시작 전에 예방 조치를 복창합시다. (15)
+     why: agree on은 각자 알아서가 아니라 같은 조치를 하기로 말로 맞춘다는 뜻이고, before starting이 합의의 마감이에요.
+     B* Let's agree on our [precautions] before starting.
+     B  Let's agree on our [schedules] before starting.
+     B  Let's agree on our [breaks] before starting.
+     B  Let's agree on our [rotations] before starting.
+     chunks: Let's agree / on our precautions / before starting / .   decoy=<on our staffing>
+       ~0: ON OUR STAFFING on our precautions before starting .
+       ~1: Let's agree ON OUR STAFFING before starting .
+       ~2: Let's agree on our precautions ON OUR STAFFING .
+[14.3] During time-out, let's score this case's fire risk.  || 타임아웃 중에 이 케이스의 화재 위험을 평가합시다. (22)  tag=타임아웃 평가 icon=board  kind=pf 
+     D1: 타임아웃 중에 화재 위험을 평가할 시간을 정합시다. (22)
+     D2: 타임아웃은 시작 직전에 팀 전체가 모여서 합니다. (21)
+     why: During time-out으로 이미 정해진 회의 안에 평가를 끼워 넣어 따로 시간을 내지 않아도 되게 해요.
+     B  During [lunch], let's score this case's fire risk.
+     B* During [time-out], let's score this case's fire risk.
+     B  During [transport], let's score this case's fire risk.
+     B  During [cleanup], let's score this case's fire risk.
+     chunks: During time-out / , let's score / this case's / fire risk / .   decoy=<last case's>
+       ~0: LAST CASE'S , let's score this case's fire risk .
+       ~1: During time-out LAST CASE'S this case's fire risk .
+       ~2: During time-out , let's score LAST CASE'S fire risk .
+       ~3: During time-out , let's score this case's LAST CASE'S .
+[14.4] I'll confirm our precautions with the whole team.  || 팀 전체와 예방 조치를 확인할게요. (15)  tag=조치 확인 icon=check  kind=pv 
+     D1: 예방 조치 확인할 시간을 잡을게요. (15)
+     D2: 팀 전체와 예방 조치를 보드에 적을게요. (17)
+     why: I'll confirm ... with the whole team으로 내가 먼저 나서서 모두와 맞춰 보겠다는 약속이고, whole로 빠지는 사람이 없게 하겠다는 범위예요.
+     B  I'll confirm our [allergies] with the whole team.
+     B  I'll confirm our [supplies] with the whole team.
+     B* I'll confirm our [precautions] with the whole team.
+     B  I'll confirm our [schedules] with the whole team.
+     chunks: I'll confirm / our precautions / with the whole team / .   decoy=<with the front desk>
+       ~0: WITH THE FRONT DESK our precautions with the whole team .
+       ~1: I'll confirm WITH THE FRONT DESK with the whole team .
+       ~2: I'll confirm our precautions WITH THE FRONT DESK .
+  ORDER ko=화재 위험 평가 4문장 순서 | tag=대화 흐름 | why=평가를 시작하고, 세 요소가 다 있어 고위험이라는 결과를 말하고, 예방 조치에 합의한 뒤, 팀 전체와 확인해요.
+    1. Let's run our fire risk assessment now.  (지금 화재 위험 평가를 실행합시다/평가/check)
+    2. Based on that, we have oxygen, an ignition source, and fuel — that's high risk.  (그 결과 산소, 발화원, 가연물이 다 있으니 고위험입니다/결과/siren)
+    3. So let's agree on our precautions before starting.  (그러니 시작 전에 예방 조치에 합의합시다/합의/handshake2)
+    4. I'll confirm those precautions with the whole team.  (그 예방 조치를 팀 전체와 확인할게요/확인/check)
+    swap12: Based on that, we have oxygen, an ignition source, and fuel — that's high risk. | Let's run our fire risk assessment now. | So let's agree on our precautions before starting. | I'll confirm those precautions with the whole team.
+    swap23: Let's run our fire risk assessment now. | So let's agree on our precautions before starting. | Based on that, we have oxygen, an ignition source, and fuel — that's high risk. | I'll confirm those precautions with the whole team.
+    swap34: Let's run our fire risk assessment now. | Based on that, we have oxygen, an ignition source, and fuel — that's high risk. | I'll confirm those precautions with the whole team. | So let's agree on our precautions before starting.
+
+######## S15 드레이프 발화 초기 대응 | role=colleague persona=Tyler Grant/Scrub Tech / Male/panic acuity=critical
+   tagline: The drape just caught — grab the saline, I'm smothering it now! | brief: 드레이프에 불이 붙은 초기에 즉시 소화하세요.
+[15.0] Fire on the drapes — pour saline now!  || 드레이프에 불이 붙었습니다 — 지금 생리식염수를 부으세요! (26)  tag=진화 지시 icon=fire  kind=pf 
+     D1: 드레이프에 불이 붙었습니다 — 부을 생리식염수를 지금 따세요! (27)
+     D2: 드레이프에 불이 붙었습니다 — 생리식염수는 불길을 식힙니다. (27)
+     why: Fire on the drapes로 상황을 먼저 외쳐 알리고, 대시 뒤 pour saline now로 곧바로 할 일을 명령형으로 붙여요. 알림과 지시가 한 문장이에요.
+     B  [Smoke] on the drapes — pour saline now!
+     B  [Steam] on the drapes — pour saline now!
+     B  [Sparks] on the drapes — pour saline now!
+     B* [Fire] on the drapes — pour saline now!
+     chunks: Fire on the drapes / — pour saline / now / !   decoy=<Smoke near the drapes>
+       ~0: SMOKE NEAR THE DRAPES — pour saline now !
+       ~1: Fire on the drapes SMOKE NEAR THE DRAPES now !
+       ~2: Fire on the drapes — pour saline SMOKE NEAR THE DRAPES !
+[15.1] Smother it and pull the burning drape away.  || 덮어 끄고 타는 드레이프를 떼어 내세요. (17)  tag=덮기·제거 icon=fire  kind=ff 위기 지시 문장 - 덮어 끄기와 떼어 내기를 준비·확인으로 바꾸면 처치가 늦어지고 정답 동사를 남기면 정답 둘
+     D1: 덮어 끄는 데는 젖은 수건이나 담요를 씁니다. (19)
+     D2: 타는 드레이프는 연기가 짙게 납니다. (16)
+     why: Smother it과 pull ... away를 and로 이어 두 동작을 한 지시로 묶어서, 불을 덮는 일과 타는 것을 떼는 일이 함께 일어나게 해요.
+     B* Smother it and pull the [burning] drape away.
+     B  Smother it and pull the [wet] drape away.
+     B  Smother it and pull the [torn] drape away.
+     B  Smother it and pull the [old] drape away.
+     chunks: Smother it / and pull / the burning drape away / .   decoy=<and tape>
+       ~0: AND TAPE and pull the burning drape away .
+       ~1: Smother it AND TAPE the burning drape away .
+       ~2: Smother it and pull AND TAPE .
+[15.2] Call it out so the whole team responds.  || 소리 내어 알려서 팀 전체가 대응하게 합시다. (19)  tag=큰 소리 알림 icon=speaker  kind=pf 
+     D1: 팀 전체가 대응하게 알릴 말을 바로 고릅시다. (19)
+     D2: 소방 훈련에서도 소리 내어 알리는 것부터 연습합니다. (23)
+     why: Call it out으로 불을 본 사람이 소리 내어 알린다는 동작을 명령하고, so ... responds로 알리는 이유를 팀 전체의 대응으로 이어요.
+     B  Call it out so the [other] team responds.
+     B* Call it out so the [whole] team responds.
+     B  Call it out so the [next] team responds.
+     B  Call it out so the [new] team responds.
+     chunks: Call it out / so the whole team / responds / .   decoy=<so the next shift>
+       ~0: SO THE NEXT SHIFT so the whole team responds .
+       ~1: Call it out SO THE NEXT SHIFT responds .
+       ~2: Call it out so the whole team SO THE NEXT SHIFT .
+[15.3] The drape just caught — grab the saline, I'm smothering it now!  || 드레이프에 방금 불이 붙었어요 — 생리식염수 주세요, 지금 덮어 끄고 있습니다! (34)  tag=진화 보고 icon=fire  kind=pf 
+     D1: 드레이프에 방금 불이 붙었어요 — 생리식염수 주세요, 지금 덮을 것을 집고 있습니다! (36)
+     D2: 드레이프에 방금 불이 붙었어요 — 불붙은 드레이프는 연기가 짙게 납니다. (31)
+     why: The drape just caught로 방금 일어난 일임을 just로 짚고, grab the saline과 I'm smothering it now로 요청과 현재 행동을 한 문장에 나눠 맡겨요.
+     B  The drape just [slipped] — grab the saline, I'm smothering it now!
+     B  The drape just [tore] — grab the saline, I'm smothering it now!
+     B* The drape just [caught] — grab the saline, I'm smothering it now!
+     B  The drape just [fell] — grab the saline, I'm smothering it now!
+     chunks: The drape just caught / — grab the saline / , I'm smothering it / now / !   decoy=<— grab the tape>
+       ~0: — GRAB THE TAPE — grab the saline , I'm smothering it now !
+       ~1: The drape just caught — GRAB THE TAPE , I'm smothering it now !
+       ~2: The drape just caught — grab the saline — GRAB THE TAPE now !
+       ~3: The drape just caught — grab the saline , I'm smothering it — GRAB THE TAPE !
+[15.4] Let's pull the burning drape off the field.  || 타는 드레이프를 수술 부위에서 떼어 냅시다. (19)  tag=제거 제안 icon=fire  kind=ff 위기 지시 문장 - 떼어 내기를 준비·확인으로 바꾸면 처치가 늦어짐
+     D1: 불붙은 드레이프는 가장자리부터 빠르게 번집니다. (22)
+     D2: 타는 드레이프에서는 불똥이 아래로 떨어집니다. (21)
+     why: Let's pull ... off the field는 공동 제안 꼴이지만 급박한 상황이라 지시처럼 들리고, off the field가 떼어 낼 곳을 알려요.
+     B  Let's pull the [folded] drape off the field.
+     B  Let's pull the [clean] drape off the field.
+     B  Let's pull the [torn] drape off the field.
+     B* Let's pull the [burning] drape off the field.
+     chunks: Let's pull / the burning drape / off the field / .   decoy=<off the cart>
+       ~0: OFF THE CART the burning drape off the field .
+       ~1: Let's pull OFF THE CART off the field .
+       ~2: Let's pull the burning drape OFF THE CART .
+  ORDER ko=드레이프 발화 4문장 순서 | tag=대화 흐름 | why=불을 알려 팀이 움직이게 하고, 식염수와 덮기로 끄기 시작해, 타는 것을 떼어 낸 뒤, 불이 꺼지면 피부를 확인해요.
+    1. Fire on the drapes — call it out so the whole team responds!  (드레이프에 불이 붙었습니다 — 소리 내어 알려 팀 전체가 대응하게 하세요/알림/speaker)
+    2. Pour saline on it now and start smothering it!  (지금 식염수를 붓고 덮어 끄기 시작하세요/진화/fire)
+    3. Keep smothering and pull the burning drape away.  (계속 덮어 끄고 타는 드레이프를 떼어 내세요/제거/fire)
+    4. Once it's out, check the patient's skin under it.  (불이 꺼지면 그 아래 환자 피부를 확인하세요/확인/check)
+    swap12: Pour saline on it now and start smothering it! | Fire on the drapes — call it out so the whole team responds! | Keep smothering and pull the burning drape away. | Once it's out, check the patient's skin under it.
+    swap23: Fire on the drapes — call it out so the whole team responds! | Keep smothering and pull the burning drape away. | Pour saline on it now and start smothering it! | Once it's out, check the patient's skin under it.
+    swap34: Fire on the drapes — call it out so the whole team responds! | Pour saline on it now and start smothering it! | Once it's out, check the patient's skin under it. | Keep smothering and pull the burning drape away.
+
+######## S16 기도 화재 발생 | role=colleague persona=Victor Hale/Anesthesiologist / Male/panic acuity=critical
+   tagline: Airway fire — stop ventilation, disconnect the circuit, we need to act right now! | brief: 기도 화재 발생 시 환기 중단과 회로 분리로 즉시 대응하세요.
+[16.0] Airway fire — stop the gas and disconnect the circuit!  || 기도 화재입니다 — 가스를 멈추고 회로를 분리하세요! (23)  tag=기도 화재 icon=fire  kind=pf 
+     D1: 기도 화재입니다 — 멈출 가스의 밸브를 바로 찾으세요! (23)
+     D2: 기도 화재는 튜브 안에서 불이 붙는 것입니다. (19)
+     why: Airway fire로 상황을 먼저 외치고 대시 뒤에 명령형 둘을 and로 이어요. 가스와 회로를 다루는 일은 마취과의 몫이라, 이 문장은 요청의 짜임을 익히는 용도로 봐요.
+     B* [Airway] fire — stop the gas and disconnect the circuit!
+     B  [Smoke] fire — stop the gas and disconnect the circuit!
+     B  [Spark] fire — stop the gas and disconnect the circuit!
+     B  [Skin] fire — stop the gas and disconnect the circuit!
+     chunks: Airway fire / — stop the gas / and disconnect / the circuit / !   decoy=<the monitor>
+       ~0: THE MONITOR — stop the gas and disconnect the circuit !
+       ~1: Airway fire THE MONITOR and disconnect the circuit !
+       ~2: Airway fire — stop the gas THE MONITOR the circuit !
+       ~3: Airway fire — stop the gas and disconnect THE MONITOR !
+[16.1] Remove the tube and flood the field with saline.  || 관을 빼고 생리식염수로 부위를 흘려 씻으세요. (20)  tag=관 제거·세척 icon=siren  kind=ff 위기 지시 문장 - 관 제거와 세척을 준비·확인으로 바꾸면 처치가 늦어짐
+     D1: 관 안의 불은 공급이 끊기면 약해집니다. (17)
+     D2: 생리식염수는 달궈진 부위를 식힙니다. (17)
+     why: Remove ... and flood ...를 and로 이어 두 동작을 순서대로 말해요. 관 제거와 식염수 세척은 직접 처치하는 쪽의 일이라 이 문장은 말의 짜임만 익혀요.
+     B  Remove the tube and flood the field with [gauze].
+     B* Remove the tube and flood the field with [saline].
+     B  Remove the tube and flood the field with [gel].
+     B  Remove the tube and flood the field with [glue].
+     chunks: Remove the tube / and flood / the field / with saline / .   decoy=<with a basin>
+       ~0: WITH A BASIN and flood the field with saline .
+       ~1: Remove the tube WITH A BASIN the field with saline .
+       ~2: Remove the tube and flood WITH A BASIN with saline .
+       ~3: Remove the tube and flood the field WITH A BASIN .
+[16.2] Re-establish the airway once it's out.  || 불이 꺼지면 기도를 다시 확보하세요. (16)  tag=기도 재확보 icon=gear  kind=pf 
+     D1: 불이 꺼지면 다시 확보할 기구를 챙기세요. (18)
+     D2: 기도 확보 뒤에는 흡입 손상을 살핍니다. (17)
+     why: once it's out으로 불이 꺼진 뒤라는 시점 조건을 달아 순서를 알려요. 기도 재확보는 마취과 의사가 하는 처치예요.
+     B  Re-establish the [circuit] once it's out.
+     B  Re-establish the [field] once it's out.
+     B* Re-establish the [airway] once it's out.
+     B  Re-establish the [valve] once it's out.
+     chunks: Re-establish / the airway / once it's out / .   decoy=<once it's cool>
+       ~0: ONCE IT'S COOL the airway once it's out .
+       ~1: Re-establish ONCE IT'S COOL once it's out .
+       ~2: Re-establish the airway ONCE IT'S COOL .
+[16.3] Airway fire — stop ventilation, disconnect the circuit, we need to act right now!  || 기도 화재입니다 — 환기를 멈추고 회로를 분리하세요, 지금 바로 행동해야 합니다! (35)  tag=기도 화재 icon=fire  kind=pf 
+     D1: 기도 화재입니다 — 멈출 환기 장비를 확인하세요, 지금 바로 행동해야 합니다! (33)
+     D2: 기도 화재입니다 — 환기를 멈추면 회로로 가는 공기 흐름이 끊깁니다. (29)
+     why: Airway fire로 상황을 먼저 알리고, 명령형 둘을 쉼표로 잇고, we need to act right now로 긴급함을 덧붙여요. 환기 중단과 회로 분리는 마취과의 몫이에요.
+     B  [Drape] fire — stop ventilation, disconnect the circuit, we need to act right now!
+     B  [Gown] fire — stop ventilation, disconnect the circuit, we need to act right now!
+     B  [Chest] fire — stop ventilation, disconnect the circuit, we need to act right now!
+     B* [Airway] fire — stop ventilation, disconnect the circuit, we need to act right now!
+     chunks: Airway fire / — stop ventilation / , disconnect the circuit / , we need to act / right now / !   decoy=<right here>
+       ~0: RIGHT HERE — stop ventilation , disconnect the circuit , we need to act right now !
+       ~1: Airway fire RIGHT HERE , disconnect the circuit , we need to act right now !
+       ~2: Airway fire — stop ventilation RIGHT HERE , we need to act right now !
+       ~3: Airway fire — stop ventilation , disconnect the circuit RIGHT HERE right now !
+       ~4: Airway fire — stop ventilation , disconnect the circuit , we need to act RIGHT HERE !
+[16.4] Let's flood the field with saline right away.  || 생리식염수로 부위를 바로 흘려 씻읍시다. (18)  tag=세척 제안 icon=fire  kind=ff 위기 제안 문장 - 세척을 준비로 바꾸면 처치가 늦어짐
+     D1: 생리식염수는 불길에 직접 닿으면 열을 식힙니다. (21)
+     D2: 생리식염수로 흘려 씻으면 열이 식습니다. (18)
+     why: Let's ... right away가 함께 쓰여 공동 제안이면서도 지체 없이라는 긴급함을 줘요.
+     B* Let's flood the [field] with saline right away.
+     B  Let's flood the [hall] with saline right away.
+     B  Let's flood the [floor] with saline right away.
+     B  Let's flood the [room] with saline right away.
+     chunks: Let's flood / the field / with saline / right away / .   decoy=<with a basin>
+       ~0: WITH A BASIN the field with saline right away .
+       ~1: Let's flood WITH A BASIN with saline right away .
+       ~2: Let's flood the field WITH A BASIN right away .
+       ~3: Let's flood the field with saline WITH A BASIN .
+  ORDER ko=기도 화재 4문장 순서 | tag=대화 흐름 | why=불을 알리고 가스를 멈추는 일이 먼저고, 가스가 멈춘 뒤 회로 분리와 식염수 세척이 이어지며, 불이 꺼진 뒤 기도 재확보, 그다음 흡입 손상 평가로 닫아요.
+    1. Airway fire! Anesthesia, stop the gas and disconnect the circuit!  (기도 화재예요! 마취과 선생님, 가스를 멈추고 회로를 분리해 주세요/알림/fire)
+    2. Meanwhile, flood the field with saline as the tube comes out.  (그동안 관이 빠지는 대로 생리식염수로 부위를 흘려 씻으세요/세척/siren)
+    3. Once it's out, the airway has to be re-established.  (불이 꺼지면 기도를 다시 확보해야 합니다/재확보/gear)
+    4. With the airway secured, we assess for inhalation injury.  (기도가 확보되면 흡입 손상을 평가합니다/평가/stetho)
+    swap12: Meanwhile, flood the field with saline as the tube comes out. | Airway fire! Anesthesia, stop the gas and disconnect the circuit! | Once it's out, the airway has to be re-established. | With the airway secured, we assess for inhalation injury.
+    swap23: Airway fire! Anesthesia, stop the gas and disconnect the circuit! | Once it's out, the airway has to be re-established. | Meanwhile, flood the field with saline as the tube comes out. | With the airway secured, we assess for inhalation injury.
+    swap34: Airway fire! Anesthesia, stop the gas and disconnect the circuit! | Meanwhile, flood the field with saline as the tube comes out. | With the airway secured, we assess for inhalation injury. | Once it's out, the airway has to be re-established.
+
+######## S17 환자 화상 화재 진화 | role=colleague persona=Andrea Lopez/Circulating RN / Female/panic acuity=critical
+   tagline: The patient's gown is burning — smother it, get the flames off the skin now! | brief: 환자에게 붙은 불을 진화하고 화원에서 분리하세요.
+[17.0] Smother the flames on the patient immediately.  || 환자에게 붙은 불꽃을 즉시 덮어 끄세요. (17)  tag=불꽃 진화 icon=fire  kind=pf 
+     D1: 덮어 끌 젖은 수건을 즉시 집으세요. (15)
+     D2: 환자에게 붙은 불꽃은 피부에 화상을 입힙니다. (20)
+     why: Smother ... immediately는 동사를 문장 맨 앞에 두는 명령형이고, immediately가 한 박자도 늦추지 말라는 뜻이에요.
+     B  Smother the flames on the [floor] immediately.
+     B* Smother the flames on the [patient] immediately.
+     B  Smother the flames on the [cart] immediately.
+     B  Smother the flames on the [shelf] immediately.
+     chunks: Smother the flames / on the patient / immediately / .   decoy=<on the monitor>
+       ~0: ON THE MONITOR on the patient immediately .
+       ~1: Smother the flames ON THE MONITOR immediately .
+       ~2: Smother the flames on the patient ON THE MONITOR .
+[17.1] Pull the burning material away from the skin.  || 타는 물질을 피부에서 떼어 내세요. (15)  tag=물질 제거 icon=fire  kind=ff 위기 지시 문장 - 떼어 내기를 준비로 바꾸면 처치가 늦어짐
+     D1: 타는 물질에는 가운도 포함됩니다. (15)
+     D2: 타는 물질은 피부에 화상을 입힙니다. (16)
+     why: Pull ... away from으로 떼어 내는 방향을 말하고, burning material이 가운·드레이프처럼 타는 것 전부를 가리켜요.
+     B  Pull the burning material away from the [bed].
+     B  Pull the burning material away from the [cart].
+     B* Pull the burning material away from the [skin].
+     B  Pull the burning material away from the [wall].
+     chunks: Pull / the burning material / away / from the skin / .   decoy=<from the wall>
+       ~0: FROM THE WALL the burning material away from the skin .
+       ~1: Pull FROM THE WALL away from the skin .
+       ~2: Pull the burning material FROM THE WALL from the skin .
+       ~3: Pull the burning material away FROM THE WALL .
+[17.2] Cool the area with saline once the fire's out.  || 불이 꺼지면 생리식염수로 부위를 식히세요. (19)  tag=식히기 icon=shield  kind=pf 
+     D1: 불이 꺼지면 생리식염수로 식힐 부위를 확인하세요. (22)
+     D2: 화상 부위는 식힌 뒤에 상태를 살핍니다. (17)
+     why: once the fire's out으로 불이 꺼진 뒤라는 순서를 못 박고, Cool the area가 화상 부위를 식히는 처치예요.
+     B  [Dry] the area with saline once the fire's out.
+     B  [Mark] the area with saline once the fire's out.
+     B  [Weigh] the area with saline once the fire's out.
+     B* [Cool] the area with saline once the fire's out.
+     chunks: Cool the area / with saline / once the fire's / out / .   decoy=<with a label>
+       ~0: WITH A LABEL with saline once the fire's out .
+       ~1: Cool the area WITH A LABEL once the fire's out .
+       ~2: Cool the area with saline WITH A LABEL out .
+       ~3: Cool the area with saline once the fire's WITH A LABEL .
+[17.3] The patient's gown is burning — smother it, get the flames off the skin now!  || 환자 가운에 불이 붙었어요 — 덮어 끄고, 피부에서 불꽃을 지금 떼어 내세요! (32)  tag=가운 화재 icon=fire  kind=pf 
+     D1: 환자 가운에 불이 붙었어요 — 덮어 끄고, 피부에서 불꽃을 떼어 낼 도구를 지금 집으세요! (37)
+     D2: 환자 가운에 불이 붙었어요 — 가운은 열에 약해서 빨리 탑니다. (26)
+     why: The patient's gown is burning으로 먼저 상황을 알리고, 대시 뒤에 두 동작을 쉼표로 이어요. smother it은 불을 끄는 일, get the flames off는 피부에서 떼는 일이에요.
+     B* The patient's gown is [burning] — smother it, get the flames off the skin now!
+     B  The patient's gown is [wet] — smother it, get the flames off the skin now!
+     B  The patient's gown is [torn] — smother it, get the flames off the skin now!
+     B  The patient's gown is [stained] — smother it, get the flames off the skin now!
+     chunks: The patient's gown / is burning / — smother it / , get the flames / off the skin now / !   decoy=<off the bed now>
+       ~0: OFF THE BED NOW is burning — smother it , get the flames off the skin now !
+       ~1: The patient's gown OFF THE BED NOW — smother it , get the flames off the skin now !
+       ~2: The patient's gown is burning OFF THE BED NOW , get the flames off the skin now !
+       ~3: The patient's gown is burning — smother it OFF THE BED NOW off the skin now !
+       ~4: The patient's gown is burning — smother it , get the flames OFF THE BED NOW !
+[17.4] Let's cool her skin with saline right away.  || 생리식염수로 환자 피부를 바로 식힙시다. (18)  tag=식히기 제안 icon=shield  kind=ff 위기 제안 문장 - 식히기를 준비로 바꾸거나 부위를 바꾸면 처치가 틀림
+     D1: 식히는 동안에도 피부색을 계속 봅니다. (17)
+     D2: 생리식염수로 식히면 피부 열이 빠집니다. (18)
+     why: Let's ... right away로 함께하자는 제안이면서 긴급함을 담고, her skin으로 식힐 부위를 환자 피부로 좁혀요.
+     B  Let's cool her [gown] with saline right away.
+     B* Let's cool her [skin] with saline right away.
+     B  Let's cool her [bed] with saline right away.
+     B  Let's cool her [sheet] with saline right away.
+     chunks: Let's cool / her skin / with saline right away / .   decoy=<with a label>
+       ~0: WITH A LABEL her skin with saline right away .
+       ~1: Let's cool WITH A LABEL with saline right away .
+       ~2: Let's cool her skin WITH A LABEL .
+  ORDER ko=환자 가운 화재 4문장 순서 | tag=대화 흐름 | why=불꽃을 먼저 덮어 끄고, 남은 타는 물질을 피부에서 떼어 낸 뒤, 불이 꺼지면 식히고, 식힌 다음 화상을 확인해요.
+    1. Smother the flames on the patient immediately.  (환자에게 붙은 불꽃을 즉시 덮어 끄세요/진화/fire)
+    2. Pull the rest of the burning material away from the skin.  (남은 타는 물질을 피부에서 떼어 내세요/제거/fire)
+    3. Once the fire's out, cool the area with saline.  (불이 꺼지면 생리식염수로 부위를 식히세요/식히기/shield)
+    4. After cooling, we check her skin for burns.  (식힌 뒤 피부에 화상이 있는지 확인합니다/확인/check)
+    swap12: Pull the rest of the burning material away from the skin. | Smother the flames on the patient immediately. | Once the fire's out, cool the area with saline. | After cooling, we check her skin for burns.
+    swap23: Smother the flames on the patient immediately. | Once the fire's out, cool the area with saline. | Pull the rest of the burning material away from the skin. | After cooling, we check her skin for burns.
+    swap34: Smother the flames on the patient immediately. | Pull the rest of the burning material away from the skin. | After cooling, we check her skin for burns. | Once the fire's out, cool the area with saline.
+
+######## S18 산소 공급 즉시 차단 | role=colleague persona=Ryan Mitchell/Anesthesiologist / Male/panic acuity=critical
+   tagline: Cut the oxygen — shut off the source now before this spreads! | brief: 화재 시 산소 공급을 즉시 차단해 확산을 막으세요.
+[18.0] Shut off the oxygen at the source immediately.  || 즉시 근원에서 산소를 차단하세요. (15)  tag=산소 차단 icon=siren  kind=pf 
+     D1: 산소를 차단할 밸브를 즉시 찾으세요. (16)
+     D2: 산소 배관 밸브는 벽에 붙습니다. (14)
+     why: Shut off ... at the source로 어디서 끊는지를 말하고 immediately로 지체 없이를 더해요. 산소를 조절하고 차단하는 일은 마취과의 몫이에요.
+     B  Shut off the oxygen at the [sink] immediately.
+     B  Shut off the oxygen at the [door] immediately.
+     B* Shut off the oxygen at the [source] immediately.
+     B  Shut off the oxygen at the [window] immediately.
+     chunks: Shut off the oxygen / at the source / immediately / .   decoy=<at the sink>
+       ~0: AT THE SINK at the source immediately .
+       ~1: Shut off the oxygen AT THE SINK immediately .
+       ~2: Shut off the oxygen at the source AT THE SINK .
+[18.1] Cutting the oxidizer starves the fire.  || 산화제를 끊으면 화재가 굶주려 꺼집니다. (18)  tag=원리 설명 icon=fire  kind=ff 원리 문장 - 끊는 대상을 바꾸면 소화 원리가 틀림, 바꿀 안전한 세부가 없음
+     D1: 산소는 불이 타는 데 필요한 공기 성분입니다. (19)
+     D2: 산소를 끊으려면 공급 밸브부터 닫습니다. (18)
+     why: Cutting을 주어로 하는 동명사 문장이라 산소를 끊는 행위가 곧 불이 꺼지는 원인임을 한 줄에 담아요.
+     B  Cutting the [tray] starves the fire.
+     B  Cutting the [gown] starves the fire.
+     B  Cutting the [monitor] starves the fire.
+     B* Cutting the [oxidizer] starves the fire.
+     chunks: Cutting the oxidizer / starves / the fire / .   decoy=<starves the field>
+       ~0: STARVES THE FIELD starves the fire .
+       ~1: Cutting the oxidizer STARVES THE FIELD the fire .
+       ~2: Cutting the oxidizer starves STARVES THE FIELD .
+[18.2] Confirm the gas is off out loud.  || 가스가 꺼졌다고 소리 내어 확인하세요. (17)  tag=소리 내 확인 icon=speaker  kind=ff 위기 지시 문장 - 소리 내어 확인을 속으로·미루기로 바꾸면 알림이 사라짐
+     D1: 가스 밸브는 보통 벽 쪽에 모여 있습니다. (17)
+     D2: 꺼진 뒤에도 회로에 가스가 조금 남을 때가 있어요. (21)
+     why: out loud를 붙여 속으로만이 아니라 소리 내어 확인을 알려서, 듣는 모두가 가스가 꺼졌음을 알게 해요.
+     B* Confirm the [gas] is off out loud.
+     B  Confirm the [light] is off out loud.
+     B  Confirm the [fan] is off out loud.
+     B  Confirm the [heater] is off out loud.
+     chunks: Confirm the gas / is off / out loud / .   decoy=<on paper>
+       ~0: ON PAPER is off out loud .
+       ~1: Confirm the gas ON PAPER out loud .
+       ~2: Confirm the gas is off ON PAPER .
+[18.3] Cut the oxygen — shut off the source now before this spreads!  || 산소를 끊으세요 — 번지기 전에 지금 근원을 차단하세요! (24)  tag=산소 차단 icon=siren  kind=pf 
+     D1: 산소를 끊으세요 — 번지기 전에 차단할 근원을 지금 찾으세요! (26)
+     D2: 불길은 산소가 많은 쪽으로 훨씬 더 빨리 번져 나갑니다. (23)
+     why: Cut the oxygen과 shut off the source를 대시로 이어 같은 요구를 두 번 말하고, before this spreads로 서둘러야 하는 이유를 붙여요. 산소를 끊는 일은 마취과의 몫이에요.
+     B  [Pass] the oxygen — shut off the source now before this spreads!
+     B* [Cut] the oxygen — shut off the source now before this spreads!
+     B  [Count] the oxygen — shut off the source now before this spreads!
+     B  [Name] the oxygen — shut off the source now before this spreads!
+     chunks: Cut the oxygen / — shut off / the source / now before this spreads / !   decoy=<the switch>
+       ~0: THE SWITCH — shut off the source now before this spreads !
+       ~1: Cut the oxygen THE SWITCH the source now before this spreads !
+       ~2: Cut the oxygen — shut off THE SWITCH now before this spreads !
+       ~3: Cut the oxygen — shut off the source THE SWITCH !
+[18.4] Let's make sure the gas is off before we go further.  || 더 나아가기 전에 가스가 꺼졌는지 확인합시다. (20)  tag=차단 확인 icon=check  kind=ff 확인 문장 - 확인 대상(가스)과 시점을 바꾸면 차단 확인이 빠짐
+     D1: 가스가 새면 불길이 다시 커질 수 있습니다. (18)
+     D2: 가스가 꺼졌는지는 유량계 눈금으로 봅니다. (19)
+     why: make sure ... is off로 끝났다고 믿지 않고 확인한 결과를 요구하고, before we go further로 다음 단계로 넘어가기 전의 관문을 세워요.
+     B  Let's make sure the gas is off before we go [outside].
+     B  Let's make sure the gas is off before we go [upstairs].
+     B* Let's make sure the gas is off before we go [further].
+     B  Let's make sure the gas is off before we go [home].
+     chunks: Let's make sure / the gas / is off / before we go further / .   decoy=<for now>
+       ~0: FOR NOW the gas is off before we go further .
+       ~1: Let's make sure FOR NOW is off before we go further .
+       ~2: Let's make sure the gas FOR NOW before we go further .
+       ~3: Let's make sure the gas is off FOR NOW .
+  ORDER ko=산소 차단 4문장 순서 | tag=대화 흐름 | why=산소를 끊는 일이 먼저고, 끊었으면 소리 내어 확인하고, 확인된 뒤에야 화재가 산화제를 잃었다고 보고, 그 상태가 유지되는지 보며 다음 단계로 가요.
+    1. Anesthesia, cut the oxygen — shut off the source now!  (마취과 선생님, 산소를 끊어 주세요 — 지금 근원을 차단해 주세요/차단/siren)
+    2. Once it's shut, confirm the gas is off out loud.  (닫았으면 가스가 꺼졌다고 소리 내어 확인하세요/확인/speaker)
+    3. With the gas confirmed off, the fire is starved of oxidizer.  (가스가 꺼진 게 확인되면 불은 산화제를 잃습니다/원리/fire)
+    4. Let's make sure it stays off before we go further.  (더 나아가기 전에 계속 꺼져 있는지 확인합시다/유지/check)
+    swap12: Once it's shut, confirm the gas is off out loud. | Anesthesia, cut the oxygen — shut off the source now! | With the gas confirmed off, the fire is starved of oxidizer. | Let's make sure it stays off before we go further.
+    swap23: Anesthesia, cut the oxygen — shut off the source now! | With the gas confirmed off, the fire is starved of oxidizer. | Once it's shut, confirm the gas is off out loud. | Let's make sure it stays off before we go further.
+    swap34: Anesthesia, cut the oxygen — shut off the source now! | Once it's shut, confirm the gas is off out loud. | Let's make sure it stays off before we go further. | With the gas confirmed off, the fire is starved of oxidizer.
+
+######## S19 화재 확산 대피 판단 | role=colleague persona=Denise Park/Charge Nurse / Female/panic acuity=critical
+   tagline: This is spreading past the field — do we evacuate the room or can we knock it down? | brief: 화재 확산 상황에서 대피와 소화를 판단하세요.
+[19.0] If we can't control it, we evacuate the patient.  || 통제할 수 없다면 환자를 대피시킵니다. (17)  tag=대피 기준 icon=run  kind=ff 대피 조건 문장 - 통제 불가라는 조건이나 대피 결과를 바꾸면 대피 기준이 틀려 안전 실패
+     D1: 대피 경로는 수술실 문 밖 복도로 이어집니다. (19)
+     D2: 대피 방법은 병원 화재 대응 계획을 따릅니다. (19)
+     why: If ..., we ...는 조건과 결과를 한 문장에 묶은 규칙 꼴이고, we로 개인이 아닌 팀이 함께 한다는 점을 보여 줘요.
+     B  If we can't [report] it, we evacuate the patient.
+     B  If we can't [predict] it, we evacuate the patient.
+     B  If we can't [describe] it, we evacuate the patient.
+     B* If we can't [control] it, we evacuate the patient.
+     chunks: If we can't / control it / , we evacuate / the patient / .   decoy=<the visitors>
+       ~0: THE VISITORS control it , we evacuate the patient .
+       ~1: If we can't THE VISITORS , we evacuate the patient .
+       ~2: If we can't control it THE VISITORS the patient .
+       ~3: If we can't control it , we evacuate THE VISITORS .
+[19.1] Pull the alarm and call for help now.  || 경보를 울리고 지금 도움을 요청하세요. (17)  tag=경보·도움 icon=siren  kind=pf 
+     D1: 울릴 경보를 찾고 지금 도움을 요청하세요. (18)
+     D2: 경보를 울리면 병원 전체에 화재가 알려집니다. (20)
+     why: Pull the alarm과 call for help를 and로 이어 두 일을 한 번에 시키고, now가 둘 다 지금 하라는 뜻이에요.
+     B* Pull the [alarm] and call for help now.
+     B  Pull the [drawer] and call for help now.
+     B  Pull the [curtain] and call for help now.
+     B  Pull the [plug] and call for help now.
+     chunks: Pull the alarm / and call for help / now / .   decoy=<in the hall>
+       ~0: IN THE HALL and call for help now .
+       ~1: Pull the alarm IN THE HALL now .
+       ~2: Pull the alarm and call for help IN THE HALL .
+[19.2] Let's decide: contain it or clear the room.  || 결정합시다: 진압할지 방을 비울지. (16)  tag=진압·대피 icon=run  kind=ff 판단 문장 - 진압과 대피라는 선택지나 기준을 바꾸면 대피 판단이 틀림
+     D1: 진압할지는 번지는 정도로 봅니다. (15)
+     D2: 방을 비울 때는 문을 닫고 나옵니다. (15)
+     why: Let's decide: 뒤에 contain it or clear the room을 or로 나란히 놓아 선택지가 둘뿐임을 보여 줘요.
+     B  Let's decide: contain it or clear the [hall].
+     B* Let's decide: contain it or clear the [room].
+     B  Let's decide: contain it or clear the [wing].
+     B  Let's decide: contain it or clear the [lobby].
+     chunks: Let's decide: / contain it / or clear the room / .   decoy=<or call it off>
+       ~0: OR CALL IT OFF contain it or clear the room .
+       ~1: Let's decide: OR CALL IT OFF or clear the room .
+       ~2: Let's decide: contain it OR CALL IT OFF .
+[19.3] This is spreading past the field — do we evacuate the room or can we knock it down?  || 이건 수술 부위를 넘어 번지고 있어요 — 방을 비울까요, 아니면 진압할 수 있을까요? (35)  tag=대피 질문 icon=run  kind=ff 대피 조건 문장 - 번지는 범위나 대피·진압 선택을 바꾸면 대피 판단 기준이 틀림
+     D1: 불이 수술 부위를 넘어 번지면 방 안 모두가 위험해집니다 — 대피 경로를 떠올립시다. (35)
+     D2: 불이 번지는 중이라도 소화 도구는 방 안에서 곧바로 쓸 수 있어요 — 위치를 기억합시다. (36)
+     why: do we evacuate ... or can we knock it down?의 or로 두 선택지를 나란히 놓고, 번질 때는 진압 가능 여부와 대피를 함께 따져야 한다는 판단 구조를 보여 줘요.
+     B  This is spreading past the [table] — do we evacuate the room or can we knock it down?
+     B  This is spreading past the [bed] — do we evacuate the room or can we knock it down?
+     B* This is spreading past the [field] — do we evacuate the room or can we knock it down?
+     B  This is spreading past the [wall] — do we evacuate the room or can we knock it down?
+     chunks: This is spreading / past the field / — do we evacuate the room / or can we knock it down / ?   decoy=<and can we knock>
+       ~0: AND CAN WE KNOCK past the field — do we evacuate the room or can we knock it down ?
+       ~1: This is spreading AND CAN WE KNOCK — do we evacuate the room or can we knock it down ?
+       ~2: This is spreading past the field AND CAN WE KNOCK or can we knock it down ?
+       ~3: This is spreading past the field — do we evacuate the room AND CAN WE KNOCK ?
+[19.4] I'll call for help while you pull the alarm.  || 경보를 울리는 동안 도움을 요청할게요. (17)  tag=역할 나누기 icon=handshake2  kind=ff 위기 역할 문장 - 도움 요청을 준비로 바꾸면 요청이 늦어짐
+     D1: 도움 요청 번호는 벽 전화기 옆에 있어요. (17)
+     D2: 병원 비상 번호는 전화기에 붙어 있어요. (17)
+     why: while로 두 사람이 동시에 각자 일을 한다는 분업을 말하고, I'll과 you로 누가 무엇을 맡는지 나눠요.
+     B  I'll call for help while you pull the [drawer].
+     B  I'll call for help while you pull the [curtain].
+     B  I'll call for help while you pull the [plug].
+     B* I'll call for help while you pull the [alarm].
+     chunks: I'll call / for help / while you pull / the alarm / .   decoy=<while you hold>
+       ~0: WHILE YOU HOLD for help while you pull the alarm .
+       ~1: I'll call WHILE YOU HOLD while you pull the alarm .
+       ~2: I'll call for help WHILE YOU HOLD the alarm .
+       ~3: I'll call for help while you pull WHILE YOU HOLD .
+  ORDER ko=화재 확산 대피 4문장 순서 | tag=대화 흐름 | why=번지는 상황을 먼저 알리고, 경보와 도움 요청을 바로 하고, 진압할지 비울지 판단한 뒤, 통제할 수 없으면 환자를 대피시켜요.
+    1. This is spreading past the field!  (이건 수술 부위를 넘어 번지고 있어요/상황/siren)
+    2. Pull the alarm and call for help now.  (경보를 울리고 지금 도움을 요청하세요/경보/siren)
+    3. With help on the way, let's decide: contain it or clear the room.  (도움이 오는 중이니 진압할지 방을 비울지 결정합시다/판단/run)
+    4. If we can't control it, we evacuate the patient.  (통제할 수 없다면 환자를 대피시킵니다/대피/run)
+    swap12: Pull the alarm and call for help now. | This is spreading past the field! | With help on the way, let's decide: contain it or clear the room. | If we can't control it, we evacuate the patient.
+    swap23: This is spreading past the field! | With help on the way, let's decide: contain it or clear the room. | Pull the alarm and call for help now. | If we can't control it, we evacuate the patient.
+    swap34: This is spreading past the field! | Pull the alarm and call for help now. | If we can't control it, we evacuate the patient. | With help on the way, let's decide: contain it or clear the room.
+
+######## S20 화재 후 기도 손상 평가 | role=colleague persona=Marcus Webb/Anesthesiologist / Male/worried acuity=critical
+   tagline: The fire's out — now we need to assess her airway for inhalation injury before transport. | brief: 화재 후 흡입 손상 여부를 평가하고 상급팀에 연계하세요.
+[20.0] Let's assess for airway burns and inhalation injury.  || 기도 화상과 흡입 손상을 평가합시다. (16)  tag=손상 평가 icon=stetho  kind=pf 
+     D1: 기도 화상과 흡입 손상 평가 순서를 정합시다. (19)
+     D2: 흡입 손상은 점점 심해지기도 합니다. (16)
+     why: Let's assess for ... and ...에서 for 뒤에 찾을 손상을 and로 나열해 평가 대상을 두 가지로 분명히 해요.
+     B* Let's assess for airway [burns] and inhalation injury.
+     B  Let's assess for airway [bruises] and inhalation injury.
+     B  Let's assess for airway [scars] and inhalation injury.
+     B  Let's assess for airway [stains] and inhalation injury.
+     chunks: Let's assess / for airway burns / and inhalation injury / .   decoy=<for airway noise>
+       ~0: FOR AIRWAY NOISE for airway burns and inhalation injury .
+       ~1: Let's assess FOR AIRWAY NOISE and inhalation injury .
+       ~2: Let's assess for airway burns FOR AIRWAY NOISE .
+[20.1] Watch for soot, stridor, or facial swelling.  || 그을음, 협착음, 얼굴 부종을 지켜보세요. (19)  tag=징후 관찰 icon=stetho  kind=ff 관찰 항목 문장 - 세 징후 중 하나를 다른 것으로 바꾸면 놓치는 징후가 생김
+     D1: 그을음은 콧구멍이나 입 주변에 남을 때가 있어요. (21)
+     D2: 협착음은 숨 쉴 때 나는 높은 쌕쌕 소리입니다. (19)
+     why: Watch for 뒤에 세 징후를 쉼표와 or로 나열해, 하나라도 보이면 알려야 하는 목록임을 보여 줘요.
+     B  Watch for soot, stridor, or [ankle] swelling.
+     B* Watch for soot, stridor, or [facial] swelling.
+     B  Watch for soot, stridor, or [wrist] swelling.
+     B  Watch for soot, stridor, or [knee] swelling.
+     chunks: Watch for soot / , stridor / , or facial swelling / .   decoy=<or hand swelling>
+       ~0: OR HAND SWELLING , stridor , or facial swelling .
+       ~1: Watch for soot OR HAND SWELLING , or facial swelling .
+       ~2: Watch for soot , stridor OR HAND SWELLING .
+[20.2] We may need early intubation and ICU transfer.  || 조기 삽관과 중환자실 이송이 필요할 수 있습니다. (21)  tag=조치 전망 icon=hospital  kind=ff 전망 문장 - 조기 삽관과 중환자실이라는 조치를 바꾸면 조치 판단이 틀림
+     D1: 중환자실 이송에는 이동 중 감시 장비가 필요합니다. (22)
+     D2: 삽관 여부는 기도 상태를 보고 결정합니다. (18)
+     why: may need는 확정이 아니라 가능성이라 평가 결과에 따라 달라질 여지를 남겨요. 실제 삽관과 이송 여부는 평가를 본 의료진이 정해요.
+     B  We may need early intubation and [PACU] transfer.
+     B  We may need early intubation and [clinic] transfer.
+     B* We may need early intubation and [ICU] transfer.
+     B  We may need early intubation and [lobby] transfer.
+     chunks: We may need / early intubation / and ICU transfer / .   decoy=<and clinic visit>
+       ~0: AND CLINIC VISIT early intubation and ICU transfer .
+       ~1: We may need AND CLINIC VISIT and ICU transfer .
+       ~2: We may need early intubation AND CLINIC VISIT .
+[20.3] The fire's out — now we need to assess her airway for inhalation injury before transport.  || 불은 꺼졌습니다 — 이송 전에 기도의 흡입 손상을 평가해야 합니다. (28)  tag=이송 전 평가 icon=stetho  kind=pf 
+     D1: 불은 꺼졌습니다 — 이송 전에 평가할 기도 상태를 확인해야 합니다. (28)
+     D2: 불은 꺼졌습니다 — 흡입 손상은 몇 시간 뒤에 나타나기도 합니다. (27)
+     why: The fire's out으로 불 끄는 단계가 끝났음을 먼저 짚고, now we need to로 다음 일로 넘어가며, before transport가 평가의 마감이에요.
+     B  The fire's out — now we need to [repeat] her airway for inhalation injury before transport.
+     B  The fire's out — now we need to [relabel] her airway for inhalation injury before transport.
+     B  The fire's out — now we need to [reschedule] her airway for inhalation injury before transport.
+     B* The fire's out — now we need to [assess] her airway for inhalation injury before transport.
+     chunks: The fire's out / — now we need / to assess her airway / for inhalation injury / before transport / .   decoy=<before charting>
+       ~0: BEFORE CHARTING — now we need to assess her airway for inhalation injury before transport .
+       ~1: The fire's out BEFORE CHARTING to assess her airway for inhalation injury before transport .
+       ~2: The fire's out — now we need BEFORE CHARTING for inhalation injury before transport .
+       ~3: The fire's out — now we need to assess her airway BEFORE CHARTING before transport .
+       ~4: The fire's out — now we need to assess her airway for inhalation injury BEFORE CHARTING .
+[20.4] Let's watch closely for any signs of swelling.  || 부종의 징후가 있는지 계속 지켜봅시다. (17)  tag=경과 관찰 icon=stetho  kind=ff 관찰 문장 - 계속 지켜보기를 미루거나 대상을 바꾸면 부종을 놓침
+     D1: 부종은 시간이 갈수록 심해집니다. (15)
+     D2: 부종은 입술과 혀에서 보일 때가 많습니다. (18)
+     why: closely로 한 번 보고 끝나지 않고 가까이서 계속 본다는 뜻이고, any signs로 작은 징후도 놓치지 않겠다는 범위를 줘요.
+     B* Let's watch closely for any signs of [swelling].
+     B  Let's watch closely for any signs of [bruising].
+     B  Let's watch closely for any signs of [itching].
+     B  Let's watch closely for any signs of [fever].
+     chunks: Let's watch closely / for any signs / of swelling / .   decoy=<of sweating>
+       ~0: OF SWEATING for any signs of swelling .
+       ~1: Let's watch closely OF SWEATING of swelling .
+       ~2: Let's watch closely for any signs OF SWEATING .
+  ORDER ko=화재 후 기도 손상 4문장 순서 | tag=대화 흐름 | why=평가를 시작하고, 볼 징후를 정하고, 징후가 있으면 삽관과 이송 가능성을 짚고, 어느 경우든 부종을 계속 지켜봐요.
+    1. The fire's out — now let's assess for airway burns and inhalation injury.  (불은 꺼졌습니다 — 이제 기도 화상과 흡입 손상을 평가합시다/평가/stetho)
+    2. For that, watch for soot, stridor, or facial swelling.  (그러려면 그을음, 협착음, 얼굴 부종을 지켜보세요/징후/stetho)
+    3. If you see those, we may need early intubation and ICU transfer.  (그런 게 보이면 조기 삽관과 중환자실 이송이 필요할 수 있습니다/전망/hospital)
+    4. Either way, let's watch closely for any signs of swelling.  (어느 쪽이든 부종의 징후를 계속 지켜봅시다/관찰/stetho)
+    swap12: For that, watch for soot, stridor, or facial swelling. | The fire's out — now let's assess for airway burns and inhalation injury. | If you see those, we may need early intubation and ICU transfer. | Either way, let's watch closely for any signs of swelling.
+    swap23: The fire's out — now let's assess for airway burns and inhalation injury. | If you see those, we may need early intubation and ICU transfer. | For that, watch for soot, stridor, or facial swelling. | Either way, let's watch closely for any signs of swelling.
+    swap34: The fire's out — now let's assess for airway burns and inhalation injury. | For that, watch for soot, stridor, or facial swelling. | Either way, let's watch closely for any signs of swelling. | If you see those, we may need early intubation and ICU transfer.
