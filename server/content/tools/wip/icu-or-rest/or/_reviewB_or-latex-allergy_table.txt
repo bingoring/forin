@@ -1,0 +1,1824 @@
+
+######## S0 라텍스 알레르기 문진 | role=patient persona=Sandra Pruitt/45y / Female/neutral acuity=routine
+   tagline: I break out in hives whenever I touch rubber gloves — does that count as an allergy? | brief: 환자의 라텍스 알레르기 여부를 문진으로 확인하고 반응 양상을 파악하세요.
+[0.0] Tell me what happens when you touch latex.  || 라텍스를 만지면 어떻게 되는지 말씀해 주세요. (20)  tag=증상 묻기 icon=speech  kind=sf 
+     D1: 라텍스를 만지면 어떻게 되는지 종이에 적어 주세요. (22)
+     D2: 라텍스는 장갑과 풍선에도 흔히 쓰여요. (17)
+     why: Tell me로 시작하는 열린 질문이라 환자가 반응을 자기 말로 길게 설명할 수 있어요.
+     B* Tell me what happens when you touch [latex].
+     B  Tell me what happens when you touch [nitrile].
+     B  Tell me what happens when you touch [silicone].
+     B  Tell me what happens when you touch [vinyl].
+     chunks: Tell me / what happens / when you touch / latex / .   decoy=<when you wash>
+       ~0: WHEN YOU WASH what happens when you touch latex .
+       ~1: Tell me WHEN YOU WASH when you touch latex .
+       ~2: Tell me what happens WHEN YOU WASH latex .
+       ~3: Tell me what happens when you touch WHEN YOU WASH .
+[0.1] Do your hands turn red or itchy in rubber gloves?  || 고무장갑을 끼면 손이 빨개지거나 가려우세요? (20)  tag=증상 확인 icon=magnify  kind=ss 
+     D1: 고무장갑을 끼면 손이 빨개지거나 가려운 걸 적어 두셨어요? (25)
+     D2: 고무장갑을 끼면 손이 빨개지거나 가려운지 가족도 아세요? (25)
+     why: turn red or itchy로 피부 증상을 구체적으로 짚어 물어서 예·아니오로 답하기 쉬워요.
+     B  Do your hands turn red or [sweaty] in rubber gloves?
+     B* Do your hands turn red or [itchy] in rubber gloves?
+     B  Do your hands turn red or [numb] in rubber gloves?
+     B  Do your hands turn red or [cold] in rubber gloves?
+     chunks: Do / your hands / turn red or itchy / in rubber gloves / ?   decoy=<your arms>
+       ~0: YOUR ARMS your hands turn red or itchy in rubber gloves ?
+       ~1: Do YOUR ARMS turn red or itchy in rubber gloves ?
+       ~2: Do your hands YOUR ARMS in rubber gloves ?
+       ~3: Do your hands turn red or itchy YOUR ARMS ?
+[0.2] That definitely counts, and it's important we know.  || 그건 확실히 해당돼요, 저희가 아는 게 중요해요. (21)  tag=알레르기 인정 icon=check  kind=ss 
+     D1: 그건 확실히 해당돼요, 저희가 기억하는 게 중요해요. (23)
+     D2: 그건 확실히 해당돼요, 의사 선생님이 아는 게 중요해요. (24)
+     why: definitely와 it's important we know로 증상을 말해 준 것이 도움이 된다는 걸 분명히 해요.
+     B  That [rarely] counts, and it's important we know.
+     B  That [possibly] counts, and it's important we know.
+     B* That [definitely] counts, and it's important we know.
+     B  That [seldom] counts, and it's important we know.
+     chunks: That definitely counts, / and it's important / we know / .   decoy=<and it's lucky>
+       ~0: AND IT'S LUCKY and it's important we know .
+       ~1: That definitely counts, AND IT'S LUCKY we know .
+       ~2: That definitely counts, and it's important AND IT'S LUCKY .
+[0.3] Hives after touching latex are a real allergy sign.  || 라텍스를 만진 뒤 두드러기는 진짜 알레르기 징후예요. (23)  tag=징후 설명 icon=siren  kind=ff 진단 판정 문장 - 두드러기가 알레르기 징후인지 여부(판정)를 바꾸면 잘못된 안심. 참인 설명문으로 대체
+     D1: 두드러기는 피부에 붉게 도드라져 올라와요. (19)
+     D2: 라텍스는 고무나무 수액으로 만든 천연 재료예요. (21)
+     why: a real allergy sign에서 real이 '가벼운 피부 자극이 아니라'는 점을 강조해요.
+     B  Hives after touching latex are a real [infection] sign.
+     B  Hives after touching latex are a real [bleeding] sign.
+     B  Hives after touching latex are a real [fever] sign.
+     B* Hives after touching latex are a real [allergy] sign.
+     chunks: Hives / after touching latex / are a real / allergy sign / .   decoy=<after eating nuts>
+       ~0: AFTER EATING NUTS after touching latex are a real allergy sign .
+       ~1: Hives AFTER EATING NUTS are a real allergy sign .
+       ~2: Hives after touching latex AFTER EATING NUTS allergy sign .
+       ~3: Hives after touching latex are a real AFTER EATING NUTS .
+[0.4] I'll flag your chart as a latex allergy.  || 차트에 라텍스 알레르기로 표시할게요. (17)  tag=차트 표시 icon=pushpin  kind=sf 
+     D1: 손목 밴드에 라텍스 알레르기로 표시할게요. (19)
+     D2: 차트의 알레르기 항목은 맨 위에 올라와요. (18)
+     why: I'll flag로 지금 하려는 행동을 먼저 말해 환자가 표시 작업을 알고 안심해요.
+     B* I'll flag your chart as a [latex] allergy.
+     B  I'll flag your chart as a [nut] allergy.
+     B  I'll flag your chart as a [drug] allergy.
+     B  I'll flag your chart as a [food] allergy.
+     chunks: I'll flag / your chart / as a latex / allergy / .   decoy=<your bracelet>
+       ~0: YOUR BRACELET your chart as a latex allergy .
+       ~1: I'll flag YOUR BRACELET as a latex allergy .
+       ~2: I'll flag your chart YOUR BRACELET allergy .
+       ~3: I'll flag your chart as a latex YOUR BRACELET .
+[0.5] I'm noting the hives in your record too.  || 두드러기도 기록에 함께 남길게요. (15)  tag=기록 안내 icon=pencil  kind=sp 
+     D1: 복용 중인 약도 기록에 함께 남길게요. (16)
+     D2: 기록하기 전에 부위를 여쭤볼게요. (15)
+     why: too를 끝에 붙여 이미 말한 알레르기 표시에 증상도 더한다는 뜻을 전해요.
+     B  I'm noting the [cough] in your record too.
+     B* I'm noting the [hives] in your record too.
+     B  I'm noting the [nausea] in your record too.
+     B  I'm noting the [dizziness] in your record too.
+     chunks: I'm noting / the hives / in your record / too / .   decoy=<in your file>
+       ~0: IN YOUR FILE the hives in your record too .
+       ~1: I'm noting IN YOUR FILE in your record too .
+       ~2: I'm noting the hives IN YOUR FILE too .
+       ~3: I'm noting the hives in your record IN YOUR FILE .
+  ORDER ko=라텍스 알레르기 문진 4문장 순서 | tag=대화 흐름 | why=먼저 만졌을 때의 반응을 묻고, 증상을 구체적으로 확인한 뒤, 그 말이 중요하다고 알려 주고, 마지막으로 차트에 표시한다고 알려요.
+    1. Tell me what happens when you touch latex.  (라텍스를 만지면 어떻게 되는지 말씀해 주세요/질문/speech)
+    2. When that happens, do your hands turn red or itchy?  (그럴 때 손이 빨개지거나 가려우세요?/확인/magnify)
+    3. That definitely counts, and it's important we know.  (그건 확실히 해당돼요, 저희가 아는 게 중요해요/인정/check)
+    4. So I'll flag your chart as a latex allergy.  (그러니 차트에 라텍스 알레르기로 표시할게요/표시/pushpin)
+    swap12: When that happens, do your hands turn red or itchy? | Tell me what happens when you touch latex. | That definitely counts, and it's important we know. | So I'll flag your chart as a latex allergy.
+    swap23: Tell me what happens when you touch latex. | That definitely counts, and it's important we know. | When that happens, do your hands turn red or itchy? | So I'll flag your chart as a latex allergy.
+    swap34: Tell me what happens when you touch latex. | When that happens, do your hands turn red or itchy? | So I'll flag your chart as a latex allergy. | That definitely counts, and it's important we know.
+
+######## S1 라텍스 프리 환경 준비 | role=colleague persona=Tom Ellison/동료 간호사/neutral acuity=routine
+   tagline: This one's a latex allergy — let's set up the room latex-free before anything comes in. | brief: 라텍스 알레르기 환자를 위해 수술방을 latex-free 환경으로 준비하세요.
+[1.0] Let's stock only latex-free supplies in here.  || 여기는 라텍스 프리 물품만 비치합시다. (17)  tag=물품 비치 icon=board  kind=ss 
+     D1: 이 층 전체에 라텍스 프리 물품만 비치합시다. (19)
+     D2: 여기는 라텍스 프리 물품만 비치됐는지 봅시다. (20)
+     why: Let's...로 '우리'가 함께 하는 일로 말해 지시보다 협조 요청으로 들려요.
+     B  Let's stock only [single-use] supplies in here.
+     B  Let's stock only [boxed] supplies in here.
+     B* Let's stock only [latex-free] supplies in here.
+     B  Let's stock only [clean] supplies in here.
+     chunks: Let's stock / only latex-free / supplies / in here / .   decoy=<of every kind>
+       ~0: OF EVERY KIND only latex-free supplies in here .
+       ~1: Let's stock OF EVERY KIND supplies in here .
+       ~2: Let's stock only latex-free OF EVERY KIND in here .
+       ~3: Let's stock only latex-free supplies OF EVERY KIND .
+[1.1] Every glove box in this room needs to be latex-free.  || 이 방 안의 장갑 상자는 전부 라텍스 프리여야 해요. (21)  tag=범위 확인 icon=board  kind=ss 
+     D1: 이 구역 안의 장갑 상자는 전부 라텍스 프리여야 해요. (22)
+     D2: 이 방 안의 장갑 상자는 전부 라텍스 프리인지 제가 볼게요. (24)
+     why: Every ...가 주어라 예외 없이 전부라는 점이 분명하고, needs to be로 요구 조건을 말해요.
+     B  Every [suture] box in this room needs to be latex-free.
+     B  Every [syringe] box in this room needs to be latex-free.
+     B  Every [gown] box in this room needs to be latex-free.
+     B* Every [glove] box in this room needs to be latex-free.
+     chunks: Every glove box / in this room / needs to be / latex-free / .   decoy=<of sterile gloves>
+       ~0: OF STERILE GLOVES in this room needs to be latex-free .
+       ~1: Every glove box OF STERILE GLOVES needs to be latex-free .
+       ~2: Every glove box in this room OF STERILE GLOVES latex-free .
+       ~3: Every glove box in this room needs to be OF STERILE GLOVES .
+[1.2] I'll double-check the cart before we start.  || 시작하기 전에 카트를 다시 확인할게요. (17)  tag=사전 확인 icon=check  kind=pf 
+     D1: 시작하기 전에 확인할 사람을 정할게요. (17)
+     D2: 오늘 쓸 물품은 아래 선반에 나왔어요. (16)
+     why: before we start로 확인이 시작보다 앞선다는 순서를 밝히고, double-check은 한 번 더 본다는 뜻이에요.
+     B* I'll double-check the [cart] before we start.
+     B  I'll double-check the [drawer] before we start.
+     B  I'll double-check the [shelf] before we start.
+     B  I'll double-check the [cabinet] before we start.
+     chunks: I'll double-check / the cart / before we start / .   decoy=<the tray>
+       ~0: THE TRAY the cart before we start .
+       ~1: I'll double-check THE TRAY before we start .
+       ~2: I'll double-check the cart THE TRAY .
+[1.3] Everyone entering needs to know it's a latex case.  || 들어오는 사람마다 라텍스 케이스라는 걸 알아야 해요. (23)  tag=팀 공지 icon=bell  kind=sf 
+     D1: 들어오는 사람마다 라텍스 케이스라는 걸 복창해야 해요. (24)
+     D2: 들어오는 사람마다 입구에서 신발 덮개를 써야 해요. (22)
+     why: Everyone entering이 주어라 들어오는 모든 사람에게 해당된다는 범위가 분명해요.
+     B  Everyone entering needs to know it's a [trauma] case.
+     B* Everyone entering needs to know it's a [latex] case.
+     B  Everyone entering needs to know it's a [cardiac] case.
+     B  Everyone entering needs to know it's a [pediatric] case.
+     chunks: Everyone entering / needs to know / it's a latex / case / .   decoy=<needs to wear>
+       ~0: NEEDS TO WEAR needs to know it's a latex case .
+       ~1: Everyone entering NEEDS TO WEAR it's a latex case .
+       ~2: Everyone entering needs to know NEEDS TO WEAR case .
+       ~3: Everyone entering needs to know it's a latex NEEDS TO WEAR .
+[1.4] This case is latex-free from now on.  || 이 케이스는 지금부터 라텍스 프리예요. (17)  tag=환경 선언 icon=lock  kind=sf 
+     D1: 이 케이스는 지금부터 오전 첫 케이스예요. (18)
+     D2: 이 케이스는 어젯밤에 라텍스 프리로 잡혔어요. (20)
+     why: from now on으로 이 시점부터 계속 유지된다는 뜻을 분명히 해요.
+     B  This case is [closed] from now on.
+     B  This case is [delayed] from now on.
+     B* This case is [latex-free] from now on.
+     B  This case is [paused] from now on.
+     chunks: This case / is latex-free / from now on / .   decoy=<since this morning>
+       ~0: SINCE THIS MORNING is latex-free from now on .
+       ~1: This case SINCE THIS MORNING from now on .
+       ~2: This case is latex-free SINCE THIS MORNING .
+[1.5] I'll let the next team know before they come in.  || 다음 팀에게도 들어오기 전에 알려 줄게요. (18)  tag=다음 팀 공유 icon=handshake2  kind=pf 
+     D1: 다음 팀에게도 알리기 전에 케이스 순서부터 볼게요. (22)
+     D2: 다음 팀은 이 방을 오후에 쓸 예정이에요. (17)
+     why: before they come in으로 알림이 입장보다 앞서야 한다는 순서를 밝혀요.
+     B  I'll let the next [patient] know before they come in.
+     B  I'll let the next [doctor] know before they come in.
+     B  I'll let the next [family] know before they come in.
+     B* I'll let the next [team] know before they come in.
+     chunks: I'll let / the next team / know / before they come in / .   decoy=<by phone>
+       ~0: BY PHONE the next team know before they come in .
+       ~1: I'll let BY PHONE know before they come in .
+       ~2: I'll let the next team BY PHONE before they come in .
+       ~3: I'll let the next team know BY PHONE .
+  ORDER ko=라텍스 프리 준비 4문장 순서 | tag=대화 흐름 | why=알레르기를 알리며 방을 라텍스 프리로 정하고, 그 기준을 장갑 상자에 적용한 뒤, 시작 전에 점검하고, 준비가 끝나면 다음 팀에도 알려요.
+    1. This one's a latex allergy, so let's stock only latex-free supplies in here.  (라텍스 알레르기라서 여기는 라텍스 프리 물품만 비치합시다/기준/board)
+    2. That means every glove box in this room needs to be latex-free.  (그건 이 방 안의 장갑 상자가 전부 라텍스 프리여야 한다는 뜻이에요/적용/lock)
+    3. Before we start, I'll double-check the cart for all of that.  (시작하기 전에 그 모든 걸 카트에서 다시 확인할게요/점검/check)
+    4. Once the cart is checked, I'll let the next team know before they come in.  (카트 확인이 끝나면 다음 팀에게 들어오기 전에 알려 줄게요/공유/handshake2)
+    swap12: That means every glove box in this room needs to be latex-free. | This one's a latex allergy, so let's stock only latex-free supplies in here. | Before we start, I'll double-check the cart for all of that. | Once the cart is checked, I'll let the next team know before they come in.
+    swap23: This one's a latex allergy, so let's stock only latex-free supplies in here. | Before we start, I'll double-check the cart for all of that. | That means every glove box in this room needs to be latex-free. | Once the cart is checked, I'll let the next team know before they come in.
+    swap34: This one's a latex allergy, so let's stock only latex-free supplies in here. | That means every glove box in this room needs to be latex-free. | Once the cart is checked, I'll let the next team know before they come in. | Before we start, I'll double-check the cart for all of that.
+
+######## S2 라텍스 프리 장갑 사용 | role=colleague persona=Grace Han/동료 간호사/neutral acuity=routine
+   tagline: Grab the nitrile gloves for this case — no latex on the field at all. | brief: 라텍스 프리 대체 장갑을 준비해 수술팀 전체가 사용하도록 확인하세요.
+[2.0] These are nitrile, latex-free gloves.  || 이건 니트릴 재질의 라텍스 프리 장갑이에요. (19)  tag=재질 안내 icon=bandage  kind=sf 
+     D1: 이건 니트릴 재질의 라텍스 프리 중간 사이즈예요. (21)
+     D2: 이건 오늘 새로 들어온 라텍스 프리 장갑이에요. (20)
+     why: nitrile, latex-free로 재질과 라텍스 여부를 함께 말해 상대가 바로 안전한 장갑임을 알아요.
+     B* These are nitrile, latex-free [gloves].
+     B  These are nitrile, latex-free [drapes].
+     B  These are nitrile, latex-free [gowns].
+     B  These are nitrile, latex-free [covers].
+     chunks: These are nitrile, / latex-free / gloves / .   decoy=<for sterile use>
+       ~0: FOR STERILE USE latex-free gloves .
+       ~1: These are nitrile, FOR STERILE USE gloves .
+       ~2: These are nitrile, latex-free FOR STERILE USE .
+[2.1] Make sure every glove box in here is latex-free.  || 여기 장갑 상자가 전부 라텍스 프리인지 확인해 주세요. (23)  tag=확인 요청 icon=check  kind=pw 
+     D1: 여기 장갑 상자가 전부 라텍스 프리인지 확인할 사람을 정할게요. (27)
+     D2: 여기 장갑 상자가 전부 라텍스 프리인지 두 번 확인해 주세요. (25)
+     why: Make sure로 결과를 책임지고 확인해 달라는 요청이라 단순 부탁보다 무게가 있어요.
+     B  Make sure every [needle] box in here is latex-free.
+     B* Make sure every [glove] box in here is latex-free.
+     B  Make sure every [sponge] box in here is latex-free.
+     B  Make sure every [blade] box in here is latex-free.
+     chunks: Make sure / every glove box / in here / is latex-free / .   decoy=<at the door>
+       ~0: AT THE DOOR every glove box in here is latex-free .
+       ~1: Make sure AT THE DOOR in here is latex-free .
+       ~2: Make sure every glove box AT THE DOOR is latex-free .
+       ~3: Make sure every glove box in here AT THE DOOR .
+[2.2] I'll pull any latex gloves off the field.  || 라텍스 장갑은 필드에서 전부 빼낼게요. (17)  tag=제거 알림 icon=run  kind=pw 
+     D1: 라텍스 장갑을 빼내러 필드로 갈게요. (16)
+     D2: 라텍스 장갑은 필드와 카트에서 전부 빼낼게요. (20)
+     why: I'll pull로 직접 하겠다고 말하고, any를 써서 하나도 남기지 않겠다는 범위를 밝혀요.
+     B  I'll pull any latex gloves off the [floor].
+     B  I'll pull any latex gloves off the [wall].
+     B* I'll pull any latex gloves off the [field].
+     B  I'll pull any latex gloves off the [bed].
+     chunks: I'll pull / any latex gloves / off the field / .   decoy=<from the box>
+       ~0: FROM THE BOX any latex gloves off the field .
+       ~1: I'll pull FROM THE BOX off the field .
+       ~2: I'll pull any latex gloves FROM THE BOX .
+[2.3] Can everyone confirm their gloves are nitrile before we start?  || 시작 전에 다들 장갑이 니트릴인지 확인해 줄래요? (21)  tag=확인 질문 icon=handshake2  kind=ss 
+     D1: 시작 전에 다들 장갑이 니트릴인지 한 명씩 확인해 줄래요? (24)
+     D2: 시작 전에 다들 장갑이 니트릴인지 상자에 표시해 줄래요? (24)
+     why: Can everyone...?으로 부탁을 질문 꼴로 건네 팀 전체가 각자 답하기 쉽고, before we start가 시점을 정해요.
+     B  Can everyone confirm their gloves are [powdered] before we start?
+     B  Can everyone confirm their gloves are [damp] before we start?
+     B  Can everyone confirm their gloves are [loose] before we start?
+     B* Can everyone confirm their gloves are [nitrile] before we start?
+     chunks: Can everyone confirm / their gloves / are nitrile / before we start / ?   decoy=<their sizes>
+       ~0: THEIR SIZES their gloves are nitrile before we start ?
+       ~1: Can everyone confirm THEIR SIZES are nitrile before we start ?
+       ~2: Can everyone confirm their gloves THEIR SIZES before we start ?
+       ~3: Can everyone confirm their gloves are nitrile THEIR SIZES ?
+[2.4] I checked the box, and it's labeled latex-free.  || 상자를 확인했는데 라텍스 프리라고 표시돼 있어요. (22)  tag=상태 보고 icon=magnify  kind=ss 
+     D1: 상자를 확인했는데 라텍스 프리 표시가 지워져 있어요. (23)
+     D2: 상자를 확인했는데 라텍스 프리라고 표시된 건 하나뿐이에요. (26)
+     why: I checked와 현재형 it's labeled를 이어 확인한 일과 지금 상태를 나눠 말해요.
+     B* I [checked] the box, and it's labeled latex-free.
+     B  I [counted] the box, and it's labeled latex-free.
+     B  I [moved] the box, and it's labeled latex-free.
+     B  I [opened] the box, and it's labeled latex-free.
+     chunks: I checked / the box, / and it's labeled / latex-free / .   decoy=<and it's sealed>
+       ~0: AND IT'S SEALED the box, and it's labeled latex-free .
+       ~1: I checked AND IT'S SEALED and it's labeled latex-free .
+       ~2: I checked the box, AND IT'S SEALED latex-free .
+       ~3: I checked the box, and it's labeled AND IT'S SEALED .
+[2.5] Every glove on this cart is nitrile now.  || 이 카트 위 장갑은 이제 전부 니트릴이에요. (18)  tag=상태 보고 icon=check  kind=ss 
+     D1: 이 카트 위 장갑은 이제 거의 다 니트릴이에요. (19)
+     D2: 이 카트 위 장갑은 이제 니트릴로 바꾸는 중이에요. (21)
+     why: Every glove on...is로 카트 위 전체의 현재 상태를 한 문장으로 요약해 줘요.
+     B  Every glove on this [shelf] is nitrile now.
+     B* Every glove on this [cart] is nitrile now.
+     B  Every glove on this [tray] is nitrile now.
+     B  Every glove on this [table] is nitrile now.
+     chunks: Every glove / on this cart / is nitrile / now / .   decoy=<on this shelf>
+       ~0: ON THIS SHELF on this cart is nitrile now .
+       ~1: Every glove ON THIS SHELF is nitrile now .
+       ~2: Every glove on this cart ON THIS SHELF now .
+       ~3: Every glove on this cart is nitrile ON THIS SHELF .
+  ORDER ko=라텍스 프리 장갑 준비 4문장 순서 | tag=대화 흐름 | why=재질을 먼저 알리고, 상자를 확인해 달라고 요청한 뒤, 라텍스 장갑을 필드에서 빼내고, 다들 니트릴인지 확인해 달라고 해요.
+    1. These are nitrile, latex-free gloves.  (이건 니트릴 재질의 라텍스 프리 장갑이에요/안내/bandage)
+    2. Make sure every glove box in here is the same kind.  (여기 장갑 상자가 전부 같은 종류인지 확인해 주세요/요청/check)
+    3. I'll pull any latex gloves off the field that don't match.  (맞지 않는 라텍스 장갑은 필드에서 전부 빼낼게요/제거/run)
+    4. With that done, can everyone confirm their gloves are nitrile before we start?  (그게 끝나면 시작 전에 다들 장갑이 니트릴인지 확인해 줄래요?/확인/handshake2)
+    swap12: Make sure every glove box in here is the same kind. | These are nitrile, latex-free gloves. | I'll pull any latex gloves off the field that don't match. | With that done, can everyone confirm their gloves are nitrile before we start?
+    swap23: These are nitrile, latex-free gloves. | I'll pull any latex gloves off the field that don't match. | Make sure every glove box in here is the same kind. | With that done, can everyone confirm their gloves are nitrile before we start?
+    swap34: These are nitrile, latex-free gloves. | Make sure every glove box in here is the same kind. | With that done, can everyone confirm their gloves are nitrile before we start? | I'll pull any latex gloves off the field that don't match.
+
+######## S3 라텍스 함유 물품 파악 | role=colleague persona=Nathan Reed/동료 간호사/neutral acuity=routine
+   tagline: Let's go through the tray — I want to know which of these still have latex in them. | brief: 수술에 쓰일 물품 중 라텍스 함유 여부를 하나씩 확인해 걸러내세요.
+[3.0] Check the packaging for latex content.  || 포장에서 라텍스 성분을 확인해 주세요. (17)  tag=성분 확인 icon=magnify  kind=pf 
+     D1: 라텍스 성분을 확인하기 전에 손부터 씻으세요. (20)
+     D2: 포장에는 제조사와 유통기한도 찍혀요. (17)
+     why: Check로 시작하는 명령형이라 짧고 직접적이며, for latex content가 확인할 대상을 정확히 짚어요.
+     B  Check the packaging for [sodium] content.
+     B  Check the packaging for [alcohol] content.
+     B* Check the packaging for [latex] content.
+     B  Check the packaging for [sugar] content.
+     chunks: Check / the packaging / for latex content / .   decoy=<on the counter>
+       ~0: ON THE COUNTER the packaging for latex content .
+       ~1: Check ON THE COUNTER for latex content .
+       ~2: Check the packaging ON THE COUNTER .
+[3.1] This tourniquet is latex — let's swap it out.  || 이 지혈대는 라텍스예요 — 교체합시다. (17)  tag=교체 제안 icon=redo  kind=pf 
+     D1: 이 지혈대는 라텍스예요 — 교체품부터 찾읍시다. (21)
+     D2: 이 지혈대는 팔 위쪽에 감아서 써요. (15)
+     why: Let's...로 같이 하자는 제안 꼴이라 지시보다 부드럽고, swap it out은 새것으로 바꿔 끼운다는 뜻이에요.
+     B  This [clamp] is latex — let's swap it out.
+     B  This [retractor] is latex — let's swap it out.
+     B  This [scalpel] is latex — let's swap it out.
+     B* This [tourniquet] is latex — let's swap it out.
+     chunks: This tourniquet / is latex / — let's swap / it out / .   decoy=<is reusable>
+       ~0: IS REUSABLE is latex — let's swap it out .
+       ~1: This tourniquet IS REUSABLE — let's swap it out .
+       ~2: This tourniquet is latex IS REUSABLE it out .
+       ~3: This tourniquet is latex — let's swap IS REUSABLE .
+[3.2] I'll set aside anything we're unsure about.  || 확신 없는 건 전부 따로 빼 둘게요. (14)  tag=따로 두기 icon=pushpin  kind=pf 
+     D1: 빼 두러 바구니를 가져올게요. (13)
+     D2: 빼 둔 물품은 케이스 후 정리해요. (14)
+     why: set aside는 버리는 게 아니라 일단 옆으로 치워 둔다는 뜻이고, anything으로 범위를 넓게 잡아요.
+     B* I'll set aside anything we're [unsure] about.
+     B  I'll set aside anything we're [angry] about.
+     B  I'll set aside anything we're [curious] about.
+     B  I'll set aside anything we're [excited] about.
+     chunks: I'll set aside / anything / we're unsure about / .   decoy=<on the back table>
+       ~0: ON THE BACK TABLE anything we're unsure about .
+       ~1: I'll set aside ON THE BACK TABLE we're unsure about .
+       ~2: I'll set aside anything ON THE BACK TABLE .
+[3.3] The catheter's packaging shows latex content too.  || 카테터 포장에도 라텍스 성분이 표시돼 있어요. (20)  tag=상태 보고 icon=magnify  kind=ss 
+     D1: 카테터 포장에는 성분 표시가 아예 없어요. (18)
+     D2: 카테터 포장의 성분 표시가 흐려서 읽을 수 없어요. (21)
+     why: shows ... too의 too가 앞서 확인한 물품에 더해 이것도 같은 문제라는 점을 알려 줘요.
+     B  The catheter's packaging shows [silicone] content too.
+     B* The catheter's packaging shows [latex] content too.
+     B  The catheter's packaging shows [plastic] content too.
+     B  The catheter's packaging shows [nickel] content too.
+     chunks: The catheter's packaging / shows latex content / too / .   decoy=<on the box>
+       ~0: ON THE BOX shows latex content too .
+       ~1: The catheter's packaging ON THE BOX too .
+       ~2: The catheter's packaging shows latex content ON THE BOX .
+[3.4] Let's swap out anything with a latex label.  || 라텍스 라벨이 붙은 건 전부 교체합시다. (17)  tag=교체 제안 icon=redo  kind=wp 
+     D1: 라텍스나 경고 라벨이 붙은 건 전부 교체합시다. (20)
+     D2: 교체할 라벨 붙은 건 전부 모읍시다. (15)
+     why: anything with a latex label처럼 with로 조건을 붙여 어떤 물품을 바꿀지 기준을 말해요.
+     B  Let's [sort] out anything with a latex label.
+     B  Let's [test] out anything with a latex label.
+     B* Let's [swap] out anything with a latex label.
+     B  Let's [scan] out anything with a latex label.
+     chunks: Let's swap out / anything / with a latex label / .   decoy=<from the cart>
+       ~0: FROM THE CART anything with a latex label .
+       ~1: Let's swap out FROM THE CART with a latex label .
+       ~2: Let's swap out anything FROM THE CART .
+[3.5] I'll pull this one and check the next item.  || 이건 빼내고 다음 물품을 확인할게요. (16)  tag=진행 알림 icon=run  kind=ss 
+     D1: 이건 빼내고 나서 새 물품을 가져올게요. (17)
+     D2: 이건 빼내고 다음 카트를 확인할게요. (16)
+     why: pull this one과 check the next item을 and로 이어 한 번에 할 두 동작을 순서대로 말해요.
+     B  I'll pull this one and check the [last] item.
+     B  I'll pull this one and check the [same] item.
+     B  I'll pull this one and check the [first] item.
+     B* I'll pull this one and check the [next] item.
+     chunks: I'll pull / this one / and check / the next item / .   decoy=<and call the vendor>
+       ~0: AND CALL THE VENDOR this one and check the next item .
+       ~1: I'll pull AND CALL THE VENDOR and check the next item .
+       ~2: I'll pull this one AND CALL THE VENDOR the next item .
+       ~3: I'll pull this one and check AND CALL THE VENDOR .
+  ORDER ko=물품 확인 4문장 순서 | tag=대화 흐름 | why=포장을 확인하자고 말하고, 라텍스가 나온 물품을 알리고, 그것을 빼면서 다음 물품으로 넘어가고, 확신 없는 건 따로 둬요.
+    1. Let's check the packaging on this tray for latex content.  (이 트레이 포장에서 라텍스 성분을 확인합시다/확인/magnify)
+    2. This catheter's packaging shows latex content.  (이 카테터 포장에는 라텍스 성분이 표시돼 있어요/발견/siren)
+    3. I'll pull this one and check the next item.  (이건 빼내고 다음 물품을 확인할게요/제거/run)
+    4. After that, I'll set aside anything we're unsure about.  (그 뒤 확신 없는 건 전부 따로 빼 둘게요/보류/pushpin)
+    swap12: This catheter's packaging shows latex content. | Let's check the packaging on this tray for latex content. | I'll pull this one and check the next item. | After that, I'll set aside anything we're unsure about.
+    swap23: Let's check the packaging on this tray for latex content. | I'll pull this one and check the next item. | This catheter's packaging shows latex content. | After that, I'll set aside anything we're unsure about.
+    swap34: Let's check the packaging on this tray for latex content. | This catheter's packaging shows latex content. | After that, I'll set aside anything we're unsure about. | I'll pull this one and check the next item.
+
+######## S4 알레르기 경고 표지 | role=colleague persona=Olivia Frost/동료 간호사/neutral acuity=routine
+   tagline: Let's post the latex allergy sign on the door so nobody brings latex in by mistake. | brief: 라텍스 알레르기 경고 표지를 부착해 팀 전체가 인지하도록 하세요.
+[4.0] The latex allergy sign goes on the door.  || 라텍스 알레르기 표지는 문에 붙여요. (16)  tag=표지 위치 icon=pushpin  kind=wf 
+     D1: 라텍스 알레르기 표지는 문과 벽에 붙여요. (18)
+     D2: 라텍스 알레르기 표지는 빨간 글씨예요. (17)
+     why: goes on the door로 표지의 고정된 자리를 말해 누가 봐도 어디 붙일지 분명해요.
+     B* The latex [allergy] sign goes on the door.
+     B  The latex [fire] sign goes on the door.
+     B  The latex [exit] sign goes on the door.
+     B  The latex [visitor] sign goes on the door.
+     chunks: The latex allergy sign / goes on / the door / .   decoy=<in the hall>
+       ~0: IN THE HALL goes on the door .
+       ~1: The latex allergy sign IN THE HALL the door .
+       ~2: The latex allergy sign goes on IN THE HALL .
+[4.1] This alerts anyone coming in to the room.  || 이건 방에 들어오는 누구에게든 알려 줘요. (18)  tag=표지 기능 icon=bell  kind=ss 
+     D1: 이건 방에 들어오는 누구에게든 시간을 알려 줘요. (21)
+     D2: 이건 방에 들어오는 누구에게든 길을 알려 줘요. (20)
+     why: alerts anyone으로 표지가 사람을 향해 하는 일을 한 동사로 설명해요.
+     B  This [greets] anyone coming in to the room.
+     B* This [alerts] anyone coming in to the room.
+     B  This [blocks] anyone coming in to the room.
+     B  This [hides] anyone coming in to the room.
+     chunks: This alerts / anyone coming in / to the room / .   decoy=<from the hallway>
+       ~0: FROM THE HALLWAY anyone coming in to the room .
+       ~1: This alerts FROM THE HALLWAY to the room .
+       ~2: This alerts anyone coming in FROM THE HALLWAY .
+[4.2] I'll also note it on the whiteboard.  || 화이트보드에도 함께 적어 둘게요. (15)  tag=추가 표시 icon=pencil  kind=sf 
+     D1: 게시판에도 함께 적어 둘게요. (13)
+     D2: 화이트보드는 입구 옆 벽에 걸려요. (15)
+     why: also로 이미 하는 일에 하나를 더한다는 뜻을 밝히고, note it은 간단히 적어 둔다는 가벼운 말이에요.
+     B  I'll also [hide] it on the whiteboard.
+     B  I'll also [move] it on the whiteboard.
+     B* I'll also [note] it on the whiteboard.
+     B  I'll also [erase] it on the whiteboard.
+     chunks: I'll also / note it / on the whiteboard / .   decoy=<on a sticky note>
+       ~0: ON A STICKY NOTE note it on the whiteboard .
+       ~1: I'll also ON A STICKY NOTE on the whiteboard .
+       ~2: I'll also note it ON A STICKY NOTE .
+[4.3] Please read the sign before you come in.  || 들어오기 전에 표지를 읽어 주세요. (15)  tag=읽기 요청 icon=board  kind=pf 
+     D1: 표지를 읽을 수 있게 불을 켜 주세요. (15)
+     D2: 표지는 문 바깥쪽에 붙어요. (12)
+     why: Please read ... before ...로 요청과 시점을 한 문장에 담아 정중하게 말해요.
+     B  Please [wipe] the sign before you come in.
+     B  Please [move] the sign before you come in.
+     B  Please [copy] the sign before you come in.
+     B* Please [read] the sign before you come in.
+     chunks: Please read / the sign / before you come in / .   decoy=<to the nurse>
+       ~0: TO THE NURSE the sign before you come in .
+       ~1: Please read TO THE NURSE before you come in .
+       ~2: Please read the sign TO THE NURSE .
+[4.4] I'm putting the sign on the door right now.  || 지금 바로 문에 표지를 붙일게요. (14)  tag=진행 알림 icon=play  kind=ss 
+     D1: 표지를 붙일 테이프를 챙길게요. (14)
+     D2: 지금 바로 벽에 표지를 붙일게요. (14)
+     why: I'm putting처럼 진행형을 쓰면 지금 하는 중이라는 점이 곁의 사람에게 바로 전달돼요.
+     B* I'm [putting] the sign on the door right now.
+     B  I'm [printing] the sign on the door right now.
+     B  I'm [painting] the sign on the door right now.
+     B  I'm [pulling] the sign on the door right now.
+     chunks: I'm putting / the sign / on the door / right now / .   decoy=<on the wall>
+       ~0: ON THE WALL the sign on the door right now .
+       ~1: I'm putting ON THE WALL on the door right now .
+       ~2: I'm putting the sign ON THE WALL right now .
+       ~3: I'm putting the sign on the door ON THE WALL .
+[4.5] The whiteboard also shows today's latex case.  || 화이트보드에도 오늘의 라텍스 케이스가 표시돼요. (22)  tag=상태 안내 icon=board  kind=ss 
+     D1: 화이트보드에도 오늘의 첫 케이스가 표시돼요. (20)
+     D2: 화이트보드에도 오늘의 청소 일정이 표시돼요. (20)
+     why: also로 표지 말고도 한 곳이 더 있다는 걸 알려 주고, today's는 오늘 한정이라는 뜻이에요.
+     B  The whiteboard also shows today's [spine] case.
+     B* The whiteboard also shows today's [latex] case.
+     B  The whiteboard also shows today's [eye] case.
+     B  The whiteboard also shows today's [hand] case.
+     chunks: The whiteboard / also shows / today's latex case / .   decoy=<tomorrow's>
+       ~0: TOMORROW'S also shows today's latex case .
+       ~1: The whiteboard TOMORROW'S today's latex case .
+       ~2: The whiteboard also shows TOMORROW'S .
+  ORDER ko=경고 표지 4문장 순서 | tag=대화 흐름 | why=표지를 문에 붙이고, 그 표지의 역할을 설명하고, 같은 내용을 화이트보드에 적고, 들어오는 사람에게 둘 다 읽어 달라고 해요.
+    1. I'm putting the latex allergy sign on the door right now.  (지금 바로 문에 라텍스 알레르기 표지를 붙일게요/부착/play)
+    2. That alerts anyone coming in to the room.  (그건 방에 들어오는 누구에게든 알려 줘요/설명/bell)
+    3. I'll note the same warning on the whiteboard for everyone inside.  (안에 있는 모두를 위해 같은 경고를 화이트보드에 적어 둘게요/기록/pencil)
+    4. Please read both before you come in.  (들어오기 전에 둘 다 읽어 주세요/요청/board)
+    swap12: That alerts anyone coming in to the room. | I'm putting the latex allergy sign on the door right now. | I'll note the same warning on the whiteboard for everyone inside. | Please read both before you come in.
+    swap23: I'm putting the latex allergy sign on the door right now. | I'll note the same warning on the whiteboard for everyone inside. | That alerts anyone coming in to the room. | Please read both before you come in.
+    swap34: I'm putting the latex allergy sign on the door right now. | That alerts anyone coming in to the room. | Please read both before you come in. | I'll note the same warning on the whiteboard for everyone inside.
+
+######## S5 아침 첫 케이스 배정 | role=patient persona=Gary Lund/54y / Male/neutral acuity=routine
+   tagline: They told me I'm scheduled first thing in the morning — is that because of my latex allergy? | brief: 라텍스 알레르기 환자를 아침 첫 수술로 배정하는 이유를 환자에게 설명하세요.
+[5.0] Being first lowers latex particles in the air.  || 첫 순서가 되면 공기 중 라텍스 입자가 줄어요. (19)  tag=이유 설명 icon=bulb  kind=ff 이유 설명 문장 - 공기 중 라텍스 입자가 줄어든다는 핵심 이유를 바꾸거나 반대로 말하면 잘못된 안내가 됨. 같은 형태의 참인 말로 대체
+     D1: 첫 순서가 되면 병실에서 기다리는 시간이 줄어요. (21)
+     D2: 첫 순서가 되면 대기실 안 소음이 가장 줄어요. (19)
+     why: Being first처럼 동명사를 주어로 써서 '첫 순서가 되는 것' 자체가 이유임을 한 문장에 담아요.
+     B  Being first lowers [pollen] particles in the air.
+     B  Being first lowers [smoke] particles in the air.
+     B* Being first lowers [latex] particles in the air.
+     B  Being first lowers [steam] particles in the air.
+     chunks: Being first / lowers latex particles / in the air / .   decoy=<in the lobby>
+       ~0: IN THE LOBBY lowers latex particles in the air .
+       ~1: Being first IN THE LOBBY in the air .
+       ~2: Being first lowers latex particles IN THE LOBBY .
+[5.1] The room is cleanest at the start of the day.  || 방은 하루가 시작될 때 가장 깨끗해요. (16)  tag=이유 설명 icon=bulb  kind=ss 
+     D1: 방은 하루가 시작될 때 가장 조용해요. (16)
+     D2: 방은 하루가 시작될 때 가장 서늘해요. (16)
+     why: 최상급 cleanest와 at the start로 어느 시점이 가장 좋은지 비교해서 알려요.
+     B  The room is [quietest] at the start of the day.
+     B  The room is [coldest] at the start of the day.
+     B  The room is [brightest] at the start of the day.
+     B* The room is [cleanest] at the start of the day.
+     chunks: The room / is cleanest / at the start / of the day / .   decoy=<of the week>
+       ~0: OF THE WEEK is cleanest at the start of the day .
+       ~1: The room OF THE WEEK at the start of the day .
+       ~2: The room is cleanest OF THE WEEK of the day .
+       ~3: The room is cleanest at the start OF THE WEEK .
+[5.2] This is an extra step to keep you safe.  || 이건 환자분을 안전하게 지키기 위한 추가 단계예요. (22)  tag=안심 안내 icon=shield  kind=ss 
+     D1: 이건 환자분을 편안하게 모시기 위한 추가 단계예요. (22)
+     D2: 이건 환자분을 안전하게 지키기 위한 추가 서류예요. (22)
+     why: extra step으로 번거롭지만 환자를 위한 일이라는 점을 먼저 인정해서 이해를 구해요.
+     B* This is an [extra] step to keep you safe.
+     B  This is an [final] step to keep you safe.
+     B  This is an [short] step to keep you safe.
+     B  This is an [simple] step to keep you safe.
+     chunks: This is / an extra step / to keep you / safe / .   decoy=<for the surgeon>
+       ~0: FOR THE SURGEON an extra step to keep you safe .
+       ~1: This is FOR THE SURGEON to keep you safe .
+       ~2: This is an extra step FOR THE SURGEON safe .
+       ~3: This is an extra step to keep you FOR THE SURGEON .
+[5.3] We schedule latex allergies first thing every morning.  || 라텍스 알레르기는 매일 아침 가장 먼저 일정을 잡아요. (23)  tag=일정 안내 icon=calendar  kind=ss 
+     D1: 당뇨 환자는 매일 아침 가장 먼저 일정을 잡아야 해요. (22)
+     D2: 라텍스 알레르기는 매일 아침 가장 먼저 상담을 잡아요. (23)
+     why: first thing은 '다른 일보다 먼저'라는 관용 표현이라 아침 첫 일정이라는 뜻을 짧게 전해요.
+     B  We schedule latex [infections] first thing every morning.
+     B* We schedule latex [allergies] first thing every morning.
+     B  We schedule latex [fractures] first thing every morning.
+     B  We schedule latex [tumors] first thing every morning.
+     chunks: We schedule / latex allergies / first thing / every morning / .   decoy=<for the staff>
+       ~0: FOR THE STAFF latex allergies first thing every morning .
+       ~1: We schedule FOR THE STAFF first thing every morning .
+       ~2: We schedule latex allergies FOR THE STAFF every morning .
+       ~3: We schedule latex allergies first thing FOR THE STAFF .
+[5.4] Latex dust settles overnight, so morning is safest for you.  || 라텍스 먼지는 밤새 가라앉아서 아침이 가장 안전해요. (23)  tag=이유 설명 icon=bulb  kind=ss 
+     D1: 라텍스 먼지는 밤새 가라앉아서 아침이 가장 조용해요. (23)
+     D2: 라텍스 먼지는 밤새 가라앉아서 아침이 가장 한가해요. (23)
+     why: so로 앞의 이유와 뒤의 결론을 이어 먼지가 가라앉는다는 근거가 왜 아침 일정으로 이어지는지 보여 줘요.
+     B  Latex dust [rises] overnight, so morning is safest for you.
+     B  Latex dust [floats] overnight, so morning is safest for you.
+     B* Latex dust [settles] overnight, so morning is safest for you.
+     B  Latex dust [spreads] overnight, so morning is safest for you.
+     chunks: Latex dust settles overnight, / so morning / is safest / for you / .   decoy=<for them>
+       ~0: FOR THEM so morning is safest for you .
+       ~1: Latex dust settles overnight, FOR THEM is safest for you .
+       ~2: Latex dust settles overnight, so morning FOR THEM for you .
+       ~3: Latex dust settles overnight, so morning is safest FOR THEM .
+[5.5] Thank you for trusting us with this extra step.  || 이 추가 단계를 믿고 따라 주셔서 감사해요. (18)  tag=감사 icon=star  kind=ss 
+     D1: 이 추가 단계를 기다려 주셔서 감사해요. (17)
+     D2: 이 추가 서류를 작성해 주셔서 감사해요. (17)
+     why: Thank you for -ing us는 상대가 해 준 행동을 짚어 감사하는 꼴이라 협조에 대한 인사로 자연스러워요.
+     B  Thank you for trusting us with this [quick] step.
+     B  Thank you for trusting us with this [long] step.
+     B  Thank you for trusting us with this [big] step.
+     B* Thank you for trusting us with this [extra] step.
+     chunks: Thank you / for trusting us / with this extra / step / .   decoy=<for waiting>
+       ~0: FOR WAITING for trusting us with this extra step .
+       ~1: Thank you FOR WAITING with this extra step .
+       ~2: Thank you for trusting us FOR WAITING step .
+       ~3: Thank you for trusting us with this extra FOR WAITING .
+  ORDER ko=첫 케이스 배정 설명 4문장 순서 | tag=대화 흐름 | why=일정 규칙을 먼저 말하고, 그 이유를 이어 설명하고, 그래서 얻는 이점을 말한 뒤, 협조에 감사해요.
+    1. We schedule latex allergies first thing every morning.  (라텍스 알레르기는 매일 아침 가장 먼저 일정을 잡아요/규칙/calendar)
+    2. That's because latex dust settles overnight.  (라텍스 먼지는 밤새 가라앉기 때문이에요/이유/bulb)
+    3. So being first lowers latex particles in the air.  (그래서 첫 순서가 되면 공기 중 라텍스 입자가 줄어요/이점/shield)
+    4. Thank you for trusting us with this extra step.  (이 추가 단계를 믿고 따라 주셔서 감사해요/감사/star)
+    swap12: That's because latex dust settles overnight. | We schedule latex allergies first thing every morning. | So being first lowers latex particles in the air. | Thank you for trusting us with this extra step.
+    swap23: We schedule latex allergies first thing every morning. | So being first lowers latex particles in the air. | That's because latex dust settles overnight. | Thank you for trusting us with this extra step.
+    swap34: We schedule latex allergies first thing every morning. | That's because latex dust settles overnight. | Thank you for trusting us with this extra step. | So being first lowers latex particles in the air.
+
+######## S6 과일 교차반응 식품력 | role=patient persona=Beth Callahan/42y / Female/worried acuity=routine
+   tagline: Now that you mention it, bananas and avocado make my mouth itch — is that related? | brief: 라텍스-과일 교차반응 가능성을 식품력으로 사정해 알레르기 위험을 평가하세요.
+[6.0] Banana and avocado can cross-react with latex.  || 바나나와 아보카도는 라텍스와 교차반응할 수 있어요. (23)  tag=교차반응 icon=lab  kind=ff 교차반응 설명 문장 - 예로 든 음식(바나나·아보카도)을 다른 음식으로 바꾸면 끌어낼 정보가 바뀌므로 같은 음식에 관한 참인 말로 대체
+     D1: 바나나와 아보카도는 둘 다 껍질을 벗겨 먹는 과일이에요. (24)
+     D2: 바나나와 아보카도는 열대 지방에서 많이 길러요. (21)
+     why: can cross-react처럼 can을 써서 반드시 그런 건 아니지만 가능성이 있다는 정도로 말해요.
+     B* Banana and avocado can cross-react with [latex].
+     B  Banana and avocado can cross-react with [plastic].
+     B  Banana and avocado can cross-react with [water].
+     B  Banana and avocado can cross-react with [soap].
+     chunks: Banana and avocado / can cross-react / with latex / .   decoy=<can ripen>
+       ~0: CAN RIPEN can cross-react with latex .
+       ~1: Banana and avocado CAN RIPEN with latex .
+       ~2: Banana and avocado can cross-react CAN RIPEN .
+[6.1] Tell me about any other foods that bother you.  || 불편하게 만드는 다른 음식이 있으면 말씀해 주세요. (22)  tag=식품력 묻기 icon=magnify  kind=ss 
+     D1: 불편하게 만드는 다른 음식이 있으면 적어 주세요. (21)
+     D2: 불편하게 만드는 다른 음식이 있으면 표시해 주세요. (22)
+     why: Tell me about any other ...로 열린 요청을 해서 환자가 떠오르는 것을 자유롭게 말하게 해요.
+     B  Tell me about any other [drinks] that bother you.
+     B* Tell me about any other [foods] that bother you.
+     B  Tell me about any other [pets] that bother you.
+     B  Tell me about any other [smells] that bother you.
+     chunks: Tell me / about / any other foods / that bother you / .   decoy=<about any other pets>
+       ~0: ABOUT ANY OTHER PETS about any other foods that bother you .
+       ~1: Tell me ABOUT ANY OTHER PETS any other foods that bother you .
+       ~2: Tell me about ABOUT ANY OTHER PETS that bother you .
+       ~3: Tell me about any other foods ABOUT ANY OTHER PETS .
+[6.2] This helps us gauge your latex allergy risk.  || 이건 라텍스 알레르기 위험을 가늠하는 데 도움이 돼요. (23)  tag=목적 설명 icon=bulb  kind=ss 
+     D1: 이건 라텍스 장갑 사이즈를 고르는 데 도움이 돼요. (21)
+     D2: 이건 수술 시작 시간을 미리 정하는 데 도움이 돼요. (21)
+     why: This helps us...로 질문의 목적을 밝히면 환자가 캐묻는다고 느끼지 않고 협조하기 쉬워요.
+     B  This helps us gauge your [nut] allergy risk.
+     B  This helps us gauge your [dust] allergy risk.
+     B* This helps us gauge your [latex] allergy risk.
+     B  This helps us gauge your [pollen] allergy risk.
+     chunks: This helps us / gauge your latex allergy / risk / .   decoy=<your pain>
+       ~0: YOUR PAIN gauge your latex allergy risk .
+       ~1: This helps us YOUR PAIN risk .
+       ~2: This helps us gauge your latex allergy YOUR PAIN .
+[6.3] Do kiwi or chestnuts ever bother your mouth too?  || 키위나 밤도 입을 불편하게 한 적 있나요? (17)  tag=식품력 묻기 icon=magnify  kind=ss 
+     D1: 키위나 밤도 입이 불편했다고 접수지에 쓰셨나요? (21)
+     D2: 키위나 밤도 입이 불편한 적 보호자가 아세요? (19)
+     why: Do ... ever ...?로 경험이 한 번이라도 있었는지 가볍게 물어 부담 없이 답하게 해요.
+     B  Do kiwi or [cabbage] ever bother your mouth too?
+     B  Do kiwi or [pretzels] ever bother your mouth too?
+     B  Do kiwi or [noodles] ever bother your mouth too?
+     B* Do kiwi or [chestnuts] ever bother your mouth too?
+     chunks: Do kiwi / or chestnuts / ever bother / your mouth too / ?   decoy=<or peanuts>
+       ~0: OR PEANUTS or chestnuts ever bother your mouth too ?
+       ~1: Do kiwi OR PEANUTS ever bother your mouth too ?
+       ~2: Do kiwi or chestnuts OR PEANUTS your mouth too ?
+       ~3: Do kiwi or chestnuts ever bother OR PEANUTS ?
+[6.4] Reacting to these foods raises your latex allergy risk.  || 이 음식들에 반응하면 라텍스 알레르기 위험이 높아져요. (24)  tag=위험 설명 icon=chartup  kind=ss 
+     D1: 이 음식들에 반응하면 라텍스 알레르기 병력이 기록에 남아요. (26)
+     D2: 이 음식들에 반응하면 마취과에 라텍스 알레르기를 알려야 해요. (27)
+     why: raises your risk처럼 결과를 위험의 증가로 말해 단정하지 않고도 중요성을 전달해요.
+     B* Reacting to these foods [raises] your latex allergy risk.
+     B  Reacting to these foods [hides] your latex allergy risk.
+     B  Reacting to these foods [ends] your latex allergy risk.
+     B  Reacting to these foods [fixes] your latex allergy risk.
+     chunks: Reacting / to these foods / raises your latex allergy / risk / .   decoy=<to these pets>
+       ~0: TO THESE PETS to these foods raises your latex allergy risk .
+       ~1: Reacting TO THESE PETS raises your latex allergy risk .
+       ~2: Reacting to these foods TO THESE PETS risk .
+       ~3: Reacting to these foods raises your latex allergy TO THESE PETS .
+[6.5] I'm recording this food history in your chart.  || 이 식품력을 차트에 기록할게요. (14)  tag=기록 안내 icon=pencil  kind=pf 
+     D1: 기록하기 전에 한 번 읽어 드릴게요. (15)
+     D2: 이 식품력은 선생님도 보실 거예요. (15)
+     why: I'm recording처럼 진행형으로 지금 적는다고 말해 환자가 자기 정보가 어떻게 쓰이는지 알게 해요.
+     B  I'm recording this [drug] history in your chart.
+     B* I'm recording this [food] history in your chart.
+     B  I'm recording this [family] history in your chart.
+     B  I'm recording this [travel] history in your chart.
+     chunks: I'm recording / this food history / in your chart / .   decoy=<on your wristband>
+       ~0: ON YOUR WRISTBAND this food history in your chart .
+       ~1: I'm recording ON YOUR WRISTBAND in your chart .
+       ~2: I'm recording this food history ON YOUR WRISTBAND .
+  ORDER ko=과일 교차반응 식품력 4문장 순서 | tag=대화 흐름 | why=교차반응을 설명하고, 다른 음식을 묻고, 구체적인 예를 들어 다시 묻고, 들은 내용을 차트에 기록한다고 알려요.
+    1. Banana and avocado can cross-react with latex.  (바나나와 아보카도는 라텍스와 교차반응할 수 있어요/설명/lab)
+    2. Tell me about any other foods that bother you.  (불편하게 만드는 다른 음식이 있으면 말씀해 주세요/질문/speech)
+    3. For example, do kiwi or chestnuts ever bother your mouth?  (예를 들어 키위나 밤이 입을 불편하게 한 적 있나요?/예시/magnify)
+    4. I'll record all of that in your chart.  (그 모든 걸 차트에 기록할게요/기록/pencil)
+    swap12: Tell me about any other foods that bother you. | Banana and avocado can cross-react with latex. | For example, do kiwi or chestnuts ever bother your mouth? | I'll record all of that in your chart.
+    swap23: Banana and avocado can cross-react with latex. | For example, do kiwi or chestnuts ever bother your mouth? | Tell me about any other foods that bother you. | I'll record all of that in your chart.
+    swap34: Banana and avocado can cross-react with latex. | Tell me about any other foods that bother you. | I'll record all of that in your chart. | For example, do kiwi or chestnuts ever bother your mouth?
+
+######## S7 라텍스 함유 기구 대체 | role=colleague persona=Derek Yoon/동료 간호사/neutral acuity=routine
+   tagline: The catheter and drain in this pack are latex — I'm pulling latex-free replacements now. | brief: 라텍스 함유 기구를 확인하고 대체 물품을 확보해 수술 준비를 완료하세요.
+[7.0] This drain contains latex, so we can't use it.  || 이 배액관은 라텍스를 함유해서 쓸 수 없어요. (19)  tag=사용 불가 icon=lock  kind=ss 
+     D1: 이 배액관은 포장이 뜯겨서 쓸 수 없어요. (17)
+     D2: 이 배액관은 유통기한이 지나서 쓸 수 없어요. (19)
+     why: so we can't use it으로 이유(라텍스 함유)와 결론(사용 불가)을 한 문장에 묶어 지시하지 않고도 설득해요.
+     B  This drain contains [silver], so we can't use it.
+     B  This drain contains [copper], so we can't use it.
+     B* This drain contains [latex], so we can't use it.
+     B  This drain contains [lead], so we can't use it.
+     chunks: This drain / contains latex, / so we can't / use it / .   decoy=<is damaged,>
+       ~0: IS DAMAGED, contains latex, so we can't use it .
+       ~1: This drain IS DAMAGED, so we can't use it .
+       ~2: This drain contains latex, IS DAMAGED, use it .
+       ~3: This drain contains latex, so we can't IS DAMAGED, .
+[7.1] I've got a silicone alternative ready.  || 실리콘 대체품을 준비해 뒀어요. (14)  tag=대체품 준비 icon=gear  kind=sp 
+     D1: 실리콘 대체품을 주문해 뒀어요. (14)
+     D2: 대체품을 준비하러 창고에 다녀올게요. (17)
+     why: I've got ... ready의 현재완료 꼴이 이미 준비를 마쳤다는 점을 강조해요.
+     B  I've got a [steel] alternative ready.
+     B  I've got a [glass] alternative ready.
+     B  I've got a [ceramic] alternative ready.
+     B* I've got a [silicone] alternative ready.
+     chunks: I've got / a silicone alternative / ready / .   decoy=<in the drawer>
+       ~0: IN THE DRAWER a silicone alternative ready .
+       ~1: I've got IN THE DRAWER ready .
+       ~2: I've got a silicone alternative IN THE DRAWER .
+[7.2] Let me confirm every item on the field is latex-free.  || 필드 위 물품이 전부 라텍스 프리인지 확인할게요. (21)  tag=전수 확인 icon=check  kind=sf 
+     D1: 필드와 카트 위 물품이 전부 라텍스 프리인지 확인할게요. (24)
+     D2: 필드 위 물품은 소독한 뒤 차례차례 놓여요. (18)
+     why: Let me로 '제가 하겠다'고 먼저 말한 뒤 every item으로 하나도 빼지 않는 범위를 밝혀요.
+     B* Let me [confirm] every item on the field is latex-free.
+     B  Let me [count] every item on the field is latex-free.
+     B  Let me [move] every item on the field is latex-free.
+     B  Let me [wipe] every item on the field is latex-free.
+     chunks: Let me confirm / every item / on the field / is latex-free / .   decoy=<for the case>
+       ~0: FOR THE CASE every item on the field is latex-free .
+       ~1: Let me confirm FOR THE CASE on the field is latex-free .
+       ~2: Let me confirm every item FOR THE CASE is latex-free .
+       ~3: Let me confirm every item on the field FOR THE CASE .
+[7.3] The catheter in this pack is latex, so I'm swapping it.  || 이 포장의 카테터는 라텍스라서 교체할게요. (19)  tag=교체 알림 icon=redo  kind=ss 
+     D1: 이 포장의 카테터는 라텍스라서 폐기함에 넣을게요. (22)
+     D2: 이 포장의 카테터는 사이즈가 작아서 교체할게요. (21)
+     why: so로 앞의 이유(라텍스)와 뒤의 행동(교체)을 이어 왜 바꾸는지 곁의 사람이 바로 알게 해요.
+     B  The catheter in this pack is latex, so I'm [packing] it.
+     B* The catheter in this pack is latex, so I'm [swapping] it.
+     B  The catheter in this pack is latex, so I'm [taping] it.
+     B  The catheter in this pack is latex, so I'm [stacking] it.
+     chunks: The catheter / in this pack / is latex, / so I'm swapping it / .   decoy=<in this tray>
+       ~0: IN THIS TRAY in this pack is latex, so I'm swapping it .
+       ~1: The catheter IN THIS TRAY is latex, so I'm swapping it .
+       ~2: The catheter in this pack IN THIS TRAY so I'm swapping it .
+       ~3: The catheter in this pack is latex, IN THIS TRAY .
+[7.4] I found a latex-free replacement for the drain.  || 배액관 대체용으로 라텍스 프리 제품을 찾았어요. (21)  tag=상태 보고 icon=check  kind=ss 
+     D1: 배액관 대체용으로 라텍스 프리 제품을 아직 찾는 중이에요. (25)
+     D2: 배액관 대체용으로 라텍스 프리 제품을 한 개만 찾았어요. (24)
+     why: I found a ... replacement처럼 과거형으로 이미 구했다는 사실만 짧게 전해요.
+     B  I found a latex-free [receipt] for the drain.
+     B  I found a latex-free [reminder] for the drain.
+     B* I found a latex-free [replacement] for the drain.
+     B  I found a latex-free [report] for the drain.
+     chunks: I found / a latex-free replacement / for the drain / .   decoy=<from the vendor>
+       ~0: FROM THE VENDOR a latex-free replacement for the drain .
+       ~1: I found FROM THE VENDOR for the drain .
+       ~2: I found a latex-free replacement FROM THE VENDOR .
+[7.5] Every item is confirmed latex-free and ready for the case.  || 모든 물품이 라텍스 프리로 확인됐고 케이스 준비가 됐어요. (25)  tag=준비 완료 icon=check  kind=ss 
+     D1: 모든 물품이 라텍스 프리로 표시됐고 케이스 준비가 됐어요. (25)
+     D2: 모든 물품이 라텍스 프리로 확인됐고 케이스 준비는 거의 됐어요. (27)
+     why: is confirmed ... and ready처럼 수동태와 and로 확인과 준비 완료를 한 번에 알려요.
+     B  Every item is [ordered] latex-free and ready for the case.
+     B  Every item is [delivered] latex-free and ready for the case.
+     B  Every item is [signed] latex-free and ready for the case.
+     B* Every item is [confirmed] latex-free and ready for the case.
+     chunks: Every item / is confirmed / latex-free / and ready / for the case / .   decoy=<and ready for pickup>
+       ~0: AND READY FOR PICKUP is confirmed latex-free and ready for the case .
+       ~1: Every item AND READY FOR PICKUP latex-free and ready for the case .
+       ~2: Every item is confirmed AND READY FOR PICKUP and ready for the case .
+       ~3: Every item is confirmed latex-free AND READY FOR PICKUP for the case .
+       ~4: Every item is confirmed latex-free and ready AND READY FOR PICKUP .
+  ORDER ko=라텍스 기구 대체 4문장 순서 | tag=대화 흐름 | why=쓸 수 없는 물품을 알리고, 대체품이 준비됐다고 말하고, 교체 뒤 필드 전체를 확인하고, 준비가 끝났다고 알려요.
+    1. This drain contains latex, so we can't use it.  (이 배액관은 라텍스를 함유해서 쓸 수 없어요/알림/lock)
+    2. I've got a silicone alternative ready for it.  (그걸 대신할 실리콘 대체품을 준비해 뒀어요/대체/gear)
+    3. After that swap, let me confirm every item on the field is latex-free.  (교체한 뒤 필드 위 물품이 전부 라텍스 프리인지 확인할게요/확인/check)
+    4. Every item is confirmed latex-free and ready for the case.  (모든 물품이 라텍스 프리로 확인됐고 케이스 준비가 됐어요/완료/check)
+    swap12: I've got a silicone alternative ready for it. | This drain contains latex, so we can't use it. | After that swap, let me confirm every item on the field is latex-free. | Every item is confirmed latex-free and ready for the case.
+    swap23: This drain contains latex, so we can't use it. | After that swap, let me confirm every item on the field is latex-free. | I've got a silicone alternative ready for it. | Every item is confirmed latex-free and ready for the case.
+    swap34: This drain contains latex, so we can't use it. | I've got a silicone alternative ready for it. | Every item is confirmed latex-free and ready for the case. | After that swap, let me confirm every item on the field is latex-free.
+
+######## S8 이전 라텍스 반응 병력 | role=patient persona=Monica Steele/51y / Female/anxious acuity=routine
+   tagline: Last time in the hospital I had a scary reaction — my throat felt tight after they examined me. | brief: 환자의 이전 라텍스 반응 병력을 상세히 사정해 중증도를 파악하세요.
+[8.0] Tell me exactly what happened last time.  || 지난번에 정확히 무슨 일이 있었는지 말씀해 주세요. (22)  tag=경험 묻기 icon=speech  kind=sf 
+     D1: 지난번에 정확히 무슨 일이 있었는지 서면으로 남겨 주세요. (25)
+     D2: 지난번 일은 이미 모두 차트에 올라왔어요. (18)
+     why: Tell me exactly처럼 exactly를 붙이면 대충이 아니라 구체적인 내용을 듣고 싶다는 뜻이 돼요.
+     B* Tell me exactly what happened last [time].
+     B  Tell me exactly what happened last [week].
+     B  Tell me exactly what happened last [month].
+     B  Tell me exactly what happened last [year].
+     chunks: Tell me exactly / what happened / last time / .   decoy=<this morning>
+       ~0: THIS MORNING what happened last time .
+       ~1: Tell me exactly THIS MORNING last time .
+       ~2: Tell me exactly what happened THIS MORNING .
+[8.1] Did you need any emergency treatment for that?  || 그때 응급 치료가 필요했나요? (13)  tag=치료 묻기 icon=magnify  kind=ss 
+     D1: 그때 응급 치료 기록이 남아 있나요? (15)
+     D2: 그때 응급 치료가 필요하다 하셨나요? (16)
+     why: Did you need any ...?로 닫힌 질문을 해서 그때 응급 치료가 있었는지 한 번에 확인해요.
+     B  Did you need any [dental] treatment for that?
+     B* Did you need any [emergency] treatment for that?
+     B  Did you need any [physical] treatment for that?
+     B  Did you need any [cosmetic] treatment for that?
+     chunks: Did you need / any emergency treatment / for that / ?   decoy=<for that visit>
+       ~0: FOR THAT VISIT any emergency treatment for that ?
+       ~1: Did you need FOR THAT VISIT for that ?
+       ~2: Did you need any emergency treatment FOR THAT VISIT ?
+[8.2] A throat reaction is serious — we'll take extra care.  || 목에 오는 반응은 심각해요 — 각별히 주의할게요. (21)  tag=위험 알림 icon=siren  kind=ff 위험 판정 문장 - 목 반응이 심각하다는 판정을 약화하거나 바꾸면 잘못된 안심이 됨. 목에 관한 참인 말로 대체
+     D1: 목은 숨과 음식이 함께 지나가는 통로예요. (18)
+     D2: 목에 오는 반응은 수술 일정에도 따로 적어요. (19)
+     why: serious는 걱정을 그대로 인정하는 말이고, take extra care로 이어 환자가 불안해하지 않게 해요.
+     B  A throat reaction is serious — we'll take extra [notes].
+     B  A throat reaction is serious — we'll take extra [photos].
+     B* A throat reaction is serious — we'll take extra [care].
+     B  A throat reaction is serious — we'll take extra [breaks].
+     chunks: A throat reaction / is serious / — we'll take / extra care / .   decoy=<is painful>
+       ~0: IS PAINFUL is serious — we'll take extra care .
+       ~1: A throat reaction IS PAINFUL — we'll take extra care .
+       ~2: A throat reaction is serious IS PAINFUL extra care .
+       ~3: A throat reaction is serious — we'll take IS PAINFUL .
+[8.3] Your throat felt tight, and that's a serious sign.  || 목이 조이는 느낌이었다면 그건 심각한 징후예요. (21)  tag=징후 설명 icon=siren  kind=ss 
+     D1: 목이 조이는 느낌이었다면 그건 보호자에게 꼭 알려요. (23)
+     D2: 목이 조이는 느낌이었다면 그건 기록에 꼭 남겨요. (21)
+     why: that's a serious sign에서 that이 앞 절의 목 조임 전체를 가리켜 증상의 의미를 설명해요.
+     B  Your throat felt [itchy], and that's a serious sign.
+     B  Your throat felt [warm], and that's a serious sign.
+     B  Your throat felt [dry], and that's a serious sign.
+     B* Your throat felt [tight], and that's a serious sign.
+     chunks: Your throat / felt tight, / and that's / a serious sign / .   decoy=<and it's noted>
+       ~0: AND IT'S NOTED felt tight, and that's a serious sign .
+       ~1: Your throat AND IT'S NOTED and that's a serious sign .
+       ~2: Your throat felt tight, AND IT'S NOTED a serious sign .
+       ~3: Your throat felt tight, and that's AND IT'S NOTED .
+[8.4] Was your throat examined right after the reaction started?  || 반응이 시작된 직후에 목을 진찰받으셨나요? (19)  tag=진찰 묻기 icon=magnify  kind=ss 
+     D1: 반응이 시작된 직후에 목을 진찰받았다고 들으셨나요? (23)
+     D2: 반응이 시작된 직후에 목을 진찰받은 적 있나요? (20)
+     why: right after로 시점을 붙여 반응 직후에 어떤 대응이 있었는지 정확히 물어요.
+     B* Was your throat [examined] right after the reaction started?
+     B  Was your throat [covered] right after the reaction started?
+     B  Was your throat [cleaned] right after the reaction started?
+     B  Was your throat [measured] right after the reaction started?
+     chunks: Was your throat / examined / right after / the reaction started / ?   decoy=<before the reaction started>
+       ~0: BEFORE THE REACTION STARTED examined right after the reaction started ?
+       ~1: Was your throat BEFORE THE REACTION STARTED right after the reaction started ?
+       ~2: Was your throat examined BEFORE THE REACTION STARTED the reaction started ?
+       ~3: Was your throat examined right after BEFORE THE REACTION STARTED ?
+[8.5] We'll take extra care and watch you closely this time.  || 이번에는 각별히 주의하고 가까이서 지켜볼게요. (21)  tag=대응 약속 icon=shield  kind=ff 약속 문장 - 주의·감시(지켜보기)를 다른 행동으로 바꾸면 감시가 줄어듦. 같은 장면의 참인 말로 대체
+     D1: 이번에는 지난번과 다른 수술방을 쓸 거예요. (19)
+     D2: 이번에는 라텍스 프리 물품이 준비됐어요. (18)
+     why: this time으로 지난번과 다르게 하겠다는 약속을 분명히 하고, closely가 지켜보는 정도를 알려요.
+     B  We'll take extra care and watch you [quietly] this time.
+     B* We'll take extra care and watch you [closely] this time.
+     B  We'll take extra care and watch you [softly] this time.
+     B  We'll take extra care and watch you [slowly] this time.
+     chunks: We'll take / extra care / and watch you / closely this time / .   decoy=<and ask you often>
+       ~0: AND ASK YOU OFTEN extra care and watch you closely this time .
+       ~1: We'll take AND ASK YOU OFTEN and watch you closely this time .
+       ~2: We'll take extra care AND ASK YOU OFTEN closely this time .
+       ~3: We'll take extra care and watch you AND ASK YOU OFTEN .
+  ORDER ko=이전 반응 병력 4문장 순서 | tag=대화 흐름 | why=지난번 일을 묻고, 치료 여부를 묻고, 목 증상이 심각한 징후임을 알리고, 이번에는 더 주의하겠다고 약속해요.
+    1. Tell me exactly what happened last time.  (지난번에 정확히 무슨 일이 있었는지 말씀해 주세요/질문/speech)
+    2. Did you need any emergency treatment for that?  (그것 때문에 응급 치료가 필요했나요?/확인/magnify)
+    3. Your throat felt tight, and that's a serious sign.  (목이 조이는 느낌이었다면 그건 심각한 징후예요/설명/siren)
+    4. Because of that, we'll take extra care and watch you closely this time.  (그래서 이번에는 각별히 주의하고 가까이서 지켜볼게요/약속/shield)
+    swap12: Did you need any emergency treatment for that? | Tell me exactly what happened last time. | Your throat felt tight, and that's a serious sign. | Because of that, we'll take extra care and watch you closely this time.
+    swap23: Tell me exactly what happened last time. | Your throat felt tight, and that's a serious sign. | Did you need any emergency treatment for that? | Because of that, we'll take extra care and watch you closely this time.
+    swap34: Tell me exactly what happened last time. | Did you need any emergency treatment for that? | Because of that, we'll take extra care and watch you closely this time. | Your throat felt tight, and that's a serious sign.
+
+######## S9 팀 라텍스 프리 공지 | role=colleague persona=Steve Barron/순회 간호사/neutral acuity=routine
+   tagline: Before we bring the patient in, everyone needs to hear this is a strict latex-free case. | brief: 수술팀 전원에게 라텍스 프리 케이스임을 명확히 공지하고 확인을 받으세요.
+[9.0] This is a latex-free case for everyone in the room.  || 이건 방 안 모두를 위한 라텍스 프리 케이스예요. (20)  tag=케이스 선언 icon=bell  kind=ss 
+     D1: 이건 복도까지 모두를 위한 라텍스 프리 케이스예요. (22)
+     D2: 이건 방 안 모두를 위한 첫 번째 라텍스 프리 케이스예요. (23)
+     why: for everyone in the room으로 대상을 방 안 모두로 잡아 한 사람의 일이 아니라 팀 전체의 약속임을 밝혀요.
+     B  This is a latex-free [shift] for everyone in the room.
+     B  This is a latex-free [floor] for everyone in the room.
+     B* This is a latex-free [case] for everyone in the room.
+     B  This is a latex-free [break] for everyone in the room.
+     chunks: This is / a latex-free case / for everyone / in the room / .   decoy=<for the day shift>
+       ~0: FOR THE DAY SHIFT a latex-free case for everyone in the room .
+       ~1: This is FOR THE DAY SHIFT for everyone in the room .
+       ~2: This is a latex-free case FOR THE DAY SHIFT in the room .
+       ~3: This is a latex-free case for everyone FOR THE DAY SHIFT .
+[9.1] Please check your gloves and supplies before entering.  || 들어오기 전에 장갑과 물품을 확인해 주세요. (19)  tag=확인 요청 icon=check  kind=pf 
+     D1: 장갑과 물품을 확인하기 전에 문 옆에 모아 주세요. (21)
+     D2: 들어오기 전에 장갑과 물품은 입구 선반에 놓여요. (21)
+     why: Please check ... before entering처럼 요청과 시점을 짧게 붙여 들어오기 전에 할 일을 분명히 해요.
+     B  Please check your gloves and [schedule] before entering.
+     B  Please check your gloves and [badge] before entering.
+     B  Please check your gloves and [coat] before entering.
+     B* Please check your gloves and [supplies] before entering.
+     chunks: Please check / your gloves and supplies / before entering / .   decoy=<your badge and mask>
+       ~0: YOUR BADGE AND MASK your gloves and supplies before entering .
+       ~1: Please check YOUR BADGE AND MASK before entering .
+       ~2: Please check your gloves and supplies YOUR BADGE AND MASK .
+[9.2] Speak up if you spot anything with latex.  || 라텍스가 있는 걸 발견하면 소리 내 말해 주세요. (20)  tag=발언 요청 icon=mic  kind=pf 
+     D1: 라텍스가 있는 걸 발견하도록 눈을 크게 떠 주세요. (21)
+     D2: 발견한 건 보통 입구 바구니에 담아 둬요. (17)
+     why: Speak up은 눈치 보지 말고 소리 내 말하라는 뜻이라 문제를 숨기지 않게 북돋워요.
+     B* Speak up if you [spot] anything with latex.
+     B  Speak up if you [drop] anything with latex.
+     B  Speak up if you [carry] anything with latex.
+     B  Speak up if you [order] anything with latex.
+     chunks: Speak up / if you spot / anything with latex / .   decoy=<if you drop>
+       ~0: IF YOU DROP if you spot anything with latex .
+       ~1: Speak up IF YOU DROP anything with latex .
+       ~2: Speak up if you spot IF YOU DROP .
+[9.3] Before we bring the patient in, everyone needs to hear this.  || 환자분을 모시기 전에 다들 이걸 들어야 해요. (19)  tag=공지 요청 icon=bell  kind=sf 
+     D1: 환자분을 모시기 전에 다들 이걸 읽어야 해요. (19)
+     D2: 환자분을 모시기 전에 다들 마스크를 써야 해요. (20)
+     why: Before we bring ... in으로 환자가 오기 전이라는 시점을 앞세워 공지가 먼저라는 순서를 밝혀요.
+     B  Before we bring the patient in, everyone needs to [wear] this.
+     B* Before we bring the patient in, everyone needs to [hear] this.
+     B  Before we bring the patient in, everyone needs to [sign] this.
+     B  Before we bring the patient in, everyone needs to [carry] this.
+     chunks: Before we bring / the patient in, / everyone needs / to hear this / .   decoy=<in the hallway>
+       ~0: IN THE HALLWAY the patient in, everyone needs to hear this .
+       ~1: Before we bring IN THE HALLWAY everyone needs to hear this .
+       ~2: Before we bring the patient in, IN THE HALLWAY to hear this .
+       ~3: Before we bring the patient in, everyone needs IN THE HALLWAY .
+[9.4] This is a strict latex-free case, so please double-check everything.  || 이건 엄격한 라텍스 프리 케이스니 전부 다시 확인해 주세요. (25)  tag=엄격 안내 icon=lock  kind=ff 확인 요청 문장 - 전부 다시 확인하라는 범위·행위를 바꾸면 확인이 줄어듦. 같은 케이스에 관한 참인 말로 대체
+     D1: 이건 엄격한 라텍스 프리 케이스라 오늘 첫 순서예요. (22)
+     D2: 이건 엄격한 라텍스 프리 케이스라 문 앞에서 기다려요. (23)
+     why: strict로 예외가 없다는 점을 먼저 말하고, so please로 그에 따른 행동을 부드럽게 요청해요.
+     B  This is a [small] latex-free case, so please double-check everything.
+     B  This is a [short] latex-free case, so please double-check everything.
+     B* This is a [strict] latex-free case, so please double-check everything.
+     B  This is a [early] latex-free case, so please double-check everything.
+     chunks: This is / a strict latex-free case, / so please / double-check everything / .   decoy=<so please label everything>
+       ~0: SO PLEASE LABEL EVERYTHING a strict latex-free case, so please double-check everything .
+       ~1: This is SO PLEASE LABEL EVERYTHING so please double-check everything .
+       ~2: This is a strict latex-free case, SO PLEASE LABEL EVERYTHING double-check everything .
+       ~3: This is a strict latex-free case, so please SO PLEASE LABEL EVERYTHING .
+[9.5] Thank you all for speaking up about the latex case.  || 라텍스 케이스에 대해 말해 주셔서 다들 감사해요. (21)  tag=감사 icon=star  kind=ss 
+     D1: 라텍스 케이스에 대해 기다려 주셔서 다들 감사해요. (22)
+     D2: 라텍스 케이스에 대해 들어 주셔서 다들 감사해요. (21)
+     why: Thank you all for -ing로 고마운 행동을 짚어 말하면 다음에도 말하기 쉬운 분위기가 돼요.
+     B  Thank you all for [waiting] up about the latex case.
+     B  Thank you all for [staying] up about the latex case.
+     B  Thank you all for [working] up about the latex case.
+     B* Thank you all for [speaking] up about the latex case.
+     chunks: Thank you all / for speaking up / about the latex / case / .   decoy=<for staying late>
+       ~0: FOR STAYING LATE for speaking up about the latex case .
+       ~1: Thank you all FOR STAYING LATE about the latex case .
+       ~2: Thank you all for speaking up FOR STAYING LATE case .
+       ~3: Thank you all for speaking up about the latex FOR STAYING LATE .
+  ORDER ko=팀 라텍스 프리 공지 4문장 순서 | tag=대화 흐름 | why=환자가 오기 전에 공지를 모으고, 라텍스 프리 케이스임을 알리고, 장갑과 물품 확인을 요청하고, 발견하면 바로 말해 달라고 해요.
+    1. Before we bring the patient in, everyone needs to hear this.  (환자분을 모시기 전에 다들 이걸 들어야 해요/집중/bell)
+    2. This is a latex-free case for everyone in the room.  (이건 방 안 모두를 위한 라텍스 프리 케이스예요/공지/lock)
+    3. Please check your gloves and supplies before entering.  (들어오기 전에 장갑과 물품을 확인해 주세요/요청/check)
+    4. Speak up as soon as you spot anything with latex in them.  (그 안에서 라텍스가 있는 걸 발견하면 바로 말해 주세요/발언/mic)
+    swap12: This is a latex-free case for everyone in the room. | Before we bring the patient in, everyone needs to hear this. | Please check your gloves and supplies before entering. | Speak up as soon as you spot anything with latex in them.
+    swap23: Before we bring the patient in, everyone needs to hear this. | Please check your gloves and supplies before entering. | This is a latex-free case for everyone in the room. | Speak up as soon as you spot anything with latex in them.
+    swap34: Before we bring the patient in, everyone needs to hear this. | This is a latex-free case for everyone in the room. | Speak up as soon as you spot anything with latex in them. | Please check your gloves and supplies before entering.
+
+######## S10 약병 고무마개 위험 | role=colleague persona=Angela Ford/동료 간호사/worried acuity=routine
+   tagline: Watch that vial — the rubber stopper has latex, so let's draw up differently for this patient. | brief: 약병 고무마개의 라텍스 위험을 인지하고 안전한 약물 준비 방법을 확인하세요.
+[10.0] That stopper contains latex — don't spike it.  || 그 마개는 라텍스를 함유하니 꽂지 마세요. (18)  tag=사용 금지 icon=lock  kind=ss 
+     D1: 그 마개는 오염돼 있으니 꽂지 마세요. (16)
+     D2: 그 마개는 이미 열려 있으니 꽂지 마세요. (17)
+     why: don't spike it의 부정 명령으로 금지할 행동을 분명히 하고, 대시 앞에 이유를 먼저 밝혀요.
+     B* That [stopper] contains latex — don't spike it.
+     B  That [syringe] contains latex — don't spike it.
+     B  That [needle] contains latex — don't spike it.
+     B  That [sponge] contains latex — don't spike it.
+     chunks: That stopper / contains latex / — don't spike it / .   decoy=<That tubing>
+       ~0: THAT TUBING contains latex — don't spike it .
+       ~1: That stopper THAT TUBING — don't spike it .
+       ~2: That stopper contains latex THAT TUBING .
+[10.1] Let's use a latex-free vial or remove the stopper.  || 라텍스 프리 약병을 쓰거나 마개를 제거합시다. (20)  tag=대안 제시 icon=handshake2  kind=ss 
+     D1: 라텍스 프리 약병을 쓰거나 새 약병을 요청합시다. (21)
+     D2: 라텍스 프리 약병을 쓰기 전에 마개를 확인합시다. (21)
+     why: Let's use ... or ...로 선택지를 둘 제시해 상대가 따를 수 있는 길을 열어 줘요.
+     B  Let's use a latex-free [tray] or remove the stopper.
+     B* Let's use a latex-free [vial] or remove the stopper.
+     B  Let's use a latex-free [bag] or remove the stopper.
+     B  Let's use a latex-free [syringe] or remove the stopper.
+     chunks: Let's use / a latex-free vial / or remove / the stopper / .   decoy=<and warm it up>
+       ~0: AND WARM IT UP a latex-free vial or remove the stopper .
+       ~1: Let's use AND WARM IT UP or remove the stopper .
+       ~2: Let's use a latex-free vial AND WARM IT UP the stopper .
+       ~3: Let's use a latex-free vial or remove AND WARM IT UP .
+[10.2] I'll double-check every medication we draw up.  || 뽑아 올리는 약물마다 다시 확인할게요. (17)  tag=확인 알림 icon=check  kind=pf 
+     D1: 약물마다 다시 확인하러 서랍을 열게요. (17)
+     D2: 뽑아 올리는 약물은 케이스 뒤 정리돼요. (17)
+     why: every medication we draw up에서 we draw up이 앞말을 꾸며 어떤 약물인지 한정해요.
+     B  I'll double-check every [schedule] we draw up.
+     B  I'll double-check every [drawer] we draw up.
+     B* I'll double-check every [medication] we draw up.
+     B  I'll double-check every [shift] we draw up.
+     chunks: I'll double-check / every medication / we draw up / .   decoy=<every needle>
+       ~0: EVERY NEEDLE every medication we draw up .
+       ~1: I'll double-check EVERY NEEDLE we draw up .
+       ~2: I'll double-check every medication EVERY NEEDLE .
+[10.3] Watch that vial — the rubber stopper has latex.  || 그 약병을 조심하세요 — 고무마개에 라텍스가 있어요. (23)  tag=주의 환기 icon=siren  kind=ff 경고 문장 - 마개에 라텍스가 있다는 핵심 경고를 바꾸면 위험을 놓침. 약병에 관한 참인 말로 대체
+     D1: 그 약병은 어제 새로 들어온 거라 아직 안 썼어요. (20)
+     D2: 그 약병은 뚜껑 색이 다른 약이라 눈에 띄어요. (19)
+     why: Watch는 눈여겨보라는 짧은 명령이라 급할 때 쓰기 좋고, 대시 뒤에 이유를 붙여요.
+     B  Watch that vial — the rubber stopper has [glue].
+     B  Watch that vial — the rubber stopper has [dust].
+     B  Watch that vial — the rubber stopper has [ink].
+     B* Watch that vial — the rubber stopper has [latex].
+     chunks: Watch / that vial / — the rubber stopper / has latex / .   decoy=<the plastic cap>
+       ~0: THE PLASTIC CAP that vial — the rubber stopper has latex .
+       ~1: Watch THE PLASTIC CAP — the rubber stopper has latex .
+       ~2: Watch that vial THE PLASTIC CAP has latex .
+       ~3: Watch that vial — the rubber stopper THE PLASTIC CAP .
+[10.4] We need a latex-free vial for this medication.  || 이 약물에는 라텍스 프리 약병이 필요해요. (18)  tag=필요 안내 icon=board  kind=ff 요구 문장 - 필요한 물품(라텍스 프리 약병)을 바꾸면 라텍스 약병을 쓰게 됨. 같은 약물에 관한 참인 말로 대체
+     D1: 이 약물은 냉장고에서 꺼내 쓰는 약이에요. (18)
+     D2: 이 약물은 마취과에서 가져온 거예요. (16)
+     why: We need a ... for this ...로 필요한 물품과 그 용도를 한 문장에 짝지어 알려요.
+     B* We need a [latex-free] vial for this medication.
+     B  We need a [reusable] vial for this medication.
+     B  We need a [refillable] vial for this medication.
+     B  We need a [disposable] vial for this medication.
+     chunks: We need / a latex-free / vial / for this medication / .   decoy=<for this patient>
+       ~0: FOR THIS PATIENT a latex-free vial for this medication .
+       ~1: We need FOR THIS PATIENT vial for this medication .
+       ~2: We need a latex-free FOR THIS PATIENT for this medication .
+       ~3: We need a latex-free vial FOR THIS PATIENT .
+[10.5] I'll remove the stopper before I spike the bag.  || 수액백에 꽂기 전에 마개를 제거할게요. (17)  tag=진행 알림 icon=pencil  kind=ss 
+     D1: 수액백에 꽂기 전에 마개를 확인할게요. (17)
+     D2: 수액백에 꽂기 전에 마개를 닦을게요. (16)
+     why: before I ...로 두 동작의 순서를 밝혀 마개 제거가 꽂기보다 먼저임을 알려요.
+     B  I'll remove the [label] before I spike the bag.
+     B* I'll remove the [stopper] before I spike the bag.
+     B  I'll remove the [tape] before I spike the bag.
+     B  I'll remove the [clamp] before I spike the bag.
+     chunks: I'll remove / the stopper / before I spike / the bag / .   decoy=<before I hang>
+       ~0: BEFORE I HANG the stopper before I spike the bag .
+       ~1: I'll remove BEFORE I HANG before I spike the bag .
+       ~2: I'll remove the stopper BEFORE I HANG the bag .
+       ~3: I'll remove the stopper before I spike BEFORE I HANG .
+  ORDER ko=약병 고무마개 4문장 순서 | tag=대화 흐름 | why=마개에 라텍스가 있다고 경고하고, 꽂지 말고 라텍스 프리 약병을 쓰자고 하고, 쓰는 약물을 다시 확인하고, 케이스 뒤에 기록해요.
+    1. Watch that vial — the rubber stopper has latex.  (그 약병을 조심하세요 — 고무마개에 라텍스가 있어요/경고/siren)
+    2. Don't spike it — let's use a latex-free vial for this medication.  (꽂지 마세요 — 이 약물에는 라텍스 프리 약병을 씁시다/대안/lock)
+    3. I'll double-check every medication we draw up from it.  (거기서 뽑아 올리는 약물마다 다시 확인할게요/확인/check)
+    4. After the case, I'll chart which vial had the latex stopper.  (케이스가 끝나면 어느 약병 마개에 라텍스가 있었는지 기록할게요/기록/pencil)
+    swap12: Don't spike it — let's use a latex-free vial for this medication. | Watch that vial — the rubber stopper has latex. | I'll double-check every medication we draw up from it. | After the case, I'll chart which vial had the latex stopper.
+    swap23: Watch that vial — the rubber stopper has latex. | I'll double-check every medication we draw up from it. | Don't spike it — let's use a latex-free vial for this medication. | After the case, I'll chart which vial had the latex stopper.
+    swap34: Watch that vial — the rubber stopper has latex. | Don't spike it — let's use a latex-free vial for this medication. | After the case, I'll chart which vial had the latex stopper. | I'll double-check every medication we draw up from it.
+
+######## S11 지혈대·튜브 라텍스 확인 | role=colleague persona=Paul Kensington/동료 간호사/neutral acuity=routine
+   tagline: Check the tourniquet and the IV tubing ports — some of these still have latex in them. | brief: 지혈대와 튜브 등 부속품의 라텍스 함유 여부를 확인해 교체하세요.
+[11.0] This tourniquet is latex — swap it for silicone.  || 이 지혈대는 라텍스예요 — 실리콘으로 교체하세요. (22)  tag=교체 지시 icon=redo  kind=ps 
+     D1: 실리콘으로 교체할 새 지혈대를 챙겨 주세요. (19)
+     D2: 이 지혈대는 낡았어요 — 실리콘으로 교체하세요. (21)
+     why: swap it for로 무엇을 무엇으로 바꾸는지 짧게 지시해서 대체품이 실리콘임을 분명히 해요.
+     B  This tourniquet is latex — swap it for [cloth].
+     B  This tourniquet is latex — swap it for [paper].
+     B* This tourniquet is latex — swap it for [silicone].
+     B  This tourniquet is latex — swap it for [wool].
+     chunks: This tourniquet / is latex / — swap it / for silicone / .   decoy=<for the next case>
+       ~0: FOR THE NEXT CASE is latex — swap it for silicone .
+       ~1: This tourniquet FOR THE NEXT CASE — swap it for silicone .
+       ~2: This tourniquet is latex FOR THE NEXT CASE for silicone .
+       ~3: This tourniquet is latex — swap it FOR THE NEXT CASE .
+[11.1] Check the injection ports on the tubing too.  || 튜브의 주입 포트도 확인해 주세요. (15)  tag=확인 지시 icon=magnify  kind=pf 
+     D1: 포트도 확인할 라벨을 읽어 주세요. (15)
+     D2: 튜브의 주입 포트는 약을 넣는 입구예요. (17)
+     why: Check ... too의 too가 앞의 확인에 이어 같은 확인을 이쪽에도 하라는 뜻이에요.
+     B  Check the injection [clamps] on the tubing too.
+     B  Check the injection [labels] on the tubing too.
+     B  Check the injection [bags] on the tubing too.
+     B* Check the injection [ports] on the tubing too.
+     chunks: Check / the injection ports / on the tubing / too / .   decoy=<on the pump>
+       ~0: ON THE PUMP the injection ports on the tubing too .
+       ~1: Check ON THE PUMP on the tubing too .
+       ~2: Check the injection ports ON THE PUMP too .
+       ~3: Check the injection ports on the tubing ON THE PUMP .
+[11.2] I'll verify each accessory is latex-free.  || 각 부속품이 라텍스 프리인지 검증할게요. (18)  tag=검증 알림 icon=check  kind=wp 
+     D1: 각 부속품과 포장이 라텍스 프리인지 검증할게요. (21)
+     D2: 부속품이 라텍스 프리인지 검증할 목록을 봐요. (20)
+     why: each accessory가 단수라서 부속품 하나하나를 따로 본다는 뜻이 살아나요.
+     B* I'll verify each [accessory] is latex-free.
+     B  I'll verify each [monitor] is latex-free.
+     B  I'll verify each [pillow] is latex-free.
+     B  I'll verify each [scale] is latex-free.
+     chunks: I'll verify / each accessory / is latex-free / .   decoy=<is sterile>
+       ~0: IS STERILE each accessory is latex-free .
+       ~1: I'll verify IS STERILE is latex-free .
+       ~2: I'll verify each accessory IS STERILE .
+[11.3] Check the tourniquet and the tubing ports — some still have latex.  || 지혈대와 튜브 포트를 확인하세요 — 아직 라텍스가 있는 게 있어요. (28)  tag=주의 환기 icon=siren  kind=ss 
+     D1: 지혈대와 튜브 포트를 확인하세요 — 아직 쓰지 않은 게 있어요. (26)
+     D2: 지혈대와 튜브 포트를 확인하세요 — 아직 못 찾은 게 있어요. (25)
+     why: some still have에서 still이 이미 바꿨어도 남아 있는 것이 있을 수 있다는 점을 일깨워요.
+     B  Check the tourniquet and the tubing ports — some still have [dust].
+     B* Check the tourniquet and the tubing ports — some still have [latex].
+     B  Check the tourniquet and the tubing ports — some still have [tape].
+     B  Check the tourniquet and the tubing ports — some still have [glue].
+     chunks: Check the tourniquet / and the tubing ports / — some still have / latex / .   decoy=<— a few are new>
+       ~0: — A FEW ARE NEW and the tubing ports — some still have latex .
+       ~1: Check the tourniquet — A FEW ARE NEW — some still have latex .
+       ~2: Check the tourniquet and the tubing ports — A FEW ARE NEW latex .
+       ~3: Check the tourniquet and the tubing ports — some still have — A FEW ARE NEW .
+[11.4] This port is latex-free, so we're good to use it.  || 이 포트는 라텍스 프리라서 사용해도 괜찮아요. (20)  tag=사용 판정 icon=check  kind=ss 
+     D1: 이 포트는 라텍스 프리인지 아직 확인 중이에요. (20)
+     D2: 이 포트는 라텍스 프리 표시가 흐려서 한 번 볼게요. (21)
+     why: so we're good to use it에서 앞 절의 근거가 있어야 사용해도 된다는 뜻이 성립해요.
+     B  This port is [sterile], so we're good to use it.
+     B  This port is [marked], so we're good to use it.
+     B* This port is [latex-free], so we're good to use it.
+     B  This port is [spare], so we're good to use it.
+     chunks: This port / is latex-free, / so we're good / to use it / .   decoy=<to move it>
+       ~0: TO MOVE IT is latex-free, so we're good to use it .
+       ~1: This port TO MOVE IT so we're good to use it .
+       ~2: This port is latex-free, TO MOVE IT to use it .
+       ~3: This port is latex-free, so we're good TO MOVE IT .
+[11.5] I verified every accessory before we started the case.  || 케이스를 시작하기 전에 모든 부속품을 검증했어요. (22)  tag=완료 보고 icon=check  kind=ss 
+     D1: 케이스를 시작하기 전에 부속품을 절반만 검증했어요. (23)
+     D2: 케이스를 시작하기 전에 모든 부속품을 목록에 올렸어요. (24)
+     why: before we started로 확인이 시작 전에 끝났다는 순서를 과거형으로 전해요.
+     B  I [counted] every accessory before we started the case.
+     B  I [listed] every accessory before we started the case.
+     B  I [packed] every accessory before we started the case.
+     B* I [verified] every accessory before we started the case.
+     chunks: I verified / every accessory / before we started / the case / .   decoy=<before we finished>
+       ~0: BEFORE WE FINISHED every accessory before we started the case .
+       ~1: I verified BEFORE WE FINISHED before we started the case .
+       ~2: I verified every accessory BEFORE WE FINISHED the case .
+       ~3: I verified every accessory before we started BEFORE WE FINISHED .
+  ORDER ko=지혈대·튜브 라텍스 확인 4문장 순서 | tag=대화 흐름 | why=라텍스 지혈대를 바꾸라고 하고, 튜브 포트도 같은 문제가 있는지 보라고 하고, 바꾼 뒤 부속품을 검증하고, 시작해도 된다고 알려요.
+    1. This tourniquet is latex — swap it for silicone.  (이 지혈대는 라텍스예요 — 실리콘으로 교체하세요/교체/redo)
+    2. Check the injection ports on the tubing for that same problem.  (튜브의 주입 포트도 같은 문제가 있는지 확인해 주세요/확인/magnify)
+    3. Once they're swapped, I'll verify each accessory is latex-free.  (다 바꾸면 각 부속품이 라텍스 프리인지 검증할게요/검증/check)
+    4. Everything is verified, so we're good to start the case.  (전부 검증됐으니 케이스를 시작해도 좋아요/시작/check)
+    swap12: Check the injection ports on the tubing for that same problem. | This tourniquet is latex — swap it for silicone. | Once they're swapped, I'll verify each accessory is latex-free. | Everything is verified, so we're good to start the case.
+    swap23: This tourniquet is latex — swap it for silicone. | Once they're swapped, I'll verify each accessory is latex-free. | Check the injection ports on the tubing for that same problem. | Everything is verified, so we're good to start the case.
+    swap34: This tourniquet is latex — swap it for silicone. | Check the injection ports on the tubing for that same problem. | Everything is verified, so we're good to start the case. | Once they're swapped, I'll verify each accessory is latex-free.
+
+######## S12 라텍스 분진 공기 노출 | role=colleague persona=Renee Talbot/동료 간호사/worried acuity=routine
+   tagline: Powdered latex gloves were just used next door — let's air the room out before the patient comes in. | brief: 공기 중 라텍스 분진 노출을 줄이기 위한 환기와 시간 조치를 확인하세요.
+[12.0] Airborne latex particles can trigger a reaction.  || 공기 중 라텍스 입자가 반응을 유발할 수 있어요. (20)  tag=위험 설명 icon=siren  kind=ff 위험 설명 문장 - 입자가 반응을 일으킨다는 핵심 사실을 바꾸거나 약화하면 잘못된 안심. 같은 주제의 참인 말로 대체
+     D1: 공기 중 라텍스 입자는 환기구를 통해 퍼질 수 있어요. (22)
+     D2: 공기 중 입자는 장갑을 벗을 때 퍼질 수 있어요. (19)
+     why: can trigger처럼 can을 써서 반드시 그렇다는 단정이 아니라 일어날 수 있는 위험으로 말해요.
+     B* Airborne latex particles can trigger a [reaction].
+     B  Airborne latex particles can trigger a [fire].
+     B  Airborne latex particles can trigger a [flood].
+     B  Airborne latex particles can trigger a [delay].
+     chunks: Airborne latex particles / can trigger / a reaction / .   decoy=<an alarm>
+       ~0: AN ALARM can trigger a reaction .
+       ~1: Airborne latex particles AN ALARM a reaction .
+       ~2: Airborne latex particles can trigger AN ALARM .
+[12.1] Let's let the room ventilate before we start.  || 시작하기 전에 방을 환기시킵시다. (15)  tag=환기 제안 icon=play  kind=pf 
+     D1: 방을 환기시키기 전에 문을 엽시다. (15)
+     D2: 시작하기 전에 방 청소는 끝났어요. (15)
+     why: Let's let ... ventilate처럼 let이 겹쳐 '우리가 방이 하게 두자'는 뜻이라 기다리는 시간을 부드럽게 제안해요.
+     B  Let's let the room [evacuate] before we start.
+     B* Let's let the room [ventilate] before we start.
+     B  Let's let the room [illuminate] before we start.
+     B  Let's let the room [calibrate] before we start.
+     chunks: Let's let / the room ventilate / before we start / .   decoy=<cool down>
+       ~0: COOL DOWN the room ventilate before we start .
+       ~1: Let's let COOL DOWN before we start .
+       ~2: Let's let the room ventilate COOL DOWN .
+[12.2] No powdered latex gloves anywhere near this case.  || 이 케이스 근처 어디에도 가루 라텍스 장갑은 안 돼요. (22)  tag=금지 선언 icon=lock  kind=ff 금지 문장 - 가루 라텍스 장갑 금지의 범위(어디에도)를 좁히거나 대상을 바꾸면 안전 실패. 같은 물품에 관한 참인 말로 대체
+     D1: 이 케이스 근처 장갑 상자는 모두 니트릴이에요. (20)
+     D2: 가루 장갑은 벗을 때 가루가 많이 날릴 수 있어요. (20)
+     why: No ... anywhere near로 장소 범위를 넓게 잡아 예외 없는 금지임을 분명히 해요.
+     B  No [folded] latex gloves anywhere near this case.
+     B  No [loose] latex gloves anywhere near this case.
+     B* No [powdered] latex gloves anywhere near this case.
+     B  No [torn] latex gloves anywhere near this case.
+     chunks: No powdered / latex gloves / anywhere near / this case / .   decoy=<the cart>
+       ~0: THE CART latex gloves anywhere near this case .
+       ~1: No powdered THE CART anywhere near this case .
+       ~2: No powdered latex gloves THE CART this case .
+       ~3: No powdered latex gloves anywhere near THE CART .
+[12.3] Powdered latex gloves were just used next door.  || 옆방에서 방금 가루 라텍스 장갑을 사용했어요. (20)  tag=상황 보고 icon=bell  kind=ss 
+     D1: 복도 끝 방에서 방금 가루 라텍스 장갑을 사용했어요. (22)
+     D2: 옆방에서 방금 가루 라텍스 장갑을 버렸어요. (19)
+     why: were just used로 방금이라는 시점을 말해 아직 입자가 남았을 수 있다는 걱정을 알려요.
+     B  Powdered latex gloves were just [moved] next door.
+     B  Powdered latex gloves were just [opened] next door.
+     B  Powdered latex gloves were just [dropped] next door.
+     B* Powdered latex gloves were just [used] next door.
+     chunks: Powdered latex gloves / were just used / next door / .   decoy=<were just ordered>
+       ~0: WERE JUST ORDERED were just used next door .
+       ~1: Powdered latex gloves WERE JUST ORDERED next door .
+       ~2: Powdered latex gloves were just used WERE JUST ORDERED .
+[12.4] Let's air the room out before the patient comes in.  || 환자분이 오기 전에 방을 환기해 둡시다. (17)  tag=환기 제안 icon=play  kind=sp 
+     D1: 환자분이 오기 전에 방을 식혀 둡시다. (16)
+     D2: 환자분이 오기 전에 방을 환기할 사람을 정합시다. (21)
+     why: air the room out의 out이 안의 공기를 밖으로 내보낸다는 뜻이라 환기를 한 구절로 말해요.
+     B* Let's [air] the room out before the patient comes in.
+     B  Let's [wipe] the room out before the patient comes in.
+     B  Let's [lock] the room out before the patient comes in.
+     B  Let's [cool] the room out before the patient comes in.
+     chunks: Let's air / the room out / before the patient / comes in / .   decoy=<before the doctor comes in>
+       ~0: BEFORE THE DOCTOR COMES IN the room out before the patient comes in .
+       ~1: Let's air BEFORE THE DOCTOR COMES IN before the patient comes in .
+       ~2: Let's air the room out BEFORE THE DOCTOR COMES IN comes in .
+       ~3: Let's air the room out before the patient BEFORE THE DOCTOR COMES IN .
+[12.5] We'll ventilate a bit longer to lower the particle count.  || 입자 수를 낮추려고 조금 더 환기할게요. (17)  tag=환기 연장 icon=play  kind=ss 
+     D1: 냄새를 줄이려고 조금 더 환기할게요. (16)
+     D2: 입자 수를 확인하려고 조금 더 환기할게요. (18)
+     why: a bit longer로 이미 환기했지만 조금 더 한다는 뜻을 밝히고, to lower로 목적을 붙여요.
+     B  We'll ventilate a bit longer to [weigh] the particle count.
+     B* We'll ventilate a bit longer to [lower] the particle count.
+     B  We'll ventilate a bit longer to [shelve] the particle count.
+     B  We'll ventilate a bit longer to [read] the particle count.
+     chunks: We'll ventilate / a bit longer / to lower / the particle count / .   decoy=<to cool the room>
+       ~0: TO COOL THE ROOM a bit longer to lower the particle count .
+       ~1: We'll ventilate TO COOL THE ROOM to lower the particle count .
+       ~2: We'll ventilate a bit longer TO COOL THE ROOM the particle count .
+       ~3: We'll ventilate a bit longer to lower TO COOL THE ROOM .
+  ORDER ko=라텍스 분진 노출 4문장 순서 | tag=대화 흐름 | why=방금 가루 장갑을 썼다는 사실을 알리고, 입자의 위험을 설명하고, 환자가 오기 전에 환기하고, 더 환기해 입자를 줄여요.
+    1. Powdered latex gloves were just used next door.  (옆방에서 방금 가루 라텍스 장갑을 사용했어요/보고/bell)
+    2. Airborne latex particles from that can trigger a reaction.  (거기서 나온 공기 중 라텍스 입자는 반응을 유발할 수 있어요/위험/siren)
+    3. So let's air the room out before the patient comes in.  (그러니 환자분이 오기 전에 방을 환기해 둡시다/환기/play)
+    4. We'll ventilate a bit longer to lower the particle count.  (입자 수를 낮추려고 조금 더 환기할게요/연장/play)
+    swap12: Airborne latex particles from that can trigger a reaction. | Powdered latex gloves were just used next door. | So let's air the room out before the patient comes in. | We'll ventilate a bit longer to lower the particle count.
+    swap23: Powdered latex gloves were just used next door. | So let's air the room out before the patient comes in. | Airborne latex particles from that can trigger a reaction. | We'll ventilate a bit longer to lower the particle count.
+    swap34: Powdered latex gloves were just used next door. | Airborne latex particles from that can trigger a reaction. | We'll ventilate a bit longer to lower the particle count. | So let's air the room out before the patient comes in.
+
+######## S13 척수이분증 고위험 선별 | role=family persona=Christine Vaughn/소아 환자 어머니/worried acuity=routine
+   tagline: My daughter has spina bifida — I read that puts her at high risk for a latex allergy. Is that true? | brief: 척수이분증 소아의 라텍스 알레르기 고위험을 선별하고 보호자에게 설명하세요.
+[13.0] Yes, spina bifida raises her latex allergy risk.  || 네, 척수이분증은 라텍스 알레르기 위험을 높여요. (22)  tag=위험 확인 icon=check  kind=ff 위험 판정 문장 - 척수이분증이 위험을 높인다는 판정을 약화하거나 바꾸면 잘못된 안심. 척수이분증에 관한 참인 말로 대체
+     D1: 네, 척수이분증은 태어날 때부터 있는 질환이에요. (22)
+     D2: 네, 척수이분증은 척추뼈가 덜 닫힌 상태예요. (20)
+     why: Yes로 먼저 어머니의 질문에 긍정으로 답하고, raises로 위험이 높아진다는 방향을 분명히 말해요.
+     B  Yes, spina bifida raises her latex allergy [pain].
+     B  Yes, spina bifida raises her latex allergy [fever].
+     B* Yes, spina bifida raises her latex allergy [risk].
+     B  Yes, spina bifida raises her latex allergy [mood].
+     chunks: Yes, / spina bifida raises / her latex allergy / risk / .   decoy=<her fall>
+       ~0: HER FALL spina bifida raises her latex allergy risk .
+       ~1: Yes, HER FALL her latex allergy risk .
+       ~2: Yes, spina bifida raises HER FALL risk .
+       ~3: Yes, spina bifida raises her latex allergy HER FALL .
+[13.1] We'll treat her as high risk and go latex-free.  || 고위험으로 다루고 라텍스 프리로 진행할게요. (20)  tag=대응 안내 icon=shield  kind=sf 
+     D1: 고위험으로 다루고 방 전체를 라텍스 프리로 진행할게요. (24)
+     D2: 고위험으로 분류된 환자는 수술방이 먼저 배정돼요. (22)
+     why: treat her as high risk로 위험 등급에 맞춰 대하겠다는 기준을 말해 보호자가 대응의 근거를 알게 해요.
+     B  We'll treat her as high risk and go [sterile].
+     B  We'll treat her as high risk and go [early].
+     B  We'll treat her as high risk and go [quiet].
+     B* We'll treat her as high risk and go [latex-free].
+     chunks: We'll treat her / as high risk / and go / latex-free / .   decoy=<as a priority>
+       ~0: AS A PRIORITY as high risk and go latex-free .
+       ~1: We'll treat her AS A PRIORITY and go latex-free .
+       ~2: We'll treat her as high risk AS A PRIORITY latex-free .
+       ~3: We'll treat her as high risk and go AS A PRIORITY .
+[13.2] We're taking every precaution to keep her safe.  || 안전하게 지키기 위해 모든 예방조치를 취할게요. (21)  tag=안심 안내 icon=shield  kind=sf 
+     D1: 편안하게 모시기 위해 모든 예방조치를 취할게요. (21)
+     D2: 안전하게 지키기 위해 모든 팀이 예방조치를 알아요. (22)
+     why: every precaution으로 가능한 조치를 빠짐없이 한다는 뜻을 전하고, to keep her safe로 목적을 밝혀요.
+     B* We're taking every [precaution] to keep her safe.
+     B  We're taking every [medication] to keep her safe.
+     B  We're taking every [vitamin] to keep her safe.
+     B  We're taking every [appointment] to keep her safe.
+     chunks: We're taking / every precaution / to keep her / safe / .   decoy=<comfortable>
+       ~0: COMFORTABLE every precaution to keep her safe .
+       ~1: We're taking COMFORTABLE to keep her safe .
+       ~2: We're taking every precaution COMFORTABLE safe .
+       ~3: We're taking every precaution to keep her COMFORTABLE .
+[13.3] Yes, that's true, and spina bifida is a high risk.  || 네, 사실이에요, 척수이분증은 고위험이에요. (21)  tag=위험 확인 icon=check  kind=ff 위험 판정 문장 - 척수이분증이 고위험이라는 판정을 약화하거나 바꾸면 잘못된 안심. 척수이분증에 관한 참인 말로 대체
+     D1: 네, 사실이에요, 척수이분증은 선천성 질환이에요. (23)
+     D2: 네, 사실이에요, 척수이분증은 척추에 생기는 질환이에요. (26)
+     why: Yes, that's true로 보호자가 한 말을 먼저 인정해 대화가 어긋나지 않게 해요.
+     B  Yes, that's [new], and spina bifida is a high risk.
+     B* Yes, that's [true], and spina bifida is a high risk.
+     B  Yes, that's [fine], and spina bifida is a high risk.
+     B  Yes, that's [fair], and spina bifida is a high risk.
+     chunks: Yes, that's true, / and spina bifida / is a high / risk / .   decoy=<is a spinal>
+       ~0: IS A SPINAL and spina bifida is a high risk .
+       ~1: Yes, that's true, IS A SPINAL is a high risk .
+       ~2: Yes, that's true, and spina bifida IS A SPINAL risk .
+       ~3: Yes, that's true, and spina bifida is a high IS A SPINAL .
+[13.4] Children with repeat surgeries are also high risk.  || 반복 수술을 받은 아이들도 고위험이에요. (18)  tag=위험 설명 icon=bulb  kind=ff 위험 판정 문장 - 반복 수술을 받은 아이가 고위험이라는 판정을 바꾸면 잘못된 안심. 같은 아이들에 관한 참인 말로 대체
+     D1: 반복 수술을 받은 아이들은 기록이 많아요. (18)
+     D2: 반복 수술을 받은 아이들도 금식이 필요해요. (19)
+     why: also로 앞서 말한 고위험군에 반복 수술을 받은 아이들도 포함된다는 점을 덧붙여요.
+     B  Children with repeat [checkups] are also high risk.
+     B  Children with repeat [vaccines] are also high risk.
+     B* Children with repeat [surgeries] are also high risk.
+     B  Children with repeat [X-rays] are also high risk.
+     chunks: Children / with repeat surgeries / are also / high risk / .   decoy=<with sports injuries>
+       ~0: WITH SPORTS INJURIES with repeat surgeries are also high risk .
+       ~1: Children WITH SPORTS INJURIES are also high risk .
+       ~2: Children with repeat surgeries WITH SPORTS INJURIES high risk .
+       ~3: Children with repeat surgeries are also WITH SPORTS INJURIES .
+[13.5] We'll go latex-free for your daughter's whole case.  || 따님의 케이스 전체를 라텍스 프리로 진행할게요. (21)  tag=진행 안내 icon=handshake2  kind=ss 
+     D1: 따님의 케이스 전후를 전부 라텍스 프리로 진행할게요. (23)
+     D2: 따님의 케이스를 라텍스 프리로 할 날짜부터 볼게요. (22)
+     why: whole case로 일부가 아니라 케이스 전체라는 범위를 분명히 해 보호자가 안심할 수 있어요.
+     B  We'll go latex-free for your daughter's [first] case.
+     B  We'll go latex-free for your daughter's [next] case.
+     B  We'll go latex-free for your daughter's [same] case.
+     B* We'll go latex-free for your daughter's [whole] case.
+     chunks: We'll go / latex-free / for your daughter's / whole case / .   decoy=<your son's>
+       ~0: YOUR SON'S latex-free for your daughter's whole case .
+       ~1: We'll go YOUR SON'S for your daughter's whole case .
+       ~2: We'll go latex-free YOUR SON'S whole case .
+       ~3: We'll go latex-free for your daughter's YOUR SON'S .
+  ORDER ko=척수이분증 고위험 선별 4문장 순서 | tag=대화 흐름 | why=먼저 위험이 높다는 질문에 답하고, 그에 따라 고위험으로 다룬다고 말하고, 케이스 전체를 라텍스 프리로 한다고 알린 뒤, 모든 예방조치를 안내해요.
+    1. Yes, spina bifida raises her latex allergy risk.  (네, 척수이분증은 라텍스 알레르기 위험을 높여요/확인/check)
+    2. That means we'll treat her as high risk.  (그래서 고위험으로 다룰 거예요/분류/shield)
+    3. We'll go latex-free for your daughter's whole case.  (따님의 케이스 전체를 라텍스 프리로 진행할게요/계획/handshake2)
+    4. With all of that, we're taking every precaution to keep her safe.  (그 모든 걸로 안전하게 지키기 위해 모든 예방조치를 취할게요/안심/shield)
+    swap12: That means we'll treat her as high risk. | Yes, spina bifida raises her latex allergy risk. | We'll go latex-free for your daughter's whole case. | With all of that, we're taking every precaution to keep her safe.
+    swap23: Yes, spina bifida raises her latex allergy risk. | We'll go latex-free for your daughter's whole case. | That means we'll treat her as high risk. | With all of that, we're taking every precaution to keep her safe.
+    swap34: Yes, spina bifida raises her latex allergy risk. | That means we'll treat her as high risk. | With all of that, we're taking every precaution to keep her safe. | We'll go latex-free for your daughter's whole case.
+
+######## S14 노출 초기 증상 감시 | role=colleague persona=Jason Poole/마취과 의사/worried acuity=urgent
+   tagline: Keep an eye on her skin and airway — if she was exposed, the first signs can show up fast. | brief: 라텍스 노출 후 초기 증상을 면밀히 감시해 조기에 반응을 포착하세요.
+[14.0] Watch for flushing, hives, or wheezing.  || 홍조나 두드러기, 쌕쌕거림을 지켜보세요. (19)  tag=증상 감시 icon=magnify  kind=pf 
+     D1: 홍조와 두드러기를 지켜볼 조명을 켜 주세요. (19)
+     D2: 홍조는 얼굴과 목이 붉어지는 증상이에요. (18)
+     why: Watch for 뒤에 세 가지를 or로 이어 나열해 무엇을 눈여겨볼지 한 번에 짚어 줘요.
+     B* Watch for flushing, [hives], or wheezing.
+     B  Watch for flushing, [burns], or wheezing.
+     B  Watch for flushing, [cramps], or wheezing.
+     B  Watch for flushing, [sprains], or wheezing.
+     chunks: Watch for flushing, / hives, / or wheezing / .   decoy=<for me>
+       ~0: FOR ME hives, or wheezing .
+       ~1: Watch for flushing, FOR ME or wheezing .
+       ~2: Watch for flushing, hives, FOR ME .
+[14.1] Any drop in pressure could be an early reaction.  || 혈압이 떨어지는 건 이른 반응일 수 있어요. (18)  tag=이른 징후 icon=chartup  kind=ff 
+     D1: 혈압이 떨어지면 알람이 먼저 울려요. (16)
+     D2: 혈압은 팔에 감은 커프로 자동으로 재요. (17)
+     why: could be로 확정이 아닌 가능성으로 말해 혈압 저하를 놓치지 말라는 경고가 돼요.
+     B  Any drop in [weight] could be an early reaction.
+     B* Any drop in [pressure] could be an early reaction.
+     B  Any drop in [volume] could be an early reaction.
+     B  Any drop in [sound] could be an early reaction.
+     chunks: Any drop / in pressure / could be / an early reaction / .   decoy=<at the cuff>
+       ~0: AT THE CUFF in pressure could be an early reaction .
+       ~1: Any drop AT THE CUFF could be an early reaction .
+       ~2: Any drop in pressure AT THE CUFF an early reaction .
+       ~3: Any drop in pressure could be AT THE CUFF .
+[14.2] Tell me immediately if you see any change.  || 변화가 보이면 바로 말해 주세요. (14)  tag=보고 요청 icon=bell  kind=ff 보고 요청 문장 - 바로 말하라는 시점이나 보고 대상을 바꾸면 보고가 늦어짐. 같은 장면의 참인 말로 대체
+     D1: 변화가 생기는지 저도 같이 볼게요. (15)
+     D2: 변화는 모니터와 피부에서 보여요. (15)
+     why: immediately로 보고를 미루지 말라는 뜻을 분명히 하고, any change로 아무리 작은 변화도 포함시켜요.
+     B  Tell me [quietly] if you see any change.
+     B  Tell me [politely] if you see any change.
+     B* Tell me [immediately] if you see any change.
+     B  Tell me [briefly] if you see any change.
+     chunks: Tell me / immediately / if you see / any change / .   decoy=<if you hear any alarm>
+       ~0: IF YOU HEAR ANY ALARM immediately if you see any change .
+       ~1: Tell me IF YOU HEAR ANY ALARM if you see any change .
+       ~2: Tell me immediately IF YOU HEAR ANY ALARM any change .
+       ~3: Tell me immediately if you see IF YOU HEAR ANY ALARM .
+[14.3] Keep an eye on her skin and airway.  || 피부와 기도를 계속 지켜봐 주세요. (15)  tag=지속 감시 icon=magnify  kind=pf 
+     D1: 기도를 지켜볼 손전등을 켜 주세요. (15)
+     D2: 기도는 숨이 드나드는 길이에요. (14)
+     why: Keep an eye on은 눈을 떼지 않고 계속 본다는 관용 표현이라 감시를 이어 가라는 뜻이에요.
+     B  Keep an eye on her skin and [hair].
+     B  Keep an eye on her skin and [nails].
+     B  Keep an eye on her skin and [jewelry].
+     B* Keep an eye on her skin and [airway].
+     chunks: Keep / an eye / on her skin / and airway / .   decoy=<from here>
+       ~0: FROM HERE an eye on her skin and airway .
+       ~1: Keep FROM HERE on her skin and airway .
+       ~2: Keep an eye FROM HERE and airway .
+       ~3: Keep an eye on her skin FROM HERE .
+[14.4] If she was exposed, the first signs show up fast.  || 노출됐다면 첫 징후가 빠르게 나타나요. (17)  tag=이른 징후 icon=chartup  kind=ss 
+     D1: 노출됐다면 첫 징후는 보통 피부에 나타나요. (19)
+     D2: 노출됐다면 첫 징후가 모니터에 나타나요. (18)
+     why: the first signs show up fast의 fast로 노출 직후 빨리 올 수 있어 서둘러 봐야 한다는 점을 알려요.
+     B* If she was [exposed], the first signs show up fast.
+     B  If she was [tested], the first signs show up fast.
+     B  If she was [scheduled], the first signs show up fast.
+     B  If she was [positioned], the first signs show up fast.
+     chunks: If she was exposed, / the first signs / show up / fast / .   decoy=<the last signs>
+       ~0: THE LAST SIGNS the first signs show up fast .
+       ~1: If she was exposed, THE LAST SIGNS show up fast .
+       ~2: If she was exposed, the first signs THE LAST SIGNS fast .
+       ~3: If she was exposed, the first signs show up THE LAST SIGNS .
+[14.5] I'm watching her pressure and skin closely right now.  || 지금 혈압과 피부를 가까이서 지켜보고 있어요. (20)  tag=감시 보고 icon=monitor  kind=pf 
+     D1: 혈압과 피부를 지켜볼 모니터를 옮기고 있어요. (20)
+     D2: 혈압과 피부 상태가 차트에 올라왔어요. (17)
+     why: I'm watching처럼 진행형과 right now를 함께 써 지금 감시 중이라는 걸 바로 알려요.
+     B  I'm watching her pressure and skin [quietly] right now.
+     B* I'm watching her pressure and skin [closely] right now.
+     B  I'm watching her pressure and skin [loudly] right now.
+     B  I'm watching her pressure and skin [gently] right now.
+     chunks: I'm watching / her pressure and skin / closely / right now / .   decoy=<for the team>
+       ~0: FOR THE TEAM her pressure and skin closely right now .
+       ~1: I'm watching FOR THE TEAM closely right now .
+       ~2: I'm watching her pressure and skin FOR THE TEAM right now .
+       ~3: I'm watching her pressure and skin closely FOR THE TEAM .
+  ORDER ko=노출 초기 증상 감시 4문장 순서 | tag=대화 흐름 | why=무엇을 지켜볼지 먼저 말하고, 혈압 저하가 이른 징후일 수 있음을 알리고, 변화를 바로 말해 달라고 요청한 뒤, 지금 지켜보고 있다고 답해요.
+    1. Watch for flushing, hives, or wheezing.  (홍조나 두드러기, 쌕쌕거림을 지켜보세요/감시/magnify)
+    2. A drop in pressure could be one of those early signs.  (혈압 저하도 그런 이른 징후 중 하나일 수 있어요/징후/chartup)
+    3. Tell me immediately if you see any change in any of that.  (그중 어떤 변화든 보이면 바로 말해 주세요/요청/bell)
+    4. I'm watching her pressure and skin closely right now.  (지금 혈압과 피부를 가까이서 지켜보고 있어요/응답/monitor)
+    swap12: A drop in pressure could be one of those early signs. | Watch for flushing, hives, or wheezing. | Tell me immediately if you see any change in any of that. | I'm watching her pressure and skin closely right now.
+    swap23: Watch for flushing, hives, or wheezing. | Tell me immediately if you see any change in any of that. | A drop in pressure could be one of those early signs. | I'm watching her pressure and skin closely right now.
+    swap34: Watch for flushing, hives, or wheezing. | A drop in pressure could be one of those early signs. | I'm watching her pressure and skin closely right now. | Tell me immediately if you see any change in any of that.
+
+######## S15 라텍스 아나필락시스 | role=colleague persona=Rebecca Lyons/마취과 의사/panic acuity=critical
+   tagline: She's flushed, wheezing, and her pressure's tanking — this is anaphylaxis, get me epinephrine. | brief: 라텍스로 인한 아나필락시스를 즉시 인지하고 응급 처치를 지원하세요.
+[15.0] Epinephrine is drawn up and ready.  || 에피네프린을 뽑아 올려 준비했어요. (16)  tag=준비 보고 icon=pill  kind=pf 
+     D1: 에피네프린을 뽑기 전에 약병을 열었어요. (18)
+     D2: 에피네프린은 약 서랍 맨 위 칸에 나와요. (17)
+     why: is drawn up and ready로 뽑아 올림과 준비 완료를 한 번에 알려 마취과 의사가 바로 요청할 수 있게 해요.
+     B  Epinephrine is drawn up and [sealed].
+     B  Epinephrine is drawn up and [stored].
+     B* Epinephrine is drawn up and [ready].
+     B  Epinephrine is drawn up and [cold].
+     chunks: Epinephrine is / drawn up / and ready / .   decoy=<and labeled>
+       ~0: AND LABELED drawn up and ready .
+       ~1: Epinephrine is AND LABELED and ready .
+       ~2: Epinephrine is drawn up AND LABELED .
+[15.1] I'm opening fluids wide and calling for help.  || 수액을 활짝 열고 도움을 부르고 있어요. (17)  tag=동시 진행 icon=siren  kind=ff 위기 문장 - 수액을 열고 도움을 부르는 행동(정답)을 확인·준비·지연 동작으로 바꾸면 처치가 늦어짐. 같은 장면의 참인 말로 대체
+     D1: 수액은 대구경 라인에 연결돼요. (14)
+     D2: 응급 물품은 복도 끝 수납장에 보관돼요. (17)
+     why: opening ... and calling처럼 두 동작을 진행형으로 이어 지금 동시에 하고 있음을 알려요.
+     B  I'm opening [doors] wide and calling for help.
+     B  I'm opening [drapes] wide and calling for help.
+     B  I'm opening [lights] wide and calling for help.
+     B* I'm opening [fluids] wide and calling for help.
+     chunks: I'm opening / fluids wide / and calling / for help / .   decoy=<the IV pump>
+       ~0: THE IV PUMP fluids wide and calling for help .
+       ~1: I'm opening THE IV PUMP and calling for help .
+       ~2: I'm opening fluids wide THE IV PUMP for help .
+       ~3: I'm opening fluids wide and calling THE IV PUMP .
+[15.2] Removing all latex from the field now.  || 지금 필드에서 라텍스를 전부 제거하고 있어요. (20)  tag=노출원 제거 icon=run  kind=pf 
+     D1: 라텍스를 전부 제거하려고 쓰레기통을 끌어오고 있어요. (24)
+     D2: 필드 위 물품은 전부 멸균 포장으로 나와요. (18)
+     why: Removing all latex처럼 주어 없이 진행형만 써서 급박한 순간에 동작만 짧게 알려요.
+     B* Removing all [latex] from the field now.
+     B  Removing all [tape] from the field now.
+     B  Removing all [smoke] from the field now.
+     B  Removing all [trash] from the field now.
+     chunks: Removing all latex / from the field / now / .   decoy=<again>
+       ~0: AGAIN from the field now .
+       ~1: Removing all latex AGAIN now .
+       ~2: Removing all latex from the field AGAIN .
+[15.3] She's flushed and wheezing — this looks like anaphylaxis.  || 홍조에 쌕쌕거려요 — 아나필락시스 같아요. (19)  tag=상황 알림 icon=siren  kind=ff 위기 상황 판단 문장 - 관찰한 증상(홍조·쌕쌕거림)과 판단(아나필락시스)을 바꾸면 잘못된 안심. 같은 장면의 참인 말로 대체
+     D1: 아나필락시스는 갑자기 오는 심한 반응이에요. (20)
+     D2: 쌕쌕거림은 숨 쉴 때 나는 가쁜 소리예요. (17)
+     why: this looks like로 확정이 아닌 판단을 말해 마취과 의사에게 빠르게 상황을 공유해요.
+     B  She's flushed and wheezing — this looks like [pneumonia].
+     B* She's flushed and wheezing — this looks like [anaphylaxis].
+     B  She's flushed and wheezing — this looks like [appendicitis].
+     B  She's flushed and wheezing — this looks like [hernia].
+     chunks: She's flushed / and wheezing / — this looks like / anaphylaxis / .   decoy=<and quiet>
+       ~0: AND QUIET and wheezing — this looks like anaphylaxis .
+       ~1: She's flushed AND QUIET — this looks like anaphylaxis .
+       ~2: She's flushed and wheezing AND QUIET anaphylaxis .
+       ~3: She's flushed and wheezing — this looks like AND QUIET .
+[15.4] Her pressure is tanking, so get me epinephrine now.  || 혈압이 급격히 떨어지니 에피네프린을 가져다주세요. (23)  tag=요청 받기 icon=pill  kind=pf 
+     D1: 혈압이 떨어지니 에피네프린을 가져오려고 서랍을 열어요. (25)
+     D2: 혈압은 화면 맨 위 숫자로 나오고 있어서 바로 보여요. (22)
+     why: get me는 직접 가져다 달라는 짧은 명령이고, so로 앞의 상황이 이유임을 밝혀요.
+     B  Her [temperature] is tanking, so get me epinephrine now.
+     B  Her [hearing] is tanking, so get me epinephrine now.
+     B* Her [pressure] is tanking, so get me epinephrine now.
+     B  Her [age] is tanking, so get me epinephrine now.
+     chunks: Her pressure is tanking, / so get me / epinephrine / now / .   decoy=<the monitor>
+       ~0: THE MONITOR so get me epinephrine now .
+       ~1: Her pressure is tanking, THE MONITOR epinephrine now .
+       ~2: Her pressure is tanking, so get me THE MONITOR now .
+       ~3: Her pressure is tanking, so get me epinephrine THE MONITOR .
+[15.5] We're calling for help and opening the fluids wide.  || 도움을 부르고 수액을 활짝 열고 있어요. (17)  tag=동시 진행 icon=siren  kind=ff 위기 문장 - 도움을 부르고 수액을 여는 행동(정답)을 확인·준비·지연으로 바꾸면 처치가 늦어짐. 같은 장면의 참인 말로 대체
+     D1: 수액백은 걸이대 위쪽에 걸려요. (14)
+     D2: 응급 호출 번호는 벽 전화기 옆에 붙어요. (17)
+     why: We're calling ... and opening처럼 We're로 여럿이 함께 하는 일임을 알리고 두 동작을 나열해요.
+     B  We're calling for help and opening the [curtains] wide.
+     B  We're calling for help and opening the [shelves] wide.
+     B  We're calling for help and opening the [windows] wide.
+     B* We're calling for help and opening the [fluids] wide.
+     chunks: We're calling / for help / and opening / the fluids wide / .   decoy=<the IV tubing>
+       ~0: THE IV TUBING for help and opening the fluids wide .
+       ~1: We're calling THE IV TUBING and opening the fluids wide .
+       ~2: We're calling for help THE IV TUBING the fluids wide .
+       ~3: We're calling for help and opening THE IV TUBING .
+  ORDER ko=라텍스 아나필락시스 4문장 순서 | tag=대화 흐름 | why=증상을 보고 상황을 알리고, 도움을 부르며 노출원을 제거한 뒤, 마취과 지시에 맞춰 에피네프린을 준비해 두고, 계속 지켜봐요.
+    1. She's flushed and wheezing — this looks like anaphylaxis.  (홍조에 쌕쌕거려요 — 아나필락시스 같아요/알림/siren)
+    2. I'm calling for help and removing all latex from the field now.  (지금 도움을 부르고 필드에서 라텍스를 전부 제거하고 있어요/조치/run)
+    3. Epinephrine is drawn up and ready for your order.  (에피네프린은 뽑아 올려 두었고 지시를 기다려요/준비/pill)
+    4. I'll keep her pressure and skin in view and chart everything after this.  (혈압과 피부를 계속 보고 이후 전부 기록할게요/감시/monitor)
+    swap12: I'm calling for help and removing all latex from the field now. | She's flushed and wheezing — this looks like anaphylaxis. | Epinephrine is drawn up and ready for your order. | I'll keep her pressure and skin in view and chart everything after this.
+    swap23: She's flushed and wheezing — this looks like anaphylaxis. | Epinephrine is drawn up and ready for your order. | I'm calling for help and removing all latex from the field now. | I'll keep her pressure and skin in view and chart everything after this.
+    swap34: She's flushed and wheezing — this looks like anaphylaxis. | I'm calling for help and removing all latex from the field now. | I'll keep her pressure and skin in view and chart everything after this. | Epinephrine is drawn up and ready for your order.
+
+######## S16 원인 미상 술중 반응 | role=colleague persona=Alan Petrov/마취과 의사/worried acuity=critical
+   tagline: She's reacting and I don't know why — let's rule out latex before we blame the drugs. | brief: 원인 미상의 술중 반응에서 라텍스를 감별해 노출원을 배제하세요.
+[16.0] Let's check what latex she may have contacted.  || 그녀가 접촉했을 라텍스가 뭔지 확인합시다. (19)  tag=원인 확인 icon=magnify  kind=ss 
+     D1: 그녀가 접촉했을 라텍스나 약물이 뭔지 확인합시다. (22)
+     D2: 접촉했을 라텍스를 확인할 필드를 봅시다. (18)
+     why: Let's check로 함께 알아보자는 제안 꼴이고, what latex she may have contacted에서 may have로 확정하지 않은 추측을 담아요.
+     B* Let's check what [latex] she may have contacted.
+     B  Let's check what [metal] she may have contacted.
+     B  Let's check what [soap] she may have contacted.
+     B  Let's check what [lotion] she may have contacted.
+     chunks: Let's check / what latex / she may have / contacted / .   decoy=<swallowed>
+       ~0: SWALLOWED what latex she may have contacted .
+       ~1: Let's check SWALLOWED she may have contacted .
+       ~2: Let's check what latex SWALLOWED contacted .
+       ~3: Let's check what latex she may have SWALLOWED .
+[16.1] Hold any new medications while we investigate.  || 조사하는 동안 새 약물은 보류해 주세요. (17)  tag=약물 보류 icon=pill  kind=pf 
+     D1: 조사하는 동안 약물 목록을 같이 확인해 주세요. (20)
+     D2: 새 약물은 처방 순서대로 준비돼요. (15)
+     why: Hold any new medications처럼 any로 새 약물은 무엇이든 멈추라는 뜻을 담고, while we investigate로 기간을 정해요.
+     B  [Check] any new medications while we investigate.
+     B* [Hold] any new medications while we investigate.
+     B  [Chart] any new medications while we investigate.
+     B  [Count] any new medications while we investigate.
+     chunks: Hold any new medications / while we / investigate / .   decoy=<any new tubing>
+       ~0: ANY NEW TUBING while we investigate .
+       ~1: Hold any new medications ANY NEW TUBING investigate .
+       ~2: Hold any new medications while we ANY NEW TUBING .
+[16.2] I'll pull all latex items off the field.  || 라텍스 물품은 전부 필드에서 빼낼게요. (17)  tag=노출원 제거 icon=run  kind=ps 
+     D1: 물품을 전부 빼내러 필드로 갈게요. (15)
+     D2: 라텍스 물품은 필드와 선반에서 전부 빼낼게요. (20)
+     why: all latex items로 하나도 남기지 않는 범위를 밝히고, off the field로 빼낼 곳을 분명히 해요.
+     B  I'll pull all [sterile] items off the field.
+     B  I'll pull all [spare] items off the field.
+     B* I'll pull all [latex] items off the field.
+     B  I'll pull all [paper] items off the field.
+     chunks: I'll pull / all latex / items / off the field / .   decoy=<for the surgeon>
+       ~0: FOR THE SURGEON all latex items off the field .
+       ~1: I'll pull FOR THE SURGEON items off the field .
+       ~2: I'll pull all latex FOR THE SURGEON off the field .
+       ~3: I'll pull all latex items FOR THE SURGEON .
+[16.3] She's reacting, and we need to rule out latex first.  || 반응하고 있으니 먼저 라텍스를 배제해야 해요. (20)  tag=우선순위 icon=siren  kind=ff 우선순위 문장 - 라텍스를 먼저 배제한다는 순서나 대상을 바꾸면 원인 확인이 늦어짐. 같은 장면의 참인 말로 대체
+     D1: 반응이 시작된 시각은 마취 기록에 남겨요. (18)
+     D2: 라텍스는 수술 중 반응의 원인 중 하나예요. (18)
+     why: rule out은 가능성을 하나씩 지워 간다는 뜻이고, first로 라텍스가 가장 먼저라는 순서를 정해요.
+     B  She's [resting], and we need to rule out latex first.
+     B  She's [working], and we need to rule out latex first.
+     B  She's [waiting], and we need to rule out latex first.
+     B* She's [reacting], and we need to rule out latex first.
+     chunks: She's reacting, / and we need / to rule out latex / first / .   decoy=<to stay calm>
+       ~0: TO STAY CALM and we need to rule out latex first .
+       ~1: She's reacting, TO STAY CALM to rule out latex first .
+       ~2: She's reacting, and we need TO STAY CALM first .
+       ~3: She's reacting, and we need to rule out latex TO STAY CALM .
+[16.4] Let's not blame the drugs until we check the latex.  || 라텍스를 확인할 때까지 약물 탓을 하지 맙시다. (20)  tag=원인 확인 icon=bulb  kind=ss 
+     D1: 라텍스를 확인할 때까지 약병 라벨을 정리합시다. (21)
+     D2: 라텍스를 확인할 때까지 화면을 계속 봅시다. (19)
+     why: until로 라텍스를 확인하기 전에는 약물 탓을 미루자는 시점을 정하고, Let's not은 부드러운 금지예요.
+     B* Let's not [blame] the drugs until we check the latex.
+     B  Let's not [chart] the drugs until we check the latex.
+     B  Let's not [count] the drugs until we check the latex.
+     B  Let's not [label] the drugs until we check the latex.
+     chunks: Let's not blame / the drugs / until we check / the latex / .   decoy=<the chart>
+       ~0: THE CHART the drugs until we check the latex .
+       ~1: Let's not blame THE CHART until we check the latex .
+       ~2: Let's not blame the drugs THE CHART the latex .
+       ~3: Let's not blame the drugs until we check THE CHART .
+[16.5] I'm holding the medications while we investigate the reaction.  || 반응을 조사하는 동안 약물을 보류하고 있어요. (20)  tag=약물 보류 icon=pill  kind=pf 
+     D1: 약물을 보류하려고 카트를 잠그고 있어요. (18)
+     D2: 반응을 조사하는 동안 담당 간호사가 시각을 알려요. (22)
+     why: I'm holding처럼 진행형으로 지금 약물을 멈추고 있다는 걸 알리고, 조사하는 동안이라는 기간을 밝혀요.
+     B  I'm [counting] the medications while we investigate the reaction.
+     B* I'm [holding] the medications while we investigate the reaction.
+     B  I'm [labeling] the medications while we investigate the reaction.
+     B  I'm [charting] the medications while we investigate the reaction.
+     chunks: I'm holding / the medications / while we investigate / the reaction / .   decoy=<the room>
+       ~0: THE ROOM the medications while we investigate the reaction .
+       ~1: I'm holding THE ROOM while we investigate the reaction .
+       ~2: I'm holding the medications THE ROOM the reaction .
+       ~3: I'm holding the medications while we investigate THE ROOM .
+  ORDER ko=원인 미상 술중 반응 4문장 순서 | tag=대화 흐름 | why=반응이 있다고 알리며 라텍스 확인이 먼저임을 말하고, 라텍스 물품을 필드에서 빼내고, 새 약물은 보류하고, 접촉한 라텍스가 무엇인지 확인해요.
+    1. She's reacting, and we need to rule out latex first.  (반응하고 있으니 먼저 라텍스를 배제해야 해요/알림/siren)
+    2. I'll pull all latex items off the field right now.  (라텍스 물품은 지금 바로 전부 필드에서 빼낼게요/제거/run)
+    3. Hold any new medications while we investigate.  (조사하는 동안 새 약물은 보류해 주세요/보류/pill)
+    4. Once those are out, let's check what latex she may have contacted.  (그것들이 나가면 그녀가 접촉했을 라텍스가 뭔지 확인합시다/확인/magnify)
+    swap12: I'll pull all latex items off the field right now. | She's reacting, and we need to rule out latex first. | Hold any new medications while we investigate. | Once those are out, let's check what latex she may have contacted.
+    swap23: She's reacting, and we need to rule out latex first. | Hold any new medications while we investigate. | I'll pull all latex items off the field right now. | Once those are out, let's check what latex she may have contacted.
+    swap34: She's reacting, and we need to rule out latex first. | I'll pull all latex items off the field right now. | Once those are out, let's check what latex she may have contacted. | Hold any new medications while we investigate.
+
+######## S17 노출원 즉시 제거 | role=colleague persona=Teresa Nolan/순회 간호사/panic acuity=critical
+   tagline: Latex gloves are still on the field — strip them off and reglove everyone right now. | brief: 라텍스 반응의 노출원을 즉시 찾아 제거하고 필드를 정화하세요.
+[17.0] Remove every latex item from the field now.  || 지금 필드의 라텍스 물품을 전부 제거하세요. (19)  tag=제거 지시 icon=run  kind=pf 
+     D1: 라텍스 물품을 제거하려고 쓰레기통을 끌어와요. (21)
+     D2: 필드 위 물품은 전부 멸균포 위에 놓여요. (17)
+     why: Remove every latex item처럼 every로 하나도 남기지 않는 범위를 밝히고, now로 지금 하라는 시점을 분명히 해요.
+     B  Remove every [metal] item from the field now.
+     B  Remove every [paper] item from the field now.
+     B* Remove every [latex] item from the field now.
+     B  Remove every [steel] item from the field now.
+     chunks: Remove / every latex item / from the field / now / .   decoy=<every plastic item>
+       ~0: EVERY PLASTIC ITEM every latex item from the field now .
+       ~1: Remove EVERY PLASTIC ITEM from the field now .
+       ~2: Remove every latex item EVERY PLASTIC ITEM now .
+       ~3: Remove every latex item from the field EVERY PLASTIC ITEM .
+[17.1] Everyone re-glove with latex-free gloves.  || 모두 라텍스 프리 장갑으로 다시 끼세요. (17)  tag=장갑 교체 icon=bandage  kind=pf 
+     D1: 모두 다시 낄 새 장갑을 카트에서 꺼내세요. (18)
+     D2: 라텍스 프리 장갑은 위쪽 칸에 놓여요. (16)
+     why: re-glove는 장갑을 다시 낀다는 한 단어이고, with latex-free gloves로 무엇으로 끼는지 못 박아요.
+     B  Everyone [re-gown] with latex-free gloves.
+     B  Everyone [re-scrub] with latex-free gloves.
+     B  Everyone [re-drape] with latex-free gloves.
+     B* Everyone [re-glove] with latex-free gloves.
+     chunks: Everyone re-glove / with latex-free / gloves / .   decoy=<at the sink>
+       ~0: AT THE SINK with latex-free gloves .
+       ~1: Everyone re-glove AT THE SINK gloves .
+       ~2: Everyone re-glove with latex-free AT THE SINK .
+[17.2] Wipe down anything that touched latex.  || 라텍스가 닿은 건 전부 닦아 주세요. (15)  tag=닦기 지시 icon=gear  kind=fp 
+     D1: 닿은 건 보통 장갑이나 지혈대예요. (15)
+     D2: 닦을 소독포를 들고 와 주세요. (13)
+     why: anything that touched latex에서 that절이 어떤 물건인지 한정해 닦을 범위를 정해요.
+     B* Wipe down anything that touched [latex].
+     B  Wipe down anything that touched [blood].
+     B  Wipe down anything that touched [saline].
+     B  Wipe down anything that touched [water].
+     chunks: Wipe down / anything that touched / latex / .   decoy=<the floor>
+       ~0: THE FLOOR anything that touched latex .
+       ~1: Wipe down THE FLOOR latex .
+       ~2: Wipe down anything that touched THE FLOOR .
+[17.3] Latex gloves are still on the field — strip them off.  || 라텍스 장갑이 아직 필드에 있어요 — 벗겨 내세요. (21)  tag=제거 지시 icon=run  kind=pf 
+     D1: 필드의 라텍스 장갑을 벗겨 내려고 서둘러 주세요. (21)
+     D2: 필드에는 라텍스 프리 장갑 상자도 놓여요. (18)
+     why: still로 이미 알려 줬는데도 남아 있다는 급박함을 담고, strip them off는 거칠게 벗겨 내는 말이에요.
+     B  Latex gloves are [already] on the field — strip them off.
+     B* Latex gloves are [still] on the field — strip them off.
+     B  Latex gloves are [just] on the field — strip them off.
+     B  Latex gloves are [again] on the field — strip them off.
+     chunks: Latex gloves / are still / on the field / — strip them off / .   decoy=<— they're torn>
+       ~0: — THEY'RE TORN are still on the field — strip them off .
+       ~1: Latex gloves — THEY'RE TORN on the field — strip them off .
+       ~2: Latex gloves are still — THEY'RE TORN — strip them off .
+       ~3: Latex gloves are still on the field — THEY'RE TORN .
+[17.4] Everyone needs to re-glove right now.  || 다들 지금 바로 다시 장갑을 껴야 해요. (16)  tag=장갑 교체 icon=bandage  kind=fp 
+     D1: 다들 장갑은 문 옆 상자에서 꺼내요. (15)
+     D2: 다들 다시 낄 새 장갑을 꺼내요. (13)
+     why: needs to ... right now로 필요와 시점을 한 문장에 담아 급한 지시를 부드럽게 전해요.
+     B  Everyone needs to [re-gown] right now.
+     B  Everyone needs to [re-scrub] right now.
+     B* Everyone needs to [re-glove] right now.
+     B  Everyone needs to [re-drape] right now.
+     chunks: Everyone needs / to re-glove / right now / .   decoy=<at the door>
+       ~0: AT THE DOOR to re-glove right now .
+       ~1: Everyone needs AT THE DOOR right now .
+       ~2: Everyone needs to re-glove AT THE DOOR .
+[17.5] I'm wiping down everything that touched the latex items.  || 라텍스 물품에 닿은 걸 전부 닦고 있어요. (17)  tag=진행 알림 icon=gear  kind=pf 
+     D1: 닿은 걸 닦을 소독포를 가져오고 있어요. (17)
+     D2: 라텍스 물품에 닿은 건 장갑과 지혈대예요. (18)
+     why: I'm wiping down처럼 진행형으로 지금 하고 있다는 걸 알리고, everything that으로 범위를 크게 잡아요.
+     B  I'm [writing] down everything that touched the latex items.
+     B  I'm [counting] down everything that touched the latex items.
+     B  I'm [taking] down everything that touched the latex items.
+     B* I'm [wiping] down everything that touched the latex items.
+     chunks: I'm wiping down / everything / that touched / the latex items / .   decoy=<the drapes>
+       ~0: THE DRAPES everything that touched the latex items .
+       ~1: I'm wiping down THE DRAPES that touched the latex items .
+       ~2: I'm wiping down everything THE DRAPES the latex items .
+       ~3: I'm wiping down everything that touched THE DRAPES .
+  ORDER ko=노출원 즉시 제거 4문장 순서 | tag=대화 흐름 | why=필드의 라텍스 물품을 제거하라고 먼저 지시하고, 아직 남은 장갑을 벗기고, 모두 라텍스 프리 장갑으로 다시 끼고, 닿은 것을 닦아요.
+    1. Remove every latex item from the field now.  (지금 필드의 라텍스 물품을 전부 제거하세요/제거/run)
+    2. Latex gloves are still on the field — strip them off.  (라텍스 장갑이 아직 필드에 있어요 — 벗겨 내세요/추가/run)
+    3. Once they're off, everyone needs to re-glove with latex-free gloves.  (벗겨 내면 모두 라텍스 프리 장갑으로 다시 껴야 해요/교체/bandage)
+    4. After that, wipe down anything that touched latex.  (그 뒤 라텍스가 닿은 건 전부 닦아 주세요/청소/gear)
+    swap12: Latex gloves are still on the field — strip them off. | Remove every latex item from the field now. | Once they're off, everyone needs to re-glove with latex-free gloves. | After that, wipe down anything that touched latex.
+    swap23: Remove every latex item from the field now. | Once they're off, everyone needs to re-glove with latex-free gloves. | Latex gloves are still on the field — strip them off. | After that, wipe down anything that touched latex.
+    swap34: Remove every latex item from the field now. | Latex gloves are still on the field — strip them off. | After that, wipe down anything that touched latex. | Once they're off, everyone needs to re-glove with latex-free gloves.
+
+######## S18 순환 허탈 epinephrine | role=colleague persona=Vincent Ma/마취과 의사/panic acuity=critical
+   tagline: Her pressure's bottoming out — I need epinephrine and a fluid bolus wide open, now. | brief: 라텍스 반응으로 인한 순환 허탈에 epinephrine 투여를 신속히 지원하세요.
+[18.0] Epinephrine is ready — tell me the dose.  || 에피네프린 준비됐어요 — 용량을 말해 주세요. (20)  tag=준비 보고 icon=pill  kind=ff 위기 문장 - 용량을 마취과 의사에게 묻는 행동(정답)을 확인·기록·준비 보고로 바꾸면 투여 지시가 늦어짐. 같은 장면의 참인 말로 대체
+     D1: 에피네프린은 방금 약 서랍에서 꺼냈어요. (18)
+     D2: 에피네프린은 주사기에 라벨까지 붙였어요. (19)
+     why: ready 뒤에 대시로 tell me the dose를 이어 준비는 끝났으니 지시만 달라는 뜻을 전해요.
+     B* Epinephrine is [ready] — tell me the dose.
+     B  Epinephrine is [sealed] — tell me the dose.
+     B  Epinephrine is [stored] — tell me the dose.
+     B  Epinephrine is [labeled] — tell me the dose.
+     chunks: Epinephrine / is ready / — tell me / the dose / .   decoy=<the time>
+       ~0: THE TIME is ready — tell me the dose .
+       ~1: Epinephrine THE TIME — tell me the dose .
+       ~2: Epinephrine is ready THE TIME the dose .
+       ~3: Epinephrine is ready — tell me THE TIME .
+[18.1] Fluids are wide open through the large-bore line.  || 대구경 라인으로 수액이 활짝 열려 있어요. (18)  tag=수액 보고 icon=gear  kind=ff 위기 문장 - 수액을 활짝 연 상태를 다른 상태로 바꾸면 순환 허탈 처치가 늦어짐. 같은 장면의 참인 말로 대체
+     D1: 대구경 라인은 굵은 바늘로 잡은 정맥로예요. (19)
+     D2: 수액 걸이대는 침대 머리맡에 세워요. (16)
+     why: wide open through처럼 열린 정도와 통로를 함께 말해 수액이 얼마나 빨리 들어가는지 그림이 그려져요.
+     B  Fluids are wide open through the large-bore [bag].
+     B* Fluids are wide open through the large-bore [line].
+     B  Fluids are wide open through the large-bore [pole].
+     B  Fluids are wide open through the large-bore [tray].
+     chunks: Fluids are / wide open / through the large-bore / line / .   decoy=<from the new bag>
+       ~0: FROM THE NEW BAG wide open through the large-bore line .
+       ~1: Fluids are FROM THE NEW BAG through the large-bore line .
+       ~2: Fluids are wide open FROM THE NEW BAG line .
+       ~3: Fluids are wide open through the large-bore FROM THE NEW BAG .
+[18.2] I'm cycling the blood pressure every minute.  || 매분 혈압을 반복 측정하고 있어요. (15)  tag=감시 보고 icon=monitor  kind=ff 위기 문장 - 혈압을 자주 재는 간격과 대상을 바꾸면 감시가 줄어듦. 같은 장면의 참인 말로 대체
+     D1: 혈압 측정 값은 화면에 바로 떠요. (14)
+     D2: 혈압 커프는 팔 위쪽에 감아요. (13)
+     why: every minute으로 측정 간격을 숫자로 못 박아 혈압을 놓치지 않겠다는 뜻을 전해요.
+     B  I'm cycling the blood [sugar] every minute.
+     B  I'm cycling the blood [color] every minute.
+     B* I'm cycling the blood [pressure] every minute.
+     B  I'm cycling the blood [temperature] every minute.
+     chunks: I'm cycling / the blood pressure / every minute / .   decoy=<on the left arm>
+       ~0: ON THE LEFT ARM the blood pressure every minute .
+       ~1: I'm cycling ON THE LEFT ARM every minute .
+       ~2: I'm cycling the blood pressure ON THE LEFT ARM .
+[18.3] Her pressure's bottoming out — I need epinephrine now.  || 혈압이 바닥을 치고 있어요 — 에피네프린이 필요해요. (23)  tag=요청 받기 icon=pill  kind=ff 위기 문장(마취과 의사의 말) - 에피네프린이 필요하다는 요청을 확인·준비로 바꾸면 투여가 늦어짐. 같은 장면의 참인 말로 대체
+     D1: 혈압이 바닥을 치고 있어요 — 알람이 계속 울려요. (21)
+     D2: 혈압이 바닥을 치고 있어요 — 에피네프린은 마취과가 투여해요. (27)
+     why: I need는 필요한 것을 직접 말하는 꼴이라 마취과 의사가 급할 때 짧게 요구하는 표현이에요.
+     B  [His] pressure's bottoming out — I need epinephrine now.
+     B  [My] pressure's bottoming out — I need epinephrine now.
+     B  [Your] pressure's bottoming out — I need epinephrine now.
+     B* [Her] pressure's bottoming out — I need epinephrine now.
+     chunks: Her pressure's bottoming out / — I need / epinephrine / now / .   decoy=<the monitor>
+       ~0: THE MONITOR — I need epinephrine now .
+       ~1: Her pressure's bottoming out THE MONITOR epinephrine now .
+       ~2: Her pressure's bottoming out — I need THE MONITOR now .
+       ~3: Her pressure's bottoming out — I need epinephrine THE MONITOR .
+[18.4] Open the fluid bolus wide through the large-bore line.  || 대구경 라인으로 수액 볼루스를 활짝 여세요. (19)  tag=수액 지시 icon=gear  kind=ff 위기 문장(마취과 의사의 말) - 수액을 활짝 여는 지시를 확인·준비로 바꾸거나 통로를 바꾸면 처치가 늦어짐. 같은 장면의 참인 말로 대체
+     D1: 수액 볼루스는 한꺼번에 많이 주는 수액이에요. (20)
+     D2: 대구경 라인은 팔이나 손등에 잡아요. (16)
+     why: wide ... through the large-bore line에서 wide가 열림 정도를, 뒤 구절이 쓸 통로를 정해요.
+     B* Open the fluid [bolus] wide through the large-bore line.
+     B  Open the fluid [pole] wide through the large-bore line.
+     B  Open the fluid [cart] wide through the large-bore line.
+     B  Open the fluid [chart] wide through the large-bore line.
+     chunks: Open / the fluid bolus wide / through the large-bore / line / .   decoy=<from the warmer>
+       ~0: FROM THE WARMER the fluid bolus wide through the large-bore line .
+       ~1: Open FROM THE WARMER through the large-bore line .
+       ~2: Open the fluid bolus wide FROM THE WARMER line .
+       ~3: Open the fluid bolus wide through the large-bore FROM THE WARMER .
+[18.5] I'll cycle her blood pressure every single minute.  || 매분 그녀의 혈압을 반복 측정할게요. (16)  tag=감시 보고 icon=monitor  kind=ff 위기 문장 - 혈압을 매분 재는 간격과 대상을 바꾸면 감시가 줄어듦. 같은 장면의 참인 말로 대체
+     D1: 그녀의 혈압은 화면 맨 위에 떠요. (14)
+     D2: 그녀의 혈압은 커프로 팔에서 재요. (15)
+     why: every single minute에서 single이 매분 하나도 빠지지 않는다는 뜻을 더 강하게 만들어요.
+     B  I'll cycle [his] blood pressure every single minute.
+     B* I'll cycle [her] blood pressure every single minute.
+     B  I'll cycle [my] blood pressure every single minute.
+     B  I'll cycle [your] blood pressure every single minute.
+     chunks: I'll cycle / her blood pressure / every single / minute / .   decoy=<on the screen>
+       ~0: ON THE SCREEN her blood pressure every single minute .
+       ~1: I'll cycle ON THE SCREEN every single minute .
+       ~2: I'll cycle her blood pressure ON THE SCREEN minute .
+       ~3: I'll cycle her blood pressure every single ON THE SCREEN .
+  ORDER ko=순환 허탈 대응 4문장 순서 | tag=대화 흐름 | why=혈압이 떨어졌음을 알리며 도움을 부르고, 수액을 활짝 열고, 에피네프린이 준비됐으니 용량을 달라고 하고, 혈압을 계속 재요.
+    1. Her pressure's bottoming out, so I'm calling for help.  (혈압이 바닥을 치고 있어서 도움을 부르고 있어요/알림/siren)
+    2. Fluids are wide open through the large-bore line.  (대구경 라인으로 수액이 활짝 열려 있어요/수액/gear)
+    3. With that running, epinephrine is ready — tell me the dose.  (그게 들어가는 동안 에피네프린 준비됐어요 — 용량을 말해 주세요/투약/pill)
+    4. After that, I'm cycling the blood pressure every minute.  (그 뒤 매분 혈압을 반복 측정하고 있어요/감시/monitor)
+    swap12: Fluids are wide open through the large-bore line. | Her pressure's bottoming out, so I'm calling for help. | With that running, epinephrine is ready — tell me the dose. | After that, I'm cycling the blood pressure every minute.
+    swap23: Her pressure's bottoming out, so I'm calling for help. | With that running, epinephrine is ready — tell me the dose. | Fluids are wide open through the large-bore line. | After that, I'm cycling the blood pressure every minute.
+    swap34: Her pressure's bottoming out, so I'm calling for help. | Fluids are wide open through the large-bore line. | After that, I'm cycling the blood pressure every minute. | With that running, epinephrine is ready — tell me the dose.
+
+######## S19 기관지 경련 대응 | role=colleague persona=Hannah Reyes/마취과 의사/panic acuity=critical
+   tagline: She's tight and I can barely ventilate — bronchospasm from the latex, get me a bronchodilator. | brief: 라텍스 반응으로 인한 기관지 경련을 인지하고 기도 처치를 지원하세요.
+[19.0] I'll get the bronchodilator ready now.  || 기관지 확장제를 지금 준비할게요. (15)  tag=준비 알림 icon=pill  kind=pf 
+     D1: 확장제를 준비하려고 서랍을 열게요. (16)
+     D2: 확장제는 호흡이 힘들 때 써요. (13)
+     why: I'll get ... ready처럼 I'll로 바로 하겠다는 결심을 알리고, now로 지금 준비한다는 점을 덧붙여요.
+     B  I'll get the bronchodilator [sealed] now.
+     B  I'll get the bronchodilator [labeled] now.
+     B* I'll get the bronchodilator [ready] now.
+     B  I'll get the bronchodilator [stored] now.
+     chunks: I'll get / the bronchodilator / ready now / .   decoy=<the suction>
+       ~0: THE SUCTION the bronchodilator ready now .
+       ~1: I'll get THE SUCTION ready now .
+       ~2: I'll get the bronchodilator THE SUCTION .
+[19.1] Increasing oxygen to one hundred percent.  || 산소를 백 퍼센트로 늘리고 있어요. (15)  tag=산소 조치 icon=gear  kind=ff 위기 문장 - 산소를 올리는 행동을 확인·준비로 바꾸거나 수치를 바꾸면 처치가 어긋남. 같은 장면의 참인 말로 대체
+     D1: 산소는 벽 공급관에 연결돼요. (13)
+     D2: 산소 센서는 환자 손가락에 붙어요. (15)
+     why: Increasing처럼 주어 없이 진행형만 써서 위급한 순간 동작만 짧게 알려요.
+     B  Increasing [humidity] to one hundred percent.
+     B  Increasing [volume] to one hundred percent.
+     B  Increasing [brightness] to one hundred percent.
+     B* Increasing [oxygen] to one hundred percent.
+     chunks: Increasing oxygen / to one hundred / percent / .   decoy=<at the wall>
+       ~0: AT THE WALL to one hundred percent .
+       ~1: Increasing oxygen AT THE WALL percent .
+       ~2: Increasing oxygen to one hundred AT THE WALL .
+[19.2] Epinephrine is standing by if she worsens.  || 악화되면 쓰도록 에피네프린을 대기시켜 뒀어요. (21)  tag=대기 알림 icon=pill  kind=ff 위기 문장 - 에피네프린을 대기시킨 상태(준비)를 다른 준비나 확인으로 바꾸면 투여가 늦어짐. 같은 장면의 참인 말로 대체
+     D1: 악화되면 보도록 알람 소리를 켜 뒀어요. (17)
+     D2: 에피네프린은 마취과도 따로 가지고 와요. (18)
+     why: standing by는 곧바로 쓸 수 있게 옆에 두었다는 뜻이고, if she worsens로 쓸 때를 밝혀요.
+     B* Epinephrine is standing by if she [worsens].
+     B  Epinephrine is standing by if she [sleeps].
+     B  Epinephrine is standing by if she [leaves].
+     B  Epinephrine is standing by if she [calls].
+     chunks: Epinephrine is standing by / if she / worsens / .   decoy=<if she wakes>
+       ~0: IF SHE WAKES if she worsens .
+       ~1: Epinephrine is standing by IF SHE WAKES worsens .
+       ~2: Epinephrine is standing by if she IF SHE WAKES .
+[19.3] She's tight and I can barely ventilate her.  || 조여서 겨우 환기시킬 수 있어요. (14)  tag=상황 알림 icon=siren  kind=ff 위기 문장(마취과 의사의 말) - 환기가 겨우 된다는 관찰을 완화하면 잘못된 안심. 같은 장면의 참인 말로 대체
+     D1: 기관지가 갑자기 좁아지는 거예요. (15)
+     D2: 환기는 숨을 불어 넣어 주는 거예요. (15)
+     why: can barely처럼 barely가 거의 안 된다는 심각함을 전하고, tight로 기도가 조인 상태를 말해요.
+     B  She's tight and I can barely [examine] her.
+     B* She's tight and I can barely [ventilate] her.
+     B  She's tight and I can barely [transport] her.
+     B  She's tight and I can barely [reposition] her.
+     chunks: She's tight / and I / can barely / ventilate her / .   decoy=<see her>
+       ~0: SEE HER and I can barely ventilate her .
+       ~1: She's tight SEE HER can barely ventilate her .
+       ~2: She's tight and I SEE HER ventilate her .
+       ~3: She's tight and I can barely SEE HER .
+[19.4] This looks like bronchospasm from the latex.  || 라텍스로 인한 기관지 경련 같아요. (15)  tag=상황 판단 icon=siren  kind=ff 위기 판단 문장 - 라텍스로 인한 기관지 경련이라는 판단을 바꾸면 원인 대응이 어긋남. 같은 장면의 참인 말로 대체
+     D1: 기관지 경련은 숨길이 좁아져 쌕쌕거려요. (18)
+     D2: 라텍스는 고무나무에서 얻어요. (14)
+     why: looks like로 확정이 아닌 판단을 말하고, from the latex로 원인을 짚어 라텍스 노출원 제거로 이어져요.
+     B  This looks like [pneumonia] from the latex.
+     B  This looks like [appendicitis] from the latex.
+     B* This looks like [bronchospasm] from the latex.
+     B  This looks like [hernia] from the latex.
+     chunks: This looks like / bronchospasm / from the latex / .   decoy=<in the lungs>
+       ~0: IN THE LUNGS bronchospasm from the latex .
+       ~1: This looks like IN THE LUNGS from the latex .
+       ~2: This looks like bronchospasm IN THE LUNGS .
+[19.5] Get me a bronchodilator and increase her oxygen now.  || 기관지 확장제를 주고 산소를 지금 늘려 주세요. (20)  tag=요청 받기 icon=pill  kind=ff 위기 문장(마취과 의사의 말) - 기관지 확장제와 산소를 늘리는 요청을 확인·준비로 바꾸면 처치가 늦어짐. 같은 장면의 참인 말로 대체
+     D1: 산소 유량은 벽에 달린 유량계에서 조절해요. (19)
+     D2: 기관지 확장제는 천식 환자에게도 쓰는 약이에요. (21)
+     why: Get me ... and increase처럼 명령 두 개를 and로 이어 한 번에 두 가지를 요청해요.
+     B  Get me a [thermometer] and increase her oxygen now.
+     B  Get me a [clipboard] and increase her oxygen now.
+     B  Get me a [pillow] and increase her oxygen now.
+     B* Get me a [bronchodilator] and increase her oxygen now.
+     chunks: Get me / a bronchodilator / and increase / her oxygen now / .   decoy=<a stethoscope>
+       ~0: A STETHOSCOPE a bronchodilator and increase her oxygen now .
+       ~1: Get me A STETHOSCOPE and increase her oxygen now .
+       ~2: Get me a bronchodilator A STETHOSCOPE her oxygen now .
+       ~3: Get me a bronchodilator and increase A STETHOSCOPE .
+  ORDER ko=기관지 경련 대응 4문장 순서 | tag=대화 흐름 | why=기관지 경련으로 보인다고 알리고, 도움을 부르며 노출원을 치우고, 마취과의 지시에 맞춰 기관지 확장제를 준비하고, 악화에 대비해 에피네프린을 대기시켜요.
+    1. This looks like bronchospasm from the latex.  (라텍스로 인한 기관지 경련 같아요/알림/siren)
+    2. I'm calling for help and removing the latex source now.  (지금 도움을 부르고 라텍스 노출원을 제거하고 있어요/조치/run)
+    3. I'll get the bronchodilator ready now for your order.  (지금 지시에 맞춰 기관지 확장제를 준비할게요/준비/pill)
+    4. Epinephrine is standing by in case she worsens after that.  (그 뒤 악화되면 쓰도록 에피네프린을 대기시켜 뒀어요/대기/pill)
+    swap12: I'm calling for help and removing the latex source now. | This looks like bronchospasm from the latex. | I'll get the bronchodilator ready now for your order. | Epinephrine is standing by in case she worsens after that.
+    swap23: This looks like bronchospasm from the latex. | I'll get the bronchodilator ready now for your order. | I'm calling for help and removing the latex source now. | Epinephrine is standing by in case she worsens after that.
+    swap34: This looks like bronchospasm from the latex. | I'm calling for help and removing the latex source now. | Epinephrine is standing by in case she worsens after that. | I'll get the bronchodilator ready now for your order.
+
+######## S20 반복 노출 재발 방지 | role=colleague persona=Gregory Sims/마취과 의사/worried acuity=urgent
+   tagline: She reacted once already — let's make sure nothing latex touches her for the rest of this case. | brief: 라텍스 반응 후 재노출을 차단해 반응 재발을 방지하세요.
+[20.0] Every item from here on must be latex-free.  || 지금부터 모든 물품은 라텍스 프리여야 해요. (19)  tag=재노출 방지 icon=lock  kind=ss 
+     D1: 오늘부터 모든 물품과 포장은 라텍스 프리여야 해요. (22)
+     D2: 이 방의 모든 물품은 지금부터 라텍스 프리여야 해요. (22)
+     why: from here on으로 이 시점부터 계속이라는 기간을 분명히 하고, must be로 의무임을 알려요.
+     B* Every item from here on must be [latex-free].
+     B  Every item from here on must be [labeled].
+     B  Every item from here on must be [counted].
+     B  Every item from here on must be [boxed].
+     chunks: Every item / from here on / must be / latex-free / .   decoy=<in this room>
+       ~0: IN THIS ROOM from here on must be latex-free .
+       ~1: Every item IN THIS ROOM must be latex-free .
+       ~2: Every item from here on IN THIS ROOM latex-free .
+       ~3: Every item from here on must be IN THIS ROOM .
+[20.1] Let's document her reaction in the record.  || 그녀의 반응을 기록에 남깁시다. (14)  tag=기록 제안 icon=pencil  kind=ss 
+     D1: 그녀의 반응을 인계 때 전합시다. (14)
+     D2: 그녀의 반응을 시간 순서로 정리합시다. (17)
+     why: Let's document로 함께 남기자는 제안 꼴이고, in the record로 어디에 남길지 밝혀요.
+     B  Let's document her [schedule] in the record.
+     B* Let's document her [reaction] in the record.
+     B  Let's document her [height] in the record.
+     B  Let's document her [weight] in the record.
+     chunks: Let's document / her reaction / in the record / .   decoy=<in the lobby>
+       ~0: IN THE LOBBY her reaction in the record .
+       ~1: Let's document IN THE LOBBY in the record .
+       ~2: Let's document her reaction IN THE LOBBY .
+[20.2] Keep watching her for any recurrence.  || 재발이 있는지 계속 지켜봐 주세요. (15)  tag=재발 감시 icon=magnify  kind=pf 
+     D1: 재발이 있는지 지켜볼 화면을 봐요. (15)
+     D2: 재발은 반응 뒤에 다시 올 수 있어요. (15)
+     why: Keep watching은 지켜보는 일을 멈추지 말라는 뜻이고, for any recurrence로 무엇을 볼지 밝혀요.
+     B  Keep [asking] her for any recurrence.
+     B  Keep [calling] her for any recurrence.
+     B* Keep [watching] her for any recurrence.
+     B  Keep [paging] her for any recurrence.
+     chunks: Keep watching her / for any / recurrence / .   decoy=<Keep asking her>
+       ~0: KEEP ASKING HER for any recurrence .
+       ~1: Keep watching her KEEP ASKING HER recurrence .
+       ~2: Keep watching her for any KEEP ASKING HER .
+[20.3] She reacted once already, so let's stay careful.  || 이미 한 번 반응했으니 계속 조심합시다. (17)  tag=주의 유지 icon=shield  kind=sf 
+     D1: 이미 두 번 반응했으니 계속 조심합시다. (17)
+     D2: 이미 한 번 반응한 사실이 차트에 올라왔어요. (19)
+     why: so로 이미 한 번 반응했다는 이유와 계속 조심하자는 결론을 이어 말해요.
+     B  She reacted once already, so let's stay [late].
+     B  She reacted once already, so let's stay [quick].
+     B  She reacted once already, so let's stay [loud].
+     B* She reacted once already, so let's stay [careful].
+     chunks: She reacted once already, / so let's stay / careful / .   decoy=<calm>
+       ~0: CALM so let's stay careful .
+       ~1: She reacted once already, CALM careful .
+       ~2: She reacted once already, so let's stay CALM .
+[20.4] Let's make sure nothing latex touches her again.  || 라텍스가 다시 닿지 않도록 확실히 합시다. (18)  tag=재노출 방지 icon=lock  kind=ps 
+     D1: 라텍스가 다시 닿지 않도록 담당자를 정합시다. (20)
+     D2: 라텍스가 다시 닿지 않도록 복도까지 확실히 합시다. (22)
+     why: nothing latex touches her again에서 nothing이 어떤 라텍스도 예외 없다는 뜻이고, again이 재노출을 짚어요.
+     B* Let's make sure nothing latex touches her [again].
+     B  Let's make sure nothing latex touches her [twice].
+     B  Let's make sure nothing latex touches her [today].
+     B  Let's make sure nothing latex touches her [later].
+     chunks: Let's make sure / nothing latex / touches her again / .   decoy=<wakes her again>
+       ~0: WAKES HER AGAIN nothing latex touches her again .
+       ~1: Let's make sure WAKES HER AGAIN touches her again .
+       ~2: Let's make sure nothing latex WAKES HER AGAIN .
+[20.5] I'll watch her for the rest of this case.  || 이 케이스가 끝날 때까지 계속 지켜볼게요. (18)  tag=감시 약속 icon=magnify  kind=sp 
+     D1: 이 케이스가 끝난 뒤에도 계속 지켜볼게요. (18)
+     D2: 지켜볼 가까운 의자를 가져올게요. (15)
+     why: for the rest of this case로 케이스가 끝날 때까지라는 기간을 밝혀 감시를 끝까지 하겠다는 약속이에요.
+     B  I'll watch [him] for the rest of this case.
+     B* I'll watch [her] for the rest of this case.
+     B  I'll watch [them] for the rest of this case.
+     B  I'll watch [it] for the rest of this case.
+     chunks: I'll watch / her / for the rest / of this case / .   decoy=<from my chair>
+       ~0: FROM MY CHAIR her for the rest of this case .
+       ~1: I'll watch FROM MY CHAIR for the rest of this case .
+       ~2: I'll watch her FROM MY CHAIR of this case .
+       ~3: I'll watch her for the rest FROM MY CHAIR .
+  ORDER ko=반복 노출 재발 방지 4문장 순서 | tag=대화 흐름 | why=이미 한 번 반응했다는 이유로 계속 조심하자고 하고, 모든 물품을 라텍스 프리로 하고, 재발을 계속 지켜보고, 케이스가 끝나면 반응을 기록해요.
+    1. She reacted once already, so let's stay careful.  (이미 한 번 반응했으니 계속 조심합시다/이유/shield)
+    2. Every item from here on must be latex-free.  (지금부터 모든 물품은 라텍스 프리여야 해요/방지/lock)
+    3. Keep watching her for any recurrence.  (재발이 있는지 계속 지켜봐 주세요/감시/magnify)
+    4. After the case, let's document her reaction in the record.  (케이스가 끝나면 그녀의 반응을 기록에 남깁시다/기록/pencil)
+    swap12: Every item from here on must be latex-free. | She reacted once already, so let's stay careful. | Keep watching her for any recurrence. | After the case, let's document her reaction in the record.
+    swap23: She reacted once already, so let's stay careful. | Keep watching her for any recurrence. | Every item from here on must be latex-free. | After the case, let's document her reaction in the record.
+    swap34: She reacted once already, so let's stay careful. | Every item from here on must be latex-free. | After the case, let's document her reaction in the record. | Keep watching her for any recurrence.
