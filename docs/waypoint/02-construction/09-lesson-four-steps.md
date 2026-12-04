@@ -9,46 +9,39 @@ stage: 09-lesson-four-steps
 ## 검토 요약
 
 - **정할 것:**
-  1. OR 묶음 10(or-sterile-field·or-scrub-gowning)을 담은 PR #48의 머지 여부. 머지 뒤 콘텐츠 배포 묶음은 OR 1~10이 된다(운영 배포는 쌓아서 한 번에). 남은 OR 13주제
-  2. **tagline 세 곳이 DECISIONS 2026-12-04의 기준과 어긋난다.** 그 기준은 「상대는 학습자가 이어서 묻거나 확인할 내용을 먼저 말하지 않는다」이고, sterile-field tagline 0을 독립 리뷰가 HIGH로 잡은 것과 같은 결함이다. 지금 정본에 들어가 있다.
-     - scrub-gowning 5(12-03 승인 seed 값): `I'm already gowned and gloved—hold your hand out and I'll glove you.` 상대가 이미 끼워 주겠다고 하는데, 5.0·order 5 줄 1에서 학습자가 다시 끼워 달라고 청한다. 독립 리뷰 제안 값은 `I'm already gowned and gloved—want me to glove you?`(LOW).
-     - scrub-gowning 15(12-03 승인 seed 값): `Your glove's torn—what do you need from me?` 학습자의 첫 보고(15.0·15.1 「장갑이 찢어졌어요」)를 상대가 먼저 말한다. 독립 리뷰 제안 값은 `You just pulled your hand back—what do you need from me?`(LOW, persona는 그대로).
-     - sterile-field 17: 상대가 학습자의 17.0과 같은 질문(즉시 사용 증기멸균이 되느냐)을 먼저 한다. 이번 묶음에서는 flash 용어만 바꿨고, 꼴은 이전부터 있었다. 리뷰어 값은 없다.
-     - **추천:** 5·15는 리뷰어 값으로 seed 두 건을 바꾼 뒤 머지한다(학습 카드는 바뀌지 않음). 17은 이번 묶음 전부터 있던 sterile-field tagline 7·9·18·20 점검과 함께 후속으로 고친다. 다른 선택: 셋 다 지금 값으로 머지하고 후속.
-  3. **sterile-field 상황 10의 「일상복 차림 견학자」 전제**(독립 리뷰 MEDIUM, 종합 판정이 오너 확인으로 지목, 리뷰어 기억)
-     - 미국 수술실의 제한 구역에는 수술 복장으로만 들어온다. 그런데 수업은 「물러서면 된다」로 가르치고, 10.3 오답② 「일상복 차림으로는 이 방에 들어올 수 없어요.」는 오히려 참인 규칙이다.
-     - 이 전제는 이번 묶음 전 저작 때부터 있었다(옛 tagline에도 `in street clothes`). 주제 파일에는 `street clothes` 7곳, 「일상복」 9곳이 있다.
-     - **추천:** 이번 PR에서 고친다. persona를 「수술복은 입었지만 스크럽하지 않은 견학자」로 두고, 비keyPhrase 10.3(`Unscrubbed visitors can't come this close to the field.` 꼴)·context 10·1 장면 1·slider 10·order 10 줄 2와 그 오답을 맞춘 뒤 다른 모델로 재확인한다. keyPhrase 10.0~10.2는 그대로 맞다. 다른 선택: 지금 값으로 머지하고 후속.
-- 이번 결과: 두 주제를 Sonnet이 저작하고, Opus가 검토(A‖B)하고, Sonnet이 수정했다. 오너 결정(2026-12-03 「추천대로」, 2026-12-04 「권고안대로」)에 따라 다음을 했다(Opus).
-  - scrub-gowning keyPhrase 7문장 교체, chunks 23문장 다시 자르기(sterile-field 11·scrub-gowning 12)
-  - 정본 seed 78건(scrub-gowning 57·sterile-field 21)
-  - 정본 합침, 독립 리뷰 반영
-  - **persona를 바꾼 첫 묶음**이다. 기준은 DECISIONS 2026-12-03(tagline이 학습자 대사와 겹치면 keyPhrase는 두고 seed를 고침)과 2026-12-04(persona만 바꾸는 상황도 tagline을 새 상대가 할 수 있는 말로)다.
-  - scrub-gowning 상황 5 제목은 유지했다.
-- 테스트: `verify_lesson_content.py --dept or --baseline origin/master --changes changes/or`(HEAD 기준도) → 위반 0(경고 21은 이전 주제 MH·timeout), `go test ./...` → 30개 패키지 통과, `npx jest src/theme/contentIcons.test.ts` → 9 passed, `kpcheck.py` → 63/63 ×2. gencontent 산출물(gen-or.yaml)에서 바뀐 것은 두 주제뿐이다.
-- **독립 리뷰:** 검토 A 43·46건, 검토 B 199·202건을 반영했다. 결과 검토 전에, 검토 B를 거치지 않은 값과 seed가 바뀐 상황의 값 전부, 검토 B가 쓴 사실문 오답을 작성자와 다른 모델(Fable)로 다시 리뷰했다(아래 「독립 리뷰」).
-  - scrub-gowning: 결함 32(HIGH 1) 가운데 수정 24, 그대로 3, 오너 확인 5. 제안과 다르게 넣은 값 3개는 같은 리뷰어의 재확인을 통과했다.
-  - sterile-field: 리뷰어가 안전장치에 정지되기 전에 결과 파일을 종합 판정까지 써 두었고, 오너 답대로 그 파일을 그대로 썼다. 결함 27(HIGH 1) 가운데 수정 20, 그대로 4, 오너 확인 3. 리뷰어 제안과 다르게 둔 값 7건은 Opus로 재확인해 모두 통과했다.
-  - **재확인의 범위:** sterile-field의 Opus 재확인은 메인 세션이 쓰거나 그대로 둔 값만 보았다. 리뷰어 값으로 넣은 나머지는 다시 보지 않았다.
-  - 두 리뷰 모두 임상 사실 판정의 일부는 원문을 다시 열지 않고 기억에 기댔다(파일에 「기억」으로 표시).
-- **결정 밖에서 바꾼 것(메인 세션 판단, 모두 비keyPhrase 문장이거나 사실 고침):**
-  - scrub-gowning tagline 14: 옛 14.0과 같은 문자열이라 「가운 등이 멸균」이라는 사실 오류가 남아, 새 14.0과 같은 문자열로 바꿨다(검토 A §5 S2).
-  - sterile-field 2.4: 1인칭으로 바꾸고 order 2 줄 3·why도 함께 고쳤다. 상대가 소독간호사가 되어, 옛 문장은 멸균 장갑을 낀 상대에게 비멸균 포장지를 잡아 달라는 말이 되었다.
-  - scrub-gowning 19.0: `gown and glove me`를 `help me gown up`으로 바꿨다(독립 리뷰 HIGH). 멸균이 아닌 순회간호사에게 장갑을 끼워 달라는 말이었다.
-  - scrub-gowning 18.0 decoy: 조립하면 `…and we can help just cover it up`, 곧 은폐를 돕는 말이 되어 고쳤다.
-  - sterile-field 4.4: `you`를 `we`로 바꿨다.
+  1. OR 묶음 11(or-surgical-fire·or-latex-allergy)을 담은 PR #49의 머지 여부. 머지 뒤 콘텐츠 배포 묶음은 OR 1~11이 된다(운영 배포는 쌓아서 한 번에). 남은 OR 11주제
+  2. **오너가 승인한 seed를 독립 리뷰 뒤 세 곳 바꿨다**(PR 브랜치에만 적용했고 되돌릴 수 있다. 학습 카드는 바뀌지 않는다)
+     - surgical-fire tagline 19: `It's spreading past the field — what do we do?!` → `It's getting bigger — what do we do?!`. 상대가 학습자의 order 19 줄 1과 19.3을 먼저 말하고 있었다(리뷰 2 MEDIUM, DECISIONS 2026-12-03 기준).
+     - latex persona 16 speakingStyle: 「감별 과정을 짚어 말한다」 → 「약물부터 의심하며 의견을 묻는다」. 학습자 몫인 감별을 상대가 먼저 늘어놓게 된다(리뷰어가 오너 확인으로 지목). DECISIONS 2026-12-03(persona가 학습자 몫을 묘사하면 상대에 맞게)과 12-04(상대가 학습자 몫을 먼저 말하지 않음)를 speakingStyle까지 넓혀 적용한 것이고, 결정 문구에 직접 있지는 않다(재확인 지적).
+     - latex tagline 6: `…could that be related to my latex allergy?` → `…could that have anything to do with latex?`. 상황 6은 과일 교차반응으로 라텍스 알레르기 **위험을 가늠하는** 장면인데(6.2 `This helps us gauge your latex allergy risk.`, 6.4 `…raises your latex allergy risk.`), 상대가 「내 라텍스 알레르기」라고 하면 가늠할 이유가 약해진다(리뷰어가 오너 확인으로 지목). 재확인자가 persona 16과 처리가 엇갈린다고 지적해 함께 적용했다.
+     - **추천:** 세 건 그대로 머지한다. 다른 선택: 되돌릴 것을 고르면 그 seed만 옛 값으로 되돌린 뒤 머지한다.
+- 이번 결과: 두 주제를 Sonnet이 저작하고, Opus가 검토(A‖B)하고, Sonnet이 수정했다. 오너 결정(2026-12-04 「권고대로」)에 따라 다음을 했다(Opus).
+  - keyPhrase en 9문장 교체(surgical-fire 5 — 기도 화재 16.0~16.2, 산소 차단 18.0, 20.2 / latex 4 — 10.1·16.1·19.1·19.2), chunks 28문장 다시 자르기(surgical-fire 9·latex 19)
+  - 정본 seed 100건(surgical-fire 68 — 선택 A로 persona.sub를 뉘앙스 카드의 청자로, tagline을 새 상대의 말로 / latex 32)
+  - 정본 합침, 독립 리뷰와 재확인 반영(seed 3건 추가 — 위 「정할 것」 2)
+- 테스트(재확인 반영 뒤, 15060781): `verify_lesson_content.py --dept or --baseline origin/master --changes changes/or`(HEAD 기준도) → 위반 0(경고 21은 이전 주제 MH·timeout), `go test ./...` → 30개 패키지 통과, `npx jest src/theme/contentIcons.test.ts` → 9 passed, `kpcheck.py` → 63/63 ×2. gencontent 산출물(gen-or.yaml)에서 바뀐 것은 두 주제뿐이다.
+- **독립 리뷰:** 검토 A 53·44건, 검토 B 178·189건을 반영했다. 결과 검토 전에, 검토 B를 거치지 않은 값과 **바꾼 keyPhrase, seed가 바뀐 상황의 값 전부**(중재자 지시), 검토 B가 쓴 사실문 오답을 작성자와 다른 모델(Fable)로 다시 리뷰했다(아래 「독립 리뷰」). surgical-fire는 seed가 바뀐 상황이 20개라 상황 0~10과 11~20을 두 리뷰어로 나눴다.
+  - latex: 결함 30(HIGH 2·MEDIUM 9) 가운데 수정 26(재확인 뒤, tagline 6은 위 「정할 것」 2), 그대로 4
+    - HIGH order 15: 새 tagline이 에피네프린·수액을 이미 지시했는데 셋째 줄에서 「지시를 기다려요」라고 했다. 요청받은 약 준비부터 말하게 다시 묶었다.
+    - HIGH 16.2 decoy `all nitrile items`: 조립하면 위기 장면에서 안전한 물품을 빼는 반대말이 되어 장소 자리(`out of the room`)로 옮겼다.
+  - surgical-fire 0~10: 결함 25(HIGH 1·MEDIUM 10) 가운데 수정 22(재확인 뒤), 그대로 3. HIGH 7.4 decoy `before the case`는 다시 자른 `before we start` 조각을 그대로 대신해 정답이 둘이었다.
+  - surgical-fire 11~20: 결함 25(MEDIUM 7) 가운데 수정 22(재확인 뒤), 그대로 3. order 16 줄 3이 새 16.2와 어긋나게 마취과 처치를 일러 주던 것, 18.4·order 18 why가 불 끄기를 가스 확인 뒤로 미루게 읽히던 것(ASA는 서로 기다리지 않음)을 고쳤다.
+  - 리뷰어 제안과 다르게 넣거나 그대로 둔 값 13항목은 리뷰어와 다른 모델(Opus)로 재확인했다. 고칠 것 MEDIUM 2·LOW 8을 모두 반영했다(15060781).
+    - MEDIUM latex 15.4 오답①: 메인 값 「수액을 더 가져올까요?」는 새 tagline이 지시한 처치라 정답이 둘이었다. 같은 모양 후보가 모두 걸려(「더 투여하셨어요?」는 준비 제안을 확인으로 바꿈) 사실문 「에피네프린은 혈관을 좁혀서 떨어진 혈압을 다시 올려 줘요.」로 바꿨고, 재확인자가 2차로 통과시켰다.
+    - MEDIUM latex 17.0 decoy `every plastic item`: 조립하면 위기 장면에서 다른 처치가 되어 `from the whole room`으로 바꿨다.
+    - LOW: latex 20.5·8.4·15.3 빈칸(ko 없이 정답이 하나가 되게), 10.5 why(옛 en 인용), persona 16 근거, surgical-fire 19.1 decoy(`in the hall`은 도움 요청이 빠진 지시 → `by phone`), order 9 줄 2 ko·why(「준비됐으니」 → 「준비되면」), 7.3(멸균 상태의 스크럽이 환자 등 아래를 직접 보겠다는 말 → 순회간호사에게 부탁하는 꼴 `Can you check under the patient's back for any pooling?`)
+  - 세 리뷰 모두 임상 사실 판정의 일부는 원문을 다시 열지 않고 기억에 기댔다(파일에 「기억」으로 표시).
+- **결정 밖에서 바꾼 것(메인 세션 판단):**
+  - seed 3건(`_apply_canon.py seed r2`·`r3`): 위 「정할 것」 2
+  - 비keyPhrase en 3문장: latex 18.4 `running wide` → `running wide open`(관용구가 끊김), latex 10.5 `add it` → `add the dose`(빈칸 `tape`·`clamp`도 맞던 것), surgical-fire 16.4 `Once the tube is out, let's check it for any missing pieces.`(`once it's out`의 it이 튜브·불 둘로 읽힘)
+  - surgical-fire keyPhrase 18.1 ko: 「불을 키우던 산소가 줄어」로 바꿔 같은 문장 why(「공기 중 산소는 남아서」)와 맞췄다. en은 오너 유지 결정 그대로다.
 - **가정(오너 확인):**
-  - sterile-field keyPhrase 2.1 `Drop it onto the sterile field…`는 학습자가 여는 사람이 된 뒤로 들을 사람이 없다(독립 리뷰 LOW, 검토 A도 지적).
-  - scrub-gowning:
-    - brief 0·4(독립 리뷰 LOW — 학습자가 가르치는 쪽이라 「신규 동료에게 …안내하세요」가 맞음). tagline 5·15는 위 「정할 것」 2
-    - 6.3 keyPhrase를 순회간호사에게 하는 것(why만 보탬)
-    - 5.0 `open-glove` 용어
-  - **후속으로 넘긴 것:**
-    - sterile-field의 장면과 동떨어진 decoy 22곳과 장소 구 20.4, decoy 전용 낱말 되풀이(music·wall clock·hallway 4회, room 5회)
-    - 값은 이번 묶음에서 썼지만 같은 부류가 다른 OR 주제에도 있어 OR 전 주제 일괄 정비로 넘겼다.
-    - 재확인 결과, 넣어 조립하면 위험한 지시가 되거나 ko에 맞는 다른 문장이 되는 것은 0건이었다.
-  - 이번 묶음 전부터 있던 sterile-field tagline 7·9·18·20 점검도 후속 후보로 남긴다.
-- 근거: `server/content/tools/wip/icu-or-rest/README.md`의 OR 묶음 10, `server/content/tools/wip/kp-2026-12-03/BRIEF.md`·`REVIEW-fable-*.md`, `server/content/tools/wip/icu-or-rest/prompts/batch10/owner-decisions.md`·`tagline-sterile-field.md`
+  - surgical-fire keyPhrase 18.1 `Cutting the oxidizer starves the fire.`는 검토 B와 독립 리뷰가 과장이라고 다시 적었다. 오너가 유지한 값이라 ko만 고쳤다.
+  - surgical-fire 9.0 `Let's use laser-safe drapes and an appropriate tube.`: 새 tagline(순회간호사의 「뭘 가져다줄까요?」) 뒤에서 스크럽이 레이저용 튜브를 가져오게 하는 꼴로 읽힌다. 튜브는 마취과 의사가 고른다. 위험하지 않아 그대로 뒀다(리뷰 1 §3).
+  - latex keyPhrase 18.1과 비keyPhrase 18.4가 같은 보고다. 같은 상황의 18.2·18.5와 같은 짝 구조라 오답만 갈라 두었다.
+  - latex 15.4는 오답 둘이 모두 평서문이라 정답만 물음표로 끝난다(이 주제에서 16.1과 함께 둘). 같은 모양 오답을 안전하게 찾지 못할 때 TASK B가 허용하는 경우다.
+  - **후속으로 넘긴 것:** surgical-fire의 장면과 동떨어진 decoy 15곳과 decoy·빈칸 낱말 되풀이(label·lobby 각 5회 등), 16.3·19.4 decoy가 둘 다 `until`인 것과 16.4 decoy `for the label`(재확인 NIT). 묶음 10과 같이 OR 전 주제 일괄 정비로 넘겼다.
+- 근거: `server/content/tools/wip/icu-or-rest/README.md`의 OR 묶음 11, `server/content/tools/wip/kp-2026-12-04/BRIEF.md`·`REVIEW-fable-*.md`·`RECHECK-opus-b11.md`, `server/content/tools/wip/icu-or-rest/prompts/batch11/owner-decisions.md`
 
 상황 하나를 `단어 → 문장 → 가이드 대화 → 자유 대화` 네 단계로 배우게 하는 작업이다. 화면·서버 구현과 29개 부서 콘텐츠 생산(한 번에 저작 파이프라인)을 함께 다룬다.
 
@@ -101,19 +94,18 @@ stage: 09-lesson-four-steps
 
 결과 검토 전에 다음 값들을 작성자(Opus·Sonnet)와 다른 모델로 리뷰했다.
 
-- 검토 B를 거치지 않은 값: keyPhrase 교체분, 다시 자른 chunks의 decoy·빈칸, 수정 단계에서 문장이 바뀌어 새로 쓴 필드, order
-- seed가 바뀐 상황의 문장·뉘앙스·order 전부
+- 검토 B를 거치지 않은 값: keyPhrase 교체분(오너 결정으로 바꾼 en 9문장과 그 연쇄), 다시 자른 chunks의 decoy·빈칸, 수정 단계에서 문장이 바뀌어 새로 쓴 필드, order
+- seed가 바뀐 상황의 문장·뉘앙스·order 전부와 새 seed(persona·tagline·brief·goals) 자체
 - 검토 B가 쓴 사실문 오답
 
-입력은 `server/content/tools/wip/kp-2026-12-03/_review_input.py`·`_b_authored.py`가 만든 대조표다. 결과는 같은 폴더의 `REVIEW-fable-<주제>.md`이고, 반영과 재확인 결과는 각 파일 끝에 있다.
+입력은 `server/content/tools/wip/kp-2026-12-04/_review_input.py`·`_b_authored.py`가 만든 대조표다. 결과는 같은 폴더의 `REVIEW-fable-<주제>[-1|-2].md`, 반영은 `or/_fable_<주제>.py`(머리 docstring에 받아들인 값·메인 값·그대로 둔 값과 이유), 재확인은 `RECHECK-opus-b11.md`다.
 
 | 회차(head) | 리뷰어 | 대상 | 결함 | 수정 | 반박(근거) | 그대로 |
 |---|---|---|---|---|---|---|
-| 2ec5177 | Fable | or-scrub-gowning 문장 92·뉘앙스 53·order 17, 사실문 오답 35칸, 새 tagline·persona | 32(HIGH 1·MEDIUM 8·LOW 14·seed LOW 4·NIT 5) — 19.0 순회간호사에게 장갑을 끼워 달라는 말, order 15, 15.2·12.4·17.4 오답, 17.3 decoy, 6.3 역할, 사실문 15.1·12.3 | 24(HIGH 1·MEDIUM 8·LOW 13·NIT 2 — 범위 밖 참고였던 18.0 decoy 은폐 조립 포함) | 0 | 3(NIT 5.0·5.4 ko, 12.4·6.2 빈칸) · 오너 확인 5(5.0 `open-glove`, tagline 5·15, brief 0·4) |
-| 246ccf7 | Fable(재확인) | 제안과 다르게 넣은 값 3 — 16.1 오답①, 19.0 why, 18.0 decoy | 1 — 19.0 오답②가 19.1 정답과 거의 같은 말(정답 둘) | 1(리뷰어 값) | 0 | 0 |
-| 2ec5177 | Fable | or-sterile-field 문장 52·뉘앙스 30·order 9, 사실문 오답 34칸, 제안 tagline 6(안전장치 정지 전에 완결된 파일, 오너 답으로 사용) | 27(HIGH 1·MEDIUM 7·LOW 15·NIT 4) — tagline 0이 학습자의 카트 확인을 먼저 말함, 16.4 오답(반납)·빈칸, 17.0·0.4·11.1 오답, order 4 줄 3↔4 | 20(tagline 0·4는 seed로) | 0 | 4(0.0 빈칸 — 카드 머리에 ko가 보임, 장면과 동떨어진 decoy 15곳 — 후속, NIT 2.0 ko·10·1 who) · 오너 확인 3(상황 10 평상복 전제, 2.1, tagline 17) |
-| 76a81dc | Opus(재확인 — 안전장치 정지로 같은 리뷰어를 쓰지 않음) | 리뷰어 제안과 다르게 둔 값 7 — 메인이 쓴 order 4 why·NIT ko 2, 그대로 둔 4 | 0(7건 통과) · 범위 밖 LOW 1(order 4 줄 2↔3 교환 — 리뷰어 값 줄 3이 줄 2를 가리키지 않음) · NIT 3, 고친 뒤 다시 보고 NIT 1(order 4 줄 3이 스탠드를 센다는 말로 읽힐 여지) | LOW 1·NIT 3(order 0 줄 3·order 2 줄 1 ko, order 4 줄 3 `Once what's on the stand is counted…`) — 모두 재확인자 값 | 0 | NIT 1(swap 2·2 「봉인」) · 바로잡음 — decoy 15곳은 묶음 10에서 쓴 값(이전부터 있던 것은 부류) |
-| e1d887d | Fable(재확인 — 작성자와 다른 모델) | 결과 검토 오너 답으로 고친 sterile-field 상황 10 — persona.sub, 10.3(en·ko·chunks·words·why·오답, 리뷰어 제안 `visitors`와 다른 `observers`), 단어 은행(−w-street·w-close 예문), slider 10, context 10·1 장면 1, order 10 줄 2와 상황 10의 나머지 | MEDIUM 1·LOW 3·NIT 6 — context 10·1 장면 1이 된 `Unscrubbed observers…`가 「쉬운 말로」 why와 부딪힘, 10.3 tag 「복장 기준」, 10.3 오답① 틀 다름, 「스크럽하지 않은」 중의성, persona.sub 줄임 | 4(MEDIUM은 (나)안으로 why만, LOW 2, NIT persona.sub) — 모두 재확인자 값 | 0 | LOW 1(오답②·ko 중의성 — why가 풀어 줌) · NIT 5 · (가)안 10.3 2인칭은 후속 후보 |
+| c523c06 | Fable | or-latex-allergy 문장 104·뉘앙스 49·order 15, 사실문 오답 27문장, 새 seed 15상황 | 30(HIGH 2·MEDIUM 9·LOW 18·NIT 1) — order 15가 이미 지시된 에피네프린을 「지시를 기다린다」, 16.2 decoy 반대말 `all nitrile items`, 15.4·19.5·16.1 오답, 18.3·18.5 대명사 빈칸, 10.5 빈칸 정답 둘, order 14 줄 3↔4, persona 16 말투 | 26(HIGH 2·MEDIUM 9·LOW 15 — persona 16은 seed r2·tagline 6은 seed r3, 메인 값 5: order 14 줄 4·15.4 오답①·18.5·20.5·19.4 빈칸, 재확인 뒤 3: 8.4·15.3 빈칸·17.0 decoy) | 0 | 4(19.2 빈칸 통과, 14.5 goal, 뉘앙스 14 청자, NIT 입력 파일) |
+| c523c06 | Fable | or-surgical-fire 상황 0~10 — 문장 55·뉘앙스 33·order 11, 사실문 오답, 새 seed 10상황 | 25(HIGH 1·MEDIUM 10·LOW 11·NIT 3) — 7.4 decoy 정답 둘, 9.1 오답 정답과 같은 요청, 5.3·3.3·6.4 오답, 4.4 빈칸 `sealed`, 8.4 decoy, swap 8·2 `so I'll start`, order 6·9 인접 교환, 장면과 동떨어진 decoy 19곳 | 22(HIGH 1·MEDIUM 10 — decoy 묶음은 새로 쓴 3곳만·LOW 10 — 7.3은 재확인 뒤·NIT 1) | 0 | 3(3.3 역할 — 재확인 통과, NIT 6.4 ko·tagline 1·6) · 후속 decoy 15곳 · 오너 확인 1(9.0 튜브) |
+| c523c06 | Fable | or-surgical-fire 상황 11~20 — 문장 50·뉘앙스 30·order 10, 사실문 오답, 새 seed 10상황 | 25(MEDIUM 7·LOW 11·NIT 7) — order 16 줄 3이 마취과 처치를 일러 줌, 18.4·order 18 why 「관문」, tagline 19가 학습자 대사를 먼저 말함, 15.0 빈칸 `Smoke`, 18.3 decoy·빈칸, order 11 요청이 늦음, 16.4 `it` 흐림 | 22(MEDIUM 7 — tagline 19는 seed r2·LOW 11 — 19.1 decoy는 재확인 뒤·NIT 4) | 0 | 3(NIT 3) · 오너 확인(18.1 keyPhrase 과장, ko만 고침) |
+| cda38fa | Opus(재확인 — 리뷰어와 다른 모델) | 리뷰어 제안과 다르게 넣거나 그대로 둔 값 13항목(latex order 14 줄 4·15.4 오답①·18.5·20.5·19.4 빈칸·order 15·그대로 둔 8.4·17.0·15.3, surgical-fire 새 order 줄 ko·order 6·9 why·16.4·그대로 둔 19.1·7.3·3.3, seed r2 두 줄), 반영 때문에 새로 생긴 결함 | MEDIUM 2·LOW 8·선택 LOW 1·NIT 5 — 15.4 오답① 수액이 tagline이 지시한 처치(정답 둘), 17.0 decoy가 위기 장면의 다른 처치, 20.5·8.4·15.3 빈칸 정답 둘, 19.1 decoy가 도움 요청을 뺌, 7.3 멸균 상태의 스크럽 역할, order 9 ko, persona 16 근거, 10.5 why 옛 en | 12(MEDIUM 2·LOW 8·NIT 2 — order 15 줄 ko 시제, 16.4 ko 「빼시면」) (15060781). 15.4 사실문은 V20에 걸려 늘렸고 재확인자 2차 통과 | 0 | 선택 LOW 1(18.5 빈칸을 `blood`로 옮기기 — 대명사 자리에서 정답 하나는 풀림), NIT 3(order 14 줄 4 `don't` 생략 — 지금 값이 나음, 16.3·19.4 `until`·16.4 `for the label` — 일괄 정비로) |
 
 ## 진행 기록
 
@@ -173,3 +165,6 @@ stage: 09-lesson-four-steps
 - 2026-12-04 답(중재자, 오너 「권고대로」): owner-decisions.md(a662cb5a)의 권고안 그대로. ① latex keyPhrase en K1~K4 교체(10.1 `…or check with pharmacy.`, 19.1·16.1 질문 꼴, 19.2 `…— do you want it now?`), 15.0 유지 ② latex seed 13상황(14는 persona를 신규 순회간호사로, 12는 파우더 장갑 장면을 지난 케이스의 라텍스 장갑으로) ③ surgical-fire keyPhrase en K1~K5 교체(16.1 식염수는 기도에), 1.1·6.1·9.1·10.1은 묶음 7 기준대로 유지 ④ surgical-fire seed 20상황은 선택 A(persona.sub를 뉘앙스 카드의 청자로, tagline을 새 상대의 말로), 16·18 brief·goals를 「알리고, 확인받고, 돕는다」로, 2의 tagline에서 수치 제거 ⑤ keyPhrase chunks 목록대로 다시 자르기(latex 15+약 4, surgical-fire 9). 근거: 검토 A §0 원문 대조(FDA 81 FR 91722, ASA 2013, TJC SEA 68, ANZCA 지침)와 DECISIONS 2026-12-03·12-04. 결과 검토 전 독립 리뷰에 바꾼 keyPhrase와 seed(tagline·persona)를 모두 넣는다 / 다음: 검토 B 두 주제 → Sonnet 수정 → keyPhrase 교체
 - 2026-12-04 검토 B 두 주제: latex 고칠 것 189(안전 32·정답 둘 45), 오답 둘 다 사실문 30 → 22, 앞 단계 꼴 28 → 5 (4e4437f5). surgical-fire 고칠 것 178(안전 72·정답 둘 11), 사실문 둘 32 → 18, 해요체 정답 아래 합쇼체 오답 27 → 0, 관형절 앞 단계 꼴 28 → 7 (8ac1355a). 오너 결정을 넣은 수정 지시문은 keyPhrase en·chunks와 그 연쇄(swap 19·w-worsen·w-flood·order 16·18·19·20 줄 등)를 교체 단계로 넘김 (028df4a0·85ac1e03). Sonnet 수정: latex A 42·B 189(changes 99, 단어 181) (83e97c33), surgical-fire A 52·B 178(changes 84, 단어 161, 사실문 둘 21 — 새 위기 문장 16.3·16.4·18.3은 같은 모양 오답이 확인 대상·처치를 바꿔 사실문으로) (8226f833). 두 주제 모두 검사 통과·경고 0·keyPhrase 63/63, keyPhrase 63문장의 en·chunks 변경 0을 메인 세션이 따로 대조. 검토 B를 거치지 않은 값(latex 17문장·surgical-fire 18문장)을 메인 세션이 읽고, 교체 단계에서 함께 고칠 것을 지시에 보탬: surgical-fire 3.3 오답 「집도의가 말하는 대로」(상대가 집도의로 바뀜)·18.1 오답 「공기 속 성분」(아산화질소와 어긋남)·18.3 오답 「튜브 안으로」, latex 18.4 `running wide`(→ `wide open`). 교체 폴더 `wip/kp-2026-12-04/`(BRIEF·지시문, e54496fa·0f5ee787) / 다음: Opus keyPhrase·seed 교체(5시간 사용량 89%라 초기화 뒤 시작)
 - 2026-12-04 keyPhrase·seed 교체(Opus, `wip/kp-2026-12-04/`): 5시간 사용량 89%라 초기화 뒤 두 주제를 함께 띄움. surgical-fire keyPhrase 5문장 교체·chunks 재절단 9·decoy 5, order 16·18·20 연쇄, 새 seed 때문에 order 2·8·19·swap 14·2.1 빈칸·상황 16 문장 goal 순서를 고침, w-flood 삭제, seed 68항목(personality 4·11·13·15·17은 검토 A에 없던 제안 값) (a2b2a894). latex keyPhrase 4문장 교체·chunks 재절단 19·decoy 9, swap 19·order 16·19 연쇄, w-worsen 삭제·w-remove 예문 15.2로, 18.4 `running wide open`(메인 덧붙임), seed 32항목 (02242b6d). 메인 세션이 KP en 변경 수(5·4)·chunks 변경 수(14·23, 비KP는 18.4뿐)·seed old 대조를 따로 확인. 리뷰 입력은 정본 seed를 바꾸기 전에 만듦(옛 값 표시). 정본 keyPhrases 9줄·seed 100항목 적용(정본 대조 불일치 0)과 합침: OR 위반 0(HEAD·origin/master, 경고 21은 MH·timeout), gen-or은 두 주제 42시나리오만, Go 테스트 통과·아이콘 테스트 9/9(메인 체크아웃 node_modules를 읽기 링크로 쓰고 지움)·keyPhrase 63/63 ×2 (e4a62d0c) / 다음: Fable 독립 리뷰 셋(latex 한 명, surgical-fire 상황 0~10·11~20 두 명, 지시문 f400553b)
+- 2026-12-04 Fable 독립 리뷰 셋(23232035): latex 결함 30(HIGH 2·MEDIUM 9 — order 15가 이미 지시된 에피네프린을 「지시를 기다린다」, 16.2 decoy 반대말), surgical-fire 0~10 결함 25(HIGH 1·MEDIUM 10 — 7.4 decoy 정답 둘), 11~20 결함 25(MEDIUM 7 — order 16 줄 3이 마취과 처치를 일러 줌, 18.4·order 18 why 「관문」, tagline 19). 반영 스크립트 `or/_fable_<주제>.py`(kp 스크립트 다음에 돌림, 다시 돌려도 같음)와 seed r2(surgical-fire tagline 19, latex persona 16)를 만들고 (cda38fab), 정본에 다시 합침: OR 위반 0(HEAD·origin/master) (8c17c1b2) / 다음: 리뷰어 제안과 다르게 넣거나 그대로 둔 값을 Opus로 재확인
+- 2026-12-04 Opus 재확인(e26e3337, `RECHECK-opus-b11.md`): 13항목 가운데 고칠 것 MEDIUM 2(latex 15.4 오답① 수액 = tagline이 지시한 처치, 17.0 decoy = 위기 장면의 다른 처치)·LOW 8, persona 16을 적용하고 tagline 6을 넘긴 처리가 엇갈린다는 지적 / 다음: 반영
+- 2026-12-04 재확인 반영(15060781): 반영 스크립트에 재확인 값을 더함(필드가 거쳐 온 옛 값들을 받게 해 처음부터 다시 돌려도 같음). latex 15.4 오답①은 같은 모양 후보가 모두 걸려 사실문으로 바꿨고, 처음 값이 V20(19자 ↔ 정답 26자)에 걸려 늘린 뒤 재확인자에게 2차 통과를 받음. tagline 6도 seed r3로 적용하고 seed 세 건을 결과 검토 「정할 것」 2로 올림. OR 위반 0(HEAD·origin/master, 경고 21은 MH·timeout), Go 테스트 30개 패키지 통과, 아이콘 테스트 9/9(메인 체크아웃 node_modules를 읽기 링크로 쓰고 지움), keyPhrase 63/63 ×2. README 묶음 11 기록과 검토 요약을 채움 / 다음: 오너 결과 검토(PR #49 머지)
