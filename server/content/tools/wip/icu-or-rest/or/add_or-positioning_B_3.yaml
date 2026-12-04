@@ -1,0 +1,584 @@
+- sit: 5
+  s:
+  - en: Now that he's asleep
+    tag: 재확인
+    icon: redo
+    why: Now that이 환자가 잠든 지금이 새 상황이라고 알려요. recheck의 re-가 이미 한 확인을 다시 한다는 뜻이에요.
+    decoy: his monitors
+    dk:
+    - 잠드셨으니 모니터 선을 다시 정리할게요.
+    - 유도 뒤엔 스스로 몸을 못 가눠요.
+    kk:
+    - N
+    - F
+    ans: positioning
+    wr:
+    - bedding
+    - clothing
+    - monitoring
+  - en: Are his arms still
+    tag: 팔 상태
+    icon: magnify
+    why: still이 아까 잡은 자세가 지금까지 유지되는지 묻는 신호예요. neutral and well padded 두 조건을 한 질문에 묶어요.
+    decoy: on the rail
+    dk:
+    - 팔이 아직 중립으로 잘 패딩됐는지 눈으로 보셨어요?
+    - 마취 중에는 팔에 힘이 하나도 없어요.
+    kk:
+    - Q
+    - F
+    ans: arms
+    wr:
+    - legs
+    - hips
+    - feet
+  - en: Let's confirm nothing shifted
+    tag: 이동 확인
+    icon: check
+    why: nothing shifted는 아무것도 움직이지 않았다는 뜻으로, 밀림이 없는 상태를 확인해요. during induction이 점검할 시간대를 정해요.
+    decoy: during transport
+    dk:
+    - 자세가 밀리지 않았는지 확인할 테이블 옆에 설게요.
+    - 유도 중에는 조금씩 밀릴 때도 종종 생겨요.
+    kk:
+    - P
+    - F
+    ans: shifted
+    wr:
+    - bled
+    - dripped
+    - spilled
+  - en: Let's recheck his alignment
+    tag: 정렬 재확인
+    icon: redo
+    why: now that he's under에서 under는 마취 아래에 있다는 뜻의 구어예요. now that이 달라진 상황을 이유로 내세워요.
+    decoy: his gown
+    dk:
+    - 마취가 들어갔으니 정렬을 확인할 동료를 부를게요.
+    - 정렬이 마취 뒤에 틀어지는 때가 많아요.
+    kk:
+    - P
+    - F
+    ans: alignment
+    wr:
+    - sedation
+    - breathing
+    - pulse
+  - en: Nothing should have moved
+    tag: 기대 상태
+    icon: compass
+    why: should have p.p.는 그랬어야 한다는 기대를 말해요. 지금 그대로인지 확인해야 하는 이유를 깔아 줘요.
+    decoy: while we were waiting
+    dk:
+    - 유도하는 동안 아무도 몸을 건드리지 않았어야 해요.
+    - 유도하는 동안 근육에서 점점 힘이 빠져요.
+    kk:
+    - D
+    - F
+    ans: moved
+    wr:
+    - dropped
+    - leaked
+    - expired
+  order:
+    tag: 대화 흐름
+    icon: compass
+    ko: 유도 후 체위 확인 4문장 순서
+    why: 잠든 뒤 재확인을 선언하고, 팔부터 보고, 나머지가 밀리지 않았는지 보고, 바로잡은 뒤 수술포 전에 다시 확인해요.
+    lines:
+    - en: Now that he's asleep, let's recheck his positioning.
+      icon: redo
+      ko: 잠드셨으니 자세를 다시 확인할게요
+      note: 선언
+    - en: Let's start with his arms — are they still in neutral and well padded?
+      icon: magnify
+      ko: 팔부터 볼게요 — 아직 중립이고 패딩이 잘 돼 있나요
+      note: 팔
+    - en: Good. Now check that nothing else shifted during induction.
+      icon: check
+      ko: 좋아요. 이제 유도 중에 다른 건 밀리지 않았는지 확인해요
+      note: 나머지
+    - en: Let's fix anything that moved, then recheck it before we drape.
+      icon: shield
+      ko: 움직인 건 바로잡고 수술포 전에 다시 확인해요
+      note: 교정
+- sit: 6
+  s:
+  - en: Let's position the chest rolls
+    tag: 롤 위치
+    icon: shield
+    why: to keep the abdomen free가 목적을 말해요. free는 눌리지 않고 자유로운 상태를 뜻해요.
+    decoy: the head rest
+    dk:
+    - 복부가 눌리지 않게 가슴 롤을 놓을 자리부터 볼게요.
+    - 복부가 눌리면 숨쉬기가 더 힘들어요.
+    kk:
+    - P
+    - F
+    ans: free
+    wr:
+    - warm
+    - dry
+    - quiet
+  - en: We need enough hands
+    tag: 인력 확보
+    icon: handshake2
+    why: hands는 손이 아니라 일손, 즉 인력이라는 관용 표현이에요. before we flip이 움직이기 전에 모아야 한다는 순서를 정해요.
+    decoy: before we start
+    dk:
+    - 뒤집을 때는 머리와 몸이 나란히 돌아가요.
+    - 복와위에서는 얼굴을 한쪽으로 돌려 둬요.
+    kk:
+    - F
+    - F
+    ans: hands
+    wr:
+    - gowns
+    - chairs
+    - tables
+  - en: Protect the face and eyes
+    tag: 얼굴 보호
+    icon: shield
+    why: 보호 대상 둘을 and로 묶어 한 번에 말해요. proper는 상황에 알맞다는 뜻이에요.
+    decoy: with a sheet
+    dk:
+    - 얼굴과 눈을 보호할 패딩이 제자리인지 확인하세요.
+    - 복와위에서는 얼굴과 눈에 압력이 걸려요.
+    kk:
+    - P
+    - F
+    ans: proper
+    wr:
+    - thin
+    - wet
+    - spare
+  - en: Let's set up the prone frame
+    tag: 장비 세팅
+    icon: gear
+    why: set up과 get ready는 순서대로 하는 두 준비 동작이에요. before we flip him이 마감 시점이에요.
+    decoy: the arm boards
+    dk:
+    - 뒤집기 전에 복와위 지지대를 세팅할 공간부터 비울게요.
+    - 복와위 지지대는 가슴과 골반을 받쳐서 복부를 비워 줘요.
+    kk:
+    - P
+    - F
+    ans: frame
+    wr:
+    - stirrup
+    - tower
+    - monitor
+  - en: Make sure we have enough staff
+    tag: 인력 확인
+    icon: check
+    why: we로 팀 전체의 일임을 말해요. before we turn him prone이 확인해야 할 시점이에요.
+    decoy: before the case
+    dk:
+    - 인력이 충분한지 확인할 책임자부터 정하세요.
+    - 인력이 부족하면 돌리는 도중에 균형을 잃어요.
+    kk:
+    - P
+    - F
+    ans: staff
+    wr:
+    - pumps
+    - pens
+    - pillows
+  - en: I'll pad his face carefully
+    tag: 얼굴 패딩
+    icon: handshake2
+    why: once he's flipped가 뒤집힌 직후라는 시점을 정해요. carefully는 건드리는 방식을 조심스럽게로 한정해요.
+    decoy: while he's prone
+    dk:
+    - 얼굴을 패딩할 패드를 뒤집기 전에 꺼내 둘게요.
+    - 뒤집힌 얼굴은 한쪽 뺨에 압력이 걸려요.
+    kk:
+    - P
+    - F
+    ans: carefully
+    wr:
+    - tightly
+    - roughly
+    - loosely
+  order:
+    tag: 대화 흐름
+    icon: compass
+    ko: 복와위 준비 4문장 순서
+    why: 장비를 먼저 준비하고, 인력을 확인한 뒤, 뒤집은 직후 얼굴을 패딩하고, 그 뒤 눈과 복부를 확인해요.
+    lines:
+    - en: Let's set up the prone frame and get our chest rolls ready.
+      icon: gear
+      ko: 복와위 지지대를 세팅하고 가슴 롤을 준비할게요
+      note: 장비
+    - en: With that ready, make sure we have enough staff to turn him.
+      icon: check
+      ko: 준비가 되면 돌릴 인력이 충분한지 확인하세요
+      note: 인력
+    - en: Once he's flipped, I'll pad his face carefully.
+      icon: handshake2
+      ko: 뒤집고 나면 얼굴을 조심스럽게 패딩할게요
+      note: 얼굴
+    - en: After that, check that his eyes are protected and his abdomen is free.
+      icon: magnify
+      ko: 그다음 눈이 보호됐고 복부가 눌리지 않는지 확인하세요
+      note: 확인
+- sit: 7
+  s:
+  - en: Raise both legs
+    tag: 동시 거상
+    icon: hospital
+    why: together가 한쪽씩이 아니라 같은 순간에 올린다는 뜻이에요. both legs로 대상을 두 다리 모두로 한정해요.
+    decoy: over the rail
+    dk:
+    - 양쪽 다리를 올릴 등자부터 봐 주세요.
+    - 등자는 다리를 받치는 높이가 조절돼요.
+    kk:
+    - P
+    - F
+    ans: together
+    wr:
+    - slowly
+    - quietly
+    - firmly
+  - en: Keep the hips
+    tag: 관절 범위
+    icon: shield
+    why: A but not B 구조라 굽히는 것은 두고 과한 회전만 막아요. over-rotated는 정상 범위를 넘게 돌렸다는 뜻이에요.
+    decoy: but not over-padded
+    dk:
+    - 고관절을 굽히되 과하게 돌리지 않을 쿠션부터 두세요.
+    - 고관절은 과하게 돌리면 손상을 입어요.
+    kk:
+    - P
+    - F
+    ans: flexed
+    wr:
+    - locked
+    - tucked
+    - lowered
+  - en: Watch the peroneal nerve
+    tag: 신경 확인
+    icon: magnify
+    why: against the post는 눌리는 지점을 말해요. Watch는 눈을 떼지 않고 계속 본다는 뜻이에요.
+    decoy: on the table
+    dk:
+    - 등자 기둥 쪽 비골신경을 살펴볼 조명부터 맞추세요.
+    - 비골신경은 무릎 바깥쪽 얕은 곳을 지나가요.
+    kk:
+    - P
+    - F
+    ans: peroneal
+    wr:
+    - radial
+    - ulnar
+    - femoral
+  - en: Let's raise both legs
+    tag: 동시 거상
+    icon: hospital
+    why: to protect his hips가 동시에 올리는 이유를 말해요. at the same time은 같은 순간이라는 뜻의 구예요.
+    decoy: to protect his back
+    dk:
+    - 고관절을 보호하려면 양쪽 다리를 올릴 등자 높이부터 맞출게요.
+    - 고관절은 다리를 벌린 채 오래 굽히면 부담을 받아요.
+    kk:
+    - P
+    - F
+    ans: protect
+    wr:
+    - measure
+    - mark
+    - drape
+  - en: Let's check both sides
+    tag: 양쪽 확인
+    icon: magnify
+    why: both sides로 한쪽만 보고 끝내지 않는다는 점을 짚어요. for pressure on the peroneal nerve가 확인 대상을 정확히 말해요.
+    decoy: on the stirrup boots
+    dk:
+    - 양쪽 다 압박을 확인할 순서부터 세울게요.
+    - 비골신경은 등자 기둥에 닿으면 압박을 받아요.
+    kk:
+    - P
+    - F
+    ans: pressure
+    wr:
+    - tension
+    - bleeding
+    - swelling
+  - en: Make sure the hips aren't
+    tag: 회전 확인
+    icon: check
+    why: aren't rotated too far처럼 정도를 넘은 회전을 부정으로 확인해요. in the stirrups가 확인할 위치를 정해요.
+    decoy: on the bed
+    dk:
+    - 등자 안에서 고관절이 돌아갔는지 확인할 동료를 양쪽에 세우세요.
+    - 등자 안에서 고관절이 과하게 돌아가면 골반이 틀어져요.
+    kk:
+    - P
+    - F
+    ans: far
+    wr:
+    - long
+    - fast
+    - often
+  order:
+    tag: 대화 흐름
+    icon: compass
+    ko: 쇄석위 다리 거치 4문장 순서
+    why: 두 다리를 함께 올리고, 올린 뒤 고관절 범위를 지키고, 양쪽 신경을 확인한 다음, 눌림이 보이면 알려 조정해요.
+    lines:
+    - en: Raise both legs into the stirrups together.
+      icon: hospital
+      ko: 양쪽 다리를 동시에 등자에 올려 주세요
+      note: 거상
+    - en: Once they're up, keep the hips flexed but not over-rotated.
+      icon: shield
+      ko: 올렸으면 고관절은 굽히되 과하게 돌리지 마세요
+      note: 범위
+    - en: After that, check both sides for pressure on the peroneal nerve.
+      icon: magnify
+      ko: 그다음 양쪽 비골신경에 압박이 있는지 확인하세요
+      note: 확인
+    - en: Tell me if either side looks compressed, so we can adjust it.
+      icon: speech
+      ko: 어느 쪽이든 눌려 보이면 알려 주세요, 같이 조정해요
+      note: 공유
+- sit: 8
+  s:
+  - en: Place the axillary roll
+    tag: 롤 위치
+    icon: pushpin
+    why: just below로 위치를 아주 가깝게 정해요. the down shoulder는 침대 쪽에 눌린 어깨를 가리켜요.
+    decoy: on the bean bag
+    dk:
+    - 겨드랑이 롤을 놓을 아래쪽 어깨부터 살피세요.
+    - 겨드랑이 롤은 아래쪽 팔에 압박이 가지 않게 도와줘요.
+    kk:
+    - P
+    - F
+    ans: roll
+    wr:
+    - strap
+    - board
+    - tray
+  - en: Secure him with a bean bag
+    tag: 고정과 확인
+    icon: shield
+    why: and로 고정과 확인 두 동작을 한 줄에 이어요. 고정만 하고 끝내지 않고 압력점까지 보라는 뜻이에요.
+    decoy: with a pillow
+    dk:
+    - 빈백으로 고정할 자세부터 확인하세요.
+    - 빈백은 공기를 빼면 단단하게 굳어요.
+    kk:
+    - P
+    - F
+    ans: bean bag
+    wr:
+    - pillow
+    - blanket
+    - towel roll
+  - en: Make sure the down arm
+    tag: 아래팔 확인
+    icon: check
+    why: isn't compressed는 눌려 있지 않은 상태를 부정으로 확인해요. the down arm은 침대 쪽에 놓인 팔이에요.
+    decoy: under the bag
+    dk:
+    - 아래쪽 팔 상태를 확인할 곳으로 가세요.
+    - 아래쪽 팔이 몸 아래 깔리면 부담이 커요.
+    kk:
+    - P
+    - F
+    ans: compressed
+    wr:
+    - stretched
+    - bandaged
+    - covered
+  - en: Let's secure him in the lateral position
+    tag: 측와위 고정
+    icon: shield
+    why: with the axillary roll placed correctly가 고정의 조건을 붙여요. placed correctly는 제자리에 놓였다는 뜻이에요.
+    decoy: in the supine position
+    dk:
+    - 측와위에서는 아래쪽 어깨가 체중을 받아요.
+    - 겨드랑이 롤은 어깨 아래쪽 신경을 보호해 줘요.
+    kk:
+    - F
+    - F
+    ans: lateral
+    wr:
+    - supine
+    - prone
+    - sitting
+  - en: Let's check that the down arm
+    tag: 지지 확인
+    icon: check
+    why: enough support로 부족하지 않은 정도를 기준으로 삼아요. that절이 확인할 내용을 한 덩어리로 묶어요.
+    decoy: that the top arm
+    dk:
+    - 아래쪽 팔이 지지되는지 확인할 테이블 옆에 설게요.
+    - 아래쪽 팔도 지지가 없으면 늘어져요.
+    kk:
+    - P
+    - F
+    ans: support
+    wr:
+    - slack
+    - stitches
+    - height
+  - en: I'll pad the axillary roll
+    tag: 롤 패딩
+    icon: handshake2
+    why: so it isn't pressing on the nerve가 패딩의 목적을 결과절로 이어요. 압력이 닿는 대상을 the nerve로 짚어요.
+    decoy: against the board
+    dk:
+    - 겨드랑이 롤을 패딩해서 피부에 자국이 남지 않게 할게요.
+    - 롤이 단단하면 겨드랑이 쪽 신경이 눌려요.
+    kk:
+    - D
+    - F
+    ans: nerve
+    wr:
+    - skin
+    - vein
+    - bone
+  order:
+    tag: 대화 흐름
+    icon: compass
+    ko: 측와위 고정 4문장 순서
+    why: 롤을 먼저 놓고, 그 상태로 고정하고, 아래쪽 팔을 확인한 뒤, 모두 갖춰지면 압력점을 다시 확인해요.
+    lines:
+    - en: Place the axillary roll just below the down shoulder.
+      icon: pushpin
+      ko: 겨드랑이 롤은 아래쪽 어깨 바로 밑에 놓으세요
+      note: 롤
+    - en: With the roll in place, secure him with the bean bag.
+      icon: shield
+      ko: 롤이 자리 잡았으면 빈백으로 고정하세요
+      note: 고정
+    - en: Make sure the down arm isn't compressed once he's secured.
+      icon: check
+      ko: 고정한 뒤 아래쪽 팔이 눌리지 않았는지 확인하세요
+      note: 아래팔
+    - en: Let's recheck the pressure points now that he's all set.
+      icon: redo
+      ko: 다 갖췄으니 압력점을 다시 확인할게요
+      note: 재확인
+- sit: 9
+  s:
+  - en: Let's check the anti-slip pad
+    tag: 미끄럼 점검
+    icon: shield
+    why: anti-slip은 미끄러짐을 막는다는 뜻의 합성어예요. is under him으로 확인할 상태를 위치로 말해요.
+    decoy: on top of him
+    dk:
+    - 패드가 깔려 있는지 확인할 쪽부터 살펴볼게요.
+    - 미끄럼 방지 패드는 한쪽으로 밀리는 걸 막아 줘요.
+    kk:
+    - P
+    - F
+    ans: under
+    wr:
+    - over
+    - behind
+    - beside
+  - en: Confirm he's secured
+    tag: 고정 확인
+    icon: check
+    why: Confirm으로 확인을 직접 요청해요. before we tilt the table down이 기울이기 직전이 마지막 확인 시점이라는 뜻이에요.
+    decoy: before we dim the lights
+    dk:
+    - 테이블을 기울이기 전에 고정할 끈부터 확인하세요.
+    - 테이블을 기울이면 체중이 위쪽으로 몰려요.
+    kk:
+    - P
+    - F
+    ans: secured
+    wr:
+    - sedated
+    - draped
+    - warmed
+  - en: Watch his shoulders
+    tag: 어깨 지지대
+    icon: magnify
+    why: 대시 뒤에 지켜볼 이유를 붙여요. no pressure on …처럼 있으면 안 되는 것을 짧게 말해요.
+    decoy: on the pad
+    dk:
+    - 어깨를 살피세요 — 지지대가 헐거워지면 안 돼요.
+    - 어깨 지지대는 머리 쪽으로 밀리는 것을 막아요.
+    kk:
+    - D
+    - F
+    ans: braces
+    wr:
+    - rails
+    - cuffs
+    - lights
+  - en: Before we go steep Trendelenburg
+    tag: 미끄럼 사전확인
+    icon: shield
+    why: Before we go steep Trendelenburg로 큰 기울임 전의 확인 시점을 정해요. he won't slide는 미끄러지지 않을지를 확인하자는 뜻이에요.
+    decoy: on the foam
+    dk:
+    - 가파른 트렌델렌버그로 가기 전에 미끄러지지 않을지 확인할 담당부터 정할게요.
+    - 가파른 트렌델렌버그에서는 체중이 위쪽으로 몰려요.
+    kk:
+    - P
+    - F
+    ans: slide
+    wr:
+    - tilt
+    - turn
+    - bend
+  - en: Let's pad the shoulder braces
+    tag: 어깨 패딩
+    icon: handshake2
+    why: so they don't press too hard가 패딩의 목적이에요. too hard는 지나치게 세다는 정도를 말해요.
+    decoy: against the table
+    dk:
+    - 어깨 지지대를 패딩해서 피부가 쓸리지 않게 할게요.
+    - 지지대가 너무 단단하면 어깨에 압박이 심해져요.
+    kk:
+    - D
+    - F
+    ans: pad
+    wr:
+    - trim
+    - wipe
+    - stack
+  - en: I'll double-check the pad
+    tag: 패드 재확인
+    icon: redo
+    why: double-check는 이미 본 것을 한 번 더 확인한다는 뜻이에요. is secure는 단단히 고정된 상태예요.
+    decoy: on the cart
+    dk:
+    - 기울이기 전에 패드가 고정됐는지 확인할 곳부터 볼게요.
+    - 패드가 한 번 밀리면 환자도 따라서 내려가요.
+    kk:
+    - P
+    - F
+    ans: secure
+    wr:
+    - clean
+    - soft
+    - thin
+  order:
+    tag: 대화 흐름
+    icon: compass
+    ko: 트렌델렌버그 안전 4문장 순서
+    why: 패드부터 확인하고, 기울이기 전에 고정을 확인하고, 기울이는 동안 어깨를 보고, 미끄러지면 바로 알려요.
+    lines:
+    - en: Let's check the anti-slip pad is under him.
+      icon: shield
+      ko: 미끄럼 방지 패드가 밑에 있는지 확인할게요
+      note: 패드
+    - en: With the pad in place, confirm he's secured before we tilt the table.
+      icon: check
+      ko: 패드가 있으면 기울이기 전에 고정됐는지 확인하세요
+      note: 고정
+    - en: As we tilt, watch his shoulders — no pressure on the braces.
+      icon: magnify
+      ko: 기울이는 동안 어깨를 살피세요 — 지지대에 압박이 없어야 해요
+      note: 어깨
+    - en: If he starts to slide, stop and tell me right away.
+      icon: speech
+      ko: 미끄러지기 시작하면 멈추고 바로 알려 주세요
+      note: 중단
