@@ -1,0 +1,103 @@
+# 뉘앙스 수정 (검토 A N1~N10, C1, C2, SK1, SK2). sit = 상황 번호(0부터), kind = nuance 종류.
+nuance:
+  - sit: 1
+    kind: slider
+    item: "A:N1"
+    old: {answerAt: 0}
+    set:
+      scale: ["Is it snug but not too tight?", "Is it tight enough that he can't move?", "Pull it as tight as it goes, okay?"]
+      answerAt: 0
+      why: "안전대는 꼭 맞되 지나치게 조이지 않아야 해요. 못 움직일 만큼 조이자거나 끝까지 당기자고 하면 피부와 신경에 압박이 가요. 조임 정도를 짚어 묻는 첫 문장이 이 장면에 맞아요."
+  - sit: 5
+    kind: slider
+    item: "A:N2"
+    old: {answerAt: 0}
+    set:
+      answerAt: 1
+      why: "유도 뒤에는 근육이 풀려 자세가 밀릴 수 있어요. 전과 같아 보이냐고 막연히 물으면 어디를 볼지 흐리고, 머리·팔·엉덩이를 다 늘어놓으면 이 장면의 짧은 확인을 넘어요. 유도 중에 밀린 게 있는지 짚는 가운데 문장이 맞아요."
+  - sit: 9
+    kind: slider
+    item: "A:N3"
+    old: {answerAt: 2}
+    set:
+      scale: ["Is he all set for the tilt?", "Is he secured against sliding on the table?", "Secured, arms tucked, pad under him: tilt?"]
+      example: "Secured, arms tucked, pad under him: ready to tilt?"
+      exKo: "고정했고 팔도 몸 옆에 붙였고 패드도 깔았어요. 기울일까요?"
+      why: "가파른 트렌델렌버그에서는 환자가 머리 쪽으로 미끄러질 수 있어서, 기울이기 전에 고정·팔·미끄럼 방지 패드를 함께 확인해요. 어깨 지지대는 어깨 신경을 누를 수 있어 권장되지 않아요."
+  - sit: 15
+    kind: slider
+    item: "A:N4"
+    old: {answerAt: 0}
+    set:
+      cue: "마취과 의사와: 자세를 바꾼 직후 혈압이 떨어진 것을, 언제 떨어졌는지까지 짧게 알린다."
+      scale: ["His pressure dropped right after we repositioned.", "Pressure dropped after the turn — I'll start fluids.", "Pressure's crashing — I'm putting him flat and running fluids wide."]
+      answerAt: 0
+      example: "His pressure dropped right after we repositioned."
+      exKo: "자세를 바꾼 직후에 혈압이 떨어졌어요."
+      why: "자세를 바꾼 직후라는 때를 함께 알리면 마취과 의사가 원인을 바로 짐작해요. 수액을 시작하겠다거나 눕히고 수액을 빨리 넣겠다고 하면 마취과가 정할 처치를 간호사가 먼저 정하는 말이 돼요."
+  - sit: 13
+    kind: slider
+    item: "A:N5"
+    old: {answerAt: 0}
+    set:
+      cue: "마취과 의사와: 환자의 목이 중립 범위 안에 있는지 기준을 짚어 확인한다."
+      scale: ["Is his neck in a neutral range?", "Neck neutral, shoulders down, arms under 90?", "Let's recheck every joint from head to toe."]
+      answerAt: 0
+      example: "Is his neck in a neutral range from where you are?"
+      exKo: "거기서 보시기에 목이 중립 범위 안에 있나요?"
+      why: "목 하나를 확인하는 장면이라 중립 범위라는 기준을 짚어 묻는 첫 문장이 맞아요. 어깨와 팔까지 늘어놓거나 온몸을 처음부터 다시 보자고 하면 지금 묻는 범위를 넘어요."
+  - sit: 19
+    kind: slider
+    item: "A:N6"
+    old: {answerAt: 0}
+    set:
+      cue: "마취과 의사와: 팔이 받침대에서 빠져 눌린 것을 발견하고, 무슨 일이 있었는지 짚어 알리며 바로 풀어 준다."
+      scale: ["His arm slipped off the board and was compressed.", "Arm's compressed — should I wait to move it?", "Arm's compressed — let's leave it till we close."]
+      answerAt: 0
+      example: "His arm slipped off the board and was compressed."
+      exKo: "팔이 받침대에서 빠져서 눌려 있었어요."
+      why: "눌린 것을 발견하면 무엇이 어떻게 눌렸는지 짧게 알리고 바로 압박을 풀어요. 옮겨도 되는지 기다리거나 수술이 끝날 때까지 두면 그동안 신경이 계속 눌려요."
+  - sit: 17
+    kind: slider
+    item: "A:N7"
+    old: {answerAt: 1}
+    set:
+      scale: ["Something's wrong with the airway.", "The tube looks shifted and sats are falling.", "Tube shifted, sats falling — I'll re-tape the tube."]
+      answerAt: 1
+      why: "산소포화도가 떨어지는 위기에서는 본 것을 짧게 사실로 알려야 마취과가 바로 대응해요. 가운데 문장이 본 것을 정확히 전해요. 막연히 이상하다고만 하면 어디를 볼지 모르고, 튜브를 직접 다시 고정하겠다고 하면 마취과의 기도 처치를 간호사가 맡는 말이 돼요."
+  - sit: 10
+    kind: slider
+    item: "A:N8"
+    old: {answerAt: 0}
+    set:
+      scale: ["Do we have enough people?", "Enough people, and a table rated for him?", "Staff, rated table, straps, and lift: all set?"]
+      answerAt: 0
+  - sit: 9
+    kind: swap
+    item: "A:N9+W15"
+    set:
+      why: "가파른 트렌델렌버그 전에는 미끄럼 방지 패드와 고정을 먼저 확인해요. 기울이는 정도와 시점은 집도의·마취과와 함께 정해요."
+      words: [w-confirm, w-slip, w-tilt]
+  - sit: 15
+    kind: swap
+    item: "A:N10"
+    set:
+      words: [w-grab, w-fluid, w-drop]
+  - sit: 9
+    kind: context
+    item: "A:C1"
+    scene: {index: 1, old_en: "Placed in steep Trendelenburg with anti-slip pad and padded shoulder braces.", en: "Placed in steep Trendelenburg with anti-slip pad; arms tucked at sides."}
+  - sit: 4
+    kind: context
+    item: "A:C2"
+    scene: {index: 2, old_en: "On the count, we'll roll you once your airway and lines are secured.", fix_old: "We'll turn you together, slowly, and I'll tell you before we start.", fix: "Once you're asleep, we'll turn you together, slowly and carefully."}
+  - sit: 11
+    kind: swap
+    item: "A:SK1"
+    old: {ko: "돌리는 동안 튜브와 기도를 잡고 계신가요"}
+    set: {ko: "돌리는 동안 튜브와 기도를 맡아 주시나요?"}
+  - sit: 20
+    kind: swap
+    item: "A:SK2"
+    old: {ko: "옮기기 전에 누가 구령을 붙이고 누가 머리를 잡을지 정해요"}
+    set: {ko: "옮기기 전에, 구령은 누가 붙이고 머리는 누가 잡나요?"}

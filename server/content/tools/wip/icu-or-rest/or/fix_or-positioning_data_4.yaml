@@ -1,0 +1,30 @@
+# order 줄 수정(A §10, 줄은 en으로 맞춘다)과 뒤 단계 꼴(조건·때 절 표지) 줄이기 — 오답 칸 바꾸기
+order_edit:
+  - sit: 10
+    item: "A:S6·S7(order)"
+    lines:
+      - {old_en: "He's a big guy — let's get extra hands before we position him.", en: "He's a larger patient — let's get extra hands before we position him."}
+      - {old_en: "So let's use the bariatric bed to spread his weight evenly.", en: "So let's use the bariatric table to spread his weight evenly.", ko: "그러니 체중을 고르게 분산하도록 고체중용 수술대를 쓸게요", note: "수술대"}
+      - {old_en: "For that bed, we'll need bariatric-rated supports and straps.", en: "For that table, we'll need bariatric-rated supports and straps.", ko: "그 수술대에는 고체중 환자용 지지대와 끈이 필요해요"}
+    why: "체구를 이유로 인력을 먼저 모으고, 그래서 고체중용 수술대를 정하고, 그 수술대에 맞는 지지대와 끈을 말한 뒤, 모두 갖춰지면 인력이 충분한지 확인해요."
+  - sit: 8
+    item: "A:KO1(order)"
+    lines:
+      - {old_en: "Place the axillary roll just below the down shoulder.", ko: "겨드랑이 롤은 아래쪽 어깨보다 살짝 발 쪽에 놓으세요"}
+  - sit: 15
+    item: "A:KO2(order)"
+    lines:
+      - {old_en: "Let's level the table right away — tell me what else you need.", ko: "바로 테이블을 수평으로 맞춰요 — 더 필요한 걸 말씀해 주세요"}
+
+# 오답에만 있는 조건·때 절 표지를 줄이기 위해 바꾼 칸 (예방 0~14). 허용 꼴: 해 없는 세부·전달 방식·더 엄격한 범위·사실·정답 동사를 남긴 앞 단계(기 전에)
+marker_cells:
+  - {sit: 0, idx: 3, j: 1, kind: F, old: "수술포를 덮은 뒤에는 자세를 고치기 어려워요.", new: "덮인 수술포 밑에서는 자세가 잘 안 보여요."}
+  - {sit: 0, idx: 4, j: 1, kind: F, old: "팔이 양옆에 놓였으면 손바닥 방향도 봐 주시겠어요?", new: "양옆에 놓인 팔은 어깨에 걸리는 부담이 덜해요."}
+  - {sit: 2, idx: 4, j: 1, kind: F, old: "고정한 뒤에는 각도를 바꾸기 번거로워요.", new: "받침대 위 팔 각도는 어깨에 영향을 줘요."}
+  - {sit: 2, idx: 5, j: 1, kind: W, old: "중립으로 돌린 뒤에는 각도를 다시 재 주세요.", new: "팔이 80도를 넘어가면 다시 중립 자세로 돌려 주세요."}
+  - {sit: 3, idx: 4, j: 1, kind: F, old: "수술포를 덮고 나면 압력점은 눈에 안 보여요.", new: "수술포 밑으로 뼈 부위가 가려져서 눈에 안 보여요."}
+  - {sit: 4, idx: 5, j: 1, kind: F, old: "구령이 있으면 힘이 쏠리지 않아요.", new: "구령 덕에 모두 같은 순간에 움직여요."}
+  - {sit: 5, idx: 3, j: 1, kind: F, old: "정렬이 마취 뒤에 틀어지는 때가 많아요.", new: "근육이 풀린 몸은 정렬이 쉽게 틀어져요."}
+  - {sit: 11, idx: 3, j: 1, kind: F, old: "기관튜브와 IV 라인은 담당이 따로 있으면 덜 꼬여요.", new: "기관튜브와 IV 라인은 돌리는 중에 쉽게 꼬여요."}
+  - {sit: 12, idx: 0, j: 0, kind: W, old: "튀어나온 곳을 패딩하고 나서 적을게요.", new: "뼈가 튀어나온 곳은 두 겹으로 패딩할게요."}
+  - {sit: 14, idx: 4, j: 1, kind: F, old: "패딩을 길게 대고 있으면 붉은 자국이 남아요.", new: "장시간 눌린 자리는 붉은 자국이 남아요."}
