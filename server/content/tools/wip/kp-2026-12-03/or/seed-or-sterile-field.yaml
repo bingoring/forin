@@ -1,6 +1,7 @@
 # or-sterile-field seed 변경 목록(결정 3, 2026-12-03 「추천대로」) — 메인 세션이 _apply_canon.py seed로 정본에 적용한다.
 # situation은 0부터, old는 지금 정본 값 그대로. 값은 BRIEF.md 「or-sterile-field」(검토 A §9 U1·U2).
-# tagline 0·2·4·10·11·12는 중재자 답을 기다린다(seed-or-sterile-field-taglines.yaml, 질문 tagline-sterile-field.md).
+# tagline 0·2·4·10·11·12(2026-12-04 오너 답 「권고안대로」, 중재자 경유): 새 persona의 말로. 2·10·11·12는 제안 값(seed-or-sterile-field-taglines.yaml),
+#   0·4는 독립 리뷰(REVIEW-fable-or-sterile-field.md §2)가 고치라고 한 리뷰어 값 — 끝에 이어 붙임.
 - situation: 17
   field: tagline
   old: We need this instrument back fast — can we flash-sterilize it, or do we open a new set?
@@ -61,3 +62,27 @@
   field: persona.speakingStyle
   old: 정중히 안내하며 통제한다
   new: 가까이 와서 묻는다
+- situation: 0
+  field: tagline
+  old: I'm about to open the sterile drapes — can you confirm the case cart is complete first?
+  new: I'm here if you need anything — are you ready to open the sterile drapes?
+- situation: 2
+  field: tagline
+  old: I'll open these onto the field with an aseptic technique — peel the pack away from me, right?
+  new: I need a suture pack on the field — can you open one for me?
+- situation: 4
+  field: tagline
+  old: Let me organize the back table so everything's within reach before we start.
+  new: We've got a few minutes before the surgeon gets here — how do you want the back table set up?
+- situation: 10
+  field: tagline
+  old: Could you step back, please? You're too close to the sterile field in street clothes.
+  new: Is that the sterile field? Mind if I get a closer look?
+- situation: 11
+  field: tagline
+  old: The front of your gown touched the non-sterile edge — you'll need to regown before you continue.
+  new: I'm gowned and gloved — ready to head back to the table.
+- situation: 12
+  field: tagline
+  old: Let me guide the C-arm in — everyone keep the sterile cover clear so we don't break asepsis.
+  new: The field's ready for imaging — are you bringing the C-arm in now?
