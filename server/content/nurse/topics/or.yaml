@@ -75160,7 +75160,7 @@
       icon: "lock"
       why: "keep clear of는 가까이 가지 말라는 완곡한 금지이고, sterile side로 피해야 할 범위를 정확히 짚어 줘요."
       decoy: "of the door"
-      distractorsKo: ["테이블과 침대의 멸균된 쪽에서 떨어져 있어 주세요.", "세팅된 멸균 테이블은 비워 두지 않아요."]
+      distractorsKo: ["스탠드의 멸균된 쪽에서 떨어져 있어 주세요.", "세팅된 멸균 테이블은 혼자 두고 나가지 않아요."]
       blank:
         answer: "table"
         options:
@@ -75242,7 +75242,7 @@
       note: 알림
     - en: Please keep clear of the sterile side while I do it.
       icon: shield
-      ko: 제가 그 일을 하는 동안 테이블의 멸균된 쪽에서 떨어져 주세요
+      ko: 제가 그 일을 하는 동안 멸균된 쪽에서 떨어져 있어 주세요
       note: 거리
     - en: The field is set up and ready for the count.
       icon: board
@@ -75531,9 +75531,9 @@
         answer: "wrapper"
         options:
           - {en: "lid"}
-          - {en: "gown"}
+          - {en: "box"}
           - {en: "wrapper"}
-          - {en: "stand"}
+          - {en: "cart"}
   nuance:
   - kind: pair
     words:
@@ -75590,7 +75590,7 @@
       glance at: 슬쩍 훑는다는 뜻이라 점검했다고 보기 어렵다.
       skip: 확인하지 않고 넘어가겠다는 말이라 무균 물품에서는 맞지 않는다.
     why: 무균 물품은 열기 전에 봉인을 직접 확인해요. 훑어본다는 말로는 확인했다는 뜻이 전해지지 않아요.
-    ko: 벗겨 열기 전에 밀봉 상태를 확인할게요
+    ko: 벗겨 열기 전에 밀봉 상태를 점검할게요
   order:
     tag: 대화 흐름
     icon: compass
@@ -75599,7 +75599,7 @@
     lines:
     - en: I'll check the seal before I peel it open.
       icon: check
-      ko: 벗겨 열기 전에 밀봉을 확인할게요
+      ko: 벗겨 열기 전에 밀봉 상태를 점검할게요
       note: 확인
     - en: Then I'll peel the pack open away from the field.
       icon: gear
@@ -75881,9 +75881,9 @@
           - {en: "gloves"}
           - {en: "badges"}
           - {en: "layout"}
-    - en: "Everything you need should be within easy reach."
+    - en: "Everything we need should be within easy reach."
       ko: "필요한 건 전부 쉽게 닿는 곳에 있어야 해요."
-      chunks: ["Everything you need", "should be", "within easy reach", "."]
+      chunks: ["Everything we need", "should be", "within easy reach", "."]
       words: [w-need, w-reach]
       goal: 1
       tag: "배치 기준"
@@ -75931,7 +75931,7 @@
       icon: me
       en: Everything you could possibly need has been arranged within the distance my arm can reach without moving my feet, as is standard.
       ok: false
-      fix: Everything you need should be within easy reach.
+      fix: Everything we need should be within easy reach.
     why: 뜻은 셋 다 '손이 닿는 거리'예요. 시작 전에 동료에게는 짧게 상태만 알리면 되고, 표준이라는 설명까지 붙이면 길어져요.
   - kind: swap
     words:
@@ -75958,7 +75958,7 @@
     tag: 대화 흐름
     icon: compass
     ko: 테이블 정돈 4문장 순서
-    why: 기구를 사용 순서로 배열하고, 스탠드를 손 닿는 곳에 둔 뒤, 스탠드까지 센 다음 필드 위 물품을 확인하고, 시작 전에 팀과 배치를 공유해요.
+    why: 기구를 배열하고 스탠드까지 놓아야 카운트가 필드 전체를 담고, 그렇게 전부 파악된 뒤에 팀과 배치를 공유해요.
     lines:
     - en: I'll arrange the instruments in order of use.
       icon: board
@@ -75968,13 +75968,13 @@
       icon: check
       ko: 다음으로 메이요 스탠드가 정리됐고 손 닿는 곳에 있어요
       note: 위치
-    - en: Once the stand is counted, everything on the field is accounted for.
+    - en: Once what's on the stand is counted, everything on the field is accounted for.
       icon: check
-      ko: 스탠드까지 세고 나면 필드 위 물품이 전부 파악돼요
+      ko: 스탠드 위 물품을 세고 나면 필드 위 물품이 전부 파악돼요
       note: 확인
-    - en: Then I'll share the layout with the team before we start.
+    - en: With all of that accounted for, I'll share the layout with the team.
       icon: speech
-      ko: 그다음 시작 전에 배치를 팀과 공유할게요
+      ko: 전부 파악됐으니 배치를 팀과 공유할게요
       note: 공유
 - theme: or-sterile-field
   title: 최대멸균장벽 착용
@@ -76403,7 +76403,7 @@
       icon: "magnify"
       why: "re-check의 re-가 이미 본 곳을 다시 본다는 뜻이고, for contamination이 무엇을 확인하는지 짚어 줘요."
       decoy: "for the room number"
-      distractorsKo: ["다시 확인할 부분에 조명을 맞춥시다.", "그 부분을 새 멸균포로 다시 덮읍시다."]
+      distractorsKo: ["다시 확인할 부분에 조명을 맞춥시다.", "한번 오염된 부분은 닦아도 멸균이 아니에요."]
       blank:
         answer: "contamination"
         options:
@@ -77115,7 +77115,7 @@
       icon: "lock"
       why: "Only...stays sterile로 멸균으로 인정되는 범위를 좁게 한정해, 그 밖은 쓰지 않는다는 기준을 줘요."
       decoy: "at the sink"
-      distractorsKo: ["가슴에서 허리까지의 앞면도 멸균으로 보지 않아요.", "가운 허리끈은 한 바퀴 돌아서 옆에서 묶어요."]
+      distractorsKo: ["가운의 등 쪽은 처음부터 멸균으로 보지 않아요.", "가운 허리끈은 한 바퀴 돌아서 옆에서 묶어요."]
       blank:
         answer: "stays"
         options:
@@ -77497,7 +77497,7 @@
       icon: "pencil"
       why: "and로 교체품을 여는 일과 카운트에 반영하는 일을 한 문장에 묶어, 떨어뜨린 물품이 기록에서 빠지지 않게 해요."
       decoy: "and hand it off"
-      distractorsKo: ["멸균 교체품을 열고 사용 일지에 적어 둘게요.", "카운트 결과는 모두가 들을 수 있게 소리 내어 말해요."]
+      distractorsKo: ["멸균 교체품을 열고 사용 일지에 적어 둘게요.", "카운트 결과는 다 듣게 소리 내어 말해요."]
       blank:
         answer: "count"
         options:
@@ -78027,7 +78027,7 @@
       icon: "cross"
       why: "can't be considered는 개인 의견이 아니라 판정 기준에 따라 멸균으로 인정되지 않는다는 뜻이에요."
       decoy: "can't be reached"
-      distractorsKo: ["세트는 다음 케이스용으로 올라왔어요.", "같이 돌린 것도 멸균이 아니에요."]
+      distractorsKo: ["세트는 다음 케이스용으로 올라왔어요.", "같이 돌린 것도 살펴봐야 해요."]
       blank:
         answer: "considered"
         options:
@@ -78077,15 +78077,15 @@
       tag: "준비 예고"
       icon: "check"
       why: "right away를 문장 끝에 붙여 지체 없이 한다는 점을 분명히 하고, verified set은 검증이 끝난 세트라 지표가 실패한 것을 대신해요."
-      decoy: "at the front desk"
-      distractorsKo: ["검증된 세트를 바로 반납할게요.", "검증된 세트가 있나 바로 볼게요."]
+      decoy: "a spare drape"
+      distractorsKo: ["검증된 세트를 바로 열게요.", "검증된 세트가 있나 바로 볼게요."]
       blank:
         answer: "verified"
         options:
           - {en: "verified"}
-          - {en: "heavy"}
-          - {en: "crowded"}
-          - {en: "narrow"}
+          - {en: "smaller"}
+          - {en: "borrowed"}
+          - {en: "labeled"}
   nuance:
   - kind: slider
     words:
@@ -78192,14 +78192,14 @@
       icon: "lab"
       why: "Can we...?로 가능한지부터 묻는 질문이라 곧바로 하자는 지시가 아니라 판단을 구하는 말투예요. 가능 여부는 기관 정책과 제조사 설명서를 따라요."
       decoy: "the tray"
-      distractorsKo: ["이걸 즉시 사용 증기멸균할 시간이 있을까요?", "이걸 지금 처리실로 보내도 될까요?"]
+      distractorsKo: ["이걸 즉시 사용 증기멸균한 적이 있을까요?", "이걸 지금 처리실로 보내도 될까요?"]
       blank:
         answer: "sterilize"
         options:
-          - {en: "organize"}
+          - {en: "disinfect"}
           - {en: "sterilize"}
-          - {en: "stabilize"}
-          - {en: "deliver"}
+          - {en: "rinse"}
+          - {en: "package"}
     - en: "How fast can we turn it around?"
       ko: "얼마나 빨리 돌릴 수 있어요?"
       chunks: ["How fast", "can we turn", "it around", "?"]
@@ -78225,7 +78225,7 @@
       tag: "대안 제안"
       icon: "redo"
       why: "If not,으로 앞 질문의 답이 '아니오'일 때를 이어받고, now로 기다리지 않고 바로 연다는 뜻이에요."
-      decoy: "If so,"
+      decoy: "Either way,"
       distractorsKo: ["안 되면 예비 세트를 지금 가져옵시다.", "예비 세트도 지표를 봅시다."]
       blank:
         answer: "open"
@@ -78248,9 +78248,9 @@
         answer: "choice"
         options:
           - {en: "choice"}
-          - {en: "chance"}
-          - {en: "change"}
-          - {en: "check"}
+          - {en: "cycle"}
+          - {en: "case"}
+          - {en: "load"}
     - en: "Let's find a backup set so we don't delay the case."
       ko: "케이스가 늦어지지 않게 예비 세트를 찾읍시다."
       chunks: ["Let's find", "a backup set", "so we don't", "delay the case", "."]
