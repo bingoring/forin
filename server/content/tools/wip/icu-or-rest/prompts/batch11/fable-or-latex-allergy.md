@@ -27,7 +27,16 @@ forin은 한국인 간호사가 미국 병원 직무 영어를 배우는 앱입�
 - 검토 제외: 오너가 결정한 keyPhrase 문장의 en 자체와 오너가 승인한 seed 값의 방향. 다만 en·seed가 사실과 다르거나 위험하면 「오너 확인」으로 따로 적어도 됩니다. 단어 은행은 범위 밖입니다.
 
 ## 메인 세션이 특히 다시 봐 달라고 표시한 값
-{FOCUS}
+- 새 keyPhrase 19.2의 빈칸: 정답이 구동사 `stand by`의 `by`이고 선택지가 down·out·up이다. `standing down`은 반대 뜻의 실제 표현이라 같은 분야의 틀린 말로 맞는지, 조각 빈칸으로 적절한지.
+- 새 keyPhrase 16.1 오답① 「케이스가 끝날 때까지 새 약물은 보류할까요?」: 시점을 바꾼 오답이 안전한가(보류 기간을 늘리는 질문).
+- 새 keyPhrase 10.1의 빈칸 선택지(glove·drape·catheter로 바꿈)와 19.1 decoy `the room lights`(벽 산소 조립을 피하려고 바꿈).
+- 16.2 decoy `all nitrile items`: 넣어 읽으면 위기 장면에서 안전한 물품을 빼는 말이 된다. 2.0 decoy `sterile gloves`, 17.2 decoy `that touched the floor`도 교체 단계가 새로 맞춘 값이다.
+- 18.4 새 en `The fluid bolus is running wide open through the large-bore line.`: 같은 상황의 keyPhrase 18.1 `Fluids are wide open through the large-bore line.`과 내용·오답①(「…천천히 들어가…」)이 겹쳐 연습이 되풀이되는지. 18.4 decoy `the warmer`.
+- 19.5 오답 둘(「기관지 확장제는 기관 튜브로 뿌려 넣어요」·「…보통 호흡 회로로 들어가요」): 둘 다 사실문이고 거의 같은 말이다. 사실 여부와 같은 모양 오답으로 쓸 수 있었는지.
+- 18.3·18.5 빈칸이 모두 대명사(`Her`·`her`)다. 장면에서 정답이 하나로 정해지는지.
+- 상황 16 persona speakingStyle `감별 과정을 짚어 말한다`: 라텍스 감별은 이제 학습자 몫(16.3·16.4)인데 검토 A §9-1은 persona를 그대로 두었다. 롤플레이에서 상대가 학습자의 감별을 먼저 말할 위험이 있는지.
+- order 19(라텍스 물품 치우기 → 도움 부르기 → 기관지 확장제 준비 → 에피네프린도 준비됐다며 지금 쓸지 묻기): 에피네프린이 1차 치료라는 사실과 줄 순서·why가 어긋나지 않는지, 인접 교환이 막히는지. 문장 19.1(산소)은 order에 없다.
+- order 14 why·줄 4 note, context 4 why, 15.0 why: 교체 단계가 새 seed에 맞춰 고친 값이다. 14.5의 goal 2가 새 goals 둘째 줄(「변화가 보이면 바로 보고하게 한다」)과 맞는지.
 
 ## 기준 (리뷰어의 취향이 아니라 이 기준으로 판정)
 - `tools/lesson_author_brief.md`의 "v46 — 문장 낱장과 순서 배열 카드" 절 전부(파일럿에서 배운 것, 흔한 실수 포함)
