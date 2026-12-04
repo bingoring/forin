@@ -56,7 +56,8 @@ changes:
   id: w-call
   fields:
   - ko
-  why: call it out(알리다)·call for help(도움 요청)에 맞춘다 — 외치다만으로는 4문장 중 2문장과 어긋난다
+  - example
+  why: call it out(알리다)·call for help(도움 요청)에 맞춘다 — 외치다만으로는 4문장 중 2문장과 어긋난다 / 예문으로 쓰던 문장이 바뀜
 - kind: word
   id: w-holster
   fields:
@@ -90,14 +91,16 @@ changes:
   situation: 소작기 안전 보관
   index: 0
   fields:
+  - ko
   - words
-  why: '쉬운 단어 태그 빼기: w-use'
+  why: '쉬운 단어 태그 빼기: w-use / KO2 ko'
 - kind: sentence
   situation: 소작기 안전 보관
   index: 3
   fields:
+  - ko
   - words
-  why: '쉬운 단어 태그 빼기: w-time'
+  why: '쉬운 단어 태그 빼기: w-time / S10 영어 holster 표기'
 - kind: sentence
   situation: 소화 도구 위치 확인
   index: 1
@@ -114,8 +117,9 @@ changes:
   situation: 소독제 고임 제거
   index: 3
   fields:
+  - chunks
   - words
-  why: '쉬운 단어 태그 빼기: w-patient'
+  why: '쉬운 단어 태그 빼기: w-patient / S9 구 경계에서 다시 자름'
 - kind: sentence
   situation: 레이저 사용 화재 예방
   index: 0
@@ -127,13 +131,14 @@ changes:
   index: 2
   fields:
   - words
-  why: '쉬운 단어 태그 빼기: w-eye'
+  why: '쉬운 단어 태그 빼기: w-eye, w-right'
 - kind: sentence
   situation: 레이저 사용 화재 예방
   index: 4
   fields:
+  - chunks
   - words
-  why: '쉬운 단어 태그 빼기: w-eye'
+  why: '쉬운 단어 태그 빼기: w-eye / S9 구 경계에서 다시 자름'
 - kind: sentence
   situation: 두경부 수술 산소 관리
   index: 0
@@ -156,8 +161,9 @@ changes:
   situation: 드레이프 아래 산소 환기
   index: 2
   fields:
+  - ko
   - words
-  why: '쉬운 단어 태그 빼기: w-minute'
+  why: '쉬운 단어 태그 빼기: w-minute / KO4 ko'
 - kind: sentence
   situation: 발화원 사용 팀 경고
   index: 1
@@ -168,8 +174,11 @@ changes:
   situation: 발화원 사용 팀 경고
   index: 3
   fields:
+  - en
+  - ko
+  - chunks
   - words
-  why: '쉬운 단어 태그 빼기: w-time'
+  why: '쉬운 단어 태그 빼기: w-time / S7 소작기를 켜는 사람은 집도의 — 상대 호칭으로'
 - kind: sentence
   situation: 상체 고위험 부위 확인
   index: 0
@@ -186,8 +195,11 @@ changes:
   situation: 기도 화재 발생
   index: 3
   fields:
+  - en
+  - ko
+  - chunks
   - words
-  why: '쉬운 단어 태그 빼기: w-need'
+  why: '쉬운 단어 태그 빼기: w-need / S3 상대(마취과 의사)가 할 명령이 학습자 문장에 들어 있었다'
 - kind: sentence
   situation: 환자 화상 화재 진화
   index: 0
@@ -204,8 +216,9 @@ changes:
   situation: 환자 화상 화재 진화
   index: 3
   fields:
+  - ko
   - words
-  why: '쉬운 단어 태그 빼기: w-patient, w-skin'
+  why: '쉬운 단어 태그 빼기: w-patient, w-skin / S10 어색한 ko'
 - kind: sentence
   situation: 환자 화상 화재 진화
   index: 4
@@ -254,3 +267,215 @@ changes:
   fields:
   - words
   why: '쉬운 단어 태그 빼기: w-need'
+- kind: sentence
+  situation: 드레이프 산소 고임 방지
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  why: S1 텐트는 권장 쪽 — 텐트를 결함으로 읽히지 않게
+- kind: sentence
+  situation: 두경부 수술 산소 관리
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: S2 FiO2는 마취과 의사의 몫
+- kind: sentence
+  situation: 산소 공급 즉시 차단
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: S4 상대의 명령을 학습자 문장에서 빼고 the source 표현 제거
+- kind: sentence
+  situation: 기도 수술 산소 저감
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: S5 상대 앞에서 마취과를 3인칭으로 부르지 않게
+- kind: sentence
+  situation: 소작 전 산소 조정 요청
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: S6 소작 시작은 순회간호사의 일이 아님
+- kind: sentence
+  situation: 기도 화재 발생
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: S8 식염수는 수술 필드가 아니라 기도에(F3) — 튜브 점검 문장으로
+- kind: sentence
+  situation: 산소 공급 즉시 차단
+  index: 1
+  fields:
+  - ko
+  why: KO1 번역투 ko
+- kind: sentence
+  situation: 드레이프 산소 고임 방지
+  index: 0
+  fields:
+  - ko
+  why: KO3 ko
+- kind: sentence
+  situation: 소독제 건조 대기
+  index: 2
+  fields:
+  - ko
+  why: KO5 ko
+- kind: sentence
+  situation: 화재 삼각 요소 인지
+  index: 0
+  fields:
+  - ko
+  why: KO6 ko
+- kind: sentence
+  situation: 산소 농도 확인
+  index: 3
+  fields:
+  - ko
+  why: S10 ko 중복(확인)
+- kind: sentence
+  situation: 소작기 안전 보관
+  index: 4
+  fields:
+  - ko
+  why: S10 영어 holster 표기
+- kind: sentence
+  situation: 화재 삼각 요소 인지
+  index: 3
+  fields:
+  - chunks
+  why: S9 구 경계에서 다시 자름
+- kind: sentence
+  situation: 산소 농도 확인
+  index: 4
+  fields:
+  - chunks
+  why: S9 구 경계에서 다시 자름
+- kind: sentence
+  situation: 드레이프 산소 고임 방지
+  index: 3
+  fields:
+  - chunks
+  why: S9 구 경계에서 다시 자름
+- kind: sentence
+  situation: 소화 도구 위치 확인
+  index: 3
+  fields:
+  - chunks
+  why: S9 구 경계에서 다시 자름
+- kind: sentence
+  situation: 기도 수술 산소 저감
+  index: 3
+  fields:
+  - chunks
+  why: S9 구 경계에서 다시 자름
+- kind: sentence
+  situation: 소독제 고임 제거
+  index: 4
+  fields:
+  - chunks
+  why: S9 구 경계에서 다시 자름
+- kind: sentence
+  situation: 소작 전 산소 조정 요청
+  index: 4
+  fields:
+  - chunks
+  why: S9 구 경계에서 다시 자름
+- kind: sentence
+  situation: 상체 고위험 부위 확인
+  index: 4
+  fields:
+  - chunks
+  why: S9 구 경계에서 다시 자름
+- kind: sentence
+  situation: 화재 위험 사전 평가
+  index: 3
+  fields:
+  - chunks
+  why: S9 구 경계에서 다시 자름
+- kind: sentence
+  situation: 화재 확산 대피 판단
+  index: 4
+  fields:
+  - chunks
+  why: S9 구 경계에서 다시 자름
+- kind: sentence
+  situation: 화재 후 기도 손상 평가
+  index: 4
+  fields:
+  - chunks
+  why: S9 구 경계에서 다시 자름
+- kind: word-remove
+  id: w-right
+  why: 너무 쉬움 — 유일한 쓰임에서 ko의 오른쪽이 오른쪽 눈 보호 장비로 읽힌다(A W14)
+- kind: word
+  id: w-loud
+  fields:
+  - en
+  - ipa
+  - ko
+  why: 구 헤드워드 — 유일한 쓰임이 out loud(A W15)
+- kind: word
+  id: w-speak
+  fields:
+  - en
+  - ipa
+  - ko
+  why: 구 헤드워드 — 유일한 쓰임이 speak up(A W15)
+- kind: word
+  id: w-transport
+  fields:
+  - ko
+  why: 유일한 쓰임 before transport가 명사(A W16)
+- kind: word
+  id: w-clear
+  fields:
+  - ko
+  why: 3문장 중 2문장이 형용사(A W17)
+- kind: word
+  id: w-manage
+  fields:
+  - example
+  why: 예문으로 쓰던 문장이 바뀜
+- kind: word
+  id: w-carefully
+  fields:
+  - example
+  why: 예문으로 쓰던 문장이 바뀜
+- kind: word
+  id: w-ventilation
+  fields:
+  - example
+  why: 예문으로 쓰던 문장이 바뀜
+- kind: word
+  id: w-spread
+  fields:
+  - example
+  why: 예문으로 쓰던 문장이 바뀜
+- kind: word
+  id: w-anesthesia
+  fields:
+  - example
+  why: 예문으로 쓰던 문장이 바뀜
+- kind: word
+  id: w-activate
+  fields:
+  - example
+  why: 예문으로 쓰던 문장이 바뀜

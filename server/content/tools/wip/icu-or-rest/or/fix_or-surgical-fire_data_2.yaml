@@ -1,0 +1,98 @@
+# 뉘앙스 수정(A N1~N8, C1~C3, SK1~SK3). s=상황 번호, k=kind, set={경로: 값} (경로는 점으로, 숫자는 목록 칸)
+ops:
+  - s: 15
+    k: slider
+    tag: N1
+    set:
+      cue: "스크럽 → 팀: 드레이프에서 불이 난 첫 순간이다. 알리면서 바로 끄게 한다."
+      scale: ["Um, is the drape smoking a bit?", "Fire on the drape — pour saline on it!", "Fire! Everyone out of the room now!"]
+      answerAt: 1
+      why: "불이 난 첫 순간에는 무엇이 어디서 났는지와 할 일을 함께 짧게 외쳐요. 머뭇거리며 물으면 몇 초를 잃고, 처음부터 모두 나가라고 하면 끌 수 있는 불을 두고 떠나게 돼요. 대피는 처음 시도로 꺼지지 않고 번질 때 해요."
+      example: "Fire on the drape — pour saline on it!"
+      exKo: "드레이프에 불이야 — 식염수 부어요!"
+  - s: 18
+    k: slider
+    tag: N2
+    set:
+      cue: "순회간호사 → 마취과 의사: 드레이프 아래에서 불길이 보인다. 가스가 꺼졌는지 확인을 구하고, 팀이 듣게 답해 달라고 한다."
+      scale: ["Is the gas off? Please say it out loud.", "Turn the gas off and say so — now!", "Turn it off now, or I'm calling it in!"]
+      answerAt: 0
+      why: "가스를 끊는 일은 마취과 의사가 해요. 간호사는 꺼졌는지 묻고, 팀이 모두 듣게 소리 내어 답해 달라고 해요. 명령하거나 보고하겠다고 압박하면 역할을 넘고 팀이 흔들려요."
+      example: "Is the gas off? Please say it out loud."
+      exKo: "가스 꺼졌나요? 소리 내어 말해 주세요."
+      words: [w-gas, w-off, w-loud]
+  - s: 4
+    k: slider
+    tag: N3
+    set:
+      cue: "순회간호사 → 스크럽: 드레이프가 얼굴 쪽에 바짝 덮여 산소가 갇힐 수 있다. 시작 전에 틈을 남기자고 부탁한다."
+  - s: 17
+    k: slider
+    tag: N4
+    set:
+      scale: ["The gown looks like it's burning!", "The gown's burning — smother it now!", "The gown's burning — everybody out now!"]
+      why: "환자 몸에 붙은 불은 즉시 덮어 꺼야 해요. 상황만 말하면 누가 무엇을 할지 모르고, 끄기도 전에 모두 나가라고 하면 환자 곁의 불을 그대로 두게 돼요."
+  - s: 8
+    k: slider
+    tag: N5
+    set:
+      cue: "순회간호사 → 수술팀: 소작을 시작하기 전에 산소가 안전하다는 말을 먼저 듣고 시작하자고 분명히 한다."
+      scale: ["Go ahead and start whenever you're ready.", "Please tell us when the oxygen's okay.", "Let's wait to hear it's safe, then start."]
+      answerAt: 2
+      why: "소작은 산소가 안전하다는 말을 팀이 함께 들은 뒤에 시작해야 해요. 바로 시작하라고 하거나 알려 달라고만 하면 확인이 빠질 수 있어요. 들을 때까지 기다리자고 해야 확인이 남아요."
+      example: "Let's wait to hear it's safe, then start."
+      exKo: "안전하다는 말을 듣고 나서 시작해요."
+  - s: 6
+    k: slider
+    tag: N6
+    set:
+      scale.1: "We need the oxygen down before cautery."
+  - s: 12
+    k: slider
+    tag: N7
+    set:
+      scale: ["Cautery going active now.", "Cautery going active — everyone stop what you're doing.", "Everyone freeze — cautery's going active!"]
+  - s: 6
+    k: swap
+    tag: N8
+    set:
+      words: [w-cautery, w-oxygen, w-plan]
+  - s: 12
+    k: context
+    tag: C1
+    set:
+      scenes.2.fix: "The surgeon is going to use a small heated tool — you may smell something, which is normal."
+  - s: 16
+    k: context
+    tag: C2a
+    set:
+      scenes.1.fix: "There was a fire near your wife's breathing tube during surgery. Her doctors will talk with you about what happened and what comes next."
+      why: "의료진끼리는 기도 화재를 그대로 말해도 되지만, 가족에게 ET tube와 ventilation을 풀지 않고 쓰면 알아듣지 못해요. 가족에게는 무슨 일이 있었는지만 쉬운 말로 하고, 자세한 경과는 의사가 설명해요."
+  - s: 17
+    k: context
+    tag: C2b
+    set:
+      scenes.0.fix: "Her gown caught fire during surgery. It was put out, and her surgeon will talk with you about it."
+      why: "덮어 끄다, 피부 손상 같은 정확한 표현은 팀끼리 기록과 대화에 알맞아요. 가족에게는 전문 표현보다 무슨 일이 있었는지만 쉬운 말로 하고, 자세한 경과는 의사가 설명해요."
+  - s: 18
+    k: context
+    tag: C3
+    set:
+      scenes.0.en: "Is the oxygen to the patient shut off?"
+      scenes.1.en: "I'd like to confirm whether the oxygen supply to the patient has been shut off, since that is how we stop the fire from being fed."
+      scenes.2.en: "Oxygen to the patient shut off; gas confirmed off."
+  - s: 0
+    k: swap
+    tag: SK1
+    set:
+      ko: "산화제, 발화원, 가연물을 같이 짚어 봅시다"
+  - s: 3
+    k: swap
+    tag: SK2
+    set:
+      ko: "쓰는 사이사이에는 소작기를 홀스터에 돌려놓읍시다"
+  - s: 16
+    k: swap
+    tag: SK3
+    set:
+      ko: "기도 화재예요 — 지금 바로 도와주세요"
