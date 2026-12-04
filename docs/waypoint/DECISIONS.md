@@ -1874,3 +1874,33 @@ validate`, YAML 파싱, **로컬 스모크 57/0**을 모두 통과한 구성에�
   - ③ 그대로 두기: 롤플레이에서 AI가 학습자의 대사를 말한다.
 - **결정자:** 사용자(「추천대로」, 2026-12-03, 중재자 경유) / AI(권고와 판정 기준).
 - 기록: `docs/waypoint/02-construction/09-lesson-four-steps.md`의 진행 기록 2026-12-03, `server/content/tools/wip/icu-or-rest/prompts/batch10/owner-decisions.md`(PR #48 브랜치)
+
+## 2026-12-04 · persona만 바꾸는 상황도 tagline을 새 상대가 할 수 있는 말로 바꾼다
+
+- **맥락:** 2026-12-03 결정(tagline이 학습자 대사와 겹치면 keyPhrase는 두고 seed의 역할·persona를 고친다)에 따라, OR 묶음 10의 or-sterile-field는 keyPhrase를 모두 두고 persona.sub만 6곳 바꾸기로 했다(0·4 순회간호사, 2·11·12 소독간호사, 10 견학자).
+  - tagline은 대화 화면에서 상대 캐릭터의 첫 대사로 나온다. 생성 시나리오의 steps가 비어 있어 `mobile/src/app/dialogue/[id].tsx`가 tagline을 그대로 띄우고, 서버 롤플레이 프롬프트에도 `Scenario: <제목> — <tagline>`으로 들어간다.
+  - 6곳의 tagline은 학습자 쪽의 말이어서 바뀐 상대와 모순되었다. 예를 들어 10의 견학자가 「필드에 너무 가까우니 물러나 달라」고 말하며 대화를 시작한다.
+  - 검토 A는 persona와 keyPhrase만 대조했으므로 이 모순을 잡지 못했다.
+- **결정:**
+  - persona를 바꾸는 상황은 tagline도 함께 바꾼다. 바꾼 tagline은 새 persona가 학습자에게 할 수 있는 말이어야 한다.
+  - tagline은 학습자의 첫 keyPhrase와 order 첫 줄로 이어져야 한다. 학습자가 이어서 묻거나 확인할 내용을 상대가 먼저 말하지 않는다.
+  - 바꾼 tagline도 독립 리뷰의 범위에 넣는다.
+  - or-sterile-field 값:
+    - 0: I'm here if you need anything — are you ready to open the sterile drapes?
+    - 2: I need a suture pack on the field — can you open one for me?
+    - 4: We've got a few minutes before the surgeon gets here — how do you want the back table set up?
+    - 10: Is that the sterile field? Mind if I get a closer look?
+    - 11: I'm gowned and gloved — ready to head back to the table.
+    - 12: The field's ready for imaging — are you bringing the C-arm in now?
+  - 0과 4는 메인 세션의 제안 값 대신 독립 리뷰(Fable)의 값을 쓴다.
+    - 0: 제안 값은 상대가 「카트가 다 갖춰졌다」고 먼저 말해, 학습자의 0.1 「먼저 카트 확인해 줄래요?」와 어긋났다(HIGH).
+    - 4: 제안 값은 지금 상태를 묻는데, 첫 keyPhrase는 앞으로 할 배열이었다(LOW).
+- **근거:**
+  - persona만 바꾸면 상대 AI가 첫마디부터 학습자의 역할을 말한다.
+  - 2026-12-03 결정의 「tagline은 상대의 말로」 기준을, persona만 바뀐 상황까지 넓힌 것이다.
+  - seed의 필드 하나만 바뀌고 학습 카드는 바뀌지 않는다.
+- **대안(탈락):**
+  - ① 승인 범위대로 persona만 바꾸기: 첫 대사가 새 상대와 모순된다.
+  - ② keyPhrase 쪽을 학습자에 맞춰 다시 쓰기: 2026-12-03 결정에서 탈락한 이유와 같다. 문장, 카드 필드, 예문, 뉘앙스, order가 연쇄로 바뀐다.
+- **결정자:** 사용자(「세 개 모두 권고안대로」, 2026-12-04, 중재자 경유) / AI(권고, 제안 값) / 독립 리뷰 Fable(0·4 값).
+- 기록: `docs/waypoint/02-construction/09-lesson-four-steps.md`의 진행 기록 2026-12-03·2026-12-04, `server/content/tools/wip/icu-or-rest/prompts/batch10/tagline-sterile-field.md`, `server/content/tools/wip/kp-2026-12-03/REVIEW-fable-or-sterile-field.md` §2(PR #48 브랜치)
