@@ -1,0 +1,64 @@
+## 대안 문장 검증
+K1 2.1: OK  meaningful=3 min=3  | Palm up, / with the arm / in neutral alignment / .
+K2 9.2: OK  meaningful=4 min=4  | Watch his shoulders / — / he shouldn't slide / toward the head / .
+K3 15.2: OK  meaningful=3 min=3  | Do you want me / to grab / some fluids / ?
+K4 16.2: OK  meaningful=4 min=4  | I'm concerned / about compartment syndrome / — can we lower / the legs / ?
+K5 17.2: OK  meaningful=4 min=4  | Should we get ready / to turn him supine / if we lose / the airway / ?
+K6 20.2: ['V8(2<3)']  meaningful=2 min=3  | Move only / on the count / .
+K6b 20.2: OK  meaningful=3 min=3  | Move / only / on the count / .
+S1 1.3: OK  meaningful=5 min=4  | I'll place / the safety strap / above the knees / — can you / hold his leg / ?
+S2 3.3: OK  meaningful=5 min=4  | I'll pad / under his calves / so / his heels stay off / the mattress / .
+S3 5.4: OK  meaningful=4 min=4  | Let's make sure / nothing moved / while / he was being induced / .
+S3c 5.4: OK  meaningful=5 min=4  | His muscles relax / after he's induced, / so / let's check / his elbows and heels / .
+S3d 5.4: OK  meaningful=5 min=4  | His muscles relax / after he's induced, / so / let's check / his pressure points / .
+S4 8.5: OK  meaningful=4 min=4  | I'll make sure / the axillary roll / isn't pressing / into his armpit / .
+S5 9.4: OK  meaningful=5 min=4  | Let's make sure / his arms / are secured / at his sides / before we tilt / .
+S6 10.3: OK  meaningful=5 min=4  | He's a larger patient / — let's get / extra hands / and the right supports / before we position him / .
+S7 10.4: OK  meaningful=4 min=4  | Let's use / the bariatric table / so we can distribute / his weight evenly / .
+S8 15.4: OK  meaningful=4 min=3  | Let's tell / the surgeon / his pressure / is dropping / .
+S9 16.5: OK  meaningful=4 min=4  | Once you give the okay, / we'll lower / his legs / together / .
+S10 17.5: OK  meaningful=4 min=4  | If we lose / the airway, / we'll turn him supine / on your call / .
+S11 19.4: OK  meaningful=3 min=3  | I just noticed / the pressure / on his arm / .
+S12 20.3: OK  meaningful=4 min=4  | He's got a possible spine injury / — we log-roll / as one unit / on the count / .
+S13 20.5: OK  meaningful=4 min=4  | We move only / on the count / to keep his spine / in line / .
+R 0.0: OK  meaningful=4 min=4  | Let's make sure / his spine / is in / neutral alignment / .
+R 1.0: OK  meaningful=4 min=4  | The safety strap / goes / about two inches / above the knees / .
+R 2.1keep: OK  meaningful=4 min=4  | Palm up, / so / the arm / is in a neutral position / .
+R 4.2: OK  meaningful=3 min=3  | Everyone ready / before / we roll / ?
+R 6.1: OK  meaningful=4 min=4  | We need / enough hands / before / we flip him prone / .
+R 9.1: OK  meaningful=4 min=4  | Confirm / he's secured / before / we tilt the table down / .
+R 12.0: ['V8(2<3)']  meaningful=2 min=3  | Let's pad / every bony prominence / .
+R 12.0b: OK  meaningful=3 min=3  | Let's / pad / every bony prominence / .
+R 13.0: ['V8(2<3)']  meaningful=2 min=3  | Keep the joints / in a natural, neutral range / .
+R 13.0b: OK  meaningful=3 min=3  | Keep / the joints / in a natural, neutral range / .
+R 13.2: ['V8(2<3)']  meaningful=2 min=3  | Support the limb / so it doesn't hang / .
+R 13.2b: OK  meaningful=3 min=3  | Support / the limb / so it doesn't hang / .
+R 14.0: OK  meaningful=4 min=4  | It's been a while / — / let's reassess / the pressure points / .
+R 14.2: ['V8(2<3)']  meaningful=2 min=3  | I'll document / the position check / .
+R 14.2b: OK  meaningful=3 min=3  | I'll / document / the position check / .
+R 18.1: OK  meaningful=4 min=4  | Don't move / until / we all have / a firm hold / .
+R 18.2: OK  meaningful=4 min=4  | Lock the bed / and the table / before / we transfer / .
+R 6.2: OK  meaningful=3 min=3  | Protect / the face and eyes / with proper padding / .
+R 15.2keep: OK  meaningful=3 min=3  | I'll grab fluids / and / let anesthesia know / .
+R 17.0: OK  meaningful=4 min=4  | The airway / looks displaced / and his sats / are falling / .
+r 8.4: OK  meaningful=4 min=4  | Let's check / that / the down arm / has enough support / .
+r 14.5: OK  meaningful=4 min=4  | I'll record / what we corrected / and / who checked it / .
+r 16.4: OK  meaningful=4 min=4  | Let's watch / for any swelling / before / it gets worse / .
+r 18.5: OK  meaningful=4 min=4  | Everybody needs / a firm hold / before / we transfer him / .
+r 6.4: OK  meaningful=4 min=4  | Make sure / we have enough staff / before / we turn him prone / .
+r 10.5: OK  meaningful=4 min=4  | Make sure / we have enough staff / before we turn / a patient this size / .
+r 1.5: OK  meaningful=4 min=4  | I'll check / the strap again / once / the legs are positioned / .
+
+## 헤드워드 notice
+  word_appears(19.4 새 문장, notice): True
+
+## slider 고친 뒤 정답 위치·가장 긴 정답
+  정답이 가장 긴 slider: 6 'Airway secure? Then we flip on your say.'
+  정답이 가장 긴 slider: 8 'Is the axillary roll below the down shoulder?'
+  정답이 가장 긴 slider: 11 "Who's got the tube during the turn?"
+  정답이 가장 긴 slider: 12 'Elbows, heels, sacrum: all padded?'
+  정답이 가장 긴 slider: 14 'Time to recheck pressure points and padding?'
+  정답이 가장 긴 slider: 18 'Sliding to the edge. Grab that side now!'
+  정답이 가장 긴 slider: 19 'His arm slipped off the board and was compressed.'
+  정답이 가장 긴 slider: 20 'Log-roll as one unit, head and neck in line.'
+  위치 {0: 6, 1: 8, 2: 7} · 정답이 가장 긴 것 8/21

@@ -1,0 +1,271 @@
+=== 0 앙와위 정렬 | room=OR 1 role=colleague acuity=routine diff=1
+  persona: {'name': 'Rachel Owens', 'ageRange': '30s', 'sub': '순회간호사', 'mood': 'neutral', 'personality': '꼼꼼하고 협조적', 'speakingStyle': '단계를 확인하며 말한다', 'gender': 'female'}
+  tagline: Let's get him supine and lined up straight before we drape.
+  brief: 앙와위에서 환자를 바르게 정렬하세요.
+  goals: ['앙와위 정렬을 바르게 맞춘다', '정렬 상태를 팀과 함께 확인한다']
+  skills: ['supine 정렬', '팀 조율', '정렬 확인']
+  0.0 KP Let's make sure his spine is in neutral alignment.  || 척추가 중립 정렬 상태인지 확인할게요.
+  0.1 KP Head, shoulders, and hips all lined up straight?  || 머리, 어깨, 엉덩이가 다 일직선으로 맞춰졌나요?
+  0.2 KP Check that his heels aren't hanging off the edge.  || 발꿈치가 침대 가장자리에 걸쳐 있지 않은지 확인하세요.
+  0.3    Let's get him positioned supine before we drape.  || 수술포를 덮기 전에 앙와위 자세부터 잡을게요.
+  0.4    Can you confirm his arms are resting at his sides?  || 팔이 양옆에 잘 놓여 있는지 확인해 주시겠어요?
+  0.5    I'll check that his head is centered on the table.  || 머리가 수술대 중앙에 있는지 확인할게요.
+  order1: Let's get him positioned supine before we drape.
+=== 1 안전대 고정 적용 | room=OR 1 role=colleague acuity=routine diff=1
+  persona: {'name': 'Tyler Brooks', 'ageRange': '20s', 'sub': '수술 테크', 'mood': 'neutral', 'personality': '열정적이고 배우려 함', 'speakingStyle': '확인차 되묻는다', 'gender': 'male'}
+  tagline: I'll place the safety strap two fingers above the knees — can you hold his leg?
+  brief: 안전대를 적절한 위치에 적용하세요.
+  goals: ['안전대를 올바른 위치와 강도로 적용한다', '압박이 과하지 않은지 확인한다']
+  skills: ['안전대 적용', '압박 확인', '팀 협조']
+  1.0 KP The safety strap goes about two inches above the knees.  || 안전대는 무릎 위 약 2인치 되는 곳에 채웁니다.
+  1.1 KP Make sure it's snug but not too tight.  || 꼭 맞게, 너무 조이지는 않게 해 주세요.
+  1.2 KP Can you slip two fingers under the strap?  || 안전대 밑으로 손가락 두 개가 들어가나요?
+  1.3   =TAG I'll place the safety strap two fingers above the knees — can you hold his leg?  || 무릎 위 손가락 두 마디쯤에 안전대를 채울게요 — 다리 좀 잡아 주시겠어요?
+  1.4    Let's double-check the strap isn't pressing on his skin.  || 안전대가 피부를 누르지 않는지 다시 확인할게요.
+  1.5    I'll check the strap again once the legs are positioned.  || 다리 자세가 잡히면 안전대를 다시 확인할게요.
+  order1: I'll place the strap above the knees — can you hold his leg?
+=== 2 팔 받침대 각도 | room=OR 1 role=colleague acuity=routine diff=1
+  persona: {'name': 'Monica Reed', 'ageRange': '40s', 'sub': '순회간호사', 'mood': 'neutral', 'personality': '경험 많고 차분함', 'speakingStyle': '요점을 짚어 말한다', 'gender': 'female'}
+  tagline: Let's keep his arm boards under ninety degrees to protect the brachial plexus.
+  brief: 팔 받침대 각도를 90도 이내로 유지하세요.
+  goals: ['팔 외전 각도를 90도 이내로 유지한다', '손바닥을 위로 한 중립 자세로 신경을 보호한다']
+  skills: ['팔 받침대 조정', '신경 보호', '각도 확인']
+  2.0 KP Keep the arm abducted less than ninety degrees.  || 팔은 90도 미만으로만 벌려 주세요.
+  2.1 KP Palm up, so the arm is in a neutral position.  || 손바닥을 위로 해서 팔이 중립 자세가 되게 하세요.
+  2.2 KP That protects the brachial plexus from stretch.  || 그래야 상완신경총이 늘어나지 않게 보호돼요.
+  2.3   =TAG Let's keep his arm boards under ninety degrees to protect the brachial plexus.  || 상완신경총을 보호하려면 팔 받침대를 90도 이내로 유지할게요.
+  2.4    Let's check the angle before we secure the strap.  || 끈을 고정하기 전에 각도부터 확인할게요.
+  2.5    If his arm slips past ninety degrees, bring it back to neutral.  || 팔이 90도를 넘어가면 다시 중립 자세로 돌려 주세요.
+  order1: Keep the arm abducted less than ninety degrees.
+=== 3 발꿈치 압력 완화 | room=OR 1 role=colleague acuity=routine diff=1
+  persona: {'name': 'Chris Donovan', 'ageRange': '30s', 'sub': '수술 테크', 'mood': 'neutral', 'personality': '성실하고 세심함', 'speakingStyle': '조용히 확인한다', 'gender': 'male'}
+  tagline: Let's float his heels on a pillow so they're off the table completely.
+  brief: 발꿈치의 압력을 완화하도록 패딩하세요.
+  goals: ['발꿈치를 표면에서 완전히 띄운다', '압력점 압박이 없는지 확인한다']
+  skills: ['압력 완화', '패딩 적용', '압력점 확인']
+  3.0 KP Let's float the heels off the mattress.  || 발꿈치를 매트리스에서 완전히 띄울게요.
+  3.1 KP Place a pillow under the calves, not the heels.  || 베개는 발꿈치가 아니라 종아리 밑에 받쳐 주세요.
+  3.2 KP Check that there's no pressure on the bony points.  || 뼈가 튀어나온 부위에 압력이 없는지 확인하세요.
+  3.3    I'll pad the heels so nothing presses against the mattress.  || 발꿈치를 패딩해서 매트리스에 눌리지 않게 할게요.
+  3.4    Let's check the pressure points again before we drape.  || 수술포를 덮기 전에 압력점을 한 번 더 확인할게요.
+  order1: Let's float the heels off the mattress.
+=== 4 체위 변경 팀 조율 | room=OR 1 role=colleague acuity=routine diff=1
+  persona: {'name': 'Denise Park', 'ageRange': '40s', 'sub': '순회간호사', 'mood': 'neutral', 'personality': '리더십 있음', 'speakingStyle': '명확히 구령한다', 'gender': 'female'}
+  tagline: On my count, we'll roll him together — everybody ready?
+  brief: 체위 변경 시 팀 이동을 조율하세요.
+  goals: ['구령으로 팀 이동을 통일한다', '이동 전 기도와 라인 담당을 확인한다']
+  skills: ['팀 조율', '구령 통일', '라인 확인']
+  4.0 KP Let's move on my count — one, two, three.  || 제 구령에 맞춰 옮길게요 — 하나, 둘, 셋.
+  4.1 KP Who's watching the airway and the lines?  || 기도랑 라인은 누가 보고 있나요?
+  4.2 KP Everyone ready before we roll?  || 옮기기 전에 다들 준비되셨나요?
+  4.3   =TAG On my count, we'll roll him together — everybody ready?  || 제 구령에 맞춰 같이 돌릴게요 — 다들 준비되셨나요?
+  4.4    Let's confirm who's got the airway before we move him.  || 옮기기 전에 기도는 누가 맡을지 확인할게요.
+  4.5    I'll count to three, and then we roll together.  || 제가 셋까지 세면 그때 같이 돌릴게요.
+  order1: Who's got the airway, and who's got the lines?
+=== 5 유도 후 체위 확인 | room=OR 1 role=colleague acuity=routine diff=1
+  persona: {'name': 'Laura Simmons', 'ageRange': '30s', 'sub': '순회간호사', 'mood': 'neutral', 'personality': '꼼꼼함', 'speakingStyle': '항목별로 확인한다', 'gender': 'female'}
+  tagline: Now that he's under, let's recheck his alignment and all the pressure points.
+  brief: 마취 유도 후 체위와 정렬을 다시 확인하세요.
+  goals: ['유도 후 정렬과 압력점을 재점검한다', '유도 중 이동이 없었는지 확인한다']
+  skills: ['유도 후 재확인', '정렬 점검', '압력점 확인']
+  5.0 KP Now that he's asleep, let's recheck his positioning.  || 잠드셨으니 자세를 다시 확인할게요.
+  5.1 KP Are his arms still in neutral and well padded?  || 팔이 아직 중립 자세로 잘 패딩되어 있나요?
+  5.2 KP Let's confirm nothing shifted during induction.  || 유도 중에 자세가 밀리지 않았는지 확인할게요.
+  5.3    Let's recheck his alignment now that he's under.  || 마취가 들어갔으니 정렬을 다시 확인할게요.
+  5.4    Nothing should have moved while we were inducing him.  || 유도하는 동안 아무것도 움직이지 않았어야 해요.
+  order1: Now that he's asleep, let's recheck his positioning.
+=== 6 복와위 준비 | room=OR 3 role=colleague acuity=routine diff=2
+  persona: {'name': 'Greg Halloran', 'ageRange': '40s', 'sub': '마취과 의사', 'mood': 'neutral', 'personality': '안전 우선', 'speakingStyle': '체크리스트처럼 말한다', 'gender': 'male'}
+  tagline: Let's set up the prone frame and get our chest rolls ready before we flip him.
+  brief: 복와위를 위한 준비와 지지대를 세팅하세요.
+  goals: ['복와위 지지대와 패딩을 준비한다', '안전한 flip을 위해 인력을 확보한다']
+  skills: ['prone 준비', '지지대 세팅', '팀 조율']
+  6.0 KP Let's position the chest rolls to keep the abdomen free.  || 복부가 눌리지 않게 가슴 롤 위치를 잡을게요.
+  6.1 KP We need enough hands before we flip him prone.  || 복와위로 뒤집기 전에 손이 충분히 필요해요.
+  6.2 KP Protect the face and eyes with proper padding.  || 얼굴과 눈은 적절한 패딩으로 보호하세요.
+  6.3   =TAG Let's set up the prone frame and get our chest rolls ready before we flip him.  || 뒤집기 전에 복와위 지지대를 세팅하고 가슴 롤을 준비할게요.
+  6.4    Make sure we have enough staff before we turn him prone.  || 복와위로 돌리기 전에 인력이 충분한지 확인하세요.
+  6.5    I'll pad his face carefully once he's flipped.  || 뒤집고 나면 얼굴을 조심스럽게 패딩할게요.
+  order1: Let's set up the prone frame and get our chest rolls ready.
+=== 7 쇄석위 다리 거치 | room=OR 3 role=colleague acuity=routine diff=2
+  persona: {'name': 'Olivia Frank', 'ageRange': '30s', 'sub': '수술 테크', 'mood': 'neutral', 'personality': '세심함', 'speakingStyle': '동작을 맞춰 말한다', 'gender': 'female'}
+  tagline: Let's raise both legs into the stirrups at the same time to protect his hips.
+  brief: 쇄석위에서 다리를 안전하게 거치하세요.
+  goals: ['양 다리를 동시에 거상해 고관절을 보호한다', '비골신경 압박을 예방한다']
+  skills: ['lithotomy 거치', '동시 거상', '신경 보호']
+  7.0 KP Raise both legs into the stirrups together.  || 양쪽 다리를 동시에 등자에 올려 주세요.
+  7.1 KP Keep the hips flexed but not over-rotated.  || 고관절은 굽히되 과하게 회전시키지 마세요.
+  7.2 KP Watch the peroneal nerve against the stirrup post.  || 등자 기둥에 비골신경이 눌리지 않는지 살펴보세요.
+  7.3   =TAG Let's raise both legs into the stirrups at the same time to protect his hips.  || 고관절을 보호하려면 양쪽 다리를 동시에 등자에 올릴게요.
+  7.4    Let's check both sides for pressure on the peroneal nerve.  || 양쪽 다 비골신경에 압박이 있는지 확인할게요.
+  7.5    Make sure the hips aren't rotated too far in the stirrups.  || 등자 안에서 고관절이 과하게 돌아가지 않았는지 확인하세요.
+  order1: Raise both legs into the stirrups together.
+=== 8 측와위 고정 | room=OR 3 role=colleague acuity=routine diff=2
+  persona: {'name': 'Brian Cole', 'ageRange': '40s', 'sub': '순회간호사', 'mood': 'neutral', 'personality': '경험 많음', 'speakingStyle': '침착하게 지시한다', 'gender': 'male'}
+  tagline: Let's secure him in the lateral position with the axillary roll placed correctly.
+  brief: 측와위에서 환자를 안전하게 고정하세요.
+  goals: ['측와위 고정과 axillary roll을 올바르게 배치한다', '아래쪽 팔 압박을 방지한다']
+  skills: ['lateral 고정', 'axillary roll 배치', '지지 확인']
+  8.0 KP Place the axillary roll just below the down shoulder.  || 겨드랑이 롤은 아래쪽 어깨 바로 밑에 놓으세요.
+  8.1 KP Secure him with a bean bag and check the pressure points.  || 빈백으로 고정하고 압력점을 확인하세요.
+  8.2 KP Make sure the down arm isn't compressed.  || 아래쪽 팔이 눌리지 않았는지 확인하세요.
+  8.3   =TAG Let's secure him in the lateral position with the axillary roll placed correctly.  || 겨드랑이 롤을 제대로 놓고 측와위로 고정할게요.
+  8.4    Let's check that the down arm has enough support.  || 아래쪽 팔이 충분히 지지되는지 확인할게요.
+  8.5    I'll pad the axillary roll so it isn't pressing on the nerve.  || 겨드랑이 롤을 패딩해서 신경을 누르지 않게 할게요.
+  order1: Place the axillary roll just below the down shoulder.
+=== 9 트렌델렌버그 안전 | room=OR 3 role=colleague acuity=urgent diff=2
+  persona: {'name': 'Nicole Bauer', 'ageRange': '30s', 'sub': '순회간호사', 'mood': 'neutral', 'personality': '안전에 민감함', 'speakingStyle': '확인을 반복한다', 'gender': 'female'}
+  tagline: Before we go steep Trendelenburg, let's confirm he won't slide on the table.
+  brief: 트렌델렌버그 체위에서 환자 미끄럼을 방지하세요.
+  goals: ['미끄럼 방지 패드와 고정을 확인한다', '어깨 지지대의 과압박을 방지한다']
+  skills: ['미끄럼 방지', '고정 확인', '체위 안전']
+  9.0 KP Let's check the anti-slip pad is under him.  || 미끄럼 방지 패드가 밑에 깔려 있는지 확인할게요.
+  9.1 KP Confirm he's secured before we tilt the table down.  || 테이블을 기울이기 전에 고정됐는지 확인하세요.
+  9.2 KP Watch his shoulders — no pressure on the braces.  || 어깨를 살피세요 — 지지대에 압박이 없어야 해요.
+  9.3   =TAG Before we go steep Trendelenburg, let's confirm he won't slide on the table.  || 가파른 트렌델렌버그로 가기 전에 미끄러지지 않을지 확인할게요.
+  9.4    Let's pad the shoulder braces so they don't press too hard.  || 어깨 지지대를 패딩해서 너무 세게 누르지 않게 할게요.
+  9.5    I'll double-check the pad is secure before we tilt him.  || 기울이기 전에 패드가 잘 고정됐는지 다시 확인할게요.
+  order1: Let's check the anti-slip pad is under him.
+=== 10 비만 환자 체위 지지 | room=OR 3 role=colleague acuity=urgent diff=2
+  persona: {'name': 'Marcus Webb', 'ageRange': '40s', 'sub': '순회간호사', 'mood': 'neutral', 'personality': '신중하고 계획적', 'speakingStyle': '인력을 조직한다', 'gender': 'male'}
+  tagline: He's a big guy — let's get extra hands and the right supports before we position him.
+  brief: 고체중 환자의 체위를 안전하게 지지하세요.
+  goals: ['충분한 인력과 적정 장비로 지지한다', '체중을 분산해 압력점을 보호한다']
+  skills: ['고체중 지지', '인력 확보', '장비 선택']
+  10.0 KP Let's get extra staff before we move him.  || 옮기기 전에 인력을 더 확보할게요.
+  10.1 KP We need bariatric-rated supports and straps.  || 고체중 환자용 지지대와 끈이 필요해요.
+  10.2 KP Distribute his weight to protect the pressure points.  || 압력점을 보호하려면 체중을 분산시키세요.
+  10.3   =TAG He's a big guy — let's get extra hands and the right supports before we position him.  || 체구가 크시니 자세 잡기 전에 인력과 적정 장비부터 확보할게요.
+  10.4    Let's use the bariatric bed so we can distribute his weight evenly.  || 체중을 고르게 분산하려면 고체중용 침대를 쓸게요.
+  10.5    Make sure we have enough staff before we turn a patient this size.  || 이 정도 체구는 돌리기 전에 인력이 충분한지 확인하세요.
+  order1: He's a big guy — let's get extra hands before we position him.
+=== 11 체위 변경 관·라인 보호 | room=OR 3 role=colleague acuity=urgent diff=2
+  persona: {'name': 'Angela Reyes', 'ageRange': '30s', 'sub': '마취과 간호사', 'mood': 'neutral', 'personality': '조율에 능함', 'speakingStyle': '역할을 지정한다', 'gender': 'female'}
+  tagline: Before we turn him, who's got the ET tube and who's got the IV lines?
+  brief: 체위 변경 시 관과 라인을 보호하세요.
+  goals: ['이동 전 기도와 라인 담당을 분담한다', '이동 중 관 이탈과 당김을 방지한다']
+  skills: ['라인 보호', '역할 분담', '이동 조율']
+  11.0 KP Who's securing the airway during the turn?  || 돌리는 동안 기도는 누가 고정하나요?
+  11.1 KP Watch the IV lines and the Foley so nothing pulls.  || IV 라인이랑 유치도뇨관이 당겨지지 않게 살펴보세요.
+  11.2 KP Call out if any line gets tight.  || 라인이 팽팽해지면 소리쳐 알려 주세요.
+  11.3   =TAG Before we turn him, who's got the ET tube and who's got the IV lines?  || 돌리기 전에 기관튜브는 누가, IV 라인은 누가 맡을까요?
+  11.4    Let's decide who watches the airway before we move him.  || 옮기기 전에 기도는 누가 볼지 정할게요.
+  11.5    I'll hold the Foley steady so it doesn't pull during the turn.  || 돌리는 동안 유치도뇨관이 당겨지지 않게 잡고 있을게요.
+  order1: Before we turn him, who's got the ET tube and who's got the IV lines?
+=== 12 압력점 패딩 | room=OR 3 role=colleague acuity=routine diff=2
+  persona: {'name': 'Kelly Mars', 'ageRange': '20s', 'sub': '수술 테크', 'mood': 'neutral', 'personality': '배우려 하고 성실함', 'speakingStyle': '항목을 따라 확인한다', 'gender': 'female'}
+  tagline: Let's pad the elbows, heels, and any bony point before the drapes go on.
+  brief: 압력점을 적절히 패딩하세요.
+  goals: ['모든 압력점을 패딩으로 분산한다', '패딩이 유지되는지 점검한다']
+  skills: ['압력점 패딩', '압력 분산', '점검']
+  12.0 KP Let's pad every bony prominence.  || 뼈가 튀어나온 곳은 다 패딩할게요.
+  12.1 KP Check the elbows, heels, and the sacrum.  || 팔꿈치, 발꿈치, 엉치뼈를 확인하세요.
+  12.2 KP Make sure the padding stays in place.  || 패딩이 제자리에 유지되는지 확인하세요.
+  12.3   =TAG Let's pad the elbows, heels, and any bony point before the drapes go on.  || 수술포를 덮기 전에 팔꿈치, 발꿈치, 그리고 뼈가 튀어나온 곳을 패딩할게요.
+  12.4    Let's check that the sacrum padding hasn't shifted.  || 엉치뼈 패딩이 밀리지 않았는지 확인할게요.
+  12.5    I'll make sure every pressure point stays padded.  || 모든 압력점이 계속 패딩되어 있는지 확인할게요.
+  order1: Let's pad every bony prominence before the drapes go on.
+=== 13 관절 과신전 방지 | room=OR 3 role=colleague acuity=routine diff=2
+  persona: {'name': 'Peter Nguyen', 'ageRange': '40s', 'sub': '마취과 의사', 'mood': 'neutral', 'personality': '세심함', 'speakingStyle': '정확히 짚어준다', 'gender': 'male'}
+  tagline: Let's make sure his shoulder and neck aren't over-extended in this position.
+  brief: 관절이 과신전되지 않도록 방지하세요.
+  goals: ['관절을 중립 범위로 유지한다', '사지가 늘어지지 않게 지지한다']
+  skills: ['과신전 예방', '관절 정렬', '점검']
+  13.0 KP Keep the joints in a natural, neutral range.  || 관절은 자연스럽고 중립적인 범위로 유지하세요.
+  13.1 KP The neck and shoulder shouldn't be over-extended.  || 목과 어깨가 과하게 늘어나면 안 돼요.
+  13.2 KP Support the limb so it doesn't hang.  || 사지가 늘어지지 않게 지지해 주세요.
+  13.3   =TAG Let's make sure his shoulder and neck aren't over-extended in this position.  || 이 자세에서 어깨와 목이 과신전되지 않았는지 확인할게요.
+  13.4    Let's keep every joint in a neutral range during the case.  || 수술 내내 모든 관절을 중립 범위로 유지할게요.
+  13.5    I'll support his arm so it doesn't hang off the table.  || 팔이 수술대 밖으로 늘어지지 않게 지지할게요.
+  order1: Keep the joints in a natural, neutral range.
+=== 14 장시간 수술 체위 재점검 | room=OR 3 role=colleague acuity=routine diff=2
+  persona: {'name': 'Sharon Delacroix', 'ageRange': '50s', 'sub': '순회간호사', 'mood': 'neutral', 'personality': '책임감 강함', 'speakingStyle': '시간을 챙긴다', 'gender': 'female'}
+  tagline: We've been going a few hours now — let's recheck the pressure points and padding.
+  brief: 장시간 수술에서 체위와 압력점을 주기적으로 재점검하세요.
+  goals: ['주기적으로 압력점과 패딩을 재점검한다', '점검 내용을 기록한다']
+  skills: ['주기 재점검', '압력점 확인', '기록']
+  14.0 KP It's been a while — let's reassess the pressure points.  || 시간이 좀 지났으니 압력점을 다시 평가할게요.
+  14.1 KP Any redness or shifting we should correct?  || 바로잡아야 할 발적이나 밀림이 있나요?
+  14.2 KP I'll document the position check.  || 자세 확인 내용을 기록할게요.
+  14.3   =TAG We've been going a few hours now — let's recheck the pressure points and padding.  || 몇 시간째 진행 중이니 압력점과 패딩을 다시 확인할게요.
+  14.4    Let's check for any redness where the padding has been.  || 패딩이 있던 자리에 발적이 없는지 확인할게요.
+  14.5    I'll record what we corrected and who checked it.  || 무엇을 바로잡았고 누가 확인했는지 기록할게요.
+  order1: It's been a while — let's reassess the pressure points.
+=== 15 체위 변경 중 활력 급강하 | room=OR 3 role=colleague acuity=critical diff=3
+  persona: {'name': 'Dr. Helen Cross', 'ageRange': '40s', 'sub': '마취과 의사', 'mood': 'neutral', 'personality': '위기에 침착함', 'speakingStyle': '빠르게 지시한다', 'gender': 'female'}
+  tagline: His pressure just dropped hard after we repositioned — let's level the table and check.
+  brief: 체위 변경 후 활력이 급강하한 환자에게 대응하세요.
+  goals: ['체위성 저혈압을 신속히 인지한다', '체위를 복원하고 팀과 대응한다']
+  skills: ['체위성 저혈압 인지', '체위 복원', '응급 협조']
+  15.0 KP His blood pressure dropped right after the position change.  || 자세를 바꾼 직후에 혈압이 떨어졌어요.
+  15.1 KP Let's bring the table back to neutral.  || 테이블을 다시 중립으로 되돌릴게요.
+  15.2 KP I'll grab fluids and let anesthesia know.  || 수액을 가져오고 마취과에 알릴게요.
+  15.3   =TAG His pressure just dropped hard after we repositioned — let's level the table and check.  || 자세를 바꾸자마자 혈압이 확 떨어졌어요 — 테이블을 수평으로 맞추고 확인할게요.
+  15.4    Let's tell anesthesia his pressure is dropping.  || 마취과에 혈압이 떨어지고 있다고 알릴게요.
+  15.5    We'll bring him back to neutral and recheck his pressure.  || 다시 중립으로 되돌리고 혈압을 재확인할게요.
+  order1: His pressure just dropped hard after we repositioned.
+=== 16 쇄석위 구획증후군 위험 | room=OR 3 role=colleague acuity=urgent diff=3
+  persona: {'name': 'Dr. Omar Haddad', 'ageRange': '40s', 'sub': '외과 의사', 'mood': 'neutral', 'personality': '위험 인지가 빠름', 'speakingStyle': '우려를 분명히 말한다', 'gender': 'male'}
+  tagline: His legs have been up in stirrups for hours — I'm worried about compartment syndrome.
+  brief: 장시간 쇄석위 환자의 구획증후군 위험을 감시하고 보고하세요.
+  goals: ['장시간 거상에 따른 구획증후군 위험을 감시한다', '다리를 낮추고 팀에 보고한다']
+  skills: ['구획증후군 감시', '하지 사정', '위험 보고']
+  16.0 KP His legs have been elevated for a long time now.  || 다리를 오랫동안 거상해 두었어요.
+  16.1 KP Let's check the calves for tightness and swelling.  || 종아리가 뻣뻣하거나 부어 있지 않은지 확인할게요.
+  16.2 KP I'm concerned about compartment syndrome — let's lower the legs.  || 구획증후군이 걱정돼요 — 다리를 낮출게요.
+  16.3   =TAG His legs have been up in stirrups for hours — I'm worried about compartment syndrome.  || 몇 시간째 다리가 등자에 올려져 있어서 구획증후군이 걱정돼요.
+  16.4    Let's watch for any swelling before it gets worse.  || 더 심해지기 전에 부종이 있는지 살펴볼게요.
+  16.5    I'll lower his legs and let the team know now.  || 지금 다리를 낮추고 팀에 알릴게요.
+  order1: His legs have been up in stirrups for hours — I'm worried about compartment syndrome.
+=== 17 복와위 기도 이탈 | room=OR 3 role=colleague acuity=critical diff=3
+  persona: {'name': 'Dr. Rebecca Lin', 'ageRange': '40s', 'sub': '마취과 의사', 'mood': 'panic', 'personality': '다급하지만 집중함', 'speakingStyle': '짧고 급하게 지시한다', 'gender': 'female'}
+  tagline: The tube shifted while he's prone — his sats are dropping, I need help now.
+  brief: 복와위에서 기도가 이탈한 환자에게 응급 대응하세요.
+  goals: ['복와위 기도 이탈을 즉시 인지한다', '응급 인력을 소집하고 필요 시 앙와위 전환을 준비한다']
+  skills: ['prone 기도 위기', '응급 호출', '팀 협조']
+  17.0 KP The airway looks displaced and his sats are falling.  || 기도가 빠진 것 같고 산소포화도가 떨어지고 있어요.
+  17.1 KP I need everyone to help stabilize the head.  || 머리를 고정하도록 다들 도와주세요.
+  17.2 KP Be ready to turn him supine if we lose the airway.  || 기도를 놓치면 바로 앙와위로 돌릴 준비를 하세요.
+  17.3   =TAG The tube shifted while he's prone — his sats are dropping, I need help now.  || 복와위 중에 튜브가 밀렸어요 — 산소포화도가 떨어지고 있어서 지금 도움이 필요해요.
+  17.4    Let's stabilize his head and check the airway right now.  || 지금 바로 머리를 고정하고 기도를 확인할게요.
+  17.5    If we lose the airway, we'll turn him supine immediately.  || 기도를 놓치면 바로 앙와위로 돌릴게요.
+  order1: The tube shifted while he's prone — his sats are dropping, I need help now.
+=== 18 이동 중 낙상 위험 | room=OR 3 role=colleague acuity=urgent diff=3
+  persona: {'name': 'Steve Farrell', 'ageRange': '30s', 'sub': '이송 담당', 'mood': 'neutral', 'personality': '순발력 있음', 'speakingStyle': '급히 외친다', 'gender': 'male'}
+  tagline: He's sedated and sliding toward the edge — grab that side before he falls.
+  brief: 이동 중 낙상 위험을 방지하세요.
+  goals: ['이동 중 낙상 위험을 즉시 차단한다', '전원 준비 후에만 이동을 시작한다']
+  skills: ['낙상 방지', '이동 조율', '안전 확보']
+  18.0 KP Watch that side — he's sliding toward the edge.  || 그쪽을 보세요 — 가장자리로 미끄러지고 있어요.
+  18.1 KP Don't move until we all have a firm hold.  || 다들 확실히 붙잡을 때까지 움직이지 마세요.
+  18.2 KP Lock the bed and the table before we transfer.  || 옮기기 전에 침대와 테이블을 잠그세요.
+  18.3   =TAG He's sedated and sliding toward the edge — grab that side before he falls.  || 진정된 상태로 가장자리로 미끄러지고 있어요 — 떨어지기 전에 그쪽을 잡으세요.
+  18.4    Let's lock the wheels before anyone moves him.  || 누구든 움직이기 전에 바퀴부터 잠글게요.
+  18.5    Everybody needs a firm hold before we transfer him.  || 옮기기 전에 다들 확실히 붙잡아야 해요.
+  order1: Watch that side — he's sliding toward the edge.
+=== 19 급성 신경 압박 발견 | room=OR 3 role=colleague acuity=urgent diff=3
+  persona: {'name': 'Dr. Grace Kim', 'ageRange': '40s', 'sub': '마취과 의사', 'mood': 'neutral', 'personality': '세심하고 단호함', 'speakingStyle': '즉시 조치를 지시한다', 'gender': 'female'}
+  tagline: His arm slipped off the board and it's been compressed — let's reposition it now.
+  brief: 급성 신경 압박을 발견해 즉시 완화하세요.
+  goals: ['급성 신경 압박을 즉시 인지한다', '사지를 재정렬해 압박을 완화한다']
+  skills: ['신경 압박 인지', '즉시 완화', '재정렬']
+  19.0 KP His arm has been compressed against the rail.  || 팔이 난간에 눌려 있었어요.
+  19.1 KP Let's reposition it to neutral right away.  || 바로 중립 자세로 다시 잡을게요.
+  19.2 KP We'll document this and watch for nerve signs.  || 이걸 기록하고 신경 징후를 살펴볼게요.
+  19.3   =TAG His arm slipped off the board and it's been compressed — let's reposition it now.  || 팔이 받침대에서 미끄러져 눌려 있었어요 — 지금 다시 자세를 잡을게요.
+  19.4    I noticed the pressure on his arm right away.  || 팔에 눌린 압력을 바로 알아챘어요.
+  19.5    Let's watch his hand for any nerve signs after this.  || 이후로 손에 신경 징후가 있는지 살펴볼게요.
+  order1: His arm slipped off the board and it's been compressed.
+=== 20 척추 손상 주의 이동 | room=OR 3 role=colleague acuity=urgent diff=3
+  persona: {'name': 'Dr. Nathan Poole', 'ageRange': '50s', 'sub': '정형외과 의사', 'mood': 'neutral', 'personality': '원칙적', 'speakingStyle': '절차를 분명히 지시한다', 'gender': 'male'}
+  tagline: He's got a possible spine injury — we log-roll as one unit on my count.
+  brief: 척추 손상이 의심되는 환자를 보호하며 이동하세요.
+  goals: ['척추 정렬을 유지하며 log-roll로 이동한다', '구령으로 팀 이동을 통일한다']
+  skills: ['척추 보호', 'log-roll', '팀 조율']
+  20.0 KP We'll log-roll him as one unit to protect the spine.  || 척추를 보호하려고 한 몸처럼 통나무 굴리듯 옮길게요.
+  20.1 KP Keep his head, neck, and spine in line.  || 머리, 목, 척추를 일직선으로 유지하세요.
+  20.2 KP Move only on my count.  || 제 구령에 맞춰서만 움직이세요.
+  20.3   =TAG He's got a possible spine injury — we log-roll as one unit on my count.  || 척추 손상 가능성이 있어요 — 제 구령에 맞춰 한 몸처럼 통나무 굴리듯 옮길게요.
+  20.4    Let's protect his spine and move together as a team.  || 척추를 보호하면서 팀으로 함께 움직일게요.
+  20.5    We move only on my count to keep his spine in line.  || 척추를 일직선으로 유지하려고 제 구령에 맞춰서만 움직여요.
+  order1: He's got a possible spine injury, so we'll log-roll him as one unit.
