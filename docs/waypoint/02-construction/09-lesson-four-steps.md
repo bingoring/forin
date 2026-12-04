@@ -90,6 +90,18 @@ stage: 09-lesson-four-steps
 
 운영 배포는 앞 묶음처럼 쌓아 두었다가 한 번에 한다(콘텐츠 배포 묶음 OR 1~10). 묶음 11은 중재자가 새 작업 세션으로 시작한다.
 
+#### 결과 승인 — OR 묶음 11, 중간 PR #49 (2026-12-04, 오너)
+
+| 질문 | 답 |
+|---|---|
+| OR 묶음 11(or-surgical-fire·or-latex-allergy)을 담은 PR #49를 머지하는가 | 승인. 오너 답 「승인·묶음 12 시작」(중재자가 전함). 검수 판정 「바로 승인 가능」(head 4b66c4f) |
+| 정할 것 2: 독립 리뷰 뒤 바꾼 오너 승인 seed 세 곳(surgical-fire tagline 19, latex persona 16 speakingStyle, latex tagline 6) | 지금 head 그대로 승인. 되돌릴 seed는 없다 |
+| 검토 요약의 가정(surgical-fire keyPhrase 18.1 과장·9.0 튜브, latex keyPhrase 18.1과 18.4가 같은 보고, latex 15.4 오답 둘 다 사실문, 후속으로 넘긴 decoy) | 따로 말씀이 없어 적힌 그대로 둔다 |
+
+검수 대상 head 4b66c4f 뒤에 바뀐 것은 이 「승인 결과」, 진행 기록, master rebase에 따른 커밋 해시뿐이다. 콘텐츠는 바뀌지 않았다.
+
+운영 배포는 앞 묶음처럼 쌓아 두었다가 한 번에 한다(콘텐츠 배포 묶음 OR 1~11). 묶음 12는 중재자가 새 작업 세션으로 시작한다.
+
 ## 독립 리뷰
 
 결과 검토 전에 다음 값들을 작성자(Opus·Sonnet)와 다른 모델로 리뷰했다.
@@ -168,3 +180,4 @@ stage: 09-lesson-four-steps
 - 2026-12-04 Fable 독립 리뷰 셋(23232035): latex 결함 30(HIGH 2·MEDIUM 9 — order 15가 이미 지시된 에피네프린을 「지시를 기다린다」, 16.2 decoy 반대말), surgical-fire 0~10 결함 25(HIGH 1·MEDIUM 10 — 7.4 decoy 정답 둘), 11~20 결함 25(MEDIUM 7 — order 16 줄 3이 마취과 처치를 일러 줌, 18.4·order 18 why 「관문」, tagline 19). 반영 스크립트 `or/_fable_<주제>.py`(kp 스크립트 다음에 돌림, 다시 돌려도 같음)와 seed r2(surgical-fire tagline 19, latex persona 16)를 만들고 (cda38fab), 정본에 다시 합침: OR 위반 0(HEAD·origin/master) (8c17c1b2) / 다음: 리뷰어 제안과 다르게 넣거나 그대로 둔 값을 Opus로 재확인
 - 2026-12-04 Opus 재확인(e26e3337, `RECHECK-opus-b11.md`): 13항목 가운데 고칠 것 MEDIUM 2(latex 15.4 오답① 수액 = tagline이 지시한 처치, 17.0 decoy = 위기 장면의 다른 처치)·LOW 8, persona 16을 적용하고 tagline 6을 넘긴 처리가 엇갈린다는 지적 / 다음: 반영
 - 2026-12-04 재확인 반영(15060781): 반영 스크립트에 재확인 값을 더함(필드가 거쳐 온 옛 값들을 받게 해 처음부터 다시 돌려도 같음). latex 15.4 오답①은 같은 모양 후보가 모두 걸려 사실문으로 바꿨고, 처음 값이 V20(19자 ↔ 정답 26자)에 걸려 늘린 뒤 재확인자에게 2차 통과를 받음. tagline 6도 seed r3로 적용하고 seed 세 건을 결과 검토 「정할 것」 2로 올림. OR 위반 0(HEAD·origin/master, 경고 21은 MH·timeout), Go 테스트 30개 패키지 통과, 아이콘 테스트 9/9(메인 체크아웃 node_modules를 읽기 링크로 쓰고 지움), keyPhrase 63/63 ×2. README 묶음 11 기록과 검토 요약을 채움 / 다음: 오너 결과 검토(PR #49 머지)
+- 2026-12-04 결과 승인: 오너 「승인·묶음 12 시작」(중재자 경유, 검수 「바로 승인 가능」 head 4b66c4f). 리뷰 뒤 바꾼 seed 세 곳을 포함해 지금 head 그대로 승인했고 되돌릴 seed는 없다. 「승인 결과」에 기록 / 다음: 머지 준비(master rebase → 검사 → push), 묶음 12는 새 작업 세션
