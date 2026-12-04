@@ -1,0 +1,96 @@
+- sit: 7
+  rows:
+    - ["사용 불가", "lock", "so we can't use it으로 이유(라텍스 함유)와 결론(사용 불가)을 한 문장에 묶어 지시하지 않고도 설득해요.", "is damaged,", "이 배액관은 포장이 뜯겨서 쓸 수 없어요.", "이 배액관은 유통기한이 지나서 쓸 수 없어요.", "ss", "latex", "silver", "copper", "lead", ""]
+    - ["대체품 준비", "gear", "I've got ... ready의 현재완료 꼴이 이미 준비를 마쳤다는 점을 강조해요.", "in the drawer", "실리콘 대체품을 주문해 뒀어요.", "대체품을 준비하러 창고에 다녀올게요.", "sp", "silicone", "steel", "plastic", "glass", ""]
+    - ["전수 확인", "check", "Let me로 '제가 하겠다'고 먼저 말한 뒤 every item으로 하나도 빼지 않는 범위를 밝혀요.", "for the case", "필드와 카트 위 물품이 전부 라텍스 프리인지 확인할게요.", "필드 위 물품이 전부 라텍스 프리인지 확인하려고 라벨을 봐요.", "sp", "confirm", "count", "move", "wipe", ""]
+    - ["교체 알림", "redo", "so로 앞의 이유(라텍스)와 뒤의 행동(교체)을 이어 왜 바꾸는지 곁의 사람이 바로 알게 해요.", "in this tray", "이 포장의 카테터는 라텍스라서 폐기함에 넣을게요.", "이 포장의 카테터는 사이즈가 작아서 교체할게요.", "ss", "swapping", "packing", "labeling", "counting", ""]
+    - ["상태 보고", "check", "I found a ... replacement처럼 과거형으로 이미 구했다는 사실만 짧게 전해요.", "from the vendor", "배액관 대체용으로 라텍스 프리 제품을 아직 찾는 중이에요.", "배액관 대체용으로 라텍스 프리 제품을 한 개만 찾았어요.", "ss", "replacement", "receipt", "reminder", "report", ""]
+    - ["준비 완료", "check", "is confirmed ... and ready처럼 수동태와 and로 확인과 준비 완료를 한 번에 알려요.", "and ready for pickup", "모든 물품이 라텍스 프리로 표시됐고 케이스 준비가 됐어요.", "모든 물품이 라텍스 프리로 확인됐고 케이스 준비는 거의 됐어요.", "ss", "confirmed", "ordered", "counted", "delivered", ""]
+  order:
+    ko: 라텍스 기구 대체 4문장 순서
+    why: 쓸 수 없는 물품을 알리고, 대체품이 준비됐다고 말하고, 교체 뒤 필드 전체를 확인하고, 준비가 끝났다고 알려요.
+  lines:
+    - ["This drain contains latex, so we can't use it.", "lock", "이 배액관은 라텍스를 함유해서 쓸 수 없어요", "알림"]
+    - ["I've got a silicone alternative ready for it.", "gear", "그걸 대신할 실리콘 대체품을 준비해 뒀어요", "대체"]
+    - ["After that swap, let me confirm every item on the field is latex-free.", "check", "교체한 뒤 필드 위 물품이 전부 라텍스 프리인지 확인할게요", "확인"]
+    - ["Every item is confirmed latex-free and ready for the case.", "check", "모든 물품이 라텍스 프리로 확인됐고 케이스 준비가 됐어요", "완료"]
+- sit: 8
+  rows:
+    - ["경험 묻기", "speech", "Tell me exactly처럼 exactly를 붙이면 대충이 아니라 구체적인 내용을 듣고 싶다는 뜻이 돼요.", "this morning", "지난번에 정확히 무슨 일이 있었는지 종이에 적어 주세요.", "지난번 기록은 차트에 이미 올라와 있어요.", "sf", "time", "week", "month", "year", ""]
+    - ["치료 묻기", "magnify", "Did you need any ...?로 닫힌 질문을 해서 그때 응급 치료가 있었는지 한 번에 확인해요.", "for that visit", "그때 응급 치료 기록이 남아 있나요?", "그때 응급 치료가 필요하다고 하셨나요?", "ss", "emergency", "dental", "physical", "cosmetic", ""]
+    - ["위험 알림", "siren", "serious는 걱정을 그대로 인정하는 말이고, take extra care로 이어 환자가 불안해하지 않게 해요.", "is painful", "목은 숨과 음식이 함께 지나가는 통로예요.", "목에 오는 반응은 기록에도 따로 남겨요.", "ff", "care", "notes", "photos", "breaks", "위험 판정 문장 - 목 반응이 심각하다는 판정을 약화하거나 바꾸면 잘못된 안심이 됨. 목에 관한 참인 말로 대체"]
+    - ["징후 설명", "siren", "that's a serious sign에서 that이 앞 절의 목 조임 전체를 가리켜 증상의 의미를 설명해요.", "and it's noted", "목이 조이는 느낌이었다면 그건 마취과에 꼭 알려요.", "목이 조이는 느낌이었다면 그건 기록에 꼭 남겨요.", "ss", "tight", "itchy", "warm", "dry", ""]
+    - ["진찰 묻기", "magnify", "right after로 시점을 붙여 반응 직후에 어떤 대응이 있었는지 정확히 물어요.", "before the reaction started", "반응이 시작된 직후에 목을 진찰받았다고 들으셨나요?", "반응이 시작된 직후에 목을 진찰받은 적 있나요?", "ss", "examined", "covered", "cleaned", "measured", ""]
+    - ["대응 약속", "shield", "this time으로 지난번과 다르게 하겠다는 약속을 분명히 하고, closely가 지켜보는 정도를 알려요.", "and ask you often", "이번에는 지난번과 다른 수술방을 쓸 거예요.", "이번에는 라텍스 프리 장갑이 준비돼 있어요.", "ff", "closely", "quietly", "softly", "slowly", "약속 문장 - 주의·감시(지켜보기)를 다른 행동으로 바꾸면 감시가 줄어듦. 같은 장면의 참인 말로 대체"]
+  order:
+    ko: 이전 반응 병력 4문장 순서
+    why: 지난번 일을 묻고, 치료 여부를 묻고, 목 증상이 심각한 징후임을 알리고, 이번에는 더 주의하겠다고 약속해요.
+  lines:
+    - ["Tell me exactly what happened last time.", "speech", "지난번에 정확히 무슨 일이 있었는지 말씀해 주세요", "질문"]
+    - ["Did you need any emergency treatment for that?", "magnify", "그것 때문에 응급 치료가 필요했나요?", "확인"]
+    - ["Your throat felt tight, and that's a serious sign.", "siren", "목이 조이는 느낌이었다면 그건 심각한 징후예요", "설명"]
+    - ["Because of that, we'll take extra care and watch you closely this time.", "shield", "그래서 이번에는 각별히 주의하고 가까이서 지켜볼게요", "약속"]
+- sit: 9
+  rows:
+    - ["케이스 선언", "bell", "for everyone in the room으로 대상을 방 안 모두로 잡아 한 사람의 일이 아니라 팀 전체의 약속임을 밝혀요.", "for the day shift", "이건 복도까지 모두를 위한 라텍스 프리 케이스예요.", "이건 방 안 모두를 위한 첫 번째 라텍스 프리 케이스예요.", "ss", "case", "shift", "floor", "break", ""]
+    - ["확인 요청", "check", "Please check ... before entering처럼 요청과 시점을 짧게 붙여 들어오기 전에 할 일을 분명히 해요.", "your badge and mask", "장갑과 물품을 확인하려고 문 옆에 모아 주세요.", "들어오기 전에 장갑과 물품은 문 옆 카트에 있어요.", "pf", "supplies", "schedule", "badge", "coat", ""]
+    - ["발언 요청", "mic", "Speak up은 눈치 보지 말고 소리 내 말하라는 뜻이라 문제를 숨기지 않게 북돋워요.", "if you drop", "라텍스가 있는 걸 발견하려고 눈을 크게 떠 주세요.", "발견한 건 보통 카트 옆 상자에 모아 둬요.", "pf", "spot", "drop", "carry", "order", ""]
+    - ["공지 요청", "bell", "Before we bring ... in으로 환자가 오기 전이라는 시점을 앞세워 공지가 먼저라는 순서를 밝혀요.", "in the hallway", "환자분을 모시기 전에 다들 이걸 읽어야 해요.", "환자분을 모시기 전에 다들 마스크를 써야 해요.", "sf", "hear", "wear", "sign", "carry", ""]
+    - ["엄격 안내", "lock", "strict로 예외가 없다는 점을 먼저 말하고, so please로 그에 따른 행동을 부드럽게 요청해요.", "so please label everything", "이건 엄격한 라텍스 프리 케이스라 오늘 첫 순서예요.", "이건 엄격한 라텍스 프리 케이스라 별도 카트를 써요.", "ff", "strict", "quick", "small", "short", "확인 요청 문장 - 전부 다시 확인하라는 범위·행위를 바꾸면 확인이 줄어듦. 같은 케이스에 관한 참인 말로 대체"]
+    - ["감사", "star", "Thank you all for -ing로 고마운 행동을 짚어 말하면 다음에도 말하기 쉬운 분위기가 돼요.", "for staying late", "라텍스 케이스에 대해 기다려 주셔서 다들 감사해요.", "라텍스 케이스에 대해 들어 주셔서 다들 감사해요.", "ss", "speaking", "waiting", "staying", "working", ""]
+  order:
+    ko: 팀 라텍스 프리 공지 4문장 순서
+    why: 환자가 오기 전에 공지를 모으고, 라텍스 프리 케이스임을 알리고, 장갑과 물품 확인을 요청하고, 발견하면 바로 말해 달라고 해요.
+  lines:
+    - ["Before we bring the patient in, everyone needs to hear this.", "bell", "환자분을 모시기 전에 다들 이걸 들어야 해요", "집중"]
+    - ["This is a latex-free case for everyone in the room.", "lock", "이건 방 안 모두를 위한 라텍스 프리 케이스예요", "공지"]
+    - ["Please check your gloves and supplies before entering.", "check", "들어오기 전에 장갑과 물품을 확인해 주세요", "요청"]
+    - ["Speak up as soon as you spot anything with latex in them.", "mic", "그 안에서 라텍스가 있는 걸 발견하면 바로 말해 주세요", "발언"]
+- sit: 10
+  rows:
+    - ["사용 금지", "lock", "don't spike it의 부정 명령으로 금지할 행동을 분명히 하고, 대시 앞에 이유를 먼저 밝혀요.", "That tubing", "그 마개는 오염돼 있으니 꽂지 마세요.", "그 마개는 이미 열려 있으니 꽂지 마세요.", "ss", "stopper", "syringe", "needle", "sponge", ""]
+    - ["대안 제시", "handshake2", "Let's use ... or ...로 선택지를 둘 제시해 상대가 따를 수 있는 길을 열어 줘요.", "and warm it up", "라텍스 프리 약병을 쓰거나 새 약병을 요청합시다.", "라텍스 프리 약병을 쓰기 전에 마개를 확인합시다.", "ss", "vial", "tray", "cart", "drawer", ""]
+    - ["확인 알림", "check", "every medication we draw up에서 we draw up이 앞말을 꾸며 어떤 약물인지 한정해요.", "every needle", "약물마다 다시 확인하려고 서랍을 열게요.", "뽑아 올리는 약물은 케이스 기록에 남아요.", "pf", "medication", "schedule", "drawer", "shift", ""]
+    - ["주의 환기", "siren", "Watch는 눈여겨보라는 짧은 명령이라 급할 때 쓰기 좋고, 대시 뒤에 이유를 붙여요.", "the plastic cap", "그 약병은 어제 새로 들어온 거라 아직 안 썼어요.", "그 약병은 뚜껑 색이 다른 약이라 눈에 띄어요.", "ff", "latex", "glue", "dust", "ink", "경고 문장 - 마개에 라텍스가 있다는 핵심 경고를 바꾸면 위험을 놓침. 약병에 관한 참인 말로 대체"]
+    - ["필요 안내", "board", "We need a ... for this ...로 필요한 물품과 그 용도를 한 문장에 짝지어 알려요.", "for this patient", "이 약물은 냉장고에 보관돼 있어요.", "이 약물은 마취과에서 가져온 거예요.", "ff", "latex-free", "sterile", "labeled", "spare", "요구 문장 - 필요한 물품(라텍스 프리 약병)을 바꾸면 라텍스 약병을 쓰게 됨. 같은 약물에 관한 참인 말로 대체"]
+    - ["진행 알림", "pencil", "before I ...로 두 동작의 순서를 밝혀 마개 제거가 꽂기보다 먼저임을 알려요.", "before I hang", "수액백에 꽂기 전에 마개를 확인할게요.", "수액백에 꽂기 전에 마개를 닦을게요.", "ss", "stopper", "label", "tape", "clamp", ""]
+  order:
+    ko: 약병 고무마개 4문장 순서
+    why: 마개에 라텍스가 있다고 경고하고, 꽂지 말고 라텍스 프리 약병을 쓰자고 하고, 쓰는 약물을 다시 확인하고, 케이스 뒤에 기록해요.
+  lines:
+    - ["Watch that vial — the rubber stopper has latex.", "siren", "그 약병을 조심하세요 — 고무마개에 라텍스가 있어요", "경고"]
+    - ["Don't spike it — let's use a latex-free vial for this medication.", "lock", "꽂지 마세요 — 이 약물에는 라텍스 프리 약병을 씁시다", "대안"]
+    - ["I'll double-check every medication we draw up from it.", "check", "거기서 뽑아 올리는 약물마다 다시 확인할게요", "확인"]
+    - ["After the case, I'll chart which vial had the latex stopper.", "pencil", "케이스가 끝나면 어느 약병 마개에 라텍스가 있었는지 기록할게요", "기록"]
+- sit: 11
+  rows:
+    - ["교체 지시", "redo", "swap it for로 무엇을 무엇으로 바꾸는지 짧게 지시해서 대체품이 실리콘임을 분명히 해요.", "for the next case", "실리콘으로 교체하려고 서랍을 열어 주세요.", "이 지혈대는 낡았어요 — 실리콘으로 교체하세요.", "ps", "silicone", "steel", "cloth", "paper", ""]
+    - ["확인 지시", "magnify", "Check ... too의 too가 앞의 확인에 이어 같은 확인을 이쪽에도 하라는 뜻이에요.", "on the pump", "포트도 확인하려고 라벨을 읽어요.", "튜브의 주입 포트는 약을 넣는 입구예요.", "pf", "ports", "clamps", "labels", "bags", ""]
+    - ["검증 알림", "check", "each accessory가 단수라서 부속품 하나하나를 따로 본다는 뜻이 살아나요.", "is sterile", "각 부속품과 포장이 라텍스 프리인지 검증할게요.", "부속품이 라텍스 프리인지 검증하려고 목록을 봐요.", "wp", "accessory", "monitor", "pillow", "scale", ""]
+    - ["주의 환기", "siren", "some still have에서 still이 이미 바꿨어도 남아 있는 것이 있을 수 있다는 점을 일깨워요.", "— a few are new", "지혈대와 튜브 포트를 확인하세요 — 아직 쓰지 않은 게 있어요.", "지혈대와 튜브 포트를 확인하세요 — 아직 못 찾은 게 있어요.", "ss", "latex", "dust", "tape", "glue", ""]
+    - ["사용 판정", "check", "so we're good to use it에서 앞 절의 근거가 있어야 사용해도 된다는 뜻이 성립해요.", "to move it", "이 포트는 라텍스 프리인지 아직 확인 중이에요.", "이 포트는 라텍스 프리 표시가 흐려서 한 번 볼게요.", "ss", "latex-free", "sterile", "labeled", "spare", ""]
+    - ["완료 보고", "check", "before we started로 확인이 시작 전에 끝났다는 순서를 과거형으로 전해요.", "before we finished", "케이스를 시작하기 전에 부속품을 절반만 검증했어요.", "케이스를 시작하기 전에 모든 부속품을 목록에 올렸어요.", "ss", "verified", "counted", "ordered", "labeled", ""]
+  order:
+    ko: 지혈대·튜브 라텍스 확인 4문장 순서
+    why: 라텍스 지혈대를 바꾸라고 하고, 튜브 포트도 같은 문제가 있는지 보라고 하고, 바꾼 뒤 부속품을 검증하고, 시작해도 된다고 알려요.
+  lines:
+    - ["This tourniquet is latex — swap it for silicone.", "redo", "이 지혈대는 라텍스예요 — 실리콘으로 교체하세요", "교체"]
+    - ["Check the injection ports on the tubing for that same problem.", "magnify", "튜브의 주입 포트도 같은 문제가 있는지 확인해 주세요", "확인"]
+    - ["Once they're swapped, I'll verify each accessory is latex-free.", "check", "다 바꾸면 각 부속품이 라텍스 프리인지 검증할게요", "검증"]
+    - ["Everything is verified, so we're good to start the case.", "check", "전부 검증됐으니 케이스를 시작해도 좋아요", "시작"]
+- sit: 12
+  rows:
+    - ["위험 설명", "siren", "can trigger처럼 can을 써서 반드시 그렇다는 단정이 아니라 일어날 수 있는 위험으로 말해요.", "an alarm", "공기 중 라텍스 입자는 환기구를 통해 퍼질 수 있어요.", "공기 중 입자는 장갑을 벗을 때 퍼질 수 있어요.", "ff", "reaction", "fire", "flood", "delay", "위험 설명 문장 - 입자가 반응을 일으킨다는 핵심 사실을 바꾸거나 약화하면 잘못된 안심. 같은 주제의 참인 말로 대체"]
+    - ["환기 제안", "play", "Let's let ... ventilate처럼 let이 겹쳐 '우리가 방이 하게 두자'는 뜻이라 기다리는 시간을 부드럽게 제안해요.", "cool down", "방을 환기시키려고 문을 엽시다.", "시작하기 전에 방 청소는 끝나 있어요.", "pf", "ventilate", "cool", "warm", "dry", ""]
+    - ["금지 선언", "lock", "No ... anywhere near로 장소 범위를 넓게 잡아 예외 없는 금지임을 분명히 해요.", "the cart", "이 케이스 근처 장갑 상자는 모두 니트릴이에요.", "가루 장갑은 벗을 때 가루가 많이 날릴 수 있어요.", "ff", "powdered", "sterile", "loose", "spare", "금지 문장 - 가루 라텍스 장갑 금지의 범위(어디에도)를 좁히거나 대상을 바꾸면 안전 실패. 같은 물품에 관한 참인 말로 대체"]
+    - ["상황 보고", "bell", "were just used로 방금이라는 시점을 말해 아직 입자가 남았을 수 있다는 걱정을 알려요.", "were just ordered", "복도 끝 방에서 방금 가루 라텍스 장갑을 사용했어요.", "옆방에서 방금 가루 라텍스 장갑을 버렸어요.", "ss", "used", "stored", "counted", "dropped", ""]
+    - ["환기 제안", "play", "air the room out의 out이 안의 공기를 밖으로 내보낸다는 뜻이라 환기를 한 구절로 말해요.", "before the doctor comes in", "환자분이 오기 전에 방을 식혀 둡시다.", "환자분이 오기 전에 방을 환기해 둘 사람을 정합시다.", "sp", "air", "wipe", "lock", "cool", ""]
+    - ["환기 연장", "play", "a bit longer로 이미 환기했지만 조금 더 한다는 뜻을 밝히고, to lower로 목적을 붙여요.", "to cool the room", "냄새를 줄이려고 조금 더 환기할게요.", "입자 수를 확인하려고 조금 더 환기할게요.", "ss", "lower", "count", "weigh", "shelve", ""]
+  order:
+    ko: 라텍스 분진 노출 4문장 순서
+    why: 방금 가루 장갑을 썼다는 사실을 알리고, 입자의 위험을 설명하고, 환자가 오기 전에 환기하고, 더 환기해 입자를 줄여요.
+  lines:
+    - ["Powdered latex gloves were just used next door.", "bell", "옆방에서 방금 가루 라텍스 장갑을 사용했어요", "보고"]
+    - ["Airborne latex particles from that can trigger a reaction.", "siren", "거기서 나온 공기 중 라텍스 입자는 반응을 유발할 수 있어요", "위험"]
+    - ["So let's air the room out before the patient comes in.", "play", "그러니 환자분이 오기 전에 방을 환기해 둡시다", "환기"]
+    - ["We'll ventilate a bit longer to lower the particle count.", "play", "입자 수를 낮추려고 조금 더 환기할게요", "연장"]
