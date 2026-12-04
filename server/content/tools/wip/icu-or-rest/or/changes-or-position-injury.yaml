@@ -108,7 +108,10 @@ changes:
   index: 3
   fields:
   - words
-  why: '쉬운 단어 태그 빼기: w-arm'
+  - en
+  - ko
+  - chunks
+  why: '쉬운 단어 태그 빼기: w-arm / 몸에 붙인 팔에 손바닥 위(뒤침)는 틀림 — ASA·AORN은 붙인 팔은 중립. 팔 받침대 위 장면으로(검토 A S1 권함 안)'
 - kind: sentence
   situation: 비골신경 압박 예방
   index: 0
@@ -180,13 +183,17 @@ changes:
   index: 3
   fields:
   - words
-  why: '쉬운 단어 태그 빼기: w-arm'
+  - chunks
+  why: '쉬운 단어 태그 빼기: w-arm / 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)'
 - kind: sentence
   situation: 장시간 압박 조직 감시
   index: 4
   fields:
   - words
-  why: '쉬운 단어 태그 빼기: w-time'
+  - en
+  - ko
+  - chunks
+  why: '쉬운 단어 태그 빼기: w-time / 근거로 정해진 재평가 간격이 없다 — in an hour를 정해진 간격처럼 말하지 않게(검토 A S2)'
 - kind: sentence
   situation: 팔 외전 각도 제한
   index: 1
@@ -210,13 +217,15 @@ changes:
   index: 4
   fields:
   - words
-  why: '쉬운 단어 태그 빼기: w-body'
+  - chunks
+  why: '쉬운 단어 태그 빼기: w-body / 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)'
 - kind: sentence
   situation: 취약군 말초 보호
   index: 4
   fields:
   - words
-  why: '쉬운 단어 태그 빼기: w-finger, w-toe'
+  - chunks
+  why: '쉬운 단어 태그 빼기: w-finger, w-toe / 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)'
 - kind: sentence
   situation: 술후 신경 손상 발견
   index: 0
@@ -252,22 +261,98 @@ changes:
   index: 4
   fields:
   - words
-  why: '쉬운 단어 태그 빼기: w-time, w-doctor'
+  - chunks
+  why: '쉬운 단어 태그 빼기: w-time, w-doctor / 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)'
 - kind: sentence
   situation: 장시간 수술 손상 재평가
   index: 1
   fields:
   - words
-  why: '쉬운 단어 태그 빼기: w-hour'
+  why: '쉬운 단어 태그 빼기: w-hour / 쉬운 단어 태그 빼기: w-eight(숫자 단어, 검토 A W5)'
 - kind: sentence
   situation: 장시간 수술 손상 재평가
   index: 4
   fields:
   - words
-  why: '쉬운 단어 태그 빼기: w-nurse'
+  - chunks
+  why: '쉬운 단어 태그 빼기: w-nurse / 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)'
 - kind: sentence
   situation: 손상 발생 기록·보고
   index: 2
   fields:
   - words
   why: '쉬운 단어 태그 빼기: w-patient'
+- kind: word
+  id: w-stretch
+  fields:
+  - ko
+  why: 쓰임 셋(6.1·6.4·10.2)이 모두 타동사라 자동사 `늘어나다`를 타동으로(검토 A W11)
+- kind: word
+  id: w-shift
+  fields:
+  - ko
+  why: 14.4 shift his position은 자세를 바꾸는 타동 쓰임이라 `밀리다`만으로는 어긋난다(검토 A W12)
+- kind: word
+  id: w-position
+  fields:
+  - ko
+  why: 8.2 headrest position은 위치, 14.4 shift his position은 자세라 두 뜻을 다 담는다(검토 A W13)
+- kind: word
+  id: w-palm
+  fields:
+  - example
+  why: 몸에 붙인 팔에 손바닥 위(뒤침)는 틀림 — ASA·AORN은 붙인 팔은 중립. 팔 받침대 위 장면으로(검토 A S1 권함 안)
+- kind: sentence
+  situation: 천골·발꿈치 욕창 위험
+  index: 3
+  fields:
+  - chunks
+  why: 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)
+- kind: sentence
+  situation: 말초 순환 감시
+  index: 4
+  fields:
+  - chunks
+  why: 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)
+- kind: sentence
+  situation: 구획증후군 조기 징후
+  index: 4
+  fields:
+  - chunks
+  why: 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)
+- kind: sentence
+  situation: 각막 눈 보호
+  index: 4
+  fields:
+  - chunks
+  why: 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)
+- kind: sentence
+  situation: 압박성 횡문근융해 의심
+  index: 4
+  fields:
+  - chunks
+  why: 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)
+- kind: sentence
+  situation: 손상 발생 기록·보고
+  index: 4
+  fields:
+  - chunks
+  why: 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)
+- kind: sentence
+  situation: 말초 순환 감시
+  index: 0
+  fields:
+  - ko
+  why: 피부는 체온이 아니라 온도 — w-temperature ko를 온도로 고친 이유 그대로(검토 A KO1)
+- kind: sentence
+  situation: 체위 재조정 압박 완화
+  index: 0
+  fields:
+  - ko
+  why: 주제의 다른 문장은 모두 압력점(검토 A KO2)
+- kind: word-remove
+  id: w-eight
+  why: 숫자 단어 — 공통 쉬운 단어 목록의 ten과 같은 꼴(검토 A W5). 19.1 words에서도 뺐다
+- kind: word-remove
+  id: w-tuck
+  why: 0.3을 팔 받침대 장면으로 바꿔 어느 문장도 태그하지 않게 됐다(검토 A W6, S1 권함 안)
