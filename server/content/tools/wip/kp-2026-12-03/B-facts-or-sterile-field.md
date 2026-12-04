@@ -1,0 +1,69 @@
+# or-sterile-field — 검토 B가 새로 쓴 사실문 오답(최종에 그대로 남은 것)
+
+- 0.1 [멸균 필드 설정] `Can you confirm the case cart is complete first?` / ko 먼저 케이스 카트가 다 갖춰졌는지 확인해 줄래요?
+  - 케이스 카트는 공급실에서 미리 채워 올려 줘요.
+- 0.2 [멸균 필드 설정] `Let's keep everyone clear while I open these.` / ko 제가 이걸 펼치는 동안 다들 비켜 주세요.
+  - 멸균 포는 펼칠 때 몸에서 떨어뜨려 들어요.
+- 0.4 [멸균 필드 설정] `Please keep clear of the sterile side of the table.` / ko 테이블의 멸균된 쪽에서 떨어져 있어 주세요.
+  - 세팅된 멸균 테이블은 비워 두지 않아요.
+- 1.0 [멸균 경계 인식] `Anything below the tabletop is considered non-sterile.` / ko 테이블 윗면 아래는 전부 비멸균으로 봅니다.
+  - 테이블 높이는 허리쯤에 맞춰 세웠습니다.
+- 1.1 [멸균 경계 인식] `Keep your hands above waist level and in view.` / ko 손은 허리보다 위, 눈에 보이는 곳에 두세요.
+  - 팔짱을 껴서 손을 겨드랑이에 넣으면 안 돼요.
+  - 손이 허리 아래로 내려가면 장갑을 바꿔요.
+- 1.2 [멸균 경계 인식] `That edge of the drape is no longer sterile.` / ko 그 멸균포 가장자리는 이제 멸균이 아니에요.
+  - 닿은 곳은 새 멸균포로 다시 덮어야 해요.
+- 2.3 [무균 물품 개봉] `I'll check the seal before I peel it open.` / ko 벗겨 열기 전에 밀봉 상태를 점검할게요.
+  - 밀봉 상태가 보이게 겉면을 뒤집어 볼게요.
+- 4.3 [멸균 테이블 정돈] `I'll share the layout with the team before we start.` / ko 시작 전에 배치를 팀과 공유할게요.
+  - 공유한 배치는 끝까지 그대로 둘게요.
+- 5.2 [최대멸균장벽 착용] `I'll drape the patient head to toe.` / ko 환자분을 머리부터 발끝까지 멸균포로 덮을게요.
+  - 전신 멸균포엔 삽입 부위만 뚫린 구멍이 있어요.
+- 6.0 [멸균 포장 물기 오염] `There's a wet spot — that's strike-through contamination.` / ko 젖은 자국이 있어요 — 그건 습윤 관통 오염이에요.
+  - 젖었던 포장은 말라도 다시 쓰지 않아요.
+- 6.1 [멸균 포장 물기 오염] `Moisture wicks bacteria through, so it's not sterile anymore.` / ko 습기가 세균을 통과시켜서 이제 멸균이 아니에요.
+  - 젖은 자국은 그 부분 색이 진하게 보여요.
+- 6.2 [멸균 포장 물기 오염] `Let's pull a fresh pack instead.` / ko 대신 새 포장을 꺼냅시다.
+  - 이 포장은 한쪽으로 치워 둡시다.
+- 6.3 [멸균 포장 물기 오염] `Any moisture on the wrapper means it's no longer sterile.` / ko 포장지에 습기가 있으면 더는 멸균이 아니라는 뜻이에요.
+  - 물기는 보관하거나 옮기는 중에도 포장에 생겨요.
+- 7.1 [필드 위로 손 넘어감] `Please go around, not over the open area.` / ko 그 위로 넘지 말고 돌아서 가 주세요.
+  - 비멸균자는 필드를 마주 본 채로 지나가요.
+- 8.3 [유효기간 지난 멸균품] `Always check the date before you open anything sterile.` / ko 멸균된 걸 열기 전에는 항상 날짜를 확인하세요.
+  - 날짜가 지난 포장은 열지 말고 따로 빼 두세요.
+- 10.0 [비멸균자 필드 접근] `Please step back from the sterile field.` / ko 멸균 필드에서 물러서 주세요.
+  - 수술실 밖으로 나가 주세요.
+- 10.1 [비멸균자 필드 접근] `We need at least a foot of clearance from the drapes.` / ko 멸균포로부터 최소 1피트 여유가 필요해요.
+  - 거리 기준은 기관 정책으로 정해져요.
+- 11.1 [멸균 가운 앞면 오염] `Only the front from chest to waist stays sterile.` / ko 가슴에서 허리까지의 앞면만 멸균 상태를 유지해요.
+  - 가운 허리끈은 한 바퀴 돌아서 옆에서 묶어요.
+- 11.2 [멸균 가운 앞면 오염] `Let me get you a fresh gown and gloves.` / ko 새 가운과 장갑을 가져다드릴게요.
+  - 갈아입을 가운 크기를 여쭐게요.
+- 12.3 [기기 이동 시 오염] `Everyone, watch your hands as the equipment rolls by.` / ko 다들, 장비가 지나가는 동안 손을 조심하세요.
+  - C-arm은 덮개 밖 부분이 비멸균이에요.
+- 12.4 [기기 이동 시 오염] `We'll move it slowly so nothing brushes the drape.` / ko 아무것도 멸균포에 스치지 않게 천천히 옮길게요.
+  - 다 옮기면 멸균포에 스친 데가 없는지 살필게요.
+- 13.1 [필드 위 물품 낙하] `Don't pick it back up onto the sterile area.` / ko 다시 집어서 멸균 구역 위로 올리지 마세요.
+  - 떨어진 기구는 카운트 때문에 방 안에 둬요.
+- 13.3 [필드 위 물품 낙하] `Once it's on the floor, it's contaminated for good.` / ko 일단 바닥에 닿으면 완전히 오염된 거예요.
+  - 바닥은 케이스가 끝나면 소독제로 닦아요.
+- 13.4 [필드 위 물품 낙하] `Let's grab a replacement and update the count together.` / ko 같이 교체품을 집고 카운트를 갱신합시다.
+  - 갱신할 카운트 용지를 같이 꺼냅시다.
+- 14.0 [장시간 개방 필드] `This field has been open longer than we'd like.` / ko 이 필드가 원하는 것보다 오래 열려 있었어요.
+  - 필드를 연 시각은 기록지에 적어 뒀어요.
+- 14.4 [장시간 개방 필드] `We'll cover the tray until we're ready again.` / ko 다시 준비될 때까지 트레이를 덮어 둘게요.
+  - 덮은 시각을 기록지에 남겨 둘게요.
+- 15.3 [수술 중 대규모 필드 오염] `This is a major break, so we stop right now.` / ko 무균이 크게 깨졌으니 지금 바로 멈춥니다.
+  - 멈추는 동안에도 마취는 유지됩니다.
+- 16.1 [멸균 지표 실패 확인] `This tray can't be considered sterile.` / ko 이 트레이는 멸균으로 볼 수 없어요.
+  - 같이 돌린 것도 멸균이 아니에요.
+- 16.3 [멸균 지표 실패 확인] `Check the indicator every time before you use the tray.` / ko 트레이를 쓰기 전에 매번 지표를 확인하세요.
+  - 외부 지표는 겉에, 내부 지표는 트레이 안에 있어요.
+- 17.0 [오염 후 긴급 재멸균] `Can we immediate-use steam sterilize this one?` / ko 이걸 즉시 사용 증기멸균할 수 있을까요?
+  - 이걸 지금 처리실로 보내도 될까요?
+- 17.4 [오염 후 긴급 재멸균] `Let's find a backup set so we don't delay the case.` / ko 케이스가 늦어지지 않게 예비 세트를 찾읍시다.
+  - 예비 세트가 어디 있는지 재고표를 봅시다.
+- 18.3 [참관자 필드 오염] `Step out now so we can manage the exposure.` / ko 노출을 관리할 수 있게 지금 나가 주세요.
+  - 나가시기 전에 닿은 곳을 알려 주세요.
+- 19.2 [응급 중 무균 유지 압박] `Rushing now risks a serious infection later.` / ko 지금 서두르면 나중에 심각한 감염 위험이 있어요.
+  - 상처 부위 감염은 며칠 늦게 나타날 수 있어요.

@@ -1,0 +1,56 @@
+# 뉘앙스 수정 — 키 "상황:종류". scale_set·scene_set은 {자리: 값}, notes_set은 {옛 키: 새 note}.
+nuance:
+  "12:slider":      # N1
+    scale_set: {1: Try not to bump anything.}
+    why: 움직이는 장비 곁에서는 '조심해요'·'건드리지 마요' 같은 막연한 주의보다 무엇을 하면 되는지 구체적인 동작을 말해야 서로 같은 일을 해요.
+  "4:slider":       # N2
+    scale_set: {0: I've started on the instruments., 1: The instruments are arranged.}
+    answerAt: 1
+    why: 방금 끝낸 일만 정확히 말해요. 막 시작했다고만 하면 정리가 끝났는지 모르고, 아직 세지 않았는데 '모두 파악됐다'고 하면 동료가 확인까지 끝난 줄 알아요.
+  "4:swap":         # N3
+    notes_set:
+      accounted for: 하나하나 세어 목록과 맞췄다는 뜻이라, 수를 다 맞춘 뒤 보고할 때 알맞다.
+  "19:slider":      # N4
+    scale_set: {2: Give me as long as it takes.}
+  "20:slider":      # N5
+    why: 무균이 깨졌다면 먼저 바로잡고(다시 덮기·교체), 정해진 절차대로 기록하고 보고해요. 덮자는 말에 동조하지 않되, 건물 전체에 알리듯 크게 키울 필요도 없어요.
+  "9:context":      # C1
+    scene_set:
+      0:
+        who: 스크럽 → 처음 온 학생
+        icon: me
+        en: Not sure it's sterile, so it's out.
+        fix: I'm not sure this stayed sterile while I opened it, so I'm opening a new one.
+    why: 뜻은 셋 다 '확신하는'이에요. 동료와 기록에는 짧게 써도 통하지만, 처음 온 학생에게 'it's out'처럼 줄여 말하면 무엇이 왜 못 쓰게 됐는지 몰라요. 학생에게는 무엇이 의심스러워 새것을 여는지 풀어 말해요.
+  "0:context":      # C2
+    scene_set:
+      1:
+        who: 스크럽 → 처음 온 학생
+        en: Sterile drapes are open, so maintain clearance from the field.
+        fix: These drapes are sterile, which means germ-free, so please stay back from the table.
+    why: 뜻은 셋 다 '멸균된'이에요. 같은 팀 동료에게는 짧게 알리면 되지만, 처음 온 학생에게 'maintain clearance'나 'field' 같은 말만 하면 어디까지 물러서야 하는지 몰라요. 학생에게는 멸균이 무슨 뜻이고 어떻게 하면 되는지 쉬운 말로 알려 줘요.
+  "20:context":     # C3
+    scene_set:
+      1:
+        who: 순회간호사 → 처음 온 학생
+        en: Sterility break, so I'll report it per policy.
+        fix: Something touched the sterile area, so I need to report it and write it down.
+    why: 뜻은 셋 다 '보고하다'예요. 동료와 기록에는 '정책대로 보고'면 충분하지만, 처음 온 학생에게 'sterility break'·'per policy'라고 하면 무슨 일이 있었고 왜 알리는지 몰라요. 학생에게는 무엇이 일어났고 그래서 보고한다고 쉬운 말로 해요.
+  "2:context":      # C4
+    scene_set:
+      0:
+        en: Peeling and dropping now — stay off the edge.
+  "7:context":      # C5
+    scene_set:
+      0:
+        en: "Noted: an unscrubbed arm reached over the open field."
+  "0:swap":
+    ko: 테이블의 멸균된 쪽에서 떨어져 있어 주세요
+  "10:swap":
+    ko: 물러서서 필드 주변을 비워 주셔서 감사해요
+  "11:swap":
+    ko: 새 가운을 신속히 입혀 드릴게요
+  "13:swap":
+    words_remove: [w-back]
+  "9:swap":
+    words_remove: [w-risk]

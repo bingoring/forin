@@ -1,0 +1,1260 @@
+=== 0 외과적 손씻기 절차
+kind: slider
+words:
+- w-elbow
+- w-above
+- w-keep
+cue: 'New nurse: ''My arms are tired, so I''m letting my hands hang low while I scrub.'''
+scale:
+- Sure, hang them low and rest a bit.
+- Try to hold them a little higher if you can.
+- Please lift your hands above your elbows now.
+answerAt: 2
+why: 손이 팔꿈치보다 낮아지면 팔꿈치 쪽 물이 손으로 흘러내려 씻은 의미가 없어져요. 힘들다고 봐 주거나 '가능하면'이라고 흐리게 말하면 신규 간호사는 그대로 하니, 이유와 함께 분명하게 바로잡아요.
+example: Keep your hands up so the water drains toward your elbows.
+exKo: 물이 팔꿈치 쪽으로 빠지도록 손을 위로 유지하세요.
+
+kind: context
+words:
+- w-scrub
+word: scrub
+ko: 문질러 씻다
+scenes:
+- who: 스크럽테크에게
+  icon: me
+  en: I'm scrubbing for the next case, so I'll be at the sink for a bit.
+  ok: true
+- who: 신규 간호사에게
+  icon: me
+  en: Scrub, gown, glove, step up, you're on this case.
+  ok: false
+  fix: Start with the scrub at the sink, and I'll talk you through the gown and gloves after.
+- who: 순회간호사에게
+  icon: me
+  en: I'll scrub in as soon as the room is ready, so please let me know.
+  ok: true
+why: 뜻은 셋 다 '손을 문질러 씻다'예요. 숙련된 동료끼리는 단계를 줄여 말해도 통하지만, 신규 간호사에게 단계만 나열하면 어디서 무엇을 하는지 놓쳐요. 첫 단계부터 하나씩 안내해요.
+
+kind: swap
+words:
+- w-fingertip
+- w-elbow
+- w-work
+who: 간호사 → 신규 간호사 · 손씻기 순서를 물을 때
+icon: me
+before:
+- ''
+- Wash it in whatever order feels natural to you.
+- ''
+options:
+- Fingers first, then up toward the elbow, one hand at a time.
+- Wash it in whatever order feels natural to you.
+- Do the forearms first, then come back and finish the fingers.
+answer: Fingers first, then up toward the elbow, one hand at a time.
+notes:
+  Fingers first, then up toward the elbow, one hand at a time.: 손끝에서 시작해 팔꿈치 쪽으로 가면 물과 거품이 늘 아래쪽으로 흘러서 씻은 곳을 다시 적시지 않는다. 한 손씩이라 빠뜨리지 않는다.
+  Wash it in whatever order feels natural to you.: 순서가 정해져 있는 절차라 마음대로 하라고 하면 빠뜨리는 곳이 생긴다.
+  Do the forearms first, then come back and finish the fingers.: 아래팔의 물과 거품이 손으로 흘러내려 손을 다시 오염시킬 수 있다.
+why: 손씻기는 손끝에서 팔꿈치 쪽으로 가는 정해진 순서가 있어요. 신규 간호사가 물을 때는 마음대로 하라고 하지 말고 순서를 그대로 알려 줘요.
+ko: 손가락부터 시작해서 팔꿈치 쪽으로 올라가요, 한 번에 한 손씩
+
+=== 1 무균 가운 착용
+kind: slider
+words:
+- w-touch
+- w-gown
+- w-sterile
+cue: 'Colleague: ''Oops, I grabbed the outer front of the gown when I lifted it out of the pack.'''
+scale:
+- That's okay, the gown looks fine, so keep going.
+- That side is outer, so I'll open a new gown.
+- You ruined it, now we're all in trouble.
+answerAt: 1
+why: 가운의 겉면은 멸균 필드에 닿는 면이라, 손으로 만지면 그 가운은 더 쓸 수 없어요. 괜찮다고 넘기지도, 사람을 탓하지도 않고 담담하게 새 가운을 열어 줘요.
+example: If the outer side was touched, I'll open a new gown for you.
+exKo: 겉면을 만지셨다면 새 가운을 열어 드릴게요.
+
+kind: context
+words:
+- w-gown
+word: gown
+ko: 가운
+scenes:
+- who: 수술 기록
+  icon: board
+  en: Gown on, all good, nothing weird to report.
+  ok: false
+  fix: Sterile gown donned with circulator assistance, no breaks noted.
+- who: 신규 간호사에게
+  icon: me
+  en: This is a sterile gown, so we only touch the inside of it.
+  ok: true
+- who: 스크럽테크에게
+  icon: me
+  en: Your gown is on the back table, so tell me when you want me to tie it.
+  ok: true
+why: 뜻은 셋 다 '멸균 가운'이에요. 말로 할 때는 편하게 해도 되지만, 기록에는 무엇을 했고 무균이 지켜졌는지를 정해진 말로 남겨요. '아무 문제 없음' 같은 가벼운 표현은 기록으로 쓸 수 없어요.
+
+kind: swap
+words:
+- w-hold
+- w-inside
+- w-shoulder
+who: 간호사 → 신규 간호사 · 가운을 어디서 잡는지 물을 때
+icon: me
+before:
+- ''
+- Grab it anywhere you like, the front part is fine.
+- ''
+options:
+- Grab it anywhere you like, the front part is fine.
+- Pinch the outer cuff so it doesn't flop open on you.
+- Take it by the inside, near the neck and shoulders.
+answer: Take it by the inside, near the neck and shoulders.
+notes:
+  Take it by the inside, near the neck and shoulders.: 안쪽 목과 어깨 쪽은 몸에 닿는 면이라 만져도 멸균 겉면이 오염되지 않는다.
+  Grab it anywhere you like, the front part is fine.: 앞면은 멸균 필드에 닿는 겉면이라 손으로 잡으면 오염된다.
+  Pinch the outer cuff so it doesn't flop open on you.: 소맷부리 겉면도 멸균 면이라 맨손으로 잡을 수 없다.
+why: 아직 장갑을 끼기 전이라 맨손이 닿아도 되는 곳은 가운 안쪽뿐이에요. 겉면은 멸균 필드에 닿는 면이라 잡지 않아요.
+ko: 안쪽, 목과 어깨 쪽을 잡으세요
+
+=== 2 폐쇄식 장갑 착용
+kind: slider
+words:
+- w-keep
+- w-inside
+- w-cuff
+cue: 'Colleague, fingers still inside the cuff, glove lying flat on the sleeve: ''Like this, right?'''
+scale:
+- Yes, that's right, keep them there.
+- Almost, but check them once more.
+- No, stop and start the whole thing over.
+answerAt: 0
+why: 손가락이 소맷부리 안에 있고 장갑이 제자리에 놓였다면 맞게 하고 있는 거예요. 잘하는 사람에게 확인만 시키거나 다시 하라고 하면 오히려 헷갈리니, 맞다고 분명히 말해 줘요.
+example: Good, your fingers are still inside the cuff, so keep them there.
+exKo: 좋아요, 손가락이 아직 소맷부리 안에 있으니 그대로 두세요.
+
+kind: context
+words:
+- w-glove
+word: glove
+ko: 장갑
+scenes:
+- who: 순회간호사에게
+  icon: me
+  en: Could you open a pair of sterile gloves for the closed technique?
+  ok: true
+- who: 스크럽테크에게
+  icon: me
+  en: Gloves are on the back table when you're ready to start.
+  ok: true
+- who: 신규 간호사에게
+  icon: me
+  en: 'Glove: cuff-in, thumb-to-thumb, push through, unroll, done.'
+  ok: false
+  fix: Keep your fingers in the sleeve, line the glove up with your hand, then push through and unroll the cuff.
+why: 뜻은 셋 다 '멸균 장갑'이에요. 숙련자끼리는 필요한 것만 짧게 요청해도 통하지만, 처음 하는 신규 간호사에게 단계를 암호처럼 이어 붙이면 어디서 무엇을 하는지 몰라요. 한 단계씩 문장으로 안내해요.
+
+kind: swap
+words:
+- w-grab
+- w-sleeve
+- w-glove
+who: 간호사 → 신규 간호사 · 첫 장갑을 끼운 뒤
+icon: me
+before:
+- ''
+- Now use your bare fingers to pick up the second glove from the cuff.
+- ''
+options:
+- Now use your bare fingers to pick up the second glove from the cuff.
+- Now pick up the second glove through the other sleeve, like the first.
+- Now rest your bare hand on the table edge and reach over for the glove.
+answer: Now pick up the second glove through the other sleeve, like the first.
+notes:
+  Now pick up the second glove through the other sleeve, like the first.: 폐쇄식은 두 번째 장갑도 소매 너머로 잡아야 맨손이 장갑에 닿지 않는다.
+  Now use your bare fingers to pick up the second glove from the cuff.: 맨손으로 장갑을 잡으면 폐쇄식이 아니고 장갑 겉면이 오염된다.
+  Now rest your bare hand on the table edge and reach over for the glove.: 테이블 가장자리는 멸균이 아니라 그 손이 오염된다.
+why: 폐쇄식은 첫 장갑을 낀 뒤에도 두 번째 장갑을 소매 너머로 잡아요. 맨손이 장갑 겉면에 닿는 순간 폐쇄식의 의미가 없어져요.
+ko: 이제 두 번째 장갑도 처음처럼 소매 너머로 잡으세요
+
+=== 3 손 무균 건조
+kind: slider
+words:
+- w-blot
+- w-rub
+- w-elbow
+cue: 'Colleague: ''My hands are still wet, can I rub them hard to get them dry fast?'''
+scale:
+- Just blot, fingertips to elbow.
+- Rub lightly, back and forth, to speed it up.
+- Rub hard, back and forth, until they're dry.
+answerAt: 0
+why: 문지르면 피부가 자극을 받고, 수건이 팔꿈치에서 손 쪽으로 되돌아오면 씻은 곳이 다시 오염돼요. 빨리 말리고 싶어도 눌러 닦으며 손끝에서 팔꿈치 쪽으로만 가요.
+example: Blot each hand dry, working from the fingertips toward the elbow.
+exKo: 각 손을 손끝에서 팔꿈치 쪽으로 눌러 닦아 말리세요.
+
+kind: context
+words:
+- w-towel
+word: towel
+ko: 수건
+scenes:
+- who: 신규 간호사에게
+  icon: me
+  en: The towel is sterile, so lift it straight up from the pack and step back before you dry.
+  ok: true
+- who: 스크럽테크에게
+  icon: me
+  en: I'm drying off with the sterile towel now, then I'll gown.
+  ok: true
+- who: 순회간호사에게
+  icon: me
+  en: A towel is a sterile cloth for drying hands, so I'll explain how it stays sterile.
+  ok: false
+  fix: Could you open a sterile towel for me at sink 2?
+why: 뜻은 셋 다 '멸균 수건'이에요. 신규에게는 어떻게 집는지부터 알려 주는 게 맞지만, 매번 수건을 열어 주는 순회간호사에게 수건의 정의와 이유를 늘어놓으면 어색해요. 필요한 것만 짧게 부탁해요.
+
+kind: swap
+words:
+- w-fingertip
+- w-elbow
+- w-toward
+who: 간호사 → 신규 간호사 · 손을 말리는 방향
+icon: me
+before:
+- ''
+- Dry from the elbow back down to the fingertips.
+- ''
+options:
+- Dry from the elbow back down to the fingertips.
+- Dry from the fingertips toward the elbow.
+- Dry your fingers and your elbow at the same time.
+answer: Dry from the fingertips toward the elbow.
+notes:
+  Dry from the fingertips toward the elbow.: 가장 깨끗한 손끝에서 시작해 팔꿈치 쪽으로 가야 오염이 손으로 되돌아오지 않는다.
+  Dry from the elbow back down to the fingertips.: 팔꿈치 쪽의 물과 오염이 씻은 손끝으로 옮겨 온다.
+  Dry your fingers and your elbow at the same time.: 수건 한 면을 양쪽에 같이 쓰게 돼 방향도 한 손씩이라는 원칙도 지킬 수 없다.
+why: 말리는 방향은 늘 깨끗한 쪽에서 덜 깨끗한 쪽으로예요. 손끝에서 팔꿈치 쪽으로만 가고, 되돌아오지 않아요.
+ko: 손끝에서 팔꿈치 쪽으로 닦으세요
+
+=== 4 손톱·장신구 제거
+kind: slider
+words:
+- w-ring
+- w-off
+- w-scrub
+cue: 'Colleague at the locker: ''It''s just a plain band, can I leave it on and wear a glove over it?'''
+scale:
+- Leave it on and cover it with a glove.
+- Slide it up your finger, out of the way.
+- Take it off before the scrub starts.
+answerAt: 2
+why: 반지는 틈과 홈에 세균이 남고 장갑을 찢을 수 있어서, 단순한 반지여도 스크럽 전에 빼는 게 원칙이에요. 장갑으로 덮거나 손가락 위로 밀어 올리는 타협은 하지 않고, 기관 정책대로 완전히 뺀다고 분명히 말해요.
+example: Plain or not, the ring has to come off before you scrub.
+exKo: 단순한 반지여도 스크럽 전에는 빼야 해요.
+
+kind: context
+words:
+- w-ring
+word: ring
+ko: 반지
+scenes:
+- who: 스크럽테크에게
+  icon: me
+  en: Rings stay in the locker bin until after the case.
+  ok: true
+- who: 이송 직원에게
+  icon: me
+  en: Any ring is a bioburden risk, so remove it first.
+  ok: false
+  fix: Please take your ring off before you come close to the sink.
+- who: 수술 기록
+  icon: board
+  en: Ring and watch removed before surgical scrub.
+  ok: true
+why: 뜻은 셋 다 '반지를 빼다'예요. 숙련된 동료나 기록에서는 짧게 말하면 되지만, 수술실 용어를 모르는 이송 직원에게 '생물학적 부담' 같은 말로 지시하면 와닿지 않아요. 같은 이유를 쉬운 말로 풀어 줘요.
+
+kind: swap
+words:
+- w-ring
+- w-off
+- w-scrub
+who: 간호사 → 동료 · 탈의실에서 스크럽 전
+icon: me
+before:
+- ''
+- Plain rings can stay on, since they don't have stones.
+- ''
+options:
+- Rings come off before the scrub, plain or not.
+- Plain rings can stay on, since they don't have stones.
+- Rings can stay on as long as they fit nice and tight.
+answer: Rings come off before the scrub, plain or not.
+notes:
+  Rings come off before the scrub, plain or not.: 단순한 반지도 틈에 세균이 남고 장갑을 찢을 수 있어 스크럽 전에 뺀다.
+  Plain rings can stay on, since they don't have stones.: 보석이 없어도 반지 아래에는 세균이 남는다.
+  Rings can stay on as long as they fit nice and tight.: 꽉 끼는 반지는 오히려 반지 밑 피부를 씻기 어렵게 만든다.
+why: 반지가 단순한지, 꽉 끼는지는 기준이 아니에요. 장신구는 스크럽 전에 모두 빼는 게 원칙이에요.
+ko: 반지는 단순한 것이어도 스크럽 전에 빼요
+
+=== 5 두 번째 착용자 보조
+kind: slider
+words:
+- w-straight
+- w-touch
+- w-hold
+cue: 'Second person, gowned but not gloved: ''I''m about to put my hand in, should I steady myself on your fingers?'''
+scale:
+- Sure, steady yourself on my fingers if needed.
+- Stay clear of my fingers and go straight in.
+- Don't put your hand near the glove at all.
+answerAt: 1
+why: 장갑을 들어 주는 사람은 이미 멸균이고 받는 사람의 맨손은 아니라서, 서로 닿으면 안 돼요. 손가락에 기대도 된다고 하면 오염되고, 아예 가까이 오지 말라고 하면 장갑을 낄 수 없어요. 닿지 않게 곧바로 넣으라고 말해요.
+example: Hold it open and I'll slide my hand straight in without touching you.
+exKo: 벌려 잡고 계세요, 닿지 않게 곧바로 손을 넣을게요.
+
+kind: context
+words:
+- w-cuff
+word: cuff
+ko: 소맷부리
+scenes:
+- who: 신규 간호사에게
+  icon: me
+  en: Evert the cuff over my gown sleeve without epidermal contact.
+  ok: false
+  fix: Fold the cuff back over the edge of my gown sleeve, and don't touch my skin.
+- who: 이미 멸균인 동료에게
+  icon: me
+  en: Keep your fingers under the cuff and hold it open for me.
+  ok: true
+- who: 수술 기록
+  icon: board
+  en: Second gown wearer gloved by open-assisted technique, cuff over sleeve.
+  ok: true
+why: 뜻은 셋 다 '장갑의 소맷부리'예요. 숙련자끼리는 기록처럼 간결하게 말해도 되지만, 신규 간호사에게 '상피 접촉' 같은 어려운 말로 지시하면 손이 헷갈려요. 어디를 어떻게 접는지 쉬운 말로 풀어 줘요.
+
+kind: swap
+words:
+- w-stretch
+- w-cuff
+- w-skin
+who: 간호사 → 장갑을 끼워 주는 동료 · 소맷부리를 올릴 때
+icon: me
+before:
+- ''
+- Pull the cuff up fast, a little skin contact is no problem.
+- ''
+options:
+- Pull the cuff up fast, a little skin contact is no problem.
+- Let go of the glove as soon as my fingers are in.
+- Stretch the cuff over my sleeve without touching my skin.
+answer: Stretch the cuff over my sleeve without touching my skin.
+notes:
+  Stretch the cuff over my sleeve without touching my skin.: 멸균 장갑 겉면이 맨피부에 닿으면 오염되니, 소매 위로만 올리고 피부는 피한다.
+  Pull the cuff up fast, a little skin contact is no problem.: 장갑 겉면이 피부에 닿으면 조금이어도 오염된다.
+  Let go of the glove as soon as my fingers are in.: 손이 완전히 들어가기 전에 놓으면 장갑이 처지고 겉면이 닿을 수 있다.
+why: 끼워 주는 사람의 장갑 낀 손과 받는 사람의 맨피부는 닿지 않게 해요. 서둘러 올리다 닿는 일이 생기지 않게 천천히 소매 위로 올려요.
+ko: 제 피부에 닿지 않게 소맷부리를 소매 위로 올려 주세요
+
+=== 6 장갑 천공 발견
+kind: slider
+words:
+- w-nick
+- w-feel
+- w-glove
+cue: 'Colleague, before the first cut: ''I felt a tiny scratch on my fingertip glove, you can barely see it.'''
+scale:
+- It's a small nick.
+- It's a long tear.
+- It's completely shredded.
+answerAt: 0
+why: nick, tear, shredded는 손상의 크기를 나타내는 말이에요. 눈에 거의 안 보이는 작은 흠집이면 nick이에요. 다만 작다고 미루지는 않아요. 방어막이 깨진 장갑은 크기와 상관없이 알리고 바로 갈아 껴요.
+example: It's only a small nick, but I'm still going to change my glove.
+exKo: 작은 흠집이지만 그래도 장갑을 갈아 낄 거예요.
+
+kind: context
+words:
+- w-fresh
+word: fresh
+ko: 새로운
+scenes:
+- who: 순회간호사에게
+  icon: me
+  en: Could you open a fresh pair in my size?
+  ok: true
+- who: 수술 기록
+  icon: board
+  en: Changed my glove, got a fresh pair, no big deal.
+  ok: false
+  fix: Glove changed after a nick was found, fresh pair applied.
+- who: 스크럽테크에게
+  icon: me
+  en: Grab a fresh pair from the shelf and glove up when you're ready.
+  ok: true
+why: 뜻은 셋 다 '새 장갑'이에요. 말로 요청할 때는 짧게 해도 되지만, 기록에는 왜 바꿨는지와 무엇을 했는지를 남겨요. '별일 아님' 같은 가벼운 말은 기록에 맞지 않아요.
+
+kind: swap
+words:
+- w-glove
+- w-reglove
+- w-compromise
+who: 간호사 → 순회간호사 · 장갑 손상을 알릴 때
+icon: me
+before:
+- ''
+- Let me finish this step first, then I'll change my glove.
+- ''
+options:
+- Let me finish this step first, then I'll change my glove.
+- I'll change my glove the next time we pause.
+- I'll step back and reglove right now.
+answer: I'll step back and reglove right now.
+notes:
+  I'll step back and reglove right now.: 손상된 장갑은 알게 된 즉시 필드에서 물러나 갈아 낀다. 미루지 않는다.
+  Let me finish this step first, then I'll change my glove.: 한 단계만 더 하려는 사이 손상된 장갑이 환자 쪽과 내 손 쪽 모두에 노출된다.
+  I'll change my glove the next time we pause.: 언제 쉴지 모르는 때까지 손상된 장갑으로 일하게 된다.
+why: 장갑 손상은 알게 되는 즉시 알리고 바로 갈아 껴요. 한 단계만 더, 다음에 쉴 때까지 같은 말로 미루지 않아요.
+ko: 물러나서 지금 장갑을 다시 낄게요
+
+=== 7 손씻기 중 오염 재시작
+kind: slider
+words:
+- w-count
+- w-restart
+- w-sink
+cue: 'Colleague: ''My elbow bumped the edge of the sink, but only for a second.'''
+scale:
+- It was only a second, so it's no big deal.
+- Rinse that spot off and just keep going.
+- It counts, so I'll restart the scrub.
+answerAt: 2
+why: 싱크대나 수도꼭지는 멸균이 아니라서 잠깐 스쳐도 오염으로 쳐요. 닿은 부분만 헹구고 이어 가지 않고, 기관의 정해진 절차대로 처음부터 다시 시작해요.
+example: Even a quick touch counts, so I have to restart.
+exKo: 잠깐 닿았어도 오염으로 치니까 다시 시작해야 해요.
+
+kind: context
+words:
+- w-restart
+word: restart
+ko: 재시작하다
+scenes:
+- who: 스크럽테크에게
+  icon: me
+  en: I need to restart my scrub, so give me a minute at the sink, please.
+  ok: true
+- who: 수술 기록
+  icon: board
+  en: Scrub restarted after contact with the faucet.
+  ok: true
+- who: 신규 간호사에게
+  icon: me
+  en: Contact with a non-sterile surface requires a full scrub restart.
+  ok: false
+  fix: If your hand touches the sink, we start the scrub over from the beginning.
+why: 뜻은 셋 다 '손씻기를 처음부터 다시 하다'예요. 숙련된 동료나 기록에서는 짧고 건조하게 써도 되지만, 신규 간호사에게 '표준 진료'처럼 딱딱한 말로 말하면 무엇을 해야 하는지 와닿지 않아요. 무엇이 닿았고 어떻게 다시 하는지를 쉬운 말로 풀어 줘요.
+
+kind: swap
+words:
+- w-restart
+- w-whole
+- w-shortcut
+who: 간호사 → 서두르는 동료 · 수도꼭지에 손이 닿은 뒤
+icon: me
+before:
+- ''
+- Rinse that hand off again, then carry on from where you were.
+- ''
+options:
+- Rinse that hand off again, then carry on from where you were.
+- Please start the scrub over, that hand isn't clean anymore.
+- Scrub only the fingers that you touched the faucet with.
+answer: Please start the scrub over, that hand isn't clean anymore.
+notes:
+  Please start the scrub over, that hand isn't clean anymore.: 오염이 생기면 일부만 다시 하지 않고 처음부터 다시 시작해야 한다.
+  Rinse that hand off again, then carry on from where you were.: 헹구기만 하고 넘어가면 오염된 손으로 이어 가는 지름길이 된다.
+  Scrub only the fingers that you touched the faucet with.: 닿은 곳만 다시 씻어서는 어디까지 오염됐는지 알 수 없다.
+why: 오염이 생기면 지름길 없이 처음부터 다시 시작해요. 서두르는 동료에게도 같은 기준으로 말해요.
+ko: 처음부터 다시 씻어요, 그 손은 더 이상 깨끗하지 않아요
+
+=== 8 가운 소매 오염
+kind: slider
+words:
+- w-cuff
+- w-sleeve
+- w-cover
+cue: 'Colleague: ''My cuff brushed the edge of the back table.'''
+scale:
+- It's only the cuff, so don't worry about it.
+- That sleeve is contaminated, so we'll cover or replace it.
+- Your whole gown is ruined, so start everything again.
+answerAt: 1
+why: 소맷부리가 비멸균 면에 닿았다면 그 부분은 오염으로 봐요. 괜찮다고 넘기지도, 가운 전체가 망가졌다고 키우지도 않고 소매 덮개나 가운 교체로 정리해요. 어느 쪽인지는 기관 정책과 상황에 따라요.
+example: That cuff touched something unsterile, so we need to cover or replace it.
+exKo: 그 소맷부리가 비멸균 면에 닿았으니 덮거나 바꿔야 해요.
+
+kind: context
+words:
+- w-sleeve
+word: sleeve
+ko: 소매
+scenes:
+- who: 신규 간호사에게
+  icon: me
+  en: Sleeve contamination at the cuff, so we have to stop and fix it.
+  ok: false
+  fix: Something unsterile touched your sleeve, so we have to stop and fix it before you go on.
+- who: 순회간호사에게
+  icon: me
+  en: My sleeve touched the back table, can you bring me a replacement gown?
+  ok: true
+- who: 수술 기록
+  icon: board
+  en: Sterile gown sleeve contaminated, regowned per policy.
+  ok: true
+why: 뜻은 셋 다 '가운 소매'예요. 의료진끼리는 부위를 정확히 짚어 말해도 되지만, 신규 간호사에게 '소맷부리와 아래팔 경계' 같은 말로 알리면 무엇을 해야 하는지 몰라요. 무엇이 닿았고 어떻게 하는지를 쉬운 말로 풀어 줘요.
+
+kind: swap
+words:
+- w-cover
+- w-sleeve
+- w-regown
+who: 간호사 → 동료 · 소매가 비멸균 면에 닿았을 때
+icon: me
+before:
+- ''
+- It's only a little touch, so we can just keep on working.
+- ''
+options:
+- Let's put on a sleeve cover or change your gown first.
+- It's only a little touch, so we can just keep on working.
+- Wipe it down with a dry sponge and keep on going.
+answer: Let's put on a sleeve cover or change your gown first.
+notes:
+  Let's put on a sleeve cover or change your gown first.: 오염된 소매는 일을 계속하기 전에 덮개나 가운 교체로 무균을 회복한다.
+  It's only a little touch, so we can just keep on working.: 조금 닿았어도 오염은 오염이라 그대로 일하면 필드가 위험하다.
+  Wipe it down with a dry sponge and keep on going.: 닦는다고 멸균이 돌아오지 않는다.
+why: 오염은 닿은 양이 아니라 닿았다는 사실로 판단해요. 일을 이어 가기 전에 소매 덮개나 가운 교체로 정리해요.
+ko: 먼저 소매 덮개를 끼우거나 가운을 갈아입읍시다
+
+=== 9 이중 장갑 착용 판단
+kind: slider
+words:
+- w-double
+- w-sharp
+- w-hardware
+cue: 'Colleague, reading the board: ''Spine case with a lot of sharp hardware today.'''
+scale:
+- One pair of gloves is plenty here.
+- A single pair, but check it often.
+- Double glove for this case, please.
+answerAt: 2
+why: 날카로운 금속 기구가 많은 수술은 장갑이 뚫릴 위험이 커서 이중 장갑을 써요. 한 겹으로 충분하다거나 자주 확인하면 된다고 위험을 낮춰 말하지 않아요. 구체적인 방식은 기관 정책과 제조사 설명을 따라요.
+example: With this much sharp hardware, I'd double glove.
+exKo: 날카로운 금속 기구가 이만큼 많으면 저는 이중 장갑을 낄 거예요.
+
+kind: context
+words:
+- w-double
+word: double
+ko: 두 겹의
+scenes:
+- who: 스크럽테크에게
+  icon: me
+  en: Double glove means two pairs, one on top, so I'll go over how it works.
+  ok: false
+  fix: Spine case today, so I'll double glove, can you open two pairs?
+- who: 신규 간호사에게
+  icon: me
+  en: We double glove for sharp hardware, so wear a colored pair underneath it.
+  ok: true
+- who: 수술 기록
+  icon: board
+  en: Double gloved with indicator underglove for hardware case.
+  ok: true
+why: 뜻은 셋 다 '장갑을 두 겹 끼다'예요. 신규에게는 이유와 방법을 풀어 주는 게 좋지만, 이미 매번 이중 장갑을 끼는 스크럽테크에게 뜻부터 설명하면 어색해요. 숙련된 동료에게는 필요한 것만 짧게 요청해요.
+
+kind: swap
+words:
+- w-color
+- w-underneath
+- w-perforation
+who: 간호사 → 신규 간호사 · 이중 장갑을 처음 낄 때
+icon: me
+before:
+- ''
+- Wear two plain pairs so nothing looks different.
+- ''
+options:
+- Wear two plain pairs so nothing looks different.
+- Wear a colored pair underneath so a hole shows up.
+- Wear one pair, and add a second if you feel a hole.
+answer: Wear a colored pair underneath so a hole shows up.
+notes:
+  Wear a colored pair underneath so a hole shows up.: 색이 있는 안쪽 장갑은 바깥 장갑에 구멍이 나면 보여서 천공을 일찍 알아챌 수 있다.
+  Wear two plain pairs so nothing looks different.: 같은 색 두 겹은 구멍이 나도 눈에 띄지 않는다.
+  Wear one pair, and add a second if you feel a hole.: 구멍을 느꼈을 때는 이미 노출된 뒤라 두 겹의 의미가 없다.
+why: 이중 장갑의 이점 하나는 안쪽 색 장갑이 천공을 보여 주는 거예요. 보이지 않는 구멍을 나중에 느끼는 것에 기대지 않아요.
+ko: 안쪽에 색 있는 장갑을 껴서 구멍이 나면 보이게 하세요
+
+=== 10 라텍스 장갑 대체
+kind: slider
+words:
+- w-latex
+- w-allergic
+- w-swap
+cue: Colleague is about to open a box of latex gloves for this latex-allergic patient.
+scale:
+- Hold on, that box has latex, so let's swap it.
+- That's latex, put it back and get the other one.
+- Stop! Latex! What are you doing?!
+answerAt: 0
+why: 라텍스 알레르기 환자에게 라텍스 장갑을 열려는 동료를 보면 바로 말해서 막아요. 정중하더라도 분명하게 멈추고 바꾸자고 하면 충분하고, 윽박지르면 동료가 위축돼 다음에는 말하지 않게 돼요.
+example: Hold on, that one has latex, so let's use the latex-free box.
+exKo: 잠깐만요, 그건 라텍스가 들어 있으니 라텍스 프리 상자를 쓰죠.
+
+kind: context
+words:
+- w-latex
+word: latex
+ko: 라텍스
+scenes:
+- who: 이송 직원에게
+  icon: me
+  en: This patient is allergic to latex, so please don't bring anything with latex in.
+  ok: true
+- who: 수술 기록
+  icon: board
+  en: Latex allergy, so we used the other gloves, all good.
+  ok: false
+  fix: Latex allergy noted, latex-free setup completed.
+- who: 순회간호사에게
+  icon: me
+  en: This patient is allergic, so only latex-free supplies in this room, please.
+  ok: true
+why: 뜻은 셋 다 '라텍스를 쓰지 않는다'예요. 장비를 들이는 사람에게는 라텍스가 든 것을 들이지 말라고 직접 말해 주면 되고, 기록에는 알레르기를 확인했고 무엇을 준비했는지 남겨요. '다른 장갑을 썼다' 같은 말로는 무엇이 라텍스 프리인지 알 수 없어요.
+
+kind: swap
+words:
+- w-check
+- w-box
+- w-free
+who: 간호사 → 신규 간호사 · 장갑 상자를 집을 때
+icon: me
+before:
+- ''
+- Any glove box is fine, the allergy only matters for the dressings.
+- ''
+options:
+- Any glove box is fine, the allergy only matters for the dressings.
+- Open it first, then read the box.
+- Check that the box says latex-free before you open it.
+answer: Check that the box says latex-free before you open it.
+notes:
+  Check that the box says latex-free before you open it.: 열기 전에 라텍스 프리 표시를 확인해야 잘못 연 라텍스 장갑을 필드에 올리지 않는다.
+  Any glove box is fine, the allergy only matters for the dressings.: 알레르기는 장갑을 포함한 접촉하는 모든 물품에 해당한다.
+  Open it first, then read the box.: 열어 버린 뒤에는 이미 필드로 가져온 셈이 된다.
+why: 라텍스 알레르기는 장갑을 포함해 닿는 모든 물품에 적용돼요. 열기 전에 상자에서 라텍스 프리 표시를 확인해요.
+ko: 열기 전에 상자에 라텍스 프리라고 적혀 있는지 확인하세요
+
+=== 11 착용 중 필드 접촉
+kind: slider
+words:
+- w-bare
+- w-cross
+- w-field
+cue: 'Colleague, not yet gowned: ''My bare arm just swept across the sterile field.'''
+scale:
+- Nothing touched it, so the field is still fine.
+- That field is contaminated, so we'll set it up again.
+- It's a disaster, so we'll cancel the whole case.
+answerAt: 1
+why: 가운을 입기 전의 맨팔이 멸균 필드 위를 지나갔다면 그 필드는 오염으로 봐요. 아무 일 없다고 넘기지도, 수술 전체를 취소할 만큼 키우지도 않고 필드를 다시 세팅해요.
+example: Your bare arm crossed it, so we have to set the field up again.
+exKo: 맨팔이 지나갔으니 필드를 다시 세팅해야 해요.
+
+kind: context
+words:
+- w-field
+word: field
+ko: 필드
+scenes:
+- who: 신규 간호사에게
+  icon: me
+  en: The sterile field is everything on the draped table, so keep your arms off it until you're gowned.
+  ok: true
+- who: 수술 기록
+  icon: board
+  en: Field contaminated by unsterile contact, replaced per policy.
+  ok: true
+- who: 스크럽테크에게
+  icon: me
+  en: The field is the sterile area on the table, and anything unsterile crossing it contaminates it.
+  ok: false
+  fix: Your arm crossed the field, so we'll reset it.
+why: 뜻은 셋 다 '멸균 필드'예요. 신규에게는 어디까지가 필드인지 알려 주는 게 맞지만, 이미 아는 스크럽테크에게 정의부터 다시 말하면 어색해요. 필요한 것만 짧게 말해요.
+
+kind: swap
+words:
+- w-step
+- w-back
+- w-field
+who: 간호사 → 동료 · 가운 입기 전 필드 위로 손을 뻗은 뒤
+icon: me
+before:
+- ''
+- No harm done, go ahead and glove up.
+- ''
+options:
+- Step back first, because that field has to be reset.
+- No harm done, go ahead and glove up.
+- Tell the team once the case is over.
+answer: Step back first, because that field has to be reset.
+notes:
+  Step back first, because that field has to be reset.: 오염된 필드는 그대로 두고 일할 수 없어서 먼저 물러서고 다시 세팅한다.
+  No harm done, go ahead and glove up.: 맨팔이 지나간 필드는 이미 오염이라 장갑을 끼고 이어 가면 안 된다.
+  Tell the team once the case is over.: 수술이 끝난 뒤에 알리면 이미 오염된 필드로 수술을 진행한 뒤다.
+why: 오염이 생기면 일을 이어 가기 전에 먼저 알리고 물러서요. 아무 일 없다고 하거나 끝난 뒤로 미루지 않아요.
+ko: 먼저 물러서세요, 그 필드는 다시 세팅해야 해요
+
+=== 12 손 상처·피부염 상태
+kind: slider
+words:
+- w-cut
+- w-policy
+- w-scrub
+cue: 'Colleague at the locker: ''I''ve got a small cut on my hand, what should I do?'''
+scale:
+- Let's look at what the policy says.
+- You can probably scrub in with it covered.
+- You're fine, just scrub in like normal.
+answerAt: 0
+why: 손에 상처가 있을 때 스크럽에 들어가도 되는지는 간호사 한 사람이 정하는 일이 아니라 기관 정책과 담당자의 판단에 달려 있어요. 괜찮을 거라고 단정하지 말고 정책이 뭐라고 하는지 먼저 같이 보자고 말해요.
+example: Let's look at the policy together before you scrub in.
+exKo: 스크럽에 들어가기 전에 같이 규정을 봅시다.
+
+kind: context
+words:
+- w-policy
+word: policy
+ko: 규정
+scenes:
+- who: 스크럽테크에게
+  icon: me
+  en: Our policy on hand injuries is on the board, so let's look at it together.
+  ok: true
+- who: 수술 기록
+  icon: board
+  en: Hand lesion reviewed per policy before scrub.
+  ok: true
+- who: 신규 간호사에게
+  icon: me
+  en: Per policy, non-intact skin on the hands precludes scrub participation.
+  ok: false
+  fix: Our policy says a cut on your hand can keep you out of the scrub, so let's check what it says.
+why: 뜻은 셋 다 '기관의 규정'이에요. 숙련된 동료나 기록에서는 짧게 써도 통하지만, 신규 간호사에게 '손상되지 않은 피부' 같은 딱딱한 표현으로 말하면 무슨 뜻인지 와닿지 않아요. 상처가 있으면 어떻게 되는지를 쉬운 말로 풀어 줘요.
+
+kind: swap
+words:
+- w-check
+- w-policy
+- w-scrub
+who: 간호사 → 동료 · 손에 상처가 있다고 할 때
+icon: me
+before:
+- ''
+- It's only a small cut, so just go ahead and scrub in.
+- ''
+options:
+- It's only a small cut, so just go ahead and scrub in.
+- Let's look up the policy together before you scrub.
+- Put on two pairs of gloves and nobody will know.
+answer: Let's look up the policy together before you scrub.
+notes:
+  Let's look up the policy together before you scrub.: 스크럽 가능 여부는 정책과 담당자 판단에 달려 있어서 함께 확인하자고 연결한다.
+  It's only a small cut, so just go ahead and scrub in.: 열린 상처는 오염 경로가 될 수 있어 간호사가 그냥 들어가라고 정할 수 없다.
+  Put on two pairs of gloves and nobody will know.: 숨기자는 말은 환자 안전과 정직한 보고에 어긋난다.
+why: 상처가 있는 손으로 스크럽에 들어갈지는 정책과 담당자가 정해요. 간호사는 그냥 들어가라고 하거나 숨기자고 하지 않고 정책을 같이 확인하자고 연결해요.
+ko: 스크럽하기 전에 같이 규정을 찾아봅시다
+
+=== 13 장시간 수술 장갑 교체
+kind: slider
+words:
+- w-glove
+- w-change
+- w-wear
+cue: 'Colleague, deep into a long case: ''These gloves have been on a long time, but they look fine.'''
+scale:
+- Leave them, they look fine.
+- Change them only if you notice a problem.
+- Change them per policy, even if they look fine.
+answerAt: 2
+why: 오래 끼면 겉으로 멀쩡해도 장갑의 방어막이 약해질 수 있어요. 교체 시점은 기관 정책과 제조사 설명에 따라 정해 두고, 눈에 보이는 문제가 생길 때까지 기다리지 않아요.
+example: We change gloves on schedule, even when they look fine.
+exKo: 겉으로 멀쩡해 보여도 정해진 때에 장갑을 갈아요.
+
+kind: context
+words:
+- w-change
+word: change
+ko: 갈다
+scenes:
+- who: 신규 간호사에게
+  icon: me
+  en: Gloves wear thin over a long case, so we change them on a schedule and I'll help you.
+  ok: true
+- who: 순회간호사에게
+  icon: me
+  en: A glove change means swapping the used pair for a new one, so let me explain.
+  ok: false
+  fix: Could you open a fresh pair for me? I'm due for a change.
+- who: 수술 기록
+  icon: board
+  en: Gloves changed per policy during prolonged case.
+  ok: true
+why: 뜻은 셋 다 '장갑을 갈다'예요. 신규에게는 왜 정해진 때에 가는지 알려 주는 게 좋지만, 매번 장갑을 열어 주는 순회간호사에게 장갑 교체가 무엇인지부터 풀어 설명하면 어색해요. 필요한 것만 짧게 부탁해요.
+
+kind: swap
+words:
+- w-glove
+- w-change
+- w-long
+who: 간호사 → 신규 간호사 · 긴 수술 중
+icon: me
+before:
+- ''
+- Gloves last all day, so don't bother changing them.
+- ''
+options:
+- Gloves last all day, so don't bother changing them.
+- Wait until you see a hole, then we'll change them.
+- We change on schedule, even when they look fine.
+answer: We change on schedule, even when they look fine.
+notes:
+  We change on schedule, even when they look fine.: 오래 쓴 장갑은 눈에 안 보여도 방어막이 약해질 수 있어 정해진 때에 갈아 낀다.
+  Gloves last all day, so don't bother changing them.: 장갑은 시간이 지나면 약해지므로 하루 종일 쓸 수 없다.
+  Wait until you see a hole, then we'll change them.: 구멍이 눈에 보일 때는 이미 방어막이 깨진 뒤다.
+why: 긴 수술에서는 눈에 보이는 문제가 없어도 정해진 때에 장갑을 갈아요. 문제가 보일 때까지 기다리지 않아요.
+ko: 겉으로 멀쩡해 보여도 정해진 때에 갈아 껴요
+
+=== 14 가운 사이즈 부적합
+kind: slider
+words:
+- w-small
+- w-wrap
+- w-size
+cue: 'Colleague, tying up: ''The back of the gown won''t meet, there''s a gap down my spine.'''
+scale:
+- It's a bit snug, so just wear it.
+- It's too small, so we'll swap to a larger size.
+- It's too small, so we'll cancel the case.
+answerAt: 1
+why: 뒤가 맞닿지 않는 가운은 멸균이 아닌 면이 드러나는 틈이 생겨서 입을 수 없어요. 억지로 입자고 넘기지도, 수술을 취소할 만큼 일을 키우지도 않고 더 큰 사이즈로 바꿔요.
+example: It won't wrap all the way around, so I need a bigger size.
+exKo: 끝까지 감기지 않으니 더 큰 사이즈가 필요해요.
+
+kind: context
+words:
+- w-regown
+word: regown
+ko: 가운을 다시 입다
+scenes:
+- who: 이송 직원에게
+  icon: me
+  en: Give me a minute, I have to regown before we go on.
+  ok: false
+  fix: Give me a minute, I need to put on a new sterile gown.
+- who: 순회간호사에게
+  icon: me
+  en: This gown is too small, so I need to regown, can you open the next size?
+  ok: true
+- who: 수술 기록
+  icon: board
+  en: Regowned in larger size, sterility maintained.
+  ok: true
+why: 뜻은 셋 다 '가운을 다시 입다'예요. 수술실 안에서는 regown이 통하지만, 수술실 용어가 낯선 이송 직원에게는 무슨 일을 하는지 알기 어려워요. 새 멸균 가운으로 갈아입는다는 말로 풀어 줘요.
+
+kind: swap
+words:
+- w-gap
+- w-close
+- w-size
+who: 간호사 → 동료 · 뒤가 안 맞는 가운
+icon: me
+before:
+- ''
+- Just tie it as tightly as you can and it will hold fine.
+- ''
+options:
+- That gap won't close, so let's switch to a bigger gown.
+- Just tie it as tightly as you can and it will hold fine.
+- Pin the back together and keep going.
+answer: That gap won't close, so let's switch to a bigger gown.
+notes:
+  That gap won't close, so let's switch to a bigger gown.: 가운 뒤의 틈은 멸균이 아닌 면이 드러나는 것이라 큰 사이즈로 바꾼다.
+  Just tie it as tightly as you can and it will hold fine.: 끈을 세게 묶어도 모자란 폭이 생기지는 않아서 틈이 남는다.
+  Pin the back together and keep going.: 핀으로 고정해도 멸균 가운이 아니게 되고 찔릴 위험까지 생긴다.
+why: 가운이 작아서 생기는 틈은 묶거나 핀으로 메울 수 없어요. 더 큰 사이즈로 바꿔요.
+ko: 틈이 닫히지 않으니 더 큰 가운으로 바꿔요
+
+=== 15 수술 중 장갑 관통
+kind: slider
+words:
+- w-tear
+- w-glove
+- w-step
+cue: Mid-case, you feel your glove tear against the retractor.
+scale:
+- My glove tore, so I'm stepping back.
+- Hold everything, everyone, my glove just tore!
+- Stop the whole case now, my glove tore!
+answerAt: 0
+why: 장갑이 찢어지면 숨기지 말고 바로 알리고 필드에서 물러나요. 조용히 넘기는 것은 위험하고, 소리쳐 모두를 멈추게 하는 건 과해요. 짧고 분명하게 말하고 물러나 갈아 껴요.
+example: My glove tore, so I'm stepping back from the field to change it.
+exKo: 장갑이 찢어져서 필드에서 물러나 갈아 낄게요.
+
+kind: context
+words:
+- w-document
+word: document
+ko: 기록하다
+scenes:
+- who: 수술 기록
+  icon: board
+  en: Glove breach documented per policy.
+  ok: true
+- who: 신규 간호사에게
+  icon: me
+  en: Document the percutaneous exposure potential under the incident taxonomy.
+  ok: false
+  fix: I'll write up what happened so the team has a record of it.
+- who: 순회간호사에게
+  icon: me
+  en: Could you document the glove tear in the record for me when you get a moment?
+  ok: true
+why: 뜻은 셋 다 '기록으로 남기다'예요. 기록과 동료 사이에서는 짧게 써도 되지만, 신규 간호사에게 보고 시스템 분류 같은 말로 지시하면 무엇을 적어야 하는지 모를 수 있어요. 무슨 일이 있었는지 적는다고 쉬운 말로 풀어 줘요.
+
+kind: swap
+words:
+- w-step
+- w-fresh
+- w-pair
+who: 간호사 → 순회간호사 · 장갑이 찢어진 직후
+icon: me
+before:
+- ''
+- Let me finish suturing this layer first, then I'll change gloves.
+- ''
+options:
+- Let me finish suturing this layer first, then I'll change gloves.
+- I'll change gloves once the next count is done.
+- I'm stepping back from the field, I need a fresh pair now.
+answer: I'm stepping back from the field, I need a fresh pair now.
+notes:
+  I'm stepping back from the field, I need a fresh pair now.: 찢어진 장갑은 바로 필드에서 물러나 새 장갑으로 갈아 껴야 한다.
+  Let me finish suturing this layer first, then I'll change gloves.: 하던 봉합을 마치는 동안 찢어진 장갑으로 환자 조직에 닿는다.
+  I'll change gloves once the next count is done.: 다음 카운트까지 기다리는 사이 찢어진 장갑 상태가 이어진다.
+why: 찢어진 장갑은 마무리할 때까지 기다리지 않고 바로 물러나서 갈아 껴요. 순회간호사에게는 무엇이 필요한지 짧게 알려요.
+ko: 필드에서 물러나 있을 테니 지금 새 장갑을 주세요
+
+=== 16 혈액 노출 사고
+kind: slider
+words:
+- w-flush
+- w-eye
+- w-exposure
+cue: Blood just splashed into your eye mid-case.
+scale:
+- Blink it out and keep working.
+- Flush it now and report it right away.
+- Flush it, report it, and pick your own medication.
+answerAt: 1
+why: 눈에 혈액이 튀면 바로 물로 씻고 곧바로 보고해요. 깜빡여 넘기면 씻는 일도 보고도 늦어져요. 노출 뒤 약을 쓸지는 간호사가 정하지 않고 직원 건강팀과 의사가 정해요.
+example: I need to flush my eye and report this exposure right now.
+exKo: 지금 바로 눈을 씻고 이 노출을 보고해야 해요.
+
+kind: context
+words:
+- w-exposure
+word: exposure
+ko: 노출
+scenes:
+- who: 신규 간호사에게
+  icon: me
+  en: An exposure is when blood or body fluid gets on your eyes, skin, or mouth.
+  ok: true
+- who: 이송 직원에게
+  icon: me
+  en: I had a blood exposure to my eye, so I have to step out and follow the safety steps, please wait a moment.
+  ok: true
+- who: 수술 기록
+  icon: board
+  en: Blood exposure to the eye, handled, no worries.
+  ok: false
+  fix: Blood exposure to the eye reported, protocol started.
+why: 뜻은 셋 다 '혈액에 노출됐다'예요. 이송 직원에게는 무슨 일이고 왜 나가는지를 쉬운 말로 알려 주면 되고, 기록에는 노출 부위와 보고, 절차 시작까지 정해진 말로 남겨요. '처리함, 걱정 없음' 같은 말은 기록으로 쓸 수 없고 보고했는지도 알 수 없어요.
+
+kind: swap
+words:
+- w-flush
+- w-eye
+- w-relieve
+who: 간호사 → 순회간호사 · 눈에 혈액이 튄 직후
+icon: me
+before:
+- ''
+- It's just a little blood, I'll rinse my eye after the case.
+- ''
+options:
+- It's just a little blood, I'll rinse my eye after the case.
+- I need to flush my eye right now, can someone relieve me?
+- I'll write it in the chart first and flush later.
+answer: I need to flush my eye right now, can someone relieve me?
+notes:
+  I need to flush my eye right now, can someone relieve me?: 눈에 혈액이 튀면 바로 씻어야 해서 바로 알리고 교대를 요청한다.
+  It's just a little blood, I'll rinse my eye after the case.: 씻는 것을 수술이 끝난 뒤로 미루면 노출 시간이 길어진다.
+  I'll write it in the chart first and flush later.: 기록보다 씻는 것이 먼저다.
+why: 눈에 혈액이 튀면 양이 적어 보여도 바로 씻고 바로 알려요. 끝난 뒤나 기록을 먼저로 미루지 않아요.
+ko: 지금 바로 눈을 씻어야 해요, 저를 교대해 줄 수 있나요?
+
+=== 17 바늘 자상 동시 오염
+kind: slider
+words:
+- w-needlestick
+- w-injury
+- w-page
+cue: At the field, a contaminated needle pricks your finger.
+scale:
+- Just wipe it off on a towel and keep going.
+- Finish the whole case first, then report it.
+- Step out, wash with soap and water, report it.
+answerAt: 2
+why: CDC는 바늘에 찔린 곳을 비누와 물로 씻으라고 해요. 그리고 바로 보고해서 직원 건강팀 절차를 시작해요. 닦고 넘기거나 수술이 끝난 뒤로 미루면 안 돼요. 처치와 이후 결정은 직원 건강팀과 의사가 해요.
+example: I got stuck by a needle, so I'm going to wash it and report it now.
+exKo: 바늘에 찔려서 지금 씻고 보고할게요.
+
+kind: context
+words:
+- w-injury
+word: injury
+ko: 부상
+scenes:
+- who: 순회간호사에게
+  icon: me
+  en: A sharps injury means getting stuck by a sharp item, so I'll explain what that means.
+  ok: false
+  fix: Sharps injury at the field, I'm stepping out to wash, so please page occupational health.
+- who: 신규 간호사에게
+  icon: me
+  en: If you get a sharps injury, wash the area with soap and water and report it right away.
+  ok: true
+- who: 수술 기록
+  icon: board
+  en: Sharps injury reported to occupational health, exposure form started.
+  ok: true
+why: 뜻은 셋 다 '날카로운 물품에 다친 일'이에요. 신규에게는 어떻게 하는지부터 알려 주는 게 맞지만, 이미 아는 순회간호사에게 뜻을 풀어 설명하면 그 사이 보고가 늦어져요. 급할수록 필요한 말만 짧게 해요.
+
+kind: swap
+words:
+- w-needlestick
+- w-page
+- w-occupational
+who: 간호사 → 순회간호사 · 바늘에 찔린 직후
+icon: me
+before:
+- ''
+- I'm fine, it's only a small prick on my finger, so I'll keep going.
+- ''
+options:
+- I got stuck, so I'm stepping out to wash it and report it now.
+- I'm fine, it's only a small prick on my finger, so I'll keep going.
+- I got stuck, so I'll report it after we close.
+answer: I got stuck, so I'm stepping out to wash it and report it now.
+notes:
+  I got stuck, so I'm stepping out to wash it and report it now.: 바늘에 찔리면 바로 나와 씻고 바로 보고해서 직원 건강팀 절차를 시작한다.
+  I'm fine, it's only a small prick on my finger, so I'll keep going.: 작아 보여도 오염된 바늘이면 노출이라 계속 일하면 안 된다.
+  I got stuck, so I'll report it after we close.: 보고를 수술이 끝난 뒤로 미루면 필요한 평가가 늦어진다.
+why: 오염된 바늘에 찔리면 작아 보여도 바로 나와서 씻고 바로 보고해요. 끝난 뒤로 미루거나 그냥 넘기지 않아요.
+ko: 찔렸어요, 지금 나가서 씻고 보고할게요
+
+=== 18 무균 위반 은폐 목격
+kind: slider
+words:
+- w-call
+- w-contamination
+- w-safety
+cue: You saw a teammate's glove brush the edge of the back table, and nobody else noticed.
+scale:
+- Say nothing, nobody else noticed.
+- Say it now, calmly and clearly.
+- Announce it loudly so everyone knows who did it.
+answerAt: 1
+why: 무균 위반을 본 사람이 말하지 않으면 환자가 감염 위험을 안게 돼요. 침묵도, 누구 탓인지 지목해 망신을 주는 것도 아니라 차분하고 분명하게 바로 짚어서 팀이 고칠 수 있게 해요.
+example: I saw that touch, so I have to say it out loud.
+exKo: 그 접촉을 봤으니 소리 내어 말해야 해요.
+
+kind: context
+words:
+- w-contamination
+word: contamination
+ko: 오염
+scenes:
+- who: 신규 간호사에게
+  icon: me
+  en: If you see a contamination, even a small one, say it out loud so we can fix it.
+  ok: true
+- who: 이송 직원에게
+  icon: me
+  en: There has been a contamination event, and per aseptic technique we must halt.
+  ok: false
+  fix: Something unsterile touched the field, so we have to stop and fix it before we go on.
+- who: 스크럽테크에게
+  icon: me
+  en: That's a contamination, so let's pause and fix it together.
+  ok: true
+why: 뜻은 셋 다 '무균이 깨졌다'예요. 팀 안에서는 짧게 오염이라고 말하면 되지만, 수술실 용어가 낯선 이송 직원에게 '오염 사건'이나 무균 기법 같은 말로 알리면 왜 멈추는지 몰라요. 무엇이 닿았고 왜 멈추는지를 쉬운 말로 풀어 줘요.
+
+kind: swap
+words:
+- w-call
+- w-safety
+- w-face
+who: 간호사 → 동료 · 위반을 못 본 척하자고 할 때
+icon: me
+before:
+- ''
+- Nobody saw it, so let's just keep going with the case.
+- ''
+options:
+- Nobody saw it, so let's just keep going with the case.
+- We'll mention it after the case is over.
+- We saw it, so we speak up now and fix it.
+answer: We saw it, so we speak up now and fix it.
+notes:
+  We saw it, so we speak up now and fix it.: 본 사람이 있으면 환자 안전을 위해 지금 말하고 바로잡는다.
+  Nobody saw it, so let's just keep going with the case.: 아무도 못 봤다고 덮는 것은 환자를 위험에 두는 일이다.
+  We'll mention it after the case is over.: 끝난 뒤에 말하면 오염된 필드로 수술이 이어진다.
+why: 보고하지 않으면 환자가 위험해져요. 못 본 척하자는 말에는 동조하지 않고, 끝난 뒤로 미루지도 않고 지금 말해요.
+ko: 우리가 봤으니 지금 말하고 바로잡아요
+
+=== 19 응급 신속 무균 착용
+kind: slider
+words:
+- w-crash
+- w-fast
+- w-skip
+cue: Emergency laparotomy, the team is rushing you to gown and glove.
+scale:
+- Skip the sterile steps, we're in a hurry.
+- Keep the key sterile steps, skip the rest.
+- Keep every sterile step, just move fast.
+answerAt: 2
+why: 응급이어도 무균 단계는 건너뛰지 않아요. 서두를수록 접촉 위반이 생기기 쉬우니 모든 단계를 지키면서 빠르게 하고, 위반이 생기면 바로 말해서 고쳐요. 일부만 지키자거나 아예 건너뛰자는 말은 응급에도 맞지 않아요.
+example: We move fast, but we don't skip a single sterile step.
+exKo: 빠르게 움직이되 무균 단계는 하나도 건너뛰지 않아요.
+
+kind: context
+words:
+- w-fast
+word: fast
+ko: 빠르게
+scenes:
+- who: 순회간호사에게
+  icon: me
+  en: Fast means we need to move quickly, so I'll explain how quickly I need the gown on.
+  ok: false
+  fix: Can you gown and glove me fast? I'll call out anything that touches.
+- who: 신규 간호사에게
+  icon: me
+  en: In an emergency we go fast, but we still gown and glove the clean way.
+  ok: true
+- who: 이송 직원에게
+  icon: me
+  en: This is an emergency, so I need to gown and glove fast, please stay back from the table.
+  ok: true
+why: 뜻은 셋 다 '빠르게'예요. 신규에게는 빨리 하되 깨끗하게 하라고 알려 주고 이송 직원에게는 급하다는 이유와 떨어져 있으라는 말이면 충분하지만, 응급 순간에 이미 아는 순회간호사에게 '빠르게'가 무슨 뜻인지 풀어 설명하면 그 시간이 낭비돼요. 필요한 것만 짧게 요청해요.
+
+kind: swap
+words:
+- w-fast
+- w-gown
+- w-glove
+who: 간호사 → 순회간호사 · 응급 개복
+icon: me
+before:
+- ''
+- No time for the gown right now, just glove up and let's get going.
+- ''
+options:
+- No time for the gown right now, just glove up and let's get going.
+- Be quick with my gown and gloves, and keep every step clean.
+- Gown me quickly and we'll deal with any breaks later on.
+answer: Be quick with my gown and gloves, and keep every step clean.
+notes:
+  Be quick with my gown and gloves, and keep every step clean.: 응급이어도 가운과 장갑의 단계를 모두 지키면서 빠르게 한다.
+  No time for the gown right now, just glove up and let's get going.: 가운을 건너뛰면 팔과 몸통이 비멸균으로 필드에 닿는다.
+  Gown me quickly and we'll deal with any breaks later on.: 위반은 생기는 즉시 말하고 고쳐야 하며 나중으로 미루지 않는다.
+why: 응급일수록 빨리 하라는 말이 단계를 줄이라는 말로 들리지 않게 해요. 빠르게, 그러나 모든 무균 단계를 지키라고 말해요.
+ko: 가운과 장갑을 빨리 해 주되 모든 단계는 깨끗하게 지켜 주세요
+
+=== 20 미착용자 필드 진입
+kind: slider
+words:
+- w-away
+- w-table
+- w-unsterile
+cue: A transport worker, not gowned, walks up to the sterile table to hand you a chart.
+scale:
+- Please stay back and leave it on the counter.
+- Come a little closer, but don't touch.
+- Come up to the table and set it down.
+answerAt: 0
+why: 가운을 입지 않은 사람은 멸균 필드에서 떨어져 있어야 해요. 조금만 가까이 오라는 말도 접촉할 위험을 키워요. 정중하되 분명하게 물러나 달라고 말해요.
+example: Please stay back from the table, you're not sterile.
+exKo: 테이블에서 떨어져 계세요, 멸균 상태가 아니시니까요.
+
+kind: context
+words:
+- w-sterile
+word: sterile
+ko: 멸균된
+scenes:
+- who: 이송 직원에게
+  icon: me
+  en: This area is sterile, so please stay back and don't walk past the table.
+  ok: true
+- who: 신규 간호사에게
+  icon: me
+  en: Sterile means free of germs, so only scrubbed people stand this close to the field.
+  ok: true
+- who: 순회간호사에게
+  icon: me
+  en: Sterile means free of germs, so remember that nothing unsterile can cross the field.
+  ok: false
+  fix: Please keep anything unsterile off the field.
+why: 뜻은 셋 다 '멸균된'이에요. 수술실 용어가 낯선 이송 직원에게는 어디까지 오면 안 되는지를 쉬운 말로 알려 주고 신규에게는 무슨 뜻인지부터 풀어 주지만, 매번 필드 옆에서 일하는 순회간호사에게 같은 설명을 되풀이하면 잔소리처럼 들려요. 필요한 것만 짧게 말해요.
+
+kind: swap
+words:
+- w-stop
+- w-step
+- w-table
+who: 간호사 → 가운을 입지 않은 이송 직원 · 테이블에 다가올 때
+icon: me
+before:
+- ''
+- It's fine, just don't touch the drapes.
+- ''
+options:
+- Please stop here and step back from the table.
+- It's fine, just don't touch the drapes.
+- Come in quickly and we'll sort it out afterwards.
+answer: Please stop here and step back from the table.
+notes:
+  Please stop here and step back from the table.: 가운을 입지 않은 사람은 필드에 가까이 오지 않아야 해서 바로 멈추고 물러나게 한다.
+  It's fine, just don't touch the drapes.: 만지지 않아도 가까이 오는 것만으로 필드가 위험해진다.
+  Come in quickly and we'll sort it out afterwards.: 들어온 뒤에 정리하면 이미 오염된 뒤다.
+why: 가운을 입지 않은 사람이 필드에 가까워지면 바로 멈추고 물러나게 해요. 괜찮다고 하거나 나중에 정리하자고 하지 않아요.
+ko: 여기서 멈추고 테이블에서 물러나 주세요
+

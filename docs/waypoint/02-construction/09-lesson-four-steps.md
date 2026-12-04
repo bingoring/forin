@@ -8,19 +8,47 @@ stage: 09-lesson-four-steps
 
 ## 검토 요약
 
-- **정할 것:** OR 묶음 9(or-preop-special-age·or-preop-meds)를 담은 PR #47의 머지 여부. 머지 뒤 콘텐츠 배포 묶음은 OR 1~9가 된다(운영 배포는 쌓아서 한 번에). 남은 OR 15주제
-- 이번 결과: OR 묶음 9 두 주제 한 번에 저작(Sonnet)·검토(Opus)·수정(Sonnet), keyPhrase 6문장 교체와 chunks 39문장(오너 '추천대로', Opus), 정본 합침, 독립 리뷰 반영. special-age 16.1 「Succinylcholine is drawn up and ready.」 유지 결정은 or-induction-airway에도 그대로 쓴다(README에 적음)
-- 테스트: `verify_lesson_content.py --dept or --baseline origin/master --changes changes/or`(HEAD 기준도) → 위반 0(경고 21은 이전 주제 MH·timeout), `go test ./...` → 통과, `npx jest src/theme/contentIcons.test.ts` → 9 passed, `kpcheck.py` → 63/63 ×2
-- **독립 리뷰:** 검토 A 72·59건, 검토 B 210·275건을 반영했다. 검토 B를 거치지 않은 값은 결과 검토 전에 작성자와 다른 모델(Fable)로 다시 리뷰했다: 결함 35건(CRITICAL 0·HIGH 1) 가운데 수정 30건(값 33곳), 반박 1건, 그대로 4건 — special-age 24건 중 수정 21·반박 1·그대로 2, meds 11건 중 수정 9·그대로 2. 제안과 다르게 넣은 값 4개는 같은 리뷰어로 재확인해 모두 통과. 이어서 검토 B가 직접 새로 쓴 사실문 오답(special-age 53칸·meds 90칸, 쓴 사람 말고는 아무도 읽지 않은 값)을 같은 리뷰어들에게 사실·안전으로 확인받았다: 임상 사실 오류·위해 0, 결함 9건(MEDIUM 2 — 정답 둘 9.0·13.1)을 모두 제안 값 그대로 수정(아래 「독립 리뷰」)
-- **메인 세션이 직접 고친 곳:** meds 저작 B의 「오답 둘 다 사실문」 84/106(정답만 질문·요청 꼴, 오답에만 `~답니다·~랍니다` 30회)을 검토 B 재작성으로 넘김 → 오답 어미 `~답니다·~랍니다` 30 → 0, 정답과 같은 유형의 오답이 하나도 없는 문장 meds 4·special-age 2(질문 문장 0, 최종 파일에서 메인 세션이 다시 셈). special-age 수정 뒤 오답 5곳(9.3 약 바꾸기, 12.4 감시를 한 번으로, 18.4 볼루스 결정·상대 앞 3인칭, 10.4 확인 대상 바꾸기), keyPhrase 교체 뒤 16.0 오답①(정답과 거의 같음). 결과 검토 전 점검으로 오너가 승인한 「유지」의 조건(검토 A §9)을 대조해 special-age 15.0 why에 「대리인 자격 확인·결정 능력은 의사 판단」을 보탰고, 검토 B가 쓴 meds 13.1 오답(예시를 크림·연고/간식으로 바꿔 끌어낼 정보가 바뀜)을 고쳤다
+- **정할 것:**
+  1. OR 묶음 10(or-sterile-field·or-scrub-gowning)을 담은 PR #48의 머지 여부. 머지 뒤 콘텐츠 배포 묶음은 OR 1~10이 된다(운영 배포는 쌓아서 한 번에). 남은 OR 13주제
+  2. **tagline 세 곳이 DECISIONS 2026-12-04의 기준과 어긋난다.** 그 기준은 「상대는 학습자가 이어서 묻거나 확인할 내용을 먼저 말하지 않는다」이고, sterile-field tagline 0을 독립 리뷰가 HIGH로 잡은 것과 같은 결함이다. 지금 정본에 들어가 있다.
+     - scrub-gowning 5(12-03 승인 seed 값): `I'm already gowned and gloved—hold your hand out and I'll glove you.` 상대가 이미 끼워 주겠다고 하는데, 5.0·order 5 줄 1에서 학습자가 다시 끼워 달라고 청한다. 독립 리뷰 제안 값은 `I'm already gowned and gloved—want me to glove you?`(LOW).
+     - scrub-gowning 15(12-03 승인 seed 값): `Your glove's torn—what do you need from me?` 학습자의 첫 보고(15.0·15.1 「장갑이 찢어졌어요」)를 상대가 먼저 말한다. 독립 리뷰 제안 값은 `You just pulled your hand back—what do you need from me?`(LOW, persona는 그대로).
+     - sterile-field 17: 상대가 학습자의 17.0과 같은 질문(즉시 사용 증기멸균이 되느냐)을 먼저 한다. 이번 묶음에서는 flash 용어만 바꿨고, 꼴은 이전부터 있었다. 리뷰어 값은 없다.
+     - **추천:** 5·15는 리뷰어 값으로 seed 두 건을 바꾼 뒤 머지한다(학습 카드는 바뀌지 않음). 17은 이번 묶음 전부터 있던 sterile-field tagline 7·9·18·20 점검과 함께 후속으로 고친다. 다른 선택: 셋 다 지금 값으로 머지하고 후속.
+  3. **sterile-field 상황 10의 「일상복 차림 견학자」 전제**(독립 리뷰 MEDIUM, 종합 판정이 오너 확인으로 지목, 리뷰어 기억)
+     - 미국 수술실의 제한 구역에는 수술 복장으로만 들어온다. 그런데 수업은 「물러서면 된다」로 가르치고, 10.3 오답② 「일상복 차림으로는 이 방에 들어올 수 없어요.」는 오히려 참인 규칙이다.
+     - 이 전제는 이번 묶음 전 저작 때부터 있었다(옛 tagline에도 `in street clothes`). 주제 파일에는 `street clothes` 7곳, 「일상복」 9곳이 있다.
+     - **추천:** 이번 PR에서 고친다. persona를 「수술복은 입었지만 스크럽하지 않은 견학자」로 두고, 비keyPhrase 10.3(`Unscrubbed visitors can't come this close to the field.` 꼴)·context 10·1 장면 1·slider 10·order 10 줄 2와 그 오답을 맞춘 뒤 다른 모델로 재확인한다. keyPhrase 10.0~10.2는 그대로 맞다. 다른 선택: 지금 값으로 머지하고 후속.
+- 이번 결과: 두 주제를 Sonnet이 저작하고, Opus가 검토(A‖B)하고, Sonnet이 수정했다. 오너 결정(2026-12-03 「추천대로」, 2026-12-04 「권고안대로」)에 따라 다음을 했다(Opus).
+  - scrub-gowning keyPhrase 7문장 교체, chunks 23문장 다시 자르기(sterile-field 11·scrub-gowning 12)
+  - 정본 seed 78건(scrub-gowning 57·sterile-field 21)
+  - 정본 합침, 독립 리뷰 반영
+  - **persona를 바꾼 첫 묶음**이다. 기준은 DECISIONS 2026-12-03(tagline이 학습자 대사와 겹치면 keyPhrase는 두고 seed를 고침)과 2026-12-04(persona만 바꾸는 상황도 tagline을 새 상대가 할 수 있는 말로)다.
+  - scrub-gowning 상황 5 제목은 유지했다.
+- 테스트: `verify_lesson_content.py --dept or --baseline origin/master --changes changes/or`(HEAD 기준도) → 위반 0(경고 21은 이전 주제 MH·timeout), `go test ./...` → 30개 패키지 통과, `npx jest src/theme/contentIcons.test.ts` → 9 passed, `kpcheck.py` → 63/63 ×2. gencontent 산출물(gen-or.yaml)에서 바뀐 것은 두 주제뿐이다.
+- **독립 리뷰:** 검토 A 43·46건, 검토 B 199·202건을 반영했다. 결과 검토 전에, 검토 B를 거치지 않은 값과 seed가 바뀐 상황의 값 전부, 검토 B가 쓴 사실문 오답을 작성자와 다른 모델(Fable)로 다시 리뷰했다(아래 「독립 리뷰」).
+  - scrub-gowning: 결함 32(HIGH 1) 가운데 수정 24, 그대로 3, 오너 확인 5. 제안과 다르게 넣은 값 3개는 같은 리뷰어의 재확인을 통과했다.
+  - sterile-field: 리뷰어가 안전장치에 정지되기 전에 결과 파일을 종합 판정까지 써 두었고, 오너 답대로 그 파일을 그대로 썼다. 결함 27(HIGH 1) 가운데 수정 20, 그대로 4, 오너 확인 3. 리뷰어 제안과 다르게 둔 값 7건은 Opus로 재확인해 모두 통과했다.
+  - **재확인의 범위:** sterile-field의 Opus 재확인은 메인 세션이 쓰거나 그대로 둔 값만 보았다. 리뷰어 값으로 넣은 나머지는 다시 보지 않았다.
+  - 두 리뷰 모두 임상 사실 판정의 일부는 원문을 다시 열지 않고 기억에 기댔다(파일에 「기억」으로 표시).
+- **결정 밖에서 바꾼 것(메인 세션 판단, 모두 비keyPhrase 문장이거나 사실 고침):**
+  - scrub-gowning tagline 14: 옛 14.0과 같은 문자열이라 「가운 등이 멸균」이라는 사실 오류가 남아, 새 14.0과 같은 문자열로 바꿨다(검토 A §5 S2).
+  - sterile-field 2.4: 1인칭으로 바꾸고 order 2 줄 3·why도 함께 고쳤다. 상대가 소독간호사가 되어, 옛 문장은 멸균 장갑을 낀 상대에게 비멸균 포장지를 잡아 달라는 말이 되었다.
+  - scrub-gowning 19.0: `gown and glove me`를 `help me gown up`으로 바꿨다(독립 리뷰 HIGH). 멸균이 아닌 순회간호사에게 장갑을 끼워 달라는 말이었다.
+  - scrub-gowning 18.0 decoy: 조립하면 `…and we can help just cover it up`, 곧 은폐를 돕는 말이 되어 고쳤다.
+  - sterile-field 4.4: `you`를 `we`로 바꿨다.
 - **가정(오너 확인):**
-  - keyPhrase의 ko만 고친 곳이 있다(en·chunks는 그대로): meds 12.2 「제 곁에 계세요」 → 「정신 놓지 마세요」(역할이 뒤집힌 오역), 4.0 「다른 피를 묽게 하는」 → 「피를 묽게 하는 다른 약」, 5.2, special-age 13.0·13.1(아이에게 반말)·20.0(병실 → 수술실)·17.1·16.1.
-  - meds 14.0의 환자 이름 「Mr. Hayes」(헤이스 씨)는 예시대로 썼다(오너 결정).
-  - slider 정답 칸이 special-age 4·10·7, meds 6·8·7이다(swap·context는 7·7·7). 검토 A가 약→강 축이 깨진 slider(special-age 14개·meds 6개)를 고친 결과라 칸만 옮기지 않았다.
-  - special-age 10.4는 goal 1 → 2, 15.4는 goal 2 → 1로 옮겼다(독립 리뷰).
-  - 검토 B가 판단을 넘긴 네 가지를 이렇게 정했다(meds). 선택 의문문에서 보기 하나만 바꾼 오답(1.1 「어젯밤」)은 통과, 경계 빈칸 4.2·7.0 `first`·6.2 `appointment`는 그대로, decoy의 안전 실패는 사람·환자·지연·역할을 바꾼 경우로 한정(16.1 `sepsis`는 통과), 「정답 동사를 남긴 관형절 앞 단계」 오답(잴 혈당기·뽑을 튜브 등)은 오답 쪽에 13칸·정답 쪽 0이지만 위기 문장에서 허용되는 같은 모양이 거의 이것뿐이라 남겼다(「~려고」처럼 요령이 생길 수 있는 쏠림이라 다음 손질 때 다른 꼴과 섞는다).
-  - 질문 문장의 같은 모양 오답은 묻는 항목은 그대로 두고 묻는 길만 바꾼 꼴이다(「마지막 복용 시각을 적어 두셨어요?」). 확인 대상 바꾸기로 보지 않았다.
-- 근거: `server/content/tools/wip/icu-or-rest/README.md`의 묶음 9, `server/content/tools/wip/kp-2026-12-01/BRIEF.md`·`REVIEW-fable-*.md`
+  - sterile-field keyPhrase 2.1 `Drop it onto the sterile field…`는 학습자가 여는 사람이 된 뒤로 들을 사람이 없다(독립 리뷰 LOW, 검토 A도 지적).
+  - scrub-gowning:
+    - brief 0·4(독립 리뷰 LOW — 학습자가 가르치는 쪽이라 「신규 동료에게 …안내하세요」가 맞음). tagline 5·15는 위 「정할 것」 2
+    - 6.3 keyPhrase를 순회간호사에게 하는 것(why만 보탬)
+    - 5.0 `open-glove` 용어
+  - **후속으로 넘긴 것:**
+    - sterile-field의 장면과 동떨어진 decoy 22곳과 장소 구 20.4, decoy 전용 낱말 되풀이(music·wall clock·hallway 4회, room 5회)
+    - 값은 이번 묶음에서 썼지만 같은 부류가 다른 OR 주제에도 있어 OR 전 주제 일괄 정비로 넘겼다.
+    - 재확인 결과, 넣어 조립하면 위험한 지시가 되거나 ko에 맞는 다른 문장이 되는 것은 0건이었다.
+  - 이번 묶음 전부터 있던 sterile-field tagline 7·9·18·20 점검도 후속 후보로 남긴다.
+- 근거: `server/content/tools/wip/icu-or-rest/README.md`의 OR 묶음 10, `server/content/tools/wip/kp-2026-12-03/BRIEF.md`·`REVIEW-fable-*.md`, `server/content/tools/wip/icu-or-rest/prompts/batch10/owner-decisions.md`·`tagline-sterile-field.md`
 
 상황 하나를 `단어 → 문장 → 가이드 대화 → 자유 대화` 네 단계로 배우게 하는 작업이다. 화면·서버 구현과 29개 부서 콘텐츠 생산(한 번에 저작 파이프라인)을 함께 다룬다.
 
@@ -51,17 +79,41 @@ stage: 09-lesson-four-steps
 
 운영 배포는 앞 묶음처럼 쌓아 두었다가 한 번에 한다(콘텐츠 배포 묶음 OR 1~9). 묶음 10은 새 작업 세션이 맡는다.
 
+#### 결과 승인 — OR 묶음 10, 중간 PR #48 (2026-12-04, 오너)
+
+| 질문 | 답 |
+|---|---|
+| OR 묶음 10(or-sterile-field·or-scrub-gowning)을 담은 PR #48을 머지하는가 | 승인. 오너 답 「추천대로·묶음 11 시작」(중재자가 전함). 결과를 승인하고, 「정할 것」 2·3을 추천대로 고친 뒤 머지한다 |
+| 정할 것 2: tagline 세 곳이 DECISIONS 2026-12-04의 기준과 어긋남 | 추천대로. scrub-gowning 5·15는 독립 리뷰 값으로 seed 두 건을 바꿨다(5 `I'm already gowned and gloved—want me to glove you?`, 15 `You just pulled your hand back—what do you need from me?`). sterile-field 17은 이번 PR에서 고치지 않고, 이번 묶음 전부터 있던 tagline 7·9·18·20 점검과 함께 후속으로 넘긴다 |
+| 정할 것 3: sterile-field 상황 10의 「일상복 차림 견학자」 전제 | 추천대로 이번 PR에서 고쳤다. persona.sub를 오너 표현 그대로 「수술복은 입었지만 스크럽하지 않은 견학자」로 바꾸고, keyPhrase 10.0~10.2는 그대로 둔 채 비keyPhrase 10.3(`Unscrubbed observers can't come this close to the field.`)·slider 10·context 10·1 장면 1·order 10 줄 2와 그 오답을 맞췄다. 단어 w-street는 지우고 w-observer를 태그했다. 다른 모델(Fable)로 재확인한 결과는 조건부 통과(환자 안전·사실 오류 없음)였고, 지적 넷을 재확인자 값 그대로 고쳤다: context 10·1 why를 새 장면 1에 맞춤(MEDIUM, 재확인자의 (나)안), 10.3 tag 「복장 기준」 → 「접근 규칙」, 10.3 오답①을 같은 틀로(「…마취기에 이렇게 가까이 올 수 없어요」), persona.sub를 줄이지 않음(NIT). 재확인자의 (가)안(10.3을 2인칭 `You're not scrubbed in, so you can't come this close to the field.`로)은 오너가 승인한 문형을 바꾸므로 후속 후보로 넘겼다 |
+| 검토 요약의 가정(sterile-field keyPhrase 2.1, scrub-gowning brief 0·4·6.3 keyPhrase·5.0 `open-glove`, 후속으로 넘긴 decoy 22곳) | 따로 말씀이 없어 적힌 그대로 둔다 |
+
+**검수 대상 head 9fdfb80 뒤에 바뀐 것:**
+- 정본 `server/content/nurse/topics/or.yaml`: seed(scrub-gowning tagline 5·15, sterile-field 상황 10 persona.sub)와 sterile-field 상황 10의 문장·뉘앙스·order
+- `nurse/scenarios/gen-or.yaml`·`nurse/lexicon/or.yaml`: 위 정본에서 다시 만든 결과(두 주제만 바뀜)
+- 작업 파일(`server/content/tools/wip/kp-2026-12-03/`): `_apply_canon.py`의 `seed <접미사>` 모드, `or/seed-or-scrub-gowning-r2.yaml`·`or/seed-or-sterile-field-r2.yaml`·`or/seed-or-sterile-field-r3.yaml`, `or/_owner_or-sterile-field.py`(오너 답 반영과 재확인 반영), changes 3건(「결과 검토 오너 답 반영(2026-12-04, 묶음 10)」), `REVIEW-fable-or-sterile-field.md` 끝의 재확인 기록
+- 문서: 이 문서의 승인 결과·독립 리뷰 표·진행 기록, `server/content/tools/wip/icu-or-rest/README.md`의 OR 묶음 10, rebase에 따른 커밋 해시
+- 학습 카드가 바뀐 곳은 sterile-field 상황 10뿐이다. scrub-gowning은 tagline 두 줄만 바뀌었다.
+
+운영 배포는 앞 묶음처럼 쌓아 두었다가 한 번에 한다(콘텐츠 배포 묶음 OR 1~10). 묶음 11은 중재자가 새 작업 세션으로 시작한다.
+
 ## 독립 리뷰
 
-결과 검토 전, 검토 B를 거치지 않은 값(keyPhrase 교체분, 다시 자른 chunks의 decoy·빈칸, 수정 단계에서 문장이 바뀌어 새로 쓴 필드, 메인 손질, order)을 작성자(Opus·Sonnet)와 다른 모델로 리뷰했다. 입력은 `server/content/tools/wip/kp-2026-12-01/_review_input.py`가 만든 대조표, 결과는 같은 폴더의 `REVIEW-fable-<주제>.md`다(재확인 결과는 각 파일 끝).
+결과 검토 전에 다음 값들을 작성자(Opus·Sonnet)와 다른 모델로 리뷰했다.
+
+- 검토 B를 거치지 않은 값: keyPhrase 교체분, 다시 자른 chunks의 decoy·빈칸, 수정 단계에서 문장이 바뀌어 새로 쓴 필드, order
+- seed가 바뀐 상황의 문장·뉘앙스·order 전부
+- 검토 B가 쓴 사실문 오답
+
+입력은 `server/content/tools/wip/kp-2026-12-03/_review_input.py`·`_b_authored.py`가 만든 대조표다. 결과는 같은 폴더의 `REVIEW-fable-<주제>.md`이고, 반영과 재확인 결과는 각 파일 끝에 있다.
 
 | 회차(head) | 리뷰어 | 대상 | 결함 | 수정 | 반박(근거) | 그대로 |
 |---|---|---|---|---|---|---|
-| 1114378 | Fable | or-preop-special-age 문장 42·order 6 | 24(HIGH 1·MEDIUM 6·LOW 13·NIT 4) — 16.0 decoy 반대말(음압), 16.4 오답·decoy(hold)·빈칸(우스운 오답), 10.4 보고를 기록으로, 11.4 decoy 자리 없음, order 12 줄 3↔4 | 21(값 24곳 — 동떨어진 decoy 6곳 지적 가운데 3.4·20.1만, 나머지 16.2·18.2·18.4·20.4는 위기 문장이라 대안이 없어 그대로) | 1 — 20.0 ko 「수술실」은 상황 20 room이 OR 4(리뷰어 수용) | 2(NIT 오답 길이 한두 자·9.3 오답② 사실문 — 둘 다 규칙 안) |
-| 1114378 | Fable | or-preop-meds 문장 36·order 5 | 11(MEDIUM 2·LOW 6·NIT 3) — 10.4 decoy 자리 없음, 15.2 decoy가 맞는 다른 처치 문장(a stat CBC), 18.3 정답에 덧붙인 오답, 8.3 같은 상황 오답과 같은 뜻, order 14 줄 3↔4, 4.0 ko 어순 | 9 | 0 | 2(19.2 오답① 제안 값 없음·해 없음, nuance 14·19 듣는 사람 — 범위 밖) |
-| c6c52ac·3ad1f0a | Fable(재확인) | 제안과 다르게 넣은 값 4 — special-age 12.4 오답①(V20), meds 18.3·4.0 오답①(W19), 19.2 why | 지적 없음 (Fable, 2026-12-02) | 0 | 0 | 0 |
-| 711c903 | Fable(사실 확인) | 검토 B가 쓴 special-age 사실문 오답 53칸과 15.0 why 보탠 문장 | 4(MEDIUM 1·LOW 2·NIT 1) — 9.0 오답이 정답 순서만 뒤집은 같은 계획(정답 둘), 14.3 간호사가 기록만 고침(의사 보고 빠짐), 19.0 「노인은 증상이 늦게」 과한 일반화, 15.0 why 「서류로」는 좁음 | 4 | 0 | 0 |
-| 711c903 | Fable(사실 확인) | 검토 B가 쓴 meds 사실문 오답 90칸과 13.1 새 오답·12.2 decoy | 5(MEDIUM 1·LOW 4) — 13.1 「적어 주시겠어요」는 list의 다른 번역(정답 둘), 17.3 「곧 깨요」 잘못된 안심, 2.1 당뇨약 중단 이유 일반화, 11.4 정답 행동을 품음, 12.2 decoy `with juice`(금식 환자에게 '주스로 처치') | 5 | 0 | 0 |
+| 2ec5177 | Fable | or-scrub-gowning 문장 92·뉘앙스 53·order 17, 사실문 오답 35칸, 새 tagline·persona | 32(HIGH 1·MEDIUM 8·LOW 14·seed LOW 4·NIT 5) — 19.0 순회간호사에게 장갑을 끼워 달라는 말, order 15, 15.2·12.4·17.4 오답, 17.3 decoy, 6.3 역할, 사실문 15.1·12.3 | 24(HIGH 1·MEDIUM 8·LOW 13·NIT 2 — 범위 밖 참고였던 18.0 decoy 은폐 조립 포함) | 0 | 3(NIT 5.0·5.4 ko, 12.4·6.2 빈칸) · 오너 확인 5(5.0 `open-glove`, tagline 5·15, brief 0·4) |
+| 246ccf7 | Fable(재확인) | 제안과 다르게 넣은 값 3 — 16.1 오답①, 19.0 why, 18.0 decoy | 1 — 19.0 오답②가 19.1 정답과 거의 같은 말(정답 둘) | 1(리뷰어 값) | 0 | 0 |
+| 2ec5177 | Fable | or-sterile-field 문장 52·뉘앙스 30·order 9, 사실문 오답 34칸, 제안 tagline 6(안전장치 정지 전에 완결된 파일, 오너 답으로 사용) | 27(HIGH 1·MEDIUM 7·LOW 15·NIT 4) — tagline 0이 학습자의 카트 확인을 먼저 말함, 16.4 오답(반납)·빈칸, 17.0·0.4·11.1 오답, order 4 줄 3↔4 | 20(tagline 0·4는 seed로) | 0 | 4(0.0 빈칸 — 카드 머리에 ko가 보임, 장면과 동떨어진 decoy 15곳 — 후속, NIT 2.0 ko·10·1 who) · 오너 확인 3(상황 10 평상복 전제, 2.1, tagline 17) |
+| 76a81dc | Opus(재확인 — 안전장치 정지로 같은 리뷰어를 쓰지 않음) | 리뷰어 제안과 다르게 둔 값 7 — 메인이 쓴 order 4 why·NIT ko 2, 그대로 둔 4 | 0(7건 통과) · 범위 밖 LOW 1(order 4 줄 2↔3 교환 — 리뷰어 값 줄 3이 줄 2를 가리키지 않음) · NIT 3, 고친 뒤 다시 보고 NIT 1(order 4 줄 3이 스탠드를 센다는 말로 읽힐 여지) | LOW 1·NIT 3(order 0 줄 3·order 2 줄 1 ko, order 4 줄 3 `Once what's on the stand is counted…`) — 모두 재확인자 값 | 0 | NIT 1(swap 2·2 「봉인」) · 바로잡음 — decoy 15곳은 묶음 10에서 쓴 값(이전부터 있던 것은 부류) |
+| e1d887d | Fable(재확인 — 작성자와 다른 모델) | 결과 검토 오너 답으로 고친 sterile-field 상황 10 — persona.sub, 10.3(en·ko·chunks·words·why·오답, 리뷰어 제안 `visitors`와 다른 `observers`), 단어 은행(−w-street·w-close 예문), slider 10, context 10·1 장면 1, order 10 줄 2와 상황 10의 나머지 | MEDIUM 1·LOW 3·NIT 6 — context 10·1 장면 1이 된 `Unscrubbed observers…`가 「쉬운 말로」 why와 부딪힘, 10.3 tag 「복장 기준」, 10.3 오답① 틀 다름, 「스크럽하지 않은」 중의성, persona.sub 줄임 | 4(MEDIUM은 (나)안으로 why만, LOW 2, NIT persona.sub) — 모두 재확인자 값 | 0 | LOW 1(오답②·ko 중의성 — why가 풀어 줌) · NIT 5 · (가)안 10.3 2인칭은 후속 후보 |
 
 ## 진행 기록
 
@@ -100,3 +152,17 @@ stage: 09-lesson-four-steps
 - 2026-12-02 독립 리뷰(Fable, 결과 검토 전, 검토 B를 거치지 않은 값만): special-age 24곳 반영(HIGH 16.0 decoy 음압 → mask seal, MEDIUM 16.4 오답·decoy·빈칸 push로, 10.4 오답 2·goal, 11.4 decoy, order 12 줄 4, LOW decoy 9·15.4 빈칸·goal, 3.4 오답, 사실문 둘 12.4·18.4·20.4를 같은 모양으로, order 17 줄 3 ko), 반박 1(20.0 수술실). meds 9곳 반영(10.4·15.2·5.3 decoy, 18.3·8.3 오답, order 14 줄 4, 4.0 ko 어순·오답·order·예문, 5.2·19.2 why). 반영 스크립트 `kp-2026-12-01/or/_fable_<주제>.py`(교체 스크립트 다음), goal 변경 2건은 changes에 따로 적음(V16). 제안과 다르게 넣은 값 4(12.4 V20, meds 18.3·4.0 W19, 19.2 why)를 같은 리뷰어로 재확인해 모두 통과. 정본 다시 합침, OR 위반 0(HEAD·origin/master), Go 테스트·아이콘 테스트 9/9·keyPhrase 63/63 ×2 (3ad1f0a) / 다음: README 묶음 9 기록 → 오너 결과 검토(PR #47 머지)
 - 2026-12-02 결과 검토 전 메인 점검(advisor 지적): ① 오너가 승인한 「유지」 keyPhrase의 조건(검토 A §9 K4·K5·K6)을 최종 파일에서 대조 — slider 1·13·order 1·order 15는 반영돼 있고 15.0 why만 빠져 있어 보탬 ② 검토 B가 직접 새로 쓴 값은 독립 리뷰 입력에서 빠지므로(meds는 약 260칸을 사실상 다시 씀) 사실문 오답만 뽑아(`kp-2026-12-01/_b_authored.py`) 같은 Fable 리뷰어들에게 사실·안전 확인 — 임상 오류·위해 0, 결함 9건 모두 제안 값으로 수정(`_main_final.py`), meds 13.1 오답(예시 바꾸기)은 메인이 먼저 고친 뒤 리뷰어 지적으로 다시 고침 ③ 표제 숫자를 최종 파일에서 다시 셈(오답 어미 `~답니다·~랍니다` 0, 정답과 같은 유형 오답이 없는 문장 meds 4·special-age 2) ④ `pipeline/TASK.md` B 절에 확인 질문 주제의 같은 모양 오답 꼴, README에 FDA 출처·meds 저작 B 지시문 재사용 주의. master(STATUS·pre-commit 훅만 바뀜)로 rebase한 뒤 정본 다시 합침: OR 위반 0(HEAD·origin/master), Go 테스트·아이콘 테스트 9/9·keyPhrase 63/63 ×2 (7d91ce9) / 다음: 오너 결과 검토(PR #47 머지)
 - 2026-12-02 결과 승인: 오너 「승인·묶음 10 시작」(중재자 경유, 검수 「바로 승인 가능」 head 6dbf7ea). 「승인 결과」에 기록. 머지 준비: master(9e01832, STATUS만 바뀜)로 rebase하고 진행 기록·독립 리뷰 표·승인 결과의 커밋 해시 18개를 새 해시로 맞춤. gencontent 산출물 차이 0, OR 위반 0(HEAD·origin/master), Go 테스트·아이콘 테스트 9/9·keyPhrase 63/63 ×2 / 다음: 중재자 머지(중간 PR #47), 묶음 10은 새 작업 세션
+- 2026-12-02 PR #47 머지(08dd2c0, 묶음 9). OR 정본 20주제, 남은 OR 15주제 / 다음: 묶음 10 주제 고르기
+- 2026-12-02 묶음 10 주제는 or-sterile-field(160)·or-scrub-gowning(170). 기준은 묶음 8·9와 같은 여정 순서(`nurse/themes.yaml`의 order)이고, 남은 OR 15주제 가운데 가장 앞이다(수술 전 주제 여섯 다음). 둘 다 무균 술기(멸균 필드, 손씻기·가운·장갑)라 한 묶음으로 짝이 맞는다. or-induction-airway로 넘길 결정(「Succinylcholine is drawn up and ready.」 유지)은 README 묶음 9에 그대로 남아 있음을 확인했다. 작업 브랜치 `content/2-9-or-batch10`(앱이 만든 worktree 브랜치 이름을 바꿈) / 다음: Sonnet 저작 A‖B
+- 2026-12-02 묶음 10 Sonnet 저작. 지시문은 `wip/icu-or-rest/prompts/batch10/`에 두었다(묶음 9 본보기에서 경로·장면을 바꾸고, 42상황이 모두 동료 대화라 노인·보호자 주의는 빼고, 사실·화자가 의심되는 keyPhrase 후보와 base 문장에 대 본 오답 통과·실패 예를 넣음). 두 주제 base·in이 정본과 같고 앞 묶음에서 바꾼 OR keyPhrase 69문장의 옛 문장이 없음을 확인. sterile-field A 단어 197 → 179·changes 61 (4b3e722), scrub-gowning A 단어 228 → 215·changes 69 (5e50fae). sterile-field B는 검사 통과·빈칸 27·26·26·26이지만 오답 둘 다 사실문이 55/105이고 그 상당수가 장면과 동떨어진 말, 같은 모양 쪽에도 정답과 뜻이 같은 오답·수량 덧붙이기 틀이 있어(444ab53) 묶음 9 meds처럼 다시 저작시키지 않고 Opus 검토 B에 재작성을 첫 과제로 넘김 — 이 주제의 같은 모양으로 「더 보수적인 쪽(오염 범위를 넓히거나 조건을 엄격하게)」을 안내. 합침 검사 통과·경고 0·keyPhrase 63/63 (08111aa) / 다음: sterile-field Opus 검토 A‖B, scrub-gowning 저작 B
+- 2026-12-02~03 scrub-gowning 저작 B는 검사 통과·경고 0·keyPhrase 63/63이지만 오답 둘 다 사실문이 약 48/105(저작자 어림), 같은 정책 사실문 되풀이, 장갑 크기·두께·길이만 바꾼 틀 11곳, 정답과 뜻이 겹치는 오답(0.3·3.1·16.1), 물러서기·금지를 빼는 오답(20.0·6.3)이 있어 sterile-field처럼 Opus 검토 B에 재작성을 첫 과제로 넘김 (fa64956, 지시문 b6716e2). 검토 4개를 함께 띄웠다가 사용량 한도로 모두 끊겨, 남은 중간 파일을 이어받게 해 둘씩 다시 띄움. 검토 A: sterile-field 고칠 것 43(★8, 불쾌한 조각 `chick`, 정답 둘 오답 2, 17.3 flash, keyPhrase 바꾸기 권고 0) (42c7e9c), scrub-gowning 고칠 것 46(★8, 자상 짜내기 17.1·17.4, 수술 중 폐쇄식 재착용 6.2·13.2, 가운 등 멸균 14.0·14.4, keyPhrase 바꾸기 권고 7, tagline이 학습자 첫 문장과 같은 상황 19/21 — OR 35주제 중 이 주제뿐) (b08f296). 오너 결정 요청서 (e4b7926) / 다음: 검토 B 두 개 마치기
+- 2026-12-03 keyPhrase·seed 결정: 오너 「추천대로」(중재자 경유, 요청서 e4b7926 권고 전부). ① scrub-gowning keyPhrase 바꿈 7(17.1 「Sharps injury, I'm washing it with soap and water now.」, 6.2 「Open me a new glove so someone sterile can glove me.」, 13.2 「I'll open a fresh pair, and someone sterile can glove you.」, 12.2 「With an open cut, you may need to sit this case out.」, 17.3 「Page occupational health about testing the source patient.」(goals 17도), 15.2 「I'll step back from the wound while I change.」, 19.3 「I'm gloved, ready to pass the blade.」)·나머지 유지 ② scrub-gowning seed: 상황 1·2·3·5·12는 keyPhrase를 두고 학습자 역할을 뒤집음(persona.sub·tagline·brief·goals, 5는 제목도), 나머지 tagline=학습자 대사 10상황은 tagline을 상대의 말로(6·7·15·16·17·19는 persona 성격·기분도), 9 goals 「이중 장갑 기본」 ③ sterile-field keyPhrase 전부 유지, 상황 17 tagline flash → immediate-use steam sterilization, persona.sub 6곳(0·4 순회간호사, 2·11·12 소독간호사, 10 방문자·견학자) ④ keyPhrase chunks 다시 자르기 sterile-field 11·scrub-gowning 14. persona를 바꾸는 것은 처음이라 기준을 DECISIONS 초안으로 중재자에게 보냄 / 다음: 검토 B 두 개 마치기 → Sonnet 수정 → Opus keyPhrase·seed 교체
+- 2026-12-03 검토 B 두 개 끝: sterile-field 고칠 것 199(안전 47·정답 둘 48, 오답 둘 다 사실문 55 → 12, 순서 17은 예비 세트를 먼저 묻게 — AORN 기준과 맞아 받아들임) (3b73890), scrub-gowning 고칠 것 202(안전 40·정답 둘 27, 오답 둘 다 사실문 44 → 2, 장갑 크기·두께·길이 틀 23 → 0) (43ce4a7). Sonnet 수정: sterile-field A 42+일부 1·B 199, changes 99 (76c7755), scrub-gowning A 44·B 202, changes 89 (05b263e). 두 주제 모두 keyPhrase en·chunks를 바꾸지 않았고(검토 A의 ko 고침만), 검사 통과·경고 0·keyPhrase 63/63. 수정 지시문에 검토 A의 「유지할 때 고칠 것」(sterile-field 2.1 why의 전달 주의)과 바뀔 persona 기준의 3인칭 금지를 넣음 / 다음: Opus keyPhrase·seed 교체
+- 2026-12-03 keyPhrase·seed 교체(Opus, `wip/kp-2026-12-03/`): sterile-field chunks 재절단 11·decoy 5, 비keyPhrase 2.4를 1인칭으로 고침(상대가 소독간호사가 되어, 옛 문장은 멸균 장갑을 낀 상대에게 비멸균 포장지를 잡아 달라는 말이 됨 — order 2 줄 3·why도) (f6ed716). scrub-gowning keyPhrase 7문장 교체·chunks 재절단 12·decoy 10, w-bleed 삭제, seed에 맞춰 slider 5·6·7·swap 7·order 12·15·17·19 고침, 정본에 적용할 seed 목록 57항목(old 값 정본 대조 57/57) (4fd8d90). 메인 세션이 KP en 변경 수(0·7)와 chunks 변경 수(11·19)를 따로 대조하고 새 7문장의 오답·빈칸·decoy를 판정함(안전 기준 위반 없음, 17.3 빈칸 `treating`·19.3 decoy `the clamp`·17.2 decoy는 독립 리뷰로 넘김). 정본 keyPhrases 7줄을 바꾸고 두 주제를 합침: OR 위반 0(HEAD·origin/master, 경고 21은 다른 주제), gen-or.yaml은 두 주제만 바뀜, Go 테스트·아이콘 테스트 9/9·keyPhrase 63/63 ×2 (2ec5177). 정본 seed는 아직 적용하지 않음(아래 질문 뒤 `_apply_canon.py seed`로 한 번에)
+- 2026-12-03 질문(중재자, 정본 seed 적용만 막음): tagline은 대화 화면에서 상대 캐릭터의 첫 대사로 쓰이는데(`mobile/src/app/dialogue/[id].tsx:57`, 생성 시나리오의 steps가 비어 있음), 결정 3이 persona.sub만 바꾸는 sterile-field 0·2·4·10·11·12의 tagline은 학습자 쪽 말이라 새 상대와 모순된다(예: 10의 견학자가 「필드에 너무 가까우니 물러나 달라」고 시작). 검토 A는 persona와 keyPhrase만 대조했다. 권고 A: 결정 2 (나)의 기준을 넓혀 tagline 6개를 새 상대의 말로(제안 값 `seed-or-sterile-field-taglines.yaml`), B: 승인대로 persona만. 이번 묶음 전부터 있던 sterile-field 7·9·18·20 등은 후속 과제 후보로 적음(`prompts/batch10/tagline-sterile-field.md`, 342a3ce). 상황 5 제목 질문도 답 대기 / 다음: 독립 리뷰(Fable) — 검토 B를 거치지 않은 값, seed 바뀐 상황의 문장·뉘앙스·order 전부, 검토 B가 쓴 사실문 오답
+- 2026-12-03 독립 리뷰(Fable) scrub-gowning: 조건부 통과(HIGH 1·MEDIUM 8·LOW 14·seed LOW 4·NIT 5, `REVIEW-fable-or-scrub-gowning.md`). HIGH는 19.0 `gown and glove me`(멸균이 아닌 순회간호사에게 장갑을 끼워 달라는 말) → `help me gown up`(en·ko·chunks·words, −w-glove, order 19 줄 1, 뉘앙스 19·1 fix). MEDIUM 8·LOW 13·NIT 1을 반영하고, 리뷰어가 범위 밖으로 남긴 18.0 decoy(`and we can help` → 조립하면 은폐를 돕는 말)도 `that tear in the glove,`로 고침. changes 5건은 「독립 리뷰 반영(2026-12-03, 묶음 10)」으로 따로 표시. 검사 통과·keyPhrase 63/63·OR 위반 0(HEAD·origin/master)·정본에서 바뀐 것은 이 주제뿐·Go·아이콘 9/9 (246ccf7). 제안과 다르게 넣은 값 셋(16.1 오답①·19.0 why·18.0 decoy)은 같은 리뷰어 재확인에서 통과, 리뷰어가 19.0 오답②(19.1 정답과 거의 같은 말)만 더 고치라고 해 제안 값 「…카운트는 건너뛰지 마세요」로 바꿈. 오너 확인으로 넘긴 것: tagline 5·15, brief 0·4, 6.3 keyPhrase를 순회간호사에게 하는 것, 5.0 open-glove 용어
+- 2026-12-03 정정(중재자): sterile-field 독립 리뷰는 안전장치 정지 알림만 보고 「결과 없이 끝났다」고 보고했으나, 리뷰어는 정지되기 전에 결과 파일을 끝까지 써 두었다(파일 12:24 UTC, 정지 알림 12:27 UTC, 종합 판정 「조건부 통과 — 환자 안전을 해치는 값 없음」, 제안 tagline 0·4 고침). 파일을 쓸지 다시 돌릴지는 중재자 답 대기(추천: 파일을 쓰고 제안과 다른 값만 다른 모델로 재확인). 답 전에는 지적을 반영하지 않고 파일도 커밋하지 않음. 그 파일이 제안 tagline 0·4를 고치라고 판정했으므로, tagline 질문에 맨 「A」만 오면 seed를 돌리지 않고 0·4의 값을 다시 묻는다
+- 2026-12-04 답(중재자, 오너 「세 개 모두 권고안대로」): ① scrub-gowning 상황 5 제목은 지금 제목을 유지하고 검사기·합치기 도구는 고치지 않는다(근거: 「두 번째 착용자 보조」는 장면 이름으로 읽혀 학습자가 장갑을 받는 쪽이 되어도 맞고, 역할은 persona·tagline·brief·goals로 뒤집는다. 제목을 바꾸면 V16과 합치기 스크립트가 (주제, 제목)을 상황 키로 써서 도구를 함께 고쳐야 함) ② sterile-field 0·2·4·10·11·12 tagline을 새 persona의 말로 바꾼다. 값은 제안 파일의 2·10·11·12와, 독립 리뷰가 고치라고 한 0(HIGH, 학습자의 0.1 「카트 확인」을 상대가 먼저 말해 대화가 어긋남)·4(LOW, 상태를 묻는데 첫 keyPhrase는 앞으로 할 배열)의 리뷰어 값(근거: tagline은 대화 화면에서 상대의 첫 대사이고 생성 시나리오의 steps가 비어 있음). 기준은 DECISIONS 초안으로 중재자에게 보냄 ③ sterile-field 독립 리뷰는 정지 전에 완결된 결과 파일(`REVIEW-fable-or-sterile-field.md`)을 그대로 쓰고, 리뷰어 제안과 다르게 두는 값만 Opus로 재확인한다(근거: 파일이 종합 판정까지 끝까지 쓰였고, 다시 돌리면 같은 안전장치에 다시 걸릴 수 있음) / 다음: sterile-field 리뷰 반영 → 재확인 → 정본 seed 적용
+- 2026-12-04 sterile-field 독립 리뷰 반영(오너 답대로 정지 전 결과 파일 사용): 결함 27(HIGH 1·MEDIUM 7·LOW 15·NIT 4) 가운데 수정 20(HIGH tagline 0은 seed로, MEDIUM 16.4 오답①·빈칸·17.0·0.4·11.1 오답①·order 4 줄 3·4, LOW 11 — 4.4 `you` → `we`는 changes 2건), 그대로 4(0.0 빈칸은 빈칸 카드 머리에 ko가 보여 리뷰어의 「유지」 조건에 맞음, 장면과 동떨어진 decoy 15곳, NIT 2.0 ko·10·1 who), 오너 확인 3(상황 10 평상복 전제·2.1 keyPhrase·tagline 17). 리뷰어 제안과 다르게 둔 값 7건은 Opus로 재확인해 모두 통과. 재확인자가 order 4 줄 2↔3 교환(리뷰어 값 줄 3이 줄 2를 가리키지 않음)을 찾아 줄 3·why를 그 값으로 고쳤고, 다시 본 뒤 줄 3을 `Once what's on the stand is counted…`로 한 번 더 고침. 재확인자가 바로잡은 것: decoy 15곳은 묶음 10에서 쓴 값이다(이번 묶음 전부터 있던 것은 이 부류). 같은 부류가 다른 OR 주제에도 있어 OR 전 주제 일괄 정비로 넘김(위험하거나 ko에 맞는 조립 0건, 이 주제의 범위는 22곳과 장소 구 20.4) (76a81dcf). 정본 seed 78건 적용(scrub-gowning 57·sterile-field 21, tagline 0·4는 리뷰어 값, gen-or은 두 주제만) (366a2400). 정본 다시 합침: 이 주제만 바뀌고 seed 값 유지, OR 위반 0(HEAD·origin/master), Go 테스트·아이콘 테스트 9/9·keyPhrase 63/63 ×2 (1e4da6cd) / 다음: README 묶음 10 기록 → 결과 검토(PR #48)
+- 2026-12-04 결과 승인: 오너 「추천대로·묶음 11 시작」(중재자 경유). 「승인 결과」에 기록. 추천대로 고침: scrub-gowning tagline 5·15는 독립 리뷰 값(seed r2), sterile-field 상황 10은 수술복은 입었지만 스크럽하지 않은 견학자로(persona.sub, 10.3 `Unscrubbed observers…`·slider 10·context 10·1 장면 1·order 10 줄 2, −w-street·+w-observer, changes 3), tagline 17은 후속(7·9·18·20과 함께). 정본 다시 합침 (e1d887d6). 상황 10을 다른 모델(Fable)로 재확인: 조건부 통과(안전·사실 오류 없음). MEDIUM 1(context 10·1 장면 1과 why가 부딪힘 → 재확인자의 (나)안대로 why만)·LOW 2(10.3 tag·오답①)·NIT 1(persona.sub를 오너 표현 그대로, seed r3)을 재확인자 값으로 고침. (가)안(10.3을 2인칭으로)은 오너가 승인한 문형을 바꾸므로 후속 후보로 넘김. OR 위반 0(HEAD·origin/master), 정본에서 바뀐 것은 상황 10뿐, Go 테스트·아이콘 테스트 9/9·keyPhrase 63/63 ×2 (c7ccb126)
+- 2026-12-04 머지 준비: master(2d481ee1, STATUS·DECISIONS만 바뀜)로 rebase하고 진행 기록·독립 리뷰 표·승인 결과·BRIEF의 커밋 해시 30곳을 새 해시로 맞춤. gencontent 산출물 차이 0, OR 위반 0(HEAD·origin/master), Go 테스트·아이콘 테스트 9/9·keyPhrase 63/63 ×2 / 다음: 중재자 머지(중간 PR #48), 묶음 11은 새 작업 세션

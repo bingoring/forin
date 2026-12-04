@@ -1,0 +1,168 @@
+# 문장 수정 데이터 — 키 "상황.문장"(0부터). old = 고치기 전 en(검증용). 있는 필드만 덮어쓴다.
+# distractorsKo·decoy·blank·why·tag는 새 값이 있는 곳만 적는다(없으면 B 사본 값 그대로).
+# blank는 options[0]이 정답 — 스크립트가 B 사본과 같은 칸에 정답을 놓는다.
+sentences:
+  "2.0":    # S6 chunks (구 경계)
+    old: "I'll guide you through the closed-glove technique."
+    chunks: ["I'll guide you", "through", "the closed-glove technique", "."]
+  "4.3":    # KO4 (ko만)
+    old: "Nothing on your hands past the wrist."
+    ko: 손부터 손목 너머까지 아무것도 없어야 해요.
+    distractorsKo:
+      - 손부터 손목 너머까지 물기가 없어야 해요.
+      - 손부터 손목 너머까지 정해진 소독 비누만 써요.
+  "5.4":    # S5
+    old: "I'll keep my hands out so I don't touch your skin."
+    en: "I'll keep my hands out so I don't touch your gloves."
+    ko: 손을 앞으로 내밀고 있을 테니 장갑에는 닿지 않게 할게요.
+    chunks: ["I'll keep", "my hands out", "so I don't touch", "your gloves", "."]
+    words: [w-keep, w-out, w-touch, w-glove]
+    why: so I don't touch…로 내 행동의 목적을 밝혀 상대가 안심하게 해요. 맨손이 상대의 멸균 장갑에 닿지 않게 하는 것이 이 장면의 규칙이에요.
+    distractorsKo:
+      - 손을 앞으로 내밀고 있을 테니 가운에는 닿지 않게 할게요.
+      - 손을 앞으로 내밀고 있을 테니 팔에는 닿지 않게 할게요.
+  "6.0":    # S3 (break scrub -> 물러나기)
+    old: "I felt a nick on my glove, let's break scrub and reglove me now."
+    en: "I felt a nick on my glove, so I'm stepping back to reglove now."
+    ko: 장갑에서 흠집이 느껴져서, 지금 물러나 장갑을 다시 낄게요.
+    chunks: ["I felt a nick", "on my glove,", "so I'm stepping back", "to reglove", "now", "."]
+    words: [w-feel, w-nick, w-glove, w-step, w-back, w-reglove]
+    decoy: "on my sleeve,"
+    why: I felt…, so I'm…로 이유를 먼저 말하고 바로 할 일을 이어요. stepping back과 now로 지금 필드에서 물러난다는 급함이 들려요.
+    distractorsKo:
+      - 장갑에 얼룩이 보여서, 지금 물러나 장갑을 다시 낄게요.
+      - 장갑에서 습기가 느껴져서, 지금 물러나 장갑을 다시 낄게요.
+  "6.4":    # S3
+    old: "Let's break scrub now and get a fresh pair."
+    en: "Let's step back now and get a fresh pair."
+    ko: 지금 물러나서 새 장갑을 받읍시다.
+    chunks: ["Let's step back", "now", "and get", "a fresh pair", "."]
+    words: [w-step, w-back, w-get, w-fresh, w-pair]
+    tag: 즉시 교체
+    why: Let's step back now and…로 지금 물러나고 다음 일을 같이 하자는 권유예요. get a fresh pair로 해야 할 일을 이어요.
+    distractorsKo:
+      - 지금 물러나서 새 장갑 상자를 찾읍시다.
+      - 지금 물러나서 장갑을 벗읍시다.
+  "8.0":    # S6 chunks (구 경계)
+    old: "The sleeve dragged the back table, so that arm isn't sterile anymore."
+    chunks: ["The sleeve dragged", "the back table,", "so that arm", "isn't sterile anymore", "."]
+  "10.3":   # W19 (구동사 out)
+    old: "Swap out any latex products on the field."
+    words_remove: [w-out]
+  "11.3":   # KO5 (ko만)
+    old: "We'll recover the field where you brushed it."
+    ko: 스친 자리는 저희가 다시 무균 상태로 되돌릴게요.
+    distractorsKo:
+      - 스친 자리가 어디까지였는지 저희가 짚어 볼게요.
+      - 스친 자리 둘레도 저희가 함께 살펴볼게요.
+  "12.2":   # W19 (구동사 sit … out) — keyPhrase: en·chunks 그대로, words만
+    old: "Cover it, or you may need to sit this case out."
+    words_remove: [w-out]
+  "12.4":   # S4 (덮으면 된다 -> 규정에 따라) + W19
+    old: "If you can't cover the cut, you should sit this case out."
+    en: "If the policy says no, you should sit this case out."
+    ko: 규정상 안 된다고 하면 이번 케이스는 빠지셔야 해요.
+    chunks: ["If the policy", "says no,", "you should", "sit this case out", "."]
+    words: [w-policy, w-should, w-sit, w-case]
+    why: If…, you should…로 조건에 따른 결론을 말해요. 손에 상처가 있을 때 스크럽에 들어갈 수 있는지는 규정과 담당자가 판단해요.
+    decoy: If the surgeon
+    blank:
+      answer: sit
+      options: [sit, stay, step, miss]
+    distractorsKo:
+      - 시간상 안 된다고 하면 이번 케이스는 빠지셔야 해요.
+      - 규정상 안 된다고 하면 이번 케이스는 제가 대신 들어갈게요.
+  "14.0":   # S2 (뒤쪽 멸균 삭제)
+    old: "This gown's too small to wrap fully, so let's regown before we lose the sterile back."
+    en: "This gown's too small to wrap fully, so let's regown before we go any further."
+    ko: 이 가운은 너무 작아서 완전히 감쌀 수 없으니, 더 진행하기 전에 재가운합시다.
+    chunks: ["This gown's too small", "to wrap fully,", "so let's regown", "before we go", "any further", "."]
+    words: [w-gown, w-too, w-small, w-wrap, w-fully, w-regown]
+    blank:
+      answer: regown
+      options: [regown, rescrub, retie, recount]
+    distractorsKo:
+      - 이 가운은 끈이 떨어져 나가서 완전히 감쌀 수 없으니, 더 진행하기 전에 재가운합시다.
+      - 이 가운은 너무 작으니, 더 진행하기 전에 필드에서 한 걸음 물러섭시다.
+  "14.4":   # S2
+    old: "Grab a bigger gown before we lose the sterile back again."
+    en: "Grab a bigger gown so the back wraps all the way around."
+    ko: 뒤가 끝까지 감싸지도록 더 큰 가운을 가져오세요.
+    chunks: ["Grab a bigger gown", "so the back", "wraps", "all the way around", "."]
+    words: [w-grab, w-gown, w-back, w-wrap]
+    why: Grab A so…로 가져올 것과 그 이유를 한 문장에 묶어요. wraps all the way around는 가운이 뒤까지 완전히 감싸야 한다는 뜻이에요.
+    blank:
+      answer: bigger
+      options: [bigger, thinner, cleaner, darker]
+    distractorsKo:
+      - 뒤가 끝까지 감싸지도록 가운을 하나 더 가져오세요.
+      - 앞이 끝까지 감싸지도록 더 큰 가운을 가져오세요.
+  "15.0":   # S3
+    old: "My glove just tore against the retractor, break scrub and get me a new pair now."
+    en: "My glove just tore against the retractor, I'm stepping back, get me a new pair now."
+    ko: 견인기에 장갑이 찢어졌어요, 물러날 테니 지금 새 장갑을 주세요.
+    chunks: ["My glove just tore", "against the retractor,", "I'm stepping back,", "get me", "a new pair now", "."]
+    words: [w-tear, w-glove, w-retractor, w-step, w-back, w-get, w-pair]
+    why: My glove just tore…, I'm…, get me…로 일어난 일과 물러남, 바로 필요한 것을 차례로 이어요. now로 미루지 않는다는 점을 알려요.
+    distractorsKo:
+      - 겸자에 장갑이 찢어졌어요, 물러날 테니 지금 새 장갑을 주세요.
+      - 견인기에 장갑이 젖었어요, 물러날 테니 지금 새 장갑을 주세요.
+  "15.3":   # KO1 (ko만)
+    old: "We need to document this glove breach."
+    ko: 이 장갑 파손은 기록해야 해요.
+    distractorsKo:
+      - 이 장갑 포장은 기록해야 해요.
+      - 이 장갑 제조번호는 기록해야 해요.
+  "15.4":   # KO1 (ko만)
+    old: "Let's get a fresh pair and document the breach right away."
+    ko: 새 장갑을 가져와서 바로 파손을 기록합시다.
+    distractorsKo:
+      - 새 장갑을 가져와서 바로 제조번호를 기록합시다.
+      - 새 장갑을 가져와서 바로 시각을 적읍시다.
+  "16.2":   # KO2 (ko만)
+    old: "We need source patient labs and the exposure form."
+    ko: 노출원 환자 검사와 노출 보고 양식이 필요해요.
+    distractorsKo:
+      - 노출원 환자 동의서와 노출 보고 양식이 필요해요.
+      - 제 혈액 검사와 노출 보고 양식이 필요해요.
+  "17.4":   # S1 (짜내기 -> 비누와 물로 씻기) + W19
+    old: "Let's bleed it out under water and page occupational health now."
+    en: "Let's wash it with soap and water and page occupational health now."
+    ko: 비누와 물로 씻고 지금 산업보건팀을 호출합시다.
+    chunks: ["Let's wash it", "with soap and water", "and page occupational health", "now", "."]
+    words: [w-page, w-occupational, w-health]
+    tag: 씻기와 호출
+    distractorsKo:
+      - 비누와 물로 씻고 지금 산업보건팀 번호를 찾읍시다.
+      - 비누와 물로 씻고 지금 산업보건팀을 찾아갑시다.
+  "17.1":   # W19 — keyPhrase: en·chunks 그대로, words만
+    old: "Sharps injury, I'm bleeding it out under water now."
+    words_remove: [w-out]
+  "18.0":   # S6 chunks (구 경계)
+    old: "I saw that break in technique, and we can't just cover it up."
+    chunks: ["I saw", "that break in technique,", "and we can't", "just cover it up", "."]
+  "18.1":   # W19
+    old: "That contamination has to be called out."
+    words_remove: [w-out]
+  "18.4":   # S6 chunks + W19
+    old: "I saw the contamination, so let's call it out and document it."
+    chunks: ["I saw the contamination,", "so let's", "call it out", "and document it", "."]
+    words_remove: [w-out]
+  "19.2":   # W19
+    old: "Call out any break, we're moving quick."
+    words_remove: [w-out]
+  "19.4":   # W19
+    old: "Let's move fast but call out any break right away."
+    words_remove: [w-out]
+  "20.2":   # KO6 (ko만)
+    old: "Anything you touched is now contaminated."
+    ko: 만지신 건 무엇이든 이제 오염된 거예요.
+    distractorsKo:
+      - 들고 오신 건 무엇이든 이제 오염된 거예요.
+      - 만지신 건 무엇이든 이제 교체할 거예요.
+  "20.4":   # KO6 (ko만)
+    old: "Step back now, anything you touched is contaminated."
+    ko: 지금 물러서세요, 만지신 건 오염된 거예요.
+    distractorsKo:
+      - 지금 물러서세요, 뒤쪽은 비멸균 구역이에요.
+      - 지금 물러서세요, 그 손잡이도 오염됐어요.

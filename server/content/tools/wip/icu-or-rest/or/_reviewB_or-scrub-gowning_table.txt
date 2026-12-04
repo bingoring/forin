@@ -1,0 +1,1679 @@
+
+######## S0 외과적 손씻기 절차 | persona=Olivia Brooks/신규 순회간호사/neutral
+   tagline: Start at the fingertips and work down to the elbows, one hand at a time. | brief: surgical scrub 순서를 손끝에서 팔꿈치까지 단계별로 시행하세요.
+[0.0] Start at your fingertips and work down to the elbows.  || 손끝에서 시작해서 팔꿈치까지 내려가며 씻으세요. (22)  tag=순서 안내 icon=compass goal=1
+     D1: 씻기 전에 팔 윗부분까지 반팔을 걷어 올리세요. (20)
+     D2: 손끝에서 시작해서 팔꿈치까지 문지르는 시간이 정해져요. (25)
+     why: Start at…and work down to…로 시작점과 끝점을 한 문장에 묶어 방향을 알려 줘요. 손끝에서 팔꿈치로 내려가야 오염이 위로 오르지 않아요.
+     blank slot=3
+     B  Start at your [palms] and work down to the elbows.
+     B  Start at your [wrists] and work down to the elbows.
+     B* Start at your [fingertips] and work down to the elbows.
+     B  Start at your [shoulders] and work down to the elbows.
+     chunks: Start at / your fingertips / and work down / to the elbows / .   decoy=<with warm water>
+       ~0: WITH WARM WATER your fingertips and work down to the elbows .
+       ~1: Start at WITH WARM WATER and work down to the elbows .
+       ~2: Start at your fingertips WITH WARM WATER to the elbows .
+       ~3: Start at your fingertips and work down WITH WARM WATER .
+[0.1] Keep your hands above your elbows the whole time.  || 내내 손을 팔꿈치보다 위에 두세요. (15)  tag=자세 지시 icon=shield goal=2
+     D1: 내내 손목시계는 풀어 둔 채로 계세요. (16)
+     D2: 내내 시선은 손끝에 두고 계세요. (14)
+     why: Keep A above B는 위치를 유지하라는 지시 틀이에요. the whole time으로 중간에 내리지 말라는 범위까지 정해 줘요.
+     blank slot=4
+     B  Keep your hands [below] your elbows the whole time.
+     B  Keep your hands [behind] your elbows the whole time.
+     B  Keep your hands [beyond] your elbows the whole time.
+     B* Keep your hands [above] your elbows the whole time.
+     chunks: Keep / your hands / above your elbows / the whole time / .   decoy=<under the light>
+       ~0: UNDER THE LIGHT your hands above your elbows the whole time .
+       ~1: Keep UNDER THE LIGHT above your elbows the whole time .
+       ~2: Keep your hands UNDER THE LIGHT the whole time .
+       ~3: Keep your hands above your elbows UNDER THE LIGHT .
+[0.2] Scrub each finger, then the palm, then the forearm.  || 손가락 하나하나, 그다음 손바닥, 그다음 아래팔을 문질러 씻으세요. (30)  tag=부위 순서 icon=lab goal=1
+     D1: 손 씻는 솔과 스펀지는 일회용 포장 그대로 뜯어서 바로 쓰세요. (26)
+     D2: 어느 순서와 방법으로 할지는 병원 정책과 제조사 설명서를 따르세요. (29)
+     why: then을 이어 붙이면 몸의 어느 부위가 먼저인지 순서가 들려요. 지시문은 동사 Scrub으로 바로 시작해요.
+     blank slot=2
+     B  Scrub each finger, then the palm, then the [shoulder].
+     B* Scrub each finger, then the palm, then the [forearm].
+     B  Scrub each finger, then the palm, then the [wrist].
+     B  Scrub each finger, then the palm, then the [thumb].
+     chunks: Scrub / each finger, / then the palm, / then the forearm / .   decoy=<then the faucet,>
+       ~0: THEN THE FAUCET, each finger, then the palm, then the forearm .
+       ~1: Scrub THEN THE FAUCET, then the palm, then the forearm .
+       ~2: Scrub each finger, THEN THE FAUCET, then the forearm .
+       ~3: Scrub each finger, then the palm, THEN THE FAUCET, .
+[0.3] Don't let the lather run back down onto your hands.  || 거품이 다시 손 쪽으로 흘러내리지 않게 하세요. (20)  tag=금지 지시 icon=shield goal=2
+     D1: 거품이 팔꿈치 쪽으로 흘러 떨어지는 건 괜찮아요. (21)
+     D2: 거품은 손끝부터 팔꿈치까지 만들어요. (17)
+     why: Don't let A + 동사원형은 A가 그렇게 되지 않게 막으라는 틀이에요. run back down으로 거품이 돌아오는 방향을 그려 줘요.
+     blank slot=1
+     B* Don't let the [lather] run back down onto your hands.
+     B  Don't let the [brush] run back down onto your hands.
+     B  Don't let the [sponge] run back down onto your hands.
+     B  Don't let the [cloth] run back down onto your hands.
+     chunks: Don't let / the lather / run back down / onto your hands / .   decoy=<onto your gown>
+       ~0: ONTO YOUR GOWN the lather run back down onto your hands .
+       ~1: Don't let ONTO YOUR GOWN run back down onto your hands .
+       ~2: Don't let the lather ONTO YOUR GOWN onto your hands .
+       ~3: Don't let the lather run back down ONTO YOUR GOWN .
+[0.4] We scrub one hand at a time, fingertips first.  || 한 번에 한 손씩, 손끝부터 문질러 씻어요. (18)  tag=방식 설명 icon=lab goal=1
+     D1: 한 손은 높이 든 채로 반대쪽 손만 문질러 씻어요. (20)
+     D2: 쓰는 물은 너무 뜨겁지 않게 맞춰 두어요. (17)
+     why: at a time은 한 번에 하나씩이라는 표현이고, fingertips first로 시작 위치를 덧붙여 순서를 분명히 해요.
+     blank slot=4
+     B  We scrub one hand at a time, [elbows] first.
+     B  We scrub one hand at a time, [knuckles] first.
+     B  We scrub one hand at a time, [wrists] first.
+     B* We scrub one hand at a time, [fingertips] first.
+     chunks: We scrub / one hand / at a time, / fingertips first / .   decoy=<one brush>
+       ~0: ONE BRUSH one hand at a time, fingertips first .
+       ~1: We scrub ONE BRUSH at a time, fingertips first .
+       ~2: We scrub one hand ONE BRUSH fingertips first .
+       ~3: We scrub one hand at a time, ONE BRUSH .
+  ORDER ko=외과적 손씻기 4문장 순서 | tag=대화 흐름 | why=손끝에서 팔꿈치로 시작하고, 그 손을 헹구고, 다른 손도 같은 방식으로 한 뒤, 두 손이 끝나면 물을 잠가요.
+    1. Start at your fingertips and work down to the elbows.  (손끝에서 시작해서 팔꿈치까지 내려가며 씻으세요/시작/compass)
+    2. Rinse that hand, fingertips first, and keep it up.  (그 손을 손끝부터 헹구고 위로 들고 계세요/헹굼/lab)
+    3. Do the other hand the same way.  (다른 손도 같은 방식으로 하세요/반대 손/redo)
+    4. When both hands are rinsed, turn the water off with your elbow.  (두 손을 헹구면 팔꿈치로 물을 잠그세요/마무리/check)
+    swap12: Rinse that hand, fingertips first, and keep it up. | Start at your fingertips and work down to the elbows. | Do the other hand the same way. | When both hands are rinsed, turn the water off with your elbow.
+    swap23: Start at your fingertips and work down to the elbows. | Do the other hand the same way. | Rinse that hand, fingertips first, and keep it up. | When both hands are rinsed, turn the water off with your elbow.
+    swap34: Start at your fingertips and work down to the elbows. | Rinse that hand, fingertips first, and keep it up. | When both hands are rinsed, turn the water off with your elbow. | Do the other hand the same way.
+
+######## S1 무균 가운 착용 | persona=Ethan Cole/순회간호사/neutral
+   tagline: Let me open the gown for you so you only touch the inside. | brief: 순회간호사의 도움을 받아 가운을 무균으로 착용하세요.
+[1.0] Let me open the gown for you so you only touch the inside.  || 안쪽만 만지도록 제가 가운을 열어 드릴게요. (19)  tag=가운 개봉 icon=shield goal=2
+     D1: 가운은 포장째 그대로 제가 먼저 열어 드릴게요. (20)
+     D2: 가운은 수술 방에서 제가 열어 드릴게요. (17)
+     why: so you only touch the inside로 내가 여는 이유를 밝혀요. 도와주는 사람이 겉면을 만지고 입는 사람은 안쪽만 잡아요.
+     blank slot=1
+     B* Let me open the gown for you so you only touch the [inside].
+     B  Let me open the gown for you so you only touch the [front].
+     B  Let me open the gown for you so you only touch the [neckline].
+     B  Let me open the gown for you so you only touch the [hem].
+     chunks: Let me open / the gown for you / so you only touch / the inside / .   decoy=<the drape for you>
+       ~0: THE DRAPE FOR YOU the gown for you so you only touch the inside .
+       ~1: Let me open THE DRAPE FOR YOU so you only touch the inside .
+       ~2: Let me open the gown for you THE DRAPE FOR YOU the inside .
+       ~3: Let me open the gown for you so you only touch THE DRAPE FOR YOU .
+[1.1] Hold the gown by the inside shoulder seams only.  || 가운은 안쪽 어깨 솔기만 잡으세요. (15)  tag=잡는 법 icon=shield goal=1
+     D1: 가운은 안쪽 어깨 솔기만 잡으면 펼쳐져요. (18)
+     D2: 가운은 접힌 채로 안쪽이 위를 봐요. (15)
+     why: by the inside shoulder seams only처럼 only를 끝에 두면 잡아도 되는 곳이 한 군데뿐이라는 점이 남아요.
+     blank slot=3
+     B  Hold the gown by the [front] shoulder seams only.
+     B  Hold the gown by the [top] shoulder seams only.
+     B* Hold the gown by the [inside] shoulder seams only.
+     B  Hold the gown by the [outer] shoulder seams only.
+     chunks: Hold the gown / by the inside / shoulder seams / only / .   decoy=<by the sleeve>
+       ~0: BY THE SLEEVE by the inside shoulder seams only .
+       ~1: Hold the gown BY THE SLEEVE shoulder seams only .
+       ~2: Hold the gown by the inside BY THE SLEEVE only .
+       ~3: Hold the gown by the inside shoulder seams BY THE SLEEVE .
+[1.2] Slide your arms in but stop at the cuffs.  || 팔을 밀어 넣되 소맷부리에서 멈추세요. (17)  tag=멈출 곳 icon=run goal=1
+     D1: 소맷부리는 신축성 밴드로 돼요. (14)
+     D2: 팔을 밀어 넣으면 소맷부리가 손목에 닿아요. (19)
+     why: Slide…but stop at…은 어디까지 하고 멈출지를 정해 줘요. 소맷부리에서 멈추면 손이 소매 끝 밖으로 나오지 않아요.
+     blank slot=2
+     B  Slide your arms in but stop at the [collar].
+     B* Slide your arms in but stop at the [cuffs].
+     B  Slide your arms in but stop at the [belt].
+     B  Slide your arms in but stop at the [hem].
+     chunks: Slide / your arms in / but stop / at the cuffs / .   decoy=<at the elbows>
+       ~0: AT THE ELBOWS your arms in but stop at the cuffs .
+       ~1: Slide AT THE ELBOWS but stop at the cuffs .
+       ~2: Slide your arms in AT THE ELBOWS at the cuffs .
+       ~3: Slide your arms in but stop AT THE ELBOWS .
+[1.3] I'll tie the back so you stay sterile in front.  || 앞쪽은 멸균 상태를 유지하도록 제가 뒤를 묶을게요. (22)  tag=역할 분담 icon=handshake2 goal=2
+     D1: 앞쪽은 멸균 상태를 유지하도록 제가 옆을 묶을게요. (22)
+     D2: 앞쪽은 멸균 상태를 유지하도록 제가 끈을 챙길게요. (22)
+     why: I'll tie…so you stay sterile은 내가 묶는 이유가 입는 사람의 멸균 유지라는 것을 알려 줘요.
+     blank slot=2
+     B  I'll tie the [front] so you stay sterile in front.
+     B* I'll tie the [back] so you stay sterile in front.
+     B  I'll tie the [sleeve] so you stay sterile in front.
+     B  I'll tie the [collar] so you stay sterile in front.
+     chunks: I'll tie / the back / so you stay sterile / in front / .   decoy=<the front>
+       ~0: THE FRONT the back so you stay sterile in front .
+       ~1: I'll tie THE FRONT so you stay sterile in front .
+       ~2: I'll tie the back THE FRONT in front .
+       ~3: I'll tie the back so you stay sterile THE FRONT .
+[1.4] I've got the back, you keep your hands inside.  || 뒤는 제가 맡을 테니 손은 안쪽에 두세요. (17)  tag=손 위치 icon=handshake2 goal=2
+     D1: 뒤는 제가 맡을 테니 손은 소맷부리 안에 두세요. (20)
+     D2: 앞은 제가 맡을 테니 손은 안쪽에 두세요. (17)
+     why: I've got A, you keep B로 각자 맡을 곳을 나눠 말해요. 손을 안쪽에 두라는 지시가 입는 사람의 몫이에요.
+     blank slot=3
+     B  I've got the back, you keep your hands [outside].
+     B  I've got the back, you keep your hands [forward].
+     B* I've got the back, you keep your hands [inside].
+     B  I've got the back, you keep your hands [apart].
+     chunks: I've got / the back, / you keep / your hands inside / .   decoy=<your gloves outside>
+       ~0: YOUR GLOVES OUTSIDE the back, you keep your hands inside .
+       ~1: I've got YOUR GLOVES OUTSIDE you keep your hands inside .
+       ~2: I've got the back, YOUR GLOVES OUTSIDE your hands inside .
+       ~3: I've got the back, you keep YOUR GLOVES OUTSIDE .
+  ORDER ko=무균 가운 착용 4문장 순서 | tag=대화 흐름 | why=가운을 열어 주겠다고 하고, 안쪽 솔기를 잡게 하고, 팔을 넣되 소맷부리에서 멈추게 한 뒤, 뒤를 묶겠다고 해요.
+    1. Let me open the gown for you so you only touch the inside.  (안쪽만 만지도록 가운을 열어 드릴게요/개봉/shield)
+    2. Hold it by the inside shoulder seams only.  (안쪽 어깨 솔기만 잡으세요/잡기/pushpin)
+    3. Slide your arms in, but stop at the cuffs.  (팔을 밀어 넣되 소맷부리에서 멈추세요/입기/run)
+    4. I'll tie the back so you stay sterile in front.  (앞쪽 멸균이 유지되도록 뒤를 묶을게요/묶기/handshake2)
+    swap12: Hold it by the inside shoulder seams only. | Let me open the gown for you so you only touch the inside. | Slide your arms in, but stop at the cuffs. | I'll tie the back so you stay sterile in front.
+    swap23: Let me open the gown for you so you only touch the inside. | Slide your arms in, but stop at the cuffs. | Hold it by the inside shoulder seams only. | I'll tie the back so you stay sterile in front.
+    swap34: Let me open the gown for you so you only touch the inside. | Hold it by the inside shoulder seams only. | I'll tie the back so you stay sterile in front. | Slide your arms in, but stop at the cuffs.
+
+######## S2 폐쇄식 장갑 착용 | persona=Sophia Reyes/스크럽테크/neutral
+   tagline: Keep your hands inside the cuffs and I'll guide the closed-glove technique. | brief: 소매 안에 손을 둔 채 closed gloving 기법으로 장갑을 착용하세요.
+[2.0] I'll guide you through the closed-glove technique.  || 폐쇄식 장갑 착용법을 안내해 드릴게요. (17)  tag=안내 예고 icon=handshake2 goal=2
+     D1: 폐쇄식 장갑은 입고 나서 바로 껴요. (15)
+     D2: 폐쇄식 장갑은 소매 안에서 손가락을 움직여 껴요. (21)
+     why: I'll guide you through…로 내가 옆에서 단계를 안내하겠다고 미리 말해 처음 하는 사람의 부담을 덜어요.
+     blank slot=4
+     B  I'll guide you through the [open-glove] technique.
+     B  I'll guide you through the [double-glove] technique.
+     B  I'll guide you through the [sterile-glove] technique.
+     B* I'll guide you through the [closed-glove] technique.
+     chunks: I'll guide you / through the closed-glove / technique / .   decoy=<to the glove table>
+       ~0: TO THE GLOVE TABLE through the closed-glove technique .
+       ~1: I'll guide you TO THE GLOVE TABLE technique .
+       ~2: I'll guide you through the closed-glove TO THE GLOVE TABLE .
+[2.1] Keep your fingers inside the cuff, don't push through yet.  || 손가락은 소맷부리 안에 두고 아직 밀어내지 마세요. (22)  tag=손 위치 icon=shield goal=1
+     D1: 폐쇄식은 소매 너머로 필요한 것을 잡는 데서 시작해요. (23)
+     D2: 소맷부리는 손목을 감싸는 소매의 끝부분이에요. (21)
+     why: Keep…inside the cuff는 손가락을 소맷부리 안에 두라는 지시고, don't push through yet으로 아직 하지 말 일을 짚어 줘요.
+     blank slot=1
+     B* Keep your [fingers] inside the cuff, don't push through yet.
+     B  Keep your [wrists] inside the cuff, don't push through yet.
+     B  Keep your [palms] inside the cuff, don't push through yet.
+     B  Keep your [knuckles] inside the cuff, don't push through yet.
+     chunks: Keep your fingers / inside the cuff, / don't push through / yet / .   decoy=<under the glove>
+       ~0: UNDER THE GLOVE inside the cuff, don't push through yet .
+       ~1: Keep your fingers UNDER THE GLOVE don't push through yet .
+       ~2: Keep your fingers inside the cuff, UNDER THE GLOVE yet .
+       ~3: Keep your fingers inside the cuff, don't push through UNDER THE GLOVE .
+[2.2] Grab the glove through the gown sleeve.  || 가운 소매 너머로 장갑을 잡으세요. (15)  tag=잡는 법 icon=pushpin goal=2
+     D1: 가운 소매 너머로 장갑 케이스를 잡으세요. (18)
+     D2: 가운 소매 너머로 장갑 상자를 잡으세요. (17)
+     why: Grab A through B는 B 너머로 A를 잡는다는 틀이에요. 손이 소매 밖으로 나오지 않은 채 장갑을 잡는 폐쇄식의 핵심이에요.
+     blank slot=2
+     B  Grab the [pack] through the gown sleeve.
+     B* Grab the [glove] through the gown sleeve.
+     B  Grab the [tray] through the gown sleeve.
+     B  Grab the [drape] through the gown sleeve.
+     chunks: Grab the glove / through the gown / sleeve / .   decoy=<through the drape>
+       ~0: THROUGH THE DRAPE through the gown sleeve .
+       ~1: Grab the glove THROUGH THE DRAPE sleeve .
+       ~2: Grab the glove through the gown THROUGH THE DRAPE .
+[2.3] Now work your hand into the glove and unroll the cuff.  || 이제 손을 장갑 안으로 넣고 소맷부리를 펼치세요. (21)  tag=착용 단계 icon=redo goal=2
+     D1: 장갑 소맷부리는 이미 한 번 접혀서 손에 쥐기 좋게 나와요. (24)
+     D2: 장갑 손가락 끝까지 손이 닿도록 끼워 넣어요. (19)
+     why: Now로 앞 단계가 끝난 뒤의 다음 단계라는 걸 알려요. work A into B는 손을 천천히 밀어 넣는 동작이에요.
+     blank slot=1
+     B* Now work your hand into the glove and [unroll] the cuff.
+     B  Now work your hand into the glove and [fold] the cuff.
+     B  Now work your hand into the glove and [cut] the cuff.
+     B  Now work your hand into the glove and [flip] the cuff.
+     chunks: Now work your hand / into the glove / and unroll / the cuff / .   decoy=<and fold the cuff>
+       ~0: AND FOLD THE CUFF into the glove and unroll the cuff .
+       ~1: Now work your hand AND FOLD THE CUFF and unroll the cuff .
+       ~2: Now work your hand into the glove AND FOLD THE CUFF the cuff .
+       ~3: Now work your hand into the glove and unroll AND FOLD THE CUFF .
+[2.4] Don't let your fingers show outside the cuff.  || 손가락이 소맷부리 밖으로 보이지 않게 하세요. (20)  tag=금지 지시 icon=shield goal=1
+     D1: 소맷부리는 손목 위에서 단단히 조여져요. (18)
+     D2: 끝부분은 소맷부리를 덮을 때까지 올려요. (18)
+     why: Don't let A + 동사원형으로 막아야 할 상태를 말해요. outside the cuff가 손이 나가면 안 되는 경계예요.
+     blank slot=4
+     B  Don't let your fingers show [inside] the cuff.
+     B  Don't let your fingers show [under] the cuff.
+     B  Don't let your fingers show [behind] the cuff.
+     B* Don't let your fingers show [outside] the cuff.
+     chunks: Don't let / your fingers show / outside the cuff / .   decoy=<beyond the sleeve>
+       ~0: BEYOND THE SLEEVE your fingers show outside the cuff .
+       ~1: Don't let BEYOND THE SLEEVE outside the cuff .
+       ~2: Don't let your fingers show BEYOND THE SLEEVE .
+  ORDER ko=폐쇄식 장갑 4문장 순서 | tag=대화 흐름 | why=손가락을 소맷부리 안에 두게 하고, 소매 너머로 장갑을 잡게 하고, 손을 넣어 소맷부리를 펼치게 한 뒤, 손가락이 나오지 않았는지 짚어요.
+    1. Keep your fingers inside the cuff for now.  (지금은 손가락을 소맷부리 안에 두세요/준비/shield)
+    2. Grab the glove through the gown sleeve.  (가운 소매 너머로 장갑을 잡으세요/잡기/pushpin)
+    3. Work your hand into the glove and unroll the cuff.  (손을 장갑 안으로 넣고 소맷부리를 펼치세요/착용/redo)
+    4. Check that no fingers are showing outside the cuff.  (손가락이 소맷부리 밖으로 보이지 않는지 보세요/확인/check)
+    swap12: Grab the glove through the gown sleeve. | Keep your fingers inside the cuff for now. | Work your hand into the glove and unroll the cuff. | Check that no fingers are showing outside the cuff.
+    swap23: Keep your fingers inside the cuff for now. | Work your hand into the glove and unroll the cuff. | Grab the glove through the gown sleeve. | Check that no fingers are showing outside the cuff.
+    swap34: Keep your fingers inside the cuff for now. | Grab the glove through the gown sleeve. | Check that no fingers are showing outside the cuff. | Work your hand into the glove and unroll the cuff.
+
+######## S3 손 무균 건조 | persona=Grace Park/선임 스크럽테크/neutral
+   tagline: Blot from fingertips to elbow and toss the towel before it doubles back. | brief: 무균 수건으로 손끝에서 팔꿈치 방향으로 눌러 건조하세요.
+[3.0] Blot from fingertips to elbow and toss the towel before it doubles back.  || 손끝에서 팔꿈치까지 눌러 닦고, 수건이 되돌아 닿기 전에 버리세요. (29)  tag=수건 사용 icon=lab goal=1
+     D1: 무균 수건은 접힌 채로 한 장씩 따로따로 포장되어 나와요. (24)
+     D2: 손씻기가 끝나면 싱크 옆에 놓인 수건을 한 장 바로 집어요. (24)
+     why: before it doubles back의 before가 시간 한계를 정해요. 수건이 팔꿈치에서 손 쪽으로 되돌아오면 말린 쪽이 다시 오염돼요.
+     blank slot=3
+     B  Blot from fingertips to elbow and toss the [sponge] before it doubles back.
+     B  Blot from fingertips to elbow and toss the [soap] before it doubles back.
+     B* Blot from fingertips to elbow and toss the [towel] before it doubles back.
+     B  Blot from fingertips to elbow and toss the [brush] before it doubles back.
+     chunks: Blot from fingertips / to elbow / and toss the towel / before it doubles back / .   decoy=<with the sponge>
+       ~0: WITH THE SPONGE to elbow and toss the towel before it doubles back .
+       ~1: Blot from fingertips WITH THE SPONGE and toss the towel before it doubles back .
+       ~2: Blot from fingertips to elbow WITH THE SPONGE before it doubles back .
+       ~3: Blot from fingertips to elbow and toss the towel WITH THE SPONGE .
+[3.1] Blot, don't rub, and always move toward the elbow.  || 문지르지 말고 눌러 닦으며, 항상 팔꿈치 쪽으로 움직이세요. (26)  tag=방향 지시 icon=compass goal=1
+     D1: 무균 수건은 말리는 용도로만 쓰고 다른 곳은 닦지 마세요. (24)
+     D2: 씻은 뒤 남은 물은 팔꿈치 쪽으로 저절로 흘러 떨어져도 괜찮아요. (27)
+     why: Blot, don't rub처럼 하지 말 것을 한 번 더 말하면 동작이 선명해져요. toward the elbow로 움직이는 방향을 정해요.
+     blank slot=3
+     B  Blot, don't rub, and always move toward the [wrist].
+     B  Blot, don't rub, and always move toward the [shoulder].
+     B* Blot, don't rub, and always move toward the [elbow].
+     B  Blot, don't rub, and always move toward the [palm].
+     chunks: Blot, / don't rub, / and always move / toward the elbow / .   decoy=<toward the sink>
+       ~0: TOWARD THE SINK don't rub, and always move toward the elbow .
+       ~1: Blot, TOWARD THE SINK and always move toward the elbow .
+       ~2: Blot, don't rub, TOWARD THE SINK toward the elbow .
+       ~3: Blot, don't rub, and always move TOWARD THE SINK .
+[3.2] Use one side of the towel per hand.  || 수건 한 면당 한 손만 쓰세요. (12)  tag=면 나누기 icon=redo goal=2
+     D1: 수건 한 장당 한 사람만 쓰세요. (13)
+     D2: 수건은 새 걸로 한 장 써요. (11)
+     why: Use A per B는 B마다 A를 하나씩 쓰라는 틀이에요. 한 면을 한 손에만 쓰면 한쪽 손의 세균이 다른 손으로 옮지 않아요.
+     blank slot=2
+     B  Use one [corner] of the towel per hand.
+     B* Use one [side] of the towel per hand.
+     B  Use one [fold] of the towel per hand.
+     B  Use one [edge] of the towel per hand.
+     chunks: Use one side / of the towel / per hand / .   decoy=<per person>
+       ~0: PER PERSON of the towel per hand .
+       ~1: Use one side PER PERSON per hand .
+       ~2: Use one side of the towel PER PERSON .
+[3.3] Drop the towel once you reach the elbow.  || 팔꿈치까지 도달하면 수건을 떨어뜨리세요. (19)  tag=마무리 시점 icon=check goal=2
+     D1: 수건을 떨어뜨리면 다시 줍지 말고 두세요. (18)
+     D2: 다 말린 수건은 몸 쪽으로 가져오지 마세요. (18)
+     why: Drop A once B는 B가 되는 순간 A를 하라는 틀이에요. 팔꿈치에 닿으면 수건 사용을 끝내라는 뜻이에요.
+     blank slot=4
+     B  Drop the towel once you reach the [forearm].
+     B  Drop the towel once you reach the [wrist].
+     B  Drop the towel once you reach the [palm].
+     B* Drop the towel once you reach the [elbow].
+     chunks: Drop the towel / once you reach / the elbow / .   decoy=<your sleeve>
+       ~0: YOUR SLEEVE once you reach the elbow .
+       ~1: Drop the towel YOUR SLEEVE the elbow .
+       ~2: Drop the towel once you reach YOUR SLEEVE .
+[3.4] Move from fingertips down to the elbow, never back up.  || 손끝에서 팔꿈치 쪽으로만 움직이고, 절대 다시 위로 올리지 마세요. (29)  tag=방향 지시 icon=compass goal=1
+     D1: 수건으로 말리는 방향과 순서도 병원 정책에 아주 자세히 적혀요. (27)
+     D2: 손끝을 말릴 때는 수건을 몸 앞에서 멀리 펴서 두 손으로 들어요. (26)
+     why: never back up은 다시 위로 올라가는 동작을 막는 말이에요. 말린 쪽이 아래에서 위로 돌아오면 팔꿈치의 물기와 세균이 손 쪽으로 옮겨요.
+     blank slot=1
+     B* Move from [fingertips] down to the elbow, never back up.
+     B  Move from [palms] down to the elbow, never back up.
+     B  Move from [forearm] down to the elbow, never back up.
+     B  Move from [knuckles] down to the elbow, never back up.
+     chunks: Move from fingertips / down to the elbow, / never / back up / .   decoy=<toward the wrist>
+       ~0: TOWARD THE WRIST down to the elbow, never back up .
+       ~1: Move from fingertips TOWARD THE WRIST never back up .
+       ~2: Move from fingertips down to the elbow, TOWARD THE WRIST back up .
+       ~3: Move from fingertips down to the elbow, never TOWARD THE WRIST .
+  ORDER ko=손 무균 건조 4문장 순서 | tag=대화 흐름 | why=수건으로 첫 손을 말리고, 다른 면으로 둘째 손을 시작하고, 팔꿈치 방향으로만 움직이며, 둘째 팔꿈치까지 마르면 수건을 버려요.
+    1. Grab the sterile towel and blot your first hand dry.  (무균 수건으로 첫 손을 눌러 말리세요/첫 손/lab)
+    2. Switch to the other side of the towel for the second hand.  (둘째 손은 수건의 다른 면을 쓰세요/둘째 손/redo)
+    3. Blot it toward the elbow and don't go back up.  (팔꿈치 쪽으로만 닦고 다시 올라가지 마세요/방향/compass)
+    4. Drop the towel once the second elbow is dry.  (둘째 팔꿈치가 마르면 수건을 버리세요/버리기/check)
+    swap12: Switch to the other side of the towel for the second hand. | Grab the sterile towel and blot your first hand dry. | Blot it toward the elbow and don't go back up. | Drop the towel once the second elbow is dry.
+    swap23: Grab the sterile towel and blot your first hand dry. | Blot it toward the elbow and don't go back up. | Switch to the other side of the towel for the second hand. | Drop the towel once the second elbow is dry.
+    swap34: Grab the sterile towel and blot your first hand dry. | Switch to the other side of the towel for the second hand. | Drop the towel once the second elbow is dry. | Blot it toward the elbow and don't go back up.
+
+######## S4 손톱·장신구 제거 | persona=Chloe Nguyen/신규 간호사/neutral
+   tagline: Rings, watch, and polish all come off before you touch the sink. | brief: 착용 전 손톱과 장신구를 제거해 무균 준비를 하세요.
+[4.0] Rings, watch, and polish all come off before you touch the sink.  || 반지, 시계, 매니큐어는 싱크대를 만지기 전에 다 빼세요. (25)  tag=제거 목록 icon=pushpin goal=1
+     D1: 장신구는 사물함에 넣어 두고 열쇠를 꼭 챙기세요. (21)
+     D2: 스크럽 싱크는 탈의실을 지나서 복도 끝에 바로 보여요. (23)
+     why: all come off before…는 모두 빼는 시점을 말해요. 나열한 물건(반지·시계·매니큐어)이 손씻기 앞의 준비 목록이에요.
+     blank slot=2
+     B  Rings, [pager], and polish all come off before you touch the sink.
+     B* Rings, [watch], and polish all come off before you touch the sink.
+     B  Rings, [scarf], and polish all come off before you touch the sink.
+     B  Rings, [shoes], and polish all come off before you touch the sink.
+     chunks: Rings, watch, / and polish / all come off / before you touch / the sink / .   decoy=<or a pager>
+       ~0: OR A PAGER and polish all come off before you touch the sink .
+       ~1: Rings, watch, OR A PAGER all come off before you touch the sink .
+       ~2: Rings, watch, and polish OR A PAGER before you touch the sink .
+       ~3: Rings, watch, and polish all come off OR A PAGER the sink .
+       ~4: Rings, watch, and polish all come off before you touch OR A PAGER .
+[4.1] Take off your ring and watch before scrubbing.  || 손 씻기 전에 반지와 시계를 빼세요. (15)  tag=시점 지시 icon=calendar goal=1
+     D1: 반지와 시계는 사물함에 넣고 오세요. (16)
+     D2: 손 씻은 뒤에는 반지를 다시 끼지 마세요. (17)
+     why: before scrubbing으로 손씻기보다 앞서 할 일이라는 순서를 알려요. 손에 있는 것을 먼저 빼야 씻을 때 피부가 닿아요.
+     blank slot=1
+     B* Take off your [ring] and watch before scrubbing.
+     B  Take off your [lanyard] and watch before scrubbing.
+     B  Take off your [glasses] and watch before scrubbing.
+     B  Take off your [badge] and watch before scrubbing.
+     chunks: Take off / your ring and watch / before scrubbing / .   decoy=<your jacket and badge>
+       ~0: YOUR JACKET AND BADGE your ring and watch before scrubbing .
+       ~1: Take off YOUR JACKET AND BADGE before scrubbing .
+       ~2: Take off your ring and watch YOUR JACKET AND BADGE .
+[4.2] Nails need to be short with no polish or gel.  || 손톱은 짧아야 하고 매니큐어나 젤도 없어야 해요. (21)  tag=손톱 기준 icon=check goal=2
+     D1: 손톱 밑은 일회용 손톱 솔로 따로 한 번 더 문질러요. (21)
+     D2: 손톱 밑은 스크럽 솔의 손톱 쪽으로 씻어요. (18)
+     why: Nails need to be…with no…는 손톱이 갖출 조건과 없어야 할 것을 한 문장에 담아요.
+     blank slot=4
+     B  Nails need to be [long] with no polish or gel.
+     B  Nails need to be [wide] with no polish or gel.
+     B  Nails need to be [dark] with no polish or gel.
+     B* Nails need to be [short] with no polish or gel.
+     chunks: Nails need to be / short / with no polish / or gel / .   decoy=<with no cuts>
+       ~0: WITH NO CUTS short with no polish or gel .
+       ~1: Nails need to be WITH NO CUTS with no polish or gel .
+       ~2: Nails need to be short WITH NO CUTS or gel .
+       ~3: Nails need to be short with no polish WITH NO CUTS .
+[4.3] Nothing on your hands past the wrist.  || 손목 위쪽으로는 아무것도 없어야 해요. (17)  tag=범위 설명 icon=shield goal=2
+     D1: 손목시계가 없어도 시간은 수술방 시계로 봐요. (20)
+     D2: 손에는 정해진 소독 비누와 솔만 써요. (16)
+     why: Nothing on…past the wrist로 아무것도 없어야 하는 범위를 정해요. 시계 같은 물건이 손목에 남으면 그 아래 피부를 씻기 어려워요.
+     blank slot=3
+     B  Nothing on your hands past the [elbow].
+     B  Nothing on your hands past the [knuckle].
+     B* Nothing on your hands past the [wrist].
+     B  Nothing on your hands past the [palm].
+     chunks: Nothing / on your hands / past the wrist / .   decoy=<before the sink>
+       ~0: BEFORE THE SINK on your hands past the wrist .
+       ~1: Nothing BEFORE THE SINK past the wrist .
+       ~2: Nothing on your hands BEFORE THE SINK .
+[4.4] Please take off your ring before you come to the sink.  || 싱크대로 오기 전에 반지를 빼 주세요. (16)  tag=정중한 요청 icon=handshake2 goal=1
+     D1: 반지는 상자에 담아 사물함에 넣어 주세요. (18)
+     D2: 싱크대로 오기 전에 모자를 써 주세요. (16)
+     why: Please로 시작하면 동료에게도 부드러운 요청이 돼요. before you come to the sink로 반지를 빼야 할 때를 정해요.
+     blank slot=1
+     B* Please take off your ring before you come to the [sink].
+     B  Please take off your ring before you come to the [desk].
+     B  Please take off your ring before you come to the [door].
+     B  Please take off your ring before you come to the [locker].
+     chunks: Please take off / your ring / before you come / to the sink / .   decoy=<to the cart>
+       ~0: TO THE CART your ring before you come to the sink .
+       ~1: Please take off TO THE CART before you come to the sink .
+       ~2: Please take off your ring TO THE CART to the sink .
+       ~3: Please take off your ring before you come TO THE CART .
+  ORDER ko=손톱·장신구 제거 4문장 순서 | tag=대화 흐름 | why=반지와 시계를 빼고, 반지를 뺀 상태로 손톱을 확인하고, 두 확인 뒤에 손목 위쪽을 살피고, 싱크대로 가서 손씻기를 시작해요.
+    1. Take off your ring and watch before you leave the locker area.  (사물함 구역을 떠나기 전에 반지와 시계를 빼세요/제거/pushpin)
+    2. With the ring off, check that your nails are short with no polish or gel.  (반지를 뺀 상태로 손톱이 짧고 매니큐어나 젤이 없는지 보세요/손톱/check)
+    3. After both checks, make sure nothing is left past the wrist.  (두 확인이 끝나면 손목 위쪽에 남은 게 없는지 보세요/점검/magnify)
+    4. Then walk to the sink and start your scrub.  (그다음 싱크대로 가서 손씻기를 시작하세요/시작/compass)
+    swap12: With the ring off, check that your nails are short with no polish or gel. | Take off your ring and watch before you leave the locker area. | After both checks, make sure nothing is left past the wrist. | Then walk to the sink and start your scrub.
+    swap23: Take off your ring and watch before you leave the locker area. | After both checks, make sure nothing is left past the wrist. | With the ring off, check that your nails are short with no polish or gel. | Then walk to the sink and start your scrub.
+    swap34: Take off your ring and watch before you leave the locker area. | With the ring off, check that your nails are short with no polish or gel. | Then walk to the sink and start your scrub. | After both checks, make sure nothing is left past the wrist.
+
+######## S5 두 번째 착용자 보조 | persona=Mason Ford/스크럽테크/neutral
+   tagline: You're already sterile, so open-glove me while I keep my hands out. | brief: 이미 무균인 동료가 두 번째 착용자에게 개방식 장갑을 끼워 주도록 보조하세요.
+[5.0] You're already sterile, so open-glove me while I keep my hands out.  || 이미 멸균 상태시니, 제가 손을 밖에 두는 동안 개방식으로 장갑을 끼워 주세요. (33)  tag=도움 요청 icon=handshake2 goal=1
+     D1: 이미 멸균 상태시니, 겉 장갑 상자는 순회간호사가 대신 열어 줄 거예요. (30)
+     D2: 이미 멸균 상태시니, 제가 장갑 크기를 알려 드릴 테니 골라 주세요. (28)
+     why: You're already sterile이라고 이유를 먼저 밝히고 so로 요청을 이어요. 멸균 상태인 사람만 두 번째 착용자의 장갑을 만질 수 있어요.
+     blank slot=2
+     B  You're already sterile, so open-glove me [until] I keep my hands out.
+     B* You're already sterile, so open-glove me [while] I keep my hands out.
+     B  You're already sterile, so open-glove me [unless] I keep my hands out.
+     B  You're already sterile, so open-glove me [before] I keep my hands out.
+     chunks: You're already sterile, / so open-glove me / while I keep / my hands out / .   decoy=<so check my glove size>
+       ~0: SO CHECK MY GLOVE SIZE so open-glove me while I keep my hands out .
+       ~1: You're already sterile, SO CHECK MY GLOVE SIZE while I keep my hands out .
+       ~2: You're already sterile, so open-glove me SO CHECK MY GLOVE SIZE my hands out .
+       ~3: You're already sterile, so open-glove me while I keep SO CHECK MY GLOVE SIZE .
+[5.1] Hold the glove open with your fingers under the cuff.  || 손가락을 소맷부리 아래에 두고 장갑을 벌려 잡아 주세요. (24)  tag=손 위치 icon=pushpin goal=1
+     D1: 장갑은 소맷부리 위로 잘 덮이는 걸로 골라 주세요. (21)
+     D2: 장갑을 벌려 잡기 전에 장갑 크기를 한 번 더 알려 주세요. (23)
+     why: Hold A open은 A를 벌려 잡는다는 표현이에요. with your fingers under the cuff로 손이 닿아도 되는 곳을 정해 줘요.
+     blank slot=3
+     B  Hold the glove [closed] with your fingers under the cuff.
+     B  Hold the glove [flat] with your fingers under the cuff.
+     B* Hold the glove [open] with your fingers under the cuff.
+     B  Hold the glove [folded] with your fingers under the cuff.
+     chunks: Hold / the glove open / with your fingers / under the cuff / .   decoy=<by the sleeve>
+       ~0: BY THE SLEEVE the glove open with your fingers under the cuff .
+       ~1: Hold BY THE SLEEVE with your fingers under the cuff .
+       ~2: Hold the glove open BY THE SLEEVE under the cuff .
+       ~3: Hold the glove open with your fingers BY THE SLEEVE .
+[5.2] I'll drop my hand straight in, don't touch my skin.  || 손을 곧바로 넣을 테니 제 피부는 만지지 마세요. (20)  tag=금지 지시 icon=shield goal=2
+     D1: 손을 곧바로 넣을 테니 소맷부리를 벌려 잡아 주세요. (22)
+     D2: 손을 곧바로 넣을 테니 벌린 손은 그대로 계세요. (20)
+     why: I'll…, don't…처럼 내가 할 일과 상대가 하지 말 일을 한 문장에 나란히 말해요. 서로 닿으면 안 되는 것을 미리 정해 줘요.
+     blank slot=4
+     B  I'll drop my hand straight in, don't touch my [cuff].
+     B  I'll drop my hand straight in, don't touch my [stool].
+     B  I'll drop my hand straight in, don't touch my [tray].
+     B* I'll drop my hand straight in, don't touch my [skin].
+     chunks: I'll drop my hand / straight in, / don't touch / my skin / .   decoy=<right here>
+       ~0: RIGHT HERE straight in, don't touch my skin .
+       ~1: I'll drop my hand RIGHT HERE don't touch my skin .
+       ~2: I'll drop my hand straight in, RIGHT HERE my skin .
+       ~3: I'll drop my hand straight in, don't touch RIGHT HERE .
+[5.3] Now stretch the cuff over my gown sleeve.  || 이제 소맷부리를 제 가운 소매 위로 늘려 주세요. (20)  tag=착용 단계 icon=redo goal=1
+     D1: 이제 손가락 쪽을 제 손가락에 맞춰 주세요. (18)
+     D2: 이제 제 손 크기에 맞는지 한 번 더 봐 주세요. (18)
+     why: Now로 앞 단계 뒤의 다음 단계라는 걸 알려요. stretch A over B는 B를 덮도록 A를 늘리는 동작이에요.
+     blank slot=4
+     B  Now stretch the cuff over my gown [collar].
+     B  Now stretch the cuff over my gown [pocket].
+     B  Now stretch the cuff over my gown [hem].
+     B* Now stretch the cuff over my gown [sleeve].
+     chunks: Now stretch / the cuff / over my gown / sleeve / .   decoy=<under my gown>
+       ~0: UNDER MY GOWN the cuff over my gown sleeve .
+       ~1: Now stretch UNDER MY GOWN over my gown sleeve .
+       ~2: Now stretch the cuff UNDER MY GOWN sleeve .
+       ~3: Now stretch the cuff over my gown UNDER MY GOWN .
+[5.4] I'll keep my hands out so I don't touch your skin.  || 제가 손을 밖에 둘 테니 당신 피부를 만지지 않을게요. (22)  tag=상호 약속 icon=handshake2 goal=2
+     D1: 제가 손을 밖에 둘 테니 당신은 손끝만 보세요. (19)
+     D2: 제가 손을 밖에 둘 테니 뚜껑은 꼭 닫아 주세요. (19)
+     why: so I don't touch…로 내 행동의 목적을 밝혀 상대가 안심하게 해요. 두 사람이 서로 닿지 않는 것이 이 장면의 규칙이에요.
+     blank slot=2
+     B  I'll keep my [elbows] out so I don't touch your skin.
+     B* I'll keep my [hands] out so I don't touch your skin.
+     B  I'll keep my [sleeves] out so I don't touch your skin.
+     B  I'll keep my [pockets] out so I don't touch your skin.
+     chunks: I'll keep / my hands out / so I don't touch / your skin / .   decoy=<so we both stay dry>
+       ~0: SO WE BOTH STAY DRY my hands out so I don't touch your skin .
+       ~1: I'll keep SO WE BOTH STAY DRY so I don't touch your skin .
+       ~2: I'll keep my hands out SO WE BOTH STAY DRY your skin .
+       ~3: I'll keep my hands out so I don't touch SO WE BOTH STAY DRY .
+  ORDER ko=두 번째 착용자 보조 4문장 순서 | tag=대화 흐름 | why=멸균 상태인 사람이 도와 달라는 말에 응하고, 장갑을 벌려 잡고, 상대가 손을 넣고, 소맷부리를 가운 소매 위로 늘려요.
+    1. You're already sterile, so please open-glove me.  (이미 멸균 상태시니 개방식으로 장갑을 끼워 주세요/요청/handshake2)
+    2. Hold the glove open with your fingers under the cuff.  (소맷부리 아래 손가락으로 장갑을 벌려 잡아 주세요/벌리기/pushpin)
+    3. I'll drop my hand in, so don't touch my skin.  (손을 넣을 테니 제 피부는 만지지 마세요/넣기/shield)
+    4. Now stretch the cuff over my gown sleeve.  (이제 소맷부리를 제 가운 소매 위로 늘려 주세요/마무리/redo)
+    swap12: Hold the glove open with your fingers under the cuff. | You're already sterile, so please open-glove me. | I'll drop my hand in, so don't touch my skin. | Now stretch the cuff over my gown sleeve.
+    swap23: You're already sterile, so please open-glove me. | I'll drop my hand in, so don't touch my skin. | Hold the glove open with your fingers under the cuff. | Now stretch the cuff over my gown sleeve.
+    swap34: You're already sterile, so please open-glove me. | Hold the glove open with your fingers under the cuff. | Now stretch the cuff over my gown sleeve. | I'll drop my hand in, so don't touch my skin.
+
+######## S6 장갑 천공 발견 | persona=Ava Bennett/스크럽테크/neutral
+   tagline: I felt a nick on my glove, let's break scrub and reglove me now. | brief: 착용 중 장갑 손상을 발견하면 즉시 교체하도록 대응하세요.
+[6.0] I felt a nick on my glove, let's break scrub and reglove me now.  || 장갑에서 흠집이 느껴져서요, 지금 스크럽을 중단하고 장갑을 다시 끼워 주세요. (34)  tag=즉시 교체 icon=siren goal=1
+     D1: 장갑에서 흠집이 느껴져서요, 지금 스크럽을 중단하고 새 장갑을 챙겨 주세요. (33)
+     D2: 장갑에서 흠집이 느껴져서요, 지금 스크럽을 중단하고 큰 장갑을 열어 주세요. (33)
+     why: I felt…, let's…로 이유를 먼저 말하고 바로 할 일을 이어요. break scrub과 now로 지금 멈추라는 급함이 들려요.
+     blank slot=1
+     B* I felt a [nick] on my glove, let's break scrub and reglove me now.
+     B  I felt a [stain] on my glove, let's break scrub and reglove me now.
+     B  I felt a [wrinkle] on my glove, let's break scrub and reglove me now.
+     B  I felt a [label] on my glove, let's break scrub and reglove me now.
+     chunks: I felt a nick / on my glove, / let's break scrub / and reglove me / now / .   decoy=<and open a new gown>
+       ~0: AND OPEN A NEW GOWN on my glove, let's break scrub and reglove me now .
+       ~1: I felt a nick AND OPEN A NEW GOWN let's break scrub and reglove me now .
+       ~2: I felt a nick on my glove, AND OPEN A NEW GOWN and reglove me now .
+       ~3: I felt a nick on my glove, let's break scrub AND OPEN A NEW GOWN now .
+       ~4: I felt a nick on my glove, let's break scrub and reglove me AND OPEN A NEW GOWN .
+[6.1] I think my glove is compromised, I need a fresh pair.  || 장갑이 손상된 것 같아서 새 장갑이 필요해요. (19)  tag=교체 요청 icon=siren goal=1
+     D1: 장갑이 손상된 것 같아서 두꺼운 장갑이 필요해요. (21)
+     D2: 장갑이 손상된 것 같아서 긴 장갑이 필요해요. (19)
+     why: I think…, I need…로 의심을 말하고 필요한 것을 바로 요청해요. compromised는 막이 손상돼 믿을 수 없다는 뜻이에요.
+     blank slot=3
+     B  I think my glove is [stretched], I need a fresh pair.
+     B  I think my glove is [sticky], I need a fresh pair.
+     B* I think my glove is [compromised], I need a fresh pair.
+     B  I think my glove is [dusty], I need a fresh pair.
+     chunks: I think / my glove is compromised, / I need / a fresh pair / .   decoy=<a spare gown>
+       ~0: A SPARE GOWN my glove is compromised, I need a fresh pair .
+       ~1: I think A SPARE GOWN I need a fresh pair .
+       ~2: I think my glove is compromised, A SPARE GOWN a fresh pair .
+       ~3: I think my glove is compromised, I need A SPARE GOWN .
+[6.2] Open me a new glove and I'll reglove closed.  || 새 장갑을 열어 주시면 폐쇄식으로 다시 낄게요. (20)  tag=폐쇄식 재착용 icon=redo goal=1
+     D1: 새 장갑 상자는 필드 밖에서 열어 주세요. (17)
+     D2: 새 장갑은 작은 탁자 위에 놓아 두었어요. (17)
+     why: Open me A and I'll…로 상대가 할 일과 내가 할 일을 이어 말해요. closed는 폐쇄식으로 다시 낀다는 방식이에요.
+     blank slot=3
+     B  Open me a new glove and I'll reglove [open].
+     B  Open me a new glove and I'll reglove [alone].
+     B* Open me a new glove and I'll reglove [closed].
+     B  Open me a new glove and I'll reglove [twice].
+     chunks: Open me / a new glove / and I'll reglove / closed / .   decoy=<a second gown>
+       ~0: A SECOND GOWN a new glove and I'll reglove closed .
+       ~1: Open me A SECOND GOWN and I'll reglove closed .
+       ~2: Open me a new glove A SECOND GOWN closed .
+       ~3: Open me a new glove and I'll reglove A SECOND GOWN .
+[6.3] Don't touch the field until I'm regloved.  || 제가 장갑을 다시 낄 때까지 필드를 만지지 마세요. (21)  tag=금지 지시 icon=shield goal=2
+     D1: 제가 장갑을 다시 끼는 동안 필드는 덮어 놓으세요. (21)
+     D2: 제가 장갑을 다시 끼면 필드로 돌아갈게요. (18)
+     why: Don't touch A until B로 B가 끝나기까지의 금지를 말해요. 새 장갑을 끼기 전까지는 필드에 손이 닿으면 안 돼요.
+     blank slot=2
+     B  Don't touch the field until I'm [gowned].
+     B* Don't touch the field until I'm [regloved].
+     B  Don't touch the field until I'm [scrubbed].
+     B  Don't touch the field until I'm [seated].
+     chunks: Don't touch / the field / until I'm / regloved / .   decoy=<for the count>
+       ~0: FOR THE COUNT the field until I'm regloved .
+       ~1: Don't touch FOR THE COUNT until I'm regloved .
+       ~2: Don't touch the field FOR THE COUNT regloved .
+       ~3: Don't touch the field until I'm FOR THE COUNT .
+[6.4] Let's break scrub now and get a fresh pair.  || 지금 스크럽을 중단하고 새 장갑을 가져옵시다. (20)  tag=즉시 중단 icon=siren goal=1
+     D1: 지금 스크럽을 중단하고 짧은 장갑을 가져옵시다. (21)
+     D2: 지금 스크럽을 중단하고 지시제 장갑을 가져옵시다. (22)
+     why: Let's break scrub now and…로 지금 멈추고 다음 일을 같이 하자는 권유예요. get a fresh pair로 해야 할 일을 이어요.
+     blank slot=1
+     B* Let's break scrub now and get a [fresh] pair.
+     B  Let's break scrub now and get a [used] pair.
+     B  Let's break scrub now and get a [torn] pair.
+     B  Let's break scrub now and get a [wet] pair.
+     chunks: Let's break scrub / now / and get / a fresh pair / .   decoy=<and get a drape>
+       ~0: AND GET A DRAPE now and get a fresh pair .
+       ~1: Let's break scrub AND GET A DRAPE and get a fresh pair .
+       ~2: Let's break scrub now AND GET A DRAPE a fresh pair .
+       ~3: Let's break scrub now and get AND GET A DRAPE .
+  ORDER ko=장갑 천공 발견 4문장 순서 | tag=대화 흐름 | why=손상 의심을 알리며 새 장갑을 요청하고, 새 장갑을 열어 달라고 하고, 필드를 만지지 말라고 하고, 다시 낀 뒤에 필드로 돌아가요.
+    1. I think my glove is compromised, I need a fresh pair.  (장갑이 손상된 것 같아서 새 장갑이 필요해요/알림/siren)
+    2. Open me a new glove and I'll reglove closed.  (새 장갑을 열어 주시면 폐쇄식으로 다시 낄게요/요청/redo)
+    3. Don't touch the field until I'm regloved.  (제가 다시 낄 때까지 필드를 만지지 마세요/금지/shield)
+    4. Okay, I'm regloved, so we can go back to the field.  (다시 끼었으니 필드로 돌아가도 돼요/복귀/check)
+    swap12: Open me a new glove and I'll reglove closed. | I think my glove is compromised, I need a fresh pair. | Don't touch the field until I'm regloved. | Okay, I'm regloved, so we can go back to the field.
+    swap23: I think my glove is compromised, I need a fresh pair. | Don't touch the field until I'm regloved. | Open me a new glove and I'll reglove closed. | Okay, I'm regloved, so we can go back to the field.
+    swap34: I think my glove is compromised, I need a fresh pair. | Open me a new glove and I'll reglove closed. | Okay, I'm regloved, so we can go back to the field. | Don't touch the field until I'm regloved.
+
+######## S7 손씻기 중 오염 재시작 | persona=Liam Scott/동료 간호사/neutral
+   tagline: My hand brushed the faucet, so I'm starting the whole scrub over. | brief: scrub 중 오염이 발생하면 처음부터 다시 시작하도록 판단하세요.
+[7.0] My hand brushed the faucet, so I'm starting the whole scrub over.  || 손이 수도꼭지에 스쳐서 스크럽을 처음부터 다시 시작할게요. (26)  tag=재시작 선언 icon=redo goal=1
+     D1: 손이 벽에 스쳐서 스크럽을 처음부터 다시 시작할게요. (23)
+     D2: 손이 문손잡이에 스쳐서 스크럽을 처음부터 다시 시작할게요. (26)
+     why: My hand brushed A, so I'm…으로 원인을 먼저 말하고 so로 결과를 이어요. over는 처음부터 다시라는 뜻이에요.
+     blank slot=4
+     B  My hand brushed the [soap], so I'm starting the whole scrub over.
+     B  My hand brushed the [pipe], so I'm starting the whole scrub over.
+     B  My hand brushed the [tile], so I'm starting the whole scrub over.
+     B* My hand brushed the [faucet], so I'm starting the whole scrub over.
+     chunks: My hand brushed / the faucet, / so I'm starting / the whole scrub / over / .   decoy=<the soap dish>
+       ~0: THE SOAP DISH the faucet, so I'm starting the whole scrub over .
+       ~1: My hand brushed THE SOAP DISH so I'm starting the whole scrub over .
+       ~2: My hand brushed the faucet, THE SOAP DISH the whole scrub over .
+       ~3: My hand brushed the faucet, so I'm starting THE SOAP DISH over .
+       ~4: My hand brushed the faucet, so I'm starting the whole scrub THE SOAP DISH .
+[7.1] I touched the sink, that counts as contaminated.  || 싱크대를 만졌으니 그건 오염된 걸로 칩니다. (19)  tag=오염 판정 icon=siren goal=1
+     D1: 싱크대 선반의 일회용 솔을 하나 뜯어 써요. (18)
+     D2: 싱크대 가장자리는 소독 구역 밖이에요. (17)
+     why: that counts as…는 어떤 접촉을 어떻게 취급하는지 기준을 말해요. 싱크대는 멸균 구역이 아니라서 닿으면 오염이에요.
+     blank slot=3
+     B  I [washed] the sink, that counts as contaminated.
+     B  I [filled] the sink, that counts as contaminated.
+     B* I [touched] the sink, that counts as contaminated.
+     B  I [cleaned] the sink, that counts as contaminated.
+     chunks: I touched the sink, / that counts / as contaminated / .   decoy=<as a break>
+       ~0: AS A BREAK that counts as contaminated .
+       ~1: I touched the sink, AS A BREAK as contaminated .
+       ~2: I touched the sink, that counts AS A BREAK .
+[7.2] There's no shortcut, I have to restart the scrub.  || 지름길은 없어요, 스크럽을 재시작해야 해요. (20)  tag=재시작 이유 icon=redo goal=2
+     D1: 지름길은 없어요, 싱크 앞 타이머를 다시 맞춰요. (21)
+     D2: 지름길은 없어요, 스크럽 시간은 처음부터 다시 세요. (23)
+     why: There's no shortcut은 줄여서 넘어갈 길이 없다는 말이에요. 재시작이 규칙이라는 걸 알려 줘요.
+     blank slot=4
+     B  There's no shortcut, I have to [finish] the scrub.
+     B  There's no shortcut, I have to [time] the scrub.
+     B  There's no shortcut, I have to [check] the scrub.
+     B* There's no shortcut, I have to [restart] the scrub.
+     chunks: There's no shortcut, / I have / to restart / the scrub / .   decoy=<to count>
+       ~0: TO COUNT I have to restart the scrub .
+       ~1: There's no shortcut, TO COUNT to restart the scrub .
+       ~2: There's no shortcut, I have TO COUNT the scrub .
+       ~3: There's no shortcut, I have to restart TO COUNT .
+[7.3] Grab me a new brush and sponge, please.  || 새 솔과 스펀지를 가져다주세요. (14)  tag=물품 요청 icon=handshake2 goal=1
+     D1: 새 솔과 스펀지는 일회용으로 나와요. (16)
+     D2: 새 솔과 스펀지를 쓰는 곳은 싱크예요. (16)
+     why: Grab me A, please는 가볍게 부탁하는 틀이에요. 재시작하려면 솔과 스펀지도 새것이 있어야 해요.
+     blank slot=2
+     B  Grab me a new [soap] and sponge, please.
+     B* Grab me a new [brush] and sponge, please.
+     B  Grab me a new [razor] and sponge, please.
+     B  Grab me a new [comb] and sponge, please.
+     chunks: Grab me / a new brush / and sponge, / please / .   decoy=<a new mask>
+       ~0: A NEW MASK a new brush and sponge, please .
+       ~1: Grab me A NEW MASK and sponge, please .
+       ~2: Grab me a new brush A NEW MASK please .
+       ~3: Grab me a new brush and sponge, A NEW MASK .
+[7.4] Once it's contaminated, we don't take shortcuts, we restart.  || 오염됐으면 지름길을 택하지 않고 재시작해요. (20)  tag=원칙 설명 icon=shield goal=2
+     D1: 오염됐으면 손을 들고 순회간호사에게 말해요. (20)
+     D2: 오염됐으면 싱크대를 만진 자리를 소독해요. (19)
+     why: Once it's…, we don't…는 조건과 하지 않는 일을 나란히 놓아요. we restart로 오염 뒤에 하는 일을 정해요.
+     blank slot=1
+     B* Once it's contaminated, we don't take [shortcuts], we restart.
+     B  Once it's contaminated, we don't take [breaks], we restart.
+     B  Once it's contaminated, we don't take [notes], we restart.
+     B  Once it's contaminated, we don't take [chances], we restart.
+     chunks: Once it's contaminated, / we don't take / shortcuts, / we restart / .   decoy=<extra time,>
+       ~0: EXTRA TIME, we don't take shortcuts, we restart .
+       ~1: Once it's contaminated, EXTRA TIME, shortcuts, we restart .
+       ~2: Once it's contaminated, we don't take EXTRA TIME, we restart .
+       ~3: Once it's contaminated, we don't take shortcuts, EXTRA TIME, .
+  ORDER ko=손씻기 중 오염 4문장 순서 | tag=대화 흐름 | why=오염됐다고 말하고, 재시작이 규칙이라고 하고, 새 솔을 요청하고, 처음부터 다시 시작해요.
+    1. My hand brushed the faucet, so that counts as contaminated.  (손이 수도꼭지에 스쳤으니 오염된 걸로 칩니다/판정/siren)
+    2. There's no shortcut, so I'm starting the whole scrub over.  (지름길은 없으니 스크럽을 처음부터 다시 시작할게요/재시작/redo)
+    3. That means I need a new brush and sponge, please.  (그러면 새 솔과 스펀지가 필요해요/요청/handshake2)
+    4. Thanks, I'll start again from the fingertips.  (고마워요, 손끝부터 다시 시작할게요/시작/lab)
+    swap12: There's no shortcut, so I'm starting the whole scrub over. | My hand brushed the faucet, so that counts as contaminated. | That means I need a new brush and sponge, please. | Thanks, I'll start again from the fingertips.
+    swap23: My hand brushed the faucet, so that counts as contaminated. | That means I need a new brush and sponge, please. | There's no shortcut, so I'm starting the whole scrub over. | Thanks, I'll start again from the fingertips.
+    swap34: My hand brushed the faucet, so that counts as contaminated. | There's no shortcut, so I'm starting the whole scrub over. | Thanks, I'll start again from the fingertips. | That means I need a new brush and sponge, please.
+
+######## S8 가운 소매 오염 | persona=Zoe Harper/스크럽테크/neutral
+   tagline: The sleeve dragged the back table, so that arm isn't sterile anymore. | brief: 가운 소매가 오염되면 무균을 다시 확보하도록 관리하세요.
+[8.0] The sleeve dragged the back table, so that arm isn't sterile anymore.  || 소매가 뒤쪽 테이블에 스쳐서 그 팔은 더 이상 멸균 상태가 아니에요. (28)  tag=오염 판정 icon=siren goal=1
+     D1: 소매는 테이블 쪽으로 늘어지지 않게 몸 쪽으로 붙여 놓으세요. (26)
+     D2: 뒤쪽 테이블은 기구 테이블이 아니라 비멸균 쪽 작업대예요. (25)
+     why: so that arm isn't sterile anymore로 접촉의 결과를 판정해요. dragged는 스치듯 끌렸다는 뜻이라 닿은 사실을 알려요.
+     blank slot=1
+     B* The [sleeve] dragged the back table, so that arm isn't sterile anymore.
+     B  The [shoe] dragged the back table, so that arm isn't sterile anymore.
+     B  The [chair] dragged the back table, so that arm isn't sterile anymore.
+     B  The [bucket] dragged the back table, so that arm isn't sterile anymore.
+     chunks: The sleeve dragged / the back table, / so that arm isn't / sterile anymore / .   decoy=<the wall,>
+       ~0: THE WALL, the back table, so that arm isn't sterile anymore .
+       ~1: The sleeve dragged THE WALL, so that arm isn't sterile anymore .
+       ~2: The sleeve dragged the back table, THE WALL, sterile anymore .
+       ~3: The sleeve dragged the back table, so that arm isn't THE WALL, .
+[8.1] My cuff touched a non-sterile edge.  || 제 소맷부리가 비멸균 가장자리에 닿았어요. (19)  tag=접촉 보고 icon=siren goal=1
+     D1: 제 소맷부리는 손목 쪽에서 꽉 조여져요. (17)
+     D2: 제 소맷부리 가장자리는 신축성 밴드예요. (18)
+     why: My cuff touched…로 어디가 무엇에 닿았는지 사실만 짧게 알려요. 비멸균은 소독하지 않은 면을 뜻해요.
+     blank slot=2
+     B  My [boot] touched a non-sterile edge.
+     B* My [cuff] touched a non-sterile edge.
+     B  My [glasses] touched a non-sterile edge.
+     B  My [lanyard] touched a non-sterile edge.
+     chunks: My cuff touched / a non-sterile / edge / .   decoy=<a wet>
+       ~0: A WET a non-sterile edge .
+       ~1: My cuff touched A WET edge .
+       ~2: My cuff touched a non-sterile A WET .
+[8.2] The forearm and cuff are the trickiest to keep sterile.  || 아래팔과 소맷부리가 멸균 상태로 유지하기 가장 까다로워요. (26)  tag=주의점 설명 icon=lab goal=1
+     D1: 앞쪽 가슴 위에서 허리 높이까지는 멸균 구역으로 봐요. (23)
+     D2: 끝난 뒤에도 아래팔은 팔꿈치 높이 아래로 내리지 마세요. (24)
+     why: the trickiest to keep sterile은 지키기 가장 어려운 부위를 말해요. 팔을 움직일 때 가장 쉽게 스치는 곳이에요.
+     blank slot=4
+     B  The forearm and cuff are the [easiest] to keep sterile.
+     B  The forearm and cuff are the [quickest] to keep sterile.
+     B  The forearm and cuff are the [shortest] to keep sterile.
+     B* The forearm and cuff are the [trickiest] to keep sterile.
+     chunks: The forearm and cuff / are the trickiest / to keep / sterile / .   decoy=<to fold>
+       ~0: TO FOLD are the trickiest to keep sterile .
+       ~1: The forearm and cuff TO FOLD to keep sterile .
+       ~2: The forearm and cuff are the trickiest TO FOLD sterile .
+       ~3: The forearm and cuff are the trickiest to keep TO FOLD .
+[8.3] I'll need a sterile sleeve cover or a regown.  || 멸균 소매 덮개나 재가운이 필요할 것 같아요. (19)  tag=해결책 제시 icon=bandage goal=2
+     D1: 멸균 소매 덮개는 제 사이즈로 골라 주세요. (18)
+     D2: 멸균 소매 덮개는 겉면 표시를 먼저 확인해요. (19)
+     why: I'll need A or B로 선택지를 두 가지 보여 줘요. 소매만 덮는 방법과 가운 전체를 바꾸는 방법이에요.
+     blank slot=3
+     B  I'll need a sterile sleeve cover or a [reglove].
+     B  I'll need a sterile sleeve cover or a [rescrub].
+     B* I'll need a sterile sleeve cover or a [regown].
+     B  I'll need a sterile sleeve cover or a [recount].
+     chunks: I'll need / a sterile sleeve / cover / or a regown / .   decoy=<or a towel pack>
+       ~0: OR A TOWEL PACK a sterile sleeve cover or a regown .
+       ~1: I'll need OR A TOWEL PACK cover or a regown .
+       ~2: I'll need a sterile sleeve OR A TOWEL PACK or a regown .
+       ~3: I'll need a sterile sleeve cover OR A TOWEL PACK .
+[8.4] Let's cover the sleeve or start a regown right now.  || 소매를 덮거나 지금 바로 재가운을 시작합시다. (20)  tag=즉시 실행 icon=siren goal=2
+     D1: 소매를 덮거나 지금 바로 새 소매 덮개를 놓아 둡시다. (22)
+     D2: 소매를 덮거나 지금 바로 소매 덮개를 가져옵시다. (21)
+     why: Let's…or…right now로 둘 중 하나를 지금 바로 하자는 권유예요. right now가 미루지 않는 태도를 알려요.
+     blank slot=2
+     B  Let's [wash] the sleeve or start a regown right now.
+     B* Let's [cover] the sleeve or start a regown right now.
+     B  Let's [fold] the sleeve or start a regown right now.
+     B  Let's [tie] the sleeve or start a regown right now.
+     chunks: Let's cover / the sleeve / or start a regown / right now / .   decoy=<or start a new count>
+       ~0: OR START A NEW COUNT the sleeve or start a regown right now .
+       ~1: Let's cover OR START A NEW COUNT or start a regown right now .
+       ~2: Let's cover the sleeve OR START A NEW COUNT right now .
+       ~3: Let's cover the sleeve or start a regown OR START A NEW COUNT .
+  ORDER ko=가운 소매 오염 4문장 순서 | tag=대화 흐름 | why=소맷부리가 닿았다고 말하고, 그 팔이 멸균이 아니라고 하고, 덮개나 재가운이 필요하다고 한 뒤, 바로 시작해요.
+    1. My cuff touched a non-sterile edge.  (제 소맷부리가 비멸균 가장자리에 닿았어요/보고/siren)
+    2. That arm isn't sterile anymore.  (그 팔은 더 이상 멸균 상태가 아니에요/판정/magnify)
+    3. I'll need a sterile sleeve cover or a regown.  (멸균 소매 덮개나 재가운이 필요할 것 같아요/필요/bandage)
+    4. Let's start the regown right now.  (지금 바로 재가운을 시작합시다/실행/redo)
+    swap12: That arm isn't sterile anymore. | My cuff touched a non-sterile edge. | I'll need a sterile sleeve cover or a regown. | Let's start the regown right now.
+    swap23: My cuff touched a non-sterile edge. | I'll need a sterile sleeve cover or a regown. | That arm isn't sterile anymore. | Let's start the regown right now.
+    swap34: My cuff touched a non-sterile edge. | That arm isn't sterile anymore. | Let's start the regown right now. | I'll need a sterile sleeve cover or a regown.
+
+######## S9 이중 장갑 착용 판단 | persona=Noah Whitman/정형외과 스크럽테크/neutral
+   tagline: This is an ortho case with sharp hardware, so let's double glove. | brief: 손상 위험이 높은 수술에서 double gloving 적용을 판단하세요.
+[9.0] This is an ortho case with sharp hardware, so let's double glove.  || 날카로운 금속 기구가 있는 정형외과 케이스니까 이중 장갑을 낍시다. (29)  tag=판단 이유 icon=shield goal=1
+     D1: 날카로운 금속 기구가 있는 척추 케이스니까 이중 장갑을 낍시다. (27)
+     D2: 날카로운 금속 기구가 있는 외상 케이스니까 이중 장갑을 낍시다. (27)
+     why: This is A, so…로 상황을 먼저 말하고 판단을 이어요. sharp hardware가 이중 장갑의 이유예요.
+     blank slot=4
+     B  This is an ortho case with [soft] hardware, so let's double glove.
+     B  This is an ortho case with [plastic] hardware, so let's double glove.
+     B  This is an ortho case with [small] hardware, so let's double glove.
+     B* This is an ortho case with [sharp] hardware, so let's double glove.
+     chunks: This is / an ortho case / with sharp hardware, / so let's double glove / .   decoy=<with a long incision>
+       ~0: WITH A LONG INCISION an ortho case with sharp hardware, so let's double glove .
+       ~1: This is WITH A LONG INCISION with sharp hardware, so let's double glove .
+       ~2: This is an ortho case WITH A LONG INCISION so let's double glove .
+       ~3: This is an ortho case with sharp hardware, WITH A LONG INCISION .
+[9.1] Sharp instruments and bone mean we double glove.  || 날카로운 기구와 뼈가 있으면 이중 장갑을 낀다는 뜻이에요. (25)  tag=조건 설명 icon=shield goal=1
+     D1: 이중 장갑은 안쪽 장갑과 바깥쪽 장갑으로 이루어져요. (23)
+     D2: 이중 장갑은 기관 정책과 제조사 설명서에 따라 골라요. (23)
+     why: A and B mean…으로 두 조건이 함께 있으면 어떻게 한다는 기준을 말해요.
+     blank slot=1
+     B* Sharp instruments and [bone] mean we double glove.
+     B  Sharp instruments and [gauze] mean we double glove.
+     B  Sharp instruments and [tape] mean we double glove.
+     B  Sharp instruments and [water] mean we double glove.
+     chunks: Sharp instruments / and bone / mean we double glove / .   decoy=<and drapes>
+       ~0: AND DRAPES and bone mean we double glove .
+       ~1: Sharp instruments AND DRAPES mean we double glove .
+       ~2: Sharp instruments and bone AND DRAPES .
+[9.2] Put a larger pair underneath for comfort.  || 편안함을 위해 안쪽에 더 큰 것을 넣으세요. (18)  tag=착용 요령 icon=redo goal=2
+     D1: 편안함을 위해 안쪽에 더 작은 것을 넣으세요. (19)
+     D2: 편안함을 위해 안쪽에 더 얇은 것을 넣으세요. (19)
+     why: Put A underneath는 아래에 놓으라는 위치 표현이에요. for comfort로 이유를 짧게 붙여요.
+     blank slot=3
+     B  Put a larger pair underneath for [style].
+     B  Put a larger pair underneath for [color].
+     B* Put a larger pair underneath for [comfort].
+     B  Put a larger pair underneath for [price].
+     chunks: Put a larger pair / underneath / for comfort / .   decoy=<on top>
+       ~0: ON TOP underneath for comfort .
+       ~1: Put a larger pair ON TOP for comfort .
+       ~2: Put a larger pair underneath ON TOP .
+[9.3] The colored indicator layer shows any perforation.  || 색이 있는 지시제 층이 천공을 보여줘요. (17)  tag=지시제 설명 icon=lab goal=2
+     D1: 색이 있는 지시제 층은 안쪽 층이에요. (16)
+     D2: 지시제 층이 있는 것은 색깔로도 구분해요. (18)
+     why: The colored indicator layer가 주어고 shows가 동사예요. 안쪽 층의 색이 보이면 겉 장갑이 손상됐다는 신호예요.
+     blank slot=4
+     B  The colored [powder] layer shows any perforation.
+     B  The colored [latex] layer shows any perforation.
+     B  The colored [cotton] layer shows any perforation.
+     B* The colored [indicator] layer shows any perforation.
+     chunks: The colored indicator layer / shows / any perforation / .   decoy=<from the outside>
+       ~0: FROM THE OUTSIDE shows any perforation .
+       ~1: The colored indicator layer FROM THE OUTSIDE any perforation .
+       ~2: The colored indicator layer shows FROM THE OUTSIDE .
+[9.4] This case needs double gloves to catch any perforation early.  || 이 케이스는 천공을 일찍 발견하려면 이중 장갑이 필요해요. (25)  tag=이유 설명 icon=check goal=2
+     D1: 이중 장갑은 케이스 시작 전에 미리 챙겨 둡시다. (20)
+     D2: 이 케이스는 이중 장갑에 쓸 두 번째 장갑을 안쪽부터 끼워요. (25)
+     why: to catch…early는 일찍 발견하려는 목적을 밝혀요. 천공을 빨리 알아야 바로 교체할 수 있어요.
+     blank slot=2
+     B  This case needs double gloves to catch any [swelling] early.
+     B* This case needs double gloves to catch any [perforation] early.
+     B  This case needs double gloves to catch any [bleeding] early.
+     B  This case needs double gloves to catch any [odor] early.
+     chunks: This case needs / double gloves / to catch / any perforation early / .   decoy=<to count>
+       ~0: TO COUNT double gloves to catch any perforation early .
+       ~1: This case needs TO COUNT to catch any perforation early .
+       ~2: This case needs double gloves TO COUNT any perforation early .
+       ~3: This case needs double gloves to catch TO COUNT .
+  ORDER ko=이중 장갑 판단 4문장 순서 | tag=대화 흐름 | why=이중 장갑을 끼자고 하고, 색 있는 장갑을 안쪽에 두게 하고, 지시제가 천공을 보여 준다고 한 뒤, 일찍 발견하는 이유를 말해요.
+    1. This is an ortho case with sharp hardware, so let's double glove.  (날카로운 금속 기구가 있는 정형외과 케이스니까 이중 장갑을 낍시다/판단/shield)
+    2. Put the colored indicator pair underneath.  (색이 있는 지시제 장갑을 안쪽에 끼세요/착용/redo)
+    3. It shows any perforation in the outer glove.  (바깥 장갑에 천공이 생기면 보여 줘요/지시제/lab)
+    4. That way we catch a breach early.  (그래야 위반을 일찍 발견해요/이유/check)
+    swap12: Put the colored indicator pair underneath. | This is an ortho case with sharp hardware, so let's double glove. | It shows any perforation in the outer glove. | That way we catch a breach early.
+    swap23: This is an ortho case with sharp hardware, so let's double glove. | It shows any perforation in the outer glove. | Put the colored indicator pair underneath. | That way we catch a breach early.
+    swap34: This is an ortho case with sharp hardware, so let's double glove. | Put the colored indicator pair underneath. | That way we catch a breach early. | It shows any perforation in the outer glove.
+
+######## S10 라텍스 장갑 대체 | persona=Isabella Cruz/순회간호사/neutral
+   tagline: The patient has a latex allergy, so pull only latex-free gloves for this room. | brief: 라텍스 알레르기 환자를 위해 라텍스 프리 장갑을 선택하세요.
+[10.0] The patient has a latex allergy, so pull only latex-free gloves for this room.  || 환자가 라텍스 알레르기가 있어서 이 방에는 라텍스 프리 장갑만 꺼내세요. (31)  tag=물품 지시 icon=siren goal=1
+     D1: 환자가 라텍스 알레르기가 있어서 이 카트에는 라텍스 프리 장갑만 꺼내세요. (32)
+     D2: 환자가 라텍스 알레르기가 있어서 이 케이스에는 라텍스 프리 장갑만 꺼내세요. (33)
+     why: so로 알레르기라는 이유와 꺼낼 물품을 한 문장에 묶어요. only가 다른 종류는 꺼내지 말라는 범위를 정해요.
+     blank slot=1
+     B* The patient has a latex allergy, so pull only [latex-free] gloves for this room.
+     B  The patient has a latex allergy, so pull only [powder-free] gloves for this room.
+     B  The patient has a latex allergy, so pull only [extra-large] gloves for this room.
+     B  The patient has a latex allergy, so pull only [green] gloves for this room.
+     chunks: The patient has / a latex allergy, / so pull only / latex-free gloves / for this room / .   decoy=<for this tray>
+       ~0: FOR THIS TRAY a latex allergy, so pull only latex-free gloves for this room .
+       ~1: The patient has FOR THIS TRAY so pull only latex-free gloves for this room .
+       ~2: The patient has a latex allergy, FOR THIS TRAY latex-free gloves for this room .
+       ~3: The patient has a latex allergy, so pull only FOR THIS TRAY for this room .
+       ~4: The patient has a latex allergy, so pull only latex-free gloves FOR THIS TRAY .
+[10.1] This patient is latex-allergic, so nitrile only.  || 이 환자는 라텍스 알레르기가 있어서 니트릴만 사용해요. (24)  tag=알레르기 안내 icon=siren goal=1
+     D1: 이 환자는 라텍스 알레르기가 있어서 알레르기 팔찌를 차고 와요. (27)
+     D2: 이 환자는 라텍스 알레르기가 있어서 차트에도 표시돼요. (24)
+     why: latex-allergic은 라텍스 알레르기가 있다는 한 낱말 형용사예요. so 뒤에 쓸 수 있는 재료를 짧게 정해 줘요.
+     blank slot=3
+     B  This patient is latex-allergic, so [powder-free] only.
+     B  This patient is latex-allergic, so [extra-small] only.
+     B* This patient is latex-allergic, so [nitrile] only.
+     B  This patient is latex-allergic, so [green] only.
+     chunks: This patient is / latex-allergic, / so nitrile only / .   decoy=<so size seven only>
+       ~0: SO SIZE SEVEN ONLY latex-allergic, so nitrile only .
+       ~1: This patient is SO SIZE SEVEN ONLY so nitrile only .
+       ~2: This patient is latex-allergic, SO SIZE SEVEN ONLY .
+[10.2] Double-check every glove box says latex-free.  || 장갑 상자마다 라텍스 프리라고 적혀 있는지 재확인하세요. (25)  tag=재확인 지시 icon=check goal=2
+     D1: 장갑 상자 겉면에는 라텍스 프리라는 표시가 눈에 띄게 적혀요. (26)
+     D2: 라텍스 프리 장갑 상자는 알레르기 카트에서 따로 꺼내 놓으세요. (27)
+     why: Double-check는 이미 한 것을 한 번 더 본다는 동사예요. every glove box says…로 확인할 문구를 알려 줘요.
+     blank slot=3
+     B  Double-check every glove [cart] says latex-free.
+     B  Double-check every glove [drawer] says latex-free.
+     B* Double-check every glove [box] says latex-free.
+     B  Double-check every glove [shelf] says latex-free.
+     chunks: Double-check / every glove box / says / latex-free / .   decoy=<every glove size>
+       ~0: EVERY GLOVE SIZE every glove box says latex-free .
+       ~1: Double-check EVERY GLOVE SIZE says latex-free .
+       ~2: Double-check every glove box EVERY GLOVE SIZE latex-free .
+       ~3: Double-check every glove box says EVERY GLOVE SIZE .
+[10.3] Swap out any latex products on the field.  || 필드에 있는 라텍스 물품은 전부 교체하세요. (19)  tag=물품 교체 icon=siren goal=2
+     D1: 라텍스 물품을 교체할 여분 물품부터 가져오세요. (21)
+     D2: 필드에는 라텍스 물품이 여럿 보여요. (16)
+     why: Swap out A는 A를 빼고 다른 것으로 바꾼다는 구동사예요. any로 하나도 남기지 말라는 범위를 정해 줘요.
+     blank slot=1
+     B* Swap out any [latex] products on the field.
+     B  Swap out any [plastic] products on the field.
+     B  Swap out any [paper] products on the field.
+     B  Swap out any [steel] products on the field.
+     chunks: Swap out / any latex products / on the field / .   decoy=<on the cart>
+       ~0: ON THE CART any latex products on the field .
+       ~1: Swap out ON THE CART on the field .
+       ~2: Swap out any latex products ON THE CART .
+[10.4] Let's swap the latex products for latex-free ones on this field.  || 이 필드의 라텍스 물품을 라텍스 프리 제품으로 교체합시다. (25)  tag=함께 하기 icon=handshake2 goal=2
+     D1: 이 방의 라텍스 물품 목록은 문 옆 게시판에 붙어요. (21)
+     D2: 라텍스 프리 제품은 알레르기 카트에 모아 두었어요. (22)
+     why: Let's swap A for B는 같이 바꾸자는 권유예요. for 뒤에 바꿔 넣을 대상을 놓아요.
+     blank slot=2
+     B  Let's swap the latex products for [powder-free] ones on this field.
+     B* Let's swap the latex products for [latex-free] ones on this field.
+     B  Let's swap the latex products for [sterile] ones on this field.
+     B  Let's swap the latex products for [damaged] ones on this field.
+     chunks: Let's swap / the latex products / for latex-free ones / on this field / .   decoy=<for the next tray>
+       ~0: FOR THE NEXT TRAY the latex products for latex-free ones on this field .
+       ~1: Let's swap FOR THE NEXT TRAY for latex-free ones on this field .
+       ~2: Let's swap the latex products FOR THE NEXT TRAY on this field .
+       ~3: Let's swap the latex products for latex-free ones FOR THE NEXT TRAY .
+  ORDER ko=라텍스 장갑 대체 4문장 순서 | tag=대화 흐름 | why=알레르기가 있어 라텍스 프리 장갑만 꺼내고, 장갑 상자 표시를 재확인하고, 필드의 라텍스 물품을 교체한 뒤, 라텍스 프리 제품으로 준비해요.
+    1. The patient has a latex allergy, so pull only latex-free gloves.  (환자가 라텍스 알레르기가 있어 라텍스 프리 장갑만 꺼내세요/꺼내기/siren)
+    2. Double-check every glove box says latex-free.  (장갑 상자마다 라텍스 프리라고 적혀 있는지 재확인하세요/재확인/check)
+    3. Swap out any latex products on the field.  (필드에 있는 라텍스 물품은 전부 교체하세요/교체/redo)
+    4. Then set up the case with only the latex-free ones.  (그다음 라텍스 프리 제품만으로 케이스를 준비하세요/준비/shield)
+    swap12: Double-check every glove box says latex-free. | The patient has a latex allergy, so pull only latex-free gloves. | Swap out any latex products on the field. | Then set up the case with only the latex-free ones.
+    swap23: The patient has a latex allergy, so pull only latex-free gloves. | Swap out any latex products on the field. | Double-check every glove box says latex-free. | Then set up the case with only the latex-free ones.
+    swap34: The patient has a latex allergy, so pull only latex-free gloves. | Double-check every glove box says latex-free. | Then set up the case with only the latex-free ones. | Swap out any latex products on the field.
+
+######## S11 착용 중 필드 접촉 | persona=Ryan Mitchell/신규 스크럽테크/worried
+   tagline: You reached over the sterile field before you were gloved, let's fix that. | brief: 착용 순서 중 무균 필드를 접촉한 오염을 바로잡으세요.
+[11.0] You reached over the sterile field before you were gloved, let's fix that.  || 장갑을 끼기 전에 멸균 필드 위로 손을 뻗으셨네요, 바로잡읍시다. (28)  tag=사실 지적 icon=siren goal=1
+     D1: 수술을 시작하기 전에 멸균 필드 위로 손을 뻗으셨네요, 바로잡읍시다. (30)
+     D2: 스크럽을 하기 전에 멸균 필드 위로 손을 뻗으셨네요, 바로잡읍시다. (29)
+     why: You reached over…before…로 무엇을 했고 언제였는지 사실만 짚어요. let's fix that으로 책망 대신 바로잡자는 말로 이어요.
+     blank slot=4
+     B  You [looked] over the sterile field before you were gloved, let's fix that.
+     B  You [nodded] over the sterile field before you were gloved, let's fix that.
+     B  You [stopped] over the sterile field before you were gloved, let's fix that.
+     B* You [reached] over the sterile field before you were gloved, let's fix that.
+     chunks: You reached / over the sterile field / before you were gloved, / let's fix that / .   decoy=<without the towel>
+       ~0: WITHOUT THE TOWEL over the sterile field before you were gloved, let's fix that .
+       ~1: You reached WITHOUT THE TOWEL before you were gloved, let's fix that .
+       ~2: You reached over the sterile field WITHOUT THE TOWEL let's fix that .
+       ~3: You reached over the sterile field before you were gloved, WITHOUT THE TOWEL .
+[11.1] Your bare arm crossed the sterile field.  || 맨살 팔이 멸균 필드를 가로질렀어요. (16)  tag=오염 지적 icon=siren goal=1
+     D1: 필드 가장자리 아래는 오염 구역이에요. (17)
+     D2: 맨살 피부는 멸균 상태가 아니에요. (15)
+     why: Your bare arm crossed…로 무엇이 어디를 가로질렀는지 짧게 말해요. 맨살은 멸균이 아니라서 넘어가면 오염이에요.
+     blank slot=1
+     B* Your [bare] arm crossed the sterile field.
+     B  Your [long] arm crossed the sterile field.
+     B  Your [tired] arm crossed the sterile field.
+     B  Your [wrinkled] arm crossed the sterile field.
+     chunks: Your bare arm / crossed / the sterile field / .   decoy=<with the curtain>
+       ~0: WITH THE CURTAIN crossed the sterile field .
+       ~1: Your bare arm WITH THE CURTAIN the sterile field .
+       ~2: Your bare arm crossed WITH THE CURTAIN .
+[11.2] Step back and regown before you touch anything.  || 무엇이든 만지기 전에 물러서서 재가운하세요. (20)  tag=수습 지시 icon=redo goal=2
+     D1: 물러서서 재가운하는 동안 도구는 덮어 놓으세요. (21)
+     D2: 재가운하려면 필요한 세트와 장갑이 있어야 해요. (21)
+     why: Step back and…으로 먼저 물러서는 동작을 말해요. before you touch anything이 그동안 아무것도 만지지 말라는 범위예요.
+     blank slot=3
+     B  Step back and [reglove] before you touch anything.
+     B  Step back and [rescrub] before you touch anything.
+     B* Step back and [regown] before you touch anything.
+     B  Step back and [recount] before you touch anything.
+     chunks: Step back / and regown / before you touch / anything / .   decoy=<and recount>
+       ~0: AND RECOUNT and regown before you touch anything .
+       ~1: Step back AND RECOUNT before you touch anything .
+       ~2: Step back and regown AND RECOUNT anything .
+       ~3: Step back and regown before you touch AND RECOUNT .
+[11.3] We'll recover the field where you brushed it.  || 당신이 스친 자리를 다시 회복시킬게요. (17)  tag=필드 처리 icon=bandage goal=2
+     D1: 스친 자리는 필드 가장자리 쪽이었어요. (17)
+     D2: 스친 자리를 덮을 큰 드레이프가 준비돼요. (18)
+     why: We'll…로 내가 하겠다는 말이라 상대 부담을 덜어요. where you brushed it은 닿은 자리를 짚어요.
+     blank slot=2
+     B  We'll recover the field [when] you brushed it.
+     B* We'll recover the field [where] you brushed it.
+     B  We'll recover the field [why] you brushed it.
+     B  We'll recover the field [how] you brushed it.
+     chunks: We'll recover / the field / where you brushed it / .   decoy=<after you touched it>
+       ~0: AFTER YOU TOUCHED IT the field where you brushed it .
+       ~1: We'll recover AFTER YOU TOUCHED IT where you brushed it .
+       ~2: We'll recover the field AFTER YOU TOUCHED IT .
+[11.4] Step back before your bare arm crosses the field again.  || 맨살 팔이 필드를 다시 가로지르기 전에 물러서세요. (22)  tag=물러서기 icon=shield goal=1
+     D1: 맨살 팔은 필드 위로 넘어오면 곧바로 오염을 일으켜요. (23)
+     D2: 맨살 팔이 닿은 자리는 드레이프로 다시 덮어요. (20)
+     why: Step back before…는 어떤 일이 다시 일어나기 전에 물러서라는 틀이에요. again이 한 번 넘은 일이 반복되지 않게 하라는 뜻이에요.
+     blank slot=4
+     B  Step back [after] your bare arm crosses the field again.
+     B  Step back [while] your bare arm crosses the field again.
+     B  Step back [until] your bare arm crosses the field again.
+     B* Step back [before] your bare arm crosses the field again.
+     chunks: Step back / before your bare arm / crosses the field / again / .   decoy=<before the drape>
+       ~0: BEFORE THE DRAPE before your bare arm crosses the field again .
+       ~1: Step back BEFORE THE DRAPE crosses the field again .
+       ~2: Step back before your bare arm BEFORE THE DRAPE again .
+       ~3: Step back before your bare arm crosses the field BEFORE THE DRAPE .
+  ORDER ko=착용 중 필드 접촉 4문장 순서 | tag=대화 흐름 | why=맨살 팔이 넘었다고 알리고, 물러서서 재가운하게 하고, 그동안 스친 자리를 처리하고, 재가운 뒤에 다시 들어오게 해요.
+    1. Your bare arm crossed the sterile field.  (맨살 팔이 멸균 필드를 가로질렀어요/지적/siren)
+    2. Step back and regown before you touch anything.  (무엇이든 만지기 전에 물러서서 재가운하세요/수습/redo)
+    3. While you do that, we'll recover the field where you brushed it.  (그동안 스친 자리를 다시 덮을게요/처리/bandage)
+    4. Once you're regowned, you can step back in.  (재가운하면 다시 들어오셔도 돼요/복귀/check)
+    swap12: Step back and regown before you touch anything. | Your bare arm crossed the sterile field. | While you do that, we'll recover the field where you brushed it. | Once you're regowned, you can step back in.
+    swap23: Your bare arm crossed the sterile field. | While you do that, we'll recover the field where you brushed it. | Step back and regown before you touch anything. | Once you're regowned, you can step back in.
+    swap34: Your bare arm crossed the sterile field. | Step back and regown before you touch anything. | Once you're regowned, you can step back in. | While you do that, we'll recover the field where you brushed it.
+
+######## S12 손 상처·피부염 상태 | persona=Emma Sullivan/선임 순회간호사/neutral
+   tagline: You've got an open cut on your hand, so let's talk about whether you should scrub in. | brief: 손 상처나 피부염 상태에서 수술 참여 여부를 판단하세요.
+[12.0] You've got an open cut on your hand, so let's talk about whether you should scrub in.  || 손에 열린 상처가 있으니, 스크럽에 들어갈지 이야기해 봅시다. (27)  tag=상태 확인 icon=bandage goal=1
+     D1: 스크럽 전에 손과 팔을 살펴보는 건 규정 사항이에요. (22)
+     D2: 열린 상처에 소독 비누나 물이 닿으면 많이 따갑고 아프기도 해요. (27)
+     why: You've got…, so…로 사실을 말하고 so로 이야기를 이어요. whether로 아직 결정이 안 났다는 열린 질문이에요.
+     blank slot=4
+     B  You've got an open [bruise] on your hand, so let's talk about whether you should scrub in.
+     B  You've got an open [mole] on your hand, so let's talk about whether you should scrub in.
+     B  You've got an open [scar] on your hand, so let's talk about whether you should scrub in.
+     B* You've got an open [cut] on your hand, so let's talk about whether you should scrub in.
+     chunks: You've got / an open cut / on your hand, / so let's talk / about whether / you should scrub in / .   decoy=<a long nail>
+       ~0: A LONG NAIL an open cut on your hand, so let's talk about whether you should scrub in .
+       ~1: You've got A LONG NAIL on your hand, so let's talk about whether you should scrub in .
+       ~2: You've got an open cut A LONG NAIL so let's talk about whether you should scrub in .
+       ~3: You've got an open cut on your hand, A LONG NAIL about whether you should scrub in .
+       ~4: You've got an open cut on your hand, so let's talk A LONG NAIL you should scrub in .
+       ~5: You've got an open cut on your hand, so let's talk about whether A LONG NAIL .
+[12.1] An open lesion is a route for contamination.  || 열린 병변은 오염의 경로가 돼요. (14)  tag=위험 설명 icon=siren goal=1
+     D1: 열린 병변은 덮어도 규정을 따라요. (15)
+     D2: 열린 병변은 손에도 팔에도 생겨요. (15)
+     why: A is a route for B는 A가 B가 지나가는 길이라는 비유 표현이에요. open이 덮이지 않은 상태를 알려요.
+     blank slot=3
+     B  An [red] lesion is a route for contamination.
+     B  An [small] lesion is a route for contamination.
+     B* An [open] lesion is a route for contamination.
+     B  An [old] lesion is a route for contamination.
+     chunks: An open lesion / is a route / for contamination / .   decoy=<of infection>
+       ~0: OF INFECTION is a route for contamination .
+       ~1: An open lesion OF INFECTION for contamination .
+       ~2: An open lesion is a route OF INFECTION .
+[12.2] Cover it, or you may need to sit this case out.  || 덮으시거나, 이번 케이스는 빠지셔야 할 수도 있어요. (23)  tag=선택지 제시 icon=shield goal=2
+     D1: 덮을 수 있는 상처인지는 규정으로 결정돼요. (19)
+     D2: 이번 케이스는 팀이 정해 둔 순서대로 시작돼요. (20)
+     why: Cover it, or…으로 먼저 덮는 방법을 보이고 or로 못 덮을 때를 말해요. may need to로 단정하지 않고 정책에 따를 여지를 남겨요.
+     blank slot=1
+     B* Cover it, or you may need to sit this [case] out.
+     B  Cover it, or you may need to sit this [room] out.
+     B  Cover it, or you may need to sit this [team] out.
+     B  Cover it, or you may need to sit this [floor] out.
+     chunks: Cover it, / or you may need / to sit / this case out / .   decoy=<to scrub>
+       ~0: TO SCRUB or you may need to sit this case out .
+       ~1: Cover it, TO SCRUB to sit this case out .
+       ~2: Cover it, or you may need TO SCRUB this case out .
+       ~3: Cover it, or you may need to sit TO SCRUB .
+[12.3] Let's check policy before you scrub in.  || 스크럽에 들어가기 전에 규정을 확인합시다. (19)  tag=규정 확인 icon=pushpin goal=2
+     D1: 규정은 스크럽실 문 옆 게시판에 붙어요. (17)
+     D2: 스크럽 규정은 병원마다 조금씩 달라요. (17)
+     why: Let's check…로 같이 확인하자는 권유예요. 덮어도 되는지는 개인이 아니라 정책이 정해요.
+     blank slot=2
+     B  Let's check [schedule] before you scrub in.
+     B* Let's check [policy] before you scrub in.
+     B  Let's check [chart] before you scrub in.
+     B  Let's check [roster] before you scrub in.
+     chunks: Let's check policy / before you / scrub in / .   decoy=<your schedule>
+       ~0: YOUR SCHEDULE before you scrub in .
+       ~1: Let's check policy YOUR SCHEDULE scrub in .
+       ~2: Let's check policy before you YOUR SCHEDULE .
+[12.4] If you can't cover the cut, you should sit this case out.  || 상처를 덮을 수 없다면 이번 케이스는 빠지셔야 해요. (22)  tag=조건 판단 icon=shield goal=2
+     D1: 상처는 덮을 수 있는 크기인지 먼저 살펴봐요. (19)
+     D2: 상처가 있으면 이번 케이스 전에 손부터 보여야 해요. (22)
+     why: If you can't…, you should…로 조건에 따른 결론을 말해요. 덮을 수 없는 상처는 오염의 길이 열려 있다는 뜻이에요.
+     blank slot=4
+     B  If you can't [wash] the cut, you should sit this case out.
+     B  If you can't [feel] the cut, you should sit this case out.
+     B  If you can't [find] the cut, you should sit this case out.
+     B* If you can't [cover] the cut, you should sit this case out.
+     chunks: If you can't cover / the cut, / you should / sit this case out / .   decoy=<If you can't reach>
+       ~0: IF YOU CAN'T REACH the cut, you should sit this case out .
+       ~1: If you can't cover IF YOU CAN'T REACH you should sit this case out .
+       ~2: If you can't cover the cut, IF YOU CAN'T REACH sit this case out .
+       ~3: If you can't cover the cut, you should IF YOU CAN'T REACH .
+  ORDER ko=손 상처 4문장 순서 | tag=대화 흐름 | why=손의 상처를 알리고, 병변이 오염의 길이라고 설명하고, 규정을 확인하자고 한 뒤, 덮을 수 없으면 빠지라고 해요.
+    1. You've got an open cut on your hand.  (손에 열린 상처가 있어요/확인/bandage)
+    2. An open lesion is a route for contamination.  (열린 병변은 오염의 경로가 돼요/설명/siren)
+    3. Let's check policy before you scrub in.  (스크럽에 들어가기 전에 규정을 확인합시다/규정/pushpin)
+    4. If you can't cover the cut, you should sit this case out.  (상처를 덮을 수 없다면 이번 케이스는 빠지셔야 해요/결론/shield)
+    swap12: An open lesion is a route for contamination. | You've got an open cut on your hand. | Let's check policy before you scrub in. | If you can't cover the cut, you should sit this case out.
+    swap23: You've got an open cut on your hand. | Let's check policy before you scrub in. | An open lesion is a route for contamination. | If you can't cover the cut, you should sit this case out.
+    swap34: You've got an open cut on your hand. | An open lesion is a route for contamination. | If you can't cover the cut, you should sit this case out. | Let's check policy before you scrub in.
+
+######## S13 장시간 수술 장갑 교체 | persona=Lucas Bright/스크럽테크/neutral
+   tagline: We're past two hours, so let's swap gloves before the barrier breaks down. | brief: 장시간 수술에서 주기적으로 장갑을 교체하도록 관리하세요.
+[13.0] We're past two hours, so let's swap gloves before the barrier breaks down.  || 두 시간이 지났으니 장벽이 무너지기 전에 장갑을 교체합시다. (26)  tag=교체 제안 icon=redo goal=1
+     D1: 장갑 교체 시점은 기관 정책과 제조사 설명서를 따라요. (23)
+     D2: 장갑 장벽은 오래 쓰면 눈에 안 보이게 서서히 약해져요. (23)
+     why: We're past…, so…로 상황을 말하고 교체를 권해요. before the barrier breaks down은 막이 무너지기 전에 바꾸는 시점이에요.
+     blank slot=2
+     B  We're past two hours, so let's swap gloves before the [clock] breaks down.
+     B* We're past two hours, so let's swap gloves before the [barrier] breaks down.
+     B  We're past two hours, so let's swap gloves before the [light] breaks down.
+     B  We're past two hours, so let's swap gloves before the [alarm] breaks down.
+     chunks: We're past / two hours, / so let's swap gloves / before the barrier / breaks down / .   decoy=<before the closure>
+       ~0: BEFORE THE CLOSURE two hours, so let's swap gloves before the barrier breaks down .
+       ~1: We're past BEFORE THE CLOSURE so let's swap gloves before the barrier breaks down .
+       ~2: We're past two hours, BEFORE THE CLOSURE before the barrier breaks down .
+       ~3: We're past two hours, so let's swap gloves BEFORE THE CLOSURE breaks down .
+       ~4: We're past two hours, so let's swap gloves before the barrier BEFORE THE CLOSURE .
+[13.1] Gloves lose integrity after long wear, time to change.  || 장갑은 오래 착용하면 온전함을 잃으니 교체할 시간이에요. (25)  tag=이유 설명 icon=bulb goal=1
+     D1: 장갑은 오래 착용하면 손이 땀으로 젖기도 해요. (20)
+     D2: 장갑 교체 때는 여분 장갑을 순회간호사가 열어 줘요. (22)
+     why: lose integrity는 막의 온전함이 약해진다는 뜻이에요. time to change로 교체할 때라고 짧게 마무리해요.
+     blank slot=1
+     B* Gloves lose [integrity] after long wear, time to change.
+     B  Gloves lose [clarity] after long wear, time to change.
+     B  Gloves lose [density] after long wear, time to change.
+     B  Gloves lose [intensity] after long wear, time to change.
+     chunks: Gloves / lose integrity / after long wear, / time to change / .   decoy=<after the incision,>
+       ~0: AFTER THE INCISION, lose integrity after long wear, time to change .
+       ~1: Gloves AFTER THE INCISION, after long wear, time to change .
+       ~2: Gloves lose integrity AFTER THE INCISION, time to change .
+       ~3: Gloves lose integrity after long wear, AFTER THE INCISION, .
+[13.2] I'll open a fresh pair and you reglove closed.  || 새 장갑을 열어 드릴 테니 폐쇄식으로 다시 끼세요. (21)  tag=역할 분담 icon=handshake2 goal=2
+     D1: 새 장갑을 열어 드릴 테니 두꺼운 것으로 다시 끼세요. (22)
+     D2: 새 장갑을 열어 드릴 테니 얇은 것으로 다시 끼세요. (21)
+     why: I'll…and you…로 내가 할 일과 상대가 할 일을 나눠요. closed는 폐쇄식으로 다시 낀다는 방식이에요.
+     blank slot=3
+     B  I'll open a fresh pair and you reglove [open].
+     B  I'll open a fresh pair and you reglove [loose].
+     B* I'll open a fresh pair and you reglove [closed].
+     B  I'll open a fresh pair and you reglove [slowly].
+     chunks: I'll open / a fresh pair / and you reglove / closed / .   decoy=<a spare cap>
+       ~0: A SPARE CAP a fresh pair and you reglove closed .
+       ~1: I'll open A SPARE CAP and you reglove closed .
+       ~2: I'll open a fresh pair A SPARE CAP closed .
+       ~3: I'll open a fresh pair and you reglove A SPARE CAP .
+[13.3] Let's set a reminder for the next glove change.  || 다음 장갑 교체를 위해 알림을 맞춰 둡시다. (18)  tag=다음 계획 icon=calendar goal=1
+     D1: 다음 교체 때 쓸 장갑을 카트 위에 올려 둡시다. (19)
+     D2: 다음 장갑 교체를 위해 교체 시각을 적어 둡시다. (20)
+     why: Let's set A for B는 B를 위해 A를 정해 두자는 틀이에요. 다음 교체 시점을 잊지 않게 해요.
+     blank slot=3
+     B  Let's set a [rule] for the next glove change.
+     B  Let's set a [break] for the next glove change.
+     B* Let's set a [reminder] for the next glove change.
+     B  Let's set a [menu] for the next glove change.
+     chunks: Let's set / a reminder / for the next / glove change / .   decoy=<for the last>
+       ~0: FOR THE LAST a reminder for the next glove change .
+       ~1: Let's set FOR THE LAST for the next glove change .
+       ~2: Let's set a reminder FOR THE LAST glove change .
+       ~3: Let's set a reminder for the next FOR THE LAST .
+[13.4] Let's swap to a fresh pair before we lose integrity.  || 온전함을 잃기 전에 새 장갑으로 바꿉시다. (18)  tag=예방 교체 icon=redo goal=2
+     D1: 온전함을 잃기 전에 긴 장갑으로 바꿉시다. (18)
+     D2: 온전함을 잃기 전에 지시제 장갑으로 바꿉시다. (20)
+     why: before we lose integrity로 무너지기 전에 바꾸자는 예방의 시점을 말해요. swap to…는 새것으로 바꾼다는 표현이에요.
+     blank slot=4
+     B  Let's swap to a [damp] pair before we lose integrity.
+     B  Let's swap to a [stained] pair before we lose integrity.
+     B  Let's swap to a [folded] pair before we lose integrity.
+     B* Let's swap to a [fresh] pair before we lose integrity.
+     chunks: Let's swap / to a fresh pair / before we lose / integrity / .   decoy=<to a bigger tray>
+       ~0: TO A BIGGER TRAY to a fresh pair before we lose integrity .
+       ~1: Let's swap TO A BIGGER TRAY before we lose integrity .
+       ~2: Let's swap to a fresh pair TO A BIGGER TRAY integrity .
+       ~3: Let's swap to a fresh pair before we lose TO A BIGGER TRAY .
+  ORDER ko=장시간 수술 장갑 교체 4문장 순서 | tag=대화 흐름 | why=오래 쓰면 장갑이 약해진다고 하고, 그래서 지금 바꾼다고 하고, 새 장갑을 열어 주고, 다음 교체 알림을 맞춰요.
+    1. Gloves lose integrity after long wear.  (장갑은 오래 착용하면 온전함을 잃어요/이유/bulb)
+    2. That's why we're swapping now, before the barrier breaks down.  (그래서 장벽이 무너지기 전에 지금 바꿔요/제안/redo)
+    3. I'll open a fresh pair and you reglove closed.  (새 장갑을 열어 드릴 테니 폐쇄식으로 다시 끼세요/교체/handshake2)
+    4. After that, let's set a reminder for the next glove change.  (그다음 다음 장갑 교체 알림을 맞춰 둡시다/계획/calendar)
+    swap12: That's why we're swapping now, before the barrier breaks down. | Gloves lose integrity after long wear. | I'll open a fresh pair and you reglove closed. | After that, let's set a reminder for the next glove change.
+    swap23: Gloves lose integrity after long wear. | I'll open a fresh pair and you reglove closed. | That's why we're swapping now, before the barrier breaks down. | After that, let's set a reminder for the next glove change.
+    swap34: Gloves lose integrity after long wear. | That's why we're swapping now, before the barrier breaks down. | After that, let's set a reminder for the next glove change. | I'll open a fresh pair and you reglove closed.
+
+######## S14 가운 사이즈 부적합 | persona=Mia Foster/순회간호사/neutral
+   tagline: This gown's too small to wrap fully, so let's regown before we lose the sterile back. | brief: 가운 사이즈가 맞지 않으면 무균 유지를 위해 교체하세요.
+[14.0] This gown's too small to wrap fully, so let's regown before we lose the sterile back.  || 이 가운은 너무 작아서 완전히 감쌀 수 없으니, 뒤쪽 멸균을 잃기 전에 재가운합시다. (35)  tag=교체 제안 icon=redo goal=1
+     D1: 이 가운은 너무 작아서 완전히 감쌀 수 없어서 뒤쪽 끈이 서로 닿지 않아요. (30)
+     D2: 이 가운은 너무 작아서 완전히 감쌀 수 없으니, 소매 길이도 짧은 편이에요. (31)
+     why: so let's…before…로 원인에 이어 바로 할 일과 시점을 말해요. sterile back은 가운 뒤쪽의 멸균 상태예요.
+     blank slot=2
+     B  This gown's too small to wrap fully, so let's regown before we lose the [loose] back.
+     B* This gown's too small to wrap fully, so let's regown before we lose the [sterile] back.
+     B  This gown's too small to wrap fully, so let's regown before we lose the [short] back.
+     B  This gown's too small to wrap fully, so let's regown before we lose the [paper] back.
+     chunks: This gown's too small / to wrap fully, / so let's regown / before we lose / the sterile back / .   decoy=<before the drape>
+       ~0: BEFORE THE DRAPE to wrap fully, so let's regown before we lose the sterile back .
+       ~1: This gown's too small BEFORE THE DRAPE so let's regown before we lose the sterile back .
+       ~2: This gown's too small to wrap fully, BEFORE THE DRAPE before we lose the sterile back .
+       ~3: This gown's too small to wrap fully, so let's regown BEFORE THE DRAPE the sterile back .
+       ~4: This gown's too small to wrap fully, so let's regown before we lose BEFORE THE DRAPE .
+[14.1] The gown won't close in back, that's a sterility gap.  || 가운이 뒤에서 여며지지 않아요, 그건 멸균 상태의 틈이에요. (26)  tag=상태 판정 icon=magnify goal=1
+     D1: 가운 뒤쪽은 순회간호사가 끈을 묶어 여며 주는 쪽이에요. (24)
+     D2: 가운 뒤쪽은 입는 사람이 직접 볼 수 없는 쪽이에요. (21)
+     why: that's a…로 앞 상황을 하나의 이름으로 판정해요. sterility gap은 멸균이 끊긴 틈이라는 뜻이에요.
+     blank slot=1
+     B* The gown won't close in back, that's a sterility [gap].
+     B  The gown won't close in back, that's a sterility [rule].
+     B  The gown won't close in back, that's a sterility [test].
+     B  The gown won't close in back, that's a sterility [habit].
+     chunks: The gown / won't close / in back, / that's a sterility gap / .   decoy=<that's a size chart>
+       ~0: THAT'S A SIZE CHART won't close in back, that's a sterility gap .
+       ~1: The gown THAT'S A SIZE CHART in back, that's a sterility gap .
+       ~2: The gown won't close THAT'S A SIZE CHART that's a sterility gap .
+       ~3: The gown won't close in back, THAT'S A SIZE CHART .
+[14.2] Grab me the next size up.  || 다음 큰 사이즈를 가져다주세요. (14)  tag=물품 요청 icon=handshake2 goal=2
+     D1: 다음 큰 사이즈는 아래 칸에서 나와요. (16)
+     D2: 다음 큰 사이즈를 받으면 제가 입을게요. (17)
+     why: Grab me A는 가져다 달라는 가벼운 부탁이에요. the next size up은 지금보다 한 치수 큰 것을 뜻해요.
+     blank slot=2
+     B  Grab me the next [row] up.
+     B* Grab me the next [size] up.
+     B  Grab me the next [shelf] up.
+     B  Grab me the next [level] up.
+     chunks: Grab me / the next size / up / .   decoy=<the blue pack>
+       ~0: THE BLUE PACK the next size up .
+       ~1: Grab me THE BLUE PACK up .
+       ~2: Grab me the next size THE BLUE PACK .
+[14.3] Let's regown before we start prepping.  || 준비를 시작하기 전에 재가운합시다. (16)  tag=시점 지시 icon=calendar goal=2
+     D1: 카운트를 시작하기 전에 재가운합시다. (17)
+     D2: 준비물을 펼치기 전에 재가운합시다. (16)
+     why: before we start…는 어떤 일을 시작하기 전이라는 시점이에요. prepping은 피부 준비 같은 수술 전 준비예요.
+     blank slot=1
+     B* Let's regown before we start [prepping].
+     B  Let's regown before we start [closing].
+     B  Let's regown before we start [leaving].
+     B  Let's regown before we start [resting].
+     chunks: Let's regown / before we start / prepping / .   decoy=<before we call>
+       ~0: BEFORE WE CALL before we start prepping .
+       ~1: Let's regown BEFORE WE CALL prepping .
+       ~2: Let's regown before we start BEFORE WE CALL .
+[14.4] Grab a bigger gown before we lose the sterile back again.  || 뒤쪽 멸균을 다시 잃기 전에 더 큰 가운을 가져오세요. (22)  tag=물품 요청 icon=handshake2 goal=2
+     D1: 뒤쪽 멸균을 다시 잃기 전에 더 긴 가운을 가져오세요. (22)
+     D2: 뒤쪽 멸균을 다시 잃기 전에 더 두꺼운 가운을 가져오세요. (24)
+     why: Grab A before…로 가져올 것과 그 시한을 한 문장에 묶어요. again이 앞서 한 번 잃었다는 걸 알려요.
+     blank slot=4
+     B  Grab a [thinner] gown before we lose the sterile back again.
+     B  Grab a [longer] gown before we lose the sterile back again.
+     B  Grab a [darker] gown before we lose the sterile back again.
+     B* Grab a [bigger] gown before we lose the sterile back again.
+     chunks: Grab a bigger gown / before we lose / the sterile back / again / .   decoy=<Grab a bigger drape>
+       ~0: GRAB A BIGGER DRAPE before we lose the sterile back again .
+       ~1: Grab a bigger gown GRAB A BIGGER DRAPE the sterile back again .
+       ~2: Grab a bigger gown before we lose GRAB A BIGGER DRAPE again .
+       ~3: Grab a bigger gown before we lose the sterile back GRAB A BIGGER DRAPE .
+  ORDER ko=가운 사이즈 부적합 4문장 순서 | tag=대화 흐름 | why=가운이 작아 뒤가 안 닫힌다고 하고, 멸균 틈이라서 재가운하자고 하고, 큰 사이즈를 요청한 뒤, 입고 나서 준비를 시작해요.
+    1. This gown's too small to wrap fully, so the back won't close.  (가운이 너무 작아 감쌀 수 없어서 뒤가 안 닫혀요/상태/magnify)
+    2. That's a sterility gap, so let's regown.  (그건 멸균 틈이니 재가운합시다/판정/redo)
+    3. Grab me the next size up.  (다음 큰 사이즈를 가져다주세요/요청/handshake2)
+    4. Once I'm regowned, we can start prepping.  (재가운하고 나면 준비를 시작해도 돼요/준비/check)
+    swap12: That's a sterility gap, so let's regown. | This gown's too small to wrap fully, so the back won't close. | Grab me the next size up. | Once I'm regowned, we can start prepping.
+    swap23: This gown's too small to wrap fully, so the back won't close. | Grab me the next size up. | That's a sterility gap, so let's regown. | Once I'm regowned, we can start prepping.
+    swap34: This gown's too small to wrap fully, so the back won't close. | That's a sterility gap, so let's regown. | Once I'm regowned, we can start prepping. | Grab me the next size up.
+
+######## S15 수술 중 장갑 관통 | persona=Daniel Reed/스크럽테크/neutral
+   tagline: My glove just tore against the retractor, break scrub and get me a new pair now. | brief: 수술 중 장갑 관통을 즉시 교체하고 보고하도록 대응하세요.
+[15.0] My glove just tore against the retractor, break scrub and get me a new pair now.  || 견인기에 장갑이 찢어졌어요, 스크럽을 중단하고 지금 새 장갑을 가져다주세요. (34)  tag=즉시 교체 icon=siren goal=1
+     D1: 겸자에 장갑이 찢어졌어요, 스크럽을 중단하고 지금 새 장갑을 가져다주세요. (33)
+     D2: 견인기에 장갑이 찢어졌어요, 스크럽을 중단하고 지금 긴 장갑을 가져다주세요. (34)
+     why: My glove just tore…, break scrub and…로 일어난 일과 바로 할 일을 이어요. now로 미루지 않는다는 점을 알려요.
+     blank slot=3
+     B  My [gown] just tore against the retractor, break scrub and get me a new pair now.
+     B  My [apron] just tore against the retractor, break scrub and get me a new pair now.
+     B* My [glove] just tore against the retractor, break scrub and get me a new pair now.
+     B  My [drape] just tore against the retractor, break scrub and get me a new pair now.
+     chunks: My glove just tore / against the retractor, / break scrub / and get me / a new pair now / .   decoy=<a new drape now>
+       ~0: A NEW DRAPE NOW against the retractor, break scrub and get me a new pair now .
+       ~1: My glove just tore A NEW DRAPE NOW break scrub and get me a new pair now .
+       ~2: My glove just tore against the retractor, A NEW DRAPE NOW and get me a new pair now .
+       ~3: My glove just tore against the retractor, break scrub A NEW DRAPE NOW a new pair now .
+       ~4: My glove just tore against the retractor, break scrub and get me A NEW DRAPE NOW .
+[15.1] My glove is torn, I need to reglove immediately.  || 장갑이 찢어져서 즉시 다시 껴야 해요. (16)  tag=즉시 교체 icon=siren goal=1
+     D1: 장갑이 찢어져서 즉시 크기를 바꿔 껴야 해요. (19)
+     D2: 장갑이 찢어지면 손에 피부가 보이기도 해요. (19)
+     why: I need to…immediately로 필요한 행동을 숨김없이 바로 말해요. 찢어진 장갑은 막이 끊겨서 즉시 바꿔요.
+     blank slot=3
+     B  My glove is [dusty], I need to reglove immediately.
+     B  My glove is [small], I need to reglove immediately.
+     B* My glove is [torn], I need to reglove immediately.
+     B  My glove is [foggy], I need to reglove immediately.
+     chunks: My glove is torn, / I need / to reglove / immediately / .   decoy=<to recount>
+       ~0: TO RECOUNT I need to reglove immediately .
+       ~1: My glove is torn, TO RECOUNT to reglove immediately .
+       ~2: My glove is torn, I need TO RECOUNT immediately .
+       ~3: My glove is torn, I need to reglove TO RECOUNT .
+[15.2] Step back from the wound while I change.  || 제가 교체하는 동안 상처에서 물러서 계세요. (19)  tag=물러서기 icon=shield goal=1
+     D1: 제가 교체하는 동안 상처는 타월로 덮어 놓으세요. (21)
+     D2: 제가 교체하는 동안 다른 분이 기구를 맡을게요. (20)
+     why: Step back from A while I change로 상대가 할 일과 그 시간 범위를 정해요. while은 교체하는 동안만이라는 뜻이에요.
+     blank slot=4
+     B  Step back from the wound while I [rest].
+     B  Step back from the wound while I [talk].
+     B  Step back from the wound while I [eat].
+     B* Step back from the wound while I [change].
+     chunks: Step back / from the wound / while I change / .   decoy=<from the monitor>
+       ~0: FROM THE MONITOR from the wound while I change .
+       ~1: Step back FROM THE MONITOR while I change .
+       ~2: Step back from the wound FROM THE MONITOR .
+[15.3] We need to document this glove breach.  || 이 장갑 위반은 기록해야 해요. (13)  tag=기록 필요 icon=pencil goal=2
+     D1: 이 장갑 위반은 보고 양식에 써요. (14)
+     D2: 이 장갑은 폐기물 통에 버려요. (13)
+     why: We need to…로 팀이 해야 할 일을 말해요. breach는 장벽이 뚫린 사건이라 기록 대상이에요.
+     blank slot=1
+     B* We need to [document] this glove breach.
+     B  We need to [replace] this glove breach.
+     B  We need to [measure] this glove breach.
+     B  We need to [weigh] this glove breach.
+     chunks: We need / to document / this glove / breach / .   decoy=<to measure>
+       ~0: TO MEASURE to document this glove breach .
+       ~1: We need TO MEASURE this glove breach .
+       ~2: We need to document TO MEASURE breach .
+       ~3: We need to document this glove TO MEASURE .
+[15.4] Let's get a fresh pair and document the breach right away.  || 새 장갑을 가져와서 바로 위반 사항을 기록합시다. (21)  tag=교체와 기록 icon=pencil goal=2
+     D1: 얇은 장갑을 가져와서 바로 위반 사항을 기록합시다. (22)
+     D2: 지시제 장갑을 가져와서 바로 위반 사항을 기록합시다. (23)
+     why: Let's…and…right away로 두 가지를 바로 하자는 권유예요. 교체와 기록이 함께 이어지는 일이에요.
+     blank slot=2
+     B  Let's get a [dusty] pair and document the breach right away.
+     B* Let's get a [fresh] pair and document the breach right away.
+     B  Let's get a [bent] pair and document the breach right away.
+     B  Let's get a [cracked] pair and document the breach right away.
+     chunks: Let's get / a fresh pair / and document / the breach right away / .   decoy=<a second suture>
+       ~0: A SECOND SUTURE a fresh pair and document the breach right away .
+       ~1: Let's get A SECOND SUTURE and document the breach right away .
+       ~2: Let's get a fresh pair A SECOND SUTURE the breach right away .
+       ~3: Let's get a fresh pair and document A SECOND SUTURE .
+  ORDER ko=수술 중 장갑 관통 4문장 순서 | tag=대화 흐름 | why=찢어졌다고 알리고 중단하고, 교체하는 동안 물러서게 하고, 다시 낀 뒤 복귀하게 하고, 위반을 기록해요.
+    1. My glove just tore against the retractor, so I'm breaking scrub.  (견인기에 장갑이 찢어져서 스크럽을 중단해요/중단/siren)
+    2. Step back from the wound while I change.  (제가 교체하는 동안 상처에서 물러서 계세요/물러서기/shield)
+    3. Okay, I'm regloved, so you can come back in.  (다시 끼었으니 들어오셔도 돼요/복귀/check)
+    4. Afterward, we need to document this glove breach.  (그 뒤에 이 장갑 위반을 기록해야 해요/기록/pencil)
+    swap12: Step back from the wound while I change. | My glove just tore against the retractor, so I'm breaking scrub. | Okay, I'm regloved, so you can come back in. | Afterward, we need to document this glove breach.
+    swap23: My glove just tore against the retractor, so I'm breaking scrub. | Okay, I'm regloved, so you can come back in. | Step back from the wound while I change. | Afterward, we need to document this glove breach.
+    swap34: My glove just tore against the retractor, so I'm breaking scrub. | Step back from the wound while I change. | Afterward, we need to document this glove breach. | Okay, I'm regloved, so you can come back in.
+
+######## S16 혈액 노출 사고 | persona=Hannah Price/스크럽테크/anxious
+   tagline: Blood splashed into my eye, someone start the exposure protocol with me. | brief: 혈액 노출 사고 발생 시 노출 후 프로토콜을 시작하세요.
+[16.0] Blood splashed into my eye, someone start the exposure protocol with me.  || 혈액이 제 눈에 튀었어요, 누가 저와 함께 노출 프로토콜을 시작해 주세요. (31)  tag=도움 요청 icon=siren goal=1
+     D1: 혈액이 제 눈에 튀었어요, 노출 프로토콜은 정해진 순서로 진행돼요. (29)
+     D2: 혈액이 제 눈에 튀었어요, 노출 프로토콜 양식은 직원 건강팀에서 받아요. (31)
+     why: someone start…with me로 혼자 하지 않고 같이 시작해 달라고 요청해요. 노출 프로토콜은 눈에 혈액이 튀었을 때 병원이 정한 절차예요.
+     blank slot=4
+     B  Blood splashed into my eye, someone start the [pressure] protocol with me.
+     B  Blood splashed into my eye, someone start the [release] protocol with me.
+     B  Blood splashed into my eye, someone start the [billing] protocol with me.
+     B* Blood splashed into my eye, someone start the [exposure] protocol with me.
+     chunks: Blood splashed / into my eye, / someone start / the exposure protocol / with me / .   decoy=<in room three>
+       ~0: IN ROOM THREE into my eye, someone start the exposure protocol with me .
+       ~1: Blood splashed IN ROOM THREE someone start the exposure protocol with me .
+       ~2: Blood splashed into my eye, IN ROOM THREE the exposure protocol with me .
+       ~3: Blood splashed into my eye, someone start IN ROOM THREE with me .
+       ~4: Blood splashed into my eye, someone start the exposure protocol IN ROOM THREE .
+[16.1] I had a blood splash to my eye, I'm flushing now.  || 눈에 혈액이 튀어서 지금 세척하고 있어요. (18)  tag=상태 보고 icon=siren goal=1
+     D1: 눈에 혈액이 튀어서 세척할 물을 찾고 있어요. (19)
+     D2: 눈에 혈액이 튀어서 지금 세척기로 가는 중이에요. (21)
+     why: I'm flushing now처럼 진행형으로 지금 하는 중이라고 알려요. 눈에 튄 혈액은 바로 물로 씻어 내는 것이 첫 처치예요.
+     blank slot=2
+     B  I had a blood [stain] to my eye, I'm flushing now.
+     B* I had a blood [splash] to my eye, I'm flushing now.
+     B  I had a blood [cut] to my eye, I'm flushing now.
+     B  I had a blood [test] to my eye, I'm flushing now.
+     chunks: I had a blood splash / to my eye, / I'm flushing / now / .   decoy=<to my glove,>
+       ~0: TO MY GLOVE, to my eye, I'm flushing now .
+       ~1: I had a blood splash TO MY GLOVE, I'm flushing now .
+       ~2: I had a blood splash to my eye, TO MY GLOVE, now .
+       ~3: I had a blood splash to my eye, I'm flushing TO MY GLOVE, .
+[16.2] We need source patient labs and the exposure form.  || 공여 환자 검사 결과와 노출 양식이 필요해요. (19)  tag=필요 물품 icon=pencil goal=2
+     D1: 공여 환자 검사 결과는 차트에서 찾아요. (17)
+     D2: 노출 양식은 직원 건강팀 안내문대로 써요. (18)
+     why: We need A and B로 필요한 것 두 가지를 묶어 말해요. 공여 환자는 노출을 일으킨 혈액의 주인이에요.
+     blank slot=3
+     B  We need source patient [forms] and the exposure form.
+     B  We need source patient [keys] and the exposure form.
+     B* We need source patient [labs] and the exposure form.
+     B  We need source patient [towels] and the exposure form.
+     chunks: We need / source / patient labs / and the exposure form / .   decoy=<and the parking form>
+       ~0: AND THE PARKING FORM source patient labs and the exposure form .
+       ~1: We need AND THE PARKING FORM patient labs and the exposure form .
+       ~2: We need source AND THE PARKING FORM and the exposure form .
+       ~3: We need source patient labs AND THE PARKING FORM .
+[16.3] Get someone to relieve me at the field.  || 필드에서 저를 교대해 줄 사람을 데려와 주세요. (20)  tag=교대 요청 icon=handshake2 goal=2
+     D1: 필드에서 저를 교대해 줄 사람이 곧 오면 제가 비켜요. (22)
+     D2: 필드를 교대하는 동안 기구는 그대로 두세요. (19)
+     why: Get someone to…는 누군가를 시켜 오라는 틀이에요. relieve me는 제 자리를 대신 맡아 달라는 뜻이에요.
+     blank slot=1
+     B* Get someone to [relieve] me at the field.
+     B  Get someone to [follow] me at the field.
+     B  Get someone to [meet] me at the field.
+     B  Get someone to [thank] me at the field.
+     chunks: Get someone / to relieve me / at the field / .   decoy=<at the desk>
+       ~0: AT THE DESK to relieve me at the field .
+       ~1: Get someone AT THE DESK at the field .
+       ~2: Get someone to relieve me AT THE DESK .
+[16.4] Let's start the exposure protocol and flush the eye right now.  || 지금 바로 노출 프로토콜을 시작하고 눈을 세척합시다. (23)  tag=즉시 실행 icon=siren goal=1
+     D1: 지금 바로 노출 프로토콜을 시작하고 눈을 세척할 물을 찾읍시다. (27)
+     D2: 지금 바로 노출 프로토콜을 시작하면 직원 건강팀이 안내해 줘요. (27)
+     why: Let's start…and flush…right now로 두 가지를 지금 같이 하자는 권유예요. flush는 물로 씻어 내는 동작이에요.
+     blank slot=4
+     B  Let's start the exposure protocol and flush the [sink] right now.
+     B  Let's start the exposure protocol and flush the [floor] right now.
+     B  Let's start the exposure protocol and flush the [tray] right now.
+     B* Let's start the exposure protocol and flush the [eye] right now.
+     chunks: Let's start / the exposure protocol / and flush the eye / right now / .   decoy=<and flush the tray>
+       ~0: AND FLUSH THE TRAY the exposure protocol and flush the eye right now .
+       ~1: Let's start AND FLUSH THE TRAY and flush the eye right now .
+       ~2: Let's start the exposure protocol AND FLUSH THE TRAY right now .
+       ~3: Let's start the exposure protocol and flush the eye AND FLUSH THE TRAY .
+  ORDER ko=혈액 노출 사고 4문장 순서 | tag=대화 흐름 | why=먼저 눈을 씻고, 프로토콜을 시작해 달라고 하고, 그 뒤에 필드 교대를 요청하고, 검사 결과와 양식을 준비해요.
+    1. I had a blood splash to my eye, I'm flushing now.  (눈에 혈액이 튀어서 지금 세척하고 있어요/세척/siren)
+    2. Someone start the exposure protocol with me while I keep flushing.  (제가 계속 씻는 동안 같이 노출 프로토콜을 시작해 주세요/프로토콜/handshake2)
+    3. Once it's started, get someone to relieve me at the field.  (시작되면 필드에서 저를 교대해 줄 사람을 데려와 주세요/교대/pushpin)
+    4. We need source patient labs and the exposure form.  (공여 환자 검사 결과와 노출 양식이 필요해요/양식/pencil)
+    swap12: Someone start the exposure protocol with me while I keep flushing. | I had a blood splash to my eye, I'm flushing now. | Once it's started, get someone to relieve me at the field. | We need source patient labs and the exposure form.
+    swap23: I had a blood splash to my eye, I'm flushing now. | Once it's started, get someone to relieve me at the field. | Someone start the exposure protocol with me while I keep flushing. | We need source patient labs and the exposure form.
+    swap34: I had a blood splash to my eye, I'm flushing now. | Someone start the exposure protocol with me while I keep flushing. | We need source patient labs and the exposure form. | Once it's started, get someone to relieve me at the field.
+
+######## S17 바늘 자상 동시 오염 | persona=Jacob Lane/스크럽테크/pain
+   tagline: I got a needlestick and it's contaminated, help me start the sharps injury steps. | brief: 바늘 자상과 오염이 동시에 발생한 상황에 대응하세요.
+[17.0] I got a needlestick and it's contaminated, help me start the sharps injury steps.  || 바늘에 찔렸고 오염됐어요, 날카로운 물품 부상 절차를 시작하게 도와주세요. (33)  tag=사고 알림 icon=siren goal=1
+     D1: 바늘에 찔렸고 오염됐어요, 날카로운 물품 부상 절차는 병원 지침대로 진행돼요. (34)
+     D2: 바늘에 찔렸고 오염됐어요, 날카로운 물품 부상 보고는 직원 건강팀이 받아요. (33)
+     why: I got…and it's…로 무슨 일이 있었고 상태가 어떤지 함께 알려요. help me start…로 혼자 하지 않고 도움을 청해요.
+     blank slot=1
+     B* I got a [needlestick] and it's contaminated, help me start the sharps injury steps.
+     B  I got a [nosebleed] and it's contaminated, help me start the sharps injury steps.
+     B  I got a [concussion] and it's contaminated, help me start the sharps injury steps.
+     B  I got a [sunburn] and it's contaminated, help me start the sharps injury steps.
+     chunks: I got a needlestick / and it's contaminated, / help me start / the sharps injury steps / .   decoy=<and it's my left hand,>
+       ~0: AND IT'S MY LEFT HAND, and it's contaminated, help me start the sharps injury steps .
+       ~1: I got a needlestick AND IT'S MY LEFT HAND, help me start the sharps injury steps .
+       ~2: I got a needlestick and it's contaminated, AND IT'S MY LEFT HAND, the sharps injury steps .
+       ~3: I got a needlestick and it's contaminated, help me start AND IT'S MY LEFT HAND, .
+[17.1] Sharps injury, I'm bleeding it out under water now.  || 날카로운 물품 부상이에요, 지금 물 아래서 피를 짜내고 있어요. (27)  tag=사고 선언 icon=siren goal=1
+     D1: 날카로운 물품 부상이에요, 지금 수술 필드는 다른 분이 맡았어요. (28)
+     D2: 날카로운 물품 부상이에요, 지금 바늘은 날카로운 물품 통에 버렸어요. (30)
+     why: Sharps injury처럼 사건 종류를 먼저 짧게 말해 주위가 알아듣게 해요. 노출 사고에서는 비누와 물로 씻는 것이 기본이고 상처를 짜내는 것은 근거가 없어서 병원 지침을 따라요.
+     blank slot=3
+     B  Sharps [drill], I'm bleeding it out under water now.
+     B  Sharps [alarm], I'm bleeding it out under water now.
+     B* Sharps [injury], I'm bleeding it out under water now.
+     B  Sharps [alert], I'm bleeding it out under water now.
+     chunks: Sharps injury, / I'm bleeding it out / under water / now / .   decoy=<under the light>
+       ~0: UNDER THE LIGHT I'm bleeding it out under water now .
+       ~1: Sharps injury, UNDER THE LIGHT under water now .
+       ~2: Sharps injury, I'm bleeding it out UNDER THE LIGHT now .
+       ~3: Sharps injury, I'm bleeding it out under water UNDER THE LIGHT .
+[17.2] That needle was in the surgical field.  || 그 바늘은 수술 필드 안에 있던 거예요. (16)  tag=상황 설명 icon=magnify goal=2
+     D1: 그 바늘은 날카로운 물품 통에 버려야 해요. (18)
+     D2: 그 바늘은 일회용이라 다시 쓰지 않아요. (17)
+     why: That needle was in…으로 어디에 있던 바늘인지 사실을 알려요. 필드 안 바늘이라 오염 가능성이 있어요.
+     blank slot=2
+     B  That [bottle] was in the surgical field.
+     B* That [needle] was in the surgical field.
+     B  That [cart] was in the surgical field.
+     B  That [monitor] was in the surgical field.
+     chunks: That needle was / in the surgical / field / .   decoy=<in the waste>
+       ~0: IN THE WASTE in the surgical field .
+       ~1: That needle was IN THE WASTE field .
+       ~2: That needle was in the surgical IN THE WASTE .
+[17.3] Page occupational health and pull the source labs.  || 산업보건팀을 호출하고 공여 검사 결과를 꺼내 주세요. (23)  tag=호출과 준비 icon=pager goal=2
+     D1: 산업보건팀을 호출하고 공여 환자 차트를 꺼내 주세요. (23)
+     D2: 산업보건팀을 호출하는 번호는 벽 전화기 옆에 적혀요. (23)
+     why: Page A and pull B로 부를 곳과 가져올 자료를 한 문장에 묶어요. 직원 건강팀이 노출 뒤 처치를 안내해요.
+     blank slot=1
+     B* Page occupational health and pull the source [labs].
+     B  Page occupational health and pull the source [keys].
+     B  Page occupational health and pull the source [towels].
+     B  Page occupational health and pull the source [gloves].
+     chunks: Page occupational health / and pull / the source labs / .   decoy=<the source gown>
+       ~0: THE SOURCE GOWN and pull the source labs .
+       ~1: Page occupational health THE SOURCE GOWN the source labs .
+       ~2: Page occupational health and pull THE SOURCE GOWN .
+[17.4] Let's bleed it out under water and page occupational health now.  || 물 아래서 피를 짜내고 지금 산업보건팀을 호출합시다. (23)  tag=즉시 호출 icon=pager goal=1
+     D1: 산업보건팀을 호출하면 노출 양식을 안내해 줘요. (21)
+     D2: 산업보건팀은 날카로운 물품 부상이면 바로 오는 곳이에요. (25)
+     why: and page A now로 하던 일에 이어 바로 부르자는 권유예요. 호출 대상이 직원 건강팀이에요.
+     blank slot=3
+     B  Let's bleed it out under water and [mail] occupational health now.
+     B  Let's bleed it out under water and [email] occupational health now.
+     B* Let's bleed it out under water and [page] occupational health now.
+     B  Let's bleed it out under water and [fax] occupational health now.
+     chunks: Let's bleed it out / under water / and page occupational health / now / .   decoy=<and print the report>
+       ~0: AND PRINT THE REPORT under water and page occupational health now .
+       ~1: Let's bleed it out AND PRINT THE REPORT and page occupational health now .
+       ~2: Let's bleed it out under water AND PRINT THE REPORT now .
+       ~3: Let's bleed it out under water and page occupational health AND PRINT THE REPORT .
+  ORDER ko=바늘 자상 4문장 순서 | tag=대화 흐름 | why=찔렸다고 알리며 물로 씻고, 필드 자리를 맡길 사람과 산업보건팀을 부르고, 공여 환자 검사 결과를 준비하고, 사고 보고서를 써요.
+    1. I got a needlestick and it's contaminated, so I'm washing it under water now.  (바늘에 찔려 오염돼서 지금 물로 씻고 있어요/세척/siren)
+    2. Get someone to take over my place and page occupational health.  (제 자리를 맡을 사람을 데려오고 산업보건팀을 호출해 주세요/호출/pager)
+    3. Pull the source patient's labs for them.  (그쪽에 줄 공여 환자 검사 결과를 꺼내 주세요/검사/lab)
+    4. Then we'll fill out the sharps injury report.  (그다음 날카로운 물품 부상 보고서를 씁시다/보고/pencil)
+    swap12: Get someone to take over my place and page occupational health. | I got a needlestick and it's contaminated, so I'm washing it under water now. | Pull the source patient's labs for them. | Then we'll fill out the sharps injury report.
+    swap23: I got a needlestick and it's contaminated, so I'm washing it under water now. | Pull the source patient's labs for them. | Get someone to take over my place and page occupational health. | Then we'll fill out the sharps injury report.
+    swap34: I got a needlestick and it's contaminated, so I'm washing it under water now. | Get someone to take over my place and page occupational health. | Then we'll fill out the sharps injury report. | Pull the source patient's labs for them.
+
+######## S18 무균 위반 은폐 목격 | persona=Nathan Cole/선임 순회간호사/neutral
+   tagline: I saw that break in technique, and we can't just cover it up. | brief: 무균 위반을 은폐하려는 상황을 목격하고 보고하도록 대응하세요.
+[18.0] I saw that break in technique, and we can't just cover it up.  || 그 기법 위반을 봤고, 그냥 덮을 수는 없어요. (19)  tag=입장 표명 icon=shield goal=1
+     D1: 그 기법 위반은 케이스 도중에 일어난 일이에요. (20)
+     D2: 그 위반 뒤에도 케이스는 진행 중이에요. (17)
+     why: I saw…, and we can't…로 본 사실과 하지 않을 일을 이어 말해요. cover it up은 사실을 덮어 감춘다는 관용구예요.
+     blank slot=4
+     B  I [heard] that break in technique, and we can't just cover it up.
+     B  I [smelled] that break in technique, and we can't just cover it up.
+     B  I [felt] that break in technique, and we can't just cover it up.
+     B* I [saw] that break in technique, and we can't just cover it up.
+     chunks: I saw that break / in technique, / and we can't / just cover it up / .   decoy=<and we can help>
+       ~0: AND WE CAN HELP in technique, and we can't just cover it up .
+       ~1: I saw that break AND WE CAN HELP and we can't just cover it up .
+       ~2: I saw that break in technique, AND WE CAN HELP just cover it up .
+       ~3: I saw that break in technique, and we can't AND WE CAN HELP .
+[18.1] That contamination has to be called out.  || 그 오염은 반드시 지적돼야 해요. (14)  tag=보고 원칙 icon=siren goal=1
+     D1: 그 오염은 환부 가까이서 났어요. (14)
+     D2: 그 오염은 기구에도 영향을 줘요. (14)
+     why: has to be called out은 반드시 지적돼야 한다는 수동태예요. 누가 했는지가 아니라 무엇이 닿았는지가 지적의 대상이에요.
+     blank slot=2
+     B  That contamination has to be [counted] out.
+     B* That contamination has to be [called] out.
+     B  That contamination has to be [copied] out.
+     B  That contamination has to be [measured] out.
+     chunks: That contamination / has to be / called out / .   decoy=<That needle count>
+       ~0: THAT NEEDLE COUNT has to be called out .
+       ~1: That contamination THAT NEEDLE COUNT called out .
+       ~2: That contamination has to be THAT NEEDLE COUNT .
+[18.2] Patient safety comes before saving face.  || 환자 안전이 체면을 지키는 것보다 우선이에요. (20)  tag=우선순위 icon=shield goal=2
+     D1: 환자 안전이 시간을 아끼는 것보다 우선이에요. (20)
+     D2: 환자 안전이 비용을 줄이는 것보다 우선이에요. (20)
+     why: A comes before B는 A가 B보다 먼저라는 우선순위 틀이에요. saving face는 체면을 지킨다는 관용구예요.
+     blank slot=2
+     B  Patient safety comes before [losing] face.
+     B* Patient safety comes before [saving] face.
+     B  Patient safety comes before [finding] face.
+     B  Patient safety comes before [washing] face.
+     chunks: Patient safety / comes before / saving face / .   decoy=<buying lunch>
+       ~0: BUYING LUNCH comes before saving face .
+       ~1: Patient safety BUYING LUNCH saving face .
+       ~2: Patient safety comes before BUYING LUNCH .
+[18.3] We need to break scrub and document it.  || 스크럽을 중단하고 기록해야 해요. (15)  tag=행동 지시 icon=pencil goal=2
+     D1: 스크럽을 중단하면 교대가 필요해요. (16)
+     D2: 스크럽 중단은 팀이 같이 확인해요. (15)
+     why: We need to…and…로 두 가지 할 일을 한 문장에 묶어요. break scrub으로 손씻기 상태를 끊고, document로 남겨요.
+     blank slot=4
+     B  We need to break scrub and [time] it.
+     B  We need to break scrub and [measure] it.
+     B  We need to break scrub and [rehearse] it.
+     B* We need to break scrub and [document] it.
+     chunks: We need / to break scrub / and document it / .   decoy=<to count the blades>
+       ~0: TO COUNT THE BLADES to break scrub and document it .
+       ~1: We need TO COUNT THE BLADES and document it .
+       ~2: We need to break scrub TO COUNT THE BLADES .
+[18.4] I saw the contamination, so let's call it out and document it.  || 오염을 봤으니 지적하고 기록합시다. (16)  tag=함께 지적 icon=handshake2 goal=1
+     D1: 오염을 본 사람이 지적할 몫이에요. (15)
+     D2: 오염 기록은 케이스 후에 팀이 같이 읽어요. (18)
+     why: I saw A, so let's…로 본 사실을 이유로 같이 하자고 권해요. call it out은 큰 소리로 알려 지적한다는 뜻이에요.
+     blank slot=3
+     B  I saw the contamination, so let's [carry] it out and document it.
+     B  I saw the contamination, so let's [pass] it out and document it.
+     B* I saw the contamination, so let's [call] it out and document it.
+     B  I saw the contamination, so let's [put] it out and document it.
+     chunks: I saw the contamination, / so let's call / it out / and document it / .   decoy=<so let's count>
+       ~0: SO LET'S COUNT so let's call it out and document it .
+       ~1: I saw the contamination, SO LET'S COUNT it out and document it .
+       ~2: I saw the contamination, so let's call SO LET'S COUNT and document it .
+       ~3: I saw the contamination, so let's call it out SO LET'S COUNT .
+  ORDER ko=무균 위반 은폐 목격 4문장 순서 | tag=대화 흐름 | why=위반을 봤다고 하고, 덮을 수 없고 환자 안전이 먼저라고 하고, 스크럽을 중단하고 지적하고, 이어서 기록해요.
+    1. I saw that break in technique.  (그 기법 위반을 봤어요/목격/magnify)
+    2. We can't just cover it up, because patient safety comes before saving face.  (환자 안전이 체면보다 먼저라서 그냥 덮을 수는 없어요/원칙/shield)
+    3. So we'll break scrub and call it out.  (그래서 스크럽을 중단하고 지적할 거예요/지적/siren)
+    4. After that, we need to document it.  (그다음 기록해야 해요/기록/pencil)
+    swap12: We can't just cover it up, because patient safety comes before saving face. | I saw that break in technique. | So we'll break scrub and call it out. | After that, we need to document it.
+    swap23: I saw that break in technique. | So we'll break scrub and call it out. | We can't just cover it up, because patient safety comes before saving face. | After that, we need to document it.
+    swap34: I saw that break in technique. | We can't just cover it up, because patient safety comes before saving face. | After that, we need to document it. | So we'll break scrub and call it out.
+
+######## S19 응급 신속 무균 착용 | persona=Ella Ward/스크럽테크/neutral
+   tagline: This is a crash open, gown and glove me fast but don't skip sterility. | brief: 응급 상황에서 신속하면서도 무균을 지키며 착용하세요.
+[19.0] This is a crash open, gown and glove me fast but don't skip sterility.  || 이건 응급 개복이에요, 빨리 가운과 장갑을 입히되 멸균은 건너뛰지 마세요. (32)  tag=상황 선언 icon=siren goal=1
+     D1: 이건 응급 개복이에요, 가운과 장갑 세트는 순회간호사가 이미 열어 두었어요. (33)
+     D2: 이건 응급 개복이에요, 외과의사 선생님은 이미 가운을 입고 계세요. (29)
+     why: This is a crash open으로 급박한 응급 개복이라는 상황을 먼저 알려요. but don't skip sterility로 빨라도 멸균은 지킨다는 한계를 정해요.
+     blank slot=1
+     B* This is a [crash] open, gown and glove me fast but don't skip sterility.
+     B  This is a [routine] open, gown and glove me fast but don't skip sterility.
+     B  This is a [planned] open, gown and glove me fast but don't skip sterility.
+     B  This is a [simple] open, gown and glove me fast but don't skip sterility.
+     chunks: This is a crash open, / gown and glove me / fast / but don't skip sterility / .   decoy=<This is a long case,>
+       ~0: THIS IS A LONG CASE, gown and glove me fast but don't skip sterility .
+       ~1: This is a crash open, THIS IS A LONG CASE, fast but don't skip sterility .
+       ~2: This is a crash open, gown and glove me THIS IS A LONG CASE, but don't skip sterility .
+       ~3: This is a crash open, gown and glove me fast THIS IS A LONG CASE, .
+[19.1] Fast but clean, open my gown and gloves.  || 빠르지만 깨끗하게, 제 가운과 장갑을 열어 주세요. (22)  tag=요청 icon=handshake2 goal=1
+     D1: 빠르지만 깨끗하게, 제 가운과 드레이프를 열어 주세요. (24)
+     D2: 빠르지만 깨끗하게, 제 가운과 팔 덮개를 열어 주세요. (23)
+     why: Fast but clean처럼 대비되는 두 말로 속도와 청결을 함께 요구해요. 짧은 지시문이라 동사 open으로 바로 시작해요.
+     blank slot=3
+     B  Fast but clean, open my gown and [badge].
+     B  Fast but clean, open my gown and [pager].
+     B* Fast but clean, open my gown and [gloves].
+     B  Fast but clean, open my gown and [watch].
+     chunks: Fast but clean, / open my gown / and gloves / .   decoy=<and the saw>
+       ~0: AND THE SAW open my gown and gloves .
+       ~1: Fast but clean, AND THE SAW and gloves .
+       ~2: Fast but clean, open my gown AND THE SAW .
+[19.2] Call out any break, we're moving quick.  || 위반이 있으면 지적해 주세요, 빠르게 움직이고 있어요. (24)  tag=위반 지적 icon=siren goal=2
+     D1: 위반이 있으면 지적해 주세요, 서두르면 놓치기 쉬워요. (24)
+     D2: 위반이 있으면 지적해 주세요, 우리 모두 같은 것을 보고 있어요. (27)
+     why: Call out any break로 위반이 보이면 바로 소리 내어 알리라고 해요. we're moving quick이 급한 상황 속에서 이 말이 더 필요한 이유예요.
+     blank slot=4
+     B  Call [up] any break, we're moving quick.
+     B  Call [off] any break, we're moving quick.
+     B  Call [in] any break, we're moving quick.
+     B* Call [out] any break, we're moving quick.
+     chunks: Call out / any break, / we're moving / quick / .   decoy=<any rest,>
+       ~0: ANY REST, any break, we're moving quick .
+       ~1: Call out ANY REST, we're moving quick .
+       ~2: Call out any break, ANY REST, quick .
+       ~3: Call out any break, we're moving ANY REST, .
+[19.3] I'm gloved, hand me the blade.  || 장갑을 다 꼈어요, 메스날을 건네주세요. (18)  tag=준비 완료 icon=check goal=2
+     D1: 장갑을 다 꼈어요, 겸자를 건네주세요. (17)
+     D2: 장갑을 다 꼈어요, 거즈를 건네주세요. (17)
+     why: I'm gloved처럼 상태를 짧게 알리면 다음 지시를 바로 받을 수 있어요. 급할 때는 쉼표로 두 문장을 붙여 말해요.
+     blank slot=1
+     B* I'm [gloved], hand me the blade.
+     B  I'm [late], hand me the blade.
+     B  I'm [sorry], hand me the blade.
+     B  I'm [clear], hand me the blade.
+     chunks: I'm gloved, / hand me / the blade / .   decoy=<the clamp>
+       ~0: THE CLAMP hand me the blade .
+       ~1: I'm gloved, THE CLAMP the blade .
+       ~2: I'm gloved, hand me THE CLAMP .
+[19.4] Let's move fast but call out any break right away.  || 빠르게 움직이되 위반이 있으면 바로 지적합시다. (21)  tag=함께 약속 icon=handshake2 goal=2
+     D1: 한 명씩 움직이되 위반이 있으면 바로 지적합시다. (21)
+     D2: 조용히 움직이되 위반이 있으면 바로 지적합시다. (21)
+     why: Let's…but…로 속도를 높이되 지킬 것을 함께 정해요. right away로 위반을 미루지 않는다는 점을 짚어요.
+     blank slot=2
+     B  Let's [talk] fast but call out any break right away.
+     B* Let's [move] fast but call out any break right away.
+     B  Let's [wait] fast but call out any break right away.
+     B  Let's [rest] fast but call out any break right away.
+     chunks: Let's move fast / but call out / any break / right away / .   decoy=<Let's move the cart>
+       ~0: LET'S MOVE THE CART but call out any break right away .
+       ~1: Let's move fast LET'S MOVE THE CART any break right away .
+       ~2: Let's move fast but call out LET'S MOVE THE CART right away .
+       ~3: Let's move fast but call out any break LET'S MOVE THE CART .
+  ORDER ko=응급 신속 무균 착용 4문장 순서 | tag=대화 흐름 | why=응급이라 빨리 하되 멸균은 지키자고 하고, 가운과 장갑을 열어 달라고 하고, 다 끼면 메스날을 달라고 하고, 이후에도 위반을 지적하자고 해요.
+    1. This is a crash open, gown and glove me fast but don't skip sterility.  (이건 응급 개복이에요, 빨리 입히되 멸균은 건너뛰지 마세요/선언/siren)
+    2. Fast but clean, open my gown and gloves.  (빠르지만 깨끗하게 가운과 장갑을 열어 주세요/요청/handshake2)
+    3. I'm gloved, so hand me the blade.  (장갑을 다 꼈으니 메스날을 건네주세요/준비/check)
+    4. Call out any break from here on, we're moving quick.  (이제부터 위반이 있으면 지적해 주세요, 빠르게 움직이고 있어요/지적/siren)
+    swap12: Fast but clean, open my gown and gloves. | This is a crash open, gown and glove me fast but don't skip sterility. | I'm gloved, so hand me the blade. | Call out any break from here on, we're moving quick.
+    swap23: This is a crash open, gown and glove me fast but don't skip sterility. | I'm gloved, so hand me the blade. | Fast but clean, open my gown and gloves. | Call out any break from here on, we're moving quick.
+    swap34: This is a crash open, gown and glove me fast but don't skip sterility. | Fast but clean, open my gown and gloves. | Call out any break from here on, we're moving quick. | I'm gloved, so hand me the blade.
+
+######## S20 미착용자 필드 진입 | persona=Owen Blake/이송 직원/worried
+   tagline: Stop, you're not sterile, step back from the field right now. | brief: 미착용자가 무균 필드에 진입하면 즉시 차단하세요.
+[20.0] Stop, you're not sterile, step back from the field right now.  || 멈추세요, 멸균 상태가 아니시니 지금 바로 필드에서 물러서세요. (28)  tag=즉시 제지 icon=siren goal=1
+     D1: 멈추세요, 멸균 상태가 아니시니 필드 가까이는 제가 정리할게요. (28)
+     D2: 멈추세요, 멸균 상태가 아니시니 마스크는 저쪽 카트에서 꺼내요. (28)
+     why: Stop으로 먼저 멈추게 하고 이유를 밝힌 뒤 step back으로 물러서게 해요. right now가 지체 없이 하라는 뜻이에요.
+     blank slot=3
+     B  Stop, you're not [late], step back from the field right now.
+     B  Stop, you're not [tired], step back from the field right now.
+     B* Stop, you're not [sterile], step back from the field right now.
+     B  Stop, you're not [loud], step back from the field right now.
+     chunks: Stop, / you're not sterile, / step back / from the field / right now / .   decoy=<from the corner>
+       ~0: FROM THE CORNER you're not sterile, step back from the field right now .
+       ~1: Stop, FROM THE CORNER step back from the field right now .
+       ~2: Stop, you're not sterile, FROM THE CORNER from the field right now .
+       ~3: Stop, you're not sterile, step back FROM THE CORNER right now .
+       ~4: Stop, you're not sterile, step back from the field FROM THE CORNER .
+[20.1] You're unsterile, back away from the table.  || 비멸균 상태시니 테이블에서 떨어지세요. (18)  tag=제지 icon=shield goal=1
+     D1: 비멸균은 스크럽을 안 했다는 뜻이에요. (17)
+     D2: 비멸균 구역은 테이블에서 한참 떨어진 곳이에요. (21)
+     why: You're unsterile은 멸균 상태가 아니라는 뜻이에요. back away from…으로 떨어져 서라는 지시를 이어요.
+     blank slot=2
+     B  You're unsterile, back away from the [stretcher].
+     B* You're unsterile, back away from the [table].
+     B  You're unsterile, back away from the [window].
+     B  You're unsterile, back away from the [ceiling].
+     chunks: You're unsterile, / back away / from the table / .   decoy=<from the window>
+       ~0: FROM THE WINDOW back away from the table .
+       ~1: You're unsterile, FROM THE WINDOW from the table .
+       ~2: You're unsterile, back away FROM THE WINDOW .
+[20.2] Anything you touched is now contaminated.  || 당신이 만진 건 무엇이든 이제 오염된 거예요. (19)  tag=오염 설명 icon=magnify goal=2
+     D1: 당신이 서 있는 곳은 테이블 가장자리 쪽이에요. (20)
+     D2: 당신 손은 아직 스크럽을 하지 않은 손이에요. (19)
+     why: Anything you touched는 만진 것이 전부 포함된다는 뜻이에요. is now contaminated로 닿은 순간 상태가 바뀌었다고 알려요.
+     blank slot=4
+     B  Anything you [signed] is now contaminated.
+     B  Anything you [counted] is now contaminated.
+     B  Anything you [labeled] is now contaminated.
+     B* Anything you [touched] is now contaminated.
+     chunks: Anything you touched / is now / contaminated / .   decoy=<on the list>
+       ~0: ON THE LIST is now contaminated .
+       ~1: Anything you touched ON THE LIST contaminated .
+       ~2: Anything you touched is now ON THE LIST .
+[20.3] Give us a wide margin around the field.  || 필드 주위로 넓은 여유 공간을 주세요. (16)  tag=공간 확보 icon=shield goal=2
+     D1: 필드 주위 여유 공간은 팀 전체가 지켜요. (17)
+     D2: 필드 주위에는 이동 통로를 따로 두어요. (17)
+     why: Give us A는 우리에게 A를 달라는 요청이에요. a wide margin은 넓게 떨어져 달라는 부탁이에요.
+     blank slot=1
+     B* Give us a wide [margin] around the field.
+     B  Give us a wide [cart] around the field.
+     B  Give us a wide [desk] around the field.
+     B  Give us a wide [towel] around the field.
+     chunks: Give us / a wide margin / around the field / .   decoy=<a long table>
+       ~0: A LONG TABLE a wide margin around the field .
+       ~1: Give us A LONG TABLE around the field .
+       ~2: Give us a wide margin A LONG TABLE .
+[20.4] Step back now, anything you touched is contaminated.  || 지금 물러서세요, 당신이 만진 건 오염된 거예요. (21)  tag=제지 요약 icon=siren goal=1
+     D1: 지금 물러서세요, 당신 뒤쪽은 비멸균 구역이에요. (22)
+     D2: 지금 물러서세요, 필드는 우리가 끝까지 지킬게요. (22)
+     why: Step back now, anything you…처럼 물러서기와 이유를 쉼표로 묶어요. now가 바로 하라는 뜻이에요.
+     blank slot=2
+     B  Step back now, anything you [saw] is contaminated.
+     B* Step back now, anything you [touched] is contaminated.
+     B  Step back now, anything you [heard] is contaminated.
+     B  Step back now, anything you [asked] is contaminated.
+     chunks: Step back now, / anything you touched / is contaminated / .   decoy=<Anything you saw>
+       ~0: ANYTHING YOU SAW anything you touched is contaminated .
+       ~1: Step back now, ANYTHING YOU SAW is contaminated .
+       ~2: Step back now, anything you touched ANYTHING YOU SAW .
+  ORDER ko=미착용자 필드 진입 4문장 순서 | tag=대화 흐름 | why=멈추고 물러서라고 하고, 만진 것이 오염됐다고 알리고, 넓은 공간을 달라고 하고, 안전해지면 알려 주겠다고 해요.
+    1. Stop, you're not sterile, step back from the field right now.  (멈추세요, 멸균 상태가 아니시니 지금 바로 물러서세요/제지/siren)
+    2. Anything you touched is now contaminated, so we'll replace it.  (만진 건 이제 오염됐으니 우리가 교체할게요/판정/magnify)
+    3. Please give us a wide margin around the field while we do.  (그동안 필드 주위로 넓은 공간을 주세요/공간/shield)
+    4. We'll let you know when it's safe to come back.  (안전해지면 다시 와도 된다고 알려 드릴게요/안내/check)
+    swap12: Anything you touched is now contaminated, so we'll replace it. | Stop, you're not sterile, step back from the field right now. | Please give us a wide margin around the field while we do. | We'll let you know when it's safe to come back.
+    swap23: Stop, you're not sterile, step back from the field right now. | Please give us a wide margin around the field while we do. | Anything you touched is now contaminated, so we'll replace it. | We'll let you know when it's safe to come back.
+    swap34: Stop, you're not sterile, step back from the field right now. | Anything you touched is now contaminated, so we'll replace it. | We'll let you know when it's safe to come back. | Please give us a wide margin around the field while we do.

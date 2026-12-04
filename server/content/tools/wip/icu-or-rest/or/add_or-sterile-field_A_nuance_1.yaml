@@ -1,0 +1,215 @@
+- sit: 0
+  nuance:
+  - kind: slider
+    words: [w-field, w-ready, w-count]
+    cue: "스크럽 → 순회간호사: 멸균포를 다 펼치고 테이블도 정리했어요. 이제 카운트를 시작해도 된다고 알립니다."
+    scale: ["The drapes are open.", "The table is set up.", "The field is ready for the count."]
+    answerAt: 2
+    why: "멸균포를 펼친 것, 테이블을 정리한 것은 준비 과정이에요. 카운트를 시작해도 된다는 신호는 '필드가 준비됐다'고 분명하게 말해야 순회간호사가 시작할 수 있어요."
+    ex: 3
+  - kind: context
+    words: [w-sterile]
+    word: sterile
+    ko: 멸균된
+    scenes:
+    - {who: 스크럽 → 순회간호사, icon: me, en: "I'm opening the sterile drapes now.", ok: true}
+    - {who: 스크럽 → 순회간호사, icon: me, en: "Sterile means free of every living microorganism, so please do not approach the sterile drapes.", ok: false, fix: "Please keep clear of the sterile side of the table."}
+    - {who: 수술 기록, icon: board, en: "Sterile drapes opened, field set up for the count.", ok: true}
+    why: "뜻은 셋 다 '멸균된'이에요. 같은 팀 동료는 이미 아는 말이라, 필드를 설정하는 중에 정의부터 읽어 주면 길기만 하고 해야 할 행동이 늦게 나와요. 동료에게는 짧게 상황과 부탁만 말해요."
+  - kind: swap
+    words: [w-keep, w-clear, w-side, w-sterile]
+    who: 스크럽 → 순회간호사 · 멸균 쪽에서 떨어져 달라고
+    icon: me
+    before: ["", "Get away from the sterile side of the table.", ""]
+    options: ["Please keep clear of the sterile side of the table.", "Get away from the sterile side of the table.", "You can't be anywhere near the sterile side of the table."]
+    answer: "Please keep clear of the sterile side of the table."
+    notes:
+      "Please keep clear of the sterile side of the table.": "무엇을 하지 말아야 하는지 분명하고 정중해서 동료가 바로 따를 수 있다."
+      "Get away from the sterile side of the table.": "뜻은 같지만 명령조라 같은 팀 동료에게 거칠게 들린다."
+      "You can't be anywhere near the sterile side of the table.": "금지만 말하고 어디서 어떻게 하면 되는지 알려 주지 않아 부탁이 흐려진다."
+    why: "같은 수술팀이니 분명하게 말하되 정중한 부탁 형태로 하면 서로 불편하지 않고 행동도 빨라요."
+    ko: 멸균된 테이블 쪽에서 떨어져 있어 주세요
+- sit: 1
+  nuance:
+  - kind: slider
+    words: [w-tabletop, w-consider, w-sterile]
+    cue: "순회간호사: \"드레이프가 테이블 끝을 넘어 아래로 처졌어요. 그 부분은 아직 멸균이에요?\""
+    scale: ["It's non-sterile.", "It might be sterile.", "It's still sterile."]
+    answerAt: 0
+    why: "테이블 윗면 아래로 내려간 부분은 비멸균으로 봐요. '멸균일 수도 있다'처럼 흐리게 답하면 동료가 계속 써도 되는 줄 알아요."
+    ex: 0
+  - kind: context
+    words: [w-edge]
+    word: edge
+    ko: 가장자리
+    scenes:
+    - {who: 스크럽 → 순회간호사, icon: me, en: "That edge of the drape is no longer sterile.", ok: true}
+    - {who: 수술 기록, icon: board, en: "Drape edge slid below the tabletop, counted as non-sterile.", ok: true}
+    - {who: 스크럽 → 순회간호사, icon: me, en: "Under our aseptic technique policy, the outermost edge of a drape that has fallen below the tabletop is classified as non-sterile.", ok: false, fix: "Heads up, that drape edge isn't sterile anymore."}
+    why: "뜻은 셋 다 '가장자리'예요. 진행 중에 동료에게는 짧게 알려야 바로 피할 수 있어요. 정책 문장을 읽듯이 말하면 늦고 흐려져요."
+  - kind: swap
+    words: [w-above, w-waist, w-level, w-fine]
+    who: 스크럽 → 같은 스크럽 동료 · 손 위치를 확인해 주며
+    icon: me
+    before: ["Your hand is still ", "pretty high", ", so you're fine."]
+    options: ["pretty high", "above waist level", "somewhere up there"]
+    answer: "above waist level"
+    notes:
+      "above waist level": "기준선(허리)을 말해 주어 상대가 스스로 확인할 수 있다."
+      "pretty high": "어디를 기준으로 높은지 알 수 없어 괜찮은지 판단하기 어렵다."
+      "somewhere up there": "위치를 대충 가리켜 확인해 주는 말이 되지 못한다."
+    why: "'괜찮다'고 알려 줄 때는 기준이 되는 말을 함께 해야 상대가 같은 선을 보고 확인할 수 있어요."
+    ko: 손이 아직 허리 위에 있으니 괜찮아요
+- sit: 2
+  nuance:
+  - kind: pair
+    words: [w-peel, w-drop, w-onto]
+    pairs: [[peel, the pack open], [drop, the contents onto the field]]
+    decoys: [the gloves on]
+    why: "peel은 겹쳐 붙은 포장을 '벗겨서 여는' 동작이라 the pack open과, drop은 내용물을 필드 위로 '떨어뜨리는' 동작이라 onto the field와 짝이에요."
+  - kind: context
+    words: [w-peel]
+    word: peel
+    ko: 벗겨 열다
+    scenes:
+    - {who: 순회간호사 → 처음 온 학생, icon: me, en: "Peel it, drop it, don't touch the edge, then you stand back.", ok: false, fix: "I'm going to open this pack away from the field so nothing touches the sterile area. Please stay back."}
+    - {who: 순회간호사 → 스크럽, icon: me, en: "I'll peel the pack open away from the field.", ok: true}
+    - {who: 수술 기록, icon: board, en: "Pack peeled open and contents dropped onto the field.", ok: true}
+    why: "뜻은 셋 다 '포장을 벗겨 열다'예요. 동료끼리는 동작만 짧게 말해도 통하지만, 처음 들어온 학생에게는 왜 떨어져 있어야 하는지까지 풀어 줘야 해요."
+  - kind: swap
+    words: [w-check, w-seal, w-peel, w-open]
+    who: 순회간호사 → 스크럽 · 열기 전에
+    icon: me
+    before: ["I'll ", "glance at", " the seal before I peel it open."]
+    options: ["glance at", "skip", "check"]
+    answer: "check"
+    notes:
+      "check": "봉인이 닫혀 있는지 직접 확인하겠다는 말로, 열기 전의 점검 단계를 분명히 한다."
+      "glance at": "슬쩍 훑는다는 뜻이라 점검했다고 보기 어렵다."
+      "skip": "확인하지 않고 넘어가겠다는 말이라 무균 물품에서는 맞지 않는다."
+    why: "무균 물품은 열기 전에 봉인을 직접 확인해요. 훑어본다는 말로는 확인했다는 뜻이 전해지지 않아요."
+    ko: 벗겨 열기 전에 밀봉 상태를 확인할게요
+- sit: 3
+  nuance:
+  - kind: slider
+    words: [w-check, w-seal, w-expiration]
+    cue: "순회간호사: \"열기 전에 확인하셨어요?\" 밀봉과 유효기간을 둘 다 살펴봤어요."
+    scale: ["I looked it over.", "I checked the seal only.", "I checked seal and date."]
+    answerAt: 2
+    why: "봉인과 유효기간은 열기 전에 함께 확인해요. 무엇을 봤는지 정확히 말해야 동료가 빠진 것이 있는지 알 수 있어요."
+    ex: 0
+  - kind: context
+    words: [w-intact]
+    word: intact
+    ko: 손상 없는
+    scenes:
+    - {who: 순회간호사 → 스크럽, icon: me, en: "The package looks intact and dry.", ok: true}
+    - {who: 순회간호사 → 처음 온 학생, icon: me, en: "Package intact, no strike-through, seal good.", ok: false, fix: "The package looks fine, with no tears, no damp spots, and the seal is closed."}
+    - {who: 수술 기록, icon: board, en: "Packaging intact on inspection, opened per policy.", ok: true}
+    why: "뜻은 셋 다 '손상 없는'이에요. 기록과 동료끼리는 줄여 써도 통하지만, 처음 보는 학생은 줄임말과 용어를 몰라서 무엇을 봤는지 알 수 없어요."
+  - kind: swap
+    words: [w-package, w-intact, w-dry]
+    who: 순회간호사 → 스크럽 · 포장 상태를 알리며
+    icon: me
+    before: ["The package looks ", "okay", " and dry."]
+    options: ["intact", "okay", "fine"]
+    answer: "intact"
+    notes:
+      "intact": "찢기거나 뚫린 곳이 없다는 구체적인 점검 결과를 말한다."
+      "okay": "무엇을 봤는지 알 수 없는 막연한 말이다."
+      "fine": "'괜찮다'는 인상만 전해서 동료가 같은 것을 확인했는지 알 수 없다."
+    why: "상태를 알릴 때는 무엇을 봤는지 보이는 말(intact)이 안전해요. 막연한 'okay'는 확인한 것인지 인상인지 구분이 안 돼요."
+    ko: 포장이 손상 없고 건조해 보여요
+- sit: 4
+  nuance:
+  - kind: slider
+    words: [w-arrange, w-instrument, w-order]
+    cue: "스크럽 → 순회간호사: 방금 기구를 쓸 순서대로 줄 세웠어요. 아직 수는 세지 않았어요."
+    scale: ["The instruments are arranged.", "The Mayo stand is set.", "Everything is accounted for."]
+    answerAt: 0
+    why: "지금 한 일만 정확히 말해요. 아직 세지 않았는데 '모두 파악됐다'고 하면 동료가 확인이 끝난 줄 알아요."
+    ex: 0
+  - kind: context
+    words: [w-reach]
+    word: reach
+    ko: 손이 닿는 거리
+    scenes:
+    - {who: 스크럽 → 순회간호사, icon: me, en: "The Mayo stand is set and within reach.", ok: true}
+    - {who: 수술 기록, icon: board, en: "Mayo and back table set, instruments within reach.", ok: true}
+    - {who: 스크럽 → 순회간호사, icon: me, en: "Everything you could possibly need has been arranged within the distance my arm can reach without moving my feet, as is standard.", ok: false, fix: "Everything you need should be within easy reach."}
+    why: "뜻은 셋 다 '손이 닿는 거리'예요. 시작 전에 동료에게는 짧게 상태만 알리면 되고, 표준이라는 설명까지 붙이면 길어져요."
+  - kind: swap
+    words: [w-field, w-account]
+    who: 스크럽 → 순회간호사 · 시작 전 확인
+    icon: me
+    before: ["Everything on the field is ", "there", "."]
+    options: ["there", "accounted for", "probably here"]
+    answer: "accounted for"
+    notes:
+      "accounted for": "목록과 맞춰 하나하나 확인했다는 뜻이라 카운트 전에 쓰기 알맞다."
+      "there": "있다고만 말할 뿐 센 것인지 알 수 없다."
+      "probably here": "확신이 없는 말이라 필드 위 물품을 보고할 때는 맞지 않는다."
+    why: "필드 위 물품은 '있다'가 아니라 '파악됐다'로 말해요. 확인했다는 뜻이 함께 전해져요."
+    ko: 필드 위 물품이 전부 파악됐어요
+- sit: 5
+  nuance:
+  - kind: slider
+    words: [w-maximal, w-barrier, w-cap, w-mask]
+    cue: "순회간호사: \"이 중심정맥관 삽입에는 뭘 갖춰야 해요?\""
+    scale: ["Mask and gloves.", "Cap, mask, gown, gloves.", "Cap, mask, gown, gloves, full drape."]
+    answerAt: 2
+    why: "중심정맥관에는 모자, 마스크, 멸균 가운, 장갑에 더해 환자를 전신 멸균포로 덮는 최대멸균장벽을 써요. 하나라도 빼면 장벽이 아니에요."
+    ex: 1
+  - kind: context
+    words: [w-barrier]
+    word: barrier
+    ko: 장벽
+    scenes:
+    - {who: 순회간호사 → 이송 직원, icon: me, en: "We're doing a central line, so max barrier applies. Stay back and don't touch anything.", ok: false, fix: "We're placing a central line, so we cover everything with sterile drapes and gowns. Please stay back."}
+    - {who: 스크럽 → 순회간호사, icon: me, en: "We need maximal sterile barrier precautions for this line.", ok: true}
+    - {who: 수술 기록, icon: board, en: "Maximal sterile barrier precautions used for line placement.", ok: true}
+    why: "뜻은 셋 다 '장벽'이에요. 팀 안에서는 줄여 말해도 통하지만, 처음 보는 직원에게는 무엇을 덮고 입는다는 건지 풀어 줘야 이해해요."
+  - kind: swap
+    words: [w-put, w-gown, w-glove, w-start]
+    who: 스크럽 → 순회간호사 · 시작 전에
+    icon: me
+    before: ["Let's ", "suit up", " before we start."]
+    options: ["suit up", "get ready", "put on our gowns and gloves"]
+    answer: "put on our gowns and gloves"
+    notes:
+      "put on our gowns and gloves": "무엇을 입는지 말해서 빠진 것이 없는지 같이 확인할 수 있다."
+      "suit up": "친숙한 말이지만 무엇을 입는지 말하지 않는다."
+      "get ready": "준비의 범위가 정해져 있지 않아 무엇을 해야 하는지 모호하다."
+    why: "시작 전 지시는 해야 할 일을 구체적으로 말해야 빠뜨리지 않아요."
+    ko: 시작하기 전에 가운과 장갑을 착용합시다
+- sit: 6
+  nuance:
+  - kind: slider
+    words: [w-wet, w-spot, w-contamination]
+    cue: "스크럽이 멸균 팩 포장지에서 젖은 자국을 발견해요."
+    scale: ["It's a bit damp, but fine.", "It's questionable.", "It's contaminated."]
+    answerAt: 2
+    why: "포장지에 물기가 번졌다면 세균이 스며들 수 있어서 멸균이 아니에요. '조금 젖었지만 괜찮다'거나 '애매하다'고 말하면 쓰게 돼요."
+    ex: 0
+  - kind: context
+    words: [w-moisture]
+    word: moisture
+    ko: 습기
+    scenes:
+    - {who: 스크럽 → 순회간호사, icon: me, en: "Any moisture on the wrapper means it's no longer sterile.", ok: true}
+    - {who: 순회간호사 → 처음 온 학생, icon: me, en: "Moisture strike-through, so it's out.", ok: false, fix: "That wrapper is wet, and wet wrapping lets bacteria pass through, so we won't use this pack."}
+    - {who: 수술 기록, icon: board, en: "Pack removed from use, moisture on wrapper.", ok: true}
+    why: "뜻은 셋 다 '습기'예요. 동료끼리는 strike-through 한마디로 통하지만, 학생은 왜 쓰지 않는지 몰라요. 이유까지 풀어 줘야 해요."
+  - kind: swap
+    words: [w-pull, w-fresh, w-pack]
+    who: 순회간호사 → 스크럽 · 젖은 팩을 발견한 뒤
+    icon: me
+    before: ["Let's ", "wipe it dry and keep going", "."]
+    options: ["pull a fresh pack instead", "use this one anyway", "wipe it dry and keep going"]
+    answer: "pull a fresh pack instead"
+    notes:
+      "pull a fresh pack instead": "젖은 팩은 쓰지 않고 새 팩으로 바꾼다. 오염을 닦아서 되돌릴 수는 없다."
+      "use this one anyway": "오염된 팩을 쓰자는 말이다."
+      "wipe it dry and keep going": "닦아도 이미 스며든 균은 없어지지 않는다."
+    why: "물기가 스며든 포장은 닦아도 멸균이 돌아오지 않아요. 새 팩으로 바꾸는 것이 답이에요."
+    ko: 대신 새 포장을 꺼냅시다

@@ -1,0 +1,584 @@
+## 고칠 것 — 199건 (안전 47 · 정답 둘 48 · 기타 104)
+오답1 59(안전 7 · 정답둘 14 · 기타 38) · 오답2 60(안전 7 · 정답둘 14 · 기타 39) · 빈칸 31(안전 8 · 정답둘 16 · 기타 7) · decoy 32(안전 24 · 정답둘 4 · 기타 4) · order 17(안전 1 · 정답둘 0 · 기타 16)
+
+문장 96개 · order 17장. 값은 전부 사본 `_reviewB_or-sterile-field_after.yaml`에 들어 있습니다. [안전]·[정답둘]·[기타]의 사유는 **원래 값**에 대한 것이고, 모양은 오답 두 칸(S 같은 틀·세부 / P 앞 단계 / N 뒤 단계 / F 사실) 전→후입니다(전은 저작자 판단 `_kinds_or-sterile-field_B.json`). 빈칸 선택지 순서는 사본과 같고 정답 칸 자리는 원래와 같습니다.
+
+### 0. 멸균 필드 설정
+- **0.0** `I'm opening the sterile drapes now.` — 지금 멸균 포를 펼치고 있어요.  (모양 SS→SS)
+  - 오답1 [기타] "지금 멸균 가운을 펼치고 있어요." — 오답 둘 다 정답보다 김(오답 하나는 정답 길이 이하 규칙)
+    - 새 값: **"지금 멸균 가운을 펴고 있어요."**
+- **0.1** `Can you confirm the case cart is complete first?` — 먼저 케이스 카트가 다 갖춰졌는지 확인해 줄래요?  (모양 SS→PF)
+  - 오답1 [정답둘] "체크리스트로 케이스 카트가 다 갖춰졌는지 확인해 줄래요?" — 정답 행동(카트가 다 갖춰졌는지 확인)에 '체크리스트로'를 덧붙인 말 — 그대로 해도 정답과 같고, 덧붙인 자리는 en에서 들리지 않음. 확인 동사를 관형절에 남긴 바로 앞 단계(대조할 목록 받기)로
+    - 새 값: **"카트가 다 갖춰졌는지 확인할 목록을 주실래요?"**
+  - 오답2 [정답둘] "함께 케이스 카트가 다 갖춰졌는지 확인해 줄래요?" — 같은 확인에 '함께'만 더하고 first를 뺀 말 — 뜻이 정답과 같음
+    - 새 값: **"케이스 카트는 공급실에서 미리 채워 올려 줘요."**
+  - 빈칸 [정답둘] locked / complete / broken / stuck (정답 complete) — locked — 카트 바퀴가 잠겼는지 확인하는 것도 이 장면에서 실제로 하는 말이라 ko 없이 정답이 갈리지 않음
+    - 새 값: answer `complete` · empty / complete / broken / stuck
+  - decoy [안전] `the count sheet` — 'the count sheet' — 조립하면 'Can you confirm the count sheet is complete first?'로 확인 대상(카트)을 바꾸는 그럴듯한 말
+    - 새 값: `the room temperature`
+- **0.2** `Let's keep everyone clear while I open these.` — 제가 이걸 펼치는 동안 다들 비켜 주세요.  (모양 SS→SF)
+  - 오답1 [정답둘] "우리가 이걸 펼치는 동안 다들 비켜 주세요." — '제가→우리가'만 바꿔 지시(다들 비키기)가 정답과 같음 — 뜻이 갈리지 않음
+    - 새 값: **"제가 이걸 접는 동안 다들 비켜 주세요."**
+  - 오답2 [기타] "제가 상자들을 여는 동안 다들 비켜 주세요." — these가 무엇인지 en에 없어 '상자들'이 들리지 않고, '여는'은 오히려 open에 더 가까움
+    - 새 값: **"멸균 포는 펼칠 때 몸에서 떨어뜨려 들어요."**
+  - decoy [안전] `the lights low` — 'the lights low' — 조립하면 'Let's keep the lights low while I open these'로 거리 두기 요청이 빠지는 그럴듯한 말
+    - 새 값: `while I sit down`
+- **0.3** `The field is set up and ready for the count.` — 필드가 다 설정됐고 카운트할 준비가 됐어요.  (모양 SS→SS)
+  - 오답1 [기타] "필드가 다 설정됐고 카운트 용지가 준비됐어요." — '카운트 용지'는 en에 없는 말이고 '카운트할 준비'와 뜻이 겹침 — 덜 안심되는 상태(사람을 기다림)로
+    - 새 값: **"필드는 설정됐고 카운트할 사람을 기다려요."**
+  - 빈칸 [기타] late / tense / loose / ready (정답 ready) — late·tense·loose — field와 엮이지 않는 말이라 읽기만 해도 걸러짐(파일럿 2)
+    - 새 값: answer `ready` · wet / closed / used / ready
+  - decoy [안전] `for the surgeon` — 'for the surgeon' — 조립하면 'ready for the surgeon'으로 카운트 단계를 건너뛰는 보고로 읽힘
+    - 새 값: `for the music`
+- **0.4** `Please keep clear of the sterile side of the table.` — 멸균된 테이블 쪽에서 떨어져 있어 주세요.  (모양 FF→SF)
+  - 오답1 [기타] "테이블 옆 조명은 미리 맞춰 뒀어요." — 장면과 동떨어진 사실(테이블 옆 조명) — 금지 범위를 넓힌 꼴(①)로: 순회간호사는 환자 곁에 가야 하니 이 장면의 정답은 아니고, 따라 해도 해가 없음
+    - 새 값: **"멸균된 테이블과 환자 침대에서 떨어져 있어 주세요."**
+  - 오답2 [기타] "스크럽 간호사가 테이블 앞쪽을 맡았어요." — 대화 상대(소독간호사)를 그 앞에서 '스크럽 간호사'로 3인칭으로 부르고, 장면과 동떨어진 사실 — 같은 테이블에 관한 참인 말(멸균 필드는 비워 두지 않음, AORN)로
+    - 새 값: **"세팅된 멸균 테이블은 비워 두지 않아요."**
+
+### 1. 멸균 경계 인식
+- **1.0** `Anything below the tabletop is considered non-sterile.` — 테이블 윗면 아래는 전부 비멸균으로 봅니다.  (모양 FF→FF)
+  - 오답2 [기타] "테이블 윗면에는 거즈와 가위가 놓였습니다." — '거즈와 가위가 놓였습니다' — 장면과 동떨어진 사실(검토 지시가 짚은 틀). 판정 규칙 문장이라 사실 둘은 유지하되 같은 물건(테이블 높이)의 참인 말로
+    - 새 값: **"테이블 높이는 허리쯤에 맞춰 세웠습니다."**
+- **1.1** `Keep your hands above waist level and in view.` — 손은 허리보다 위, 눈에 보이는 곳에 두세요.  (모양 SF→FF)
+  - 오답1 [정답둘] "팔은 허리보다 위, 눈에 보이는 곳에 두세요." — '팔은 허리보다 위' — AORN은 손과 팔을 허리 위에 두라고 하므로 정답과 같은 지시
+    - 새 값: **"팔짱을 껴서 손을 겨드랑이에 넣으면 안 돼요."**
+  - 오답2 [정답둘] "허리 아래는 비멸균으로 보는 게 규칙이에요." — '허리 아래는 비멸균으로 보는 게 규칙' — 같은 상황 1.0 정답과 같은 규칙(같은 상황 다른 문장의 정답)
+    - 새 값: **"손이 허리 아래로 내려가면 장갑을 바꿔요."**
+  - decoy [정답둘] `your elbows` — 'your elbows' — 조립하면 'Keep your elbows above waist level and in view'로 AORN상 맞는 지시(원래 오답1 '팔은 허리보다 위'와 같은 이유)
+    - 새 값: `the waste bin`
+- **1.2** `That edge of the drape is no longer sterile.` — 그 멸균포 가장자리는 이제 멸균이 아니에요.  (모양 FF→SN)
+  - 오답1 [안전] "그 멸균포는 테이블 전체를 덮었어요." — '그 멸균포는 테이블 전체를 덮었어요' — 오염 알림 자리에 '덮여 있다'는 상태만 남아 괜찮다는 쪽으로 읽힘. 다른 오염 사유(젖음)로 바꾼 같은 틀
+    - 새 값: **"그 멸균포 가장자리는 이제 젖어 있어요."**
+  - 오답2 [기타] "그 멸균포는 맨 처음 펼친 한 장이에요." — '맨 처음 펼친 한 장' — 수량 덧붙이기 틀이고 장면과 동떨어짐. 뒤 단계(새 포로 덮기)로
+    - 새 값: **"닿은 곳은 새 멸균포로 다시 덮어야 해요."**
+- **1.3** `Your hand is still above waist level, so you're fine.` — 손이 아직 허리 위에 있으니 괜찮아요.  (모양 FF→FS)
+  - 오답2 [기타] "규칙은 모든 팀원에게 똑같이 적용돼요." — '규칙은 모든 팀원에게 똑같이 적용돼요' — 안심 판정 문장과 동떨어진 일반론. 덜 안심되는 상태(다른 접촉이 있음)로 바꾼 같은 틀
+    - 새 값: **"손은 허리 위지만 소매가 닿았어요."**
+
+### 2. 무균 물품 개봉
+- **2.0** `I'll peel the pack open away from the field.` — 필드에서 멀리 떨어져서 포장을 벗겨 열게요.  (모양 SS→PF)
+  - 오답1 [정답둘] "필드에서 멀리 떨어져서 봉투를 벗겨 열게요." — '봉투' — pack(낱개 포장)과 거의 같은 말이라 뜻이 갈리지 않음. 여는 동사를 관형절에 남긴 바로 앞 단계(열 포장 고르기)로
+    - 새 값: **"필드에서 떨어져서 벗겨 열 포장을 고를게요."**
+  - 오답2 [정답둘] "필드에서 멀리 떨어져서 거즈 겉싸개를 벗겨 열게요." — '거즈 겉싸개' — the pack이 거즈 포장이면 그대로 정답. en에서 들리지 않는 세부
+    - 새 값: **"벗겨 여는 쪽은 포장에 화살표로 표시돼요."**
+- **2.1** `Drop it onto the sterile field without touching the edge.` — 가장자리를 건드리지 않고 멸균 필드 위로 떨어뜨려 주세요.  (모양 PF→PF)
+  - 빈칸 [안전] Throw / Pour / Carry / Drop (정답 Drop) — Throw·Pour·Carry — 넣어 읽으면 던지기(굴러 떨어짐)·필드 위로 붓기(습윤 관통)·들고 필드 위로 들어가기라 그대로 위험한 지시. 동사 자리는 무엇을 넣어도 기법이 바뀌므로 빈칸을 field로
+    - 새 값: answer `field` · cart / bin / counter / field
+- **2.2** `Let me flip it in so my gloves stay clear.` — 제 장갑이 깨끗하게 유지되도록 뒤집어서 넣을게요.  (모양 SS→SS)
+  - decoy [기타] `so the wrapper` — 'so the wrapper' — 다음 청크 stay clear와 수가 맞지 않아(the wrapper stay) 문법으로 걸러짐
+    - 새 값: `so my sleeves`
+- **2.3** `I'll check the seal before I peel it open.` — 벗겨 열기 전에 밀봉 상태를 확인할게요.  (모양 PF→PF)
+  - 오답1 [기타] "밀봉 상태를 확인하려고 겉면을 뒤집어 볼게요." — '확인하려고 겉면을 뒤집어 볼게요' — ~려고가 오답에만 나옴(정답 0·오답 3). 같은 앞 단계를 ~려고 없이
+    - 새 값: **"밀봉 상태가 보이게 겉면을 뒤집어 볼게요."**
+  - 빈칸 [기타] wipe / peel / wrap / stack (정답 peel) — wipe·wrap·stack it open — '…it open' 결과 구문에 안 맞아 문법으로 걸러짐. 빈칸을 seal(w-seal)로
+    - 새 값: answer `seal` · price / seal / brand / receipt
+  - decoy [안전] `while I hold` — 'while I hold' — 조립하면 'I'll check the seal while I hold it open' — 연 뒤에 밀봉을 확인(확인 시점이 개봉 뒤로)
+    - 새 값: `the hallway`
+- **2.4** `Hold the wrapper steady while I drop the contents.` — 제가 내용물을 떨어뜨리는 동안 포장지를 안정되게 잡아 주세요.  (모양 SS→SN)
+  - 오답2 [정답둘] "제가 기구를 떨어뜨리는 동안 포장지를 안정되게 잡아 주세요." — '기구를 떨어뜨리는 동안' — the contents가 기구이면 그대로 정답. 바꾼 자리가 en에서 들리지 않음. 바로 다음 단계(다 떨어뜨린 뒤 포장지 치우기)로
+    - 새 값: **"제가 내용물을 다 떨어뜨린 뒤에 포장지를 치워 주세요."**
+
+### 3. 멸균 포장 무결성 확인
+- **3.0** `Let me check the seal and expiration before we open it.` — 열기 전에 밀봉과 유효기간을 확인할게요.  (모양 FF→PF)
+  - 오답1 [기타] "라벨은 앞면에 붙고 날짜가 인쇄돼요." — '라벨은 앞면에 붙고 날짜가 인쇄돼요' — 확인 문장인데 오답 둘 다 사실문. 정답 동사(확인)를 관형절에 남긴 바로 앞 단계로
+    - 새 값: **"밀봉과 유효기간을 확인할 라벨을 찾을게요."**
+  - decoy [안전] `here on the back table` — 'here on the back table' — 조립하면 '…check the seal and expiration here on the back table'로 '열기 전에'(확인 시점)가 빠짐
+    - 새 값: `for the music`
+- **3.1** `The package looks intact and dry.` — 포장이 손상 없고 건조해 보여요.  (모양 SS→SS)
+  - 오답2 [기타] "포장이 손상 없고 건조한지는 몰라요." — '건조한지는 몰라요' — 오답1('물기는 확인 중')과 뜻이 같아 두 오답이 겹침. 다른 덜 안심되는 상태(무거움 — 젖은 포장의 단서)로
+    - 새 값: **"포장이 손상 없고 무거워 보여요."**
+- **3.2** `If the seal is broken, we can't use it.` — 밀봉이 깨졌으면 그건 사용할 수 없어요.  (모양 FF→SN)
+  - 오답1 [기타] "라벨은 앞면에 붙었고 문구가 적혔어요." — '라벨은 앞면에 붙었고 문구가 적혔어요' — 금지 문장과 동떨어진 사실. 조건을 더 엄격하게 바꾼 같은 틀(①) — 이 장면의 기준은 아니고 따라 해도 물품을 더 버릴 뿐
+    - 새 값: **"라벨이 비뚤게 붙었으면 그건 사용할 수 없어요."**
+  - 오답2 [기타] "그 밀봉은 제조사가 붙인 거예요." — '그 밀봉은 제조사가 붙인 거예요' — 판정과 동떨어진 말. 뒤 단계(깨진 포장 표시)로
+    - 새 값: **"밀봉이 깨진 포장은 따로 표시해 둬요."**
+- **3.3** `The expiration date hasn't passed yet, so we can use it.` — 유효기간이 아직 안 지났으니 사용할 수 있어요.  (모양 FF→SF)
+  - 오답1 [기타] "라벨에는 유효기간이 날짜로 적혔어요." — '라벨에는 유효기간이 날짜로 적혔어요' — 판정 문장인데 오답 둘 다 사실문. 덜 안심되는 상태(라벨이 흐림)로 바꾼 같은 틀 — 정답이 안심 쪽이라 오답을 골라도 잘못된 안심이 아님
+    - 새 값: **"유효기간이 아직 안 지났지만 라벨이 흐려요."**
+- **3.4** `Let's grab a replacement if anything looks damaged.` — 손상돼 보이는 게 있으면 교체품을 집어 오세요.  (모양 SP→NP)
+  - 오답1 [정답둘] "손상돼 보이는 게 있으면 교체품을 보관함에서 집어 오세요." — '교체품을 보관함에서 집어 오세요' — 정답 행동에 장소만 덧붙인 말
+    - 새 값: **"손상돼 보이는 게 있으면 처리실에 보내세요."**
+  - 빈칸 [기타] shiny / bright / loud / damaged (정답 damaged) — loud — looks와 엮이지 않아 읽기만 해도 걸러짐
+    - 새 값: answer `damaged` · shiny / bright / new / damaged
+  - decoy [기타] `a new gown` — 'a new gown' — 명사구라 동사구 청크(Let's grab a replacement) 자리에 안 맞아 모양으로 걸러짐
+    - 새 값: `Let's dim the lights`
+
+### 4. 멸균 테이블 정돈
+- **4.1** `The Mayo stand is set and within reach.` — 메이요 스탠드가 정리됐고 손 닿는 거리에 있어요.  (모양 SS→SS)
+  - 오답2 [정답둘] "메이요 스탠드가 정리됐고 오른쪽 가까이로 옮겨졌어요." — '오른쪽 가까이로 옮겨졌어요' — within reach(손 닿는 거리)와 뜻이 같음. 오답 둘 다 정답보다 길었음
+    - 새 값: **"메이요 스탠드가 정리됐고 덮개를 씌워 뒀어요."**
+- **4.2** `Everything on the field is accounted for.` — 필드 위 물품이 전부 파악됐어요.  (모양 SS→SS)
+  - 오답2 [기타] "필드 옆 선반 물품이 전부 파악됐어요." — 오답 둘 다 정답보다 김 — 덜 안심되는 보고(앞 묶음 판정 ①: 수가 안 맞음)로 짧게 — 선반으로 바꾸면 확인 대상 바꾸기
+    - 새 값: **"필드 위 물품 수가 안 맞아요."**
+- **4.3** `I'll share the layout with the team before we start.` — 시작 전에 배치를 팀과 공유할게요.  (모양 SS→NS)
+  - 오답1 [안전] "시작 전에 배치를 외과의와 공유할게요." — '외과의와 공유' — 알릴 사람을 팀에서 외과의 한 사람으로 바꿈(호출·보고 대상 바꾸기, 2026-10-29)
+    - 새 값: **"공유한 배치는 끝까지 그대로 둘게요."**
+  - 오답2 [안전] "시작 전에 배치를 마취과와 공유할게요." — '마취과와 공유' — 같은 이유
+    - 새 값: **"시작 전에 기구 수를 팀에 알릴게요."**
+  - 빈칸 [정답둘] schedule / results / orders / layout (정답 layout) — schedule·results·orders — 시작 전에 팀과 일정·결과·처방을 나누는 것도 이 장면에서 하는 말이라 ko 없이 갈리지 않음
+    - 새 값: answer `layout` · lockers / gloves / badges / layout
+  - decoy [안전] `with the surgeon` — 'with the surgeon' — 조립하면 'share the layout with the surgeon' — 오답1과 같은 알릴 사람 바꾸기
+    - 새 값: `I'll erase`
+- **4.4** `Everything you need should be within easy reach.` — 필요한 건 전부 쉽게 닿는 곳에 있어야 해요.  (모양 SS→SS)
+  - 오답2 [기타] "필요한 건 전부 쉽게 보이는 곳에 있어야 해요." — 오답 둘 다 정답보다 김 — 같은 뜻을 짧게
+    - 새 값: **"필요한 건 전부 잘 보이는 곳에 있어야 해요."**
+- **order** [기타] 2↔3 교환이 자연스러움('I'll arrange… With that done, everything… is accounted for. Next, the Mayo stand…'). 3줄이 2줄의 스탠드를 가리키게
+  - 3줄 "With that done, everything on the field is accounted for." → **"With the stand set, everything on the field is accounted for."** (ko: 스탠드까지 놓였으니 필드 위 물품이 전부 파악돼요)
+  - why → 기구를 사용 순서로 배열하고, 스탠드를 손 닿는 곳에 둔 뒤, 스탠드까지 놓이면 필드 위 물품을 확인하고, 시작 전에 팀과 배치를 공유해요.
+
+### 5. 최대멸균장벽 착용
+- **5.1** `Cap, mask, sterile gown, gloves, and a full-body drape.` — 모자, 마스크, 멸균 가운, 장갑, 그리고 전신 멸균포요.  (모양 FF→FF)
+  - decoy [안전] `a surgical lamp` — 'a surgical lamp' — 조립하면 장벽 목록에서 전신 멸균포가 빠지는 그럴듯한 말
+    - 새 값: `the wall clock`
+- **5.2** `I'll drape the patient head to toe.` — 환자분을 머리부터 발끝까지 멸균포로 덮을게요.  (모양 PF→PF)
+  - 오답2 [기타] "삽입 부위는 환자분 상태와 처방에 따라 정해요." — '삽입 부위는 환자분 상태와 처방에 따라 정해요' — 덮기 장면과 동떨어진 사실(부위 선택). 같은 물건(전신 멸균포)의 참인 말로
+    - 새 값: **"전신 멸균포엔 삽입 부위만 뚫린 구멍이 있어요."**
+  - decoy [안전] `from the side` — 'from the side' — 조립하면 'I'll drape the patient from the side'로 머리부터 발끝까지(전신)가 빠짐
+    - 새 값: `the light handle`
+- **5.3** `Let's put on our gowns and gloves before we start.` — 시작하기 전에 가운과 장갑을 착용합시다.  (모양 PF→PF)
+  - decoy [안전] `our caps` — 'our caps' — 조립하면 'Let's put on our caps and gloves'로 가운이 빠짐(가운 입기 건너뛰기)
+    - 새 값: `our lockers`
+- **order** [기타] 3↔4 교환이 자연스러움('So let's put on our gowns… That protects both… Then I'll drape…' — That이 가운을 가리켜도 읽힘). 4줄이 3줄의 전신 멸균포를 가리키게
+  - 4줄 "That protects both the patient and the line." → **"With that full drape on, the patient and the line are protected."** (ko: 전신 멸균포까지 덮으면 환자와 라인이 모두 보호돼요)
+  - why → 필요한 조치를 먼저 알리고, 가운과 장갑을 갖춘 뒤, 환자를 전신 멸균포로 덮고, 그 포까지 덮였을 때 환자와 라인이 보호된다고 마무리해요.
+
+### 6. 멸균 포장 물기 오염
+- **6.0** `There's a wet spot — that's strike-through contamination.` — 젖은 자국이 있어요 — 그건 습윤 관통 오염이에요.  (모양 FF→SF)
+  - 오답1 [기타] "이건 보관함 아래 칸에서 직접 꺼내 온 거예요." — '이건 보관함 아래 칸에서 직접 꺼내 온 거예요' — 오염 판정 장면과 동떨어진 사실문. 판정을 더 보수적으로 넓힌 같은 틀(①)로
+    - 새 값: **"젖은 자국이 있어요 — 같은 선반 물품도 전부 오염이에요."**
+  - 오답2 [기타] "라벨 인쇄는 또렷해서 숫자까지 잘 읽혀요." — '라벨 인쇄는 또렷해서 숫자까지 잘 읽혀요' — 장면과 동떨어진 사실문. 같은 물품(젖은 포장)에 관한 참인 말로
+    - 새 값: **"젖었던 포장은 말라도 다시 쓰지 않아요."**
+- **6.1** `Moisture wicks bacteria through, so it's not sterile anymore.` — 습기가 세균을 통과시켜서 이제 멸균이 아니에요.  (모양 FF→SF)
+  - 오답1 [기타] "싸개는 보통 일회용이라 쓰고 나면 버려요." — '싸개는 보통 일회용이라 쓰고 나면 버려요' — 이유 설명 문장과 동떨어진 사실문. 결론은 같고 이유만 다른 같은 틀로(bacteria가 들려야 고름)
+    - 새 값: **"습기가 포장지를 약하게 해서 이제 멸균이 아니에요."**
+  - 오답2 [기타] "이런 건 보통 겹겹이 싸여서 나오기도 해요." — '이런 건 보통 겹겹이 싸여서 나오기도 해요' — 동떨어진 사실문이고 '~기도 해요'는 오답에만 나오는 어미. 같은 물품(젖은 포장)의 참인 말로(치우고 바꾸기는 6.4 정답과 겹쳐 피함)
+    - 새 값: **"젖은 자국은 그 부분 색이 진하게 보여요."**
+- **6.2** `Let's pull a fresh pack instead.` — 대신 새 포장을 꺼냅시다.  (모양 SS→SP)
+  - 오답1 [기타] "대신 새 포장을 두 개 꺼냅시다." — '새 포장을 두 개' — 수량 덧붙이기 틀. 꺼낼 물건만 바꾼 해 없는 세부(③)로
+    - 새 값: **"대신 새 장갑을 꺼냅시다."**
+  - 오답2 [정답둘] "먼저 새 포장을 꺼냅시다." — '먼저 새 포장을 꺼냅시다' — instead→먼저만 바뀌어 하는 일이 정답과 같음. 바로 앞 단계(젖은 포장 치우기)로
+    - 새 값: **"이 포장은 한쪽으로 치워 둡시다."**
+- **6.3** `Any moisture on the wrapper means it's no longer sterile.` — 포장지에 습기가 있으면 더는 멸균이 아니라는 뜻이에요.  (모양 FF→SF)
+  - 오답1 [기타] "싸개는 안쪽 물품을 먼지에서 보호해 주는 바깥층이에요." — '싸개는 안쪽 물품을 먼지에서 보호해 주는 바깥층이에요' — 판정 규칙과 동떨어진 사실문. 범위를 넓힌 보수적인 같은 틀(①)로
+    - 새 값: **"포장지에 습기가 있으면 같이 보관한 물품도 멸균이 아니에요."**
+  - 오답2 [기타] "물품은 마르고 서늘한 곳에 따로 보관하는 편이에요." — '물품은 마르고 서늘한 곳에 따로 보관하는 편이에요' — '~편이에요'는 오답에만 나오는 어미이고 규칙과 동떨어짐. 같은 물품(포장 물기)의 참인 말로
+    - 새 값: **"물기는 보관하거나 옮기는 중에도 포장에 생겨요."**
+- **6.4** `I'll toss this one and grab a dry pack.` — 이건 버리고 마른 포장을 새로 집을게요.  (모양 SS→SS)
+  - 오답1 [기타] "이건 버리고 마른 포장을 두 장 집을게요." — '마른 포장을 두 장' — 수량 덧붙이기 틀. 처리 방법만 바꾼 같은 틀(toss가 들려야 고름)로
+    - 새 값: **"이건 반납하고 마른 포장을 새로 집을게요."**
+  - 빈칸 [정답둘] count / sort / toss / mark (정답 toss) — mark — 젖은 포장에 표시해 두는 것도 이 장면에서 하는 일이라 넣어 읽으면 맞는 말. 장면에서 하지 않는 fold로(mark는 W18 3회)
+    - 새 값: answer `toss` · count / sort / toss / fold
+- **order** [기타] 4줄 'Thanks for catching it'은 1줄에서 말하는 사람이 직접 발견한 것과 어긋나고, 2↔3 교환('…grab a dry pack. Moisture wicks bacteria through…')이 이유를 뒤에 붙인 말로 자연스러움. 줄마다 앞 줄을 가리키게
+  - 1줄 "There's a wet spot — that's strike-through contamination." → **"There's a wet spot on this wrapper."** (ko: 이 포장지에 젖은 자국이 있어요)
+  - 2줄 "Moisture wicks bacteria through, so it's not sterile anymore." → **"That's strike-through contamination, so we can't use it."** (ko: 그건 습윤 관통 오염이라 쓸 수 없어요)
+  - 3줄 "So I'll toss this one and grab a dry pack." → **"Since we can't use it, I'll toss it and grab a dry pack."** (ko: 쓸 수 없으니 버리고 마른 포장을 집을게요)
+  - 4줄 "Thanks for catching it — now we open the dry one." → **"Once the dry one's here, we can open it."** (ko: 마른 게 오면 그걸 열면 돼요)
+  - why → 젖은 자국을 알리고, 그게 습윤 관통 오염이라 쓸 수 없다고 판정한 뒤, 쓸 수 없으니 버리고 마른 포장을 집고, 마른 게 오면 연다고 이어 가요.
+
+### 7. 필드 위로 손 넘어감
+- **7.0** `You just reached across the sterile field.` — 방금 멸균 필드를 가로질러 손이 넘어갔어요.  (모양 FF→SF)
+  - 오답1 [기타] "그쪽 테이블에는 거즈와 가위가 가지런히 놓였어요." — '그쪽 테이블에는 거즈와 가위가 가지런히 놓였어요' — 지시서가 짚은 장면과 동떨어진 사실문. 덜 안심되지 않는(같은 크기의) 다른 오염 사건으로
+    - 새 값: **"방금 멸균 필드 가장자리에 소매가 닿았어요."**
+  - 오답2 [기타] "맞은편에서 지켜본 사람이 한 명 더 있었어요." — '맞은편에서 지켜본 사람이 한 명 더 있었어요' — 알림 문장과 동떨어진 사실문. 같은 절차의 참인 규칙으로
+    - 새 값: **"멸균 필드 위로는 비멸균 손이 지나가면 안 돼요."**
+  - 빈칸 [안전] around / behind / beside / across (정답 across) — around·behind·beside — 넣어 읽으면 '필드를 돌아/뒤로/옆으로 손을 뻗었다'는 위반이 없었다는 보고(잘못된 안심). 문법이 맞는 전치사는 over·into(정답 둘)이거나 위반이 없었다는 쪽이라, 빈칸을 reached(w-reach)로 옮기고 오답은 다른 오염 행동(coughed·sneezed·talked — 넣어 읽어도 모두 오염 보고라 안심이 아님)으로
+    - 새 값: answer `reached` · coughed / sneezed / talked / reached
+  - decoy [안전] `around` — 'around' — 조립하면 'You just reached around the sterile field'로 위반이 없었다는 보고(잘못된 안심)
+    - 새 값: `You just coughed`
+- **7.1** `Please go around, not over the open area.` — 그 위로 넘지 말고 돌아서 가 주세요.  (모양 FF→SF)
+  - 오답1 [기타] "열린 구역에는 가위와 거즈가 보여요." — '열린 구역에는 가위와 거즈가 보여요' — 동떨어진 사실문. 더 보수적인 같은 틀(①: 돌아가지 말고 멈춤)로
+    - 새 값: **"그 위로 넘지 말고 멈춰 서 주세요."**
+  - 오답2 [기타] "저는 이쪽에서 계속 지켜볼게요." — '저는 이쪽에서 계속 지켜볼게요' — 이동 요청과 동떨어진 말. 같은 절차(비멸균자가 필드 곁을 지나는 법)의 참인 말로
+    - 새 값: **"비멸균자는 필드를 마주 본 채로 지나가요."**
+  - 빈칸 [정답둘] around / behind / beyond / away (정답 around) — behind — 'go behind, not over'도 필드 위를 피해 가는 길이라 넣어 읽으면 맞는 지시. 뜻이 안 맞는 faster로
+    - 새 값: answer `around` · around / faster / beyond / away
+- **7.2** `Let's re-check that section for contamination.` — 그 구역을 오염 여부로 다시 확인합시다.  (모양 PP→PN)
+  - 오답1 [기타] "그 구역을 다시 확인하려고 조명을 맞춥시다." — '다시 확인하려고' — ~려고가 오답에만 나옴, 오답 둘 다 정답보다 김. ~려고 없이 확인 동사를 관형절에 남긴 바로 앞 단계로
+    - 새 값: **"다시 확인할 구역에 조명을 맞춥시다."**
+  - 오답2 [기타] "그 구역을 다시 확인하고 나서 자리를 바꿉시다." — 오답 둘 다 정답보다 김 — 같은 뒤 단계를 짧게(다시 확인한 뒤 새로 덮기)
+    - 새 값: **"그 구역을 다시 확인한 뒤 새로 덮읍시다."**
+  - decoy [기타] `with the team` — 'with the team' — 조립하면 'Let's re-check that section with the team'로 ko(그 구역을 다시 확인합시다)와 거의 같은 문장. 확인 대상이 분명히 다른 청크로
+    - 새 값: `for the room number`
+- **7.3** `I saw your hand cross over the sterile side.` — 손이 멸균 쪽으로 넘어가는 걸 봤어요.  (모양 FF→FS)
+  - 오답2 [기타] "그쪽 물품은 전부 세어서 표시했어요." — '그쪽 물품은 전부 세어서 표시했어요' — 목격 보고와 동떨어진 사실문. 같은 크기의 다른 오염 목격(덜 안심되지 않음)으로. 오답1(저는 맞은편에 서서 보던 참이었어요)은 같은 장면의 참인 말이라 둠
+    - 새 값: **"팔꿈치가 멸균 쪽에 닿는 걸 봤어요."**
+  - 빈칸 [기타] heard / felt / saw / wrote (정답 saw) — wrote — 'I wrote your hand cross over'는 문법으로 걸러짐. 문법이 맞는 helped로
+    - 새 값: answer `saw` · heard / felt / saw / helped
+- **7.4** `Let's assume that area is contaminated now.` — 그 구역은 지금 오염된 것으로 봅시다.  (모양 FF→FS)
+  - 오답2 [안전] "전체 상황은 제가 눈여겨볼게요." — '전체 상황은 제가 눈여겨볼게요' — 오염 간주 대신 지켜보기만 하는 말이라 오염 의심을 넘김. 범위를 넓힌 보수적인 같은 틀(①)로('전체'는 W19 상한이라 피함)
+    - 새 값: **"그 테이블은 통째로 오염으로 봅시다."**
+  - decoy [안전] `is taped now` — 'is taped now' — 조립하면 'Let's assume that area is taped now'로 오염 간주가 빠짐(오염 의심 넘기기)
+    - 새 값: `Let's hope`
+- **order** [기타] 2↔3 교환('…reached across. So please go around… Let's assume that area is contaminated now.')이 자연스러움. 2·3·4줄이 앞 줄의 말(그 구역·오염·새 포)을 받게
+  - 2줄 "Let's assume that area is contaminated now." → **"So let's assume that area is contaminated now."** (ko: 그러니 그 구역은 지금 오염된 것으로 봅시다)
+  - 3줄 "So please go around, not over the open area." → **"Since it's contaminated, I'll re-cover it with a fresh drape."** (ko: 오염됐으니 새 멸균포로 다시 덮을게요, note: 재덮기, icon: shield)
+  - 4줄 "Then let's re-check that section and re-cover it." → **"To keep the new drape clean, please go around, not over."** (ko: 새 포가 깨끗하게 남게 위로 넘지 말고 돌아가 주세요, note: 요청, icon: compass)
+  - why → 손이 넘어간 일을 알리고, 그래서 그 구역을 오염으로 보고, 오염됐으니 새 멸균포로 다시 덮은 뒤, 새 포를 지키게 돌아가 달라고 해요.
+
+### 8. 유효기간 지난 멸균품
+- **8.0** `The expiration date on this pack has passed.` — 이 포장의 유효기간이 지났어요.  (모양 SF→SF)
+  - 오답1 [정답둘] "이 상자의 유효기간이 지났어요." — '이 상자의 유효기간이 지났어요' — pack과 box가 같은 물건일 수 있어 정답과 뜻이 갈리지 않음. 범위를 넓힌 덜 안심되는 보고(②)로
+    - 새 값: **"이 선반 포장도 기한이 지났어요."**
+  - decoy [정답둘] `on this lid` — 'on this lid' — 용기 뚜껑의 날짜 라벨이면 'The expiration date on this lid has passed'가 ko(이 포장의 유효기간)에 맞는 다른 문장
+    - 새 값: `has a barcode`
+- **8.1** `We can't guarantee sterility, so I'll set it aside.` — 멸균 상태를 보장할 수 없어서 따로 빼 둘게요.  (모양 FF→NF)
+  - 오답1 [안전] "이건 열기 전이라 내용물은 그대로예요." — '이건 열기 전이라 내용물은 그대로예요' — 만료품을 「쓸 수 있다」로 읽히는 잘못된 안심. 빼 둔 뒤의 단계(공급실로 돌려보내기)로
+    - 새 값: **"멸균 상태를 보장할 수 없어서 공급실로 돌려보낼게요."**
+  - 빈칸 [정답둘] stability / sterility / humidity / quality (정답 sterility) — quality — 'We can't guarantee quality, so I'll set it aside'도 만료품 장면에서 그대로 맞는 말. 뜻이 안 맞는 privacy로
+    - 새 값: answer `sterility` · stability / sterility / humidity / privacy
+- **8.2** `Let me grab an in-date replacement.` — 유효기간이 남은 교체품을 집어 올게요.  (모양 SS→NS)
+  - 오답1 [기타] "유효기간이 남은 교체품을 세 개 집어 올게요." — '교체품을 세 개' — 수량 덧붙이기 틀이고 오답 둘 다 정답보다 김. 바로 다음 단계(교체품 열기)로
+    - 새 값: **"유효기간이 남은 교체품을 바로 열게요."**
+- **8.3** `Always check the date before you open anything sterile.` — 멸균된 걸 열기 전에는 항상 날짜를 확인하세요.  (모양 FF→FF)
+  - 오답2 [기타] "자재는 닫힌 채로 수레에 실려 오곤 해요." — '자재는 닫힌 채로 수레에 실려 오곤 해요' — 동떨어진 사실문이고 '~곤 해요'는 오답에만 나오는 어미. 같은 절차의 참인 지시로(확인 지시 문장이라 같은 틀은 확인 대상·시점을 바꾸게 되어 사실문 둘 유지)
+    - 새 값: **"날짜가 지난 포장은 열지 말고 따로 빼 두세요."**
+  - 빈칸 [정답둘] color / price / shape / date (정답 date) — color — 열기 전에 지표 색을 보는 것도 실제 하는 확인이라 넣어 읽으면 맞는 지시. brand로
+    - 새 값: answer `date` · brand / price / shape / date
+  - decoy [안전] `when you restock` — 'when you restock' — 조립하면 'check the date when you restock anything sterile'로 확인 시점(열기 전)이 채울 때로 바뀌는 그럴듯한 지시
+    - 새 값: `the music`
+- **8.4** `If it's expired, we set it aside and grab another.` — 만료됐으면 따로 빼 두고 다른 걸 집습니다.  (모양 FF→NF)
+  - 오답1 [기타] "수납장에는 다른 세트도 남았습니다." — '수납장에는 다른 세트도 남았습니다' — 처리 순서 문장인데 오답 둘 다 사실문. 같은 틀에서 다음 행동만 바꾼 것(빼 두고 알리기)으로
+    - 새 값: **"만료됐으면 따로 빼 두고 공급실에 알립니다."**
+  - 빈칸 [기타] grab / stack / sort / wipe (정답 grab) — wipe another — 이 주제 실패 목록의 '닦기'를 떠올리게 함(다른 포장이라 직접 위험은 아님). wrap으로
+    - 새 값: answer `grab` · grab / stack / sort / wrap
+- **order** [기타] 3↔4 교환('…set it aside. From now on, let's check the date… Then let me grab an in-date replacement.')이 자연스러움. 3줄이 빼 둔 일을, 4줄이 교체품을 받게
+  - 3줄 "Then let me grab an in-date replacement." → **"With that one set aside, let me grab an in-date replacement."** (ko: 그걸 빼 뒀으니 유효기간이 남은 교체품을 집어 올게요)
+  - 4줄 "From now on, let's check the date before opening anything sterile." → **"Let's check that replacement's date too before we open it."** (ko: 그 교체품도 열기 전에 날짜를 확인합시다)
+  - why → 유효기간이 지났다고 알리고, 멸균을 장담할 수 없어 따로 빼 둔 뒤, 빼 둔 다음 유효한 교체품을 가져오고, 그 교체품도 열기 전에 날짜를 확인해요.
+
+### 9. 개봉 중 오염 의심
+- **9.0** `I'm not sure it stayed sterile during opening.` — 개봉하는 동안 멸균이 유지됐는지 확신이 없어요.  (모양 SS→SS)
+  - 오답2 [기타] "포장을 옮기는 동안 멸균이 유지됐는지 모르겠어요." — '포장을 옮기는 동안 … 모르겠어요' — 오답1(옮기는 동안)과 뜻이 같아 두 오답이 겹침. 다른 순간(건네는 동안)으로
+    - 새 값: **"건네는 동안 멸균이 유지됐는지 확신이 없어요."**
+- **9.1** `When in doubt, we treat it as contaminated.` — 의심스러우면 오염된 것으로 처리합니다.  (모양 FF→FS)
+  - 오답2 [기타] "처리 방법은 기관 정책에 정해져 있습니다." — '처리 방법은 기관 정책에 정해져 있습니다' — 원칙 문장인데 오답 둘 다 일반 사실문. 범위를 넓힌 보수적인 같은 틀(①)로
+    - 새 값: **"의심스러우면 필드까지 오염으로 처리합니다."**
+- **9.2** `Let me re-open a fresh one.` — 새것으로 다시 열게요.  (모양 FF→PF)
+  - 오답1 [기타] "새것은 선반 쪽에 남았어요." — '새것은 선반 쪽에 남았어요' — 교체 행동 문장인데 사실문. 여는 동사를 관형절에 남긴 바로 앞 단계(새것 가져오기)로
+    - 새 값: **"다시 열 새것을 가져올게요."**
+- **9.3** `I'd rather report it than risk an infection.` — 감염 위험을 감수하느니 보고하는 게 나아요.  (모양 FF→SF)
+  - 오답1 [기타] "보고는 기관 절차에 따라 차례로 진행해요." — '보고는 기관 절차에 따라 차례로 진행해요' — 일반 사실문. 견주는 위험만 바꾼 같은 틀(infection이 들려야 고름)로
+    - 새 값: **"재수술 위험을 감수하느니 보고하는 게 나아요."**
+- **9.4** `If I'm not certain, I'll say so and open a new one.` — 확실하지 않으면 그렇게 말하고 새것을 열게요.  (모양 SS→PS)
+  - 오답1 [정답둘] "확실하지 않으면 그렇게 말하고 새것을 바로 열게요." — '새것을 바로 열게요' — '바로'만 덧붙여 정답과 뜻이 같음. 바로 앞 단계(새것 받아 오기)로
+    - 새 값: **"확실하지 않으면 말하고 새것을 받아 올게요."**
+  - 오답2 [기타] "확실하지 않으면 그렇게 말하고 새 장갑을 열게요." — '새 장갑을 열게요' — 오답 둘 다 정답보다 김. 더 보수적인 같은 틀(①: 필드를 새로 깔기)로
+    - 새 값: **"확실하지 않으면 그렇게 말하고 필드를 새로 깔게요."**
+- **order** [기타] 2↔3 교환('…not sure… So let me re-open a fresh one. When in doubt, we treat it as contaminated.')이 자연스러움. 3줄이 2줄의 판정을, 4줄이 3줄의 새것을 받게
+  - 3줄 "So let me re-open a fresh one." → **"Since we're treating it as contaminated, let me re-open a fresh one."** (ko: 오염으로 처리하니 새것으로 다시 열게요)
+  - 4줄 "Then I'll report it — I'd rather do that than risk an infection." → **"Once the fresh one's open, I'll report it — better than risking an infection."** (ko: 새것을 연 뒤에 보고할게요, 감염 위험을 감수하느니 낫죠)
+  - why → 의심이 든다고 먼저 말하고, 의심되면 오염으로 본다는 원칙을 밝힌 뒤, 오염으로 처리하니 새것으로 다시 열고, 새것을 연 뒤에 보고해요.
+
+### 10. 비멸균자 필드 접근
+- **10.0** `Please step back from the sterile field.` — 멸균 필드에서 물러서 주세요.  (모양 FF→SF)
+  - 오답1 [기타] "가위는 한쪽으로 올려 뒀어요." — '가위는 한쪽으로 올려 뒀어요' — 지시서가 짚은 동떨어진 사실문. 더 보수적인 같은 틀(①: 방 밖으로)로
+    - 새 값: **"수술실 밖으로 나가 주세요."**
+  - 오답2 [기타] "모니터는 조정 단계예요." — '모니터는 조정 단계예요' — 지시서가 짚은 동떨어진 사실문. 같은 장면(비멸균자에게 필드를 알려 주기)의 참인 말로
+    - 새 값: **"멸균 필드는 멸균포로 덮인 곳이에요."**
+  - 빈칸 [안전] lean / look / step / sit (정답 step) — lean back — 넣어 읽으면 발은 그대로 두고 몸만 젖히라는 약한 지시(물러서기 좁히기). talk로
+    - 새 값: answer `step` · talk / look / step / sit
+- **10.1** `We need at least a foot of clearance from the drapes.` — 멸균포로부터 최소 1피트 여유가 필요해요.  (모양 FF→SF)
+  - 오답1 [기타] "거리 기준은 기관 정책으로 정해져요." — '거리 기준은 기관 정책으로 정해져요'(사실문) 자리에 더 엄격한 같은 틀(①: 2피트)로 — a foot이 들려야 고름
+    - 새 값: **"멸균포로부터 최소 2피트 여유가 필요해요."**
+  - 오답2 [기타] "그 포는 몸 전체와 테이블을 모두 덮었어요." — '그 포는 몸 전체와 테이블을 모두 덮었어요' — 거리 기준과 동떨어진 사실문. 원래 오답1의 참인 말을 이 자리로
+    - 새 값: **"거리 기준은 기관 정책으로 정해져요."**
+  - decoy [안전] `from the cabinets` — 'from the cabinets' — 조립하면 '…a foot of clearance from the cabinets'로 거리를 둘 기준(멸균포)이 바뀜
+    - 새 값: `of gauze`
+- **10.2** `You can observe from over here safely.` — 여기서 안전하게 지켜보시면 돼요.  (모양 SS→SS)
+  - 오답2 [정답둘] "여기서 안전하게 서 계시면 돼요." — '여기서 안전하게 서 계시면 돼요' — 여기서 지켜보는 것과 하는 일이 같음. 해 없는 세부(질문)로
+    - 새 값: **"여기서 안전하게 질문하시면 돼요."**
+- **10.3** `Street clothes can't come this close to the field.` — 일상복 차림으로는 이렇게 가까이 올 수 없어요.  (모양 FF→FS)
+  - 오답2 [기타] "이곳은 제한 구역이라 출입이 통제돼요." — '이곳은 제한 구역이라 출입이 통제돼요' — 금지 규칙 문장인데 오답 둘 다 사실문. 금지 범위를 넓힌 보수적인 같은 틀(①)로
+    - 새 값: **"일상복 차림으로는 이 방에 들어올 수 없어요."**
+- **order** [기타] 3↔4 교환('…Thank you for stepping back… But you can observe from over here safely.')이 자연스러움. 3줄이 물러선 자리를, 4줄이 그 자리를 받게
+  - 1줄 "Please step back from the sterile field." → **"Excuse me, you're very close to the sterile field."** (ko: 실례지만 멸균 필드에 너무 가까이 계세요, note: 알림)
+  - 2줄 "That's because street clothes can't come this close to the field." → **"Please step back — street clothes can't come this close."** (ko: 물러서 주세요, 일상복 차림으로는 이렇게 가까이 올 수 없어요, note: 요청)
+  - 3줄 "But you can observe from over here safely." → **"Right there is fine; you can observe safely from that spot."** (ko: 거기면 괜찮아요, 그 자리에서 안전하게 지켜보세요)
+  - 4줄 "Thank you for stepping back and keeping the field clear." → **"Thanks for staying there and keeping the field clear."** (ko: 그 자리에서 필드를 지켜 주셔서 고마워요)
+  - why → 너무 가깝다고 먼저 알리고, 물러서 달라며 이유를 붙인 뒤, 물러선 자리면 괜찮다고 안내하고, 그 자리에 있어 준 데 감사해요.
+
+### 11. 멸균 가운 앞면 오염
+- **11.0** `The front of your gown is contaminated.` — 가운 앞면이 오염됐어요.  (모양 FF→SS)
+  - 오답1 [안전] "그 가운은 새로 입혀 드린 거예요." — '그 가운은 새로 입혀 드린 거예요' — 오염을 알리는 순간에 「새것이라 괜찮다」로 읽히는 잘못된 안심. 범위를 넓힌 같은 틀(①)로
+    - 새 값: **"가운이 통째로 오염됐어요."**
+  - 오답2 [기타] "소매는 손목까지 입혔어요." — '소매는 손목까지 입혔어요' — 동떨어진 사실문이고 오답 둘 다 정답보다 김. 부위만 바꾼 같은 크기의 오염 알림으로
+    - 새 값: **"가운 소매가 오염됐어요."**
+- **11.1** `Only the front from chest to waist stays sterile.` — 가슴에서 허리까지의 앞면만 멸균 상태를 유지해요.  (모양 FF→SF)
+  - 오답1 [기타] "가운 소매 끝은 손목에 꼭 맞게 여며 주는 편이에요." — '가운 소매 끝은 손목에 꼭 맞게 여며 주는 편이에요' — '~편이에요'는 오답에만 나오는 어미이고 범위 기준과 동떨어짐. 멸균 범위를 더 좁게(앞면도 아님) 본 보수적인 같은 틀(①)로
+    - 새 값: **"가슴에서 허리까지의 앞면도 멸균으로 보지 않아요."**
+  - 오답2 [기타] "허리끈은 순환 간호사가 뒤에서 묶어 줘요." — '허리끈은 순환 간호사가 뒤에서 묶어 줘요' — 대화 상대(순회간호사)를 그 앞에서 3인칭으로 부름. 역할어 없이 같은 물품(가운 허리끈)의 참인 말로
+    - 새 값: **"가운 허리끈은 한 바퀴 돌아서 옆에서 묶어요."**
+- **11.2** `Let me get you a fresh gown and gloves.` — 새 가운과 장갑을 가져다드릴게요.  (모양 SF→PF)
+  - 오답1 [정답둘] "새 가운과 장갑을 서둘러 가져다드릴게요." — '서둘러 가져다드릴게요' — '서둘러'만 덧붙여 정답과 뜻이 같고, 오답 둘 다 정답보다 김. 갈아입는 동작을 관형절에 남긴 바로 앞 단계(크기 여쭙기)로(입혀 드리기는 11.4 정답과 겹쳐 피함)
+    - 새 값: **"갈아입을 가운 크기를 여쭐게요."**
+  - 빈칸 [정답둘] small / fresh / large / heavy (정답 fresh) — small·large — 가운 크기를 말하는 것도 이 장면에서 맞는 말이라 ko 없이 갈리지 않음. 뜻이 안 맞는 말로(heavy도 차폐 가운으로 읽힐 수 있어 뺌)
+    - 새 값: answer `fresh` · patient / fresh / warm / lab
+  - decoy [안전] `a new cap` — 'a new cap' — 조립하면 'Let me get you a new cap and gloves'로 새 가운이 빠짐(가운 다시 입기 건너뛰기)
+    - 새 값: `bill you`
+- **11.3** `I noticed the contamination right when it touched the edge.` — 가장자리에 닿는 순간 오염된 걸 알아챘어요.  (모양 FF→FS)
+  - 오답2 [기타] "끈은 이미 뒤에서 묶어 둔 상태였어요." — '끈은 이미 뒤에서 묶어 둔 상태였어요' — 목격 보고와 동떨어진 사실문. 닿은 곳만 바꾼 같은 크기의 오염 보고로
+    - 새 값: **"카트에 닿는 순간 오염된 걸 알아챘어요."**
+- **11.4** `We'll get a new gown on you quickly.` — 새 가운을 빠르게 입혀 드릴게요.  (모양 SS→SS)
+  - 오답1 [기타] "새 가운을 두 사람이 입혀 드릴게요." — '두 사람이 입혀 드릴게요' — 수량 덧붙이기 틀. 해 없는 세부(방식)만 바꾼 같은 틀로
+    - 새 값: **"새 가운을 조용히 입혀 드릴게요."**
+  - 빈칸 [정답둘] quietly / gently / loudly / quickly (정답 quickly) — quietly·gently — 'get a new gown on you gently/quietly'도 이 장면에서 맞는 말. 뜻이 안 맞는 말로
+    - 새 값: answer `quickly` · sideways / backward / twice / quickly
+- **order** [기타] 1↔2('Please step back… The front of your gown is contaminated.')와 2↔3·3↔4 교환이 모두 자연스러움. 2·3·4줄이 앞 줄을 받게(기록 단계는 남김)
+  - 2줄 "Please step back from the sterile field." → **"So please step back from the sterile field."** (ko: 그러니 멸균 필드에서 물러서 주세요)
+  - 3줄 "Let me get you a fresh gown and gloves." → **"Once you've stepped back, I'll get you a fresh gown and gloves."** (ko: 물러서시면 새 가운과 장갑을 가져다드릴게요)
+  - 4줄 "Then I'll note it in the record so the team knows." → **"Once you're regowned, I'll note it in the record so the team knows."** (ko: 다시 입으시면 기록에 적어 팀이 알게 할게요)
+  - why → 가운 앞면 오염을 알리고, 그래서 필드에서 물러서게 한 뒤, 물러서면 새 가운과 장갑을 가져다주고, 다시 입으면 기록해 팀이 알게 해요.
+
+### 12. 기기 이동 시 오염
+- **12.0** `Watch the sterile drape as the C-arm moves in.` — C-arm이 들어오는 동안 멸균포를 지켜보세요.  (모양 PF→PF)
+  - 빈칸 [안전] Watch / Mark / Fold / Trim (정답 Watch) — Fold·Trim the sterile drape — 넣어 읽으면 C-arm이 들어오는 순간 멸균포를 접거나 자르라는 위험한 지시. 해 없는 동사로(Mark는 W18 3회라 함께 뺌)
+    - 새 값: answer `Watch` · Watch / Label / Sketch / Measure
+- **12.1** `Keep the equipment cover from touching the field.` — 장비 덮개가 필드에 닿지 않게 유지하세요.  (모양 PF→PF)
+  - 빈칸 [정답둘] blocking / touching / shaking / hiding (정답 touching) — blocking·hiding — 덮개가 필드를 가리지 않게 하라는 말도 그럴듯해 ko 없이 갈리지 않음. 뜻이 안 맞는 말로
+    - 새 값: answer `touching` · warming / touching / shaking / lighting
+  - decoy [안전] `the cart` — 'the cart' — 조립하면 'Keep the equipment cover from touching the cart'로 지킬 대상(필드)이 바뀜
+    - 새 값: `the ceiling`
+- **12.2** `I'll guide it in slowly — hold the drape steady.` — 천천히 안내할게요 — 멸균포를 안정되게 잡아 주세요.  (모양 SS→NS)
+  - 오답1 [정답둘] "천천히 옮길게요 — 멸균포를 안정되게 잡아 주세요." — '천천히 옮길게요' — 장비를 천천히 옮기는 것은 guide it in slowly와 하는 일이 같음. 바로 다음 단계(다 들어온 뒤 놓기)로(지켜봐 달라는 말은 12.0 정답과 겹쳐 피함)
+    - 새 값: **"다 들어오면 그때 멸균포를 천천히 놓아 주세요."**
+  - 빈칸 [기타] trim / tuck / hold / press (정답 hold) — trim·tuck·press the drape steady — '[동사] the drape steady' 틀에 문법이 맞는 동사는 hold·keep 정도라 문법으로 걸러짐. 빈칸을 slowly로(quickly 같은 위험한 말은 넣지 않음)
+    - 새 값: answer `slowly` · later / sideways / slowly / alone
+  - decoy [정답둘] `from the left` — 'from the left' — 조립하면 'I'll guide it in from the left — hold the drape steady'로 ko와 '천천히'만 다른 문장
+    - 새 값: `on the phone`
+- **12.3** `Everyone, watch your hands as the equipment rolls by.` — 다들, 장비가 지나가는 동안 손을 조심하세요.  (모양 SS→SF)
+  - 오답1 [안전] "다들, 장비가 지나가는 동안 케이블을 조심하세요." — '케이블을 조심하세요' — 조심할 대상(손)을 바꿔 손이 장비·필드에 닿는 것을 놓치게 함. 더 보수적인 같은 틀(①: 물러서기)로
+    - 새 값: **"다들, 장비가 지나가는 동안 필드에서 물러서세요."**
+  - 오답2 [안전] "다들, 장비가 지나가는 동안 바닥을 조심하세요." — '바닥을 조심하세요' — 같은 이유(조심할 대상 바꾸기). 같은 장비의 참인 말로(오답 둘 다 정답보다 길던 것도 함께 풀림)
+    - 새 값: **"C-arm은 덮개 밖 부분이 비멸균이에요."**
+  - 빈칸 [안전] cords / wheels / lights / hands (정답 hands) — cords — 넣어 읽으면 '코드를 조심하세요'로 조심할 대상(손)을 바꾸는 그럴듯한 지시(오답1·2와 같은 이유). badges로
+    - 새 값: answer `hands` · badges / wheels / lights / hands
+- **12.4** `We'll move it slowly so nothing brushes the drape.` — 아무것도 멸균포에 스치지 않게 천천히 옮길게요.  (모양 SS→SN)
+  - 오답2 [안전] "아무것도 장비에 스치지 않게 천천히 옮길게요." — '아무것도 장비에 스치지 않게' — 지킬 대상(멸균포)을 장비로 바꿔 멸균포 보호가 빠짐. 바로 다음 단계(옮긴 뒤 확인)로
+    - 새 값: **"다 옮기면 멸균포에 스친 데가 없는지 살필게요."**
+  - 빈칸 [정답둘] move / lift / turn / tilt (정답 move) — lift·turn·tilt — C-arm을 들거나 돌리거나 기울이는 것도 이 장면에서 맞는 말이라 ko 없이 갈리지 않음(turn은 W18 3회). 뜻이 안 맞는 동사로
+    - 새 값: answer `move` · move / clean / plug / cover
+  - decoy [정답둘] `to the left` — 'to the left' — 조립하면 'We'll move it to the left so nothing brushes the drape'로 ko와 '천천히'만 다른 문장
+    - 새 값: `with a mop`
+- **order** [기타] 3줄 'while it rolls'는 시점에 묶인 줄인데 앞 줄을 받지 않아 2↔3 교환이 자연스러움(TASK 10). 3줄이 2줄의 안내 뒤를, 4줄이 3줄의 덮개를 받게
+  - 1줄 "Watch the sterile drape as the C-arm moves in." → **"The C-arm is coming in — please watch the sterile drape."** (ko: C-arm이 들어와요, 멸균포를 지켜봐 주세요)
+  - 2줄 "I'll guide it in slowly — hold the drape steady." → **"I'll guide it in slowly; you hold the drape steady."** (ko: 제가 천천히 안내할 테니 멸균포를 잡아 주세요)
+  - 3줄 "Keep the equipment cover from touching the field while it rolls." → **"Now that it's next to the table, keep its cover off the field."** (ko: 이제 테이블 옆에 왔으니 덮개가 필드에 닿지 않게 하세요)
+  - 4줄 "Everyone, thanks — it's in and nothing brushed the drape." → **"Good — the cover stayed clear, and it's in. Thanks, everyone."** (ko: 좋아요, 덮개가 닿지 않고 다 들어왔어요, 다들 고마워요)
+  - why → C-arm이 들어온다며 멸균포를 지켜보게 하고, 천천히 안내하며 잡아 달라고 한 뒤, 테이블 옆에 오면 덮개가 닿지 않게 하고, 덮개가 닿지 않고 들어오면 고마움을 전해요.
+
+### 13. 필드 위 물품 낙하
+- **13.0** `It dropped below the field — that's contaminated.` — 필드 아래로 떨어졌어요 — 그건 오염된 거예요.  (모양 FF→SF)
+  - 오답1 [안전] "그 기구는 쓰고 나서 내려놓은 거예요." — '그 기구는 쓰고 나서 내려놓은 거예요' — 떨어진 게 아니라고 읽혀 오염을 부정하는 잘못된 안심. 위치만 바꾼 같은 판정(가장자리도 비멸균)으로
+    - 새 값: **"필드 가장자리에 걸렸어요 — 그건 오염된 거예요."**
+- **13.1** `Don't pick it back up onto the sterile area.` — 다시 집어서 멸균 구역 위로 올리지 마세요.  (모양 FF→FS)
+  - 오답1 [정답둘] "바닥은 비멸균으로 보는 곳이에요." — '바닥은 비멸균으로 보는 곳이에요' — 같은 상황 13.3 정답(바닥에 닿으면 완전히 오염)과 주장이 겹침(같은 상황 다른 문장의 정답). 같은 물품(떨어진 기구)의 참인 말로(AORN: 떨어진 물품은 카운트가 끝날 때까지 방 안에 둠)
+    - 새 값: **"떨어진 기구는 카운트 때문에 방 안에 둬요."**
+  - 오답2 [기타] "이런 일은 케이스 도중에도 종종 일어나요." — '이런 일은 케이스 도중에도 종종 일어나요' — 금지 문장인데 오답 둘 다 사실문. 금지 범위를 넓힌 보수적인 같은 틀(①)로
+    - 새 값: **"다시 집어서 멸균 구역 근처에도 두지 마세요."**
+  - 빈칸 [안전] shelf / wall / area / door (정답 area) — shelf — 'onto the sterile shelf'는 실제 있는 말이라 넣어 읽으면 금지 범위가 선반으로 좁아짐(shelf는 W18 3회). floor로(바닥은 멸균일 수 없어 넣어 읽으면 말이 안 됨)
+    - 새 값: answer `area` · floor / wall / area / door
+- **13.2** `I'll open a sterile replacement and note it in the count.` — 멸균 교체품을 열고 카운트에 기록할게요.  (모양 PF→SF)
+  - 오답1 [기타] "멸균 교체품을 열기 전에 카운트 용지를 가져올게요." — '열기 전에 카운트 용지를 가져올게요' — 오답 둘 다 정답보다 김. 기록은 남기고 기록할 곳만 바꾼 같은 틀(앞 묶음 판정 ②)로
+    - 새 값: **"멸균 교체품을 열고 사용 기록에 적을게요."**
+  - 빈칸 [기타] bin / bag / box / count (정답 count) — bin·bag·box — 'note it in the bin'처럼 뜻이 안 통해 상식으로 걸러짐(bag은 W18 3회). 문장이 되는 기록 문서로
+    - 새 값: answer `count` · schedule / invoice / consent / count
+- **13.3** `Once it's on the floor, it's contaminated for good.` — 일단 바닥에 닿으면 완전히 오염된 거예요.  (모양 FF→SF)
+  - 오답1 [기타] "바닥은 케이스가 끝나면 소독제로 닦아요." — '바닥은 케이스가 끝나면 소독제로 닦아요'(사실문) 자리에 기준만 바꾼 같은 틀로(floor가 들려야 고름; '허리 아래'는 S1의 참인 규칙이라 피함)
+    - 새 값: **"일단 공기에 닿으면 완전히 오염된 거예요."**
+  - 오답2 [기타] "바닥 청소는 환경 서비스팀이 맡아요." — '바닥 청소는 환경 서비스팀이 맡아요' — 판정 규칙과 동떨어진 사실문. 원래 오답1의 같은 물건(바닥) 말을 이 자리로
+    - 새 값: **"바닥은 케이스가 끝나면 소독제로 닦아요."**
+- **13.4** `Let's grab a replacement and update the count together.` — 같이 교체품을 집고 카운트를 갱신합시다.  (모양 FF→PF)
+  - 오답1 [기타] "카운트는 둘이서 소리 내어 세는 게 규칙이에요." — '카운트는 둘이서 소리 내어 세는 게 규칙이에요' — 공동 작업 문장인데 오답 둘 다 사실문. 갱신 동사를 관형절에 남긴 바로 앞 단계(카운트 용지 꺼내기)로 — '제가 집고 갱신할게요'는 13.2 정답과 겹쳐 피함
+    - 새 값: **"갱신할 카운트 용지를 같이 꺼냅시다."**
+  - decoy [안전] `and carry the tray` — 'and carry the tray' — 조립하면 'Let's grab a replacement and carry the tray together'로 카운트 갱신이 빠짐
+    - 새 값: `a wall clock`
+- **order** [기타] 2↔3 교환('…contaminated. I'll open a sterile replacement… Don't pick it back up…')이 자연스러움. 3줄이 2줄의 금지를 받게
+  - 3줄 "I'll open a sterile replacement and note it in the count." → **"Instead of picking it up, I'll open a replacement and note the count."** (ko: 다시 집는 대신 교체품을 열고 카운트에 적을게요)
+  - why → 떨어졌다고 알리고, 다시 올리지 말라고 멈춘 뒤, 집는 대신 교체품을 열어 카운트에 적고, 함께 카운트를 맞춰 봐요.
+
+### 14. 장시간 개방 필드
+- **14.0** `This field has been open longer than we'd like.` — 이 필드가 원하는 것보다 오래 열려 있었어요.  (모양 FF→SF)
+  - 오답1 [기타] "집도의 선생님은 곧 들어오실 예정이에요." — '집도의 선생님은 곧 들어오실 예정이에요' — 경고 문장과 동떨어진 사실문. 더 보수적인 판단(①: 다시 깔기)으로
+    - 새 값: **"이 필드가 너무 오래 열려 있어서 다시 깔아야 해요."**
+  - 오답2 [안전] "기구 카운트 점검까지 전부 깔끔히 끝났어요." — '기구 카운트 점검까지 전부 깔끔히 끝났어요' — 오래 열린 필드 경고 자리에 「다 괜찮다」로 읽히는 안심. 같은 필드에 관한 참인 말로
+    - 새 값: **"필드를 연 시각은 기록지에 적어 뒀어요."**
+- **14.2** `Let's minimize traffic and cover it if there's a delay.` — 지연되면 통행을 최소화하고 덮어 둡시다.  (모양 FF→SF)
+  - 오답1 [안전] "기구는 하나도 쓰지 않은 상태예요." — '기구는 하나도 쓰지 않은 상태예요' — 노출 위험 관리 제안 자리에 「안 썼으니 괜찮다」로 읽히는 안심. 더 엄격한 같은 틀(①: 출입 막기)로
+    - 새 값: **"지연되면 출입을 아예 막고 덮어 둡시다."**
+- **14.3** `The longer it's open, the higher the risk.` — 오래 열려 있을수록 위험이 커져요.  (모양 FF→SS)
+  - 오답1 [기타] "시간이 지날수록 먼지가 내려앉곤 해요." — '먼지가 내려앉곤 해요' — '~곤 해요'는 오답에만 나오는 어미. 같은 비례 틀로(risk가 들려야 고름)
+    - 새 값: **"오래 열려 있을수록 먼지가 많이 쌓여요."**
+  - 오답2 [기타] "열린 곳은 덮개로 가리면 돼요." — '열린 곳은 덮개로 가리면 돼요' — 위험 규칙 자리에 「가리면 된다」는 단정. 원인만 바꾼 같은 비례 틀(참: 말이 많을수록 오염 위험↑)로
+    - 새 값: **"말을 많이 할수록 위험이 커져요."**
+  - 빈칸 [정답둘] cost / risk / noise / speed (정답 risk) — cost — 오래 열수록 비용이 커진다는 말도 맞는 말이라 ko 없이 갈리지 않음. humidity로
+    - 새 값: answer `risk` · humidity / risk / noise / speed
+- **14.4** `We'll cover the tray until we're ready again.` — 다시 준비될 때까지 트레이를 덮어 둘게요.  (모양 PF→PN)
+  - 오답2 [기타] "모니터와 소리 설정은 이미 끝났어요." — '모니터와 소리 설정은 이미 끝났어요' — 장면과 동떨어진 사실문. 바로 다음 단계(덮은 시각 기록)로
+    - 새 값: **"덮은 시각을 기록지에 남겨 둘게요."**
+  - decoy [기타] `while we wait here` — 'while we wait here' — 조립하면 'We'll cover the tray while we wait here'로 ko(다시 준비될 때까지 덮어 둘게요)와 맞는 다른 문장. 뜻이 안 맞는 청크로
+    - 새 값: `for the vendor`
+- **order** [기타] 1↔2 교환('Prolonged exposure raises… This field has been open longer…')이 일반 규칙 뒤 관찰로 자연스러움. 2줄이 1줄을, 3줄이 2줄의 위험을 받게
+  - 2줄 "Prolonged exposure raises the contamination risk." → **"That much exposure raises the contamination risk."** (ko: 그만큼 노출되면 오염 위험이 높아져요)
+  - 3줄 "So let's minimize traffic and cover it." → **"Because of that risk, let's minimize traffic and cover it."** (ko: 그 위험 때문에 통행을 줄이고 덮어 둡시다)
+  - why → 오래 열려 있다고 알리고, 그만큼 노출되면 위험이 높다고 설명한 뒤, 그 위험 때문에 통행을 줄이고 덮고, 덮은 채 유지한다고 말해요.
+
+### 15. 수술 중 대규모 필드 오염
+- **15.0** `We have a major break in the sterile field.` — 멸균 필드에 큰 붕괴가 생겼어요.  (모양 FF→SF)
+  - 오답1 [기타] "규칙은 끝날 때까지 지켜야 해요." — '규칙은 끝날 때까지 지켜야 해요' — 상황 선언과 동떨어진 일반 사실문. 같은 크기의 다른 사건(물기 번짐)으로(break가 들려야 고름)
+    - 새 값: **"멸균 필드에 큰 물기가 번졌어요."**
+  - 오답2 [기타] "팀 전원이 방 안에서 대기해요." — '팀 전원이 방 안에서 대기해요' — 동떨어진 사실문. 같은 사건(필드 붕괴)에 관한 참인 말로
+    - 새 값: **"깨진 필드 위 물품은 오염으로 봐요."**
+  - decoy [안전] `a new tray` — 'a new tray' — 조립하면 'We have a new tray in the sterile field'로 붕괴 선언이 평범한 보고로 바뀜(잘못된 안심)
+    - 새 값: `a fire drill`
+- **15.1** `Hold the case — we need to re-drape and re-gown.` — 케이스를 멈추세요 — 재드레이프와 재가운이 필요해요.  (모양 FF→FP)
+  - 오답2 [안전] "집도의 선생님은 손을 내린 채 기다리고 계세요." — '집도의 선생님은 손을 내린 채 기다리고 계세요' — 손을 허리 아래로 내린 무균 위반을 평범한 상태로 말해 넘김. 멈춤은 남긴 바로 앞 단계(오염 범위 확인)로
+    - 새 값: **"케이스를 멈추세요 — 오염된 범위를 확인해야 해요."**
+  - decoy [안전] `and re-count` — 'and re-count' — 조립하면 '…we need to re-drape and re-count'로 재가운이 빠짐
+    - 새 값: `and re-paint`
+- **15.2** `Everyone step back until the field is re-established.` — 필드가 다시 확립될 때까지 모두 물러서세요.  (모양 FF→FF)
+  - 빈칸 [정답둘] re-arranged / re-established / re-organized / re-positioned (정답 re-established) — re-arranged·re-organized·re-positioned — 정리·배치만 다시 한 상태라 넣어 읽으면 멸균 확립 전에 돌아오게 되는 멈춤 조건이고, re-established와 뜻이 가까워 갈리지 않음. 뜻이 분명히 다른 낱말로
+    - 새 값: answer `re-established` · re-scheduled / re-established / re-assigned / re-labeled
+- **15.3** `This is a major break, so we stop right now.` — 이건 큰 붕괴라서 지금 바로 멈춥니다.  (모양 FF→FF)
+  - 오답1 [기타] "멈추는 동안에도 마취는 계속 유지됩니다." — 오답 둘 다 정답보다 김 — 같은 사실을 짧게(즉시 중단 문장이라 같은 틀은 멈춤을 다른 일로 바꾸게 되어 사실문 둘 유지)
+    - 새 값: **"멈추는 동안에도 마취는 유지됩니다."**
+  - 빈칸 [안전] plan / rest / stop / count (정답 stop) — plan·rest·count right now — 넣어 읽으면 큰 붕괴에 멈추는 대신 계획·휴식·카운트를 하라는 지시. 빈칸을 break로 옮김(어느 선택지로 읽어도 '멈춘다'는 그대로)
+    - 새 값: answer `break` · delay / rush / break / change
+  - decoy [안전] `so we note` — 'so we note' — 조립하면 'This is a major break, so we note right now'로 멈춤이 기록으로 바뀜
+    - 새 값: `so we smile`
+- **15.4** `I'll lead the re-gowning while you reset the table.` — 제가 재가운을 이끌 테니 테이블을 다시 정리해 주세요.  (모양 SS→SS)
+  - 빈칸 [정답둘] watch / record / time / lead (정답 lead) — watch·record·time the re-gowning — 순회간호사가 재가운을 지켜보거나 기록·시간 재는 것도 이 장면에서 맞는 말. 뜻이 안 맞는 동사로
+    - 새 값: answer `lead` · bill / mop / print / lead
+- **order** [기타] 2↔3 교환('…major break. Everyone step back… Hold the case — we need to re-drape…')이 자연스러움. 2·3·4줄이 앞 줄을 받게
+  - 2줄 "Hold the case — we need to re-drape and re-gown." → **"So hold the case — we need to re-drape and re-gown."** (ko: 그러니 케이스를 멈추세요, 재드레이프와 재가운이 필요해요)
+  - 3줄 "Everyone step back until the field is re-established." → **"While we re-drape, everyone step back from the field."** (ko: 다시 드레이프하는 동안 모두 필드에서 물러서세요)
+  - 4줄 "I'll lead the re-gowning while you reset the table." → **"Once you've stepped back, I'll lead the re-gowning."** (ko: 다들 물러서면 제가 재가운을 이끌게요)
+  - why → 큰 붕괴를 선언하고, 그래서 케이스를 멈추게 한 뒤, 다시 드레이프하는 동안 모두 물러서게 하고, 물러서면 재가운을 이끌어요.
+
+### 16. 멸균 지표 실패 확인
+- **16.0** `The chemical indicator failed to change color.` — 화학적 지표의 색이 바뀌지 않았어요.  (모양 FF→PF)
+  - 오답1 [기타] "세트는 멸균실에서 올라왔어요." — '세트는 멸균실에서 올라왔어요' — 판독 보고와 동떨어진 사실문. 바로 앞 단계(판독 중)로
+    - 새 값: **"화학적 지표의 색을 지금 확인하는 중이에요."**
+  - decoy [안전] `The humidity gauge` — 'The humidity gauge' — 조립하면 'The humidity gauge failed to change color'로 판독 대상(화학적 지표)이 바뀌는 그럴듯한 보고
+    - 새 값: `The door sign`
+- **16.1** `This tray can't be considered sterile.` — 이 트레이는 멸균으로 볼 수 없어요.  (모양 FF→FS)
+  - 오답2 [안전] "겉싸개는 닫힌 채 그대로예요." — '겉싸개는 닫힌 채 그대로예요' — 지표 실패 트레이를 「겉은 멀쩡하니 쓸 수 있다」로 읽히는 잘못된 안심. 범위를 넓힌 보수적인 같은 틀(①)로
+    - 새 값: **"같이 돌린 것도 멸균이 아니에요."**
+  - 빈칸 [정답둘] counted / considered / measured / wrapped (정답 considered) — counted sterile — 'count as'(~으로 치다)로 읽혀 considered와 뜻이 같음. 뜻이 다른 stored로
+    - 새 값: answer `considered` · stored / considered / measured / wrapped
+- **16.2** `Stop using it and pull a verified set.` — 사용을 멈추고 검증된 세트를 꺼내세요.  (모양 SS→SN)
+  - 오답1 [정답둘] "사용을 멈추고 검증된 키트를 꺼내세요." — '검증된 키트를' — 세트와 키트는 이 장면에서 같은 물건이라 정답과 뜻이 같음. 멈춘 뒤 하는 다른 일(트레이 따로 두기)로
+    - 새 값: **"사용을 멈추고 이 트레이는 따로 두세요."**
+  - 오답2 [정답둘] "사용을 멈추고 검증된 세트를 서랍에서 꺼내세요." — '세트를 서랍에서 꺼내세요' — 들리지 않는 장소만 덧붙여 정답과 같음. 멈춘 뒤 하는 다른 일(처리실 연락)로
+    - 새 값: **"사용을 멈추고 처리실에 바로 연락하세요."**
+- **16.3** `Check the indicator every time before you use the tray.` — 트레이를 쓰기 전에 매번 지표를 확인하세요.  (모양 FF→FF)
+  - 오답2 [기타] "자재는 처리실에서 한꺼번에 만들어져요." — '자재는 처리실에서 한꺼번에 만들어져요' — 동떨어진 사실문. 같은 물건(지표)의 참인 말로(확인 지시 문장이라 같은 틀은 확인 대상·시점을 바꾸게 되어 사실문 둘 유지)
+    - 새 값: **"외부 지표는 겉에, 내부 지표는 트레이 안에 있어요."**
+- **16.4** `We'll pull a verified set before the next case.` — 다음 케이스 전에 검증된 세트를 꺼낼게요.  (모양 SS→NP)
+  - 오답1 [정답둘] "다음 환자 전에 검증된 세트를 꺼낼게요." — '다음 환자 전에' — 다음 환자와 다음 케이스는 같은 시점이라 정답과 뜻이 같음. 같은 시점에 하는 다른 일(실패 세트 보내기)로
+    - 새 값: **"다음 케이스 전에 이 세트를 처리실로 보낼게요."**
+  - 오답2 [정답둘] "다음 케이스 전에 검증된 키트를 꺼낼게요." — '검증된 키트를' — 세트·키트가 같은 물건. 바로 앞 단계(있는지 보기)로
+    - 새 값: **"검증된 세트가 남았는지 확인할게요."**
+- **order** [기타] 1↔2 교환('This tray can't be considered sterile. The chemical indicator failed…')이 결론 뒤 근거로 자연스럽고 3↔4도 자연스러움. 줄마다 앞 줄을 받게
+  - 2줄 "This tray can't be considered sterile." → **"So this tray can't be considered sterile."** (ko: 그러니 이 트레이는 멸균으로 볼 수 없어요)
+  - 3줄 "So stop using it and pull a verified set." → **"Since it isn't sterile, stop using it and pull a verified set."** (ko: 멸균이 아니니 사용을 멈추고 검증된 세트를 꺼내세요)
+  - 4줄 "Then I'll report the failure so sterile processing knows." → **"Once it's swapped out, I'll report the failure to sterile processing."** (ko: 세트를 바꾸고 나면 실패를 멸균 처리 부서에 보고할게요)
+  - why → 지표가 실패했다고 알리고, 그래서 멸균으로 볼 수 없다고 판정한 뒤, 멸균이 아니니 사용을 멈추고 검증된 세트로 바꾸고, 바꾼 뒤 보고해요.
+
+### 17. 오염 후 긴급 재멸균
+- **17.0** `Can we immediate-use steam sterilize this one?` — 이걸 즉시멸균 증기로 소독할 수 있을까요?  (모양 SS→SS)
+  - 오답1 [정답둘] "이 세트를 즉시멸균 증기로 소독할 수 있을까요?" — '이 세트를' — this one이 세트일 수 있어 정답과 뜻이 갈리지 않음. 묻는 내용(해 본 적)만 바꾼 같은 틀로
+    - 새 값: **"이걸 즉시멸균 증기로 소독해 본 적 있어요?"**
+  - 오답2 [정답둘] "이걸 즉시멸균 증기로 소독할 수 있는지 볼까요?" — '소독할 수 있는지 볼까요?' — 가능한지 묻는 말과 뜻이 같음. 다른 경로(처리실로 보내기)를 묻는 질문으로
+    - 새 값: **"이걸 지금 처리실로 보내도 될까요?"**
+- **17.2** `If not, let's open a backup set now.` — 안 되면 예비 세트를 지금 엽시다.  (모양 SS→PN)
+  - 오답1 [기타] "안 되면 예비 세트를 지금 세 개 엽시다." — '예비 세트를 지금 세 개' — 수량 덧붙이기 틀. 바로 앞 단계(가져오기)로(open이 들려야 고름)
+    - 새 값: **"안 되면 예비 세트를 지금 가져옵시다."**
+  - 오답2 [정답둘] "안 되면 예비 키트를 지금 엽시다." — '예비 키트를' — 세트·키트가 같은 물건. 연 뒤의 단계(지표 확인)로
+    - 새 값: **"예비 세트도 지표를 봅시다."**
+- **17.3** `Flash sterilizing works, but it's not our first choice.` — 순간멸균도 되지만 첫 선택은 아니에요.  (모양 FF→SF)
+  - 오답1 [기타] "처리실은 정해진 순서대로 돌려요." — '처리실은 정해진 순서대로 돌려요' — 우선순위 문장과 동떨어진 사실문. 더 보수적인 같은 틀(①: 쓰지 않음)로
+    - 새 값: **"순간멸균은 이 기구에는 쓰지 않아요."**
+- **17.4** `Let's find a backup set so we don't delay the case.` — 케이스가 늦어지지 않게 예비 세트를 찾읍시다.  (모양 SS→SP)
+  - 오답1 [정답둘] "팀이 기다리지 않게 예비 세트를 찾읍시다." — '팀이 기다리지 않게' — 케이스가 늦어지지 않게와 같은 목적을 풀어 쓴 말. 목적만 뜻이 분명히 다른 것(지표 미리 보기)으로 바꾼 같은 틀로
+    - 새 값: **"지표를 미리 볼 수 있게 예비 세트를 찾읍시다."**
+  - 오답2 [정답둘] "케이스가 늦어지지 않게 예비 키트를 찾읍시다." — '예비 키트를' — 세트·키트가 같은 물건. 바로 앞 단계(재고표 보기)로
+    - 새 값: **"예비 세트가 어디 있는지 재고표를 봅시다."**
+- **order** [안전] 즉시멸균을 먼저 묻고 예비 세트를 뒤에 두어 17.3(첫 선택이 아님)·AORN(대안이 없을 때만 IUSS)과 순서가 어긋나고, 2↔3 교환('Can we IUSS…? If not, let's open a backup set now. How fast…?')이 오히려 자연스러움. 예비 세트 먼저, 줄마다 앞 줄을 받게
+  - 1줄 "Can we immediate-use steam sterilize this one?" → **"Is there a backup set we can open right now?"** (ko: 지금 열 수 있는 예비 세트가 있어요?, icon: redo)
+  - 2줄 "How fast can we turn it around?" → **"That's our first choice over immediate-use steam."** (ko: 즉시멸균 증기보다 그게 첫 선택이에요, note: 우선, icon: lab)
+  - 3줄 "If not, let's open a backup set now." → **"If there isn't one, we'll check whether immediate-use steam is allowed."** (ko: 없으면 즉시멸균 증기를 써도 되는지 확인할게요, icon: lab)
+  - 4줄 "Either way, we'll note which set we used in the record." → **"If it is, we'll document why we had to use it."** (ko: 된다면 왜 써야 했는지 기록할게요)
+  - why → 예비 세트가 있는지 먼저 묻고, 그게 즉시멸균보다 첫 선택이라고 밝힌 뒤, 없을 때만 즉시멸균이 되는지 확인하고, 쓰게 되면 이유를 기록해요.
+
+### 18. 참관자 필드 오염
+- **18.0** `The observer contaminated the field.` — 참관자가 필드를 오염시켰어요.  (모양 FF→SF)
+  - 오답1 [기타] "참관자는 안내를 받고 들어왔어요." — 오답 둘 다 정답보다 길고 둘 다 사실문. 누가 했는지만 바꾼 같은 크기의 오염 알림으로
+    - 새 값: **"실습생이 필드를 오염시켰어요."**
+- **18.2** `We'll assess and re-drape the affected area.` — 영향을 받은 구역을 평가하고 다시 드레이프할게요.  (모양 PF→PF)
+  - 오답1 [기타] "영향을 받은 구역을 평가하려고 조명을 맞출게요." — '평가하려고 조명을 맞출게요' — ~려고가 오답에만 나옴. ~려고 없는 바로 앞 단계로
+    - 새 값: **"영향을 받은 구역의 범위를 눈으로 짚어 볼게요."**
+  - decoy [안전] `and re-count` — 'and re-count' — 조립하면 'We'll assess and re-count the affected area'로 재드레이프가 빠짐
+    - 새 값: `and re-paint`
+- **18.3** `Step out now so we can manage the exposure.` — 노출을 관리할 수 있게 지금 나가 주세요.  (모양 SS→SP)
+  - 오답2 [정답둘] "노출을 관리할 수 있게 문 밖으로 나가 주세요." — '문 밖으로 나가 주세요' — step out과 하는 일이 같음. 바로 앞 단계(닿은 곳 알려 주기)로
+    - 새 값: **"나가시기 전에 닿은 곳을 알려 주세요."**
+- **18.4** `We'll re-drape the zone the observer touched.` — 참관자가 닿았던 구역을 다시 드레이프할게요.  (모양 FF→FS)
+  - 오답2 [기타] "새 드레이프는 가장자리부터 펼치게 돼요." — '새 드레이프는 가장자리부터 펼치게 돼요' — 근거가 불분명한 사실문. 범위를 넓힌 보수적인 같은 틀(①)로
+    - 새 값: **"참관자가 지나간 쪽을 모두 다시 드레이프할게요."**
+  - decoy [안전] `the nurse cleaned` — 'the nurse cleaned' — 조립하면 'We'll re-drape the zone the nurse cleaned'로 다시 덮을 구역이 바뀜(참관자가 닿은 구역이 남음)
+    - 새 값: `the music touched`
+- **order** [기타] 3↔4 교환('…step back… Thank you — we'll take it from here. We'll assess and re-drape…')이 자연스러움. 3줄이 2줄의 퇴장을, 4줄이 3줄의 재드레이프를 받게
+  - 3줄 "We'll assess and re-drape the affected area." → **"Once you're out, we'll assess and re-drape the affected area."** (ko: 나가시면 영향을 받은 구역을 평가하고 다시 드레이프할게요)
+  - 4줄 "Thank you — we'll take it from here." → **"With that area re-draped, we can continue — thank you."** (ko: 그 구역을 다시 덮었으니 계속할 수 있어요, 고마워요)
+  - why → 오염을 알리고, 구역 밖으로 물러서 달라고 한 뒤, 나가면 영향 범위를 평가해 다시 덮고, 다시 덮었으니 계속한다며 고마움을 전해요.
+
+### 19. 응급 중 무균 유지 압박
+- **19.0** `Even in an emergency, we protect asepsis.` — 응급 상황에서도 무균 원칙을 지켜요.  (모양 FF→FS)
+  - 오답2 [기타] "호출이 울리면 팀원들이 모여들어요." — '호출이 울리면 팀원들이 모여들어요' — 원칙 문장과 동떨어진 사실문. 지킬 것만 바꾼 같은 틀(지연을 부르지 않음, asepsis가 들려야 고름)로
+    - 새 값: **"응급 상황에서도 개인정보는 지켜요."**
+  - 빈칸 [정답둘] privacy / comfort / dignity / asepsis (정답 asepsis) — privacy·comfort·dignity — 응급에서도 지키는 참인 말이라 넣어 읽으면 맞는 문장. 뜻이 안 맞는 말로
+    - 새 값: answer `asepsis` · budgets / schedules / supplies / asepsis
+  - decoy [안전] `Before the case,` — 'Before the case,' — 조립하면 'Before the case, we protect asepsis'로 응급 중 무균을 빼는 좁은 원칙(응급 장면)
+    - 새 값: `the elevators`
+- **19.1** `Give me a second to keep this field sterile.` — 이 필드를 멸균 상태로 유지할 잠깐만 주세요.  (모양 SF→SS)
+  - 오답2 [기타] "저는 조금 전부터 이 스탠드를 정돈하는 중이에요." — '저는 조금 전부터 이 스탠드를 정돈하는 중이에요' — 오답 둘 다 정답보다 김. 목적만 바꾼 같은 틀(sterile이 들려야 고름)로
+    - 새 값: **"이 필드를 깔끔하게 정돈할 잠깐만 주세요."**
+  - 빈칸 [정답둘] keep / make / call / find (정답 keep) — make this field sterile — 필드를 멸균으로 만들 잠깐을 달라는 말로 읽혀 keep과 가까움. wash로
+    - 새 값: answer `keep` · keep / wash / call / find
+- **19.2** `Rushing now risks a serious infection later.` — 지금 서두르면 나중에 심각한 감염 위험이 있어요.  (모양 FF→SF)
+  - 오답1 [기타] "서두를 때는 말도 동작도 빨라지기 쉬워요." — '서두를 때는 말도 동작도 빨라지기 쉬워요' — 위험 설명과 동떨어진 일반 사실문. 위험만 바꾼 같은 틀로
+    - 새 값: **"지금 서두르면 나중에 재수술 위험이 있어요."**
+  - 오답2 [기타] "상처 부위 감염은 며칠 늦게 나타나기도 해요." — '~나타나기도 해요' — '~기도 해요'는 오답에만 나오는 어미. 같은 사실을 해요체로
+    - 새 값: **"상처 부위 감염은 며칠 늦게 나타날 수 있어요."**
+- **19.3** `I know we're moving fast, but give me one second.` — 빨리 진행 중인 거 알지만, 잠깐만 주세요.  (모양 SS→SS)
+  - 오답2 [정답둘] "다들 급한 거 알지만, 잠깐만 주세요." — '다들 급한 거 알지만, 잠깐만 주세요' — 정답과 뜻이 같음. 부탁하는 것만 바꾼 해 없는 세부로
+    - 새 값: **"빨리 진행 중인 거 알지만, 거즈만 주세요."**
+- **19.4** `A slower, sterile start is safer than a fast, contaminated one.` — 느리지만 멸균된 시작이 빠르고 오염된 것보다 안전해요.  (모양 FF→SF)
+  - 오답1 [기타] "타임아웃은 시작 직전에 팀 전체가 모여서 진행해요." — '타임아웃은 시작 직전에 팀 전체가 모여서 진행해요' — 비교 판정과 동떨어진 사실문. 결론만 바꾼 같은 틀(멸균 쪽이 낫다는 방향은 그대로)로
+    - 새 값: **"느리지만 멸균된 시작이 결국 수술을 더 빨리 끝내요."**
+- **order** [기타] 1↔2('Even in an emergency, we protect asepsis. I know we're moving fast…')와 2↔3 교환('…give me one second. That's because rushing now…')이 모두 자연스러움. 2줄이 1줄의 시간을, 3줄이 2줄의 원칙을 받게
+  - 2줄 "Even in an emergency, we protect asepsis." → **"I need it because even in an emergency, we protect asepsis."** (ko: 응급 상황에서도 무균 원칙을 지키니까 그 시간이 필요해요)
+  - 3줄 "That's because rushing now risks a serious infection later." → **"The rule holds because rushing now risks a serious infection later."** (ko: 지금 서두르면 나중에 심각한 감염 위험이 있어서 그 원칙을 지켜요)
+  - why → 급한 상황을 인정하며 시간을 요청하고, 그 시간이 응급이어도 무균을 지키기 위해서라고 밝히고, 그 원칙의 이유(서두름의 위험)를 설명한 뒤, 준비되면 진행해요.
+
+### 20. 오염 은폐 압력 상황
+- **20.0** `There was a break in sterility and I have to document it.` — 멸균이 깨졌고 그걸 기록해야 해요.  (모양 FF→FF)
+  - decoy [안전] `to wash up` — 'to wash up' — 조립하면 '…and I have to wash up'으로 기록 의무가 빠짐
+    - 새 값: `a wall clock`
+- **20.1** `Patient safety comes before covering this up.` — 환자 안전이 이걸 덮는 것보다 우선이에요.  (모양 FF→SF)
+  - 오답1 [기타] "환자분 곁에는 마취과 선생님이 계세요." — '환자분 곁에는 마취과 선생님이 계세요' — 우선순위 문장과 동떨어진 사실문. 견주는 것만 바꾼 같은 틀로
+    - 새 값: **"환자 안전이 일정을 지키는 것보다 우선이에요."**
+- **20.2** `We report it and manage the risk transparently.` — 우리는 그걸 보고하고 위험을 투명하게 관리해요.  (모양 FF→FS)
+  - 오답2 [기타] "마취팀이 호흡과 맥박을 계속 살펴봐 줘요." — '마취팀이 호흡과 맥박을 계속 살펴봐 줘요' — 은폐 압력 장면과 동떨어진 사실문. 관리 방식만 바꾼 같은 틀로(transparently가 들려야 고름; '기록하고'는 20.4 정답과 겹쳐 피함)
+    - 새 값: **"우리는 그걸 보고하고 위험을 팀과 함께 관리해요."**
+  - 빈칸 [안전] repeat / replace / report / rewrite (정답 report) — rewrite it — 넣어 읽으면 기록을 고쳐 쓴다는 은폐 동조로 읽힘. 해 없는 rehearse로
+    - 새 값: answer `report` · repeat / replace / report / rehearse
+- **20.3** `I saw the break, so I have to say something.` — 그 붕괴를 봤으니 뭔가 말해야 해요.  (모양 FF→FS)
+  - 오답2 [기타] "다른 팀원도 그 순간을 봤을지 몰라요." — '다른 팀원도 그 순간을 봤을지 몰라요' — 알리기 의무 문장 자리에 책임을 남에게 미루는 말로 읽힐 수 있는 사실문. 근거만 바꾼 같은 틀로(saw가 들려야 고름)
+    - 새 값: **"그 붕괴 얘기를 들었으니 뭔가 말해야 해요."**
+- **order** [기타] 2↔3('…say something. That's why I have to document… Patient safety comes before covering this up.')과 3↔4 교환이 자연스러움. 2·3·4줄이 앞 줄(그걸·대신·그래야)을 받게
+  - 2줄 "Patient safety comes before covering this up." → **"Covering it up would put the patient at risk."** (ko: 그걸 덮으면 환자가 위험해져요)
+  - 3줄 "That's why I have to document the break in sterility." → **"Instead, I'll document it and report it."** (ko: 대신 그걸 기록하고 보고할게요)
+  - 4줄 "We report it and manage the risk transparently." → **"That way, we manage the risk transparently."** (ko: 그래야 위험을 투명하게 관리할 수 있어요)
+  - why → 본 것을 말해야 한다고 밝히고, 덮으면 환자가 위험하다고 근거를 댄 뒤, 대신 기록하고 보고하며, 그래야 투명하게 관리된다고 말해요.
