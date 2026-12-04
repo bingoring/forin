@@ -120,3 +120,16 @@
   6. 2.0 ko — 통과(주제 단어 w-pack의 뜻이 「멸균 팩」)
   7. 뉘앙스 10·1 who — 통과(역할 모순 아님, 상황 10 답과 무관). 상황 10 답에 따라 함께 바뀔 곳: 장면 1, slider 10 cue·why, 10.3, order 10 줄 2
 - 반영 뒤: 주제 검사 통과·경고 0, keyPhrase 63/63, changes 116.
+
+## 결과 검토 오너 답 반영과 재확인 (2026-12-04, Fable — 상황 10)
+
+- 오너 답(2026-12-04 「추천대로·묶음 11 시작」, 중재자 경유): §5의 상황 10 평상복 전제를 이번 PR에서 고친다. persona를 「수술복은 입었지만 스크럽하지 않은 견학자」로, keyPhrase 10.0~10.2는 두고 비keyPhrase 10.3·slider 10·context 10·1 장면 1·order 10 줄 2와 그 오답을 맞춘 뒤 다른 모델로 재확인한다. tagline 17은 후속(7·9·18·20과 함께).
+- 메인 세션이 쓴 값(`or/_owner_or-sterile-field.py`, seed `or/seed-or-sterile-field-r2.yaml`): 10.3 `Unscrubbed observers can't come this close to the field.`(리뷰어 제안 `Unscrubbed visitors …`와 달리, 단어 은행에 있는 w-observer를 태그하려고 observers), ko·chunks·words·why·오답, −w-street·w-close 예문, slider 10 cue·why, context 10·1 장면 1 who·en, order 10 줄 2, persona.sub 「수술복 차림 견학자」.
+- 재확인(Fable, 작성자와 다른 모델, 읽기만 함, 사실 판정은 모두 기억 — AORN 원문 미확인): **조건부 통과** — 환자 안전을 해치는 값과 사실 오류는 없고, 평상복 전제는 문자열로 지워졌다.
+  - [MEDIUM] context 10·1 장면 1(ok)이 된 `Unscrubbed observers…`가 같은 카드의 why 「전문어보다 쉬운 말로」와 부딪힌다. 상대는 수술복을 입고 있어 `unscrubbed`를 「스크럽복을 안 입은」으로 듣고 자기는 해당 없다고 여길 수 있다. 제안 (가) 10.3·장면 1을 2인칭 `You're not scrubbed in, so you can't come this close to the field.`로(오답 다시 씀, order 줄 2도), (나) 문장은 두고 context why만 맞춤. **반영: (나)** — 오너가 승인한 문형 안에서 고칠 수 있고 재확인자 값을 그대로 쓸 수 있어서. why 「뜻은 셋 다 '가까이'예요. 견학 온 사람에게는 위험 구역을 길게 설명하기보다, 규칙 한마디와 함께 어디까지 올 수 있는지 짧게 말해요.」 (가)와 scrubs/scrubbed 혼동은 후속 후보로 넘김(README OR 묶음 10).
+  - [LOW] 10.3 tag 「복장 기준」 — 평상복 전제의 마지막 흔적. **반영:** 「접근 규칙」.
+  - [LOW] 10.3 오답① 「참관자도 수술 내내 마스크를 계속 쓰고 있어야 해요.」 — 틀이 정답과 달라 모양만으로 걸러지고 바꾼 자리가 en에서 들리지 않는다. **반영:** 「스크럽하지 않은 참관자는 마취기에 이렇게 가까이 올 수 없어요.」(27자/정답 26, 거짓 규칙, 따라 해도 해가 없음).
+  - [LOW] 10.3 오답②·ko의 「스크럽하지 않은」 중의성 — 새 전제에서 오답②는 거짓 규칙이 맞고 why 첫 문장이 구분을 풀어 주므로 그대로 둠((가)를 택하면 함께 사라짐).
+  - NIT: persona.sub에 오너 표현의 「스크럽하지 않은」이 빠짐 → **반영:** 오너 표현 그대로(`or/seed-or-sterile-field-r3.yaml`, persona.sub에는 길이 관례가 없음 — 다른 부서에 60자 넘는 값도 있음). 그대로 둔 NIT: 견학자·참관자·visitor·observers가 섞임(w-observer cue가 묶어 줌), `unscrubbed`에 단어 카드 없음(V3 충족), slider 10 why 첫 절이 10.3 why와 비슷함, 오답 쪽의 나가기·입구 낱말 쏠림(바뀌지 않은 값 — decoy 일괄 정비 후보).
+  - 통과로 판정한 것: 10.3 why의 사실, 3인칭 규칙문(흔한 완곡, 무례하지 않음), tagline 10, keyPhrase 10.0~10.2(새 전제에서 사실과 달라지거나 위험해진 것 없음), 10.4·swap 10·2, 10.3 빈칸(field만 맞음)·decoy `to the entrance`(위험하거나 ko에 맞는 조립 없음), slider 10, context 10·1 장면 2·3(`non-sterile attire`는 수술복에도 사실), order 10 인접 교환 셋 모두 막힘, 단어 은행(w-observer 태그, w-street 참조 없음, w-close 예문), 정본 일치.
+- 반영 뒤: 주제 검사 통과, keyPhrase 63/63, changes 119(세 값 모두 V16 필드 아님), 정본에서 바뀐 것은 상황 10뿐.
