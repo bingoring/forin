@@ -1,0 +1,1827 @@
+
+######## S0 앙와위 정렬 | role=colleague persona=Rachel Owens/순회간호사/neutral acuity=routine
+   tagline: Let's get him supine and lined up straight before we drape. | brief: 앙와위에서 환자를 바르게 정렬하세요.
+   keyPhrases: ["Let's make sure his spine is in neutral alignment.", 'Head, shoulders, and hips all lined up straight?', "Check that his heels aren't hanging off the edge."]
+[0.0] Let's make sure his spine is in neutral alignment.  || 척추가 중립 정렬 상태인지 확인할게요. (17)  tag=정렬 확인 icon=magnify  kind=PF
+     D1: 중립 정렬 상태를 확인할 곳으로 옮길게요. (18)
+     D2: 척추 정렬은 자세에 따라 틀어져요. (15)
+     why: make sure로 확인을 앞에 두고, neutral alignment를 목표 상태 한 덩어리로 말해요.
+     B  Let's make sure his spine is in [flexed] alignment.
+     B* Let's make sure his spine is in [neutral] alignment.
+     B  Let's make sure his spine is in [rotated] alignment.
+     B  Let's make sure his spine is in [tilted] alignment.
+     chunks: Let's make sure / his spine / is in neutral / alignment / .   decoy=<his pelvis>
+       ~0: HIS PELVIS his spine is in neutral alignment .
+       ~1: Let's make sure HIS PELVIS is in neutral alignment .
+       ~2: Let's make sure his spine HIS PELVIS alignment .
+       ~3: Let's make sure his spine is in neutral HIS PELVIS .
+[0.1] Head, shoulders, and hips all lined up straight?  || 머리, 어깨, 엉덩이가 다 일직선으로 맞춰졌나요? (22)  tag=정렬 질문 icon=compass  kind=QF
+     D1: 머리, 어깨, 엉덩이가 다 일직선인지 발치에서 보셨어요? (25)
+     D2: 머리와 어깨와 엉덩이는 정렬의 기준점이 돼요. (20)
+     why: 끝을 올려 상태를 묻는 짧은 구어예요. 동사 없이 나열만 해도 정렬을 확인하는 말로 통해요.
+     B* Head, [shoulders], and hips all lined up straight?
+     B  Head, [knees], and hips all lined up straight?
+     B  Head, [ankles], and hips all lined up straight?
+     B  Head, [elbows], and hips all lined up straight?
+     chunks: Head, shoulders, and hips / all lined up / straight / ?   decoy=<with the pillow>
+       ~0: WITH THE PILLOW all lined up straight ?
+       ~1: Head, shoulders, and hips WITH THE PILLOW straight ?
+       ~2: Head, shoulders, and hips all lined up WITH THE PILLOW ?
+[0.2] Check that his heels aren't hanging off the edge.  || 발꿈치가 침대 가장자리에 걸쳐 있지 않은지 확인하세요. (24)  tag=발꿈치 확인 icon=check  kind=PF
+     D1: 발꿈치를 확인할 침대 끝쪽으로 먼저 가 보세요. (20)
+     D2: 침대 가장자리에 걸친 발꿈치는 압박을 더 받아요. (21)
+     why: Check that으로 확인할 내용을 절 하나에 담았어요. aren't hanging off는 걸쳐 있는 상태를 부정으로 확인하는 꼴이에요.
+     B  Check that his heels aren't hanging off the [rail].
+     B  Check that his heels aren't hanging off the [cart].
+     B* Check that his heels aren't hanging off the [edge].
+     B  Check that his heels aren't hanging off the [pad].
+     chunks: Check / that his heels / aren't hanging off / the edge / .   decoy=<off the stretcher>
+       ~0: OFF THE STRETCHER that his heels aren't hanging off the edge .
+       ~1: Check OFF THE STRETCHER aren't hanging off the edge .
+       ~2: Check that his heels OFF THE STRETCHER the edge .
+       ~3: Check that his heels aren't hanging off OFF THE STRETCHER .
+[0.3] Let's get him positioned supine before we drape.  || 수술포를 덮기 전에 앙와위 자세부터 잡을게요. (20)  tag=자세 잡기 icon=hospital  kind=PF
+     D1: 앙와위 자세를 잡을 인원부터 모을게요. (17)
+     D2: 수술포를 덮은 뒤에는 자세를 고치기 어려워요. (20)
+     why: before we drape가 순서를 정해요. 수술포를 덮고 나면 자세를 고치기 어려우니 먼저 잡아요.
+     B  Let's get him positioned [prone] before we drape.
+     B  Let's get him positioned [lateral] before we drape.
+     B  Let's get him positioned [upright] before we drape.
+     B* Let's get him positioned [supine] before we drape.
+     chunks: Let's get him / positioned supine / before we drape / .   decoy=<before we scrub>
+       ~0: BEFORE WE SCRUB positioned supine before we drape .
+       ~1: Let's get him BEFORE WE SCRUB before we drape .
+       ~2: Let's get him positioned supine BEFORE WE SCRUB .
+[0.4] Can you confirm his arms are resting at his sides?  || 팔이 양옆에 잘 놓여 있는지 확인해 주시겠어요? (20)  tag=확인 요청 icon=handshake2  kind=QF
+     D1: 팔이 양옆에 잘 놓여 있는지 직접 보셨어요? (18)
+     D2: 양옆에 놓인 팔에도 눌림이 생길 때가 있어요. (19)
+     why: Can you…?로 지시 대신 부탁으로 건네요. 순회간호사와 테크가 서로 확인을 맡길 때 쓰는 부드러운 꼴이에요.
+     B  Can you confirm his arms are [stretching] at his sides?
+     B  Can you confirm his arms are [folding] at his sides?
+     B  Can you confirm his arms are [lifting] at his sides?
+     B* Can you confirm his arms are [resting] at his sides?
+     chunks: Can you confirm / his arms / are resting / at his sides / ?   decoy=<across his chest>
+       ~0: ACROSS HIS CHEST his arms are resting at his sides ?
+       ~1: Can you confirm ACROSS HIS CHEST are resting at his sides ?
+       ~2: Can you confirm his arms ACROSS HIS CHEST at his sides ?
+       ~3: Can you confirm his arms are resting ACROSS HIS CHEST ?
+[0.5] I'll check that his head is centered on the table.  || 머리가 수술대 중앙에 있는지 확인할게요. (18)  tag=위치 확인 icon=magnify  kind=PF
+     D1: 머리가 중앙에 있는지 확인할 조명부터 켤게요. (20)
+     D2: 수술대 중앙선이 머리 정렬의 기준이 돼요. (18)
+     why: I'll로 내가 직접 보겠다고 말해 두면 곁의 동료가 같은 확인을 되풀이하지 않아도 돼요.
+     B  I'll check that his head is [strapped] on the table.
+     B* I'll check that his head is [centered] on the table.
+     B  I'll check that his head is [tucked] on the table.
+     B  I'll check that his head is [covered] on the table.
+     chunks: I'll check / that his head / is centered / on the table / .   decoy=<on the pillow>
+       ~0: ON THE PILLOW that his head is centered on the table .
+       ~1: I'll check ON THE PILLOW is centered on the table .
+       ~2: I'll check that his head ON THE PILLOW on the table .
+       ~3: I'll check that his head is centered ON THE PILLOW .
+  ORDER ko=앙와위 정렬 4문장 순서 | tag=대화 흐름 | why=자세를 먼저 잡고, 정렬을 확인하고, 가장자리와 발꿈치를 본 뒤, 모두 맞으면 수술포를 덮어요. 앞 줄의 결과가 뒷줄의 전제예요.
+    1. Let's get him positioned supine before we drape.  (수술포를 덮기 전에 앙와위 자세부터 잡을게요/자세/hospital)
+    2. Are his head, shoulders, and hips lined up straight?  (머리, 어깨, 엉덩이가 일직선인가요/정렬/compass)
+    3. Good. Now check that his heels aren't hanging off the edge.  (좋아요. 이제 발꿈치가 가장자리에 걸쳐 있지 않은지 확인하세요/발꿈치/check)
+    4. Once all of that looks right, we can drape.  (그게 다 맞으면 수술포를 덮어도 돼요/덮기/shield)
+    swap12: Are his head, shoulders, and hips lined up straight? | Let's get him positioned supine before we drape. | Good. Now check that his heels aren't hanging off the edge. | Once all of that looks right, we can drape.
+    swap23: Let's get him positioned supine before we drape. | Good. Now check that his heels aren't hanging off the edge. | Are his head, shoulders, and hips lined up straight? | Once all of that looks right, we can drape.
+    swap34: Let's get him positioned supine before we drape. | Are his head, shoulders, and hips lined up straight? | Once all of that looks right, we can drape. | Good. Now check that his heels aren't hanging off the edge.
+
+######## S1 안전대 고정 적용 | role=colleague persona=Tyler Brooks/수술 테크/neutral acuity=routine
+   tagline: I'll place the safety strap two fingers above the knees — can you hold his leg? | brief: 안전대를 적절한 위치에 적용하세요.
+   keyPhrases: ['The safety strap goes about two inches above the knees.', "Make sure it's snug but not too tight.", 'Can you slip two fingers under the strap?']
+[1.0] The safety strap goes about two inches above the knees.  || 안전대는 무릎 위 약 2인치 되는 곳에 채웁니다. (20)  tag=안전대 위치 icon=shield  kind=PF
+     D1: 안전대를 채울 무릎 위 지점을 표시합니다. (18)
+     D2: 안전대는 다리가 밀리지 않게 잡아 둡니다. (18)
+     why: about으로 대략의 위치를 말해요. 실제 위치와 조임은 기관 지침과 수술팀 판단을 따라요.
+     B  The safety [cuff] goes about two inches above the knees.
+     B* The safety [strap] goes about two inches above the knees.
+     B  The safety [drape] goes about two inches above the knees.
+     B  The safety [pillow] goes about two inches above the knees.
+     chunks: The safety strap / goes about / two inches / above the knees / .   decoy=<on his chest>
+       ~0: ON HIS CHEST goes about two inches above the knees .
+       ~1: The safety strap ON HIS CHEST two inches above the knees .
+       ~2: The safety strap goes about ON HIS CHEST above the knees .
+       ~3: The safety strap goes about two inches ON HIS CHEST .
+[1.1] Make sure it's snug but not too tight.  || 꼭 맞게, 너무 조이지는 않게 해 주세요. (17)  tag=조임 확인 icon=check  kind=FF
+     D1: 너무 조이면 다리 순환을 방해해요. (15)
+     D2: 느슨하면 고정 효과가 떨어져요. (14)
+     why: snug but not too tight처럼 두 형용사를 but으로 묶어 너무 느슨해도 너무 조여도 안 된다는 균형을 말해요.
+     B  Make sure it's [tidy] but not too tight.
+     B  Make sure it's [dry] but not too tight.
+     B* Make sure it's [snug] but not too tight.
+     B  Make sure it's [sterile] but not too tight.
+     chunks: Make sure / it's snug / but not too tight / .   decoy=<right now>
+       ~0: RIGHT NOW it's snug but not too tight .
+       ~1: Make sure RIGHT NOW but not too tight .
+       ~2: Make sure it's snug RIGHT NOW .
+[1.2] Can you slip two fingers under the strap?  || 안전대 밑으로 손가락 두 개가 들어가나요? (18)  tag=여유 질문 icon=magnify  kind=QQ
+     D1: 안전대를 손으로 눌러 조임을 보셨어요? (17)
+     D2: 안전대 밑으로 시트가 구겨져 들어갔나요? (18)
+     why: 손가락이 들어가는지를 직접 묻는 질문이라, 조임을 느낌이 아니라 확인 동작으로 바꿔 줘요. 얼마나 여유가 맞는지는 기관 지침을 따라요.
+     B  Can you [fold] two fingers under the strap?
+     B* Can you [slip] two fingers under the strap?
+     B  Can you [pull] two fingers under the strap?
+     B  Can you [bend] two fingers under the strap?
+     chunks: Can you slip / two fingers / under the strap / ?   decoy=<over the strap>
+       ~0: OVER THE STRAP two fingers under the strap ?
+       ~1: Can you slip OVER THE STRAP under the strap ?
+       ~2: Can you slip two fingers OVER THE STRAP ?
+[1.3] I'll place the safety strap two fingers above the knees — can you hold his leg?  || 무릎 위 손가락 두 마디쯤에 안전대를 채울게요 — 다리 좀 잡아 주시겠어요? (31)  tag=안전대 채우기 icon=handshake2  kind=DD
+     D1: 무릎 위 손가락 두 마디쯤에 안전대를 채울게요 — 베개 좀 건네 주시겠어요? (31)
+     D2: 무릎 위 손가락 두 마디쯤에 안전대를 채울게요 — 장갑 좀 건네 주시겠어요? (31)
+     why: — can you hold his leg?로 내 행동을 말한 뒤 곧바로 도움을 청해요. 한 사람은 다리를 잡고 한 사람은 채워요.
+     B  I'll [wash] the safety strap two fingers above the knees — can you hold his leg?
+     B  I'll [cut] the safety strap two fingers above the knees — can you hold his leg?
+     B  I'll [order] the safety strap two fingers above the knees — can you hold his leg?
+     B* I'll [place] the safety strap two fingers above the knees — can you hold his leg?
+     chunks: I'll place / the safety strap / two fingers above the knees / — can you hold / his leg / ?   decoy=<the second strap>
+       ~0: THE SECOND STRAP the safety strap two fingers above the knees — can you hold his leg ?
+       ~1: I'll place THE SECOND STRAP two fingers above the knees — can you hold his leg ?
+       ~2: I'll place the safety strap THE SECOND STRAP — can you hold his leg ?
+       ~3: I'll place the safety strap two fingers above the knees THE SECOND STRAP his leg ?
+       ~4: I'll place the safety strap two fingers above the knees — can you hold THE SECOND STRAP ?
+[1.4] Let's double-check the strap isn't pressing on his skin.  || 안전대가 피부를 누르지 않는지 다시 확인할게요. (21)  tag=다시 확인 icon=redo  kind=PF
+     D1: 피부 상태를 확인할 쪽부터 시트를 접을게요. (19)
+     D2: 안전대 자국은 오래 두면 피부에 남아요. (17)
+     why: double-check에서 double이 이미 한 번 확인했다는 뜻을 담아요. isn't pressing on his skin은 눌림이 없는 상태를 확인하는 꼴이에요.
+     B* Let's double-check the strap isn't pressing on his [skin].
+     B  Let's double-check the strap isn't pressing on his [tube].
+     B  Let's double-check the strap isn't pressing on his [chart].
+     B  Let's double-check the strap isn't pressing on his [wrist].
+     chunks: Let's double-check / the strap / isn't pressing / on his skin / .   decoy=<on the table>
+       ~0: ON THE TABLE the strap isn't pressing on his skin .
+       ~1: Let's double-check ON THE TABLE isn't pressing on his skin .
+       ~2: Let's double-check the strap ON THE TABLE on his skin .
+       ~3: Let's double-check the strap isn't pressing ON THE TABLE .
+[1.5] I'll check the strap again once the legs are positioned.  || 다리 자세가 잡히면 안전대를 다시 확인할게요. (20)  tag=재확인 약속 icon=calendar  kind=PF
+     D1: 다리 자세가 잡히면 안전대를 확인할 자리부터 비울게요. (24)
+     D2: 다리 자세가 바뀌면 안전대 조임도 달라져요. (19)
+     why: once the legs are positioned로 다리 자세가 달라지는 시점을 기준으로 삼아요. 자세가 바뀌면 안전대 상태도 달라질 수 있어서예요.
+     B* I'll check the [strap] again once the legs are positioned.
+     B  I'll check the [cuff] again once the legs are positioned.
+     B  I'll check the [pillow] again once the legs are positioned.
+     B  I'll check the [pad] again once the legs are positioned.
+     chunks: I'll check / the strap again / once the legs / are positioned / .   decoy=<before the drape>
+       ~0: BEFORE THE DRAPE the strap again once the legs are positioned .
+       ~1: I'll check BEFORE THE DRAPE once the legs are positioned .
+       ~2: I'll check the strap again BEFORE THE DRAPE are positioned .
+       ~3: I'll check the strap again once the legs BEFORE THE DRAPE .
+  ORDER ko=안전대 적용 4문장 순서 | tag=대화 흐름 | why=먼저 채울 위치를 말하며 도움을 청하고, 채운 뒤 조임을 보고, 피부 눌림을 확인한 다음, 다리 자세가 바뀌면 다시 확인해요.
+    1. I'll place the strap above the knees — can you hold his leg?  (무릎 위에 안전대를 채울게요, 다리 좀 잡아 주시겠어요/채우기/handshake2)
+    2. Can you slip two fingers under it?  (그 밑으로 손가락 두 개가 들어가나요/여유/magnify)
+    3. Good. Let's make sure it isn't pressing on his skin.  (좋아요. 피부를 누르지 않는지 확인해요/피부/check)
+    4. I'll check it again once the legs are positioned.  (다리 자세가 잡히면 다시 확인할게요/재확인/redo)
+    swap12: Can you slip two fingers under it? | I'll place the strap above the knees — can you hold his leg? | Good. Let's make sure it isn't pressing on his skin. | I'll check it again once the legs are positioned.
+    swap23: I'll place the strap above the knees — can you hold his leg? | Good. Let's make sure it isn't pressing on his skin. | Can you slip two fingers under it? | I'll check it again once the legs are positioned.
+    swap34: I'll place the strap above the knees — can you hold his leg? | Can you slip two fingers under it? | I'll check it again once the legs are positioned. | Good. Let's make sure it isn't pressing on his skin.
+
+######## S2 팔 받침대 각도 | role=colleague persona=Monica Reed/순회간호사/neutral acuity=routine
+   tagline: Let's keep his arm boards under ninety degrees to protect the brachial plexus. | brief: 팔 받침대 각도를 90도 이내로 유지하세요.
+   keyPhrases: ['Keep the arm abducted less than ninety degrees.', 'Palm up, so the arm is in a neutral position.', 'That protects the brachial plexus from stretch.']
+[2.0] Keep the arm abducted less than ninety degrees.  || 팔은 90도 미만으로만 벌려 주세요. (16)  tag=각도 제한 icon=compass  kind=FF
+     D1: 팔을 너무 벌리면 신경이 당겨져요. (15)
+     D2: 팔이 닿는 면에는 패딩을 덧대요. (14)
+     why: only 없이도 less than이 상한을 한정해요. 정확한 한계는 기관 지침과 수술팀 판단을 따라요.
+     B  Keep the [leg] abducted less than ninety degrees.
+     B* Keep the [arm] abducted less than ninety degrees.
+     B  Keep the [knee] abducted less than ninety degrees.
+     B  Keep the [neck] abducted less than ninety degrees.
+     chunks: Keep the arm / abducted / less than ninety degrees / .   decoy=<on the board>
+       ~0: ON THE BOARD abducted less than ninety degrees .
+       ~1: Keep the arm ON THE BOARD less than ninety degrees .
+       ~2: Keep the arm abducted ON THE BOARD .
+[2.1] Palm up, so the arm is in a neutral position.  || 손바닥을 위로 해서 팔이 중립 자세가 되게 하세요. (21)  tag=손바닥 방향 icon=pushpin  kind=FF
+     D1: 중립 자세로 두면 신경에 걸리는 당김이 줄어요. (20)
+     D2: 올려 둔 팔도 시간이 가면 차츰 늘어져요. (17)
+     why: Palm up처럼 동사 없이 방향부터 말하면 구령처럼 짧게 전해져요. so가 그 자세의 목적을 뒤에 이어 줘요.
+     B* Palm up, so the arm is in a [neutral] position.
+     B  Palm up, so the arm is in a [folded] position.
+     B  Palm up, so the arm is in a [crossed] position.
+     B  Palm up, so the arm is in a [raised] position.
+     chunks: Palm up, / so the arm / is in a neutral / position / .   decoy=<at his side>
+       ~0: AT HIS SIDE so the arm is in a neutral position .
+       ~1: Palm up, AT HIS SIDE is in a neutral position .
+       ~2: Palm up, so the arm AT HIS SIDE position .
+       ~3: Palm up, so the arm is in a neutral AT HIS SIDE .
+[2.2] That protects the brachial plexus from stretch.  || 그래야 상완신경총이 늘어나지 않게 보호돼요. (20)  tag=이유 설명 icon=shield  kind=TF
+     D1: 그래야 팔이 한쪽으로 기울지 않게 고정돼요. (19)
+     D2: 상완신경총은 목에서 팔로 이어져 내려가요. (19)
+     why: That이 앞 문장의 내용을 받고 protects가 목적을 말해요. from stretch로 막으려는 위험을 짚어요.
+     B  That [checks] the brachial plexus from stretch.
+     B  That [exposes] the brachial plexus from stretch.
+     B  That [measures] the brachial plexus from stretch.
+     B* That [protects] the brachial plexus from stretch.
+     chunks: That protects / the brachial plexus / from stretch / .   decoy=<from the rail>
+       ~0: FROM THE RAIL the brachial plexus from stretch .
+       ~1: That protects FROM THE RAIL from stretch .
+       ~2: That protects the brachial plexus FROM THE RAIL .
+[2.3] Let's keep his arm boards under ninety degrees to protect the brachial plexus.  || 상완신경총을 보호하려면 팔 받침대를 90도 이내로 유지할게요. (28)  tag=각도 유지 icon=shield  kind=DF
+     D1: 상완신경총을 보호하려면 팔 받침대에 패딩을 한 겹 더 댈게요. (26)
+     D2: 팔도 높이 벌릴수록 상완신경총이 더 팽팽하게 당겨져요. (24)
+     why: to protect 뒤에 보호할 대상을 이어 목적을 밝혀요. under는 정해진 한계를 넘지 않게 유지한다는 뜻이에요.
+     B  Let's keep his arm boards under ninety degrees to [weigh] the brachial plexus.
+     B* Let's keep his arm boards under ninety degrees to [protect] the brachial plexus.
+     B  Let's keep his arm boards under ninety degrees to [scan] the brachial plexus.
+     B  Let's keep his arm boards under ninety degrees to [trim] the brachial plexus.
+     chunks: Let's keep / his arm boards / under ninety degrees / to protect / the brachial plexus / .   decoy=<on the side>
+       ~0: ON THE SIDE his arm boards under ninety degrees to protect the brachial plexus .
+       ~1: Let's keep ON THE SIDE under ninety degrees to protect the brachial plexus .
+       ~2: Let's keep his arm boards ON THE SIDE to protect the brachial plexus .
+       ~3: Let's keep his arm boards under ninety degrees ON THE SIDE the brachial plexus .
+       ~4: Let's keep his arm boards under ninety degrees to protect ON THE SIDE .
+[2.4] Let's check the angle before we secure the strap.  || 끈을 고정하기 전에 각도부터 확인할게요. (18)  tag=각도 점검 icon=magnify  kind=PF
+     D1: 끈을 고정하기 전에 각도를 볼 높이부터 잡을게요. (21)
+     D2: 고정한 뒤에는 각도를 바꾸기 번거로워요. (18)
+     why: before we secure로 끈을 고정하기 전이라는 순서를 정해요. 고정한 뒤에는 각도를 바꾸기 번거로워요.
+     B  Let's check the [weight] before we secure the strap.
+     B  Let's check the [color] before we secure the strap.
+     B  Let's check the [length] before we secure the strap.
+     B* Let's check the [angle] before we secure the strap.
+     chunks: Let's check / the angle / before we secure / the strap / .   decoy=<the height>
+       ~0: THE HEIGHT the angle before we secure the strap .
+       ~1: Let's check THE HEIGHT before we secure the strap .
+       ~2: Let's check the angle THE HEIGHT the strap .
+       ~3: Let's check the angle before we secure THE HEIGHT .
+[2.5] If his arm slips past ninety degrees, bring it back to neutral.  || 팔이 90도를 넘어가면 다시 중립 자세로 돌려 주세요. (23)  tag=각도 복귀 icon=redo  kind=FF
+     D1: 각도가 넘어가면 팔의 신경도 같이 늘어나요. (19)
+     D2: 수술대 끝쪽에서 팔이 바깥으로 떨어지는 일도 있어요. (23)
+     why: If로 조건을 먼저 말하고 bring it back으로 되돌리는 동작을 이어요. past는 기준선을 지나쳤다는 뜻이에요.
+     B  If his arm slips past ninety degrees, bring it [up] to neutral.
+     B* If his arm slips past ninety degrees, bring it [back] to neutral.
+     B  If his arm slips past ninety degrees, bring it [out] to neutral.
+     B  If his arm slips past ninety degrees, bring it [away] to neutral.
+     chunks: If his arm slips / past ninety degrees, / bring it back / to neutral / .   decoy=<to the side>
+       ~0: TO THE SIDE past ninety degrees, bring it back to neutral .
+       ~1: If his arm slips TO THE SIDE bring it back to neutral .
+       ~2: If his arm slips past ninety degrees, TO THE SIDE to neutral .
+       ~3: If his arm slips past ninety degrees, bring it back TO THE SIDE .
+  ORDER ko=팔 받침대 각도 4문장 순서 | tag=대화 흐름 | why=각도 기준을 먼저 말하고, 그 팔을 손바닥 위로 두고, 끈을 고정하기 전에 각도를 확인한 뒤, 밀리면 되돌려요.
+    1. Keep the arm abducted less than ninety degrees.  (팔은 90도 미만으로만 벌려 주세요/기준/compass)
+    2. Keep it palm up, so the arm is in a neutral position.  (손바닥을 위로 둬서 팔이 중립 자세가 되게 하세요/자세/pushpin)
+    3. With the arm like that, let's check the angle before we secure the strap.  (팔이 그 상태면 끈을 고정하기 전에 각도를 확인할게요/확인/magnify)
+    4. If it slips past that angle, bring it back to neutral.  (그 각도를 넘어 밀리면 다시 중립으로 돌려 주세요/복귀/redo)
+    swap12: Keep it palm up, so the arm is in a neutral position. | Keep the arm abducted less than ninety degrees. | With the arm like that, let's check the angle before we secure the strap. | If it slips past that angle, bring it back to neutral.
+    swap23: Keep the arm abducted less than ninety degrees. | With the arm like that, let's check the angle before we secure the strap. | Keep it palm up, so the arm is in a neutral position. | If it slips past that angle, bring it back to neutral.
+    swap34: Keep the arm abducted less than ninety degrees. | Keep it palm up, so the arm is in a neutral position. | If it slips past that angle, bring it back to neutral. | With the arm like that, let's check the angle before we secure the strap.
+
+######## S3 발꿈치 압력 완화 | role=colleague persona=Chris Donovan/수술 테크/neutral acuity=routine
+   tagline: Let's float his heels on a pillow so they're off the table completely. | brief: 발꿈치의 압력을 완화하도록 패딩하세요.
+   keyPhrases: ["Let's float the heels off the mattress.", 'Place a pillow under the calves, not the heels.', "Check that there's no pressure on the bony points."]
+[3.0] Let's float the heels off the mattress.  || 발꿈치를 매트리스에서 완전히 띄울게요. (18)  tag=발꿈치 띄우기 icon=shield  kind=PF
+     D1: 발꿈치를 완전히 띄울 베개부터 챙겨 올게요. (19)
+     D2: 눌린 발꿈치는 피부가 금세 상해요. (15)
+     why: float는 닿지 않게 가볍게 띄운다는 느낌의 동사예요. off the mattress가 목표 상태를 말해요.
+     B* Let's float the [heels] off the mattress.
+     B  Let's float the [toes] off the mattress.
+     B  Let's float the [knees] off the mattress.
+     B  Let's float the [elbows] off the mattress.
+     chunks: Let's float / the heels / off the mattress / .   decoy=<off the pillow>
+       ~0: OFF THE PILLOW the heels off the mattress .
+       ~1: Let's float OFF THE PILLOW off the mattress .
+       ~2: Let's float the heels OFF THE PILLOW .
+[3.1] Place a pillow under the calves, not the heels.  || 베개는 발꿈치가 아니라 종아리 밑에 받쳐 주세요. (21)  tag=베개 위치 icon=hospital  kind=PF
+     D1: 베개를 받칠 종아리 밑 자리부터 비워 주세요. (19)
+     D2: 종아리 밑 베개는 발꿈치가 뜨게 도와줘요. (18)
+     why: A, not B로 놓을 곳과 피할 곳을 한 번에 말해요. 헷갈리기 쉬운 자리를 콕 집어 알려 줘요.
+     B  Place a pillow under the [thighs], not the heels.
+     B  Place a pillow under the [ankles], not the heels.
+     B  Place a pillow under the [shins], not the heels.
+     B* Place a pillow under the [calves], not the heels.
+     chunks: Place / a pillow / under the calves, / not the heels / .   decoy=<next to him>
+       ~0: NEXT TO HIM a pillow under the calves, not the heels .
+       ~1: Place NEXT TO HIM under the calves, not the heels .
+       ~2: Place a pillow NEXT TO HIM not the heels .
+       ~3: Place a pillow under the calves, NEXT TO HIM .
+[3.2] Check that there's no pressure on the bony points.  || 뼈가 튀어나온 부위에 압력이 없는지 확인하세요. (21)  tag=압력 확인 icon=check  kind=PF
+     D1: 뼈가 튀어나온 부위를 확인할 시트부터 걷으세요. (21)
+     D2: 튀어나온 뼈 부위에는 압력이 한곳에 모여요. (19)
+     why: no pressure처럼 있어서는 안 되는 것을 없음으로 확인하는 꼴이에요. bony points는 뼈가 튀어나온 부위예요.
+     B  Check that there's no pressure on the [sore] points.
+     B  Check that there's no pressure on the [wet] points.
+     B* Check that there's no pressure on the [bony] points.
+     B  Check that there's no pressure on the [dry] points.
+     chunks: Check / that there's / no pressure / on the bony points / .   decoy=<on the monitor>
+       ~0: ON THE MONITOR that there's no pressure on the bony points .
+       ~1: Check ON THE MONITOR no pressure on the bony points .
+       ~2: Check that there's ON THE MONITOR on the bony points .
+       ~3: Check that there's no pressure ON THE MONITOR .
+[3.3] I'll pad the heels so nothing presses against the mattress.  || 발꿈치를 패딩해서 매트리스에 눌리지 않게 할게요. (22)  tag=패딩 약속 icon=handshake2  kind=DF
+     D1: 발꿈치를 패딩해서 시트 끝에 걸리지 않게 할게요. (21)
+     D2: 발꿈치는 매트리스에 닿으면 압력이 걸려요. (19)
+     why: so nothing presses가 패딩의 목적을 결과절로 붙여요. I'll로 내가 하겠다고 말해 같은 일이 겹치지 않아요.
+     B  I'll pad the heels so [no one] presses against the mattress.
+     B* I'll pad the heels so [nothing] presses against the mattress.
+     B  I'll pad the heels so [anyone] presses against the mattress.
+     B  I'll pad the heels so [someone] presses against the mattress.
+     chunks: I'll pad / the heels / so nothing presses / against the mattress / .   decoy=<on the rail>
+       ~0: ON THE RAIL the heels so nothing presses against the mattress .
+       ~1: I'll pad ON THE RAIL so nothing presses against the mattress .
+       ~2: I'll pad the heels ON THE RAIL against the mattress .
+       ~3: I'll pad the heels so nothing presses ON THE RAIL .
+[3.4] Let's check the pressure points again before we drape.  || 수술포를 덮기 전에 압력점을 한 번 더 확인할게요. (21)  tag=압력점 재확인 icon=redo  kind=PF
+     D1: 압력점을 한 번 더 확인할 순서부터 잡을게요. (19)
+     D2: 수술포를 덮고 나면 압력점은 눈에 안 보여요. (19)
+     why: again이 앞서 한 확인을 다시 한다는 뜻을 더하고, before we drape가 마지막 기회를 정해요.
+     B  Let's check the [pulse] points again before we drape.
+     B  Let's check the [entry] points again before we drape.
+     B  Let's check the [pain] points again before we drape.
+     B* Let's check the [pressure] points again before we drape.
+     chunks: Let's check / the pressure points / again / before we drape / .   decoy=<for the count>
+       ~0: FOR THE COUNT the pressure points again before we drape .
+       ~1: Let's check FOR THE COUNT again before we drape .
+       ~2: Let's check the pressure points FOR THE COUNT before we drape .
+       ~3: Let's check the pressure points again FOR THE COUNT .
+  ORDER ko=발꿈치 압력 완화 4문장 순서 | tag=대화 흐름 | why=발꿈치를 띄우는 목표를 말하고, 그러려고 베개 위치를 정하고, 압력이 없는지 확인하고, 수술포 전에 한 번 더 봐요.
+    1. Let's float the heels off the mattress.  (발꿈치를 매트리스에서 띄울게요/목표/shield)
+    2. To do that, place a pillow under the calves, not the heels.  (그러려면 베개는 발꿈치가 아니라 종아리 밑에 받쳐요/방법/hospital)
+    3. With them floating, check that there's no pressure on the bony points.  (떠 있는 상태에서 뼈 부위에 압력이 없는지 확인해요/확인/check)
+    4. Let's check the pressure points again before we drape.  (수술포 덮기 전에 압력점을 한 번 더 확인해요/재확인/redo)
+    swap12: To do that, place a pillow under the calves, not the heels. | Let's float the heels off the mattress. | With them floating, check that there's no pressure on the bony points. | Let's check the pressure points again before we drape.
+    swap23: Let's float the heels off the mattress. | With them floating, check that there's no pressure on the bony points. | To do that, place a pillow under the calves, not the heels. | Let's check the pressure points again before we drape.
+    swap34: Let's float the heels off the mattress. | To do that, place a pillow under the calves, not the heels. | Let's check the pressure points again before we drape. | With them floating, check that there's no pressure on the bony points.
+
+######## S4 체위 변경 팀 조율 | role=colleague persona=Denise Park/순회간호사/neutral acuity=routine
+   tagline: On my count, we'll roll him together — everybody ready? | brief: 체위 변경 시 팀 이동을 조율하세요.
+   keyPhrases: ["Let's move on my count — one, two, three.", "Who's watching the airway and the lines?", 'Everyone ready before we roll?']
+[4.0] Let's move on my count — one, two, three.  || 제 구령에 맞춰 옮길게요 — 하나, 둘, 셋. (18)  tag=구령 정하기 icon=speaker  kind=PF
+     D1: 제 구령에 맞춰 옮길 자리부터 정해요. (16)
+     D2: 구령은 팀이 동시에 움직이게 해 줘요. (16)
+     why: on my count는 내 구령에 맞춘다는 고정 표현이에요. 숫자를 소리 내어 세면 모두가 같은 순간에 움직여요. 구령을 누가 맡는지는 팀 약속을 따라요.
+     B  Let's [tilt] on my count — one, two, three.
+     B* Let's [move] on my count — one, two, three.
+     B  Let's [lock] on my count — one, two, three.
+     B  Let's [stop] on my count — one, two, three.
+     chunks: Let's move / on my count / — / one, two, three / .   decoy=<to the side>
+       ~0: TO THE SIDE on my count — one, two, three .
+       ~1: Let's move TO THE SIDE — one, two, three .
+       ~2: Let's move on my count TO THE SIDE one, two, three .
+       ~3: Let's move on my count — TO THE SIDE .
+[4.1] Who's watching the airway and the lines?  || 기도랑 라인은 누가 보고 있나요? (14)  tag=담당 질문 icon=speech  kind=QF
+     D1: 기도랑 라인은 몇 분이 보시나요? (14)
+     D2: 라인은 돌릴 때 가장 앞서 당겨져요. (15)
+     why: Who's ...?로 담당을 사람 이름으로 정하게 해요. 기도와 라인을 한 질문에 묶으면 한쪽을 빠뜨리지 않아요.
+     B  Who's watching the [monitor] and the lines?
+     B* Who's watching the [airway] and the lines?
+     B  Who's watching the [stretcher] and the lines?
+     B  Who's watching the [cart] and the lines?
+     chunks: Who's watching / the airway / and the lines / ?   decoy=<the monitor>
+       ~0: THE MONITOR the airway and the lines ?
+       ~1: Who's watching THE MONITOR and the lines ?
+       ~2: Who's watching the airway THE MONITOR ?
+[4.2] Everyone ready before we roll?  || 옮기기 전에 다들 준비되셨나요? (14)  tag=준비 확인 icon=check  kind=QF
+     D1: 옮기기 전에 다들 장갑 끼셨나요? (14)
+     D2: 옮길 때는 여럿이 함께 힘을 써요. (14)
+     why: Everyone ready?는 be동사를 줄여 움직이기 직전에 짧게 묻는 구어예요. before we roll이 시점을 정해요.
+     B  Everyone [quiet] before we roll?
+     B  Everyone [gloved] before we roll?
+     B* Everyone [ready] before we roll?
+     B  Everyone [seated] before we roll?
+     chunks: Everyone ready / before we / roll / ?   decoy=<before the drape>
+       ~0: BEFORE THE DRAPE before we roll ?
+       ~1: Everyone ready BEFORE THE DRAPE roll ?
+       ~2: Everyone ready before we BEFORE THE DRAPE ?
+[4.3] On my count, we'll roll him together — everybody ready?  || 제 구령에 맞춰 같이 돌릴게요 — 다들 준비되셨나요? (22)  tag=구령과 확인 icon=speaker  kind=DF
+     D1: 제 구령에 맞춰 같이 돌릴게요 — 다들 라인 정리하셨나요? (24)
+     D2: 돌릴 때는 한 분이 구령을 맡아서 같이 맞춰요. (19)
+     why: On my count로 신호를 먼저 정하고 — everybody ready?로 마지막 확인을 붙여요. together는 동시에 움직인다는 뜻이에요.
+     B* On my count, we'll [roll] him together — everybody ready?
+     B  On my count, we'll [lift] him together — everybody ready?
+     B  On my count, we'll [slide] him together — everybody ready?
+     B  On my count, we'll [carry] him together — everybody ready?
+     chunks: On my count, / we'll roll him / together / — everybody ready / ?   decoy=<on the table>
+       ~0: ON THE TABLE we'll roll him together — everybody ready ?
+       ~1: On my count, ON THE TABLE together — everybody ready ?
+       ~2: On my count, we'll roll him ON THE TABLE — everybody ready ?
+       ~3: On my count, we'll roll him together ON THE TABLE ?
+[4.4] Let's confirm who's got the airway before we move him.  || 옮기기 전에 기도는 누가 맡을지 확인할게요. (19)  tag=담당 확정 icon=check  kind=PF
+     D1: 옮기기 전에 기도를 맡을 분께 먼저 말할게요. (19)
+     D2: 기도를 미리 맡겨 두면 혼선이 줄어요. (16)
+     why: who's got the airway는 누가 맡았는지 묻는 구어예요. confirm은 정한 담당을 소리 내어 맞춰 본다는 뜻이에요.
+     B* Let's confirm who's got the [airway] before we move him.
+     B  Let's confirm who's got the [suction] before we move him.
+     B  Let's confirm who's got the [bed] before we move him.
+     B  Let's confirm who's got the [pole] before we move him.
+     chunks: Let's confirm / who's got / the airway / before we move him / .   decoy=<the suction>
+       ~0: THE SUCTION who's got the airway before we move him .
+       ~1: Let's confirm THE SUCTION the airway before we move him .
+       ~2: Let's confirm who's got THE SUCTION before we move him .
+       ~3: Let's confirm who's got the airway THE SUCTION .
+[4.5] I'll count to three, and then we roll together.  || 제가 셋까지 세면 그때 같이 돌릴게요. (16)  tag=구령 약속 icon=speaker  kind=DF
+     D1: 제가 다섯까지 세면 그때 같이 돌릴게요. (17)
+     D2: 구령이 있으면 힘이 쏠리지 않아요. (15)
+     why: I'll count to three로 내가 세겠다고 미리 말해 신호를 모두가 알게 해요. and then이 센 다음에야 움직인다는 순서를 정해요.
+     B  I'll count to three, and then we [lower] together.
+     B  I'll count to three, and then we [tilt] together.
+     B* I'll count to three, and then we [roll] together.
+     B  I'll count to three, and then we [slide] together.
+     chunks: I'll count / to three, / and then we roll / together / .   decoy=<to five>
+       ~0: TO FIVE to three, and then we roll together .
+       ~1: I'll count TO FIVE and then we roll together .
+       ~2: I'll count to three, TO FIVE together .
+       ~3: I'll count to three, and then we roll TO FIVE .
+  ORDER ko=체위 변경 조율 4문장 순서 | tag=대화 흐름 | why=기도와 라인 담당을 먼저 정하고, 준비를 확인한 뒤, 구령에 맞춰 함께 돌리고, 돌린 뒤 정렬과 라인을 다시 봐요.
+    1. Who's got the airway, and who's got the lines?  (기도는 누가, 라인은 누가 맡았나요/담당/speech)
+    2. Good. Is everyone ready before we roll?  (좋아요. 돌리기 전에 다들 준비됐나요/준비/check)
+    3. On my count, we'll roll him together — one, two, three.  (제 구령에 맞춰 같이 돌려요 — 하나, 둘, 셋/구령/speaker)
+    4. Now that he's turned, let's recheck the lines and his alignment.  (돌렸으니 라인과 정렬을 다시 확인해요/재확인/redo)
+    swap12: Good. Is everyone ready before we roll? | Who's got the airway, and who's got the lines? | On my count, we'll roll him together — one, two, three. | Now that he's turned, let's recheck the lines and his alignment.
+    swap23: Who's got the airway, and who's got the lines? | On my count, we'll roll him together — one, two, three. | Good. Is everyone ready before we roll? | Now that he's turned, let's recheck the lines and his alignment.
+    swap34: Who's got the airway, and who's got the lines? | Good. Is everyone ready before we roll? | Now that he's turned, let's recheck the lines and his alignment. | On my count, we'll roll him together — one, two, three.
+
+######## S5 유도 후 체위 확인 | role=colleague persona=Laura Simmons/순회간호사/neutral acuity=routine
+   tagline: Now that he's under, let's recheck his alignment and all the pressure points. | brief: 마취 유도 후 체위와 정렬을 다시 확인하세요.
+   keyPhrases: ["Now that he's asleep, let's recheck his positioning.", 'Are his arms still in neutral and well padded?', "Let's confirm nothing shifted during induction."]
+[5.0] Now that he's asleep, let's recheck his positioning.  || 잠드셨으니 자세를 다시 확인할게요. (16)  tag=재확인 icon=redo  kind=NF
+     D1: 잠드셨으니 모니터 선을 다시 정리할게요. (18)
+     D2: 유도 뒤엔 스스로 몸을 못 가눠요. (14)
+     why: Now that이 환자가 잠든 지금이 새 상황이라고 알려요. recheck의 re-가 이미 한 확인을 다시 한다는 뜻이에요.
+     B  Now that he's asleep, let's recheck his [bedding].
+     B* Now that he's asleep, let's recheck his [positioning].
+     B  Now that he's asleep, let's recheck his [clothing].
+     B  Now that he's asleep, let's recheck his [monitoring].
+     chunks: Now that he's asleep, / let's recheck / his positioning / .   decoy=<his monitors>
+       ~0: HIS MONITORS let's recheck his positioning .
+       ~1: Now that he's asleep, HIS MONITORS his positioning .
+       ~2: Now that he's asleep, let's recheck HIS MONITORS .
+[5.1] Are his arms still in neutral and well padded?  || 팔이 아직 중립 자세로 잘 패딩되어 있나요? (18)  tag=팔 상태 icon=magnify  kind=QF
+     D1: 팔이 아직 중립으로 잘 패딩됐는지 눈으로 보셨어요? (22)
+     D2: 마취 중에는 팔에 힘이 하나도 없어요. (16)
+     why: still이 아까 잡은 자세가 지금까지 유지되는지 묻는 신호예요. neutral and well padded 두 조건을 한 질문에 묶어요.
+     B  Are his [legs] still in neutral and well padded?
+     B  Are his [hips] still in neutral and well padded?
+     B  Are his [feet] still in neutral and well padded?
+     B* Are his [arms] still in neutral and well padded?
+     chunks: Are / his arms still / in neutral / and well padded / ?   decoy=<on the rail>
+       ~0: ON THE RAIL his arms still in neutral and well padded ?
+       ~1: Are ON THE RAIL in neutral and well padded ?
+       ~2: Are his arms still ON THE RAIL and well padded ?
+       ~3: Are his arms still in neutral ON THE RAIL ?
+[5.2] Let's confirm nothing shifted during induction.  || 유도 중에 자세가 밀리지 않았는지 확인할게요. (20)  tag=이동 확인 icon=check  kind=PF
+     D1: 자세가 밀리지 않았는지 확인할 테이블 옆에 설게요. (22)
+     D2: 유도 중에는 조금씩 밀릴 때도 종종 생겨요. (18)
+     why: nothing shifted는 아무것도 움직이지 않았다는 뜻으로, 밀림이 없는 상태를 확인해요. during induction이 점검할 시간대를 정해요.
+     B  Let's confirm nothing [bled] during induction.
+     B* Let's confirm nothing [shifted] during induction.
+     B  Let's confirm nothing [dripped] during induction.
+     B  Let's confirm nothing [spilled] during induction.
+     chunks: Let's confirm / nothing shifted / during induction / .   decoy=<during transport>
+       ~0: DURING TRANSPORT nothing shifted during induction .
+       ~1: Let's confirm DURING TRANSPORT during induction .
+       ~2: Let's confirm nothing shifted DURING TRANSPORT .
+[5.3] Let's recheck his alignment now that he's under.  || 마취가 들어갔으니 정렬을 다시 확인할게요. (19)  tag=정렬 재확인 icon=redo  kind=PF
+     D1: 마취가 들어갔으니 정렬을 확인할 동료를 부를게요. (22)
+     D2: 정렬이 마취 뒤에 틀어지는 때가 많아요. (17)
+     why: now that he's under에서 under는 마취 아래에 있다는 뜻의 구어예요. now that이 달라진 상황을 이유로 내세워요.
+     B  Let's recheck his [sedation] now that he's under.
+     B  Let's recheck his [breathing] now that he's under.
+     B* Let's recheck his [alignment] now that he's under.
+     B  Let's recheck his [pulse] now that he's under.
+     chunks: Let's recheck / his alignment / now that he's under / .   decoy=<his gown>
+       ~0: HIS GOWN his alignment now that he's under .
+       ~1: Let's recheck HIS GOWN now that he's under .
+       ~2: Let's recheck his alignment HIS GOWN .
+[5.4] Nothing should have moved while we were inducing him.  || 유도하는 동안 아무것도 움직이지 않았어야 해요. (21)  tag=기대 상태 icon=compass  kind=DF
+     D1: 유도하는 동안 아무도 몸을 건드리지 않았어야 해요. (22)
+     D2: 유도하는 동안 근육에서 점점 힘이 빠져요. (18)
+     why: should have p.p.는 그랬어야 한다는 기대를 말해요. 지금 그대로인지 확인해야 하는 이유를 깔아 줘요.
+     B  Nothing should have [dropped] while we were inducing him.
+     B  Nothing should have [leaked] while we were inducing him.
+     B  Nothing should have [expired] while we were inducing him.
+     B* Nothing should have [moved] while we were inducing him.
+     chunks: Nothing should / have moved / while we were inducing / him / .   decoy=<while we were waiting>
+       ~0: WHILE WE WERE WAITING have moved while we were inducing him .
+       ~1: Nothing should WHILE WE WERE WAITING while we were inducing him .
+       ~2: Nothing should have moved WHILE WE WERE WAITING him .
+       ~3: Nothing should have moved while we were inducing WHILE WE WERE WAITING .
+  ORDER ko=유도 후 체위 확인 4문장 순서 | tag=대화 흐름 | why=잠든 뒤 재확인을 선언하고, 팔부터 보고, 나머지가 밀리지 않았는지 보고, 바로잡은 뒤 수술포 전에 다시 확인해요.
+    1. Now that he's asleep, let's recheck his positioning.  (잠드셨으니 자세를 다시 확인할게요/선언/redo)
+    2. Let's start with his arms — are they still in neutral and well padded?  (팔부터 볼게요 — 아직 중립이고 패딩이 잘 돼 있나요/팔/magnify)
+    3. Good. Now check that nothing else shifted during induction.  (좋아요. 이제 유도 중에 다른 건 밀리지 않았는지 확인해요/나머지/check)
+    4. Let's fix anything that moved, then recheck it before we drape.  (움직인 건 바로잡고 수술포 전에 다시 확인해요/교정/shield)
+    swap12: Let's start with his arms — are they still in neutral and well padded? | Now that he's asleep, let's recheck his positioning. | Good. Now check that nothing else shifted during induction. | Let's fix anything that moved, then recheck it before we drape.
+    swap23: Now that he's asleep, let's recheck his positioning. | Good. Now check that nothing else shifted during induction. | Let's start with his arms — are they still in neutral and well padded? | Let's fix anything that moved, then recheck it before we drape.
+    swap34: Now that he's asleep, let's recheck his positioning. | Let's start with his arms — are they still in neutral and well padded? | Let's fix anything that moved, then recheck it before we drape. | Good. Now check that nothing else shifted during induction.
+
+######## S6 복와위 준비 | role=colleague persona=Greg Halloran/마취과 의사/neutral acuity=routine
+   tagline: Let's set up the prone frame and get our chest rolls ready before we flip him. | brief: 복와위를 위한 준비와 지지대를 세팅하세요.
+   keyPhrases: ["Let's position the chest rolls to keep the abdomen free.", 'We need enough hands before we flip him prone.', 'Protect the face and eyes with proper padding.']
+[6.0] Let's position the chest rolls to keep the abdomen free.  || 복부가 눌리지 않게 가슴 롤 위치를 잡을게요. (19)  tag=롤 위치 icon=shield  kind=PF
+     D1: 복부가 눌리지 않게 가슴 롤을 놓을 자리부터 볼게요. (22)
+     D2: 복부가 눌리면 숨쉬기가 더 힘들어요. (16)
+     why: to keep the abdomen free가 목적을 말해요. free는 눌리지 않고 자유로운 상태를 뜻해요.
+     B  Let's position the chest rolls to keep the abdomen [warm].
+     B* Let's position the chest rolls to keep the abdomen [free].
+     B  Let's position the chest rolls to keep the abdomen [dry].
+     B  Let's position the chest rolls to keep the abdomen [quiet].
+     chunks: Let's position / the chest rolls / to keep / the abdomen free / .   decoy=<the head rest>
+       ~0: THE HEAD REST the chest rolls to keep the abdomen free .
+       ~1: Let's position THE HEAD REST to keep the abdomen free .
+       ~2: Let's position the chest rolls THE HEAD REST the abdomen free .
+       ~3: Let's position the chest rolls to keep THE HEAD REST .
+[6.1] We need enough hands before we flip him prone.  || 복와위로 뒤집기 전에 손이 충분히 필요해요. (19)  tag=인력 확보 icon=handshake2  kind=FF
+     D1: 뒤집을 때는 머리와 몸이 나란히 돌아가요. (18)
+     D2: 복와위에서는 얼굴을 한쪽으로 돌려 둬요. (18)
+     why: hands는 손이 아니라 일손, 즉 인력이라는 관용 표현이에요. before we flip이 움직이기 전에 모아야 한다는 순서를 정해요.
+     B  We need enough [gowns] before we flip him prone.
+     B  We need enough [chairs] before we flip him prone.
+     B* We need enough [hands] before we flip him prone.
+     B  We need enough [tables] before we flip him prone.
+     chunks: We need / enough hands / before we flip / him prone / .   decoy=<before we start>
+       ~0: BEFORE WE START enough hands before we flip him prone .
+       ~1: We need BEFORE WE START before we flip him prone .
+       ~2: We need enough hands BEFORE WE START him prone .
+       ~3: We need enough hands before we flip BEFORE WE START .
+[6.2] Protect the face and eyes with proper padding.  || 얼굴과 눈은 적절한 패딩으로 보호하세요. (18)  tag=얼굴 보호 icon=shield  kind=PF
+     D1: 얼굴과 눈을 보호할 패딩이 제자리인지 확인하세요. (22)
+     D2: 복와위에서는 얼굴과 눈에 압력이 걸려요. (18)
+     why: 보호 대상 둘을 and로 묶어 한 번에 말해요. proper는 상황에 알맞다는 뜻이에요.
+     B  Protect the face and eyes with [thin] padding.
+     B  Protect the face and eyes with [wet] padding.
+     B* Protect the face and eyes with [proper] padding.
+     B  Protect the face and eyes with [spare] padding.
+     chunks: Protect the face / and eyes / with proper padding / .   decoy=<with a sheet>
+       ~0: WITH A SHEET and eyes with proper padding .
+       ~1: Protect the face WITH A SHEET with proper padding .
+       ~2: Protect the face and eyes WITH A SHEET .
+[6.3] Let's set up the prone frame and get our chest rolls ready before we flip him.  || 뒤집기 전에 복와위 지지대를 세팅하고 가슴 롤을 준비할게요. (26)  tag=장비 세팅 icon=gear  kind=PF
+     D1: 뒤집기 전에 복와위 지지대를 세팅할 공간부터 비울게요. (24)
+     D2: 복와위 지지대는 가슴과 골반을 받쳐서 복부를 비워 줘요. (24)
+     why: set up과 get ready는 순서대로 하는 두 준비 동작이에요. before we flip him이 마감 시점이에요.
+     B  Let's set up the prone [stirrup] and get our chest rolls ready before we flip him.
+     B  Let's set up the prone [tower] and get our chest rolls ready before we flip him.
+     B* Let's set up the prone [frame] and get our chest rolls ready before we flip him.
+     B  Let's set up the prone [monitor] and get our chest rolls ready before we flip him.
+     chunks: Let's set up / the prone frame / and get our chest rolls / ready before we flip him / .   decoy=<the arm boards>
+       ~0: THE ARM BOARDS the prone frame and get our chest rolls ready before we flip him .
+       ~1: Let's set up THE ARM BOARDS and get our chest rolls ready before we flip him .
+       ~2: Let's set up the prone frame THE ARM BOARDS ready before we flip him .
+       ~3: Let's set up the prone frame and get our chest rolls THE ARM BOARDS .
+[6.4] Make sure we have enough staff before we turn him prone.  || 복와위로 돌리기 전에 인력이 충분한지 확인하세요. (22)  tag=인력 확인 icon=check  kind=PF
+     D1: 인력이 충분한지 확인할 책임자부터 정하세요. (20)
+     D2: 인력이 부족하면 돌리는 도중에 균형을 잃어요. (20)
+     why: we로 팀 전체의 일임을 말해요. before we turn him prone이 확인해야 할 시점이에요.
+     B* Make sure we have enough [staff] before we turn him prone.
+     B  Make sure we have enough [pumps] before we turn him prone.
+     B  Make sure we have enough [pens] before we turn him prone.
+     B  Make sure we have enough [pillows] before we turn him prone.
+     chunks: Make sure / we have enough staff / before we turn / him prone / .   decoy=<before the case>
+       ~0: BEFORE THE CASE we have enough staff before we turn him prone .
+       ~1: Make sure BEFORE THE CASE before we turn him prone .
+       ~2: Make sure we have enough staff BEFORE THE CASE him prone .
+       ~3: Make sure we have enough staff before we turn BEFORE THE CASE .
+[6.5] I'll pad his face carefully once he's flipped.  || 뒤집고 나면 얼굴을 조심스럽게 패딩할게요. (19)  tag=얼굴 패딩 icon=handshake2  kind=PF
+     D1: 얼굴을 패딩할 패드를 뒤집기 전에 꺼내 둘게요. (20)
+     D2: 뒤집힌 얼굴은 한쪽 뺨에 압력이 걸려요. (17)
+     why: once he's flipped가 뒤집힌 직후라는 시점을 정해요. carefully는 건드리는 방식을 조심스럽게로 한정해요.
+     B  I'll pad his face [tightly] once he's flipped.
+     B  I'll pad his face [roughly] once he's flipped.
+     B* I'll pad his face [carefully] once he's flipped.
+     B  I'll pad his face [loosely] once he's flipped.
+     chunks: I'll pad / his face carefully / once he's flipped / .   decoy=<while he's prone>
+       ~0: WHILE HE'S PRONE his face carefully once he's flipped .
+       ~1: I'll pad WHILE HE'S PRONE once he's flipped .
+       ~2: I'll pad his face carefully WHILE HE'S PRONE .
+  ORDER ko=복와위 준비 4문장 순서 | tag=대화 흐름 | why=장비를 먼저 준비하고, 인력을 확인한 뒤, 뒤집은 직후 얼굴을 패딩하고, 그 뒤 눈과 복부를 확인해요.
+    1. Let's set up the prone frame and get our chest rolls ready.  (복와위 지지대를 세팅하고 가슴 롤을 준비할게요/장비/gear)
+    2. With that ready, make sure we have enough staff to turn him.  (준비가 되면 돌릴 인력이 충분한지 확인하세요/인력/check)
+    3. Once he's flipped, I'll pad his face carefully.  (뒤집고 나면 얼굴을 조심스럽게 패딩할게요/얼굴/handshake2)
+    4. After that, check that his eyes are protected and his abdomen is free.  (그다음 눈이 보호됐고 복부가 눌리지 않는지 확인하세요/확인/magnify)
+    swap12: With that ready, make sure we have enough staff to turn him. | Let's set up the prone frame and get our chest rolls ready. | Once he's flipped, I'll pad his face carefully. | After that, check that his eyes are protected and his abdomen is free.
+    swap23: Let's set up the prone frame and get our chest rolls ready. | Once he's flipped, I'll pad his face carefully. | With that ready, make sure we have enough staff to turn him. | After that, check that his eyes are protected and his abdomen is free.
+    swap34: Let's set up the prone frame and get our chest rolls ready. | With that ready, make sure we have enough staff to turn him. | After that, check that his eyes are protected and his abdomen is free. | Once he's flipped, I'll pad his face carefully.
+
+######## S7 쇄석위 다리 거치 | role=colleague persona=Olivia Frank/수술 테크/neutral acuity=routine
+   tagline: Let's raise both legs into the stirrups at the same time to protect his hips. | brief: 쇄석위에서 다리를 안전하게 거치하세요.
+   keyPhrases: ['Raise both legs into the stirrups together.', 'Keep the hips flexed but not over-rotated.', 'Watch the peroneal nerve against the stirrup post.']
+[7.0] Raise both legs into the stirrups together.  || 양쪽 다리를 동시에 등자에 올려 주세요. (17)  tag=동시 거상 icon=hospital  kind=PF
+     D1: 양쪽 다리를 올릴 등자부터 봐 주세요. (16)
+     D2: 등자는 다리를 받치는 높이가 조절돼요. (17)
+     why: together가 한쪽씩이 아니라 같은 순간에 올린다는 뜻이에요. both legs로 대상을 두 다리 모두로 한정해요.
+     B  Raise both legs into the stirrups [slowly].
+     B* Raise both legs into the stirrups [together].
+     B  Raise both legs into the stirrups [quietly].
+     B  Raise both legs into the stirrups [firmly].
+     chunks: Raise both legs / into the stirrups / together / .   decoy=<over the rail>
+       ~0: OVER THE RAIL into the stirrups together .
+       ~1: Raise both legs OVER THE RAIL together .
+       ~2: Raise both legs into the stirrups OVER THE RAIL .
+[7.1] Keep the hips flexed but not over-rotated.  || 고관절은 굽히되 과하게 회전시키지 마세요. (19)  tag=관절 범위 icon=shield  kind=PF
+     D1: 고관절을 굽히되 과하게 돌리지 않을 쿠션부터 두세요. (23)
+     D2: 고관절은 과하게 돌리면 손상을 입어요. (17)
+     why: A but not B 구조라 굽히는 것은 두고 과한 회전만 막아요. over-rotated는 정상 범위를 넘게 돌렸다는 뜻이에요.
+     B  Keep the hips [locked] but not over-rotated.
+     B  Keep the hips [tucked] but not over-rotated.
+     B* Keep the hips [flexed] but not over-rotated.
+     B  Keep the hips [lowered] but not over-rotated.
+     chunks: Keep the hips / flexed / but not over-rotated / .   decoy=<but not over-padded>
+       ~0: BUT NOT OVER-PADDED flexed but not over-rotated .
+       ~1: Keep the hips BUT NOT OVER-PADDED but not over-rotated .
+       ~2: Keep the hips flexed BUT NOT OVER-PADDED .
+[7.2] Watch the peroneal nerve against the stirrup post.  || 등자 기둥에 비골신경이 눌리지 않는지 살펴보세요. (22)  tag=신경 확인 icon=magnify  kind=PF
+     D1: 등자 기둥 쪽 비골신경을 살펴볼 조명부터 맞추세요. (22)
+     D2: 비골신경은 무릎 바깥쪽 얕은 곳을 지나가요. (19)
+     why: against the post는 눌리는 지점을 말해요. Watch는 눈을 떼지 않고 계속 본다는 뜻이에요.
+     B* Watch the [peroneal] nerve against the stirrup post.
+     B  Watch the [radial] nerve against the stirrup post.
+     B  Watch the [ulnar] nerve against the stirrup post.
+     B  Watch the [femoral] nerve against the stirrup post.
+     chunks: Watch / the peroneal nerve / against the stirrup post / .   decoy=<on the table>
+       ~0: ON THE TABLE the peroneal nerve against the stirrup post .
+       ~1: Watch ON THE TABLE against the stirrup post .
+       ~2: Watch the peroneal nerve ON THE TABLE .
+[7.3] Let's raise both legs into the stirrups at the same time to protect his hips.  || 고관절을 보호하려면 양쪽 다리를 동시에 등자에 올릴게요. (25)  tag=동시 거상 icon=hospital  kind=PF
+     D1: 고관절을 보호하려면 양쪽 다리를 올릴 등자 높이부터 맞출게요. (27)
+     D2: 고관절은 다리를 벌린 채 오래 굽히면 부담을 받아요. (22)
+     why: to protect his hips가 동시에 올리는 이유를 말해요. at the same time은 같은 순간이라는 뜻의 구예요.
+     B  Let's raise both legs into the stirrups at the same time to [measure] his hips.
+     B* Let's raise both legs into the stirrups at the same time to [protect] his hips.
+     B  Let's raise both legs into the stirrups at the same time to [mark] his hips.
+     B  Let's raise both legs into the stirrups at the same time to [drape] his hips.
+     chunks: Let's raise / both legs / into the stirrups / at the same time / to protect his hips / .   decoy=<to protect his back>
+       ~0: TO PROTECT HIS BACK both legs into the stirrups at the same time to protect his hips .
+       ~1: Let's raise TO PROTECT HIS BACK into the stirrups at the same time to protect his hips .
+       ~2: Let's raise both legs TO PROTECT HIS BACK at the same time to protect his hips .
+       ~3: Let's raise both legs into the stirrups TO PROTECT HIS BACK to protect his hips .
+       ~4: Let's raise both legs into the stirrups at the same time TO PROTECT HIS BACK .
+[7.4] Let's check both sides for pressure on the peroneal nerve.  || 양쪽 다 비골신경에 압박이 있는지 확인할게요. (20)  tag=양쪽 확인 icon=magnify  kind=PF
+     D1: 양쪽 다 압박을 확인할 순서부터 세울게요. (18)
+     D2: 비골신경은 등자 기둥에 닿으면 압박을 받아요. (20)
+     why: both sides로 한쪽만 보고 끝내지 않는다는 점을 짚어요. for pressure on the peroneal nerve가 확인 대상을 정확히 말해요.
+     B  Let's check both sides for [tension] on the peroneal nerve.
+     B* Let's check both sides for [pressure] on the peroneal nerve.
+     B  Let's check both sides for [bleeding] on the peroneal nerve.
+     B  Let's check both sides for [swelling] on the peroneal nerve.
+     chunks: Let's check / both sides / for pressure / on the peroneal nerve / .   decoy=<on the stirrup boots>
+       ~0: ON THE STIRRUP BOOTS both sides for pressure on the peroneal nerve .
+       ~1: Let's check ON THE STIRRUP BOOTS for pressure on the peroneal nerve .
+       ~2: Let's check both sides ON THE STIRRUP BOOTS on the peroneal nerve .
+       ~3: Let's check both sides for pressure ON THE STIRRUP BOOTS .
+[7.5] Make sure the hips aren't rotated too far in the stirrups.  || 등자 안에서 고관절이 과하게 돌아가지 않았는지 확인하세요. (26)  tag=회전 확인 icon=check  kind=PF
+     D1: 등자 안에서 고관절이 돌아갔는지 확인할 동료를 양쪽에 세우세요. (28)
+     D2: 등자 안에서 고관절이 과하게 돌아가면 골반이 틀어져요. (24)
+     why: aren't rotated too far처럼 정도를 넘은 회전을 부정으로 확인해요. in the stirrups가 확인할 위치를 정해요.
+     B* Make sure the hips aren't rotated too [far] in the stirrups.
+     B  Make sure the hips aren't rotated too [long] in the stirrups.
+     B  Make sure the hips aren't rotated too [fast] in the stirrups.
+     B  Make sure the hips aren't rotated too [often] in the stirrups.
+     chunks: Make sure / the hips aren't / rotated too far / in the stirrups / .   decoy=<on the bed>
+       ~0: ON THE BED the hips aren't rotated too far in the stirrups .
+       ~1: Make sure ON THE BED rotated too far in the stirrups .
+       ~2: Make sure the hips aren't ON THE BED in the stirrups .
+       ~3: Make sure the hips aren't rotated too far ON THE BED .
+  ORDER ko=쇄석위 다리 거치 4문장 순서 | tag=대화 흐름 | why=두 다리를 함께 올리고, 올린 뒤 고관절 범위를 지키고, 양쪽 신경을 확인한 다음, 눌림이 보이면 알려 조정해요.
+    1. Raise both legs into the stirrups together.  (양쪽 다리를 동시에 등자에 올려 주세요/거상/hospital)
+    2. Once they're up, keep the hips flexed but not over-rotated.  (올렸으면 고관절은 굽히되 과하게 돌리지 마세요/범위/shield)
+    3. After that, check both sides for pressure on the peroneal nerve.  (그다음 양쪽 비골신경에 압박이 있는지 확인하세요/확인/magnify)
+    4. Tell me if either side looks compressed, so we can adjust it.  (어느 쪽이든 눌려 보이면 알려 주세요, 같이 조정해요/공유/speech)
+    swap12: Once they're up, keep the hips flexed but not over-rotated. | Raise both legs into the stirrups together. | After that, check both sides for pressure on the peroneal nerve. | Tell me if either side looks compressed, so we can adjust it.
+    swap23: Raise both legs into the stirrups together. | After that, check both sides for pressure on the peroneal nerve. | Once they're up, keep the hips flexed but not over-rotated. | Tell me if either side looks compressed, so we can adjust it.
+    swap34: Raise both legs into the stirrups together. | Once they're up, keep the hips flexed but not over-rotated. | Tell me if either side looks compressed, so we can adjust it. | After that, check both sides for pressure on the peroneal nerve.
+
+######## S8 측와위 고정 | role=colleague persona=Brian Cole/순회간호사/neutral acuity=routine
+   tagline: Let's secure him in the lateral position with the axillary roll placed correctly. | brief: 측와위에서 환자를 안전하게 고정하세요.
+   keyPhrases: ['Place the axillary roll just below the down shoulder.', 'Secure him with a bean bag and check the pressure points.', "Make sure the down arm isn't compressed."]
+[8.0] Place the axillary roll just below the down shoulder.  || 겨드랑이 롤은 아래쪽 어깨 바로 밑에 놓으세요. (20)  tag=롤 위치 icon=pushpin  kind=PF
+     D1: 겨드랑이 롤을 놓을 아래쪽 어깨부터 살피세요. (20)
+     D2: 겨드랑이 롤은 아래쪽 팔에 압박이 가지 않게 도와줘요. (23)
+     why: just below로 위치를 아주 가깝게 정해요. the down shoulder는 침대 쪽에 눌린 어깨를 가리켜요.
+     B  Place the axillary [strap] just below the down shoulder.
+     B* Place the axillary [roll] just below the down shoulder.
+     B  Place the axillary [board] just below the down shoulder.
+     B  Place the axillary [tray] just below the down shoulder.
+     chunks: Place / the axillary roll / just below / the down shoulder / .   decoy=<on the bean bag>
+       ~0: ON THE BEAN BAG the axillary roll just below the down shoulder .
+       ~1: Place ON THE BEAN BAG just below the down shoulder .
+       ~2: Place the axillary roll ON THE BEAN BAG the down shoulder .
+       ~3: Place the axillary roll just below ON THE BEAN BAG .
+[8.1] Secure him with a bean bag and check the pressure points.  || 빈백으로 고정하고 압력점을 확인하세요. (18)  tag=고정과 확인 icon=shield  kind=PF
+     D1: 빈백으로 고정할 자세부터 확인하세요. (17)
+     D2: 빈백은 공기를 빼면 단단하게 굳어요. (16)
+     why: and로 고정과 확인 두 동작을 한 줄에 이어요. 고정만 하고 끝내지 않고 압력점까지 보라는 뜻이에요.
+     B* Secure him with a [bean bag] and check the pressure points.
+     B  Secure him with a [pillow] and check the pressure points.
+     B  Secure him with a [blanket] and check the pressure points.
+     B  Secure him with a [towel roll] and check the pressure points.
+     chunks: Secure him / with a bean bag / and check / the pressure points / .   decoy=<with a pillow>
+       ~0: WITH A PILLOW with a bean bag and check the pressure points .
+       ~1: Secure him WITH A PILLOW and check the pressure points .
+       ~2: Secure him with a bean bag WITH A PILLOW the pressure points .
+       ~3: Secure him with a bean bag and check WITH A PILLOW .
+[8.2] Make sure the down arm isn't compressed.  || 아래쪽 팔이 눌리지 않았는지 확인하세요. (18)  tag=아래팔 확인 icon=check  kind=PF
+     D1: 아래쪽 팔 상태를 확인할 곳으로 가세요. (17)
+     D2: 아래쪽 팔이 몸 아래 깔리면 부담이 커요. (17)
+     why: isn't compressed는 눌려 있지 않은 상태를 부정으로 확인해요. the down arm은 침대 쪽에 놓인 팔이에요.
+     B  Make sure the down arm isn't [stretched].
+     B* Make sure the down arm isn't [compressed].
+     B  Make sure the down arm isn't [bandaged].
+     B  Make sure the down arm isn't [covered].
+     chunks: Make sure / the down arm / isn't compressed / .   decoy=<under the bag>
+       ~0: UNDER THE BAG the down arm isn't compressed .
+       ~1: Make sure UNDER THE BAG isn't compressed .
+       ~2: Make sure the down arm UNDER THE BAG .
+[8.3] Let's secure him in the lateral position with the axillary roll placed correctly.  || 겨드랑이 롤을 제대로 놓고 측와위로 고정할게요. (21)  tag=측와위 고정 icon=shield  kind=FF
+     D1: 측와위에서는 아래쪽 어깨가 체중을 받아요. (19)
+     D2: 겨드랑이 롤은 어깨 아래쪽 신경을 보호해 줘요. (20)
+     why: with the axillary roll placed correctly가 고정의 조건을 붙여요. placed correctly는 제자리에 놓였다는 뜻이에요.
+     B* Let's secure him in the [lateral] position with the axillary roll placed correctly.
+     B  Let's secure him in the [supine] position with the axillary roll placed correctly.
+     B  Let's secure him in the [prone] position with the axillary roll placed correctly.
+     B  Let's secure him in the [sitting] position with the axillary roll placed correctly.
+     chunks: Let's secure him / in the lateral position / with the axillary roll / placed correctly / .   decoy=<in the supine position>
+       ~0: IN THE SUPINE POSITION in the lateral position with the axillary roll placed correctly .
+       ~1: Let's secure him IN THE SUPINE POSITION with the axillary roll placed correctly .
+       ~2: Let's secure him in the lateral position IN THE SUPINE POSITION placed correctly .
+       ~3: Let's secure him in the lateral position with the axillary roll IN THE SUPINE POSITION .
+[8.4] Let's check that the down arm has enough support.  || 아래쪽 팔이 충분히 지지되는지 확인할게요. (19)  tag=지지 확인 icon=check  kind=PF
+     D1: 아래쪽 팔이 지지되는지 확인할 테이블 옆에 설게요. (22)
+     D2: 아래쪽 팔도 지지가 없으면 늘어져요. (16)
+     why: enough support로 부족하지 않은 정도를 기준으로 삼아요. that절이 확인할 내용을 한 덩어리로 묶어요.
+     B  Let's check that the down arm has enough [slack].
+     B* Let's check that the down arm has enough [support].
+     B  Let's check that the down arm has enough [stitches].
+     B  Let's check that the down arm has enough [height].
+     chunks: Let's check / that the down arm / has enough / support / .   decoy=<that the top arm>
+       ~0: THAT THE TOP ARM that the down arm has enough support .
+       ~1: Let's check THAT THE TOP ARM has enough support .
+       ~2: Let's check that the down arm THAT THE TOP ARM support .
+       ~3: Let's check that the down arm has enough THAT THE TOP ARM .
+[8.5] I'll pad the axillary roll so it isn't pressing on the nerve.  || 겨드랑이 롤을 패딩해서 신경을 누르지 않게 할게요. (22)  tag=롤 패딩 icon=handshake2  kind=DF
+     D1: 겨드랑이 롤을 패딩해서 피부에 자국이 남지 않게 할게요. (24)
+     D2: 롤이 단단하면 겨드랑이 쪽 신경이 눌려요. (18)
+     why: so it isn't pressing on the nerve가 패딩의 목적을 결과절로 이어요. 압력이 닿는 대상을 the nerve로 짚어요.
+     B  I'll pad the axillary roll so it isn't pressing on the [skin].
+     B  I'll pad the axillary roll so it isn't pressing on the [vein].
+     B* I'll pad the axillary roll so it isn't pressing on the [nerve].
+     B  I'll pad the axillary roll so it isn't pressing on the [bone].
+     chunks: I'll pad / the axillary roll / so it isn't pressing / on the nerve / .   decoy=<against the board>
+       ~0: AGAINST THE BOARD the axillary roll so it isn't pressing on the nerve .
+       ~1: I'll pad AGAINST THE BOARD so it isn't pressing on the nerve .
+       ~2: I'll pad the axillary roll AGAINST THE BOARD on the nerve .
+       ~3: I'll pad the axillary roll so it isn't pressing AGAINST THE BOARD .
+  ORDER ko=측와위 고정 4문장 순서 | tag=대화 흐름 | why=롤을 먼저 놓고, 그 상태로 고정하고, 아래쪽 팔을 확인한 뒤, 모두 갖춰지면 압력점을 다시 확인해요.
+    1. Place the axillary roll just below the down shoulder.  (겨드랑이 롤은 아래쪽 어깨 바로 밑에 놓으세요/롤/pushpin)
+    2. With the roll in place, secure him with the bean bag.  (롤이 자리 잡았으면 빈백으로 고정하세요/고정/shield)
+    3. Make sure the down arm isn't compressed once he's secured.  (고정한 뒤 아래쪽 팔이 눌리지 않았는지 확인하세요/아래팔/check)
+    4. Let's recheck the pressure points now that he's all set.  (다 갖췄으니 압력점을 다시 확인할게요/재확인/redo)
+    swap12: With the roll in place, secure him with the bean bag. | Place the axillary roll just below the down shoulder. | Make sure the down arm isn't compressed once he's secured. | Let's recheck the pressure points now that he's all set.
+    swap23: Place the axillary roll just below the down shoulder. | Make sure the down arm isn't compressed once he's secured. | With the roll in place, secure him with the bean bag. | Let's recheck the pressure points now that he's all set.
+    swap34: Place the axillary roll just below the down shoulder. | With the roll in place, secure him with the bean bag. | Let's recheck the pressure points now that he's all set. | Make sure the down arm isn't compressed once he's secured.
+
+######## S9 트렌델렌버그 안전 | role=colleague persona=Nicole Bauer/순회간호사/neutral acuity=urgent
+   tagline: Before we go steep Trendelenburg, let's confirm he won't slide on the table. | brief: 트렌델렌버그 체위에서 환자 미끄럼을 방지하세요.
+   keyPhrases: ["Let's check the anti-slip pad is under him.", "Confirm he's secured before we tilt the table down.", 'Watch his shoulders — no pressure on the braces.']
+[9.0] Let's check the anti-slip pad is under him.  || 미끄럼 방지 패드가 밑에 깔려 있는지 확인할게요. (21)  tag=미끄럼 점검 icon=shield  kind=PF
+     D1: 패드가 깔려 있는지 확인할 쪽부터 살펴볼게요. (20)
+     D2: 미끄럼 방지 패드는 한쪽으로 밀리는 걸 막아 줘요. (21)
+     why: anti-slip은 미끄러짐을 막는다는 뜻의 합성어예요. is under him으로 확인할 상태를 위치로 말해요.
+     B* Let's check the anti-slip pad is [under] him.
+     B  Let's check the anti-slip pad is [over] him.
+     B  Let's check the anti-slip pad is [behind] him.
+     B  Let's check the anti-slip pad is [beside] him.
+     chunks: Let's check / the anti-slip pad / is under him / .   decoy=<on top of him>
+       ~0: ON TOP OF HIM the anti-slip pad is under him .
+       ~1: Let's check ON TOP OF HIM is under him .
+       ~2: Let's check the anti-slip pad ON TOP OF HIM .
+[9.1] Confirm he's secured before we tilt the table down.  || 테이블을 기울이기 전에 고정됐는지 확인하세요. (21)  tag=고정 확인 icon=check  kind=PF
+     D1: 테이블을 기울이기 전에 고정할 끈부터 확인하세요. (22)
+     D2: 테이블을 기울이면 체중이 위쪽으로 몰려요. (19)
+     why: Confirm으로 확인을 직접 요청해요. before we tilt the table down이 기울이기 직전이 마지막 확인 시점이라는 뜻이에요.
+     B  Confirm he's [sedated] before we tilt the table down.
+     B  Confirm he's [draped] before we tilt the table down.
+     B  Confirm he's [warmed] before we tilt the table down.
+     B* Confirm he's [secured] before we tilt the table down.
+     chunks: Confirm / he's secured / before we tilt / the table down / .   decoy=<before we dim the lights>
+       ~0: BEFORE WE DIM THE LIGHTS he's secured before we tilt the table down .
+       ~1: Confirm BEFORE WE DIM THE LIGHTS before we tilt the table down .
+       ~2: Confirm he's secured BEFORE WE DIM THE LIGHTS the table down .
+       ~3: Confirm he's secured before we tilt BEFORE WE DIM THE LIGHTS .
+[9.2] Watch his shoulders — no pressure on the braces.  || 어깨를 살피세요 — 지지대에 압박이 없어야 해요. (21)  tag=어깨 지지대 icon=magnify  kind=DF
+     D1: 어깨를 살피세요 — 지지대가 헐거워지면 안 돼요. (21)
+     D2: 어깨 지지대는 머리 쪽으로 밀리는 것을 막아요. (20)
+     why: 대시 뒤에 지켜볼 이유를 붙여요. no pressure on …처럼 있으면 안 되는 것을 짧게 말해요.
+     B  Watch his shoulders — no pressure on the [rails].
+     B  Watch his shoulders — no pressure on the [cuffs].
+     B  Watch his shoulders — no pressure on the [lights].
+     B* Watch his shoulders — no pressure on the [braces].
+     chunks: Watch his shoulders / — / no pressure / on the braces / .   decoy=<on the pad>
+       ~0: ON THE PAD — no pressure on the braces .
+       ~1: Watch his shoulders ON THE PAD no pressure on the braces .
+       ~2: Watch his shoulders — ON THE PAD on the braces .
+       ~3: Watch his shoulders — no pressure ON THE PAD .
+[9.3] Before we go steep Trendelenburg, let's confirm he won't slide on the table.  || 가파른 트렌델렌버그로 가기 전에 미끄러지지 않을지 확인할게요. (28)  tag=미끄럼 사전확인 icon=shield  kind=PF
+     D1: 가파른 트렌델렌버그로 가기 전에 미끄러지지 않을지 확인할 담당부터 정할게요. (34)
+     D2: 가파른 트렌델렌버그에서는 체중이 위쪽으로 몰려요. (23)
+     why: Before we go steep Trendelenburg로 큰 기울임 전의 확인 시점을 정해요. he won't slide는 미끄러지지 않을지를 확인하자는 뜻이에요.
+     B  Before we go steep Trendelenburg, let's confirm he won't [tilt] on the table.
+     B  Before we go steep Trendelenburg, let's confirm he won't [turn] on the table.
+     B  Before we go steep Trendelenburg, let's confirm he won't [bend] on the table.
+     B* Before we go steep Trendelenburg, let's confirm he won't [slide] on the table.
+     chunks: Before we go / steep Trendelenburg, / let's confirm / he won't slide / on the table / .   decoy=<on the foam>
+       ~0: ON THE FOAM steep Trendelenburg, let's confirm he won't slide on the table .
+       ~1: Before we go ON THE FOAM let's confirm he won't slide on the table .
+       ~2: Before we go steep Trendelenburg, ON THE FOAM he won't slide on the table .
+       ~3: Before we go steep Trendelenburg, let's confirm ON THE FOAM on the table .
+       ~4: Before we go steep Trendelenburg, let's confirm he won't slide ON THE FOAM .
+[9.4] Let's pad the shoulder braces so they don't press too hard.  || 어깨 지지대를 패딩해서 너무 세게 누르지 않게 할게요. (23)  tag=어깨 패딩 icon=handshake2  kind=DF
+     D1: 어깨 지지대를 패딩해서 피부가 쓸리지 않게 할게요. (22)
+     D2: 지지대가 너무 단단하면 어깨에 압박이 심해져요. (21)
+     why: so they don't press too hard가 패딩의 목적이에요. too hard는 지나치게 세다는 정도를 말해요.
+     B  Let's [trim] the shoulder braces so they don't press too hard.
+     B  Let's [wipe] the shoulder braces so they don't press too hard.
+     B  Let's [stack] the shoulder braces so they don't press too hard.
+     B* Let's [pad] the shoulder braces so they don't press too hard.
+     chunks: Let's pad / the shoulder braces / so they don't / press too hard / .   decoy=<against the table>
+       ~0: AGAINST THE TABLE the shoulder braces so they don't press too hard .
+       ~1: Let's pad AGAINST THE TABLE so they don't press too hard .
+       ~2: Let's pad the shoulder braces AGAINST THE TABLE press too hard .
+       ~3: Let's pad the shoulder braces so they don't AGAINST THE TABLE .
+[9.5] I'll double-check the pad is secure before we tilt him.  || 기울이기 전에 패드가 잘 고정됐는지 다시 확인할게요. (23)  tag=패드 재확인 icon=redo  kind=PF
+     D1: 기울이기 전에 패드가 고정됐는지 확인할 곳부터 볼게요. (24)
+     D2: 패드가 한 번 밀리면 환자도 따라서 내려가요. (19)
+     why: double-check는 이미 본 것을 한 번 더 확인한다는 뜻이에요. is secure는 단단히 고정된 상태예요.
+     B  I'll double-check the pad is [clean] before we tilt him.
+     B  I'll double-check the pad is [soft] before we tilt him.
+     B  I'll double-check the pad is [thin] before we tilt him.
+     B* I'll double-check the pad is [secure] before we tilt him.
+     chunks: I'll double-check / the pad / is secure / before we tilt him / .   decoy=<on the cart>
+       ~0: ON THE CART the pad is secure before we tilt him .
+       ~1: I'll double-check ON THE CART is secure before we tilt him .
+       ~2: I'll double-check the pad ON THE CART before we tilt him .
+       ~3: I'll double-check the pad is secure ON THE CART .
+  ORDER ko=트렌델렌버그 안전 4문장 순서 | tag=대화 흐름 | why=패드부터 확인하고, 기울이기 전에 고정을 확인하고, 기울이는 동안 어깨를 보고, 미끄러지면 바로 알려요.
+    1. Let's check the anti-slip pad is under him.  (미끄럼 방지 패드가 밑에 있는지 확인할게요/패드/shield)
+    2. With the pad in place, confirm he's secured before we tilt the table.  (패드가 있으면 기울이기 전에 고정됐는지 확인하세요/고정/check)
+    3. As we tilt, watch his shoulders — no pressure on the braces.  (기울이는 동안 어깨를 살피세요 — 지지대에 압박이 없어야 해요/어깨/magnify)
+    4. If he starts to slide, stop and tell me right away.  (미끄러지기 시작하면 멈추고 바로 알려 주세요/중단/speech)
+    swap12: With the pad in place, confirm he's secured before we tilt the table. | Let's check the anti-slip pad is under him. | As we tilt, watch his shoulders — no pressure on the braces. | If he starts to slide, stop and tell me right away.
+    swap23: Let's check the anti-slip pad is under him. | As we tilt, watch his shoulders — no pressure on the braces. | With the pad in place, confirm he's secured before we tilt the table. | If he starts to slide, stop and tell me right away.
+    swap34: Let's check the anti-slip pad is under him. | With the pad in place, confirm he's secured before we tilt the table. | If he starts to slide, stop and tell me right away. | As we tilt, watch his shoulders — no pressure on the braces.
+
+######## S10 비만 환자 체위 지지 | role=colleague persona=Marcus Webb/순회간호사/neutral acuity=urgent
+   tagline: He's a big guy — let's get extra hands and the right supports before we position him. | brief: 고체중 환자의 체위를 안전하게 지지하세요.
+   keyPhrases: ["Let's get extra staff before we move him.", 'We need bariatric-rated supports and straps.', 'Distribute his weight to protect the pressure points.']
+[10.0] Let's get extra staff before we move him.  || 옮기기 전에 인력을 더 확보할게요. (15)  tag=인력 확보 icon=handshake2  kind=PF
+     D1: 인력을 확보할 연락처부터 찾을게요. (16)
+     D2: 무거운 분용 침대는 폭이 넓어요. (14)
+     why: before we move him이 움직이기 전에 끝내야 한다는 순서예요. extra는 이미 있는 인원에 더한다는 뜻이에요.
+     B  Let's get [local] staff before we move him.
+     B  Let's get [senior] staff before we move him.
+     B  Let's get [night] staff before we move him.
+     B* Let's get [extra] staff before we move him.
+     chunks: Let's get / extra staff / before we move him / .   decoy=<before the next case>
+       ~0: BEFORE THE NEXT CASE extra staff before we move him .
+       ~1: Let's get BEFORE THE NEXT CASE before we move him .
+       ~2: Let's get extra staff BEFORE THE NEXT CASE .
+[10.1] We need bariatric-rated supports and straps.  || 고체중 환자용 지지대와 끈이 필요해요. (17)  tag=장비 요구 icon=gear  kind=QF
+     D1: 고체중 환자용 지지대와 끈이 있나요? (16)
+     D2: 고체중용 장비는 허용 체중이 따로 정해져요. (19)
+     why: bariatric-rated는 고체중 환자를 위해 허용 하중이 정해진 장비라는 표기예요. supports and straps로 필요한 두 가지를 나열해요.
+     B  We need bariatric-rated [stirrups] and straps.
+     B  We need bariatric-rated [blankets] and straps.
+     B  We need bariatric-rated [gowns] and straps.
+     B* We need bariatric-rated [supports] and straps.
+     chunks: We need / bariatric-rated supports / and straps / .   decoy=<and stirrups>
+       ~0: AND STIRRUPS bariatric-rated supports and straps .
+       ~1: We need AND STIRRUPS and straps .
+       ~2: We need bariatric-rated supports AND STIRRUPS .
+[10.2] Distribute his weight to protect the pressure points.  || 압력점을 보호하려면 체중을 분산시키세요. (19)  tag=체중 분산 icon=shield  kind=PF
+     D1: 압력점을 보호하려면 체중 분산할 침대부터 보세요. (22)
+     D2: 체중이 클수록 압력점에 걸리는 힘도 커져요. (19)
+     why: 목적을 앞에 두고 distribute로 방법을 이어요. distribute는 한곳에 쏠리지 않게 고루 나눈다는 뜻이에요.
+     B* [Distribute] his weight to protect the pressure points.
+     B  [Measure] his weight to protect the pressure points.
+     B  [Record] his weight to protect the pressure points.
+     B  [Report] his weight to protect the pressure points.
+     chunks: Distribute his weight / to protect / the pressure points / .   decoy=<to move the bed>
+       ~0: TO MOVE THE BED to protect the pressure points .
+       ~1: Distribute his weight TO MOVE THE BED the pressure points .
+       ~2: Distribute his weight to protect TO MOVE THE BED .
+[10.3] He's a big guy — let's get extra hands and the right supports before we position him.  || 체구가 크시니 자세 잡기 전에 인력과 적정 장비부터 확보할게요. (27)  tag=사전 확보 icon=handshake2  kind=PF
+     D1: 체구가 크시니 자세 잡기 전에 인력과 장비를 확보할 계획부터 세울게요. (30)
+     D2: 고체중 환자는 자세 하나 바꾸는 데도 힘이 많이 들어요. (23)
+     why: big guy는 체구가 큰 사람을 가리키는 편한 구어예요. let's get으로 이어 해야 할 일로 넘어가요.
+     B  He's a big guy — let's get extra [chairs] and the right supports before we position him.
+     B  He's a big guy — let's get extra [lights] and the right supports before we position him.
+     B  He's a big guy — let's get extra [tables] and the right supports before we position him.
+     B* He's a big guy — let's get extra [hands] and the right supports before we position him.
+     chunks: He's a big guy / — let's get / extra hands / and the right supports / before we position him / .   decoy=<and the right lights>
+       ~0: AND THE RIGHT LIGHTS — let's get extra hands and the right supports before we position him .
+       ~1: He's a big guy AND THE RIGHT LIGHTS extra hands and the right supports before we position him .
+       ~2: He's a big guy — let's get AND THE RIGHT LIGHTS and the right supports before we position him .
+       ~3: He's a big guy — let's get extra hands AND THE RIGHT LIGHTS before we position him .
+       ~4: He's a big guy — let's get extra hands and the right supports AND THE RIGHT LIGHTS .
+[10.4] Let's use the bariatric bed so we can distribute his weight evenly.  || 체중을 고르게 분산하려면 고체중용 침대를 쓸게요. (22)  tag=장비 선택 icon=gear  kind=PF
+     D1: 체중을 고르게 분산할 침대부터 확인할게요. (19)
+     D2: 고체중용 침대는 폭과 허용 하중이 달라요. (18)
+     why: so we can distribute는 침대를 쓰는 목적을 밝혀요. evenly는 한쪽에 쏠리지 않고 고르게라는 뜻이에요.
+     B  Let's use the bariatric bed so we can distribute his weight [quickly].
+     B* Let's use the bariatric bed so we can distribute his weight [evenly].
+     B  Let's use the bariatric bed so we can distribute his weight [quietly].
+     B  Let's use the bariatric bed so we can distribute his weight [carefully].
+     chunks: Let's use / the bariatric bed / so we can distribute / his weight evenly / .   decoy=<the transfer sheet>
+       ~0: THE TRANSFER SHEET the bariatric bed so we can distribute his weight evenly .
+       ~1: Let's use THE TRANSFER SHEET so we can distribute his weight evenly .
+       ~2: Let's use the bariatric bed THE TRANSFER SHEET his weight evenly .
+       ~3: Let's use the bariatric bed so we can distribute THE TRANSFER SHEET .
+[10.5] Make sure we have enough staff before we turn a patient this size.  || 이 정도 체구는 돌리기 전에 인력이 충분한지 확인하세요. (24)  tag=인력 확인 icon=check  kind=PF
+     D1: 이 정도 체구는 돌리기 전에 인력을 확인할 책임자부터 정하세요. (27)
+     D2: 체구가 큰 환자를 돌릴 때는 손이 닿는 범위도 중요해요. (23)
+     why: this size는 환자의 체구를 직접 부르지 않고 돌려 말하는 표현이에요. before we turn이 확인할 시점을 정해요.
+     B* Make sure we have [enough] staff before we turn a patient this size.
+     B  Make sure we have [extra] staff before we turn a patient this size.
+     B  Make sure we have [spare] staff before we turn a patient this size.
+     B  Make sure we have [senior] staff before we turn a patient this size.
+     chunks: Make sure / we have enough staff / before we turn / a patient this size / .   decoy=<for a short case>
+       ~0: FOR A SHORT CASE we have enough staff before we turn a patient this size .
+       ~1: Make sure FOR A SHORT CASE before we turn a patient this size .
+       ~2: Make sure we have enough staff FOR A SHORT CASE a patient this size .
+       ~3: Make sure we have enough staff before we turn FOR A SHORT CASE .
+  ORDER ko=고체중 환자 체위 4문장 순서 | tag=대화 흐름 | why=인력을 먼저 모으고, 필요한 장비를 말하고, 체중을 분산할 침대를 정한 뒤, 모두 갖춰지면 인력이 충분한지 확인해요.
+    1. He's a big guy — let's get extra hands before we position him.  (체구가 크시니 자세 잡기 전에 인력부터 더 확보할게요/인력/handshake2)
+    2. We'll need bariatric-rated supports and straps for that.  (그러려면 고체중 환자용 지지대와 끈이 필요해요/장비/gear)
+    3. Let's use the bariatric bed so we can distribute his weight evenly.  (체중을 고르게 분산하려면 고체중용 침대를 쓸게요/침대/shield)
+    4. Once all of that is in place, let's confirm we have enough staff before we turn him.  (다 갖춰지면 돌리기 전에 인력이 충분한지 확인해요/확인/check)
+    swap12: We'll need bariatric-rated supports and straps for that. | He's a big guy — let's get extra hands before we position him. | Let's use the bariatric bed so we can distribute his weight evenly. | Once all of that is in place, let's confirm we have enough staff before we turn him.
+    swap23: He's a big guy — let's get extra hands before we position him. | Let's use the bariatric bed so we can distribute his weight evenly. | We'll need bariatric-rated supports and straps for that. | Once all of that is in place, let's confirm we have enough staff before we turn him.
+    swap34: He's a big guy — let's get extra hands before we position him. | We'll need bariatric-rated supports and straps for that. | Once all of that is in place, let's confirm we have enough staff before we turn him. | Let's use the bariatric bed so we can distribute his weight evenly.
+
+######## S11 체위 변경 관·라인 보호 | role=colleague persona=Angela Reyes/마취과 간호사/neutral acuity=urgent
+   tagline: Before we turn him, who's got the ET tube and who's got the IV lines? | brief: 체위 변경 시 관과 라인을 보호하세요.
+   keyPhrases: ["Who's securing the airway during the turn?", 'Watch the IV lines and the Foley so nothing pulls.', 'Call out if any line gets tight.']
+[11.0] Who's securing the airway during the turn?  || 돌리는 동안 기도는 누가 고정하나요? (16)  tag=담당 질문 icon=speech  kind=QF
+     D1: 돌리는 동안 기도는 어느 쪽에서 고정하나요? (19)
+     D2: 돌릴 때 기도 튜브가 빠질 위험이 커요. (16)
+     why: Who's ...?로 기도를 고정할 담당을 사람으로 정하게 해요. during the turn이 그 담당이 필요한 시간을 말해요.
+     B  Who's securing the [pump] during the turn?
+     B  Who's securing the [bed rail] during the turn?
+     B* Who's securing the [airway] during the turn?
+     B  Who's securing the [IV pole] during the turn?
+     chunks: Who's securing / the airway / during the turn / ?   decoy=<the pump>
+       ~0: THE PUMP the airway during the turn ?
+       ~1: Who's securing THE PUMP during the turn ?
+       ~2: Who's securing the airway THE PUMP ?
+[11.1] Watch the IV lines and the Foley so nothing pulls.  || IV 라인이랑 유치도뇨관이 당겨지지 않게 살펴보세요. (24)  tag=라인 보호 icon=shield  kind=PF
+     D1: IV 라인이랑 유치도뇨관을 살펴볼 동료부터 불러 주세요. (25)
+     D2: 라인이 당겨지면 정맥로가 빠질 위험이 훨씬 커요. (21)
+     why: so nothing pulls는 살피는 목적을 결과절로 이어요. Watch는 눈을 떼지 않고 계속 본다는 뜻이에요.
+     B  Watch the IV lines and the Foley so nothing [leaks].
+     B  Watch the IV lines and the Foley so nothing [drips].
+     B  Watch the IV lines and the Foley so nothing [clogs].
+     B* Watch the IV lines and the Foley so nothing [pulls].
+     chunks: Watch / the IV lines / and the Foley / so nothing pulls / .   decoy=<and the suction>
+       ~0: AND THE SUCTION the IV lines and the Foley so nothing pulls .
+       ~1: Watch AND THE SUCTION and the Foley so nothing pulls .
+       ~2: Watch the IV lines AND THE SUCTION so nothing pulls .
+       ~3: Watch the IV lines and the Foley AND THE SUCTION .
+[11.2] Call out if any line gets tight.  || 라인이 팽팽해지면 소리쳐 알려 주세요. (17)  tag=경고 구령 icon=speaker  kind=DF
+     D1: 라인이 팽팽해지면 손을 들어 알려 주세요. (18)
+     D2: 라인이 팽팽하면 삽입 부위가 당겨져요. (17)
+     why: Call out은 소리 내어 모두에게 알리라는 뜻의 구어예요. if any line gets tight가 소리쳐야 하는 조건이에요.
+     B  Call out if any line gets [wet].
+     B  Call out if any line gets [dirty].
+     B* Call out if any line gets [tight].
+     B  Call out if any line gets [long].
+     chunks: Call out / if any line / gets tight / .   decoy=<if any lamp gets hot>
+       ~0: IF ANY LAMP GETS HOT if any line gets tight .
+       ~1: Call out IF ANY LAMP GETS HOT gets tight .
+       ~2: Call out if any line IF ANY LAMP GETS HOT .
+[11.3] Before we turn him, who's got the ET tube and who's got the IV lines?  || 돌리기 전에 기관튜브는 누가, IV 라인은 누가 맡을까요? (25)  tag=담당 정하기 icon=speech  kind=PF
+     D1: 돌리기 전에 기관튜브와 IV 라인을 맡을 분들께 말할까요? (25)
+     D2: 기관튜브와 IV 라인은 담당이 따로 있으면 덜 꼬여요. (23)
+     why: who's got은 누가 맡았는지 묻는 구어예요. 기관튜브와 IV 라인을 따로 물어 각각 담당이 정해지게 해요.
+     B  Before we turn him, who's got the [chest tube] and who's got the IV lines?
+     B  Before we turn him, who's got the [drain tube] and who's got the IV lines?
+     B  Before we turn him, who's got the [suction tube] and who's got the IV lines?
+     B* Before we turn him, who's got the [ET tube] and who's got the IV lines?
+     chunks: Before we turn him, / who's got / the ET tube / and who's got / the IV lines / ?   decoy=<and who's got the bed>
+       ~0: AND WHO'S GOT THE BED who's got the ET tube and who's got the IV lines ?
+       ~1: Before we turn him, AND WHO'S GOT THE BED the ET tube and who's got the IV lines ?
+       ~2: Before we turn him, who's got AND WHO'S GOT THE BED and who's got the IV lines ?
+       ~3: Before we turn him, who's got the ET tube AND WHO'S GOT THE BED the IV lines ?
+       ~4: Before we turn him, who's got the ET tube and who's got AND WHO'S GOT THE BED ?
+[11.4] Let's decide who watches the airway before we move him.  || 옮기기 전에 기도는 누가 볼지 정할게요. (17)  tag=담당 확정 icon=check  kind=PF
+     D1: 옮기기 전에 기도를 볼 분부터 찾을게요. (17)
+     D2: 기도 담당이 없으면 돌리는 순간 공백이 생겨요. (20)
+     why: Let's decide who watches로 누가 볼지를 같이 정하자고 말해요. before we move him이 정해야 할 시점이에요.
+     B  Let's decide who watches the [circuit] before we move him.
+     B  Let's decide who watches the [bed] before we move him.
+     B  Let's decide who watches the [cuff] before we move him.
+     B* Let's decide who watches the [airway] before we move him.
+     chunks: Let's decide / who watches / the airway / before we move him / .   decoy=<the lights>
+       ~0: THE LIGHTS who watches the airway before we move him .
+       ~1: Let's decide THE LIGHTS the airway before we move him .
+       ~2: Let's decide who watches THE LIGHTS before we move him .
+       ~3: Let's decide who watches the airway THE LIGHTS .
+[11.5] I'll hold the Foley steady so it doesn't pull during the turn.  || 돌리는 동안 유치도뇨관이 당겨지지 않게 잡고 있을게요. (24)  tag=도뇨관 잡기 icon=handshake2  kind=DF
+     D1: 돌리는 동안 유치도뇨관이 꼬이지 않게 잡고 있을게요. (23)
+     D2: 유치도뇨관은 소변 주머니와 길게 이어져 있어요. (21)
+     why: so it doesn't pull이 잡고 있는 목적을 말해요. steady는 흔들리지 않게 꼭 잡아 둔다는 뜻이에요.
+     B  I'll hold the Foley [warm] so it doesn't pull during the turn.
+     B  I'll hold the Foley [low] so it doesn't pull during the turn.
+     B  I'll hold the Foley [neat] so it doesn't pull during the turn.
+     B* I'll hold the Foley [steady] so it doesn't pull during the turn.
+     chunks: I'll hold / the Foley steady / so it doesn't pull / during the turn / .   decoy=<by the bed>
+       ~0: BY THE BED the Foley steady so it doesn't pull during the turn .
+       ~1: I'll hold BY THE BED so it doesn't pull during the turn .
+       ~2: I'll hold the Foley steady BY THE BED during the turn .
+       ~3: I'll hold the Foley steady so it doesn't pull BY THE BED .
+  ORDER ko=체위 변경 관·라인 보호 4문장 순서 | tag=대화 흐름 | why=기관튜브와 라인 담당을 먼저 정하고, 라인을 살피며, 팽팽하면 소리쳐 알리고, 돌린 뒤 라인이 제자리인지 다시 봐요.
+    1. Before we turn him, who's got the ET tube and who's got the IV lines?  (돌리기 전에 기관튜브는 누가, IV 라인은 누가 맡을까요/담당/speech)
+    2. Good. Watch the IV lines and the Foley so nothing pulls.  (좋아요. 아무것도 당겨지지 않게 IV 라인이랑 유치도뇨관을 살피세요/살피기/shield)
+    3. During the turn, call out if any line gets tight.  (돌리는 동안 라인이 팽팽해지면 소리쳐 알려 주세요/경고/speaker)
+    4. Once he's turned, let's check that every line is still where it was.  (돌린 뒤에는 모든 라인이 제자리인지 확인해요/재확인/redo)
+    swap12: Good. Watch the IV lines and the Foley so nothing pulls. | Before we turn him, who's got the ET tube and who's got the IV lines? | During the turn, call out if any line gets tight. | Once he's turned, let's check that every line is still where it was.
+    swap23: Before we turn him, who's got the ET tube and who's got the IV lines? | During the turn, call out if any line gets tight. | Good. Watch the IV lines and the Foley so nothing pulls. | Once he's turned, let's check that every line is still where it was.
+    swap34: Before we turn him, who's got the ET tube and who's got the IV lines? | Good. Watch the IV lines and the Foley so nothing pulls. | Once he's turned, let's check that every line is still where it was. | During the turn, call out if any line gets tight.
+
+######## S12 압력점 패딩 | role=colleague persona=Kelly Mars/수술 테크/neutral acuity=routine
+   tagline: Let's pad the elbows, heels, and any bony point before the drapes go on. | brief: 압력점을 적절히 패딩하세요.
+   keyPhrases: ["Let's pad every bony prominence.", 'Check the elbows, heels, and the sacrum.', 'Make sure the padding stays in place.']
+[12.0] Let's pad every bony prominence.  || 뼈가 튀어나온 곳은 다 패딩할게요. (15)  tag=압력점 패딩 icon=shield  kind=PF
+     D1: 튀어나온 곳을 패딩할 패드부터 꺼낼게요. (18)
+     D2: 뼈가 튀어나온 곳은 피부가 얇아요. (15)
+     why: Let's pad는 함께 하자는 제안이에요. every는 하나도 빠뜨리지 않고 모두라는 뜻이에요.
+     B  Let's pad every [soft] prominence.
+     B  Let's pad every [swollen] prominence.
+     B* Let's pad every [bony] prominence.
+     B  Let's pad every [loose] prominence.
+     chunks: Let's pad / every bony / prominence / .   decoy=<every pillow>
+       ~0: EVERY PILLOW every bony prominence .
+       ~1: Let's pad EVERY PILLOW prominence .
+       ~2: Let's pad every bony EVERY PILLOW .
+[12.1] Check the elbows, heels, and the sacrum.  || 팔꿈치, 발꿈치, 엉치뼈를 확인하세요. (18)  tag=부위 점검 icon=check  kind=PF
+     D1: 팔꿈치, 발꿈치, 엉치뼈를 볼 곳부터 정하세요. (21)
+     D2: 누우면 엉치뼈에 하중이 실려 있어요. (16)
+     why: 세 부위를 순서대로 짚어 빠짐없이 확인하게 해요. 나열 항목을 and로 마무리해 목록이 끝났음을 알려요.
+     B  Check the elbows, heels, and the [scalp].
+     B  Check the elbows, heels, and the [knuckle].
+     B* Check the elbows, heels, and the [sacrum].
+     B  Check the elbows, heels, and the [wrist].
+     chunks: Check / the elbows, heels, / and the sacrum / .   decoy=<and the knees>
+       ~0: AND THE KNEES the elbows, heels, and the sacrum .
+       ~1: Check AND THE KNEES and the sacrum .
+       ~2: Check the elbows, heels, AND THE KNEES .
+[12.2] Make sure the padding stays in place.  || 패딩이 제자리에 유지되는지 확인하세요. (18)  tag=유지 확인 icon=check  kind=FF
+     D1: 패딩은 시간이 지나면 납작해져요. (15)
+     D2: 패딩이 밀리면 뼈 부위가 그대로 드러나요. (18)
+     why: stays in place는 제자리를 벗어나지 않고 그대로 있다는 뜻이에요. Make sure로 한 번 더 확인하라고 말해요.
+     B  Make sure the [strap] stays in place.
+     B  Make sure the [sheet] stays in place.
+     B* Make sure the [padding] stays in place.
+     B  Make sure the [tray] stays in place.
+     chunks: Make sure / the padding stays / in place / .   decoy=<in the bag>
+       ~0: IN THE BAG the padding stays in place .
+       ~1: Make sure IN THE BAG in place .
+       ~2: Make sure the padding stays IN THE BAG .
+[12.3] Let's pad the elbows, heels, and any bony point before the drapes go on.  || 수술포를 덮기 전에 팔꿈치, 발꿈치, 그리고 뼈가 튀어나온 곳을 패딩할게요. (33)  tag=사전 패딩 icon=shield  kind=PF
+     D1: 수술포를 덮기 전에 팔꿈치, 발꿈치, 뼈 부위를 패딩할 패드를 챙길게요. (31)
+     D2: 수술포를 덮기 전에 패딩을 끝내 두면 나중에 다시 손볼 일이 없어요. (28)
+     why: before the drapes go on이 수술포가 덮이기 전이라는 기한을 정해요. and any bony point가 목록 밖 부위도 놓치지 말라는 뜻이에요.
+     B  Let's pad the elbows, heels, and any bony point before the [gloves] go on.
+     B* Let's pad the elbows, heels, and any bony point before the [drapes] go on.
+     B  Let's pad the elbows, heels, and any bony point before the [masks] go on.
+     B  Let's pad the elbows, heels, and any bony point before the [gowns] go on.
+     chunks: Let's pad / the elbows, heels, / and any bony point / before the drapes go on / .   decoy=<before the lights go on>
+       ~0: BEFORE THE LIGHTS GO ON the elbows, heels, and any bony point before the drapes go on .
+       ~1: Let's pad BEFORE THE LIGHTS GO ON and any bony point before the drapes go on .
+       ~2: Let's pad the elbows, heels, BEFORE THE LIGHTS GO ON before the drapes go on .
+       ~3: Let's pad the elbows, heels, and any bony point BEFORE THE LIGHTS GO ON .
+[12.4] Let's check that the sacrum padding hasn't shifted.  || 엉치뼈 패딩이 밀리지 않았는지 확인할게요. (19)  tag=패딩 점검 icon=magnify  kind=PF
+     D1: 엉치뼈 패딩을 확인할 때 쓸 손전등부터 켤게요. (20)
+     D2: 엉치뼈 패딩은 체중을 제일 많이 받아요. (17)
+     why: hasn't shifted는 이미 일어난 이동이 지금까지 없었는지 현재완료로 확인해요. that절이 확인할 내용을 담아요.
+     B* Let's check that the sacrum padding hasn't [shifted].
+     B  Let's check that the sacrum padding hasn't [bunched].
+     B  Let's check that the sacrum padding hasn't [soaked].
+     B  Let's check that the sacrum padding hasn't [torn].
+     chunks: Let's check / that the sacrum padding / hasn't shifted / .   decoy=<that the pillow>
+       ~0: THAT THE PILLOW that the sacrum padding hasn't shifted .
+       ~1: Let's check THAT THE PILLOW hasn't shifted .
+       ~2: Let's check that the sacrum padding THAT THE PILLOW .
+[12.5] I'll make sure every pressure point stays padded.  || 모든 압력점이 계속 패딩되어 있는지 확인할게요. (21)  tag=유지 약속 icon=handshake2  kind=PF
+     D1: 모든 압력점을 패딩할 패드가 남았는지 확인할게요. (22)
+     D2: 수술이 길어질수록 압력점의 부담이 커져요. (19)
+     why: stays padded는 패딩된 상태를 계속 유지한다는 뜻이에요. I'll make sure로 내가 책임지고 확인하겠다고 말해요.
+     B  I'll make sure every pressure point stays [lit].
+     B  I'll make sure every pressure point stays [heated].
+     B  I'll make sure every pressure point stays [sealed].
+     B* I'll make sure every pressure point stays [padded].
+     chunks: I'll make sure / every pressure point / stays padded / .   decoy=<every pressure gauge>
+       ~0: EVERY PRESSURE GAUGE every pressure point stays padded .
+       ~1: I'll make sure EVERY PRESSURE GAUGE stays padded .
+       ~2: I'll make sure every pressure point EVERY PRESSURE GAUGE .
+  ORDER ko=압력점 패딩 4문장 순서 | tag=대화 흐름 | why=수술포 전에 패딩할 곳을 말하고, 세 부위에 패딩이 있는지 보고, 유지되는지 확인한 뒤, 확인했다고 기록해요.
+    1. Let's pad every bony prominence before the drapes go on.  (수술포 전에 뼈가 튀어나온 곳은 다 패딩할게요/패딩/shield)
+    2. Check that the elbows, heels, and sacrum all have it.  (팔꿈치, 발꿈치, 엉치뼈에 다 있는지 확인하세요/부위/check)
+    3. Make sure it stays in place.  (그게 제자리에 유지되는지 확인하세요/유지/magnify)
+    4. I'll note in the chart that they were padded and checked.  (패딩하고 확인했다고 차트에 적어 둘게요/기록/pencil)
+    swap12: Check that the elbows, heels, and sacrum all have it. | Let's pad every bony prominence before the drapes go on. | Make sure it stays in place. | I'll note in the chart that they were padded and checked.
+    swap23: Let's pad every bony prominence before the drapes go on. | Make sure it stays in place. | Check that the elbows, heels, and sacrum all have it. | I'll note in the chart that they were padded and checked.
+    swap34: Let's pad every bony prominence before the drapes go on. | Check that the elbows, heels, and sacrum all have it. | I'll note in the chart that they were padded and checked. | Make sure it stays in place.
+
+######## S13 관절 과신전 방지 | role=colleague persona=Peter Nguyen/마취과 의사/neutral acuity=routine
+   tagline: Let's make sure his shoulder and neck aren't over-extended in this position. | brief: 관절이 과신전되지 않도록 방지하세요.
+   keyPhrases: ['Keep the joints in a natural, neutral range.', "The neck and shoulder shouldn't be over-extended.", "Support the limb so it doesn't hang."]
+[13.0] Keep the joints in a natural, neutral range.  || 관절은 자연스럽고 중립적인 범위로 유지하세요. (21)  tag=관절 범위 icon=compass  kind=PF
+     D1: 관절을 자연스러운 범위로 유지할 받침부터 확인하세요. (24)
+     D2: 관절은 중립 범위를 벗어나면 통증이 생겨요. (19)
+     why: natural, neutral처럼 형용사를 쉼표로 이어 범위의 성격을 두 번 말해요. range는 움직여도 되는 허용 폭을 뜻해요.
+     B  Keep the joints in a natural, neutral [rule].
+     B  Keep the joints in a natural, neutral [limit].
+     B  Keep the joints in a natural, neutral [level].
+     B* Keep the joints in a natural, neutral [range].
+     chunks: Keep the joints / in a natural, / neutral range / .   decoy=<at a fixed angle>
+       ~0: AT A FIXED ANGLE in a natural, neutral range .
+       ~1: Keep the joints AT A FIXED ANGLE neutral range .
+       ~2: Keep the joints in a natural, AT A FIXED ANGLE .
+[13.1] The neck and shoulder shouldn't be over-extended.  || 목과 어깨가 과하게 늘어나면 안 돼요. (16)  tag=과신전 금지 icon=shield  kind=PF
+     D1: 목과 어깨가 늘어나지 않을 받침부터 보세요. (19)
+     D2: 목과 어깨는 과하게 꺾이면 아파요. (15)
+     why: shouldn't be는 하면 안 되는 상태를 말하는 꼴이에요. over-extended는 정상 범위를 넘게 젖혀졌다는 뜻이에요.
+     B  The neck and shoulder [can't] be over-extended.
+     B  The neck and shoulder [won't] be over-extended.
+     B  The neck and shoulder [wouldn't] be over-extended.
+     B* The neck and shoulder [shouldn't] be over-extended.
+     chunks: The neck and shoulder / shouldn't be / over-extended / .   decoy=<while he's prone>
+       ~0: WHILE HE'S PRONE shouldn't be over-extended .
+       ~1: The neck and shoulder WHILE HE'S PRONE over-extended .
+       ~2: The neck and shoulder shouldn't be WHILE HE'S PRONE .
+[13.2] Support the limb so it doesn't hang.  || 사지가 늘어지지 않게 지지해 주세요. (16)  tag=사지 지지 icon=handshake2  kind=PF
+     D1: 사지를 지지할 패드부터 가져와 주세요. (17)
+     D2: 늘어진 사지는 관절을 잡아당겨요. (15)
+     why: so it doesn't hang이 지지하는 목적을 말해요. limb는 팔이나 다리 같은 사지를 가리켜요.
+     B  Support the [cord] so it doesn't hang.
+     B* Support the [limb] so it doesn't hang.
+     B  Support the [hose] so it doesn't hang.
+     B  Support the [pad] so it doesn't hang.
+     chunks: Support the limb / so it doesn't / hang / .   decoy=<so it doesn't leak>
+       ~0: SO IT DOESN'T LEAK so it doesn't hang .
+       ~1: Support the limb SO IT DOESN'T LEAK hang .
+       ~2: Support the limb so it doesn't SO IT DOESN'T LEAK .
+[13.3] Let's make sure his shoulder and neck aren't over-extended in this position.  || 이 자세에서 어깨와 목이 과신전되지 않았는지 확인할게요. (25)  tag=과신전 확인 icon=check  kind=PF
+     D1: 이 자세에서 어깨와 목이 과신전됐는지 확인할 곳부터 둘러볼게요. (28)
+     D2: 이 자세에서는 어깨와 목이 뒤로 젖혀지기 쉬워요. (21)
+     why: aren't over-extended는 과하게 젖혀지지 않은 상태를 확인해요. in this position이 이 체위에서의 위험임을 짚어요.
+     B* Let's make sure his shoulder and neck aren't over-extended in this [position].
+     B  Let's make sure his shoulder and neck aren't over-extended in this [room].
+     B  Let's make sure his shoulder and neck aren't over-extended in this [bed].
+     B  Let's make sure his shoulder and neck aren't over-extended in this [chair].
+     chunks: Let's make sure / his shoulder and neck / aren't over-extended / in this position / .   decoy=<in recovery>
+       ~0: IN RECOVERY his shoulder and neck aren't over-extended in this position .
+       ~1: Let's make sure IN RECOVERY aren't over-extended in this position .
+       ~2: Let's make sure his shoulder and neck IN RECOVERY in this position .
+       ~3: Let's make sure his shoulder and neck aren't over-extended IN RECOVERY .
+[13.4] Let's keep every joint in a neutral range during the case.  || 수술 내내 모든 관절을 중립 범위로 유지할게요. (20)  tag=유지 약속 icon=handshake2  kind=PF
+     D1: 수술 내내 모든 관절을 살필 간격부터 정할게요. (20)
+     D2: 수술이 길어지면 자세가 서서히 변해요. (17)
+     why: during the case가 유지해야 하는 기간 전체를 말해요. every joint로 예외 없이 모든 관절을 대상에 넣어요.
+     B* Let's keep every joint in a neutral range during the [case].
+     B  Let's keep every joint in a neutral range during the [shift].
+     B  Let's keep every joint in a neutral range during the [visit].
+     B  Let's keep every joint in a neutral range during the [walk].
+     chunks: Let's keep / every joint / in a neutral range / during the case / .   decoy=<for the next case>
+       ~0: FOR THE NEXT CASE every joint in a neutral range during the case .
+       ~1: Let's keep FOR THE NEXT CASE in a neutral range during the case .
+       ~2: Let's keep every joint FOR THE NEXT CASE during the case .
+       ~3: Let's keep every joint in a neutral range FOR THE NEXT CASE .
+[13.5] I'll support his arm so it doesn't hang off the table.  || 팔이 수술대 밖으로 늘어지지 않게 지지할게요. (20)  tag=팔 지지 icon=handshake2  kind=NF
+     D1: 팔 아래 받칠 쿠션을 수술대 옆에 놓을게요. (18)
+     D2: 수술대 밖으로 나온 팔은 금방 저려 와요. (17)
+     why: so it doesn't hang off the table이 지지하는 목적을 말해요. support는 받쳐서 떨어지지 않게 한다는 뜻이에요.
+     B  I'll [wash] his arm so it doesn't hang off the table.
+     B* I'll [support] his arm so it doesn't hang off the table.
+     B  I'll [count] his arm so it doesn't hang off the table.
+     B  I'll [weigh] his arm so it doesn't hang off the table.
+     chunks: I'll support / his arm / so it doesn't hang / off the table / .   decoy=<over his head>
+       ~0: OVER HIS HEAD his arm so it doesn't hang off the table .
+       ~1: I'll support OVER HIS HEAD so it doesn't hang off the table .
+       ~2: I'll support his arm OVER HIS HEAD off the table .
+       ~3: I'll support his arm so it doesn't hang OVER HIS HEAD .
+  ORDER ko=관절 과신전 방지 4문장 순서 | tag=대화 흐름 | why=먼저 관절 범위의 원칙을 말하고, 목과 어깨를 확인하고, 사지를 받친 뒤, 수술 내내 그 범위를 지키겠다고 약속해요.
+    1. Keep the joints in a natural, neutral range.  (관절은 자연스럽고 중립적인 범위로 유지하세요/원칙/compass)
+    2. Make sure the neck and shoulder aren't over-extended in this position.  (이 자세에서 목과 어깨가 과신전되지 않았는지 확인하세요/확인/check)
+    3. Support the limb so it doesn't hang off the table.  (팔다리가 수술대 밖으로 늘어지지 않게 지지하세요/지지/handshake2)
+    4. Once everything is supported, I'll keep every joint in that range during the case.  (다 받쳤으면 수술 내내 모든 관절을 그 범위로 유지할게요/약속/shield)
+    swap12: Make sure the neck and shoulder aren't over-extended in this position. | Keep the joints in a natural, neutral range. | Support the limb so it doesn't hang off the table. | Once everything is supported, I'll keep every joint in that range during the case.
+    swap23: Keep the joints in a natural, neutral range. | Support the limb so it doesn't hang off the table. | Make sure the neck and shoulder aren't over-extended in this position. | Once everything is supported, I'll keep every joint in that range during the case.
+    swap34: Keep the joints in a natural, neutral range. | Make sure the neck and shoulder aren't over-extended in this position. | Once everything is supported, I'll keep every joint in that range during the case. | Support the limb so it doesn't hang off the table.
+
+######## S14 장시간 수술 체위 재점검 | role=colleague persona=Sharon Delacroix/순회간호사/neutral acuity=routine
+   tagline: We've been going a few hours now — let's recheck the pressure points and padding. | brief: 장시간 수술에서 체위와 압력점을 주기적으로 재점검하세요.
+   keyPhrases: ["It's been a while — let's reassess the pressure points.", 'Any redness or shifting we should correct?', "I'll document the position check."]
+[14.0] It's been a while — let's reassess the pressure points.  || 시간이 좀 지났으니 압력점을 다시 평가할게요. (20)  tag=시간 경과 icon=calendar  kind=PF
+     D1: 시간이 좀 지났으니 압력점을 평가할 기록부터 펼칠게요. (24)
+     D2: 압력점은 시간이 갈수록 상태가 달라져요. (18)
+     why: It's been a while은 한참 지났다는 뜻의 구어예요. let's reassess는 다시 평가하자는 제안이에요.
+     B* It's been a [while] — let's reassess the pressure points.
+     B  It's been a [day] — let's reassess the pressure points.
+     B  It's been a [month] — let's reassess the pressure points.
+     B  It's been a [year] — let's reassess the pressure points.
+     chunks: It's / been a while / — let's reassess / the pressure points / .   decoy=<for a short while>
+       ~0: FOR A SHORT WHILE been a while — let's reassess the pressure points .
+       ~1: It's FOR A SHORT WHILE — let's reassess the pressure points .
+       ~2: It's been a while FOR A SHORT WHILE the pressure points .
+       ~3: It's been a while — let's reassess FOR A SHORT WHILE .
+[14.1] Any redness or shifting we should correct?  || 바로잡아야 할 발적이나 밀림이 있나요? (17)  tag=이상 질문 icon=magnify  kind=QQ
+     D1: 바로잡을 발적이나 밀림을 보셨어요? (16)
+     D2: 바로잡아야 할 발적이나 밀림이 어디 있나요? (19)
+     why: Any redness or shifting ...?는 있는지 없는지 묻는 짧은 질문이에요. we should correct가 바로잡아야 할 것만 물어 범위를 좁혀요.
+     B* Any redness or [shifting] we should correct?
+     B  Any redness or [noise] we should correct?
+     B  Any redness or [smell] we should correct?
+     B  Any redness or [glare] we should correct?
+     chunks: Any redness / or shifting / we should correct / ?   decoy=<or swelling>
+       ~0: OR SWELLING or shifting we should correct ?
+       ~1: Any redness OR SWELLING we should correct ?
+       ~2: Any redness or shifting OR SWELLING ?
+[14.2] I'll document the position check.  || 자세 확인 내용을 기록할게요. (13)  tag=기록 약속 icon=pencil  kind=PF
+     D1: 자세 확인 내용을 적을 서식을 열게요. (16)
+     D2: 자세 확인은 기록에 남아요. (12)
+     why: document는 문서로 남긴다는 뜻의 동사예요. position check를 명사구로 묶어 무엇을 남기는지 한 덩어리로 말해요.
+     B  I'll [announce] the position check.
+     B  I'll [order] the position check.
+     B* I'll [document] the position check.
+     B  I'll [print] the position check.
+     chunks: I'll document / the position / check / .   decoy=<the supply check>
+       ~0: THE SUPPLY CHECK the position check .
+       ~1: I'll document THE SUPPLY CHECK check .
+       ~2: I'll document the position THE SUPPLY CHECK .
+[14.3] We've been going a few hours now — let's recheck the pressure points and padding.  || 몇 시간째 진행 중이니 압력점과 패딩을 다시 확인할게요. (24)  tag=재점검 icon=redo  kind=PF
+     D1: 몇 시간째 진행 중이니 압력점과 패딩을 확인할 담당을 지정할게요. (28)
+     D2: 몇 시간째 지나면 패딩이 눌려서 두께가 줄어요. (20)
+     why: We've been going은 일이 계속 진행 중이라는 현재완료 진행형이에요. a few hours now가 재점검이 필요한 이유를 시간으로 말해요.
+     B  We've been going a few hours now — let's [rewrite] the pressure points and padding.
+     B  We've been going a few hours now — let's [relabel] the pressure points and padding.
+     B* We've been going a few hours now — let's [recheck] the pressure points and padding.
+     B  We've been going a few hours now — let's [reorder] the pressure points and padding.
+     chunks: We've been going / a few hours now / — let's recheck / the pressure points / and padding / .   decoy=<just a few minutes>
+       ~0: JUST A FEW MINUTES a few hours now — let's recheck the pressure points and padding .
+       ~1: We've been going JUST A FEW MINUTES — let's recheck the pressure points and padding .
+       ~2: We've been going a few hours now JUST A FEW MINUTES the pressure points and padding .
+       ~3: We've been going a few hours now — let's recheck JUST A FEW MINUTES and padding .
+       ~4: We've been going a few hours now — let's recheck the pressure points JUST A FEW MINUTES .
+[14.4] Let's check for any redness where the padding has been.  || 패딩이 있던 자리에 발적이 없는지 확인할게요. (20)  tag=발적 확인 icon=magnify  kind=PF
+     D1: 패딩이 있던 자리를 확인할 거울부터 켤게요. (19)
+     D2: 패딩을 길게 대고 있으면 붉은 자국이 남아요. (19)
+     why: where the padding has been은 패딩이 있었던 자리를 관계부사로 짚어요. for any redness로 발적의 유무를 확인 대상으로 삼아요.
+     B  Let's check for any redness where the [tape] has been.
+     B  Let's check for any redness where the [gauze] has been.
+     B* Let's check for any redness where the [padding] has been.
+     B  Let's check for any redness where the [glue] has been.
+     chunks: Let's check / for any redness / where the padding / has been / .   decoy=<where the tape was>
+       ~0: WHERE THE TAPE WAS for any redness where the padding has been .
+       ~1: Let's check WHERE THE TAPE WAS where the padding has been .
+       ~2: Let's check for any redness WHERE THE TAPE WAS has been .
+       ~3: Let's check for any redness where the padding WHERE THE TAPE WAS .
+[14.5] I'll record what we corrected and who checked it.  || 무엇을 바로잡았고 누가 확인했는지 기록할게요. (21)  tag=교정 기록 icon=pencil  kind=PF
+     D1: 무엇을 바로잡았고 누가 확인했는지 적을 서식부터 열게요. (25)
+     D2: 교정 내용과 확인한 사람은 기록에 남아요. (18)
+     why: what we corrected와 who checked는 각각 의문사 절로 기록할 두 항목을 말해요. 무엇을 고쳤는지와 누가 확인했는지를 함께 남겨요.
+     B  I'll [order] what we corrected and who checked it.
+     B  I'll [print] what we corrected and who checked it.
+     B* I'll [record] what we corrected and who checked it.
+     B  I'll [count] what we corrected and who checked it.
+     chunks: I'll record / what we corrected / and who checked / it / .   decoy=<what we ordered>
+       ~0: WHAT WE ORDERED what we corrected and who checked it .
+       ~1: I'll record WHAT WE ORDERED and who checked it .
+       ~2: I'll record what we corrected WHAT WE ORDERED it .
+       ~3: I'll record what we corrected and who checked WHAT WE ORDERED .
+  ORDER ko=장시간 체위 재점검 4문장 순서 | tag=대화 흐름 | why=시간이 지났다고 재평가를 시작하고, 이상을 묻고, 찾은 것을 바로잡은 뒤, 고친 것과 확인한 사람을 기록해요.
+    1. It's been a while — let's reassess the pressure points.  (시간이 좀 지났으니 압력점을 다시 평가할게요/시작/calendar)
+    2. Any redness or shifting we should correct?  (바로잡아야 할 발적이나 밀림이 있나요/질문/magnify)
+    3. Let's fix what we find right away.  (찾은 건 바로 바로잡아요/교정/shield)
+    4. I'll record what we corrected and who checked it.  (무엇을 바로잡았고 누가 확인했는지 기록할게요/기록/pencil)
+    swap12: Any redness or shifting we should correct? | It's been a while — let's reassess the pressure points. | Let's fix what we find right away. | I'll record what we corrected and who checked it.
+    swap23: It's been a while — let's reassess the pressure points. | Let's fix what we find right away. | Any redness or shifting we should correct? | I'll record what we corrected and who checked it.
+    swap34: It's been a while — let's reassess the pressure points. | Any redness or shifting we should correct? | I'll record what we corrected and who checked it. | Let's fix what we find right away.
+
+######## S15 체위 변경 중 활력 급강하 | role=colleague persona=Dr. Helen Cross/마취과 의사/neutral acuity=critical
+   tagline: His pressure just dropped hard after we repositioned — let's level the table and check. | brief: 체위 변경 후 활력이 급강하한 환자에게 대응하세요.
+   keyPhrases: ['His blood pressure dropped right after the position change.', "Let's bring the table back to neutral.", "I'll grab fluids and let anesthesia know."]
+[15.0] His blood pressure dropped right after the position change.  || 자세를 바꾼 직후에 혈압이 떨어졌어요. (17)  tag=상태 보고 icon=siren  kind=SF
+     D1: 자세를 바꾼 직후부터 혈압이 계속 떨어졌어요. (20)
+     D2: 마취 중에는 혈압이 체위에 민감해요. (16)
+     why: right after로 변화가 일어난 시점을 짚어요. dropped는 갑자기 낮아졌다는 보고 동사예요. 처치는 상대 판단을 따라요.
+     B  His blood [sugar] dropped right after the position change.
+     B  His blood [flow] dropped right after the position change.
+     B  His blood [volume] dropped right after the position change.
+     B* His blood [pressure] dropped right after the position change.
+     chunks: His blood pressure / dropped / right after / the position change / .   decoy=<on the screen>
+       ~0: ON THE SCREEN dropped right after the position change .
+       ~1: His blood pressure ON THE SCREEN right after the position change .
+       ~2: His blood pressure dropped ON THE SCREEN the position change .
+       ~3: His blood pressure dropped right after ON THE SCREEN .
+[15.1] Let's bring the table back to neutral.  || 테이블을 다시 중립으로 되돌릴게요. (16)  tag=중립 복귀 icon=redo  kind=PF
+     D1: 테이블을 되돌리기 전에 잠금부터 풀게요. (18)
+     D2: 수술대 경사는 조작 장치로 바꿔요. (15)
+     why: bring ... back to neutral은 원래의 중립으로 돌려놓는다는 뜻이에요. back이 되돌아가는 방향을 말해요.
+     B  Let's bring the table [up] to neutral.
+     B  Let's bring the table [out] to neutral.
+     B  Let's bring the table [over] to neutral.
+     B* Let's bring the table [back] to neutral.
+     chunks: Let's bring / the table back / to neutral / .   decoy=<to the wall>
+       ~0: TO THE WALL the table back to neutral .
+       ~1: Let's bring TO THE WALL to neutral .
+       ~2: Let's bring the table back TO THE WALL .
+[15.2] I'll grab fluids and let anesthesia know.  || 수액을 가져오고 마취과에 알릴게요. (16)  tag=수액·알림 icon=pager  kind=PF
+     D1: 수액을 가져오고 알릴 호출기부터 챙길게요. (19)
+     D2: 수액 라인은 팔에 미리 잡아 둬요. (14)
+     why: let ... know는 알려 준다는 뜻의 구어예요. 수액을 실제로 쓸지는 마취 쪽 판단이라 이 문장은 준비와 알림의 말투로만 익혀요.
+     B  I'll grab [gloves] and let anesthesia know.
+     B* I'll grab [fluids] and let anesthesia know.
+     B  I'll grab [tape] and let anesthesia know.
+     B  I'll grab [towels] and let anesthesia know.
+     chunks: I'll grab fluids / and let / anesthesia know / .   decoy=<and update the chart>
+       ~0: AND UPDATE THE CHART and let anesthesia know .
+       ~1: I'll grab fluids AND UPDATE THE CHART anesthesia know .
+       ~2: I'll grab fluids and let AND UPDATE THE CHART .
+[15.3] His pressure just dropped hard after we repositioned — let's level the table and check.  || 자세를 바꾸자마자 혈압이 확 떨어졌어요 — 테이블을 수평으로 맞추고 확인할게요. (35)  tag=혈압 보고 icon=siren  kind=PF
+     D1: 자세를 바꾸자마자 혈압이 확 떨어졌어요 — 테이블을 수평으로 맞출 손부터 부를게요. (36)
+     D2: 자세를 바꾸자마자 혈압이 확 떨어졌어요 — 혈압은 체위 변화에 바로 반응해요. (33)
+     why: just dropped hard가 갑작스럽고 큰 하락을 강조해요. let's level the table and check는 테이블부터 맞추고 상태를 본다는 제안이에요.
+     B  His pressure just dropped hard after we repositioned — let's [lock] the table and check.
+     B* His pressure just dropped hard after we repositioned — let's [level] the table and check.
+     B  His pressure just dropped hard after we repositioned — let's [raise] the table and check.
+     B  His pressure just dropped hard after we repositioned — let's [fold] the table and check.
+     chunks: His pressure just dropped / hard after we repositioned / — let's level the table / and check / .   decoy=<and bring the cart>
+       ~0: AND BRING THE CART hard after we repositioned — let's level the table and check .
+       ~1: His pressure just dropped AND BRING THE CART — let's level the table and check .
+       ~2: His pressure just dropped hard after we repositioned AND BRING THE CART and check .
+       ~3: His pressure just dropped hard after we repositioned — let's level the table AND BRING THE CART .
+[15.4] Let's tell anesthesia his pressure is dropping.  || 마취과에 혈압이 떨어지고 있다고 알릴게요. (19)  tag=알림 icon=pager  kind=PF
+     D1: 혈압이 떨어지고 있다고 알릴 번호부터 찾을게요. (21)
+     D2: 혈압은 모니터에서 숫자로 바로 보여요. (17)
+     why: Let's tell로 함께 알리자고 제안해요. his pressure is dropping은 지금도 떨어지는 중이라는 진행형 보고예요.
+     B* Let's tell anesthesia his [pressure] is dropping.
+     B  Let's tell anesthesia his [pulse] is dropping.
+     B  Let's tell anesthesia his [oxygen] is dropping.
+     B  Let's tell anesthesia his [fever] is dropping.
+     chunks: Let's tell / anesthesia / his pressure is dropping / .   decoy=<his heart rate>
+       ~0: HIS HEART RATE anesthesia his pressure is dropping .
+       ~1: Let's tell HIS HEART RATE his pressure is dropping .
+       ~2: Let's tell anesthesia HIS HEART RATE .
+[15.5] We'll bring him back to neutral and recheck his pressure.  || 다시 중립으로 되돌리고 혈압을 재확인할게요. (20)  tag=복귀 후 확인 icon=redo  kind=PF
+     D1: 다시 중립으로 되돌릴 준비부터 맞춰 둘게요. (19)
+     D2: 혈압 수치는 모니터에 그래프로도 나와요. (18)
+     why: We'll로 팀이 함께 한다고 말해요. recheck의 re-가 다시 확인한다는 뜻이에요.
+     B* We'll bring him back to [neutral] and recheck his pressure.
+     B  We'll bring him back to [upright] and recheck his pressure.
+     B  We'll bring him back to [seated] and recheck his pressure.
+     B  We'll bring him back to [standing] and recheck his pressure.
+     chunks: We'll bring him back / to neutral / and recheck / his pressure / .   decoy=<to the screen>
+       ~0: TO THE SCREEN to neutral and recheck his pressure .
+       ~1: We'll bring him back TO THE SCREEN and recheck his pressure .
+       ~2: We'll bring him back to neutral TO THE SCREEN his pressure .
+       ~3: We'll bring him back to neutral and recheck TO THE SCREEN .
+  ORDER ko=체위 변경 뒤 혈압 하락 4문장 순서 | tag=대화 흐름 | why=먼저 혈압이 떨어졌다고 알리고, 곧바로 테이블을 맞추며 더 필요한 걸 묻고, 요청받은 수액을 가져오고, 재확인하며 변화를 알려요.
+    1. His pressure just dropped hard after we repositioned.  (자세를 바꾸자마자 혈압이 확 떨어졌어요/알림/siren)
+    2. Let's level the table right away — tell me what else you need.  (바로 테이블을 수평으로 맞출게요 — 더 필요한 걸 말씀해 주세요/조치/redo)
+    3. I'll bring whatever fluids you ask for.  (요청하시는 수액은 제가 가져올게요/준비/pager)
+    4. We'll recheck his pressure and tell you about any change.  (혈압을 재확인하고 변화가 있으면 알려 드릴게요/재확인/check)
+    swap12: Let's level the table right away — tell me what else you need. | His pressure just dropped hard after we repositioned. | I'll bring whatever fluids you ask for. | We'll recheck his pressure and tell you about any change.
+    swap23: His pressure just dropped hard after we repositioned. | I'll bring whatever fluids you ask for. | Let's level the table right away — tell me what else you need. | We'll recheck his pressure and tell you about any change.
+    swap34: His pressure just dropped hard after we repositioned. | Let's level the table right away — tell me what else you need. | We'll recheck his pressure and tell you about any change. | I'll bring whatever fluids you ask for.
+
+######## S16 쇄석위 구획증후군 위험 | role=colleague persona=Dr. Omar Haddad/외과 의사/neutral acuity=urgent
+   tagline: His legs have been up in stirrups for hours — I'm worried about compartment syndrome. | brief: 장시간 쇄석위 환자의 구획증후군 위험을 감시하고 보고하세요.
+   keyPhrases: ['His legs have been elevated for a long time now.', "Let's check the calves for tightness and swelling.", "I'm concerned about compartment syndrome — let's lower the legs."]
+[16.0] His legs have been elevated for a long time now.  || 다리를 오랫동안 거상해 두었어요. (15)  tag=상태 보고 icon=monitor  kind=SF
+     D1: 다리를 오래 올렸는데 종아리가 뻣뻣해요. (18)
+     D2: 등자에 올린 다리는 혈류가 줄어요. (15)
+     why: have been elevated처럼 현재완료는 지금까지 이어진 상태를 말해요. for a long time now가 위험 요인인 시간을 보고해요.
+     B  His legs have been [padded] for a long time now.
+     B  His legs have been [wrapped] for a long time now.
+     B* His legs have been [elevated] for a long time now.
+     B  His legs have been [strapped] for a long time now.
+     chunks: His legs / have been elevated / for a long time / now / .   decoy=<at the stirrups>
+       ~0: AT THE STIRRUPS have been elevated for a long time now .
+       ~1: His legs AT THE STIRRUPS for a long time now .
+       ~2: His legs have been elevated AT THE STIRRUPS now .
+       ~3: His legs have been elevated for a long time AT THE STIRRUPS .
+[16.1] Let's check the calves for tightness and swelling.  || 종아리가 뻣뻣하거나 부어 있지 않은지 확인할게요. (22)  tag=종아리 확인 icon=magnify  kind=PF
+     D1: 종아리 상태를 확인할 쪽 가림막부터 걷을게요. (20)
+     D2: 뻣뻣하고 부은 종아리는 압력이 높다는 신호로 봐요. (22)
+     why: for tightness and swelling이 확인할 두 징후를 and로 묶어요. check ... for ~는 ~이 있는지 살핀다는 꼴이에요.
+     B  Let's check the calves for [dryness] and swelling.
+     B  Let's check the calves for [itching] and swelling.
+     B* Let's check the calves for [tightness] and swelling.
+     B  Let's check the calves for [odor] and swelling.
+     chunks: Let's check / the calves / for tightness and swelling / .   decoy=<for color and warmth>
+       ~0: FOR COLOR AND WARMTH the calves for tightness and swelling .
+       ~1: Let's check FOR COLOR AND WARMTH for tightness and swelling .
+       ~2: Let's check the calves FOR COLOR AND WARMTH .
+[16.2] I'm concerned about compartment syndrome — let's lower the legs.  || 구획증후군이 걱정돼요 — 다리를 낮출게요. (19)  tag=위험 알림 icon=siren  kind=PF
+     D1: 걱정돼요 — 다리를 낮출 지지대부터 챙길게요. (20)
+     D2: 구획증후군은 근육 압력이 높아져 생겨요. (18)
+     why: I'm concerned about으로 걱정을 먼저 밝혀 상대가 상황을 알게 해요. 다리를 실제로 내릴지는 집도의와 마취팀이 함께 정하는 일이라 이 문장은 말투로만 익혀요.
+     B  I'm concerned about compartment syndrome — let's [raise] the legs.
+     B  I'm concerned about compartment syndrome — let's [slide] the legs.
+     B* I'm concerned about compartment syndrome — let's [lower] the legs.
+     B  I'm concerned about compartment syndrome — let's [rotate] the legs.
+     chunks: I'm concerned / about compartment syndrome / — let's lower / the legs / .   decoy=<about a pressure sore>
+       ~0: ABOUT A PRESSURE SORE about compartment syndrome — let's lower the legs .
+       ~1: I'm concerned ABOUT A PRESSURE SORE — let's lower the legs .
+       ~2: I'm concerned about compartment syndrome ABOUT A PRESSURE SORE the legs .
+       ~3: I'm concerned about compartment syndrome — let's lower ABOUT A PRESSURE SORE .
+[16.3] His legs have been up in stirrups for hours — I'm worried about compartment syndrome.  || 몇 시간째 다리가 등자에 올려져 있어서 구획증후군이 걱정돼요. (27)  tag=위험 보고 icon=siren  kind=SF
+     D1: 몇 시간째 다리가 등자에 올려져 있어서 종아리가 부은 것 같아요. (27)
+     D2: 다리를 장시간 올려 두면 종아리 근육에 하중이 쌓여요. (23)
+     why: I'm worried about으로 걱정을 밝혀요. for hours가 오래 지속된 시간을 위험 요인으로 짚어요.
+     B* His legs have been up in [stirrups] for hours — I'm worried about compartment syndrome.
+     B  His legs have been up in [cuffs] for hours — I'm worried about compartment syndrome.
+     B  His legs have been up in [pillows] for hours — I'm worried about compartment syndrome.
+     B  His legs have been up in [sheets] for hours — I'm worried about compartment syndrome.
+     chunks: His legs have been up / in stirrups for hours / — I'm worried / about compartment syndrome / .   decoy=<on the drape>
+       ~0: ON THE DRAPE in stirrups for hours — I'm worried about compartment syndrome .
+       ~1: His legs have been up ON THE DRAPE — I'm worried about compartment syndrome .
+       ~2: His legs have been up in stirrups for hours ON THE DRAPE about compartment syndrome .
+       ~3: His legs have been up in stirrups for hours — I'm worried ON THE DRAPE .
+[16.4] Let's watch for any swelling before it gets worse.  || 더 심해지기 전에 부종이 있는지 살펴볼게요. (19)  tag=부종 관찰 icon=magnify  kind=PF
+     D1: 더 심해지기 전에 부종을 살필 줄자부터 찾을게요. (21)
+     D2: 부종은 종아리가 굵어지는 모습으로 보여요. (19)
+     why: before it gets worse가 악화되기 전이라는 기한을 말해요. watch for는 눈을 떼지 않고 지켜본다는 뜻이에요.
+     B  Let's watch for any [bleeding] before it gets worse.
+     B  Let's watch for any [drainage] before it gets worse.
+     B* Let's watch for any [swelling] before it gets worse.
+     B  Let's watch for any [tremor] before it gets worse.
+     chunks: Let's watch / for any swelling / before it / gets worse / .   decoy=<before the next check>
+       ~0: BEFORE THE NEXT CHECK for any swelling before it gets worse .
+       ~1: Let's watch BEFORE THE NEXT CHECK before it gets worse .
+       ~2: Let's watch for any swelling BEFORE THE NEXT CHECK gets worse .
+       ~3: Let's watch for any swelling before it BEFORE THE NEXT CHECK .
+[16.5] I'll lower his legs and let the team know now.  || 지금 다리를 낮추고 팀에 알릴게요. (15)  tag=하강·보고 icon=siren  kind=PF
+     D1: 지금 팀에 알리려고 호출기를 챙길게요. (17)
+     D2: 구획증후군은 빨리 알려야 해요. (14)
+     why: and로 낮추기와 알리기를 한 문장에 묶어요. let the team know는 알려 준다는 뜻의 구어예요. 다리를 낮출지는 집도의와 마취팀이 함께 정하는 일이라 이 문장은 말투 연습으로만 봐요.
+     B* I'll [lower] his legs and let the team know now.
+     B  I'll [raise] his legs and let the team know now.
+     B  I'll [lift] his legs and let the team know now.
+     B  I'll [wrap] his legs and let the team know now.
+     chunks: I'll lower / his legs / and let the team know / now / .   decoy=<and move the bed>
+       ~0: AND MOVE THE BED his legs and let the team know now .
+       ~1: I'll lower AND MOVE THE BED and let the team know now .
+       ~2: I'll lower his legs AND MOVE THE BED now .
+       ~3: I'll lower his legs and let the team know AND MOVE THE BED .
+  ORDER ko=쇄석위 구획증후군 위험 4문장 순서 | tag=대화 흐름 | why=위험을 먼저 알리고, 팀에게 바로 알리며 판단을 청하고, 종아리를 확인하고, 본 것과 한 일을 기록해요.
+    1. His legs have been up in stirrups for hours — I'm worried about compartment syndrome.  (몇 시간째 다리가 등자에 올려져 있어서 구획증후군이 걱정돼요/알림/siren)
+    2. I'm letting the team know now, so please tell us what you want done.  (지금 팀에 알리는 중이에요, 어떻게 할지 말씀해 주세요/보고/pager)
+    3. Let's check the calves for tightness and swelling while we wait for your call.  (결정을 기다리는 동안 종아리가 뻣뻣하거나 부었는지 확인해요/확인/magnify)
+    4. I'll document what we found and what was done.  (확인한 것과 조치한 것을 기록할게요/기록/pencil)
+    swap12: I'm letting the team know now, so please tell us what you want done. | His legs have been up in stirrups for hours — I'm worried about compartment syndrome. | Let's check the calves for tightness and swelling while we wait for your call. | I'll document what we found and what was done.
+    swap23: His legs have been up in stirrups for hours — I'm worried about compartment syndrome. | Let's check the calves for tightness and swelling while we wait for your call. | I'm letting the team know now, so please tell us what you want done. | I'll document what we found and what was done.
+    swap34: His legs have been up in stirrups for hours — I'm worried about compartment syndrome. | I'm letting the team know now, so please tell us what you want done. | I'll document what we found and what was done. | Let's check the calves for tightness and swelling while we wait for your call.
+
+######## S17 복와위 기도 이탈 | role=colleague persona=Dr. Rebecca Lin/마취과 의사/panic acuity=critical
+   tagline: The tube shifted while he's prone — his sats are dropping, I need help now. | brief: 복와위에서 기도가 이탈한 환자에게 응급 대응하세요.
+   keyPhrases: ['The airway looks displaced and his sats are falling.', 'I need everyone to help stabilize the head.', 'Be ready to turn him supine if we lose the airway.']
+[17.0] The airway looks displaced and his sats are falling.  || 기도가 빠진 것 같고 산소포화도가 떨어지고 있어요. (22)  tag=상태 보고 icon=siren  kind=SF
+     D1: 기도가 완전히 빠졌고 산소포화도가 계속 떨어지고 있어요. (25)
+     D2: 복와위에서는 튜브 위치가 바뀌는 일이 있어요. (20)
+     why: looks displaced는 빠진 것처럼 보인다는 뜻으로 확정이 아니라 관찰을 말해요. and his sats are falling이 진행 중인 하락을 이어서 알려요.
+     B  The airway looks [clogged] and his sats are falling.
+     B  The airway looks [cleaned] and his sats are falling.
+     B  The airway looks [clamped] and his sats are falling.
+     B* The airway looks [displaced] and his sats are falling.
+     chunks: The airway looks / displaced / and his sats / are falling / .   decoy=<and his lines>
+       ~0: AND HIS LINES displaced and his sats are falling .
+       ~1: The airway looks AND HIS LINES and his sats are falling .
+       ~2: The airway looks displaced AND HIS LINES are falling .
+       ~3: The airway looks displaced and his sats AND HIS LINES .
+[17.1] I need everyone to help stabilize the head.  || 머리를 고정하도록 다들 도와주세요. (16)  tag=도움 요청 icon=siren  kind=PF
+     D1: 머리를 고정하도록 다들 곳을 비워 주세요. (18)
+     D2: 머리를 받치는 손이 따로 필요해요. (15)
+     why: I need everyone to ...로 필요한 것을 분명히 말해 모두가 같은 일을 하게 해요. help stabilize the head가 구체적인 도움 내용이에요.
+     B* I need everyone to help [stabilize] the head.
+     B  I need everyone to help [measure] the head.
+     B  I need everyone to help [clean] the head.
+     B  I need everyone to help [wrap] the head.
+     chunks: I need everyone / to help / stabilize the head / .   decoy=<stabilize the frame>
+       ~0: STABILIZE THE FRAME to help stabilize the head .
+       ~1: I need everyone STABILIZE THE FRAME stabilize the head .
+       ~2: I need everyone to help STABILIZE THE FRAME .
+[17.2] Be ready to turn him supine if we lose the airway.  || 기도를 놓치면 바로 앙와위로 돌릴 준비를 하세요. (21)  tag=대비 준비 icon=siren  kind=PF
+     D1: 기도를 놓치면 바로 앙와위로 돌릴 구령부터 정하세요. (23)
+     D2: 기도를 놓치면 산소포화도가 빠르게 떨어져요. (20)
+     why: Be ready to는 곧 움직일 수 있게 준비해 두라는 뜻이에요. if we lose the airway가 그 조건이에요. 앙와위로 돌릴지는 마취 쪽이 정하는 일이라 이 문장은 준비의 말투로만 익혀요.
+     B* Be ready to turn him [supine] if we lose the airway.
+     B  Be ready to turn him [lateral] if we lose the airway.
+     B  Be ready to turn him [upright] if we lose the airway.
+     B  Be ready to turn him [seated] if we lose the airway.
+     chunks: Be ready / to turn him supine / if we lose / the airway / .   decoy=<if we lose the monitor>
+       ~0: IF WE LOSE THE MONITOR to turn him supine if we lose the airway .
+       ~1: Be ready IF WE LOSE THE MONITOR if we lose the airway .
+       ~2: Be ready to turn him supine IF WE LOSE THE MONITOR the airway .
+       ~3: Be ready to turn him supine if we lose IF WE LOSE THE MONITOR .
+[17.3] The tube shifted while he's prone — his sats are dropping, I need help now.  || 복와위 중에 튜브가 밀렸어요 — 산소포화도가 떨어지고 있어서 지금 도움이 필요해요. (36)  tag=도움 요청 icon=siren  kind=PF
+     D1: 복와위 중에 튜브가 밀렸어요 — 산소포화도가 떨어지고 있어서 지금 도움을 부를 번호가 필요해요. (41)
+     D2: 복와위에서는 얼굴 쪽 튜브가 침이나 땀에 젖어 고정이 많이 헐거워져요. (30)
+     why: while he's prone이 복와위인 동안이라는 상황을 짚어요. 대시 뒤에 지금의 위험을 이어 말하고 I need help now로 바로 도움을 청해요.
+     B  The tube [leaked] while he's prone — his sats are dropping, I need help now.
+     B  The tube [dried] while he's prone — his sats are dropping, I need help now.
+     B* The tube [shifted] while he's prone — his sats are dropping, I need help now.
+     B  The tube [expired] while he's prone — his sats are dropping, I need help now.
+     chunks: The tube shifted / while he's prone / — his sats are dropping, / I need help now / .   decoy=<while he's asleep>
+       ~0: WHILE HE'S ASLEEP while he's prone — his sats are dropping, I need help now .
+       ~1: The tube shifted WHILE HE'S ASLEEP — his sats are dropping, I need help now .
+       ~2: The tube shifted while he's prone WHILE HE'S ASLEEP I need help now .
+       ~3: The tube shifted while he's prone — his sats are dropping, WHILE HE'S ASLEEP .
+[17.4] Let's stabilize his head and check the airway right now.  || 지금 바로 머리를 고정하고 기도를 확인할게요. (20)  tag=즉시 조치 icon=siren  kind=FF
+     D1: 기도를 확인하려면 머리가 흔들리지 않아야 해요. (21)
+     D2: 머리를 고정하면 튜브도 함께 안정돼요. (17)
+     why: right now가 지금 당장이라는 긴급함을 더해요. 기도 처치는 마취 쪽 몫이라 간호사는 머리를 고정하고 살피는 일을 돕는 꼴로 익혀요.
+     B  Let's stabilize his head and [trace] the airway right now.
+     B  Let's stabilize his head and [wash] the airway right now.
+     B* Let's stabilize his head and [check] the airway right now.
+     B  Let's stabilize his head and [weigh] the airway right now.
+     chunks: Let's stabilize / his head / and check / the airway right now / .   decoy=<and check the strap>
+       ~0: AND CHECK THE STRAP his head and check the airway right now .
+       ~1: Let's stabilize AND CHECK THE STRAP and check the airway right now .
+       ~2: Let's stabilize his head AND CHECK THE STRAP the airway right now .
+       ~3: Let's stabilize his head and check AND CHECK THE STRAP .
+[17.5] If we lose the airway, we'll turn him supine immediately.  || 기도를 놓치면 바로 앙와위로 돌릴게요. (17)  tag=즉시 전환 icon=siren  kind=PF
+     D1: 기도를 놓치면 앙와위로 돌릴 인원부터 모을게요. (21)
+     D2: 기도를 놓치면 산소가 바로 떨어져요. (16)
+     why: If we lose the airway가 조건을 앞에 두고 we'll turn him supine immediately가 곧바로 할 행동을 말해요. 앙와위 전환은 마취팀·집도의와 함께 정하는 일이라 문장의 짜임만 익혀요.
+     B  If we lose the [circuit], we'll turn him supine immediately.
+     B  If we lose the [strap], we'll turn him supine immediately.
+     B  If we lose the [frame], we'll turn him supine immediately.
+     B* If we lose the [airway], we'll turn him supine immediately.
+     chunks: If we lose / the airway, / we'll turn him / supine immediately / .   decoy=<if we lose the signal,>
+       ~0: IF WE LOSE THE SIGNAL, the airway, we'll turn him supine immediately .
+       ~1: If we lose IF WE LOSE THE SIGNAL, we'll turn him supine immediately .
+       ~2: If we lose the airway, IF WE LOSE THE SIGNAL, supine immediately .
+       ~3: If we lose the airway, we'll turn him IF WE LOSE THE SIGNAL, .
+  ORDER ko=복와위 기도 이탈 4문장 순서 | tag=대화 흐름 | why=튜브가 밀렸다고 알리며 도움을 청하고, 머리 고정을 도와 달라고 하고, 기도 평가를 청한 뒤, 앙와위 전환은 마취 쪽 판단에 맞춰 준비해요.
+    1. The tube shifted while he's prone — his sats are dropping, I need help now.  (복와위 중에 튜브가 밀렸어요 — 산소포화도가 떨어져서 지금 도움이 필요해요/알림/siren)
+    2. Everyone, help stabilize the head.  (다들 머리 고정을 도와주세요/도움/siren)
+    3. Please look at the airway — we're holding his head steady.  (기도를 봐 주세요 — 머리는 저희가 잡고 있어요/평가/magnify)
+    4. Tell us if you want him turned supine, and we'll be ready.  (앙와위로 돌리길 원하시면 말씀하세요, 준비할게요/대비/speech)
+    swap12: Everyone, help stabilize the head. | The tube shifted while he's prone — his sats are dropping, I need help now. | Please look at the airway — we're holding his head steady. | Tell us if you want him turned supine, and we'll be ready.
+    swap23: The tube shifted while he's prone — his sats are dropping, I need help now. | Please look at the airway — we're holding his head steady. | Everyone, help stabilize the head. | Tell us if you want him turned supine, and we'll be ready.
+    swap34: The tube shifted while he's prone — his sats are dropping, I need help now. | Everyone, help stabilize the head. | Tell us if you want him turned supine, and we'll be ready. | Please look at the airway — we're holding his head steady.
+
+######## S18 이동 중 낙상 위험 | role=colleague persona=Steve Farrell/이송 담당/neutral acuity=urgent
+   tagline: He's sedated and sliding toward the edge — grab that side before he falls. | brief: 이동 중 낙상 위험을 방지하세요.
+   keyPhrases: ["Watch that side — he's sliding toward the edge.", "Don't move until we all have a firm hold.", 'Lock the bed and the table before we transfer.']
+[18.0] Watch that side — he's sliding toward the edge.  || 그쪽을 보세요 — 가장자리로 미끄러지고 있어요. (21)  tag=위험 경고 icon=siren  kind=SF
+     D1: 그쪽을 보세요 — 가장자리로 이미 반쯤 미끄러졌어요. (23)
+     D2: 진정된 환자는 스스로 몸을 잡지 못해요. (17)
+     why: Watch that side처럼 짧은 명령으로 주의를 돌려요. he's sliding은 지금 진행 중인 위험을 진행형으로 알려요.
+     B  Watch that side — he's [sitting] toward the edge.
+     B* Watch that side — he's [sliding] toward the edge.
+     B  Watch that side — he's [waking] toward the edge.
+     B  Watch that side — he's [turning] toward the edge.
+     chunks: Watch that side / — / he's sliding / toward the edge / .   decoy=<toward the wall>
+       ~0: TOWARD THE WALL — he's sliding toward the edge .
+       ~1: Watch that side TOWARD THE WALL he's sliding toward the edge .
+       ~2: Watch that side — TOWARD THE WALL toward the edge .
+       ~3: Watch that side — he's sliding TOWARD THE WALL .
+[18.1] Don't move until we all have a firm hold.  || 다들 확실히 붙잡을 때까지 움직이지 마세요. (19)  tag=이동 금지 icon=siren  kind=PF
+     D1: 다들 확실히 붙잡을 곳부터 정하세요. (16)
+     D2: 다 같이 붙잡으면 무게가 나뉘어 들려요. (17)
+     why: Don't move until로 조건이 채워질 때까지 움직이지 말라고 막아요. firm hold는 흔들림 없이 단단한 잡기를 뜻해요.
+     B  Don't move until we all have a [light] hold.
+     B  Don't move until we all have a [soft] hold.
+     B* Don't move until we all have a [firm] hold.
+     B  Don't move until we all have a [quick] hold.
+     chunks: Don't move / until we all / have a firm / hold / .   decoy=<until the lights are on>
+       ~0: UNTIL THE LIGHTS ARE ON until we all have a firm hold .
+       ~1: Don't move UNTIL THE LIGHTS ARE ON have a firm hold .
+       ~2: Don't move until we all UNTIL THE LIGHTS ARE ON hold .
+       ~3: Don't move until we all have a firm UNTIL THE LIGHTS ARE ON .
+[18.2] Lock the bed and the table before we transfer.  || 옮기기 전에 침대와 테이블을 잠그세요. (17)  tag=잠금 확인 icon=lock  kind=PF
+     D1: 침대와 테이블을 잠글 쪽으로 바짝 붙이세요. (19)
+     D2: 바퀴가 풀리면 침대가 저절로 밀려요. (16)
+     why: Lock ... before we transfer로 잠금이 이동보다 먼저라는 순서를 정해요. the bed and the table 둘 다 잠가야 한다는 점을 and로 묶어요.
+     B  Lock the bed and the table before we [scan].
+     B* Lock the bed and the table before we [transfer].
+     B  Lock the bed and the table before we [clean].
+     B  Lock the bed and the table before we [count].
+     chunks: Lock the bed / and the table / before we / transfer / .   decoy=<and the stool>
+       ~0: AND THE STOOL and the table before we transfer .
+       ~1: Lock the bed AND THE STOOL before we transfer .
+       ~2: Lock the bed and the table AND THE STOOL transfer .
+       ~3: Lock the bed and the table before we AND THE STOOL .
+[18.3] He's sedated and sliding toward the edge — grab that side before he falls.  || 진정된 상태로 가장자리로 미끄러지고 있어요 — 떨어지기 전에 그쪽을 잡으세요. (34)  tag=낙상 경고 icon=siren  kind=FF
+     D1: 진정된 환자는 균형을 잡는 반응이 거의 없어서 한번 미끄러지면 막기 어려워요. (33)
+     D2: 수술대 가장자리 쪽은 난간이 낮아서 떨어지는 일이 가장 많이 생겨요. (29)
+     why: He's sedated는 환자가 진정된 상태라는 이유를 알려요. grab that side before he falls는 떨어지기 전에 그쪽을 먼저 잡으라는 즉각적인 명령이에요.
+     B* He's [sedated] and sliding toward the edge — grab that side before he falls.
+     B  He's [coughing] and sliding toward the edge — grab that side before he falls.
+     B  He's [shaking] and sliding toward the edge — grab that side before he falls.
+     B  He's [bleeding] and sliding toward the edge — grab that side before he falls.
+     chunks: He's sedated / and sliding / toward the edge / — grab that side / before he falls / .   decoy=<and waking>
+       ~0: AND WAKING and sliding toward the edge — grab that side before he falls .
+       ~1: He's sedated AND WAKING toward the edge — grab that side before he falls .
+       ~2: He's sedated and sliding AND WAKING — grab that side before he falls .
+       ~3: He's sedated and sliding toward the edge AND WAKING before he falls .
+       ~4: He's sedated and sliding toward the edge — grab that side AND WAKING .
+[18.4] Let's lock the wheels before anyone moves him.  || 누구든 움직이기 전에 바퀴부터 잠글게요. (18)  tag=바퀴 잠금 icon=lock  kind=PF
+     D1: 움직이기 전에 바퀴를 잠글 공간부터 확보할게요. (21)
+     D2: 바퀴가 잠기면 침대는 움직이지 않아요. (17)
+     why: before anyone moves him으로 누구도 먼저 움직이지 않게 시점을 정해요. lock the wheels는 바퀴를 잠가 침대가 굴러가지 않게 한다는 뜻이에요.
+     B  Let's lock the [doors] before anyone moves him.
+     B* Let's lock the [wheels] before anyone moves him.
+     B  Let's lock the [lights] before anyone moves him.
+     B  Let's lock the [drawers] before anyone moves him.
+     chunks: Let's lock / the wheels / before anyone moves him / .   decoy=<before the next patient>
+       ~0: BEFORE THE NEXT PATIENT the wheels before anyone moves him .
+       ~1: Let's lock BEFORE THE NEXT PATIENT before anyone moves him .
+       ~2: Let's lock the wheels BEFORE THE NEXT PATIENT .
+[18.5] Everybody needs a firm hold before we transfer him.  || 옮기기 전에 다들 확실히 붙잡아야 해요. (17)  tag=확실한 잡기 icon=siren  kind=PF
+     D1: 확실히 붙잡을 순서부터 정해야 해요. (16)
+     D2: 다들 같은 쪽에서 붙잡으면 편해요. (15)
+     why: Everybody needs로 한 사람도 빠지면 안 된다는 점을 말해요. firm hold는 흔들림 없이 단단히 잡는다는 뜻이에요.
+     B  Everybody needs a [quick] hold before we transfer him.
+     B  Everybody needs a [loose] hold before we transfer him.
+     B  Everybody needs a [brief] hold before we transfer him.
+     B* Everybody needs a [firm] hold before we transfer him.
+     chunks: Everybody needs / a firm hold / before we / transfer him / .   decoy=<before the break>
+       ~0: BEFORE THE BREAK a firm hold before we transfer him .
+       ~1: Everybody needs BEFORE THE BREAK before we transfer him .
+       ~2: Everybody needs a firm hold BEFORE THE BREAK transfer him .
+       ~3: Everybody needs a firm hold before we BEFORE THE BREAK .
+  ORDER ko=이동 중 낙상 위험 4문장 순서 | tag=대화 흐름 | why=미끄러진다고 먼저 경고하고, 모두 단단히 붙잡고, 그 상태에서 잠금을 확인한 뒤, 구령에 맞춰서만 옮겨요.
+    1. Watch that side — he's sliding toward the edge.  (그쪽을 보세요 — 가장자리로 미끄러지고 있어요/경고/siren)
+    2. Everyone grab a firm hold on him now.  (다들 지금 그를 단단히 붙잡으세요/잡기/siren)
+    3. With everyone holding, lock the bed and the table before we transfer.  (다 붙잡은 채로 옮기기 전에 침대와 테이블을 잠그세요/잠금/lock)
+    4. Once it's locked, move only on my count.  (잠겼으면 제 구령에 맞춰서만 움직이세요/이동/speaker)
+    swap12: Everyone grab a firm hold on him now. | Watch that side — he's sliding toward the edge. | With everyone holding, lock the bed and the table before we transfer. | Once it's locked, move only on my count.
+    swap23: Watch that side — he's sliding toward the edge. | With everyone holding, lock the bed and the table before we transfer. | Everyone grab a firm hold on him now. | Once it's locked, move only on my count.
+    swap34: Watch that side — he's sliding toward the edge. | Everyone grab a firm hold on him now. | Once it's locked, move only on my count. | With everyone holding, lock the bed and the table before we transfer.
+
+######## S19 급성 신경 압박 발견 | role=colleague persona=Dr. Grace Kim/마취과 의사/neutral acuity=urgent
+   tagline: His arm slipped off the board and it's been compressed — let's reposition it now. | brief: 급성 신경 압박을 발견해 즉시 완화하세요.
+   keyPhrases: ['His arm has been compressed against the rail.', "Let's reposition it to neutral right away.", "We'll document this and watch for nerve signs."]
+[19.0] His arm has been compressed against the rail.  || 팔이 난간에 눌려 있었어요. (12)  tag=상태 보고 icon=siren  kind=SF
+     D1: 팔이 난간에 눌려 있었고 저려요. (14)
+     D2: 난간은 팔을 받치지 않아요. (12)
+     why: has been compressed는 눌린 채 이어졌던 상태를 현재완료 수동태로 말해요. against the rail이 눌린 지점을 알려요.
+     B  His arm has been [stretched] against the rail.
+     B  His arm has been [scanned] against the rail.
+     B  His arm has been [labeled] against the rail.
+     B* His arm has been [compressed] against the rail.
+     chunks: His arm / has been compressed / against the rail / .   decoy=<against the wall>
+       ~0: AGAINST THE WALL has been compressed against the rail .
+       ~1: His arm AGAINST THE WALL against the rail .
+       ~2: His arm has been compressed AGAINST THE WALL .
+[19.1] Let's reposition it to neutral right away.  || 바로 중립 자세로 다시 잡을게요. (14)  tag=즉시 교정 icon=redo  kind=PF
+     D1: 중립 자세로 다시 잡을 손부터 부를게요. (17)
+     D2: 압박이 길면 손상이 커져요. (12)
+     why: Let's reposition it은 함께 자세를 다시 잡자는 제안이에요. right away가 지체 없이라는 뜻이고 to neutral이 목표 자세예요.
+     B* Let's [reposition] it to neutral right away.
+     B  Let's [rewrap] it to neutral right away.
+     B  Let's [rewrite] it to neutral right away.
+     B  Let's [repack] it to neutral right away.
+     chunks: Let's reposition it / to neutral / right away / .   decoy=<to the edge>
+       ~0: TO THE EDGE to neutral right away .
+       ~1: Let's reposition it TO THE EDGE right away .
+       ~2: Let's reposition it to neutral TO THE EDGE .
+[19.2] We'll document this and watch for nerve signs.  || 이걸 기록하고 신경 징후를 살펴볼게요. (17)  tag=기록과 관찰 icon=pencil  kind=FF
+     D1: 신경이 눌리면 손가락 감각이 먼저 무뎌져요. (19)
+     D2: 신경 징후는 저림과 힘 빠짐이 있어요. (16)
+     why: document this와 watch for ... signs를 and로 이어 기록과 관찰 두 일을 말해요. nerve signs는 저림이나 힘 빠짐처럼 신경이 눌린 징후를 가리켜요.
+     B  We'll [paste] this and watch for nerve signs.
+     B  We'll [copy] this and watch for nerve signs.
+     B* We'll [document] this and watch for nerve signs.
+     B  We'll [stamp] this and watch for nerve signs.
+     chunks: We'll document this / and watch / for nerve signs / .   decoy=<and update the board>
+       ~0: AND UPDATE THE BOARD and watch for nerve signs .
+       ~1: We'll document this AND UPDATE THE BOARD for nerve signs .
+       ~2: We'll document this and watch AND UPDATE THE BOARD .
+[19.3] His arm slipped off the board and it's been compressed — let's reposition it now.  || 팔이 받침대에서 미끄러져 눌려 있었어요 — 지금 다시 자세를 잡을게요. (30)  tag=발견 보고 icon=siren  kind=PF
+     D1: 팔이 받침대에서 미끄러져 눌려 있었어요 — 지금 다시 자세를 잡을 손부터 부를게요. (35)
+     D2: 팔이 눌려 있던 시간이 길수록 신경이 받는 손상도 커져요. (24)
+     why: slipped off the board는 받침대에서 미끄러져 내려갔다는 뜻이에요. it's been compressed로 눌린 상태가 이어졌음을 알리고 let's reposition it now로 곧바로 조치를 제안해요.
+     B* His arm [slipped] off the board and it's been compressed — let's reposition it now.
+     B  His arm [dripped] off the board and it's been compressed — let's reposition it now.
+     B  His arm [ripped] off the board and it's been compressed — let's reposition it now.
+     B  His arm [jumped] off the board and it's been compressed — let's reposition it now.
+     chunks: His arm slipped / off the board / and it's been compressed / — let's reposition it now / .   decoy=<off the bed>
+       ~0: OFF THE BED off the board and it's been compressed — let's reposition it now .
+       ~1: His arm slipped OFF THE BED and it's been compressed — let's reposition it now .
+       ~2: His arm slipped off the board OFF THE BED — let's reposition it now .
+       ~3: His arm slipped off the board and it's been compressed OFF THE BED .
+[19.4] I noticed the pressure on his arm right away.  || 팔에 눌린 압력을 바로 알아챘어요. (15)  tag=발견 보고 icon=siren  kind=SF
+     D1: 팔에 눌린 압력을 이제야 알아챘어요. (16)
+     D2: 팔 압력은 모니터에 나오지 않아요. (15)
+     why: I noticed는 알아챘다는 과거형 보고 동사예요. right away는 지체 없이를 뜻해요.
+     B  I [measured] the pressure on his arm right away.
+     B* I [noticed] the pressure on his arm right away.
+     B  I [charted] the pressure on his arm right away.
+     B  I [heard] the pressure on his arm right away.
+     chunks: I noticed / the pressure / on his arm / right away / .   decoy=<on his chest>
+       ~0: ON HIS CHEST the pressure on his arm right away .
+       ~1: I noticed ON HIS CHEST on his arm right away .
+       ~2: I noticed the pressure ON HIS CHEST right away .
+       ~3: I noticed the pressure on his arm ON HIS CHEST .
+[19.5] Let's watch his hand for any nerve signs after this.  || 이후로 손에 신경 징후가 있는지 살펴볼게요. (19)  tag=이후 관찰 icon=magnify  kind=PF
+     D1: 이후로 손에 신경 징후를 살필 표부터 만들게요. (20)
+     D2: 손 색깔은 혈류를 보여 주는 단서가 돼요. (17)
+     why: after this가 지금 조치가 끝난 뒤에도 이어서 본다는 뜻이에요. any nerve signs가 어떤 신경 징후도 놓치지 않겠다는 범위를 말해요.
+     B  Let's watch his [foot] for any nerve signs after this.
+     B* Let's watch his [hand] for any nerve signs after this.
+     B  Let's watch his [knee] for any nerve signs after this.
+     B  Let's watch his [ear] for any nerve signs after this.
+     chunks: Let's watch / his hand / for any nerve signs / after this / .   decoy=<for any rash>
+       ~0: FOR ANY RASH his hand for any nerve signs after this .
+       ~1: Let's watch FOR ANY RASH for any nerve signs after this .
+       ~2: Let's watch his hand FOR ANY RASH after this .
+       ~3: Let's watch his hand for any nerve signs FOR ANY RASH .
+  ORDER ko=급성 신경 압박 발견 4문장 순서 | tag=대화 흐름 | why=눌린 것을 먼저 알리고, 바로 중립으로 되돌리고, 기록하며 신경 징후를 살피고, 변화가 보이면 바로 알려요.
+    1. His arm slipped off the board and it's been compressed.  (팔이 받침대에서 미끄러져 눌려 있었어요/알림/siren)
+    2. Let's reposition it to neutral right away.  (바로 중립 자세로 다시 잡을게요/교정/redo)
+    3. We'll document this and watch for nerve signs.  (이걸 기록하고 신경 징후를 살펴볼게요/기록/pencil)
+    4. If anything changes in his hand, I'll tell you right away.  (손에 변화가 있으면 바로 알려 드릴게요/공유/speech)
+    swap12: Let's reposition it to neutral right away. | His arm slipped off the board and it's been compressed. | We'll document this and watch for nerve signs. | If anything changes in his hand, I'll tell you right away.
+    swap23: His arm slipped off the board and it's been compressed. | We'll document this and watch for nerve signs. | Let's reposition it to neutral right away. | If anything changes in his hand, I'll tell you right away.
+    swap34: His arm slipped off the board and it's been compressed. | Let's reposition it to neutral right away. | If anything changes in his hand, I'll tell you right away. | We'll document this and watch for nerve signs.
+
+######## S20 척추 손상 주의 이동 | role=colleague persona=Dr. Nathan Poole/정형외과 의사/neutral acuity=urgent
+   tagline: He's got a possible spine injury — we log-roll as one unit on my count. | brief: 척추 손상이 의심되는 환자를 보호하며 이동하세요.
+   keyPhrases: ["We'll log-roll him as one unit to protect the spine.", 'Keep his head, neck, and spine in line.', 'Move only on my count.']
+[20.0] We'll log-roll him as one unit to protect the spine.  || 척추를 보호하려고 한 몸처럼 통나무 굴리듯 옮길게요. (23)  tag=통나무 굴리기 icon=shield  kind=PF
+     D1: 한 몸처럼 통나무 굴리듯 옮길 인원부터 모을게요. (21)
+     D2: 척추 손상이 의심되면 머리와 몸통을 함께 돌려요. (21)
+     why: log-roll은 통나무를 굴리듯 몸을 한 덩어리로 돌린다는 뜻이에요. as one unit이 머리·몸통·다리를 따로 움직이지 않는다는 점이에요.
+     B  We'll log-roll him as one [pair] to protect the spine.
+     B  We'll log-roll him as one [line] to protect the spine.
+     B* We'll log-roll him as one [unit] to protect the spine.
+     B  We'll log-roll him as one [team] to protect the spine.
+     chunks: We'll log-roll him / as one unit / to protect / the spine / .   decoy=<to protect the bed>
+       ~0: TO PROTECT THE BED as one unit to protect the spine .
+       ~1: We'll log-roll him TO PROTECT THE BED to protect the spine .
+       ~2: We'll log-roll him as one unit TO PROTECT THE BED the spine .
+       ~3: We'll log-roll him as one unit to protect TO PROTECT THE BED .
+[20.1] Keep his head, neck, and spine in line.  || 머리, 목, 척추를 일직선으로 유지하세요. (19)  tag=정렬 유지 icon=compass  kind=PF
+     D1: 머리, 목, 척추를 유지할 손부터 맞추세요. (19)
+     D2: 목과 척추는 한 줄로 이어져서 함께 기울어요. (19)
+     why: in line은 한 줄로 나란히라는 뜻이에요. 머리·목·척추 세 부위를 and로 묶어 함께 지키게 해요.
+     B  Keep his head, neck, and spine [in pairs].
+     B  Keep his head, neck, and spine [in turns].
+     B* Keep his head, neck, and spine [in line].
+     B  Keep his head, neck, and spine [in rows].
+     chunks: Keep his head, neck, / and spine / in line / .   decoy=<on the board>
+       ~0: ON THE BOARD and spine in line .
+       ~1: Keep his head, neck, ON THE BOARD in line .
+       ~2: Keep his head, neck, and spine ON THE BOARD .
+[20.2] Move only on my count.  || 제 구령에 맞춰서만 움직이세요. (14)  tag=구령 지키기 icon=speaker  kind=FD
+     D1: 구령이 있으면 다 같은 순간에 움직여요. (17)
+     D2: 구령은 큰 소리로 짧게 세요. (12)
+     why: only가 구령 신호가 있을 때만으로 범위를 한정해요. 구령을 누가 맡는지는 팀 약속을 따라요.
+     B  [Stop] only on my count.
+     B* [Move] only on my count.
+     B  [Lift] only on my count.
+     B  [Turn] only on my count.
+     chunks: Move / only / on my count / .   decoy=<on the stretcher>
+       ~0: ON THE STRETCHER only on my count .
+       ~1: Move ON THE STRETCHER on my count .
+       ~2: Move only ON THE STRETCHER .
+[20.3] He's got a possible spine injury — we log-roll as one unit on my count.  || 척추 손상 가능성이 있어요 — 제 구령에 맞춰 한 몸처럼 통나무 굴리듯 옮길게요. (33)  tag=위험 알림 icon=siren  kind=PF
+     D1: 척추 손상 가능성이 있어요 — 제 구령에 맞춰 한 몸처럼 통나무 굴리듯 옮길 사람부터 모을게요. (39)
+     D2: 통나무 굴리기에서는 머리 쪽을 맡은 사람이 보통 구령을 말해요. (27)
+     why: possible spine injury로 가능성을 먼저 알려요. we log-roll as one unit on my count가 곧바로 어떻게 옮길지를 말해요. 구령을 누가 맡는지는 팀 약속을 따라요.
+     B* He's got a possible [spine] injury — we log-roll as one unit on my count.
+     B  He's got a possible [hip] injury — we log-roll as one unit on my count.
+     B  He's got a possible [knee] injury — we log-roll as one unit on my count.
+     B  He's got a possible [rib] injury — we log-roll as one unit on my count.
+     chunks: He's got a possible spine injury / — we log-roll / as one unit / on my count / .   decoy=<on the backboard>
+       ~0: ON THE BACKBOARD — we log-roll as one unit on my count .
+       ~1: He's got a possible spine injury ON THE BACKBOARD as one unit on my count .
+       ~2: He's got a possible spine injury — we log-roll ON THE BACKBOARD on my count .
+       ~3: He's got a possible spine injury — we log-roll as one unit ON THE BACKBOARD .
+[20.4] Let's protect his spine and move together as a team.  || 척추를 보호하면서 팀으로 함께 움직일게요. (19)  tag=협동 이동 icon=handshake2  kind=PF
+     D1: 척추를 보호하면서 함께 움직일 순서를 정할게요. (21)
+     D2: 함께 움직이면 한 사람에게 힘이 안 쏠려요. (18)
+     why: Let's protect ... and move together로 목적과 방법을 and로 묶어요. as a team은 한 팀으로 동시에 한다는 뜻이에요.
+     B* Let's protect his spine and move [together] as a team.
+     B  Let's protect his spine and move [slowly] as a team.
+     B  Let's protect his spine and move [gently] as a team.
+     B  Let's protect his spine and move [calmly] as a team.
+     chunks: Let's protect / his spine / and move together / as a team / .   decoy=<and mark the floor>
+       ~0: AND MARK THE FLOOR his spine and move together as a team .
+       ~1: Let's protect AND MARK THE FLOOR and move together as a team .
+       ~2: Let's protect his spine AND MARK THE FLOOR as a team .
+       ~3: Let's protect his spine and move together AND MARK THE FLOOR .
+[20.5] We move only on my count to keep his spine in line.  || 척추를 일직선으로 유지하려고 제 구령에 맞춰서만 움직여요. (26)  tag=구령 약속 icon=speaker  kind=FF
+     D1: 구령 없이 움직이면 몸이 한쪽으로 먼저 돌아가요. (21)
+     D2: 척추를 일직선으로 두려면 머리와 몸통이 한 덩어리로 돌아가야 해요. (29)
+     why: to keep his spine in line이 구령에 맞춰 움직이는 목적이에요. We move only on my count는 신호가 있을 때만 움직인다는 팀 약속이에요.
+     B  We move only on my count to [trace] his spine in line.
+     B  We move only on my count to [scan] his spine in line.
+     B  We move only on my count to [guard] his spine in line.
+     B* We move only on my count to [keep] his spine in line.
+     chunks: We move only / on my count / to keep his spine / in line / .   decoy=<to keep his gown in place>
+       ~0: TO KEEP HIS GOWN IN PLACE on my count to keep his spine in line .
+       ~1: We move only TO KEEP HIS GOWN IN PLACE to keep his spine in line .
+       ~2: We move only on my count TO KEEP HIS GOWN IN PLACE in line .
+       ~3: We move only on my count to keep his spine TO KEEP HIS GOWN IN PLACE .
+  ORDER ko=척추 손상 주의 이동 4문장 순서 | tag=대화 흐름 | why=척추 손상 가능성을 알리며 옮기는 방식을 말하고, 정렬을 유지하라고 하고, 구령에만 움직이게 한 뒤, 돌린 다음 정렬을 다시 확인해요.
+    1. He's got a possible spine injury, so we'll log-roll him as one unit.  (척추 손상 가능성이 있어서 한 몸처럼 통나무 굴리듯 옮길게요/알림/siren)
+    2. Keep his head, neck, and spine in line.  (머리, 목, 척추를 일직선으로 유지하세요/정렬/compass)
+    3. Everyone ready? Move only on my count.  (다들 준비됐나요? 제 구령에 맞춰서만 움직이세요/구령/speaker)
+    4. After we roll, let's recheck that his spine is still in line.  (돌린 뒤에 척추가 아직 일직선인지 다시 확인해요/재확인/redo)
+    swap12: Keep his head, neck, and spine in line. | He's got a possible spine injury, so we'll log-roll him as one unit. | Everyone ready? Move only on my count. | After we roll, let's recheck that his spine is still in line.
+    swap23: He's got a possible spine injury, so we'll log-roll him as one unit. | Everyone ready? Move only on my count. | Keep his head, neck, and spine in line. | After we roll, let's recheck that his spine is still in line.
+    swap34: He's got a possible spine injury, so we'll log-roll him as one unit. | Keep his head, neck, and spine in line. | After we roll, let's recheck that his spine is still in line. | Everyone ready? Move only on my count.

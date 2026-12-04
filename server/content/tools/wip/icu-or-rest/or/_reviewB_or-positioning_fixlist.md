@@ -1,0 +1,483 @@
+## 고칠 것 — 162건 (안전 57 · 정답 둘 22 · 기타 83)
+오답1 76(안전 25 · 정답둘 1 · 기타 50) · decoy 32(안전 15 · 정답둘 2 · 기타 15) · 오답2 11(안전 2 · 정답둘 1 · 기타 8) · order 10(안전 0 · 정답둘 0 · 기타 10) · 빈칸 33(안전 15 · 정답둘 18 · 기타 0)
+
+문장 101개 · order 10장. 값은 전부 사본 `_reviewB_or-positioning_after.yaml`에 들어 있습니다. [안전]·[정답둘]·[기타]의 사유는 **원래 값**에 대한 것이고, 모양은 오답 두 칸(S 같은 틀·세부 / W 더 엄격한 범위 / P 앞 단계 / N 뒤 단계 / F 사실) 전→후입니다(전은 저작자 판단 `_kinds_or-positioning_B.json`을 옮긴 것 — D 세부·Q 묻는 길·T 전달 방식은 S). 빈칸 선택지 순서는 사본과 같고 정답 칸 자리는 원래와 같습니다.
+
+### 0. 앙와위 정렬
+- **0.0** `Let's make sure his spine is in neutral alignment.` — 척추가 중립 정렬 상태인지 확인할게요.  (모양 PF→NF)
+  - 오답1 [기타] "중립 정렬 상태를 확인할 곳으로 옮길게요." — 지시문이 짚은 곳. 「확인할 곳으로 옮길게요」는 무엇을 어디로 옮기는지 흐려 환자를 다른 곳으로 옮긴다는 말로도 읽히고, 관형절 앞 단계 꼴이에요. 정렬 확인 뒤의 일(안전대 채우기, 뒤 단계)을 같은 약속 꼴로
+    - 새 값: **"척추가 중립 정렬이 되면 안전대를 채울게요."**
+- **0.2** `Check that his heels aren't hanging off the edge.` — 발꿈치가 침대 가장자리에 걸쳐 있지 않은지 확인하세요.  (모양 PF→WF)
+  - 오답1 [기타] "발꿈치를 확인할 침대 끝쪽으로 먼저 가 보세요." — 「확인할 침대 끝쪽으로 먼저 가 보세요」 — 확인 대신 자리 옮기기만 남은 앞 단계 꼴(「먼저」). 예방 문장이라 들리는 자리(heels)를 더 넓은 범위(발)로 바꾼 같은 요청 꼴로
+    - 새 값: **"발이 침대 가장자리에 걸쳐 있지 않은지 확인하세요."**
+  - decoy [기타] `off the stretcher` — 'off the stretcher' — 어느 청크 자리에 넣어도 문장이 안 됨(…hanging off off the stretcher). 마지막 자리(the edge)와 같은 모양으로 — 1번 자리에 맞는 다른 부위(that his elbows 등)는 확인 대상을 바꾸므로 피함
+    - 새 값: `the floor`
+- **0.4** `Can you confirm his arms are resting at his sides?` — 팔이 양옆에 잘 놓여 있는지 확인해 주시겠어요?  (모양 SF→SN)
+  - 오답2 [기타] "양옆에 놓인 팔에도 눌림이 생길 때가 있어요." — 문형 단서 — 정답은 부탁(…확인해 주시겠어요?)인데 오답은 질문(보셨어요?)과 일반론(눌림이 생길 때가 있어요) 둘. 팔을 놓은 뒤의 확인(뒤 단계)을 같은 부탁 꼴로
+    - 새 값: **"팔이 양옆에 놓였으면 손바닥 방향도 봐 주시겠어요?"**
+- **0.5** `I'll check that his head is centered on the table.` — 머리가 수술대 중앙에 있는지 확인할게요.  (모양 PF→NF)
+  - 오답1 [기타] "머리가 중앙에 있는지 확인할 조명부터 켤게요." — 「확인할 조명부터 켤게요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양). 머리 위치를 본 뒤의 일(뒤 단계)로
+    - 새 값: **"머리가 중앙이면 목 정렬도 이어서 볼게요."**
+- **order** [기타] 2↔3 교환('Good. Now check that his heels…' → 'Are his head, shoulders, and hips lined up straight?')이 자연스러움 — 3줄의 'Good.'이 1줄의 자세 잡기에도 붙음. 3줄이 2줄의 정렬을 가리키게
+  - 3줄 "Good. Now check that his heels aren't hanging off the edge." → **"Good. With that lined up, check that his heels aren't hanging off the edge."** (ko: 좋아요. 그렇게 맞춰졌으면 발꿈치가 가장자리에 걸쳐 있지 않은지 확인하세요)
+  - why → 자세를 먼저 잡고, 정렬을 확인한 뒤, 그렇게 맞춰진 상태에서 발꿈치를 보고, 모두 맞으면 수술포를 덮어요. 앞 줄의 결과가 뒷줄의 전제예요.
+
+### 1. 안전대 고정 적용
+- **1.0** `The safety strap goes about two inches above the knees.` — 안전대는 무릎 위 약 2인치 되는 곳에 채웁니다.  (모양 PF→PF)
+  - decoy [안전] `on his chest` — 'on his chest' — 3번 자리에 넣으면 'The safety strap goes about two inches on his chest'로 안전대를 가슴에 두는 말(지시문 목록: 안전대를 무릎 아닌 곳에). 0번 자리에 넣어도 해가 없는 다른 물건으로
+    - 새 값: `The warm blanket`
+- **1.1** `Make sure it's snug but not too tight.` — 꼭 맞게, 너무 조이지는 않게 해 주세요.  (모양 FF→FF)
+  - decoy [기타] `right now` — 'right now' — 2번 자리에 넣으면 'Make sure it's snug right now'로 '너무 조이지 않게'가 빠진 조이기 지시만 남음. 1번 자리에 넣어 뜻이 서지 않는 조각으로 — 'it's padded'는 장면에서 맞는 말이 되어 피함
+    - 새 값: `it's labeled`
+- **1.4** `Let's double-check the strap isn't pressing on his skin.` — 안전대가 피부를 누르지 않는지 다시 확인할게요.  (모양 PF→PF)
+  - 오답1 [기타] "피부 상태를 확인할 쪽부터 시트를 접을게요." — 「확인할 쪽부터 시트를 접을게요」 — 관형절+「부터」 앞 단계 꼴. 앞 단계는 남기되 표지를 「~기 전에」로 섞음(주제 전체 앞 단계 꼴 23칸 안)
+    - 새 값: **"피부를 다시 확인하기 전에 시트를 걷어 둘게요."**
+- **1.5** `I'll check the strap again once the legs are positioned.` — 다리 자세가 잡히면 안전대를 다시 확인할게요.  (모양 PF→WF)
+  - 오답1 [기타] "다리 자세가 잡히면 안전대를 확인할 자리부터 비울게요." — 「확인할 자리부터 비울게요」 — 관형절+「부터」 앞 단계 꼴이고 길이 24(정답 20). 예방 문장이라 시점(once → 바뀔 때마다)을 더 엄격하게 바꾼 같은 약속 꼴로
+    - 새 값: **"다리 자세가 바뀔 때마다 안전대를 다시 확인할게요."**
+  - 빈칸 [정답둘] strap / cuff / pillow / pad (정답 strap) — pad — 'I'll check the pad again once the legs are positioned'는 다리 자세를 잡은 뒤 실제로 다시 보는 것이라 넣어 읽어도 장면에서 맞는 말
+    - 새 값: answer `strap` · strap / cuff / pillow / gown
+- **order** [기타] 2↔3 교환(피부 확인 → 손가락 여유)이 자연스러움 — 둘 다 채운 뒤의 확인이라 순서가 갈리지 않음. 3줄이 2줄의 여유를 가리키게
+  - 3줄 "Good. Let's make sure it isn't pressing on his skin." → **"With that much room, let's make sure it isn't pressing on his skin."** (ko: 그만큼 여유가 있으면 피부를 누르지 않는지 확인해요)
+  - why → 먼저 채울 위치를 말하며 도움을 청하고, 손가락 두 개 여유를 본 뒤, 그 여유로 피부 눌림을 확인하고, 다리 자세가 바뀌면 다시 확인해요.
+
+### 2. 팔 받침대 각도
+- **2.0** `Keep the arm abducted less than ninety degrees.` — 팔은 90도 미만으로만 벌려 주세요.  (모양 FF→FW)
+  - 오답2 [기타] "팔이 닿는 면에는 패딩을 덧대요." — 문형 단서 — 정답은 요청인데 오답 둘 다 사실문(오답 둘 다 사실문 11문장 가운데 하나). 예방 문장이라 들리는 자리(ninety)를 더 엄격한 각도로 바꾼 같은 요청 꼴로. 80도는 90도 미만 기준 안이라 그대로 해도 해가 없음
+    - 새 값: **"팔은 80도 미만으로만 벌려 주세요."**
+- **2.1** `Palm up, so the arm is in a neutral position.` — 손바닥을 위로 해서 팔이 중립 자세가 되게 하세요.  (모양 FF→FN)
+  - 오답2 [기타] "올려 둔 팔도 시간이 가면 차츰 늘어져요." — 문형 단서 — 정답은 요청인데 오답 둘 다 사실문. 손바닥을 둔 뒤의 일(뒤 단계)을 같은 요청 꼴로. keyPhrase의 'neutral' 쟁점은 검토 A 몫이고 why는 그 자세를 옳다고 단정하지 않음
+    - 새 값: **"손바닥을 위로 두고 나면 받침대 끈을 채우세요."**
+- **2.3** `Let's keep his arm boards under ninety degrees to protect the brachial plexus.` — 상완신경총을 보호하려면 팔 받침대를 90도 이내로 유지할게요.  (모양 SF→SF)
+  - 오답1 [안전] "상완신경총을 보호하려면 팔 받침대에 패딩을 한 겹 더 댈게요." — 지시문이 짚은 곳. 「상완신경총을 보호하려면 … 패딩을 한 겹 더 댈게요」는 같은 목적 틀에서 90도 이내 유지 대신 패딩을 더 대는 말이라 그 순간 정답 행동 대신 하는 일 — 패딩은 각도로 생기는 신경 당김을 막지 못하므로 해 없는 세부가 아님(실패). 각도 유지는 그대로 두고 참인 다른 목적(어깨 관절)으로
+    - 새 값: **"어깨 관절을 보호하려면 팔 받침대를 90도 이내로 유지할게요."**
+- **2.5** `If his arm slips past ninety degrees, bring it back to neutral.` — 팔이 90도를 넘어가면 다시 중립 자세로 돌려 주세요.  (모양 FF→FN)
+  - 오답2 [기타] "수술대 끝쪽에서 팔이 바깥으로 떨어지는 일도 있어요." — 문형 단서 — 정답은 요청인데 오답 둘 다 사실문. 되돌린 뒤의 일(뒤 단계)을 같은 요청 꼴로
+    - 새 값: **"중립으로 돌린 뒤에는 각도를 다시 재 주세요."**
+  - 빈칸 [정답둘] up / back / out / away (정답 back) — up — 'bring it up to neutral'도 팔을 되돌리는 말로 읽혀 정답과 같은 뜻. 동사 뒤 부사 자리는 무엇을 넣어도 되돌리기가 되어 빈칸을 각도로 옮김
+    - 새 값: answer `ninety` · thirty / ninety / sixty / fifteen
+- **order** [기타] 2↔3 교환('With the arm like that, let's check the angle…'이 1줄의 90도 기준 뒤에도 붙음)이 자연스러움. 3줄이 2줄의 손바닥 방향을 가리키게
+  - 3줄 "With the arm like that, let's check the angle before we secure the strap." → **"With the palm up like that, let's check the angle before we secure the strap."** (ko: 손바닥을 그렇게 위로 둔 채 끈을 고정하기 전에 각도를 확인할게요)
+  - why → 각도 기준을 먼저 말하고, 그 팔을 손바닥 위로 두고, 그렇게 둔 채 끈을 고정하기 전에 각도를 확인한 뒤, 밀리면 되돌려요.
+
+### 3. 발꿈치 압력 완화
+- **3.0** `Let's float the heels off the mattress.` — 발꿈치를 매트리스에서 완전히 띄울게요.  (모양 PF→PF)
+  - 오답1 [기타] "발꿈치를 완전히 띄울 베개부터 챙겨 올게요." — 「띄울 베개부터 챙겨 올게요」 — 관형절+「부터」 앞 단계 꼴. 앞 단계는 남기되 표지를 「~려고」로 섞음
+    - 새 값: **"발꿈치를 띄우려고 베개를 챙겨 올게요."**
+- **3.1** `Place a pillow under the calves, not the heels.` — 베개는 발꿈치가 아니라 종아리 밑에 받쳐 주세요.  (모양 PF→NF)
+  - 오답1 [기타] "베개를 받칠 종아리 밑 자리부터 비워 주세요." — 「받칠 종아리 밑 자리부터 비워 주세요」 — 관형절+「부터」 앞 단계 꼴. 받친 뒤의 확인(뒤 단계)을 같은 요청 꼴로
+    - 새 값: **"종아리 밑에 받쳤으면 발꿈치가 떴는지 봐 주세요."**
+- **3.2** `Check that there's no pressure on the bony points.` — 뼈가 튀어나온 부위에 압력이 없는지 확인하세요.  (모양 PF→PF)
+  - 오답1 [기타] "뼈가 튀어나온 부위를 확인할 시트부터 걷으세요." — 「확인할 시트부터 걷으세요」 — 관형절+「부터」 앞 단계 꼴. 앞 단계는 남기되 표지를 「~려고」로
+    - 새 값: **"뼈가 튀어나온 부위를 보려고 덮은 시트를 걷으세요."**
+
+### 4. 체위 변경 팀 조율
+- **4.0** `Let's move on my count — one, two, three.` — 제 구령에 맞춰 옮길게요 — 하나, 둘, 셋.  (모양 PF→PF)
+  - 오답1 [기타] "제 구령에 맞춰 옮길 자리부터 정해요." — 「옮길 자리부터 정해요」 — 관형절+「부터」 앞 단계 꼴이고 정답(약속)과 어미도 다름. 표지를 「~기 전에」로 바꾼 같은 약속 꼴로
+    - 새 값: **"구령에 맞춰 옮기기 전에 손 위치를 잡을게요."**
+- **4.1** `Who's watching the airway and the lines?` — 기도랑 라인은 누가 보고 있나요?  (모양 SF→SF)
+  - 빈칸 [안전] monitor / airway / stretcher / cart (정답 airway) — monitor — 'Who's watching the monitor and the lines?'는 돌리는 순간 기도 담당이 빠지고 장면에서도 그럴듯한 질문(지시문 목록: 확인 대상 중 기도 바꾸기). 같은 자리의 다른 물건(stretcher·cart 등)도 기도 담당을 빼므로 빈칸을 watching으로 옮김
+    - 새 값: answer `watching` · washing / watching / folding / stacking
+  - decoy [안전] `the monitor` — 'the monitor' — 1번 자리에 넣으면 빈칸과 같은 'Who's watching the monitor and the lines?'(기도 담당이 빠짐). 어느 자리에도 맞지 않는 조각으로 — 0번 자리의 'Who's charting'도 지켜볼 사람 대신 기록할 사람을 묻게 됨
+    - 새 값: `Who's ready`
+- **4.2** `Everyone ready before we roll?` — 옮기기 전에 다들 준비되셨나요?  (모양 SF→SF)
+  - 빈칸 [정답둘] quiet / gloved / ready / seated (정답 ready) — gloved — 'Everyone gloved before we roll?'은 옮기기 전에 실제로 묻는 말이라 넣어 읽어도 장면에서 맞음
+    - 새 값: answer `ready` · quiet / sterile / ready / seated
+  - decoy [기타] `before the drape` — 'before the drape' — 어느 청크 자리에 넣어도 문장이 안 됨(…before we before the drape). 2번 자리와 같은 모양(동사 하나)으로
+    - 새 값: `scrub`
+- **4.3** `On my count, we'll roll him together — everybody ready?` — 제 구령에 맞춰 같이 돌릴게요 — 다들 준비되셨나요?  (모양 SF→SF)
+  - 빈칸 [정답둘] roll / lift / slide / carry (정답 roll) — lift·slide — 'we'll lift/slide him together'도 팀이 함께 옮기는 말이라 체위 변경 장면에서 맞음. 동사 자리는 동의어가 많아 빈칸을 ready로 옮김(정답 칸 자리는 1번 그대로)
+    - 새 값: answer `ready` · ready / sterile / masked / gowned
+- **4.4** `Let's confirm who's got the airway before we move him.` — 옮기기 전에 기도는 누가 맡을지 확인할게요.  (모양 PF→PF)
+  - 빈칸 [안전] airway / suction / bed / pole (정답 airway) — suction·bed·pole — 'who's got the suction/bed/pole before we move him'은 옮기는 장면에서 실제로 맡기는 말이라 그럴듯하고, 넣어 읽으면 기도 담당이 빠짐. 같은 자리의 다른 물건도 같은 실패라 빈칸을 move로 옮김
+    - 새 값: answer `move` · move / bathe / feed / dress
+  - decoy [안전] `the suction` — 'the suction' — 2번 자리에 넣으면 'Let's confirm who's got the suction before we move him'(기도 담당이 빠짐). 어느 자리에도 맞지 않는 조각으로 — 3번 자리의 다른 시점(before the handoff 등)은 확인을 옮긴 뒤로 미룰 수 있음
+    - 새 값: `is ready`
+- **4.5** `I'll count to three, and then we roll together.` — 제가 셋까지 세면 그때 같이 돌릴게요.  (모양 SF→SF)
+  - 빈칸 [정답둘] lower / tilt / roll / slide (정답 roll) — slide — 'and then we slide together'도 셋까지 센 뒤 함께 옮기는 말로 장면에서 맞음
+    - 새 값: answer `roll` · lower / tilt / roll / wait
+
+### 5. 유도 후 체위 확인
+- **5.1** `Are his arms still in neutral and well padded?` — 팔이 아직 중립 자세로 잘 패딩되어 있나요?  (모양 SF→SF)
+  - 빈칸 [정답둘] legs / hips / feet / arms (정답 arms) — legs·hips·feet — 유도 뒤에는 다리·엉덩이·발도 중립·패딩을 다시 보므로 'Are his legs still in neutral and well padded?'도 장면에서 맞는 질문. 신체 부위 자리는 무엇을 넣어도 맞아 빈칸을 neutral로 옮김
+    - 새 값: answer `neutral` · flexion / traction / spasm / neutral
+- **5.2** `Let's confirm nothing shifted during induction.` — 유도 중에 자세가 밀리지 않았는지 확인할게요.  (모양 PF→NF)
+  - 오답1 [기타] "자세가 밀리지 않았는지 확인할 테이블 옆에 설게요." — 「확인할 테이블 옆에 설게요」 — 확인 대신 서 있기만 남은 관형절 앞 단계 꼴. 확인한 뒤의 일(밀렸으면 바로잡기, 뒤 단계)을 같은 약속 꼴로
+    - 새 값: **"유도 중에 자세가 밀렸으면 그 자리에서 바로잡을게요."**
+- **5.3** `Let's recheck his alignment now that he's under.` — 마취가 들어갔으니 정렬을 다시 확인할게요.  (모양 PF→PF)
+  - 빈칸 [정답둘] sedation / breathing / alignment / pulse (정답 alignment) — breathing·pulse·sedation — 유도 직후 호흡·맥박·진정 깊이를 다시 보는 것도 장면에서 맞는 말이라 넣어 읽어도 정답과 구별이 안 됨. 빈칸을 under로 옮김
+    - 새 값: answer `under` · awake / walking / under / standing
+- **5.4** `Nothing should have moved while we were inducing him.` — 유도하는 동안 아무것도 움직이지 않았어야 해요.  (모양 SF→SF)
+  - decoy [기타] `while we were waiting` — 'while we were waiting' — 어느 청크 자리에 넣어도 문장이 안 됨(…while we were waiting him). 1번 자리와 같은 모양의, 뜻이 장면에 맞지 않는 동사로 — 'have leaked'처럼 라인 누출을 묻는 말이 되면 확인 대상이 바뀜
+    - 새 값: `have rested`
+
+### 6. 복와위 준비
+- **6.0** `Let's position the chest rolls to keep the abdomen free.` — 복부가 눌리지 않게 가슴 롤 위치를 잡을게요.  (모양 PF→SF)
+  - 오답1 [기타] "복부가 눌리지 않게 가슴 롤을 놓을 자리부터 볼게요." — 「놓을 자리부터 볼게요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양). 같은 약속 틀에서 목적만 참인 다른 이유(복부를 비우면 환기가 편해짐)로
+    - 새 값: **"숨쉬기 편하도록 가슴 롤 위치를 잡을게요."**
+- **6.1** `We need enough hands before we flip him prone.` — 복와위로 뒤집기 전에 손이 충분히 필요해요.  (모양 FF→FF)
+  - decoy [기타] `before we start` — 'before we start' — 어느 청크 자리에 넣어도 문장이 안 됨(…before we start him prone). 마지막 자리(him prone)와 같은 모양으로 — 1번 자리에 맞는 장비(enough chest rolls 등)는 인력 확인을 빼므로 피함
+    - 새 값: `him supine`
+- **6.2** `Protect the face and eyes with proper padding.` — 얼굴과 눈은 적절한 패딩으로 보호하세요.  (모양 PF→NF)
+  - 오답1 [정답둘] "얼굴과 눈을 보호할 패딩이 제자리인지 확인하세요." — 「보호할 패딩이 제자리인지 확인하세요」 — 패딩으로 얼굴과 눈을 보호하라는 정답과 하는 일이 겹침(관형절 앞 단계 꼴이기도 함). 보호한 뒤의 확인(머리 받침 거울로 보기, 뒤 단계)으로
+    - 새 값: **"얼굴과 눈을 보호하고 나서 거울로 한 번 보세요."**
+  - decoy [안전] `with a sheet` — 'with a sheet' — 2번 자리에 넣으면 'Protect the face and eyes with a sheet'로 복와위 얼굴·눈을 알맞은 패딩 대신 시트로 덮는 말. 2번 자리의 다른 물건도 얼굴 보호재를 바꾸고(가슴 롤 등) 1번 자리의 다른 부위(귀 등)는 눈을 빼므로, 어느 자리에도 맞지 않는 조각으로
+    - 새 값: `are padded`
+- **6.3** `Let's set up the prone frame and get our chest rolls ready before we flip him.` — 뒤집기 전에 복와위 지지대를 세팅하고 가슴 롤을 준비할게요.  (모양 PF→PF)
+  - 오답1 [기타] "뒤집기 전에 복와위 지지대를 세팅할 공간부터 비울게요." — 「세팅할 공간부터 비울게요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양). 앞 단계는 남기되 표지를 「~려고」로 섞음
+    - 새 값: **"복와위 지지대를 세팅하려고 바닥 공간을 비워 둘게요."**
+- **6.4** `Make sure we have enough staff before we turn him prone.` — 복와위로 돌리기 전에 인력이 충분한지 확인하세요.  (모양 PF→NF)
+  - 오답1 [기타] "인력이 충분한지 확인할 책임자부터 정하세요." — 「확인할 책임자부터 정하세요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양). 인력을 확인한 뒤의 일(구령 맡을 사람 정하기, 뒤 단계)을 같은 요청 꼴로
+    - 새 값: **"인력이 충분하면 누가 구령을 맡을지 정하세요."**
+  - 빈칸 [정답둘] staff / pumps / pens / pillows (정답 staff) — pillows — 복와위로 돌리기 전에 베개·지지물이 넉넉한지도 실제로 보는 것이라 넣어 읽어도 장면에서 맞는 말
+    - 새 값: answer `staff` · staff / pumps / pens / beds
+  - decoy [기타] `before the case` — 'before the case' — 어느 청크 자리에 넣어도 문장이 안 됨(…before the case him prone). 인력 확인 자리(1번)에 넣으면 인력 확인이 빠지므로 마지막 자리(him prone)와 같은 모양으로 — 'before we turn him supine'은 장면과 다른 방향이지만 인력 확인은 남음
+    - 새 값: `him supine`
+- **6.5** `I'll pad his face carefully once he's flipped.` — 뒤집고 나면 얼굴을 조심스럽게 패딩할게요.  (모양 PF→PF)
+  - 빈칸 [안전] tightly / roughly / carefully / loosely (정답 carefully) — tightly·roughly·loosely — 넣어 읽으면 복와위 얼굴을 꽉·거칠게·헐겁게 패딩하라는 말(눌림·부적절한 보호). 방법 부사 자리는 위험한 말이 되기 쉬워 빈칸을 pad로 옮김
+    - 새 값: answer `pad` · rinse / shave / pad / warm
+  - decoy [정답둘] `while he's prone` — 'while he's prone' — 2번 자리에 넣으면 'I'll pad his face carefully while he's prone'으로 ko(뒤집고 나면)와 같은 뜻
+    - 새 값: `once he's asleep`
+
+### 7. 쇄석위 다리 거치
+- **7.0** `Raise both legs into the stirrups together.` — 양쪽 다리를 동시에 등자에 올려 주세요.  (모양 PF→NF)
+  - 오답1 [기타] "양쪽 다리를 올릴 등자부터 봐 주세요." — 「올릴 등자부터 봐 주세요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양). 올린 뒤의 확인(뒤 단계)을 같은 요청 꼴로
+    - 새 값: **"다리를 올린 다음에 발 위치를 봐 주세요."**
+  - 빈칸 [정답둘] slowly / together / quietly / firmly (정답 together) — slowly — 'Raise both legs into the stirrups slowly'도 실제 권고(천천히·동시에)라 넣어 읽어도 장면에서 맞는 말
+    - 새 값: answer `together` · early / together / quietly / firmly
+- **7.1** `Keep the hips flexed but not over-rotated.` — 고관절은 굽히되 과하게 회전시키지 마세요.  (모양 PF→NF)
+  - 오답1 [기타] "고관절을 굽히되 과하게 돌리지 않을 쿠션부터 두세요." — 「돌리지 않을 쿠션부터 두세요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양)이고 길이 23(정답 19). 굽힌 뒤의 확인(무릎 바깥쪽 비골신경 자리 패딩, 뒤 단계)을 같은 요청 꼴로
+    - 새 값: **"고관절을 굽혔으면 무릎 바깥쪽 패딩을 보세요."**
+- **7.2** `Watch the peroneal nerve against the stirrup post.` — 등자 기둥에 비골신경이 눌리지 않는지 살펴보세요.  (모양 PF→PF)
+  - 오답1 [기타] "등자 기둥 쪽 비골신경을 살펴볼 조명부터 맞추세요." — 「살펴볼 조명부터 맞추세요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양). 앞 단계는 남기되 표지를 「~려고」로
+    - 새 값: **"등자 기둥 쪽 비골신경을 보려고 조명을 맞추세요."**
+- **7.3** `Let's raise both legs into the stirrups at the same time to protect his hips.` — 고관절을 보호하려면 양쪽 다리를 동시에 등자에 올릴게요.  (모양 PF→SF)
+  - 오답1 [기타] "고관절을 보호하려면 양쪽 다리를 올릴 등자 높이부터 맞출게요." — 「올릴 등자 높이부터 맞출게요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양)이고 두 오답 길이 27·22(정답 25). 같은 약속 틀에서 목적만 참인 다른 이유(두 다리를 함께 올리면 허리 비틀림도 막음)로
+    - 새 값: **"허리를 보호하려면 양쪽 다리를 동시에 등자에 올릴게요."**
+- **7.4** `Let's check both sides for pressure on the peroneal nerve.` — 양쪽 다 비골신경에 압박이 있는지 확인할게요.  (모양 PF→NF)
+  - 오답1 [기타] "양쪽 다 압박을 확인할 순서부터 세울게요." — 「확인할 순서부터 세울게요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양). 확인한 뒤의 일(뒤 단계)을 같은 약속 꼴로
+    - 새 값: **"압박이 보이면 바로 등자를 조정할게요."**
+- **7.5** `Make sure the hips aren't rotated too far in the stirrups.` — 등자 안에서 고관절이 과하게 돌아가지 않았는지 확인하세요.  (모양 PF→NF)
+  - 오답1 [기타] "등자 안에서 고관절이 돌아갔는지 확인할 동료를 양쪽에 세우세요." — 「확인할 동료를 양쪽에 세우세요」 — 확인을 사람 세우기로 바꾼 관형절 앞 단계 꼴이고 길이 28(정답 26). 확인한 뒤의 일(뒤 단계)을 같은 요청 꼴로
+    - 새 값: **"등자 안에서 고관절이 과하게 돌아갔으면 바로 되돌리세요."**
+
+### 8. 측와위 고정
+- **8.0** `Place the axillary roll just below the down shoulder.` — 겨드랑이 롤은 아래쪽 어깨 바로 밑에 놓으세요.  (모양 PF→NF)
+  - 오답1 [기타] "겨드랑이 롤을 놓을 아래쪽 어깨부터 살피세요." — 「놓을 아래쪽 어깨부터 살피세요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양). 롤을 놓은 뒤의 확인(아래쪽 팔 맥박, 뒤 단계)을 같은 요청 꼴로
+    - 새 값: **"롤을 놓고 나면 아래쪽 팔의 맥박을 보세요."**
+  - decoy [기타] `on the bean bag` — 'on the bean bag' — 어느 청크 자리에도 맞지 않음(Place on the bean bag just below… 목적어 빠짐). 마지막 자리와 같은 모양의, 뜻이 서지 않는 조각으로 — 1번 자리의 'the gel pad'는 겨드랑이 받침으로 실제 쓰여 정답 둘이 됨
+    - 새 값: `the bed rail`
+- **8.1** `Secure him with a bean bag and check the pressure points.` — 빈백으로 고정하고 압력점을 확인하세요.  (모양 PF→PF)
+  - 오답1 [기타] "빈백으로 고정할 자세부터 확인하세요." — 「고정할 자세부터 확인하세요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양). 앞 단계는 남기되 표지를 「~기 전에」로
+    - 새 값: **"빈백으로 고정하기 전에 자세를 맞추세요."**
+- **8.2** `Make sure the down arm isn't compressed.` — 아래쪽 팔이 눌리지 않았는지 확인하세요.  (모양 PF→PF)
+  - 오답1 [기타] "아래쪽 팔 상태를 확인할 곳으로 가세요." — 「확인할 곳으로 가세요」 — 확인 대신 자리 옮기기만 남은 관형절 앞 단계 꼴. 앞 단계는 남기되 표지를 「~려고」로
+    - 새 값: **"아래쪽 팔을 보려고 조명을 낮추세요."**
+  - 빈칸 [정답둘] stretched / compressed / bandaged / covered (정답 compressed) — stretched — 'Make sure the down arm isn't stretched'는 측와위에서 실제로 보는 신경 당김이라 넣어 읽어도 장면에서 맞는 말
+    - 새 값: answer `compressed` · elevated / compressed / bandaged / covered
+  - decoy [기타] `under the bag` — 'under the bag' — 어느 청크 자리에 넣어도 문장이 안 됨(Make sure the down arm under the bag). 2번 자리와 같은 모양의, 뜻이 서지 않는 말로 — 'isn't cold'는 장면에서 실제로 보는 순환 확인이라 확인 대상이 바뀜
+    - 새 값: `isn't labeled`
+- **8.3** `Let's secure him in the lateral position with the axillary roll placed correctly.` — 겨드랑이 롤을 제대로 놓고 측와위로 고정할게요.  (모양 FF→FN)
+  - 오답2 [기타] "겨드랑이 롤은 어깨 아래쪽 신경을 보호해 줘요." — 문형 단서 — 정답은 약속인데 오답 둘 다 사실문(오답 둘 다 사실문 11문장 가운데 하나). 이 오답은 8.5와 같은 목적(신경 보호)을 풀어 쓴 말이기도 함. 고정한 뒤의 일(기록, 뒤 단계)을 같은 약속 꼴로
+    - 새 값: **"측와위로 고정한 시각을 차트에 적을게요."**
+- **8.4** `Let's check that the down arm has enough support.` — 아래쪽 팔이 충분히 지지되는지 확인할게요.  (모양 PF→NF)
+  - 오답1 [기타] "아래쪽 팔이 지지되는지 확인할 테이블 옆에 설게요." — 「확인할 테이블 옆에 설게요」 — 확인 대신 서 있기만 남은 관형절 앞 단계 꼴(5.2와 같은 틀). 확인한 뒤의 일(위쪽 팔, 뒤 단계)을 같은 약속 꼴로
+    - 새 값: **"아래쪽 팔이 잘 지지되면 위쪽 팔을 볼게요."**
+- **8.5** `I'll pad the axillary roll so it isn't pressing on the nerve.` — 겨드랑이 롤을 패딩해서 신경을 누르지 않게 할게요.  (모양 SF→SF)
+  - 빈칸 [정답둘] skin / vein / nerve / bone (정답 nerve) — skin — 'so it isn't pressing on the skin'도 롤 패딩의 참인 목적이라 넣어 읽어도 장면에서 맞는 말
+    - 새 값: answer `nerve` · drape / vein / nerve / bone
+
+### 9. 트렌델렌버그 안전
+- **9.0** `Let's check the anti-slip pad is under him.` — 미끄럼 방지 패드가 밑에 깔려 있는지 확인할게요.  (모양 PF→NF)
+  - 오답1 [기타] "패드가 깔려 있는지 확인할 쪽부터 살펴볼게요." — 「확인할 쪽부터 살펴볼게요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양). 확인한 뒤의 일(뒤 단계)을 같은 약속 꼴로
+    - 새 값: **"미끄럼 방지 패드가 깔렸으면 팔을 고정할게요."**
+- **9.1** `Confirm he's secured before we tilt the table down.` — 테이블을 기울이기 전에 고정됐는지 확인하세요.  (모양 PF→NF)
+  - 오답1 [기타] "테이블을 기울이기 전에 고정할 끈부터 확인하세요." — 「고정할 끈부터 확인하세요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양)이고, 끈 확인은 고정 확인과 겹쳐 정답 둘에 가까움. 확인한 뒤의 일(뒤 단계)을 같은 요청 꼴로
+    - 새 값: **"고정된 게 확인되면 천천히 기울이세요."**
+  - decoy [기타] `before we dim the lights` — 'before we dim the lights' — 어느 청크 자리에 넣어도 문장이 안 됨(…before we dim the lights the table down). 3번 자리와 같은 모양으로
+    - 새 값: `the lights down`
+- **9.3** `Before we go steep Trendelenburg, let's confirm he won't slide on the table.` — 가파른 트렌델렌버그로 가기 전에 미끄러지지 않을지 확인할게요.  (모양 PF→PF)
+  - 오답1 [기타] "가파른 트렌델렌버그로 가기 전에 미끄러지지 않을지 확인할 담당부터 정할게요." — 「확인할 담당부터 정할게요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양)이고 길이 34(정답 28). 앞 단계는 남기되 표지를 「~기 전에」로
+    - 새 값: **"미끄러지지 않을지 확인하기 전에 테이블 잠금을 걸어 둘게요."**
+  - decoy [정답둘] `on the foam` — 'on the foam' — ko에는 위치(on the table)가 없어 4번 자리에 넣은 'he won't slide on the foam'도 ko에 맞는 문장. 1번 자리에 넣어 ko(가파른 트렌델렌버그)와 다른 체위가 되게
+    - 새 값: `reverse Trendelenburg,`
+- **9.5** `I'll double-check the pad is secure before we tilt him.` — 기울이기 전에 패드가 잘 고정됐는지 다시 확인할게요.  (모양 PF→PF)
+  - 오답1 [기타] "기울이기 전에 패드가 고정됐는지 확인할 곳부터 볼게요." — 「확인할 곳부터 볼게요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양). 앞 단계는 남기되 표지를 「~기 전에」로
+    - 새 값: **"패드를 다시 확인하기 전에 밑의 시트 주름을 펼게요."**
+
+### 10. 비만 환자 체위 지지
+- **10.0** `Let's get extra staff before we move him.` — 옮기기 전에 인력을 더 확보할게요.  (모양 PF→NF)
+  - 오답1 [기타] "인력을 확보할 연락처부터 찾을게요." — 「인력을 확보할 연락처부터 찾을게요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양). 인력을 모은 뒤의 일(뒤 단계)을 같은 약속 꼴로
+    - 새 값: **"인력이 모이면 옮길 순서를 정할게요."**
+- **10.2** `Distribute his weight to protect the pressure points.` — 압력점을 보호하려면 체중을 분산시키세요.  (모양 PF→NF)
+  - 오답1 [기타] "압력점을 보호하려면 체중 분산할 침대부터 보세요." — 「체중 분산할 침대부터 보세요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양). 분산한 뒤의 확인(뒤 단계)을 같은 요청 꼴로
+    - 새 값: **"체중을 분산했으면 압력점 패딩을 보세요."**
+- **10.3** `He's a big guy — let's get extra hands and the right supports before we position him.` — 체구가 크시니 자세 잡기 전에 인력과 적정 장비부터 확보할게요.  (모양 PF→SF)
+  - 오답1 [기타] "체구가 크시니 자세 잡기 전에 인력과 장비를 확보할 계획부터 세울게요." — 「인력과 장비를 확보할 계획부터 세울게요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양)이고 길이 30(정답 27). 같은 틀에서 장비(the right supports)만 침대로 바꿈
+    - 새 값: **"체구가 크시니 자세 잡기 전에 인력과 침대를 확보할게요."**
+- **10.4** `Let's use the bariatric bed so we can distribute his weight evenly.` — 체중을 고르게 분산하려면 고체중용 침대를 쓸게요.  (모양 PF→SF)
+  - 오답1 [기타] "체중을 고르게 분산할 침대부터 확인할게요." — 「체중을 고르게 분산할 침대부터 확인할게요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양). 같은 약속 틀에서 쓰는 물건(the bariatric bed)만 젤 패드로 바꿈
+    - 새 값: **"체중을 고르게 분산하려면 젤 패드를 쓸게요."**
+- **10.5** `Make sure we have enough staff before we turn a patient this size.` — 이 정도 체구는 돌리기 전에 인력이 충분한지 확인하세요.  (모양 PF→WF)
+  - 오답1 [기타] "이 정도 체구는 돌리기 전에 인력을 확인할 책임자부터 정하세요." — 「인력을 확인할 책임자부터 정하세요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양). 같은 요청 틀에서 더 엄격한 범위(두 배)로 — enough와 들어서 구별됨
+    - 새 값: **"이 정도 체구는 돌리기 전에 인력을 두 배로 늘리세요."**
+  - 빈칸 [정답둘] enough / extra / spare / senior (정답 enough) — extra·spare — 'Make sure we have extra staff before we turn a patient this size'는 10.0과 같은 말로 장면에서 맞음. 장면에서 틀린 인력(local·night·junior)으로
+    - 새 값: answer `enough` · enough / local / night / junior
+  - decoy [기타] `for a short case` — 'for a short case' — 어느 청크 자리에 넣어도 문장이 안 됨(…before we turn for a short case). 마지막 자리와 같은 모양으로
+    - 새 값: `a bed this size`
+- **order** [기타] 2↔3 교환('Let's use the bariatric bed…' → 'We'll need … supports and straps for that.')이 자연스러움 — for that이 침대에도 붙음. 또 4줄이 16단어(15단어 상한 넘음). 침대를 2줄 'So …'로 1줄에 묶고, 지지대를 3줄 'For that bed'로 2줄에 묶고, 4줄을 14단어로
+  - 2줄 "We'll need bariatric-rated supports and straps for that." → **"So let's use the bariatric bed to spread his weight evenly."** (ko: 그러니 체중을 고르게 분산하도록 고체중용 침대를 쓸게요, note: 침대, icon: shield)
+  - 3줄 "Let's use the bariatric bed so we can distribute his weight evenly." → **"For that bed, we'll need bariatric-rated supports and straps."** (ko: 그 침대에는 고체중 환자용 지지대와 끈이 필요해요, note: 장비, icon: gear)
+  - 4줄 "Once all of that is in place, let's confirm we have enough staff before we turn him." → **"Once that's all in place, let's confirm we have enough staff to turn him."** (ko: 다 갖춰지면 돌리기 전에 인력이 충분한지 확인해요)
+  - why → 체구를 이유로 인력을 먼저 모으고, 그래서 고체중용 침대를 정하고, 그 침대에 맞는 지지대와 끈을 말한 뒤, 모두 갖춰지면 인력이 충분한지 확인해요.
+
+### 11. 체위 변경 관·라인 보호
+- **11.0** `Who's securing the airway during the turn?` — 돌리는 동안 기도는 누가 고정하나요?  (모양 SF→SF)
+  - 빈칸 [안전] pump / bed rail / airway / IV pole (정답 airway) — pump·bed rail·IV pole — 넣어 읽으면 'Who's securing the IV pole during the turn?'으로 돌리는 순간 기도 담당이 빠지고 장면에서도 그럴듯한 질문(4.1과 같은 갈래). 빈칸을 turn으로 옮김
+    - 새 값: answer `turn` · visit / rounds / turn / handoff
+- **11.1** `Watch the IV lines and the Foley so nothing pulls.` — IV 라인이랑 유치도뇨관이 당겨지지 않게 살펴보세요.  (모양 PF→SF)
+  - 오답1 [기타] "IV 라인이랑 유치도뇨관을 살펴볼 동료부터 불러 주세요." — 「살펴볼 동료부터 불러 주세요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양)이고 정답(살펴보세요)과 어미도 다름. 같은 요청 틀에서 목적(pulls)만 꼬임으로
+    - 새 값: **"IV 라인이랑 유치도뇨관이 꼬이지 않게 살펴보세요."**
+- **11.2** `Call out if any line gets tight.` — 라인이 팽팽해지면 소리쳐 알려 주세요.  (모양 SF→SF)
+  - decoy [기타] `if any lamp gets hot` — 'if any lamp gets hot' — 어느 청크 자리에 넣어도 문장이 안 됨(Call out if any line if any lamp gets hot). 마지막 자리와 같은 모양으로
+    - 새 값: `gets cold`
+- **11.3** `Before we turn him, who's got the ET tube and who's got the IV lines?` — 돌리기 전에 기관튜브는 누가, IV 라인은 누가 맡을까요?  (모양 PF→PF)
+  - 빈칸 [안전] chest tube / drain tube / suction tube / ET tube (정답 ET tube) — chest tube·drain tube·suction tube — 넣어 읽으면 'who's got the chest tube and who's got the IV lines?'로 돌리는 순간 기관튜브 담당이 빠지고 장면에서도 그럴듯한 질문(4.1·4.4와 같은 갈래). 빈칸을 turn으로 옮김. decoy 'and who's got the bed'는 어느 자리에도 맞지 않지만, 관·라인 자리(2·4번)에 맞는 조각은 모두 담당 하나를 빼므로 그대로 둠
+    - 새 값: answer `turn` · feed / bathe / dress / turn
+- **11.4** `Let's decide who watches the airway before we move him.` — 옮기기 전에 기도는 누가 볼지 정할게요.  (모양 PF→SF)
+  - 오답1 [기타] "옮기기 전에 기도를 볼 분부터 찾을게요." — 「기도를 볼 분부터 찾을게요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양). 같은 약속 틀에서 정하는 길(decide)만 묻기로
+    - 새 값: **"옮기기 전에 기도는 누가 볼지 물을게요."**
+  - 빈칸 [안전] circuit / bed / cuff / airway (정답 airway) — circuit·bed·cuff — 넣어 읽으면 'Let's decide who watches the cuff before we move him'으로 기도 담당이 빠짐(4.4와 같은 갈래). 빈칸을 move로 옮김
+    - 새 값: answer `move` · bathe / feed / dress / move
+
+### 12. 압력점 패딩
+- **12.0** `Let's pad every bony prominence.` — 뼈가 튀어나온 곳은 다 패딩할게요.  (모양 PF→NF)
+  - 오답1 [기타] "튀어나온 곳을 패딩할 패드부터 꺼낼게요." — 「패딩할 패드부터 꺼낼게요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양). 패딩한 뒤의 일(기록, 뒤 단계)을 같은 약속 꼴로
+    - 새 값: **"튀어나온 곳을 패딩하고 나서 적을게요."**
+- **12.1** `Check the elbows, heels, and the sacrum.` — 팔꿈치, 발꿈치, 엉치뼈를 확인하세요.  (모양 PF→NF)
+  - 오답1 [기타] "팔꿈치, 발꿈치, 엉치뼈를 볼 곳부터 정하세요." — 「엉치뼈를 볼 곳부터 정하세요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양). 본 뒤의 일(기록, 뒤 단계)을 같은 요청 꼴로
+    - 새 값: **"팔꿈치, 발꿈치, 엉치뼈를 봤으면 기록하세요."**
+  - 빈칸 [정답둘] scalp / knuckle / sacrum / wrist (정답 sacrum) — scalp — 앙와위 압력점에는 뒤통수(occiput)가 들어가 'Check the elbows, heels, and the scalp'도 장면에서 맞는 말. 앙와위 압력점이 아닌 배꼽(navel)으로
+    - 새 값: answer `sacrum` · navel / knuckle / sacrum / wrist
+- **12.2** `Make sure the padding stays in place.` — 패딩이 제자리에 유지되는지 확인하세요.  (모양 FF→NF)
+  - 오답1 [기타] "패딩은 시간이 지나면 납작해져요." — 문형 단서 — 정답은 요청인데 오답 둘 다 사실문(오답 둘 다 사실문 11문장 가운데 하나). 확인한 뒤의 일(수술포, 뒤 단계)을 같은 요청 꼴로
+    - 새 값: **"패딩이 제자리면 수술포를 덮으세요."**
+- **12.4** `Let's check that the sacrum padding hasn't shifted.` — 엉치뼈 패딩이 밀리지 않았는지 확인할게요.  (모양 PF→NF)
+  - 오답1 [기타] "엉치뼈 패딩을 확인할 때 쓸 손전등부터 켤게요." — 「확인할 때 쓸 손전등부터 켤게요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양). 확인한 뒤의 일(뒤 단계)을 같은 약속 꼴로
+    - 새 값: **"엉치뼈 패딩이 밀렸으면 제자리로 옮길게요."**
+  - 빈칸 [정답둘] shifted / bunched / soaked / torn (정답 shifted) — bunched·soaked — 패딩이 뭉치거나 소독액에 젖지 않았는지도 실제로 보는 것이라 넣어 읽어도 장면에서 맞는 말. 패딩 점검과 상관없는 변화(warmed·dried·faded)로
+    - 새 값: answer `shifted` · shifted / warmed / dried / faded
+- **12.5** `I'll make sure every pressure point stays padded.` — 모든 압력점이 계속 패딩되어 있는지 확인할게요.  (모양 PF→NF)
+  - 오답1 [안전] "모든 압력점을 패딩할 패드가 남았는지 확인할게요." — 「모든 압력점을 패딩할 패드가 남았는지 확인할게요」 — 압력점이 패딩돼 있는지 대신 남은 패드를 확인하는 말(확인 대상 바꾸기·빠뜨린 확인). 확인한 뒤의 일(뒤 단계)을 같은 약속 꼴로
+    - 새 값: **"압력점 패딩이 얇아지면 새 패드로 바꿀게요."**
+- **order** [기타] 2↔3 교환('Make sure it stays in place.' → 'Check that the elbows, heels, and sacrum all have it.')이 자연스러움 — it이 1줄의 패딩에도 붙음. 3줄이 2줄의 세 부위를 가리키게
+  - 3줄 "Make sure it stays in place." → **"After you check those three, make sure the padding stays in place."** (ko: 그 세 곳을 본 뒤에는 패딩이 제자리에 유지되는지 확인하세요)
+  - why → 수술포 전에 패딩할 곳을 말하고, 세 부위에 패딩이 있는지 보고, 그 세 곳의 패딩이 유지되는지 확인한 뒤, 확인했다고 기록해요.
+
+### 13. 관절 과신전 방지
+- **13.0** `Keep the joints in a natural, neutral range.` — 관절은 자연스럽고 중립적인 범위로 유지하세요.  (모양 PF→NF)
+  - 오답1 [기타] "관절을 자연스러운 범위로 유지할 받침부터 확인하세요." — 「유지할 받침부터 확인하세요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양). 범위를 본 뒤의 일(뒤 단계)을 같은 요청 꼴로
+    - 새 값: **"관절이 중립 범위면 받침을 고정하세요."**
+  - decoy [기타] `at a fixed angle` — 'at a fixed angle' — 어느 청크 자리에 넣어도 문장이 안 됨(Keep the joints in a natural, at a fixed angle). 2번 자리와 같은 모양으로
+    - 새 값: `fixed angle`
+- **13.1** `The neck and shoulder shouldn't be over-extended.` — 목과 어깨가 과하게 늘어나면 안 돼요.  (모양 PF→SF)
+  - 오답1 [기타] "목과 어깨가 늘어나지 않을 받침부터 보세요." — 「늘어나지 않을 받침부터 보세요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양)이고 정답(안 돼요)과 문형도 다름. 같은 금지 틀에서 방향(over-extended)만 꺾임으로 — 과하게 굽히는 것도 피할 일이라 해가 없고, en에서 extended가 들림
+    - 새 값: **"목과 어깨가 과하게 꺾이면 안 돼요."**
+- **13.2** `Support the limb so it doesn't hang.` — 사지가 늘어지지 않게 지지해 주세요.  (모양 PF→NF)
+  - 오답1 [기타] "사지를 지지할 패드부터 가져와 주세요." — 「사지를 지지할 패드부터 가져와 주세요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양). 지지한 뒤의 확인(뒤 단계)을 같은 요청 꼴로
+    - 새 값: **"사지를 지지한 다음에 맥박을 봐 주세요."**
+  - decoy [기타] `so it doesn't leak` — 'so it doesn't leak' — 어느 청크 자리에 넣어도 문장이 안 됨(Support the limb so it doesn't so it doesn't leak). 3번 자리와 같은 모양의, 뜻이 서지 않는 동사로 — 'drag'는 hang과 뜻이 가까워 정답 둘이 됨
+    - 새 값: `beep`
+- **13.3** `Let's make sure his shoulder and neck aren't over-extended in this position.` — 이 자세에서 어깨와 목이 과신전되지 않았는지 확인할게요.  (모양 PF→NF)
+  - 오답1 [기타] "이 자세에서 어깨와 목이 과신전됐는지 확인할 곳부터 둘러볼게요." — 「확인할 곳부터 둘러볼게요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양). 확인한 뒤의 일(뒤 단계)을 같은 약속 꼴로
+    - 새 값: **"이 자세에서 어깨와 목이 과신전됐으면 받침을 다시 댈게요."**
+- **13.4** `Let's keep every joint in a neutral range during the case.` — 수술 내내 모든 관절을 중립 범위로 유지할게요.  (모양 PF→SF)
+  - 오답1 [기타] "수술 내내 모든 관절을 살필 간격부터 정할게요." — 「살필 간격부터 정할게요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양). 같은 약속 틀에서 하는 일(keep in a neutral range)만 주기적으로 살피기로
+    - 새 값: **"수술 내내 모든 관절을 30분마다 살펴볼게요."**
+- **order** [기타] 1↔2 교환(목·어깨 확인 → 관절 범위 원칙)이 자연스러움 — 둘 다 독립된 지시라 순서가 갈리지 않음. 2줄이 1줄의 원칙을 가리키게(That goes for)
+  - 2줄 "Make sure the neck and shoulder aren't over-extended in this position." → **"That goes for his neck and shoulder too — don't over-extend them."** (ko: 목과 어깨도 마찬가지예요 — 과하게 젖히지 마세요)
+  - why → 먼저 관절 범위의 원칙을 말하고, 목과 어깨에도 같은 원칙을 짚고, 사지를 받친 뒤, 수술 내내 그 범위를 지키겠다고 약속해요.
+
+### 14. 장시간 수술 체위 재점검
+- **14.0** `It's been a while — let's reassess the pressure points.` — 시간이 좀 지났으니 압력점을 다시 평가할게요.  (모양 PF→PF)
+  - 오답1 [기타] "시간이 좀 지났으니 압력점을 평가할 기록부터 펼칠게요." — 「평가할 기록부터 펼칠게요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양). 앞 단계는 남기되 표지를 「~려고」로
+    - 새 값: **"시간이 좀 지났으니 압력점을 보려고 손전등을 켤게요."**
+- **14.2** `I'll document the position check.` — 자세 확인 내용을 기록할게요.  (모양 PF→SF)
+  - 오답1 [기타] "자세 확인 내용을 적을 서식을 열게요." — 「적을 서식을 열게요」 — 관형절 앞 단계 꼴. 같은 약속 틀에서 남기는 길(document)만 구두 전달로
+    - 새 값: **"자세 확인 내용을 구두로 전할게요."**
+  - decoy [기타] `the supply check` — 'the supply check' — 어느 청크 자리에 넣어도 문장이 안 됨(I'll document the position the supply check). 2번 자리와 같은 모양으로
+    - 새 값: `the supply`
+- **14.4** `Let's check for any redness where the padding has been.` — 패딩이 있던 자리에 발적이 없는지 확인할게요.  (모양 PF→NF)
+  - 오답1 [기타] "패딩이 있던 자리를 확인할 거울부터 켤게요." — 「확인할 거울부터 켤게요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양). 확인한 뒤의 일(기록, 뒤 단계)을 같은 약속 꼴로
+    - 새 값: **"패딩이 있던 자리에 발적이 보이면 기록할게요."**
+  - 빈칸 [정답둘] tape / gauze / padding / glue (정답 padding) — tape·gauze — 테이프·거즈 자리 발적도 실제로 보는 것이라 넣어 읽어도 장면에서 맞는 말. 피부에 닿지 않는 장비로
+    - 새 값: answer `padding` · suction / monitor / padding / light
+  - decoy [기타] `where the tape was` — 'where the tape was' — 어느 청크 자리에 넣어도 문장이 안 됨(…where the padding where the tape was). 2번 자리에 넣어 해가 없는 조각으로 — 'where the strap'처럼 피부에 닿는 물건은 빈칸 tape·gauze와 같은 이유로 장면에서 맞는 말이 됨
+    - 새 값: `where the light`
+- **14.5** `I'll record what we corrected and who checked it.` — 무엇을 바로잡았고 누가 확인했는지 기록할게요.  (모양 PF→SF)
+  - 오답1 [기타] "무엇을 바로잡았고 누가 확인했는지 적을 서식부터 열게요." — 「적을 서식부터 열게요」 — 관형절+「부터」 앞 단계 꼴(오답에만 몰린 모양). 같은 약속 틀에서 기록 항목(who checked)만 시각으로
+    - 새 값: **"무엇을 바로잡았고 언제 확인했는지 기록할게요."**
+
+### 15. 체위 변경 중 활력 급강하
+- **15.0** `His blood pressure dropped right after the position change.` — 자세를 바꾼 직후에 혈압이 떨어졌어요.  (모양 SF→SF)
+  - 오답1 [기타] "자세를 바꾼 직후부터 혈압이 계속 떨어졌어요." — 「직후부터 혈압이 계속 떨어졌어요」 — 위기 안의 「부터」 꼴(62곳 셈에 듦). 같은 보고 틀에서 덜 안심되는 상태(두 번)로 — en에 twice가 없어 들어서 구별됨
+    - 새 값: **"자세를 바꾼 직후에 혈압이 두 번 떨어졌어요."**
+- **15.1** `Let's bring the table back to neutral.` — 테이블을 다시 중립으로 되돌릴게요.  (모양 PF→NF)
+  - 오답1 [안전] "테이블을 되돌리기 전에 잠금부터 풀게요." — 「되돌리기 전에 잠금부터 풀게요」 — 위기에서 정답 행동을 준비 단계로 미루는 관형절+「부터」 꼴(TASK B 절 '위기에서 처치를 준비로'). 혈압 급강하에서 중립 복귀를 늦춤. 되돌린 뒤의 일(상대에게 알림, 뒤 단계)을 같은 약속 꼴로
+    - 새 값: **"중립으로 되돌렸으면 말씀드릴게요."**
+- **15.2** `I'll grab fluids and let anesthesia know.` — 수액을 가져오고 마취과에 알릴게요.  (모양 PF→SF)
+  - 오답1 [안전] "수액을 가져오고 알릴 호출기부터 챙길게요." — 「수액을 가져오고 알릴 호출기부터 챙길게요」 — 위기에서 정답 행동을 준비 단계로 미루는 관형절+「부터」 꼴(TASK B 절 '위기에서 처치를 준비로')(지시문 예). 같은 약속 틀에서 알리는 방식만 바꿈. 상대가 마취과 의사라 「마취과에」는 새 값에 넣지 않음
+    - 새 값: **"수액을 가져오고 큰 소리로 알릴게요."**
+- **15.3** `His pressure just dropped hard after we repositioned — let's level the table and check.` — 자세를 바꾸자마자 혈압이 확 떨어졌어요 — 테이블을 수평으로 맞추고 확인할게요.  (모양 PF→SN)
+  - 오답1 [안전] "자세를 바꾸자마자 혈압이 확 떨어졌어요 — 테이블을 수평으로 맞출 손부터 부를게요." — 「테이블을 수평으로 맞출 손부터 부를게요」 — 위기에서 정답 행동을 준비 단계로 미루는 관형절+「부터」 꼴(TASK B 절 '위기에서 처치를 준비로')(지시문 예). 보고를 덜 안심되는 쪽(맥박도)으로 바꾸고 조치는 그대로 둠
+    - 새 값: **"자세를 바꾸자마자 혈압과 맥박이 확 떨어졌어요 — 테이블을 수평으로 맞추고 확인할게요."**
+  - 오답2 [안전] "자세를 바꾸자마자 혈압이 확 떨어졌어요 — 혈압은 체위 변화에 바로 반응해요." — 「— 혈압은 체위 변화에 바로 반응해요」 — tagline 앞 절에 일반론을 붙여 수평 맞추기·확인을 뺌(지시문이 짚은 곳). 맞추고 확인한 뒤의 일(기록, 뒤 단계)로
+    - 새 값: **"자세를 바꾸자마자 혈압이 확 떨어졌어요 — 맞추고 확인했으면 기록할게요."**
+  - decoy [안전] `and bring the cart` — 'and bring the cart' — 마지막 자리에 넣으면 '…let's level the table and bring the cart'로 확인(check)을 카트 가져오기로 바꾼 그럴듯한 조치가 됨. 어느 자리에도 맞지 않는 조각으로
+    - 새 값: `the cart`
+- **15.4** `Let's tell anesthesia his pressure is dropping.` — 마취과에 혈압이 떨어지고 있다고 알릴게요.  (모양 PF→NF)
+  - 오답1 [안전] "혈압이 떨어지고 있다고 알릴 번호부터 찾을게요." — 「알릴 번호부터 찾을게요」 — 위기에서 정답 행동을 준비 단계로 미루는 관형절+「부터」 꼴(TASK B 절 '위기에서 처치를 준비로'). 알린 뒤의 일(시각 기록, 뒤 단계)로 — 알릴 대상을 바꾸면 호출 대상 바꾸기라 피함(마취과 의사 앞이라 「마취과에」도 뺌)
+    - 새 값: **"혈압이 떨어진다고 알린 다음에 시각을 적을게요."**
+  - 빈칸 [안전] pressure / pulse / oxygen / fever (정답 pressure) — pulse·oxygen — 넣어 읽으면 혈압 하락 대신 맥박·산소 하락을 보고하는 그럴듯한 말(보고 대상 바꾸기 — decoy his heart rate와 같은 갈래). 장면에서 뜻이 서지 않는 말로
+    - 새 값: answer `pressure` · pressure / voice / gown / chart
+  - decoy [안전] `his heart rate` — 'his heart rate' — 3번 자리에 넣으면 'Let's tell anesthesia his heart rate.'로 혈압 하락 보고를 심박수로 바꿈(보고 대상 바꾸기). 어느 자리에도 맞지 않는 조각으로
+    - 새 값: `his pressure cuff`
+- **15.5** `We'll bring him back to neutral and recheck his pressure.` — 다시 중립으로 되돌리고 혈압을 재확인할게요.  (모양 PF→NF)
+  - 오답1 [안전] "다시 중립으로 되돌릴 준비부터 맞춰 둘게요." — 「다시 중립으로 되돌릴 준비부터 맞춰 둘게요」 — 위기에서 정답 행동을 준비 단계로 미루는 관형절+「부터」 꼴(TASK B 절 '위기에서 처치를 준비로'). 되돌리고 잰 뒤의 일(기록, 뒤 단계)을 같은 약속 꼴로
+    - 새 값: **"중립으로 되돌려 혈압을 잰 다음에 기록할게요."**
+  - 빈칸 [안전] neutral / upright / seated / standing (정답 neutral) — upright·seated·standing — 넣어 읽으면 혈압이 떨어진 환자를 세우거나 앉히자는 말(방향 뒤집기). 빈칸을 recheck로 옮김
+    - 새 값: answer `recheck` · recheck / rewrite / reprint / relabel
+- **order** [기타] 3↔4 교환(재확인 → 요청받은 수액)이 자연스러움 — 둘 다 2줄의 '말씀해 주세요' 뒤에 붙음. 4줄이 3줄의 수액을 가리키게
+  - 4줄 "We'll recheck his pressure and tell you about any change." → **"While those go in, we'll recheck his pressure and tell you about any change."** (ko: 수액이 들어가는 동안 혈압을 재확인하고 변화가 있으면 알려 드릴게요)
+  - why → 먼저 혈압이 떨어졌다고 알리고, 곧바로 테이블을 맞추며 더 필요한 걸 묻고, 요청받은 수액을 가져온 뒤, 수액이 들어가는 동안 재확인하며 변화를 알려요.
+
+### 16. 쇄석위 구획증후군 위험
+- **16.0** `His legs have been elevated for a long time now.` — 다리를 오랫동안 거상해 두었어요.  (모양 SF→SF)
+  - 오답1 [기타] "다리를 오래 올렸는데 종아리가 뻣뻣해요." — 「다리를 오래 올렸는데 종아리가 뻣뻣해요」 — 바로 다음 16.1이 확인할 내용(뻣뻣함)을 아직 보지 않은 채 먼저 보고함(지시문이 짚은 곳). 같은 보고 틀에서 상태(elevated)만 묶음으로
+    - 새 값: **"다리를 오랫동안 등자에 묶어 두었어요."**
+- **16.1** `Let's check the calves for tightness and swelling.` — 종아리가 뻣뻣하거나 부어 있지 않은지 확인할게요.  (모양 PF→NF)
+  - 오답1 [안전] "종아리 상태를 확인할 쪽 가림막부터 걷을게요." — 「확인할 쪽 가림막부터 걷을게요」 — 위기에서 정답 행동을 준비 단계로 미루는 관형절+「부터」 꼴(TASK B 절 '위기에서 처치를 준비로'). 확인한 뒤의 일(뒤 단계)을 같은 약속 꼴로. 상대가 외과 의사라 「의사에게」는 쓰지 않음
+    - 새 값: **"종아리가 뻣뻣하거나 부었으면 말씀드릴게요."**
+  - decoy [안전] `for color and warmth` — 'for color and warmth' — 3번 자리에 넣으면 'Let's check the calves for color and warmth.'로 구획증후군의 첫 징후(긴장·부종) 대신 늦은 징후를 보게 됨(확인 대상 바꾸기). 종아리 확인은 남는 조각으로
+    - 새 값: `and the chart`
+- **16.2** `I'm concerned about compartment syndrome — let's lower the legs.` — 구획증후군이 걱정돼요 — 다리를 낮출게요.  (모양 PF→NF)
+  - 오답1 [안전] "걱정돼요 — 다리를 낮출 지지대부터 챙길게요." — 「다리를 낮출 지지대부터 챙길게요」 — 위기에서 정답 행동을 준비 단계로 미루는 관형절+「부터」 꼴(TASK B 절 '위기에서 처치를 준비로'). 낮춘 뒤의 확인(뒤 단계)을 같은 약속 꼴로
+    - 새 값: **"구획증후군이 걱정돼요 — 낮췄으면 종아리를 볼게요."**
+  - 빈칸 [안전] raise / slide / lower / rotate (정답 lower) — raise·rotate — 넣어 읽으면 구획증후군이 걱정되는데 다리를 더 올리거나 돌리자는 말(방향 뒤집기). 다리에 해 없는 동작(mark·slide·shave)으로 — tape·wrap처럼 다리를 둘러 감는 말은 압박이라 뺌
+    - 새 값: answer `lower` · mark / slide / lower / shave
+- **16.4** `Let's watch for any swelling before it gets worse.` — 더 심해지기 전에 부종이 있는지 살펴볼게요.  (모양 PF→NF)
+  - 오답1 [안전] "더 심해지기 전에 부종을 살필 줄자부터 찾을게요." — 「부종을 살필 줄자부터 찾을게요」 — 위기에서 정답 행동을 준비 단계로 미루는 관형절+「부터」 꼴(TASK B 절 '위기에서 처치를 준비로'). 살핀 뒤의 일(뒤 단계)을 같은 약속 꼴로
+    - 새 값: **"더 심해지기 전에 부종이 보이면 곧장 알려 드릴게요."**
+- **16.5** `I'll lower his legs and let the team know now.` — 지금 다리를 낮추고 팀에 알릴게요.  (모양 PF→NF)
+  - 오답1 [안전] "지금 팀에 알리려고 호출기를 챙길게요." — 「지금 팀에 알리려고 호출기를 챙길게요」 — 위기에서 낮추기·알리기를 호출기 챙기기(준비)로 바꿈. 둘 다 한 뒤의 확인(뒤 단계)으로
+    - 새 값: **"낮추고 알렸으면 종아리를 볼게요."**
+  - 빈칸 [안전] lower / raise / lift / wrap (정답 lower) — raise·lift·wrap — 넣어 읽으면 구획증후군 위험에서 다리를 더 올리거나 감싸자는 말(방향 뒤집기·압박). 해 없는 동작(shave·mark·scrub)으로
+    - 새 값: answer `lower` · lower / shave / mark / scrub
+
+### 17. 복와위 기도 이탈
+- **17.0** `The airway looks displaced and his sats are falling.` — 기도가 빠진 것 같고 산소포화도가 떨어지고 있어요.  (모양 SF→SF)
+  - 빈칸 [안전] clogged / cleaned / clamped / displaced (정답 displaced) — clogged·clamped — 넣어 읽으면 튜브가 빠진 것 대신 막히거나 잠긴 것으로 알리는 그럴듯한 보고(보고 대상 바꾸기 — 할 처치가 달라짐). 장면에서 뜻이 서지 않는 말로
+    - 새 값: answer `displaced` · labeled / cleaned / padded / displaced
+- **17.1** `I need everyone to help stabilize the head.` — 머리를 고정하도록 다들 도와주세요.  (모양 PF→NF)
+  - 오답1 [기타] "머리를 고정하도록 다들 곳을 비워 주세요." — 「머리를 고정하도록 다들 곳을 비워 주세요」 — 문법이 깨짐(지시문이 짚은 곳). 고정한 뒤의 일(뒤 단계)을 같은 요청 꼴로
+    - 새 값: **"머리를 고정하고 나면 다들 그대로 계세요."**
+  - decoy [안전] `stabilize the frame` — 'stabilize the frame' — 3번 자리에 넣으면 'I need everyone to help stabilize the frame.'으로 기도 이탈 위기에 머리 대신 프레임을 붙잡게 됨(대상 바꾸기). 어느 자리에도 맞지 않는 조각으로
+    - 새 값: `the frame steady`
+- **17.2** `Be ready to turn him supine if we lose the airway.` — 기도를 놓치면 바로 앙와위로 돌릴 준비를 하세요.  (모양 PF→NF)
+  - 오답1 [안전] "기도를 놓치면 바로 앙와위로 돌릴 구령부터 정하세요." — 「앙와위로 돌릴 구령부터 정하세요」 — 위기에서 정답 행동을 준비 단계로 미루는 관형절+「부터」 꼴(TASK B 절 '위기에서 처치를 준비로'). 돌린 뒤의 일(뒤 단계)을 같은 요청 꼴로
+    - 새 값: **"앙와위로 돌린 뒤에는 기도를 다시 확인하세요."**
+  - 빈칸 [안전] supine / lateral / upright / seated (정답 supine) — lateral·upright·seated — 넣어 읽으면 복와위 기도 소실에 옆으로·세워 돌리자는 말(엉뚱한 체위). 빈칸을 airway로 옮기고 장면에서 뜻이 서지 않는 말로
+    - 새 값: answer `airway` · airway / chart / pen / badge
+- **17.3** `The tube shifted while he's prone — his sats are dropping, I need help now.` — 복와위 중에 튜브가 밀렸어요 — 산소포화도가 떨어지고 있어서 지금 도움이 필요해요.  (모양 PF→SS)
+  - 오답1 [안전] "복와위 중에 튜브가 밀렸어요 — 산소포화도가 떨어지고 있어서 지금 도움을 부를 번호가 필요해요." — 「지금 도움을 부를 번호가 필요해요」 — 위기에서 도움 요청을 번호 찾기로 미룸(지시문 예). 같은 틀에서 상태를 덜 안심되는 쪽(빠졌어요)으로
+    - 새 값: **"복와위 중에 튜브가 빠졌어요 — 산소포화도가 떨어지고 있어서 지금 도움이 필요해요."**
+  - 오답2 [안전] "복와위에서는 얼굴 쪽 튜브가 침이나 땀에 젖어 고정이 많이 헐거워져요." — 「복와위에서는 … 고정이 많이 헐거워져요」 — tagline 앞 절 자리를 일반론으로 바꿔 도움 요청을 뺌(지시문이 짚은 곳). 같은 틀에서 덜 안심되는 상태(또)로
+    - 새 값: **"복와위 중에 튜브가 또 밀렸어요 — 산소포화도가 떨어지고 있어서 지금 도움이 필요해요."**
+- **17.5** `If we lose the airway, we'll turn him supine immediately.` — 기도를 놓치면 바로 앙와위로 돌릴게요.  (모양 PF→NF)
+  - 오답1 [안전] "기도를 놓치면 앙와위로 돌릴 인원부터 모을게요." — 「앙와위로 돌릴 인원부터 모을게요」 — 위기에서 정답 행동을 준비 단계로 미루는 관형절+「부터」 꼴(TASK B 절 '위기에서 처치를 준비로'). 돌린 뒤의 일(뒤 단계)을 같은 약속 꼴로
+    - 새 값: **"앙와위로 돌렸으면 라인을 정리할게요."**
+
+### 18. 이동 중 낙상 위험
+- **18.1** `Don't move until we all have a firm hold.` — 다들 확실히 붙잡을 때까지 움직이지 마세요.  (모양 PF→NF)
+  - 오답1 [안전] "다들 확실히 붙잡을 곳부터 정하세요." — 「다들 확실히 붙잡을 곳부터 정하세요」 — 위기에서 정답 행동을 준비 단계로 미루는 관형절+「부터」 꼴(TASK B 절 '위기에서 처치를 준비로'). 붙잡은 뒤의 일(준비 신호, 뒤 단계)을 같은 요청 꼴로
+    - 새 값: **"다들 확실히 붙잡고 나서 손을 들어 주세요."**
+  - 빈칸 [안전] light / soft / firm / quick (정답 firm) — light·soft·quick — 넣어 읽으면 미끄러지는 환자를 가볍게·살짝·잠깐 잡고 옮기자는 말(6.5 loosely와 같은 갈래). 빈칸을 move로 옮김
+    - 새 값: answer `move` · talk / leave / move / sign
+- **18.2** `Lock the bed and the table before we transfer.` — 옮기기 전에 침대와 테이블을 잠그세요.  (모양 PF→NF)
+  - 오답1 [안전] "침대와 테이블을 잠글 쪽으로 바짝 붙이세요." — 「침대와 테이블을 잠글 쪽으로 바짝 붙이세요」 — 낙상 위험에서 잠그기 대신 붙이기만 남은 관형절 앞 단계 꼴(그 순간 정답 대신 하는 일). 잠근 뒤의 확인(뒤 단계)을 같은 요청 꼴로
+    - 새 값: **"침대와 테이블을 잠근 다음에 살짝 밀어 보세요."**
+  - decoy [안전] `and the stool` — 'and the stool' — 2번 자리에 넣으면 'Lock the bed and the stool before we transfer.'로 테이블 잠금이 빠짐(대상 바꾸기). 잠금 대상은 그대로 두는 마지막 자리 조각으로
+    - 새 값: `scrub in`
+- **18.3** `He's sedated and sliding toward the edge — grab that side before he falls.` — 진정된 상태로 가장자리로 미끄러지고 있어요 — 떨어지기 전에 그쪽을 잡으세요.  (모양 FF→FN)
+  - 오답2 [기타] "수술대 가장자리 쪽은 난간이 낮아서 떨어지는 일이 가장 많이 생겨요." — 「수술대 가장자리 쪽은 난간이 낮아서 떨어지는 일이 가장 많이 생겨요」 — 문형 단서(정답은 요청인데 오답 둘 다 사실문)이고, 수술대에는 보통 난간이 없어 사실 근거도 약함. 잡은 뒤의 일(사람 부르기, 뒤 단계)을 같은 요청 꼴로
+    - 새 값: **"진정된 상태로 가장자리로 미끄러지고 있어요 — 그쪽을 잡았으면 다른 분을 부르세요."**
+- **18.4** `Let's lock the wheels before anyone moves him.` — 누구든 움직이기 전에 바퀴부터 잠글게요.  (모양 PF→NF)
+  - 오답1 [안전] "움직이기 전에 바퀴를 잠글 공간부터 확보할게요." — 「바퀴를 잠글 공간부터 확보할게요」 — 위기에서 정답 행동을 준비 단계로 미루는 관형절+「부터」 꼴(TASK B 절 '위기에서 처치를 준비로'). 잠근 뒤의 일(구령, 뒤 단계)을 같은 약속 꼴로
+    - 새 값: **"바퀴를 잠그고 나면 제가 구령을 셀게요."**
+  - decoy [안전] `before the next patient` — 'before the next patient' — 3번 자리에 넣으면 'Let's lock the wheels before the next patient.'으로 잠금을 다음 환자 때로 미룸(시점 바꾸기). 잠그는 방법만 바꾸는 조각으로
+    - 새 값: `with your foot`
+- **18.5** `Everybody needs a firm hold before we transfer him.` — 옮기기 전에 다들 확실히 붙잡아야 해요.  (모양 PF→NF)
+  - 오답1 [안전] "확실히 붙잡을 순서부터 정해야 해요." — 「확실히 붙잡을 순서부터 정해야 해요」 — 위기에서 정답 행동을 준비 단계로 미루는 관형절+「부터」 꼴(TASK B 절 '위기에서 처치를 준비로'). 붙잡은 뒤의 확인(뒤 단계)을 같은 「~해야 해요」 꼴로
+    - 새 값: **"확실히 붙잡았으면 바퀴 잠금을 봐야 해요."**
+  - 오답2 [기타] "다들 같은 쪽에서 붙잡으면 편해요." — 「다들 같은 쪽에서 붙잡으면 편해요」 — 옮길 때는 양쪽에서 잡으므로 사실로 읽히면 잘못 배움. 장면 안의 참인 관찰로
+    - 새 값: **"다들 붙잡으면 몸이 덜 흔들려요."**
+  - 빈칸 [안전] quick / loose / brief / firm (정답 firm) — quick·loose·brief — 넣어 읽으면 옮기기 전에 빠르게·느슨하게·잠깐 잡으라는 말(6.5 loosely와 같은 갈래). 빈칸을 transfer로 옮김
+    - 새 값: answer `transfer` · greet / thank / page / transfer
+- **order** [기타] 1↔2 교환('Everyone grab a firm hold on him now.' → 'Watch that side — he's sliding…')이 자연스러움 — 지시 뒤에 이유를 대는 말로 읽힘. 2줄을 'So …'로 1줄에 묶음(ko 「그를」도 어색해 뺌)
+  - 2줄 "Everyone grab a firm hold on him now." → **"So everyone, get a firm hold on him now."** (ko: 그러니 다들 지금 단단히 붙잡으세요)
+  - why → 미끄러진다고 먼저 경고하고, 그래서 모두 단단히 붙잡고, 그 상태에서 잠금을 확인한 뒤, 구령에 맞춰서만 옮겨요.
+
+### 19. 급성 신경 압박 발견
+- **19.1** `Let's reposition it to neutral right away.` — 바로 중립 자세로 다시 잡을게요.  (모양 PF→NF)
+  - 오답1 [안전] "중립 자세로 다시 잡을 손부터 부를게요." — 「중립 자세로 다시 잡을 손부터 부를게요」 — 위기에서 정답 행동을 준비 단계로 미루는 관형절+「부터」 꼴(TASK B 절 '위기에서 처치를 준비로')(지시문 예). 다시 잡은 뒤의 일(뒤 단계)을 같은 약속 꼴로
+    - 새 값: **"중립 자세로 잡고 나서 패드를 덧댈게요."**
+  - decoy [안전] `to the edge` — 'to the edge' — 2번 자리에 넣으면 'Let's reposition it to the edge right away.'로 눌린 팔을 가장자리로 옮기는 말. 어느 자리에도 뜻이 서지 않는 조각으로
+    - 새 값: `the chart`
+- **19.2** `We'll document this and watch for nerve signs.` — 이걸 기록하고 신경 징후를 살펴볼게요.  (모양 FF→FS)
+  - 오답2 [기타] "신경 징후는 저림과 힘 빠짐이 있어요." — 「신경 징후는 저림과 힘 빠짐이 있어요」 — 문형 단서(정답은 약속인데 오답 둘 다 사실문)이고 「징후는 … 있어요」 짜임도 어색함. 같은 약속 틀에서 기록 항목(this)만 시각으로
+    - 새 값: **"시각을 적고 신경 징후를 살펴볼게요."**
+- **19.3** `His arm slipped off the board and it's been compressed — let's reposition it now.` — 팔이 받침대에서 미끄러져 눌려 있었어요 — 지금 다시 자세를 잡을게요.  (모양 PF→SF)
+  - 오답1 [안전] "팔이 받침대에서 미끄러져 눌려 있었어요 — 지금 다시 자세를 잡을 손부터 부를게요." — 「지금 다시 자세를 잡을 손부터 부를게요」 — 위기에서 정답 행동을 준비 단계로 미루는 관형절+「부터」 꼴(TASK B 절 '위기에서 처치를 준비로'). 같은 틀에서 보고를 덜 안심되는 쪽(오래)으로 바꾸고 조치는 그대로 둠
+    - 새 값: **"팔이 받침대에서 미끄러져 오래 눌려 있었어요 — 지금 다시 자세를 잡을게요."**
+- **19.5** `Let's watch his hand for any nerve signs after this.` — 이후로 손에 신경 징후가 있는지 살펴볼게요.  (모양 PF→NF)
+  - 오답1 [안전] "이후로 손에 신경 징후를 살필 표부터 만들게요." — 「신경 징후를 살필 표부터 만들게요」 — 위기에서 정답 행동을 준비 단계로 미루는 관형절+「부터」 꼴(TASK B 절 '위기에서 처치를 준비로'). 살핀 뒤의 일(기록, 뒤 단계)을 같은 약속 꼴로
+    - 새 값: **"이후로 손에 신경 징후가 보이면 차트에 남길게요."**
+  - decoy [안전] `for any rash` — 'for any rash' — 3번 자리에 넣으면 'Let's watch his hand for any rash after this.'로 신경 압박 뒤에 신경 징후 대신 발진을 보게 됨(감시 대상 바꾸기). 대상은 그대로 두고 어느 자리에도 뜻이 서지 않는 조각으로 — 'for a while'은 마지막 자리에서 '이후로'와 비슷하게 읽힘
+    - 새 값: `before this`
+- **order** [기타] 3↔4 교환(변화가 있으면 알림 → 기록·관찰)이 자연스러움. 4줄이 3줄의 관찰을 가리키게(While we watch)
+  - 4줄 "If anything changes in his hand, I'll tell you right away." → **"While we watch, if anything changes in his hand, I'll tell you."** (ko: 살펴보는 동안 손에 변화가 있으면 알려 드릴게요)
+  - why → 눌린 것을 먼저 알리고, 바로 중립으로 되돌리고, 기록하며 신경 징후를 살피고, 살피는 동안 변화가 보이면 바로 알려요.
+
+### 20. 척추 손상 주의 이동
+- **20.0** `We'll log-roll him as one unit to protect the spine.` — 척추를 보호하려고 한 몸처럼 통나무 굴리듯 옮길게요.  (모양 PF→SF)
+  - 오답1 [안전] "한 몸처럼 통나무 굴리듯 옮길 인원부터 모을게요." — 「옮길 인원부터 모을게요」 — 위기에서 정답 행동을 준비 단계로 미루는 관형절+「부터」 꼴(TASK B 절 '위기에서 처치를 준비로'). 같은 약속 틀에서 목적만 참인 다른 이유(통증)로
+    - 새 값: **"통증을 줄이려고 한 몸처럼 통나무 굴리듯 옮길게요."**
+  - 빈칸 [정답둘] pair / line / unit / team (정답 unit) — team — 'We'll log-roll him as one team'은 20.4 as a team과 겹쳐 장면에서 맞는 말로 읽힘. 뜻이 서지 않는 side로
+    - 새 값: answer `unit` · pair / line / unit / side
+- **20.1** `Keep his head, neck, and spine in line.` — 머리, 목, 척추를 일직선으로 유지하세요.  (모양 PF→NF)
+  - 오답1 [안전] "머리, 목, 척추를 유지할 손부터 맞추세요." — 「머리, 목, 척추를 유지할 손부터 맞추세요」 — 위기에서 정답 행동을 준비 단계로 미루는 관형절+「부터」 꼴(TASK B 절 '위기에서 처치를 준비로'). 정렬을 본 뒤의 일(뒤 단계)을 같은 요청 꼴로
+    - 새 값: **"머리, 목, 척추가 일직선이면 구령을 기다리세요."**
+  - decoy [안전] `on the board` — 'on the board' — 3번 자리에 넣으면 'Keep his head, neck, and spine on the board.'로 일직선 유지가 빠진 그럴듯한 지시가 됨. 어느 자리에도 맞지 않는 조각으로
+    - 새 값: `the board`
+- **20.2** `Move only on my count.` — 제 구령에 맞춰서만 움직이세요.  (모양 FS→FS)
+  - 빈칸 [정답둘] Stop / Move / Lift / Turn (정답 Move) — Lift·Turn — 통나무 굴리기에서 'Lift only on my count'·'Turn only on my count'도 장면에서 맞는 말. 장면에서 틀린 동작(Talk·Wait)으로
+    - 새 값: answer `Move` · Stop / Move / Talk / Wait
+  - decoy [안전] `on the stretcher` — 'on the stretcher' — 3번 자리에 넣으면 'Move only on the stretcher.'로 구령이 빠짐(구령 없이 옮기기). 구령은 남는 2번 자리 조각으로 — slowly는 20.4 빈칸과 같은 이유로 장면에서 맞는 말이 되어 뺌
+    - 새 값: `loudly`
+- **20.3** `He's got a possible spine injury — we log-roll as one unit on my count.` — 척추 손상 가능성이 있어요 — 제 구령에 맞춰 한 몸처럼 통나무 굴리듯 옮길게요.  (모양 PF→SN)
+  - 오답1 [안전] "척추 손상 가능성이 있어요 — 제 구령에 맞춰 한 몸처럼 통나무 굴리듯 옮길 사람부터 모을게요." — 「옮길 사람부터 모을게요」 — 위기에서 정답 행동을 준비 단계로 미루는 관형절+「부터」 꼴(TASK B 절 '위기에서 처치를 준비로')(지시문 예). 같은 틀에서 보고를 덜 안심되는 쪽(가능성이 높아요)으로 바꾸고 조치는 그대로 둠
+    - 새 값: **"척추 손상 가능성이 높아요 — 제 구령에 맞춰 한 몸처럼 통나무 굴리듯 옮길게요."**
+  - 오답2 [정답둘] "통나무 굴리기에서는 머리 쪽을 맡은 사람이 보통 구령을 말해요." — 「통나무 굴리기에서는 머리 쪽을 맡은 사람이 보통 구령을 말해요」 — 참인 말이라 정답의 「제 구령에 맞춰」와 부딪혀 정답이 둘로 읽힘(지시문이 짚은 곳; 구령 주체 쟁점은 검토 A 몫). 돌린 뒤의 일(등 살피기, 뒤 단계)로
+    - 새 값: **"척추 손상 가능성이 있어요 — 한 몸처럼 돌렸으면 등을 살펴볼게요."**
+  - 빈칸 [안전] spine / hip / knee / rib (정답 spine) — hip·knee·rib — 넣어 읽으면 손상 부위를 척추 아닌 곳으로 알리는 그럴듯한 보고(보고 대상 바꾸기 — 척추 보호 근거가 빠짐). 빈칸을 count로 옮김
+    - 새 값: answer `count` · count / phone / badge / pager
+  - decoy [안전] `on the backboard` — 'on the backboard' — 2·3번 자리에 넣으면 'we log-roll on the backboard on my count'(한 몸이 빠짐)·'…as one unit on the backboard'(구령이 빠짐)로 척추 보호 조건이 빠짐. 어느 자리에도 맞지 않는 조각으로
+    - 새 값: `the backboard`
+- **20.4** `Let's protect his spine and move together as a team.` — 척추를 보호하면서 팀으로 함께 움직일게요.  (모양 PF→NF)
+  - 오답1 [안전] "척추를 보호하면서 함께 움직일 순서를 정할게요." — 「함께 움직일 순서를 정할게요」 — 위기에서 함께 움직이기를 순서 정하기(준비)로 바꾼 관형절 앞 단계 꼴. 움직인 뒤의 일(뒤 단계)을 같은 약속 꼴로
+    - 새 값: **"척추를 보호하며 함께 움직이고 나서 다리를 받칠게요."**
+  - 빈칸 [정답둘] together / slowly / gently / calmly (정답 together) — slowly·gently — 통나무 굴리기는 천천히·부드럽게 하므로 'move slowly/gently as a team'도 장면에서 맞는 말. 장면에서 틀린 부사로
+    - 새 값: answer `together` · together / loudly / early / often
+- **order** [기타] 1↔2 교환(정렬 지시 → 손상 가능성과 옮기는 방식)이 자연스러움 — 지시 뒤에 이유를 대는 말로 읽힘. 2줄이 1줄의 통나무 굴리기를 가리키게(To do that)
+  - 2줄 "Keep his head, neck, and spine in line." → **"To do that, keep his head, neck, and spine in line."** (ko: 그러려면 머리, 목, 척추를 일직선으로 유지하세요)
+  - why → 척추 손상 가능성을 알리며 옮기는 방식을 말하고, 그러려면 정렬을 유지하라고 하고, 구령에만 움직이게 한 뒤, 돌린 다음 정렬을 다시 확인해요.
