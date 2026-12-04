@@ -6,6 +6,11 @@ kp_or-sterile-field.py → _fable_or-sterile-field.py 다음에 돌린다(다시
 비keyPhrase 10.3·slider 10·context 10·1 장면 1·order 10 줄 2와 그 오답을 맞춘다. 값은 메인 세션이 씀(다른 모델 재확인 대상).
   10.3 `Street clothes can't come this close…` → `Unscrubbed observers can't come this close to the field.`
        태그 w-street(street clothes)는 어느 문장에도 남지 않아 은행에서 지우고, 있는 단어 w-observer(참관자)를 태그한다.
+재확인(Fable, 2026-12-04 — 조건부 통과) 반영, 모두 재확인자 제안 값 그대로:
+  MEDIUM context 10·1 why — 장면 1(ok)이 된 `Unscrubbed observers…`가 「쉬운 말로」 why와 부딪힘 → (나)안: why만 맞춤.
+         (가)안(10.3을 2인칭 `You're not scrubbed in, so you can't come this close to the field.`로)은 오너가 승인한 문형을 바꾸므로 후속 후보로 넘김.
+  LOW 10.3 tag 「복장 기준」 → 「접근 규칙」(평상복 전제의 마지막 흔적), 10.3 오답① → 같은 틀(필드 → 마취기, 거짓 규칙).
+  NIT persona.sub는 오너 표현 그대로(seed-or-sterile-field-r3.yaml).
 """
 import io, os, sys
 import yaml
@@ -32,9 +37,12 @@ if x['en'] == OLD:
     x['words'] = ['w-observer', 'w-close', 'w-field']
     x['why'] = ('수술복을 입었어도 손을 씻고 멸균 가운·장갑을 갖추지 않았으면 멸균이 아니에요. '
                 "can't는 개인 판단이 아니라 규칙이라는 느낌을 줘서, 상대를 탓하지 않고 기준을 전해요.")
-    x['distractorsKo'] = ['참관자도 수술 내내 마스크를 계속 쓰고 있어야 해요.',
+    x['distractorsKo'] = ['스크럽하지 않은 참관자는 마취기에 이렇게 가까이 올 수 없어요.',
                           '스크럽하지 않은 참관자는 이 방에 들어올 수 없어요.']
+    assert x['tag'] == '복장 기준', x['tag']
+    x['tag'] = '접근 규칙'
 assert x['en'] == NEW and join_chunks(x['chunks']) == NEW
+assert x['tag'] == '접근 규칙' and x['distractorsKo'][0].startswith('스크럽하지 않은 참관자는 마취기에')
 
 ids = {w['id'] for w in d['words']}
 assert 'w-observer' in ids
@@ -54,6 +62,11 @@ sc = s10['nuance'][1]['scenes'][0]
 assert s10['nuance'][1]['kind'] == 'context' and sc['en'] in (OLD, NEW)
 sc['who'] = '스크럽 → 수술복 차림 견학자'
 sc['en'] = NEW
+CX_OLD = "뜻은 셋 다 '가까이'예요. 견학 온 사람에게는 전문어로 위험 구역을 설명하기보다 어디로 물러나면 되는지 쉬운 말로 부탁해요."
+CX_NEW = "뜻은 셋 다 '가까이'예요. 견학 온 사람에게는 위험 구역을 길게 설명하기보다, 규칙 한마디와 함께 어디까지 올 수 있는지 짧게 말해요."
+cx = s10['nuance'][1]
+assert cx['why'] in (CX_OLD, CX_NEW), cx['why']
+cx['why'] = CX_NEW
 
 ln = s10['order']['lines'][1]
 assert ln['en'] in ("Please step back — street clothes can't come this close.",
