@@ -1,0 +1,209 @@
+# or-latex-allergy seed 변경 목록 — 메인 세션이 정본 nurse/topics/or.yaml(theme: or-latex-allergy)에 적용한다.
+# situation은 0부터(정본의 이 주제 항목 순서), old는 지금 정본 값 그대로(kp_or-latex-allergy.py가 대조), goals는 목록 전체.
+# 항목의 title·source는 참고용(적용에는 situation·field·old·new만 씀). source: '§9-1' = fix-or-latex-allergy-A.md §9-1 값 ·
+#   '제안(§9-1에 없음)' = 지금 값이 옛 역할(학습자 쪽)을 묘사해 새로 제안한 값 · 그 밖은 적힌 근거.
+# keyPhrases 4줄(같은 상황의 keyPhrases 목록에서 옛 → 새, 순서 그대로 — in-json과 같음):
+#   10: Let's use a latex-free vial or remove the stopper.  →  Let's use a latex-free vial or check with pharmacy.
+#   16: Hold any new medications while we investigate.  →  Should we hold any new medications while we investigate?
+#   19: Increasing oxygen to one hundred percent.  →  Should we increase oxygen to one hundred percent?
+#   19: Epinephrine is standing by if she worsens.  →  Epinephrine is standing by — do you want it now?
+- situation: 0
+  title: 라텍스 알레르기 문진
+  field: tagline
+  old: I break out in hives whenever I touch rubber gloves — does that count as an allergy?
+  new: Rubber gloves sometimes bother my skin — does that count as a latex allergy?
+  source: §9-1
+- situation: 1
+  title: 라텍스 프리 환경 준비
+  field: tagline
+  old: This one's a latex allergy — let's set up the room latex-free before anything comes in.
+  new: I'm setting up this room for the next case — anything special I should know?
+  source: §9-1
+- situation: 4
+  title: 알레르기 경고 표지
+  field: tagline
+  old: Let's post the latex allergy sign on the door so nobody brings latex in by mistake.
+  new: Should we put anything up for the latex-allergy patient?
+  source: §9-1
+- situation: 6
+  title: 과일 교차반응 식품력
+  field: tagline
+  old: Now that you mention it, bananas and avocado make my mouth itch — is that related?
+  new: Bananas and avocado make my mouth itch — could that be related to my latex allergy?
+  source: §9-1(약)
+- situation: 7
+  title: 라텍스 함유 기구 대체
+  field: persona.personality
+  old: 대비가 철저함
+  new: 성실하지만 서두름
+  source: §9-1
+- situation: 7
+  title: 라텍스 함유 기구 대체
+  field: persona.speakingStyle
+  old: 준비 상황을 보고한다
+  new: 물품을 꺼내며 확인을 구한다
+  source: §9-1
+- situation: 7
+  title: 라텍스 함유 기구 대체
+  field: tagline
+  old: The catheter and drain in this pack are latex — I'm pulling latex-free replacements now.
+  new: I'm opening the drain pack for this case — is everything in here okay to use?
+  source: §9-1
+- situation: 9
+  title: 팀 라텍스 프리 공지
+  field: persona.sub
+  old: 순회 간호사
+  new: 스크럽 간호사
+  source: §9-1
+- situation: 9
+  title: 팀 라텍스 프리 공지
+  field: persona.personality
+  old: 리더십 있고 명료함
+  new: 바쁘고 실무적
+  source: §9-1
+- situation: 9
+  title: 팀 라텍스 프리 공지
+  field: persona.speakingStyle
+  old: 팀 앞에서 브리핑한다
+  new: 시작 전에 확인할 것을 묻는다
+  source: §9-1
+- situation: 9
+  title: 팀 라텍스 프리 공지
+  field: tagline
+  old: Before we bring the patient in, everyone needs to hear this is a strict latex-free case.
+  new: The team's almost all here — anything before we get started?
+  source: §9-1
+- situation: 10
+  title: 약병 고무마개 위험
+  field: persona.speakingStyle
+  old: 위험을 짚어 알린다
+  new: 확신이 없을 때 묻는다
+  source: §9-1
+- situation: 10
+  title: 약병 고무마개 위험
+  field: tagline
+  old: Watch that vial — the rubber stopper has latex, so let's draw up differently for this patient.
+  new: Before I draw this up — is this vial's stopper okay for our latex patient?
+  source: §9-1
+- situation: 11
+  title: 지혈대·튜브 라텍스 확인
+  field: tagline
+  old: Check the tourniquet and the IV tubing ports — some of these still have latex in them.
+  new: I've got the tourniquet and IV tubing out for this case — are these okay to use?
+  source: §9-1
+- situation: 12
+  title: 라텍스 분진 공기 노출
+  field: persona.personality
+  old: 예방적이고 신중함
+  new: 신중함
+  source: §9-1
+- situation: 12
+  title: 라텍스 분진 공기 노출
+  field: persona.speakingStyle
+  old: 위험을 미리 알린다
+  new: 걱정되는 점을 묻는다
+  source: §9-1
+- situation: 12
+  title: 라텍스 분진 공기 노출
+  field: tagline
+  old: Powdered latex gloves were just used next door — let's air the room out before the patient comes in.
+  new: Our latex-allergy patient is next in this room — is there anything we need to do first?
+  source: §9-1
+- situation: 14
+  title: 노출 초기 증상 감시
+  field: persona.sub
+  old: 마취과 의사
+  new: 신규 순회간호사
+  source: §9-1
+- situation: 14
+  title: 노출 초기 증상 감시
+  field: persona.personality
+  old: 경계심 높고 침착함
+  new: 성실하지만 경험이 적음
+  source: §9-1
+- situation: 14
+  title: 노출 초기 증상 감시
+  field: persona.speakingStyle
+  old: 관찰 포인트를 짚어 준다
+  new: 무엇을 볼지 묻는다
+  source: §9-1
+- situation: 14
+  title: 노출 초기 증상 감시
+  field: tagline
+  old: Keep an eye on her skin and airway — if she was exposed, the first signs can show up fast.
+  new: This is my first latex-allergy case — what should I be watching for?
+  source: §9-1
+- situation: 14
+  title: 노출 초기 증상 감시
+  field: brief
+  old: 라텍스 노출 후 초기 증상을 면밀히 감시해 조기에 반응을 포착하세요.
+  new: 라텍스 노출이 의심되는 환자를 함께 보는 신규 동료에게 초기 반응 징후를 짚어 주고, 변화가 보이면 바로 알리게 하세요.
+  source: §9-1
+- situation: 14
+  title: 노출 초기 증상 감시
+  field: goals
+  old:
+  - 라텍스 노출 초기 증상을 감시한다
+  - 반응 징후를 조기에 인지해 알린다
+  new:
+  - 라텍스 노출 초기 징후를 짚어 준다
+  - 변화가 보이면 바로 보고하게 한다
+  source: §9-1
+- situation: 15
+  title: 라텍스 아나필락시스
+  field: tagline
+  old: She's flushed, wheezing, and her pressure's tanking — this is anaphylaxis, get me epinephrine.
+  new: Her pressure's tanking — get me epinephrine and open the fluids wide!
+  source: §9-1
+- situation: 16
+  title: 원인 미상 술중 반응
+  field: tagline
+  old: She's reacting and I don't know why — let's rule out latex before we blame the drugs.
+  new: This rash came out of nowhere — my first guess is one of the drugs.
+  source: §9-1
+- situation: 17
+  title: 노출원 즉시 제거
+  field: persona.sub
+  old: 순회 간호사
+  new: 스크럽 간호사
+  source: §9-1
+- situation: 17
+  title: 노출원 즉시 제거
+  field: persona.personality
+  old: 결단력 있고 빠름
+  new: 당황했지만 빨리 움직인다
+  source: §9-1
+- situation: 17
+  title: 노출원 즉시 제거
+  field: persona.speakingStyle
+  old: 명령조로 지시한다
+  new: 본 것을 다급하게 알리고 지시를 구한다
+  source: §9-1
+- situation: 17
+  title: 노출원 즉시 제거
+  field: tagline
+  old: Latex gloves are still on the field — strip them off and reglove everyone right now.
+  new: She's starting to flush — what do you need from us on the field?
+  source: §9-1
+- situation: 19
+  title: 기관지 경련 대응
+  field: goals
+  old:
+  - 기관지 경련을 인지하고 기도 처치를 지원한다
+  - 기관지 확장제와 산소를 신속히 준비한다
+  new:
+  - 기관지 경련을 인지하고 기도 처치를 지원한다
+  - 기관지 확장제를 준비하고 산소는 마취과와 확인한다
+  source: K2(§9-2)
+- situation: 20
+  title: 반복 노출 재발 방지
+  field: persona.speakingStyle
+  old: 재발 방지를 강조한다
+  new: 다음 할 일을 묻는다
+  source: §9-1
+- situation: 20
+  title: 반복 노출 재발 방지
+  field: tagline
+  old: She reacted once already — let's make sure nothing latex touches her for the rest of this case.
+  new: She's stable again — what do we change for the rest of this case?
+  source: §9-1

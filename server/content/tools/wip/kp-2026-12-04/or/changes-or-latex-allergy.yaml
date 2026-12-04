@@ -563,3 +563,201 @@ changes:
   fields:
   - chunks
   why: 청크가 I'll watch / her로 끊김 — 구 경계로(A S13)
+- kind: sentence
+  situation: 약병 고무마개 위험
+  index: 1
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): Let''s use a latex-free vial or remove the stopper → Let''s use a latex-free vial or check with pharmacy.(마개를 벗기는 방법을 정답으로 가르침 — 성분이 분명하지 않으면 약제부에 확인; 검토 A K1); −w-remove·w-stopper 태그, +w-check'
+- kind: word
+  id: w-remove
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): 옛 예문 문장을 바꿔 그 단어가 없어짐 — 같은 상황의 다른 문장으로 옮김'
+- kind: sentence
+  situation: 기관지 경련 대응
+  index: 1
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): Increasing oxygen to one hundred percent → Should we increase oxygen to one hundred percent?(마취기 산소는 마취과 의사가 조절 — 간호사는 묻는다; 검토 A K2); words 그대로'
+- kind: word
+  id: w-increase
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): 예문을 바꾼 문장으로'
+- kind: word
+  id: w-oxygen
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): 예문을 바꾼 문장으로'
+- kind: word
+  id: w-percent
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): 예문을 바꾼 문장으로'
+- kind: word-remove
+  id: w-worsen
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): 19.2 문장(…if she worsens)을 바꿔(K3) 어느 문장도 태그하지 않게 됨 — swap 19 words에서도 뺌(아래 연쇄)'
+- kind: sentence
+  situation: 기관지 경련 대응
+  index: 2
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): Epinephrine is standing by if she worsens → Epinephrine is standing by — do you want it now?(에피네프린은 아나필락시스 기관지 경련의 1차 약 — 악화되면 쓰는 약이 아님, 결정은 마취과; 검토 A K3); −w-worsen(은행에서 지움)'
+- kind: word
+  id: w-stand
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): 예문을 바꾼 문장으로'
+- kind: sentence
+  situation: 원인 미상 술중 반응
+  index: 1
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): Hold any new medications while we investigate → Should we hold any new medications while we investigate?(수술 중 투약·보류는 마취과 의사의 결정 — 간호사는 묻는다; 검토 A K4); words 그대로'
+- kind: word
+  id: w-hold
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): 예문을 바꾼 문장으로'
+- kind: word
+  id: w-investigate
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): 예문을 바꾼 문장으로'
+- kind: sentence
+  situation: 순환 허탈 epinephrine
+  index: 4
+  fields:
+  - en
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): The fluid bolus is running wide through the large-bore line → The fluid bolus is running wide open through the large-bore line.(running wide가 관용구 wide open을 끊음 — 메인 세션 판정); ko·words 그대로'
+- kind: word
+  id: w-bolus
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): 예문을 바꾼 문장으로'
+- kind: sentence
+  situation: 라텍스 알레르기 문진
+  index: 4
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): keyPhrase chunks가 구 경계를 끊음(I''ll flag / your chart / as a latex / allergy) → I''ll flag / your chart / as a latex allergy — 문장은 그대로'
+- kind: sentence
+  situation: 라텍스 프리 환경 준비
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): keyPhrase chunks가 구 경계를 끊음(Let''s stock / only latex-free / supplies / in here) → Let''s stock / only latex-free supplies / in here — 문장은 그대로'
+- kind: sentence
+  situation: 라텍스 프리 환경 준비
+  index: 3
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): keyPhrase chunks가 구 경계를 끊음(Everyone entering / needs to know / it''s a latex / case) → Everyone entering / needs to know / it''s / a latex case — 문장은 그대로'
+- kind: sentence
+  situation: 라텍스 함유 물품 파악
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): keyPhrase chunks가 구 경계를 끊음(This tourniquet / is latex / — let''s swap / it out) → This tourniquet / is latex / — let''s swap it out — 문장은 그대로'
+- kind: sentence
+  situation: 아침 첫 케이스 배정
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): keyPhrase chunks가 구 경계를 끊음(This is / an extra step / to keep you / safe) → This / is / an extra step / to keep you safe — 문장은 그대로'
+- kind: sentence
+  situation: 라텍스 분진 공기 노출
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): keyPhrase chunks가 구 경계를 끊음(No powdered / latex gloves / anywhere near / this case) → No powdered latex gloves / anywhere near / this case — 문장은 그대로'
+- kind: sentence
+  situation: 노출원 즉시 제거
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): keyPhrase chunks가 구 경계를 끊음(Everyone re-glove / with latex-free / gloves) → Everyone / re-glove / with latex-free gloves — 문장은 그대로'
+- kind: sentence
+  situation: 반복 노출 재발 방지
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): keyPhrase chunks가 구 경계를 끊음(Keep watching her / for any / recurrence) → Keep watching her / for / any recurrence — 문장은 그대로'
+- kind: sentence
+  situation: 알레르기 경고 표지
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): keyPhrase chunks가 구 경계를 끊음(The latex allergy sign / goes on / the door) → The latex allergy sign / goes / on the door — 문장은 그대로'
+- kind: sentence
+  situation: 라텍스 아나필락시스
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): keyPhrase chunks가 구 경계를 끊음(Epinephrine is / drawn up / and ready) → Epinephrine / is drawn up / and ready — 문장은 그대로'
+- kind: sentence
+  situation: 과일 교차반응 식품력
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): keyPhrase chunks가 구 경계를 끊음(This helps us / gauge your latex allergy / risk) → This helps us / gauge / your latex allergy risk — 문장은 그대로'
+- kind: sentence
+  situation: 척수이분증 고위험 선별
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): keyPhrase chunks가 구 경계를 끊음(Yes, / spina bifida raises / her latex allergy / risk) → Yes, / spina bifida / raises / her latex allergy risk — 문장은 그대로'
+- kind: sentence
+  situation: 척수이분증 고위험 선별
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): keyPhrase chunks가 구 경계를 끊음(We''re taking / every precaution / to keep her / safe) → We''re taking / every precaution / to keep her safe — 문장은 그대로'
+- kind: sentence
+  situation: 원인 미상 술중 반응
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): keyPhrase chunks가 구 경계를 끊음(Let''s check / what latex / she may have / contacted) → Let''s check / what latex / she may have contacted — 문장은 그대로'
+- kind: sentence
+  situation: 순환 허탈 epinephrine
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): keyPhrase chunks가 구 경계를 끊음(Fluids are / wide open / through the large-bore / line) → Fluids / are wide open / through the large-bore line — 문장은 그대로'
+- kind: sentence
+  situation: 노출원 즉시 제거
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): keyPhrase chunks가 구 경계를 끊음(Wipe down / anything that touched / latex) → Wipe down / anything / that touched latex — 문장은 그대로'
+- kind: sentence
+  situation: 아침 첫 케이스 배정
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): keyPhrase chunks가 구 경계를 끊음(The room / is cleanest / at the start / of the day) → The room / is / cleanest / at the start of the day — 문장은 그대로'
+- kind: sentence
+  situation: 라텍스 프리 장갑 사용
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): keyPhrase chunks가 구 경계를 끊음(These are nitrile, / latex-free / gloves) → These are / nitrile, / latex-free gloves — 문장은 그대로'
+- kind: sentence
+  situation: 원인 미상 술중 반응
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): keyPhrase chunks가 구 경계를 끊음(I''ll pull / all latex / items / off the field) → I''ll pull / all latex items / off the field — 문장은 그대로'
