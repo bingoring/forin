@@ -1,0 +1,370 @@
+## swap concat
+0 '' '' b1_in_opts ans_idx 0 
+     Let's check the elbow padding and the rail together first.
+     Arms look fine to me from here, so let's keep moving on.
+     I'll reposition both arms my way and fill you in on it later.
+1 '' '' b1_in_opts ans_idx 1 
+     I'll lower the stirrups myself; the surgeon can fix it later.
+     Let's pad the outer knee and check nothing hard touches it.
+     Legs are in the stirrups, so there's nothing more to check.
+2 '' '' b1_in_opts ans_idx 2 
+     I looked earlier and it's all padded, so go ahead and drape away.
+     Let's pad everything thickly and just skip the final look.
+     Let's look at each pressure point again and tell the team.
+3 '' '' b1_in_opts ans_idx 1 
+     I'll tape and lubricate the eyes myself right now.
+     Let's confirm who protects the eyes, then check them together.
+     The anesthesia team usually handles the eyes, so I won't look.
+4 '' '' b1_in_opts ans_idx 2 
+     The ear looks okay from here, so there's no real need to touch the headrest.
+     I'll just shift the headrest sideways on my own without asking anyone first.
+     Let me look at both ears and the nose, then we'll adjust the headrest together.
+5 '' '' b1_in_opts ans_idx 0 
+     Let's pad under the strap, then check it doesn't dig in.
+     If it digs in later, I'll move the strap lower on my own.
+     The strap's on nice and tight, so I think we're good to go.
+6 '' '' b1_in_opts ans_idx 2 
+     That arm looks way too high — fix it before we do anything else.
+     Leave it as is; we'll see how the nerve does after the case.
+     The angle looks high to me — can we lower the board together?
+7 '' '' b1_in_opts ans_idx 0 
+     Let's tell the team we're reassessing pressure points, then check them.
+     I'll turn him to a new position and tell the surgeon later.
+     We've been in here a while, but I'm sure the padding is probably still fine.
+8 '' '' b1_in_opts ans_idx 1 
+     He's just a little swollen, which is normal when patients are prone like this.
+     His face looks swollen — I'll check the eyes and tell the anesthesia team.
+     I'll turn his head to one side myself to take the pressure off the eyes.
+9 '' '' b1_in_opts ans_idx 2 
+     Let's pad everything thickly and skip checking the skin.
+     Heels and sacrum are the same for everyone — nothing special.
+     Let's float the heels, pad the sacrum, and look at the skin.
+10 '' '' b1_in_opts ans_idx 0 
+     It looks a bit high — can we bring the board down before we drape?
+     It's a little high, but I'm sure it'll probably be fine for now.
+     I'll move the board and the arm however I think is best, then tell you.
+11 '' '' b1_in_opts ans_idx 1 
+     The standard padding should be enough for him too, like everyone else.
+     He's thin, so let's pad the bony points and check them often.
+     He's skinny, so the bones are going to be a big problem tonight.
+12 '' '' b1_in_opts ans_idx 0 
+     Her circulation is poor, so let's check her extremities more often.
+     Her circulation is fine for now, so we can check it again a bit later.
+     I'll change her position on my own to help her circulation, then tell you.
+13 '' '' b1_in_opts ans_idx 2 
+     I'll loosen the strap myself right now and see what happens, then tell you.
+     The pulse is probably fine; it's hard to feel in the OR anyway, so let's go on.
+     Let me recheck the pulse and skin color below the strap, then tell the team.
+14 '' '' b1_in_opts ans_idx 1 
+     I'm just going to shift him a bit to relieve the pressure on him.
+     Would you be okay with a small shift to offload the pressure points?
+     Let's just wait until the surgeon tells us that it's okay to move him.
+15 '' '' b1_in_opts ans_idx 1 
+     Don't worry about it — lots of people feel that after surgery.
+     Let me check your hand now, and I'll have the team take a look.
+     It's from the way you were lying, and it should get better soon.
+16 '' '' b1_in_opts ans_idx 2 
+     It's probably just the drops from surgery, so it should clear up.
+     Try closing your eyes and resting for a while.
+     Thank you for telling me — I'm calling the doctor right now.
+17 '' '' b1_in_opts ans_idx 0 
+     The calf is tense and the pain is out of proportion — I'm calling the surgeon now.
+     I'm sure it's compartment syndrome, so I'll tell the surgeon it's confirmed.
+     It's probably just swelling after a long case — let's wait and watch for now.
+18 '' '' b1_in_opts ans_idx 2 
+     Dark urine isn't urgent, so it can wait until the end of the shift.
+     I'll send a CK now so the results are ready for the team.
+     I'll tell the team about the urine and ask if they want labs.
+19 '' '' b1_in_opts ans_idx 0 
+     Let's check the skin and neuro status together before we hand off.
+     I'll write 'skin intact' in the chart now so we can hand off sooner.
+     After a case that long, everyone's skin is probably fine, so let's not worry.
+20 '' '' b1_in_opts ans_idx 1 
+     I'll write that the circulator positioned him badly.
+     I'll describe what I saw and when, and file the incident report.
+     I'll write that it's probably a positioning injury and leave it there.
+swap ans pos Counter({0: 7, 1: 7, 2: 7})
+## context
+0 elbow [True, True, True] bad@ [1] fix has word: True ['순회간호사 → 동료 간호사', '마취 전 환자에게', '수술 기록']
+1 stirrups [True, True, True] bad@ [2] fix has word: False ['순회간호사 → 동료 간호사', '수술 기록', '마취 전 환자에게']
+2 pressure points [True, True, True] bad@ [0] fix has word: False ['마취 전 환자에게', '순회간호사 → 동료 간호사', '수술 기록']
+3 corneal abrasion [True, True, True] bad@ [0] fix has word: False ['수술 전 보호자에게', '순회간호사 → 동료 간호사', '수술 기록']
+4 headrest [True, True, True] bad@ [1] fix has word: False ['순회간호사 → 동료 간호사', '마취 전 환자에게', '수술 기록']
+5 strap [True, True, True] bad@ [2] fix has word: True ['순회간호사 → 동료 간호사', '수술 기록', '마취 전 환자에게']
+6 abduction [True, True, True] bad@ [1] fix has word: False ['순회간호사 → 동료 간호사', '마취 전 환자에게', '수술 기록']
+7 reassess [True, True, True] bad@ [2] fix has word: False ['순회간호사 → 동료 간호사', '수술 기록', '대기실 보호자에게']
+8 swollen [True, True, True] bad@ [0] fix has word: False ['대기실 보호자에게', '순회간호사 → 동료 간호사', '수술 기록']
+9 heels [True, True, True] bad@ [1] fix has word: True ['순회간호사 → 동료 간호사', '마취 전 환자에게', '수술 기록']
+10 arm board [True, True, True] bad@ [2] fix has word: False ['순회간호사 → 동료 간호사', '수술 기록', '마취 전 환자에게']
+11 bony [True, True, True] bad@ [0] fix has word: False ['마취 전 환자에게', '순회간호사 → 동료 간호사', '수술 기록']
+12 circulation [True, True, True] bad@ [2] fix has word: False ['순회간호사 → 동료 간호사', '수술 기록', '마취 전 환자에게']
+13 pulse [True, True, True] bad@ [1] fix has word: True ['순회간호사 → 동료 간호사', '마취 전 환자에게', '수술 기록']
+14 reposition [True, True, True] bad@ [0] fix has word: False ['대기실 보호자에게', '순회간호사 → 집도의', '수술 기록']
+15 numbness [True, True, True] bad@ [2] fix has word: False ['회복실 간호사 → 동료 간호사', '회복실 기록', '회복실 환자에게']
+16 vision [True, True, True] bad@ [0] fix has word: False ['회복실 환자에게', '회복실 간호사 → 동료 간호사', '회복실 기록']
+17 compartment [True, True, True] bad@ [1] fix has word: False ['회복실 간호사 → 동료 간호사', '회복실 환자에게', '회복실 기록']
+18 urine [True, True, True] bad@ [2] fix has word: True ['회복실 간호사 → 동료 간호사', '회복실 기록', '회복실 환자에게']
+19 reassessment [True, True, True] bad@ [1] fix has word: False ['회복실 간호사 → 동료 간호사', '회복실 환자에게', '회복실 기록']
+20 document [True, True, True] bad@ [0] fix has word: False ['회복실 환자에게', '회복실 간호사 → 동료 간호사', '회복실 기록']
+ctx bad pos Counter({1: 7, 2: 7, 0: 7})
+## slider
+0 ans 2 [36, 40, 43] longest
+1 ans 0 [39, 42, 45] shortest
+2 ans 1 [35, 43, 40] longest
+3 ans 0 [42, 44, 41] mid/tie
+4 ans 2 [33, 32, 39] longest
+5 ans 1 [35, 38, 45] mid/tie
+6 ans 0 [38, 38, 37] mid/tie
+7 ans 1 [38, 40, 45] mid/tie
+8 ans 2 [27, 30, 38] longest
+9 ans 1 [42, 41, 47] shortest
+10 ans 2 [33, 35, 38] longest
+11 ans 0 [35, 40, 43] shortest
+12 ans 1 [36, 42, 44] mid/tie
+13 ans 0 [38, 34, 37] longest
+14 ans 2 [34, 34, 44] longest
+15 ans 2 [43, 49, 48] mid/tie
+16 ans 1 [36, 38, 38] mid/tie
+17 ans 0 [36, 40, 32] mid/tie
+18 ans 1 [41, 56, 44] longest
+19 ans 0 [42, 44, 48] shortest
+20 ans 2 [37, 37, 53] longest
+slider pos Counter({2: 7, 0: 7, 1: 7})
+## nuance words in situation sentences (V15)
+## chunk suspicious endings
+0.0 KP Keep the forearms / supinated / to protect / the ulnar nerve / .
+0.1 KP Pad the elbows / so there's / no direct pressure / .
+0.2 KP Make sure / the arm isn't / pressing against / the rail / .
+0.3    I'll tuck / both arms / with the palms / turned up / .
+0.4    Let's check / the elbow padding / again / before the drape goes on / .  <- ['before the drape goes on']
+1.0 KP The fibular head / can compress / the peroneal nerve / .
+1.1 KP Let's pad / the outer knee / in the stirrups / .
+1.2 KP No hard surface / should press / against / the lateral leg / .
+1.3    I'll check / both legs / for any pressure points / before we start / .
+1.4    Let's confirm / the lateral knee / has enough padding / on each side / .
+2.0 KP Let's check / all the pressure points / before draping / .
+2.1 KP Heels, elbows, sacrum, / and back / of the head / .
+2.2 KP Everything's padded / and nothing's / compressed / .
+2.3    I'll go / head to toe / and note anything / that looks red / .
+2.4    Let's confirm / the sacrum padding / hasn't shifted / .
+3.0 KP The eyes / are lubricated / and taped shut / .
+3.1 KP We want / to prevent / any corneal abrasion / .
+3.2 KP Nothing should / rest against / the eyes / .
+3.3    Let's double-check / the tape / is secure / before we drape / .
+3.4    I'll make sure / nothing heavy / rests on / his face / .  <- ['rests on']
+4.0 KP Let me / make sure / the ear isn't / folded under / .  <- ['Let me']
+4.1 KP The nose / is clear / of any pressure / .
+4.2 KP Nothing on / the face / is being pinched / .  <- ['Nothing on']
+4.3    I'll check / both ears / for any folding / under the headrest / .
+4.4    Let's confirm / the nose and face / are free / of any pressure / .
+5.0 KP I'll / pad under / the safety strap / .
+5.1 KP It should be secure / but not / digging in / .  <- ['digging in']
+5.2 KP Two fingers / of space / under the strap / .
+5.3    Let's pad it well / so it doesn't / dig into / the skin / .
+5.4    I'll check / there's enough space / to slide / two fingers under / .
+6.0 KP Keep / arm abduction / under ninety degrees / .
+6.1 KP Over-abduction / stretches / the brachial plexus / .
+6.2 KP Let's reposition / the arm board / a bit lower / .
+6.3    Let's check / the arm angle / is under / ninety degrees / .
+6.4    I'll lower / the board / so we don't / stretch the plexus / .
+7.0 KP We're past / the two-hour mark / — let's reassess / pressure points / .
+7.1 KP Check / the skin integrity / where padding sits / .
+7.2 KP Any sign / of blanching / or redness / we should note / .
+7.3    I'll lift / the pad / and look / at the skin underneath / .
+7.4    Let's note / the time / and reassess again / in an hour / .
+8.0 KP In prone, / we watch closely / for facial edema / .
+8.1 KP Confirm / the eyes are free / of any pressure / .
+8.2 KP Let me / recheck / the headrest position / .  <- ['Let me']
+8.3    His face looks / a little swollen / since we turned him / prone / .
+8.4    I'll check the eyes again / and confirm / nothing is pressing / on them / .
+9.0 KP The sacrum and heels / are high-risk / pressure areas / .
+9.1 KP Let's float / the heels / off the surface / .
+9.2 KP Add padding / under / the sacrum / .
+9.3    I'll check / the sacrum and heels / for any early / skin breakdown / .
+9.4    Let's add / extra padding / to lower / the pressure at the sacrum / .
+10.0 KP That abduction / looks over / ninety degrees / .
+10.1 KP Let's bring / the arm board / down a notch / .
+10.2 KP We want / to avoid stretching / the nerve / .
+10.3    Let's check / the abduction angle / before we drape / .
+10.4    I'll lower / the board / a bit more / to protect the nerve / .
+11.0 KP This patient is thin, / so bony prominences / are at / higher risk / .  <- ['are at']
+11.1 KP Let's add / extra padding / at the pressure points / .
+11.2 KP We'll tailor / the padding / to their body habitus / .
+11.3    I'll check / his bony points / more often / since he's thin / .
+11.4    We'll assess / his body habitus / and adjust / the padding early / .
+12.0 KP She's diabetic / with compromised / circulation / .
+12.1 KP Let's minimize / any pressure / on the extremities / .
+12.2 KP We'll check / distal perfusion / more often / .
+12.3    She's at higher risk / because / of her diabetes / and poor circulation / .
+12.4    I'll check / her fingers and toes / for any / color change / .  <- ['for any']
+13.0 KP Let me check / distal pulses / and skin temperature / .
+13.1 KP Circulation below / the strap / looks intact / .
+13.2 KP I'll recheck / perfusion periodically / .
+13.3    I'll compare / both feet / for color and warmth / .
+13.4    Let's watch / for any / early signs / of poor circulation / .  <- ['for any']
+14.0 KP Let's micro-reposition / to offload / the pressure points / .
+14.1 KP I'll clear it / with the surgeon / first / .  <- ["I'll clear it"]
+14.2 KP Even small shifts / help relieve / compression / .
+14.3    Let's do / a small reposition / and check / the pressure points again / .
+14.4    I'll ask / the surgeon / before we shift / his position / .
+15.0 KP Let me check / the strength / and sensation / in your hand / .
+15.1 KP Some positioning-related numbness / can happen / and often / improves / .
+15.2 KP I'll document this / and have / the team / evaluate it / .  <- ["I'll document this", 'evaluate it']
+15.3    Can you squeeze / my fingers / and tell me / if you feel this / ?  <- ['if you feel this']
+15.4    We'll keep checking / your hand / and let you know / what we find / .
+16.0 KP Tell me / exactly / what you can / and can't see / .  <- ['what you can']
+16.1 KP I'm going to have / the doctor / evaluate this / right away / .  <- ['evaluate this']
+16.2 KP We take / any change / in vision / very seriously / .
+16.3    Is it blurry, / dark, / or completely gone / on one side / ?
+16.4    I'll note / the time this started / and call / the doctor now / .
+17.0 KP The compartment / feels tense / and firm / .
+17.1 KP Pain is / out of proportion / to the exam / .  <- ['Pain is']
+17.2 KP We need to / escalate this / immediately / .  <- ['We need to', 'escalate this']
+17.3    The calf / looks swollen / and the skin / feels tight / .
+17.4    Let's call / the surgeon now / before it / gets worse / .  <- ['before it']
+18.0 KP The urine is / dark, / tea-colored / .  <- ['The urine is']
+18.1 KP After prolonged pressure / I'm concerned / about rhabdo / .
+18.2 KP Let's send / a CK / and notify / the team / .
+18.3    His urine output / has been low / since / the long case / .
+18.4    I'll notify / the surgeon / and document / the finding now / .
+19.0 KP Let's do / a full skin / and neuro reassessment / .
+19.1 KP After eight hours / we check / every pressure point / .
+19.2 KP Document findings / before we / hand off / .  <- ['before we']
+19.3    I'll compare / today's skin findings / with the ones / from before surgery / .
+19.4    Let's write it / all down clearly / before the next nurse / takes over / .  <- ["Let's write it"]
+20.0 KP I'm documenting / the injury / with objective findings / .
+20.1 KP This needs / an incident report / for follow-up / .
+20.2 KP Accurate records / protect / the patient and the team / .
+20.3    I'll describe exactly / what happened / and when / we noticed it / .  <- ['we noticed it']
+20.4    I'll file / the report today / and update / the team at handoff / .
+## distinct words per situation
+0 15
+1 14
+2 13
+3 11
+4 10
+5 8
+6 9
+7 13
+8 16
+9 12
+10 12
+11 13
+12 13
+13 16
+14 12
+15 10
+16 9
+17 14
+18 16
+19 13
+20 16
+## word usage count (sentences)
+   w-forearm 1 [(0, 0)]
+   w-supinate 1 [(0, 0)]
+   w-ulnar 1 [(0, 0)]
+   w-direct 1 [(0, 1)]
+   w-rail 1 [(0, 2)]
+   w-tuck 1 [(0, 3)]
+   w-palm 1 [(0, 3)]
+   w-fibular 1 [(1, 0)]
+   w-peroneal 1 [(1, 0)]
+   w-outer 1 [(1, 1)]
+   w-stirrup 1 [(1, 1)]
+   w-hard 1 [(1, 2)]
+   w-back 1 [(2, 1)]
+   w-red 1 [(2, 3)]
+   w-lubricate 1 [(3, 0)]
+   w-shut 1 [(3, 0)]
+   w-prevent 1 [(3, 1)]
+   w-corneal 1 [(3, 1)]
+   w-abrasion 1 [(3, 1)]
+   w-clear 1 [(4, 1)]
+   w-pinch 1 [(4, 2)]
+   w-safety 1 [(5, 0)]
+   w-brachial 1 [(6, 1)]
+   w-mark 1 [(7, 0)]
+   w-integrity 1 [(7, 1)]
+   w-blanch 1 [(7, 2)]
+   w-redness 1 [(7, 2)]
+   w-lift 1 [(7, 3)]
+   w-closely 1 [(8, 0)]
+   w-facial 1 [(8, 0)]
+   w-edema 1 [(8, 0)]
+   w-free 1 [(8, 1)]
+   w-area 1 [(9, 0)]
+   w-float 1 [(9, 1)]
+   w-breakdown 1 [(9, 3)]
+   w-notch 1 [(10, 1)]
+   w-avoid 1 [(10, 2)]
+   w-bring 1 [(10, 1)]
+   w-prominence 1 [(11, 0)]
+   w-extra 1 [(11, 1)]
+   w-tailor 1 [(11, 2)]
+   w-assess 1 [(11, 4)]
+   w-diabetic 1 [(12, 0)]
+   w-compromise 1 [(12, 0)]
+   w-minimize 1 [(12, 1)]
+   w-extremity 1 [(12, 1)]
+   w-diabetes 1 [(12, 3)]
+   w-pulse 1 [(13, 0)]
+   w-temperature 1 [(13, 0)]
+   w-intact 1 [(13, 1)]
+   w-periodically 1 [(13, 2)]
+   w-warmth 1 [(13, 3)]
+   w-offload 1 [(14, 0)]
+   w-first 1 [(14, 1)]
+   w-relieve 1 [(14, 2)]
+   w-compression 1 [(14, 2)]
+   w-strength 1 [(15, 0)]
+   w-sensation 1 [(15, 0)]
+   w-numbness 1 [(15, 1)]
+   w-improve 1 [(15, 1)]
+   w-squeeze 1 [(15, 3)]
+   w-feel 1 [(15, 3)]
+   w-exactly 1 [(16, 0)]
+   w-change 1 [(16, 2)]
+   w-vision 1 [(16, 2)]
+   w-seriously 1 [(16, 2)]
+   w-blurry 1 [(16, 3)]
+   w-side 1 [(16, 3)]
+   w-compartment 1 [(17, 0)]
+   w-tense 1 [(17, 0)]
+   w-firm 1 [(17, 0)]
+   w-pain 1 [(17, 1)]
+   w-proportion 1 [(17, 1)]
+   w-exam 1 [(17, 1)]
+   w-escalate 1 [(17, 2)]
+   w-immediately 1 [(17, 2)]
+   w-calf 1 [(17, 3)]
+   w-tight 1 [(17, 3)]
+   w-worse 1 [(17, 4)]
+   w-teacolored 1 [(18, 0)]
+   w-prolonged 1 [(18, 1)]
+   w-concerned 1 [(18, 1)]
+   w-rhabdo 1 [(18, 1)]
+   w-send 1 [(18, 2)]
+   w-ck 1 [(18, 2)]
+   w-output 1 [(18, 3)]
+   w-low 1 [(18, 3)]
+   w-full 1 [(19, 0)]
+   w-neuro 1 [(19, 0)]
+   w-reassessment 1 [(19, 0)]
+   w-eight 1 [(19, 1)]
+   w-write 1 [(19, 4)]
+   w-clearly 1 [(19, 4)]
+   w-injury 1 [(20, 0)]
+   w-objective 1 [(20, 0)]
+   w-incident 1 [(20, 1)]
+   w-followup 1 [(20, 1)]
+   w-accurate 1 [(20, 2)]
+   w-record 1 [(20, 2)]
+   w-describe 1 [(20, 3)]
+   w-happen 1 [(20, 3)]
+   w-notice 1 [(20, 3)]
+   w-file 1 [(20, 4)]
+   w-handoff 1 [(20, 4)]
+## example sentence exists?
+  ex not a sentence: w-forearm Keep the forearm supinated.
+  ex not a sentence: w-supinate Supinate the forearm to protect the nerve.
+  ex not a sentence: w-offload Let's offload the pressure points.
