@@ -1,0 +1,204 @@
+# 뉘앙스 3/3 — 상황 14~20
+- sit: 14
+  slider:
+    words: [w-reassess, w-pressure, w-point, w-recheck, w-pad]
+    cue: "순회간호사와: 수술이 길어져, 압력점과 패딩을 지금 다시 보자고 말을 꺼낸다."
+    scale: ["Should we look at him again?", "Time to recheck pressure points and padding?", "Recheck points, padding, and chart it now?"]
+    at: 1
+    why: "수술이 길어지면 같은 자리가 계속 눌려 상태가 달라질 수 있어서 압력점과 패딩을 다시 봐요. 다시 보는 것은 이 장면의 핵심이라 무엇을 볼지 짚는 가운데 문장이 맞고, 마지막 문장은 기록까지 한꺼번에 얹어요."
+    example: "Time to recheck pressure points and padding?"
+    exKo: "압력점과 패딩을 다시 확인할 때 됐나요?"
+  context:
+    words: [w-recheck, w-pressure, w-point, w-redness]
+    word: recheck
+    ko: 다시 확인하다
+    scenes:
+      ok1: {who: "순회간호사와", icon: me, en: "It's been a while, so let's recheck his pressure points."}
+      ok2: {who: "수술 기록", icon: board, en: "Position recheck done; redness at sacrum, padding adjusted."}
+      odd: {who: "회복실의 환자에게", icon: me, en: "We rechecked your pressure points and found redness over the sacrum.", fix: "We looked at your skin again during surgery and saw some redness; we've noted it so we can keep an eye on it."}
+    why: "recheck는 오래 걸리는 수술 중 팀이 압력점을 다시 보는 확인이에요. 환자에게는 sacrum 같은 전문어와 결과만 던지면 불안해요. 무엇을 봤고 어떻게 지켜볼지를 쉬운 말로 이어서 알려 줘요."
+  swap:
+    words: [w-document, w-record, w-correct, w-redness]
+    who: "순회간호사와 · 장시간 수술 중 점검 기록"
+    icon: me
+    before: ["", "Nothing changed, so there's nothing to record.", ""]
+    opts:
+      ans: ["I'll record what we checked and who checked it.", "무엇을 봤고 누가 봤는지를 남긴다. 나중에 같은 정보를 이어받을 수 있다."]
+      orig: ["Nothing changed, so there's nothing to record.", "변화가 없으면 기록할 것이 없다고 여긴다. 확인했다는 사실 자체가 남지 않는다."]
+      other: ["I'll record it at the end of the case.", "끝나고 몰아서 쓰면 중간에 본 것이 흐려지고 확인 시점이 남지 않는다."]
+    why: "재점검은 한 일을 바로 기록으로 남겨야 이어받는 사람이 알 수 있어요. 기록 양식과 항목은 기관 정책을 따라요."
+    ko: "무엇을 확인했고 누가 확인했는지 기록할게요"
+- sit: 15
+  slider:
+    words: [w-blood, w-pressure, w-drop, w-reposition, w-level]
+    cue: "마취과 의사와: 자세를 바꾼 직후 혈압이 떨어진 것을 가장 먼저 짧게 알린다."
+    scale: ["His pressure just dropped.", "Pressure dropped after we repositioned.", "Pressure dropped after the turn: level the table?"]
+    at: 0
+    why: "급한 순간에는 마취과 의사가 가장 먼저 필요한 정보를 짧고 분명하게 알려 줘요. 이 장면은 막 떨어진 사실을 먼저 알리는 상황이라 첫 문장이 맞고, 뒤의 문장은 원인과 요청을 더 얹어요. 수액이나 약은 마취과가 정해요."
+    example: "His pressure just dropped."
+    exKo: "혈압이 방금 떨어졌어요."
+  context:
+    words: [w-blood, w-pressure, w-drop, w-change]
+    word: blood pressure
+    ko: 혈압
+    scenes:
+      ok1: {who: "마취과 의사와", icon: me, en: "His blood pressure dropped right after the position change."}
+      ok2: {who: "수술 기록", icon: board, en: "Blood pressure dropped after position change; anesthesia notified, table leveled."}
+      odd: {who: "위기 중 마취과 의사에게", icon: me, en: "Doctor, blood pressure is the force against the vessel walls, and his has dropped.", fix: "His blood pressure dropped right after the position change."}
+    why: "위기 순간에 마취과 의사에게는 혈압이 무엇인지 설명할 필요가 없어요. 필요한 사실만 짧게 말해야 해요. 설명이 길면 가장 중요한 정보가 늦게 전해져요."
+  swap:
+    words: [w-grab, w-fluid, w-anesthesia, w-drop]
+    who: "마취과 의사와 · 체위 변경 직후"
+    icon: me
+    before: ["", "I'll start a fluid bolus now, don't worry about it.", ""]
+    opts:
+      ans: ["His pressure dropped right after the turn. What do you need from me?", "사실을 알리고 무엇을 도울지 묻는다. 수액이나 약 같은 처치는 마취과가 정한다."]
+      orig: ["I'll start a fluid bolus now, don't worry about it.", "수액 처치를 마취과와 상의 없이 시작하겠다고 한다. 혈압 처치는 마취과의 몫이다."]
+      other: ["His pressure dropped, but it'll probably come back.", "곧 오를 것이라고 안심시킨다. 마취과가 바로 대응해야 할 일을 늦춘다."]
+    why: "체위를 바꾼 뒤 혈압이 떨어지면 먼저 사실을 알리고 도울 일을 물어요. 수액이나 승압제 같은 처치는 마취과가 결정해요."
+    ko: "자세를 바꾸자마자 혈압이 떨어졌어요. 제가 뭘 도울까요?"
+- sit: 16
+  slider:
+    words: [w-leg, w-elevate, w-concern, w-compartment, w-syndrome]
+    cue: "외과 의사와: 다리를 오래 거상한 것이 마음에 걸려, 걱정을 분명히 꺼낸다."
+    scale: ["His legs have been up a while.", "His legs have been up a while. Any concern?", "I'm concerned about compartment syndrome."]
+    at: 2
+    why: "걱정이 있을 때는 돌려 말하지 않고 무엇이 걱정인지를 이름으로 말해야 의사가 판단할 수 있어요. 마지막 문장이 가장 분명하게 위험을 짚어요. 다리를 낮출지는 집도의와 함께 정해요."
+    example: "I'm concerned about compartment syndrome from his leg position."
+    exKo: "다리 자세 때문에 구획증후군이 걱정돼요."
+  context:
+    words: [w-compartment, w-syndrome, w-concern]
+    word: compartment syndrome
+    ko: 구획증후군
+    scenes:
+      ok1: {who: "외과 의사와", icon: me, en: "I'm concerned about compartment syndrome. Can we lower his legs?"}
+      ok2: {who: "수술 기록", icon: board, en: "Calves checked; concern for compartment syndrome raised with surgeon."}
+      odd: {who: "위기 중 외과 의사에게", icon: me, en: "Doctor, compartment syndrome means pressure builds inside a muscle compartment, and I think that's happening.", fix: "I'm concerned about compartment syndrome. Can we lower his legs?"}
+    why: "외과 의사에게 compartment syndrome을 길게 설명하면 시간만 쓰고 요청이 흐려져요. 우려하는 것과 원하는 조치를 짧게 함께 말하는 것이 맞아요. 진단은 의사가 해요."
+  swap:
+    words: [w-lower, w-leg, w-worry, w-concern]
+    who: "외과 의사와 · 쇄석위 오래 유지"
+    icon: me
+    before: ["", "I'm lowering his legs now, I'll tell you after.", ""]
+    opts:
+      ans: ["His legs have been up a long time. Can we lower them?", "걱정을 사실로 알리고 낮출 수 있는지 묻는다. 수술 중 다리를 낮추는 일은 집도의와 함께 정한다."]
+      orig: ["I'm lowering his legs now, I'll tell you after.", "집도의 허락 없이 다리를 내리겠다고 한다. 수술 중 체위 변경은 집도의·마취과와 정한다."]
+      other: ["His legs have been up a while, but he's probably fine.", "괜찮을 것이라고 넘긴다. 구획증후군은 조기에 말해야 하는 위험이다."]
+    why: "다리를 오래 들어 둔 것이 걱정되면 사실과 걱정을 집도의에게 알리고 어떻게 할지 함께 정해요. 간호사가 먼저 낮추겠다고 하는 말은 맞지 않아요."
+    ko: "다리를 오랫동안 올려 두었어요. 낮춰도 될까요?"
+- sit: 17
+  slider:
+    words: [w-airway, w-displace, w-sat, w-fall]
+    cue: "마취과 의사와: 복와위 중 산소포화도가 떨어지는 것을 보고, 기도가 밀린 것 같다고 급하게 알린다."
+    scale: ["Something's wrong with the airway.", "The tube looks shifted and sats are falling.", "Tube shifted, sats falling. I'm calling for help."]
+    at: 1
+    why: "산소포화도가 떨어지는 위기에서는 본 것을 짧게 사실로 알려야 마취과가 바로 대응해요. 가운데 문장이 본 것(튜브가 밀림, 수치가 떨어짐)을 정확히 전하고, 첫 문장은 막연하며 마지막은 도움 요청까지 한꺼번에 얹어요."
+    example: "The tube looks shifted and sats are falling."
+    exKo: "튜브가 밀린 것 같고 산소포화도가 떨어지고 있어요."
+  context:
+    words: [w-sat, w-fall, w-airway]
+    word: sats
+    ko: 산소포화도
+    scenes:
+      ok1: {who: "마취과 의사와", icon: me, en: "His sats are falling and the tube looks shifted."}
+      ok2: {who: "수술 기록", icon: board, en: "Sats fell after the tube shifted; anesthesia managing the airway."}
+      odd: {who: "위기 중 마취과 의사에게", icon: me, en: "Doctor, sats means oxygen saturation, and his sats are falling.", fix: "His sats are falling and the tube looks shifted."}
+    why: "sats는 팀끼리 산소포화도를 부르는 말이라 마취과 의사에게 풀어 줄 필요가 없어요. 위기에서는 필요한 사실만 짧게 말해야 해요. 기도 처치는 마취과가 해요."
+  swap:
+    words: [w-tube, w-displace, w-sat, w-lose]
+    who: "마취과 의사와 · 복와위 중 산소포화도 저하"
+    icon: me
+    before: ["", "I'll pull the tube and reseat it myself.", ""]
+    opts:
+      ans: ["The tube looks shifted and sats are falling. What do you need?", "본 것을 사실대로 알리고 무엇이 필요한지 묻는다. 튜브 처치는 마취과가 한다."]
+      orig: ["I'll pull the tube and reseat it myself.", "간호사가 기관 튜브를 직접 다루겠다고 한다. 기도 처치는 마취과의 몫이다."]
+      other: ["Sats are low, so let's finish this step first.", "하던 일을 끝낸 뒤로 미룬다. 위기에서는 즉시 알려야 한다."]
+    why: "복와위에서 튜브가 밀리고 산소포화도가 떨어지면 마취과에 바로 알리고 도울 일을 물어요. 기도 처치와 앙와위로 돌릴지는 마취과가 결정해요."
+    ko: "튜브가 밀린 것 같고 산소포화도가 떨어지고 있어요. 뭐가 필요하세요?"
+- sit: 18
+  slider:
+    words: [w-slide, w-edge, w-grab, w-fall]
+    cue: "이송 담당과: 진정된 환자가 가장자리로 미끄러지는 것을 보고, 바로 그쪽을 붙잡으라고 알린다."
+    scale: ["He's moving on the table.", "He's sliding toward the edge.", "Sliding to the edge. Grab that side now!"]
+    at: 2
+    why: "떨어질 위험이 눈앞에 있을 때는 어디를 어떻게 하라는 말이 있어야 곁의 사람이 바로 움직여요. 마지막 문장이 위험과 행동을 모두 말해요. 앞 문장들은 상황만 말하고 무엇을 해야 하는지가 빠져요."
+    example: "He's sliding toward the edge. Grab that side now!"
+    exKo: "가장자리로 미끄러지고 있어요. 그쪽 지금 잡으세요!"
+  context:
+    words: [w-firm, w-hold, w-transfer]
+    word: firm hold
+    ko: 확실한 붙잡기
+    scenes:
+      ok1: {who: "이송 담당과", icon: me, en: "Everybody needs a firm hold before we transfer him."}
+      ok2: {who: "수술 기록", icon: board, en: "Bed and table locked; firm hold kept on patient during transfer."}
+      odd: {who: "위기 중 이송 담당에게", icon: me, en: "A firm hold means everyone grips the sheet securely and the bed stays locked, so please do that now.", fix: "Get a firm hold. He's sliding."}
+    why: "firm hold는 옮길 때 모두가 확실히 잡는다는 말이에요. 환자가 미끄러지는 순간에 길게 풀어 말하면 그 사이에 떨어질 수 있어서, 짧게 말해 바로 움직이게 해요."
+  swap:
+    words: [w-lock, w-transfer, w-firm, w-hold, w-fall]
+    who: "이송 담당과 · 환자 이동"
+    icon: me
+    before: ["", "He'll be fine, so just slide him over.", ""]
+    opts:
+      ans: ["Lock the bed first, and everyone take a firm hold before we move.", "바퀴를 잠그고 모두가 확실히 잡은 뒤 옮긴다. 떨어질 위험을 먼저 막는다."]
+      orig: ["He'll be fine, so just slide him over.", "괜찮을 것이라고 넘기고 서둘러 민다. 떨어질 위험을 막는 준비가 없다."]
+      other: ["Let's move him fast and lock up afterwards.", "잠금을 나중으로 미룬다. 바퀴가 풀린 채 옮기면 침대가 밀려 환자가 떨어질 수 있다."]
+    why: "옮기기 전에 바퀴를 잠그고 모두가 잡을 자세를 갖춰요. 이동 방법은 기관 정책을 따라요."
+    ko: "먼저 침대를 잠그고 다들 확실히 잡은 뒤에 옮겨요"
+- sit: 19
+  slider:
+    words: [w-arm, w-slip, w-board, w-compress, w-reposition]
+    cue: "마취과 의사와: 팔이 받침대에서 빠져 눌려 있는 것을 발견하고, 바로 알리면서 자세를 바로잡아도 되는지 묻는다."
+    scale: ["His arm was pressed.", "His arm slipped and was compressed.", "Arm slipped, compressed. May I reposition it?"]
+    at: 0
+    why: "눌린 것을 발견했을 때는 먼저 짧게 사실을 알려야 마취과가 바로 알 수 있어요. 이 장면은 우선 사실을 알리는 상황이라 가장 짧은 첫 문장이 맞고, 뒤의 문장은 원인과 요청을 더 얹어요. 자세를 바로잡는 일은 팀과 함께 해요."
+    example: "His arm was pressed against the rail."
+    exKo: "팔이 난간에 눌려 있었어요."
+  context:
+    words: [w-compress, w-arm, w-rail]
+    word: compressed
+    ko: 눌린
+    scenes:
+      ok1: {who: "마취과 의사와", icon: me, en: "His arm was compressed against the rail."}
+      ok2: {who: "수술 기록", icon: board, en: "Right arm found compressed against rail; repositioned and nerve checks planned."}
+      odd: {who: "위기 중 마취과 의사에게", icon: me, en: "Doctor, compressed means pressure stayed on his arm for a while, and that can hurt the nerve.", fix: "His arm was compressed. I'm moving it now."}
+    why: "compressed는 팀끼리 눌림을 말하는 정확한 단어라 마취과 의사에게 뜻을 풀 필요가 없어요. 발견했을 때는 사실과 하려는 일만 짧게 말해요."
+  swap:
+    words: [w-arm, w-slip, w-board, w-document, w-reposition]
+    who: "마취과 의사와 · 팔 눌림 발견"
+    icon: me
+    before: ["", "It's nothing, I'll just move it and carry on.", ""]
+    opts:
+      ans: ["His arm slipped off the board. I'm repositioning it and will document it.", "일어난 일을 알리고 바로잡으며 기록하겠다고 한다. 팀이 신경 확인을 이어갈 수 있다."]
+      orig: ["It's nothing, I'll just move it and carry on.", "별일 아니라며 넘긴다. 눌렸던 사실이 팀과 기록에 남지 않는다."]
+      other: ["His arm slipped, but arms are tough. I'll recheck at closing.", "괜찮을 것이라 믿고 확인을 마지막으로 미룬다. 신경 손상은 빨리 확인해야 한다."]
+    why: "팔이 눌린 것을 발견하면 바로 알리고 자세를 바로잡고 기록해요. 이후 신경 확인은 팀의 판단과 기관 절차를 따라요."
+    ko: "팔이 받침대에서 빠졌어요. 자세를 다시 잡고 기록할게요"
+- sit: 20
+  slider:
+    words: [w-logroll, w-unit, w-spine, w-move]
+    cue: "정형외과 의사와: 척추 손상이 의심되는 환자를 옮기기 전에, 방법을 같이 맞춘다."
+    scale: ["Let's move him carefully.", "Let's log-roll him as one unit.", "Log-roll as one unit, head and neck in line."]
+    at: 2
+    why: "척추 손상이 의심될 때는 몸을 한 덩어리로 굴려 척추가 꺾이지 않게 해요. 마지막 문장은 방법(log-roll)과 머리와 목의 정렬까지 짚어 이 장면에 가장 꼭 맞고, 앞 문장들은 방법이 막연해요."
+    example: "Log-roll as one unit, head and neck in line."
+    exKo: "한 몸으로 통나무 굴리듯, 머리와 목은 일직선으로 해요."
+  context:
+    words: [w-logroll, w-unit, w-spine]
+    word: log-roll
+    ko: 통나무 굴리기
+    scenes:
+      ok1: {who: "정형외과 의사와", icon: me, en: "We'll log-roll him together to keep his spine in line."}
+      ok2: {who: "수술 기록", icon: board, en: "Log-roll as one unit with spine kept in line."}
+      odd: {who: "깨어 있는 환자에게", icon: me, en: "We'll log-roll you now as one unit to protect your spine.", fix: "We'll turn you slowly together, like one piece, to keep your back straight."}
+    why: "log-roll은 팀끼리 척추를 지키며 돌리는 방법을 가리키는 말이에요. 환자에게는 처음 듣는 말이라 어떻게 움직일지를 쉬운 말로 풀어 줘요."
+  swap:
+    words: [w-count, w-move, w-spine]
+    who: "정형외과 의사와 · 척추 손상 의심 환자 이동"
+    icon: me
+    before: ["", "Just roll him over quickly, we'll sort it out after.", ""]
+    opts:
+      ans: ["Before we move him, who's calling the count and who has the head?", "움직이기 전에 구령과 머리 담당을 정한다. 척추를 지키는 데 필요한 역할을 먼저 확인한다."]
+      orig: ["Just roll him over quickly, we'll sort it out after.", "서둘러 굴리고 나중에 정리하자고 한다. 척추 손상이 의심되는 환자에게 맞지 않는다."]
+      other: ["He's probably fine, so let's turn him like normal.", "손상이 의심되는데 평소처럼 돌린다. 척추를 일직선으로 지키지 못한다."]
+    why: "척추 손상이 의심될 때는 움직이기 전에 누가 구령을 붙이고 누가 머리를 잡는지를 정해요. 구체적인 방법은 기관 정책과 정형외과의 지시를 따라요."
+    ko: "옮기기 전에 누가 구령을 붙이고 누가 머리를 잡을지 정해요"
