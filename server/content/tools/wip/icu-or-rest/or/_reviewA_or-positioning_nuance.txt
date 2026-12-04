@@ -1,0 +1,420 @@
+[0] words=['w-position', 'w-check', 'w-straight', 'w-alignment'] ans=1
+  cue: 순회간호사와: 드레이프 직전, 머리와 엉덩이가 일직선인지 둘이 같이 눈으로 확인하려 한다.
+    0 Does he look okay to you now?
+   *1 Are his head and hips lined up?
+    2 Spine neutral, arms padded, heels off?
+  why: 확인을 청할 때 '괜찮아 보여요?'는 상대가 어디를 볼지 몰라 대답이 막연해져요. 확인할 부위를 짚어 물으면 같은 곳을 보게 돼요. 이 장면은 머리와 엉덩이의 정렬이 목적이라 그 부위만 짚는 가운데 문장이 맞고, 점검 전체를 한꺼번에 나열하는 말은 지금 묻는 범위를 넘어요.
+  ex: Are his head and hips lined up before we drape? / 수술포를 덮기 전에 머리와 엉덩이가 일직선으로 맞춰졌나요?
+[1] words=['w-strap', 'w-snug', 'w-tight'] ans=0
+  cue: 수술 테크와: 안전대를 채운 직후, 헐거운지 너무 조이는지 같이 살펴 달라고 부탁한다.
+   *0 Is the strap on all right?
+    1 Is it snug but not too tight?
+    2 Is it snug, and is the skin clear?
+  why: 안전대는 환자가 움직이지 않도록 꼭 맞아야 하지만, 지나치게 조이면 피부와 혈류에 부담이 가요. 막연히 '괜찮아요?'로 묻는 말은 이 장면의 목적인 조임 정도를 직접 묻지 않으므로 가장 약한 쪽에 놓이고, 구체적으로 짚는 말이 더 강해요.
+  ex: Is it snug but not too tight? / 꼭 맞으면서 너무 조이지는 않나요?
+[2] words=['w-arm', 'w-board', 'w-angle', 'w-abduct'] ans=2
+  cue: 순회간호사와: 팔 받침대를 펼친 정도가 기관 기준 안에 있는지 확인해 달라고 청한다.
+    0 Does the arm look okay out there?
+    1 Is the arm board angle where we want it?
+   *2 Is the arm abducted within our policy?
+  why: 팔을 지나치게 벌리면 어깨 쪽 신경총이 늘어나 손상될 수 있어서, 받침대의 각도는 기관이 정한 한계 안에 두어요. 이 장면은 그 한계를 직접 묻는 상황이라 기준을 짚는 마지막 문장이 가장 정확하고, 앞의 말들은 점점 막연해져요.
+  ex: Is the arm abducted within our policy? / 팔 벌린 각도가 우리 기관 기준 안에 있나요?
+[3] words=['w-float', 'w-heel', 'w-mattress'] ans=0
+  cue: 수술 테크와: 발꿈치가 매트리스에서 떠 있는지만 가볍게 확인한다.
+   *0 Are his heels floating off the mattress?
+    1 Are heels floating and calves supported?
+    2 Heels floating, calves supported, pads set?
+  why: 발꿈치는 매트리스에 닿으면 눌리기 쉬운 곳이라 띄워 두는 것이 목적이에요. 이 장면은 그 한 가지만 묻는 상황이라 발꿈치가 떠 있는지만 묻는 첫 문장이 맞고, 뒤의 말은 점검 항목을 더 얹은 것이에요.
+  ex: Are his heels floating off the mattress? / 발꿈치가 매트리스에서 떠 있나요?
+[4] words=['w-watch', 'w-airway', 'w-line', 'w-confirm'] ans=1
+  cue: 순회간호사와: 환자를 돌리기 직전, 기도와 라인을 각각 누가 맡는지 짚어 확인하려 한다.
+    0 Is everyone set to move him?
+   *1 Who's on the airway and the lines?
+    2 Airway, lines, Foley: who has each?
+  why: 체위를 바꾸기 전에는 누가 무엇을 맡는지를 확인해요. '다들 준비됐어요?'는 아무도 구체적으로 답하지 않아도 넘어가기 쉬워요. 기도와 라인을 짚어 묻는 가운데 문장이 지금 필요한 확인이고, 마지막 문장은 도뇨관까지 한꺼번에 나열해 이 장면이 묻는 범위를 넘어요.
+  ex: Who's on the airway and the lines? / 기도랑 라인은 누가 맡나요?
+[5] words=['w-asleep', 'w-recheck', 'w-induction', 'w-shift'] ans=0
+  cue: 순회간호사와: 마취 유도가 끝난 직후, 유도 중에 자세가 밀렸는지를 확인하려 한다.
+   *0 Does he look the same as before?
+    1 Did anything shift during induction?
+    2 Did induction shift his head, arms, or hips?
+  why: 유도 뒤에는 환자가 스스로 자세를 바로잡지 못하므로 팀이 다시 확인해요. 이 장면은 유도 전후가 같은지를 가볍게 확인하는 상황이라 첫 문장이 맞고, 뒤의 문장은 확인 항목을 더 구체적으로 좁혀 가요.
+  ex: Did anything shift during induction? / 유도 중에 밀린 게 있나요?
+[6] words=['w-flip', 'w-prone', 'w-ready'] ans=2
+  cue: 마취과 의사와: 복와위로 뒤집기 전에, 기도가 확보되었는지 마취과의 신호를 기다리며 확인한다.
+    0 Ready when you are.
+    1 Are you ready for us to flip him?
+   *2 Airway secure? Then we flip on your say.
+  why: 복와위로 뒤집는 순간에는 기도 관리가 마취과의 몫이라 신호도 마취과에서 받아요. 가장 강한 마지막 문장은 기도 확보를 먼저 묻고 마취과의 신호에 맞추겠다고 해서 이 장면이 필요로 하는 순서를 모두 담았어요.
+  ex: Airway secure? Then we'll flip him on your say. / 기도 확보됐나요? 그럼 말씀하시면 뒤집을게요.
+[7] words=['w-raise', 'w-leg', 'w-stirrup', 'w-hip'] ans=1
+  cue: 수술 테크와: 쇄석위로 다리를 올리려 하는데, 한쪽씩 올릴지 양쪽을 한 번에 올릴지 방법을 짚어 맞춘다.
+    0 Can we lift his legs now?
+   *1 Can we raise both legs together?
+    2 Both legs up together, hips not twisted?
+  why: 쇄석위에서는 한쪽 다리만 먼저 올리면 고관절이 틀어질 수 있어서 두 다리를 함께 올려요. 이 장면은 방법을 짚는 상황이라 '함께'를 말한 가운데 문장이 맞고, 마지막 문장은 고관절 상태까지 덧붙여 지금 필요한 확인보다 앞서가요.
+  ex: Can we raise both legs together? / 양쪽 다리를 함께 올릴까요?
+[8] words=['w-axillary', 'w-roll', 'w-down', 'w-shoulder'] ans=1
+  cue: 순회간호사와: 측와위 자세를 잡으며, 겨드랑이 롤이 아래쪽 어깨 밑에 제대로 있는지 확인한다.
+    0 Is the roll under him okay?
+   *1 Is the axillary roll below the down shoulder?
+    2 Roll below shoulder, arm supported, bag firm?
+  why: 측와위에서는 아래쪽 어깨와 팔이 눌리지 않도록 겨드랑이 롤을 놓는 자리가 중요해요. 이 장면은 롤의 위치를 묻는 상황이라 어디에 있는지를 짚는 가운데 문장이 맞고, 첫 문장은 막연하고 마지막은 확인 항목을 더 많이 얹었어요.
+  ex: Is the axillary roll below the down shoulder? / 겨드랑이 롤이 아래쪽 어깨 밑에 있나요?
+[9] words=['w-tilt', 'w-table', 'w-confirm', 'w-secure'] ans=2
+  cue: 순회간호사와: 테이블을 기울이기 전에, 환자가 미끄러지지 않게 고정되었는지 확인한다.
+    0 Is he all set for the tilt?
+    1 Is he secured against sliding on the table?
+   *2 Secured, padded shoulders, pad snug: tilt?
+  why: 가파른 트렌델렌버그에서는 환자가 머리 쪽으로 미끄러질 수 있어서 미끄럼 방지 패드와 고정을 먼저 확인해요. 마지막 문장은 고정·어깨 지지대·패드를 한꺼번에 확인한 뒤 기울이자는 말이라 이 장면에 가장 꼭 맞아요.
+  ex: Secured, shoulders padded, pad snug: ready to tilt? / 고정했고 어깨도 패딩했고 패드도 맞아요. 기울일까요?
+[10] words=['w-staff', 'w-move', 'w-bariatric', 'w-support'] ans=0
+  cue: 순회간호사와: 체구가 큰 환자를 옮기기 전에 사람 수만 먼저 확인한다.
+   *0 Do we have enough people?
+    1 Do we have extra staff for this move?
+    2 Extra staff and rated equipment, set?
+  why: 체중이 많이 나가는 환자를 옮길 때는 평소보다 사람과 정격 장비가 더 필요해요. 이 장면은 우선 사람 수부터 확인하는 상황이라 간단히 묻는 첫 문장이 맞고, 뒤의 문장은 확인 범위를 넓혀 가요.
+  ex: Do we have enough people for this move? / 이번에 옮기기에 사람이 충분한가요?
+[11] words=['w-secure', 'w-airway', 'w-turn', 'w-tube'] ans=1
+  cue: 마취과 간호사와: 돌리는 동안 기관 튜브를 누가 잡을지 확인한다.
+    0 Who's got the airway?
+   *1 Who's got the tube during the turn?
+    2 Who has tube, IV lines, and Foley?
+  why: 체위를 바꿀 때 기관 튜브와 기도는 마취과 쪽이 맡아요. 간호사는 그 담당이 누구인지 확인해요. 가운데 문장은 튜브를 돌리는 동안 누가 잡는지를 정확히 묻고, 마지막 문장은 IV와 도뇨관까지 한꺼번에 묻는 질문이라 지금 필요한 범위를 넘어요.
+  ex: Who's got the tube during the turn? / 돌리는 동안 기관 튜브는 누가 잡나요?
+[12] words=['w-pad', 'w-bony', 'w-elbow', 'w-heel', 'w-sacrum'] ans=2
+  cue: 수술 테크와: 수술포를 덮기 전에, 팔꿈치와 발꿈치와 엉치뼈를 하나씩 짚어 패딩을 확인한다.
+    0 Is he padded everywhere?
+    1 Are the bony areas padded?
+   *2 Elbows, heels, sacrum: all padded?
+  why: 압력점은 뼈가 겉으로 도드라진 곳이에요. '다 패딩됐어요?'는 어디를 봤는지 남지 않아요. 이 장면은 부위를 이름으로 하나씩 짚는 상황이라 가장 구체적인 마지막 문장이 맞아요.
+  ex: Elbows, heels, sacrum: all padded? / 팔꿈치, 발꿈치, 엉치뼈 모두 패딩됐나요?
+[13] words=['w-joint', 'w-neutral', 'w-range', 'w-extend'] ans=0
+  cue: 마취과 의사와: 환자의 목과 어깨가 중립 범위 안에 있는지 가볍게 물어 확인한다.
+   *0 Is his neck all right?
+    1 Is his neck in a neutral range?
+    2 Neck and shoulder neutral, no over-extension?
+  why: 수술 중 관절은 자연스러운 중립 범위에 두어요. 이 장면은 목 하나를 가볍게 확인하는 상황이라 짧게 묻는 첫 문장이 맞고, 뒤의 문장은 확인 대상과 기준을 더 구체적으로 짚어 가요.
+  ex: Is his neck all right from where you are? / 거기서 보시기에 목은 괜찮은가요?
+[14] words=['w-reassess', 'w-pressure', 'w-point', 'w-recheck', 'w-pad'] ans=1
+  cue: 순회간호사와: 수술이 길어져, 압력점과 패딩을 지금 다시 보자고 말을 꺼낸다.
+    0 Should we look at him again?
+   *1 Time to recheck pressure points and padding?
+    2 Recheck points, padding, and chart it now?
+  why: 수술이 길어지면 같은 자리가 계속 눌려 상태가 달라질 수 있어서 압력점과 패딩을 다시 봐요. 다시 보는 것은 이 장면의 핵심이라 무엇을 볼지 짚는 가운데 문장이 맞고, 마지막 문장은 기록까지 한꺼번에 얹어요.
+  ex: Time to recheck pressure points and padding? / 압력점과 패딩을 다시 확인할 때 됐나요?
+[15] words=['w-blood', 'w-pressure', 'w-drop', 'w-reposition', 'w-level'] ans=0
+  cue: 마취과 의사와: 자세를 바꾼 직후 혈압이 떨어진 것을 가장 먼저 짧게 알린다.
+   *0 His pressure just dropped.
+    1 Pressure dropped after we repositioned.
+    2 Pressure dropped after the turn: level the table?
+  why: 급한 순간에는 마취과 의사가 가장 먼저 필요한 정보를 짧고 분명하게 알려 줘요. 이 장면은 막 떨어진 사실을 먼저 알리는 상황이라 첫 문장이 맞고, 뒤의 문장은 원인과 요청을 더 얹어요. 수액이나 약은 마취과가 정해요.
+  ex: His pressure just dropped. / 혈압이 방금 떨어졌어요.
+[16] words=['w-leg', 'w-elevate', 'w-concern', 'w-compartment', 'w-syndrome'] ans=2
+  cue: 외과 의사와: 다리를 오래 거상한 것이 마음에 걸려, 걱정을 분명히 꺼낸다.
+    0 His legs have been up a while.
+    1 His legs have been up a while. Any concern?
+   *2 I'm concerned about compartment syndrome.
+  why: 걱정이 있을 때는 돌려 말하지 않고 무엇이 걱정인지를 이름으로 말해야 의사가 판단할 수 있어요. 마지막 문장이 가장 분명하게 위험을 짚어요. 다리를 낮출지는 집도의와 함께 정해요.
+  ex: I'm concerned about compartment syndrome from his leg position. / 다리 자세 때문에 구획증후군이 걱정돼요.
+[17] words=['w-airway', 'w-displace', 'w-sat', 'w-fall'] ans=1
+  cue: 마취과 의사와: 복와위 중 산소포화도가 떨어지는 것을 보고, 기도가 밀린 것 같다고 급하게 알린다.
+    0 Something's wrong with the airway.
+   *1 The tube looks shifted and sats are falling.
+    2 Tube shifted, sats falling. I'm calling for help.
+  why: 산소포화도가 떨어지는 위기에서는 본 것을 짧게 사실로 알려야 마취과가 바로 대응해요. 가운데 문장이 본 것(튜브가 밀림, 수치가 떨어짐)을 정확히 전하고, 첫 문장은 막연하며 마지막은 도움 요청까지 한꺼번에 얹어요.
+  ex: The tube looks shifted and sats are falling. / 튜브가 밀린 것 같고 산소포화도가 떨어지고 있어요.
+[18] words=['w-slide', 'w-edge', 'w-grab', 'w-fall'] ans=2
+  cue: 이송 담당과: 진정된 환자가 가장자리로 미끄러지는 것을 보고, 바로 그쪽을 붙잡으라고 알린다.
+    0 He's moving on the table.
+    1 He's sliding toward the edge.
+   *2 Sliding to the edge. Grab that side now!
+  why: 떨어질 위험이 눈앞에 있을 때는 어디를 어떻게 하라는 말이 있어야 곁의 사람이 바로 움직여요. 마지막 문장이 위험과 행동을 모두 말해요. 앞 문장들은 상황만 말하고 무엇을 해야 하는지가 빠져요.
+  ex: He's sliding toward the edge. Grab that side now! / 가장자리로 미끄러지고 있어요. 그쪽 지금 잡으세요!
+[19] words=['w-arm', 'w-slip', 'w-board', 'w-compress', 'w-reposition'] ans=0
+  cue: 마취과 의사와: 팔이 받침대에서 빠져 눌려 있는 것을 발견하고, 바로 알리면서 자세를 바로잡아도 되는지 묻는다.
+   *0 His arm was pressed.
+    1 His arm slipped and was compressed.
+    2 Arm slipped, compressed. May I reposition it?
+  why: 눌린 것을 발견했을 때는 먼저 짧게 사실을 알려야 마취과가 바로 알 수 있어요. 이 장면은 우선 사실을 알리는 상황이라 가장 짧은 첫 문장이 맞고, 뒤의 문장은 원인과 요청을 더 얹어요. 자세를 바로잡는 일은 팀과 함께 해요.
+  ex: His arm was pressed against the rail. / 팔이 난간에 눌려 있었어요.
+[20] words=['w-logroll', 'w-unit', 'w-spine', 'w-move'] ans=2
+  cue: 정형외과 의사와: 척추 손상이 의심되는 환자를 옮기기 전에, 방법을 같이 맞춘다.
+    0 Let's move him carefully.
+    1 Let's log-roll him as one unit.
+   *2 Log-roll as one unit, head and neck in line.
+  why: 척추 손상이 의심될 때는 몸을 한 덩어리로 굴려 척추가 꺾이지 않게 해요. 마지막 문장은 방법(log-roll)과 머리와 목의 정렬까지 짚어 이 장면에 가장 꼭 맞고, 앞 문장들은 방법이 막연해요.
+  ex: Log-roll as one unit, head and neck in line. / 한 몸으로 통나무 굴리듯, 머리와 목은 일직선으로 해요.
+[0] word='alignment' ko=정렬 words=['w-alignment', 'w-position', 'w-neutral']
+   0 OK  (수술 테크와/me) Let's recheck his alignment before we drape.
+   1 OK  (수술 기록/board) Supine alignment verified before prep and drape.
+   2 BAD (유도 전 환자에게/me) Your spinal alignment will be neutral, with shoulders and hips level on the table.
+       fix: We'll lay you flat and straight on the table and make sure you're comfortable.
+  why: 수술팀끼리는 alignment 한 단어로 척추·어깨·엉덩이의 정렬을 정확하게 말해요. 같은 말도 환자에게는 척추·중립 같은 전문어가 겹치면 낯설어서, 어디가 어떻게 놓이는지 쉬운 말로 풀어 줘야 해요.
+[1] word='safety strap' ko=안전대 words=['w-strap', 'w-snug', 'w-tight']
+   0 BAD (유도 전 환자에게/me) The safety strap will immobilize you across the thighs so you can't move.
+       fix: A soft strap will rest across your legs to keep you safe and steady during surgery.
+   1 OK  (수술 테크와/me) I'll put the safety strap on once his legs are positioned.
+   2 OK  (수술 기록/board) Safety strap applied; skin checked under the strap.
+  why: 수술팀끼리는 safety strap을 위치와 조임으로 말하면 충분해요. 환자에게 '움직이지 못하게 한다'고 풀어 말하면 갇힌다는 느낌을 주니, 안전을 위한 부드러운 띠라고 전하는 말이 맞아요.
+[2] word='brachial plexus' ko=상완신경총 words=['w-plexus', 'w-protect', 'w-stretch']
+   0 OK  (순회간호사와/me) Keep the arm board angle down to protect the brachial plexus.
+   1 BAD (유도 전 환자에게/me) We're protecting your brachial plexus from stretch by limiting arm abduction.
+       fix: We'll rest your arm so the nerves in your shoulder don't get pulled.
+   2 OK  (수술 기록/board) Arm board angle checked; brachial plexus protected from stretch.
+  why: brachial plexus와 abduction은 팀끼리의 정확한 해부학 용어예요. 환자에게는 풀이 없는 전문어라서 알아듣기 어렵고, 어깨 신경이 당기지 않게 팔을 놓는다고 말해야 해요.
+[3] word='pressure points' ko=압력점 words=['w-pressure', 'w-point', 'w-pad']
+   0 BAD (유도 전 환자에게/me) Your pressure points are at risk of injury from the mattress.
+       fix: We'll cushion your heels and any bony spots so nothing presses on them.
+   1 OK  (수술 테크와/me) Let's pad the pressure points before the drapes go on.
+   2 OK  (수술 기록/board) Pressure points padded and heels floated off the mattress.
+  why: pressure points는 팀이 압력이 몰리는 곳을 짚는 말이에요. 환자에게 'at risk of injury'라고 하면 겁만 주니, 어디를 어떻게 받쳐 주는지 쉬운 말로 알려 줘요.
+[4] word='count' ko=구령 words=['w-count', 'w-roll', 'w-ready']
+   0 OK  (순회간호사와/me) Let's agree who calls the count before we roll him.
+   1 OK  (수술팀 전체에게/me) Wait for the count, then we all roll together.
+   2 BAD (유도 전 환자에게/me) On the count, we'll roll you once your airway and lines are secured.
+       fix: We'll turn you together, slowly, and I'll tell you before we start.
+  why: count는 여럿이 동시에 움직이려고 박자를 맞추는 말이에요. 팀끼리는 누가 구령을 붙일지 정해 두면 돼요. 환자에게는 기도·라인 같은 말이 낯설고 불안하니, 천천히 함께 돌린다고 쉬운 말로 전해요.
+[5] word='recheck' ko=다시 확인하다 words=['w-recheck', 'w-position', 'w-alignment']
+   0 OK  (순회간호사와/me) Now that he's asleep, let's recheck his position.
+   1 BAD (유도 전 환자에게/me) After induction we'll recheck your positioning for any shift in alignment.
+       fix: Once you're asleep, we'll check again that you're lying comfortably and safely.
+   2 OK  (수술 기록/board) Position recheck done after induction; arms padded and neutral.
+  why: recheck는 유도 뒤에 자세를 다시 보는 팀의 확인이에요. 환자에게 shift나 alignment 같은 말을 쓰면 낯설어요. 잠든 뒤에도 다시 살펴 편하고 안전하게 해 둔다고 전해요.
+[6] word='prone' ko=복와위의 words=['w-prone', 'w-flip', 'w-ready']
+   0 OK  (마취과 의사와/me) We'll turn him prone once you say the airway is secure.
+   1 BAD (유도 전 환자에게/me) Prone positioning carries a risk of pressure injury and vision loss.
+       fix: After you're asleep, we'll turn you onto your stomach and cushion your face and eyes carefully.
+   2 OK  (수술 기록/board) Placed prone with chest rolls; face and eyes padded.
+  why: prone은 팀끼리의 정확한 체위 용어예요. 환자에게 위험을 나열하듯 말하면 겁이 나요. 어떻게 돌리고 얼굴과 눈을 어떻게 받치는지를 쉬운 말로 전해요.
+[7] word='peroneal nerve' ko=비골신경 words=['w-peroneal', 'w-nerve', 'w-watch', 'w-stirrup']
+   0 OK  (수술 테크와/me) Watch the peroneal nerve where the leg meets the stirrup post.
+   1 OK  (수술 기록/board) Peroneal nerve padded at both stirrup posts; no pressure noted.
+   2 BAD (유도 전 환자에게/me) The stirrup could compress your peroneal nerve and cause foot drop.
+       fix: We'll cushion the outside of your knee so nothing presses on the nerve there.
+  why: peroneal nerve는 팀끼리 압박 부위를 가리킬 때 쓰는 정확한 말이에요. 환자에게 'foot drop' 같은 결과를 먼저 말하면 겁만 커져요. 어디를 어떻게 받치는지를 쉬운 말로 알려 줘요.
+[8] word='down arm' ko=아래쪽 팔 words=['w-down', 'w-arm', 'w-compress', 'w-support']
+   0 BAD (유도 전 환자에게/me) Your down arm is at risk of compression, so we'll monitor it for nerve injury.
+       fix: We'll rest your lower arm on a soft support so it doesn't get pressed.
+   1 OK  (순회간호사와/me) Is the down arm supported and free of pressure?
+   2 OK  (수술 기록/board) Down arm padded and supported on a board; no compression.
+  why: down arm은 측와위에서 침대 쪽으로 눌리는 팔을 가리키는 팀의 말이에요. 환자에게 nerve injury 위험을 먼저 말하면 불안만 커져서, 팔을 어떻게 받치는지를 쉬운 말로 전해요.
+[9] word='Trendelenburg' ko=트렌델렌버그 words=['w-tilt', 'w-table', 'w-slide']
+   0 OK  (순회간호사와/me) Before we go steep Trendelenburg, is he secured on the table?
+   1 OK  (수술 기록/board) Placed in steep Trendelenburg with anti-slip pad and padded shoulder braces.
+   2 BAD (유도 전 환자에게/me) We'll place you in steep Trendelenburg and tilt the table down.
+       fix: We'll tilt the table so your head is lower than your feet; you'll be asleep and well supported.
+  why: Trendelenburg는 머리를 발보다 낮추는 체위의 이름이에요. 팀끼리는 이 한 단어면 돼요. 환자에게는 이름만 말하면 무슨 일이 생기는지 모르니, 몸이 어떻게 놓이는지 풀어서 전해요.
+[10] word='bariatric' ko=고체중 환자용의 words=['w-bariatric', 'w-support', 'w-staff']
+   0 BAD (유도 전 환자에게/me) As a bariatric patient, you need special equipment, so we'll bring extra staff.
+       fix: We'll bring extra people and equipment made for your size to keep you safe.
+   1 OK  (순회간호사와/me) We need bariatric-rated supports and extra hands before we move him.
+   2 OK  (수술 기록/board) Bariatric equipment and extra staff confirmed before positioning.
+  why: bariatric은 체중이 많이 나가는 환자를 위한 장비·인력을 가리키는 팀의 말이에요. 환자 본인에게 분류하듯 말하면 부끄럽게 느낄 수 있어서, 안전을 위해 필요한 준비라고 쉬운 말로 전해요.
+[11] word='ET tube' ko=기관 튜브 words=['w-tube', 'w-turn', 'w-airway']
+   0 OK  (마취과 간호사와/me) Are you holding the ET tube during the turn?
+   1 BAD (유도 전 환자에게/me) Once you're out, we'll turn you with the ET tube taped in place.
+       fix: While you're asleep, we'll turn you carefully and keep your breathing tube steady.
+   2 OK  (수술 기록/board) ET tube secured and lines checked before and after the turn.
+  why: ET tube는 팀끼리 쓰는 약어예요. 환자에게는 breathing tube라고 풀어 쓰고, 잠든 뒤 어떻게 돌리는지도 쉬운 말로 전해요.
+[12] word='bony prominence' ko=뼈 돌출부 words=['w-bony', 'w-prominence', 'w-pad']
+   0 OK  (수술 테크와/me) Did we pad every bony prominence before the drapes?
+   1 OK  (수술 기록/board) Bony prominences padded; skin intact at start of case.
+   2 BAD (유도 전 환자에게/me) Your bony prominences make you prone to pressure injury, so we'll pad them.
+       fix: We'll add soft cushions under your hips and heels so nothing presses on your skin.
+  why: bony prominence는 팀끼리 압력이 몰리는 부위를 가리키는 말이에요. 환자에게 '상처 입기 쉽다'고 하면 몸을 탓하는 말로 들릴 수 있어서, 어디를 받쳐 주는지를 쉬운 말로 전해요.
+[13] word='neutral' ko=중립 words=['w-neutral', 'w-joint', 'w-range']
+   0 BAD (유도 전 환자에게/me) Your cervical spine and shoulders will be neutral and not hyperextended.
+       fix: We'll keep your neck and shoulders comfortably straight, with nothing stretched.
+   1 OK  (마취과 의사와/me) Is his neck still in a neutral range from where you are?
+   2 OK  (수술 기록/board) Joints kept neutral; no over-extension noted at shoulder or neck.
+  why: neutral은 관절이 꺾이거나 늘어나지 않은 자연스러운 위치를 가리키는 팀의 말이에요. 환자에게 cervical spine이나 hyperextended 같은 말을 쓰면 알아듣기 어려워서, 편하게 곧게 둔다고 풀어 줘요.
+[14] word='recheck' ko=다시 확인하다 words=['w-recheck', 'w-pressure', 'w-point', 'w-redness']
+   0 OK  (순회간호사와/me) It's been a while, so let's recheck his pressure points.
+   1 BAD (회복실의 환자에게/me) We rechecked your pressure points and found redness over the sacrum.
+       fix: We looked at your skin again during surgery and saw some redness; we've noted it so we can keep an eye on it.
+   2 OK  (수술 기록/board) Position recheck done; redness at sacrum, padding adjusted.
+  why: recheck는 오래 걸리는 수술 중 팀이 압력점을 다시 보는 확인이에요. 환자에게는 sacrum 같은 전문어와 결과만 던지면 불안해요. 무엇을 봤고 어떻게 지켜볼지를 쉬운 말로 이어서 알려 줘요.
+[15] word='blood pressure' ko=혈압 words=['w-blood', 'w-pressure', 'w-drop', 'w-change']
+   0 BAD (위기 중 마취과 의사에게/me) Doctor, blood pressure is the force against the vessel walls, and his has dropped.
+       fix: His blood pressure dropped right after the position change.
+   1 OK  (마취과 의사와/me) His blood pressure dropped right after the position change.
+   2 OK  (수술 기록/board) Blood pressure dropped after position change; anesthesia notified, table leveled.
+  why: 위기 순간에 마취과 의사에게는 혈압이 무엇인지 설명할 필요가 없어요. 필요한 사실만 짧게 말해야 해요. 설명이 길면 가장 중요한 정보가 늦게 전해져요.
+[16] word='compartment syndrome' ko=구획증후군 words=['w-compartment', 'w-syndrome', 'w-concern']
+   0 OK  (외과 의사와/me) I'm concerned about compartment syndrome. Can we lower his legs?
+   1 BAD (위기 중 외과 의사에게/me) Doctor, compartment syndrome means pressure builds inside a muscle compartment, and I think that's happening.
+       fix: I'm concerned about compartment syndrome. Can we lower his legs?
+   2 OK  (수술 기록/board) Calves checked; concern for compartment syndrome raised with surgeon.
+  why: 외과 의사에게 compartment syndrome을 길게 설명하면 시간만 쓰고 요청이 흐려져요. 우려하는 것과 원하는 조치를 짧게 함께 말하는 것이 맞아요. 진단은 의사가 해요.
+[17] word='sats' ko=산소포화도 words=['w-sat', 'w-fall', 'w-airway']
+   0 OK  (마취과 의사와/me) His sats are falling and the tube looks shifted.
+   1 OK  (수술 기록/board) Sats fell after the tube shifted; anesthesia managing the airway.
+   2 BAD (위기 중 마취과 의사에게/me) Doctor, sats means oxygen saturation, and his sats are falling.
+       fix: His sats are falling and the tube looks shifted.
+  why: sats는 팀끼리 산소포화도를 부르는 말이라 마취과 의사에게 풀어 줄 필요가 없어요. 위기에서는 필요한 사실만 짧게 말해야 해요. 기도 처치는 마취과가 해요.
+[18] word='firm hold' ko=확실한 붙잡기 words=['w-firm', 'w-hold', 'w-transfer']
+   0 BAD (위기 중 이송 담당에게/me) A firm hold means everyone grips the sheet securely and the bed stays locked, so please do that now.
+       fix: Get a firm hold. He's sliding.
+   1 OK  (이송 담당과/me) Everybody needs a firm hold before we transfer him.
+   2 OK  (수술 기록/board) Bed and table locked; firm hold kept on patient during transfer.
+  why: firm hold는 옮길 때 모두가 확실히 잡는다는 말이에요. 환자가 미끄러지는 순간에 길게 풀어 말하면 그 사이에 떨어질 수 있어서, 짧게 말해 바로 움직이게 해요.
+[19] word='compressed' ko=눌린 words=['w-compress', 'w-arm', 'w-rail']
+   0 OK  (마취과 의사와/me) His arm was compressed against the rail.
+   1 BAD (위기 중 마취과 의사에게/me) Doctor, compressed means pressure stayed on his arm for a while, and that can hurt the nerve.
+       fix: His arm was compressed. I'm moving it now.
+   2 OK  (수술 기록/board) Right arm found compressed against rail; repositioned and nerve checks planned.
+  why: compressed는 팀끼리 눌림을 말하는 정확한 단어라 마취과 의사에게 뜻을 풀 필요가 없어요. 발견했을 때는 사실과 하려는 일만 짧게 말해요.
+[20] word='log-roll' ko=통나무 굴리기 words=['w-logroll', 'w-unit', 'w-spine']
+   0 OK  (정형외과 의사와/me) We'll log-roll him together to keep his spine in line.
+   1 OK  (수술 기록/board) Log-roll as one unit with spine kept in line.
+   2 BAD (깨어 있는 환자에게/me) We'll log-roll you now as one unit to protect your spine.
+       fix: We'll turn you slowly together, like one piece, to keep your back straight.
+  why: log-roll은 팀끼리 척추를 지키며 돌리는 방법을 가리키는 말이에요. 환자에게는 처음 듣는 말이라 어떻게 움직일지를 쉬운 말로 풀어 줘요.
+[0] who=순회간호사와 · 드레이프 전 정렬 확인 words=['w-check', 'w-alignment', 'w-drape']
+  before=['', "He looks fine to me, so let's drape.", '']
+  ko: 먼저 정렬을 확인하고 나서 수술포를 덮을게요
+   * Let's check his alignment first, then we'll drape.  -- 수술포를 덮으면 몸이 가려져 정렬을 다시 보기 어렵다. 덮기 전에 확인하자는 순서가 안전하다.
+     He looks fine to me, so let's drape.  -- 눈대중만으로 확인을 건너뛴다. 어느 부위를 봤는지가 팀에 남지 않는다.
+     We can fix his alignment after we drape.  -- 덮은 뒤에는 몸이 가려져 정렬을 바로잡기 어려워진다. 확인 시점을 뒤로 미룬다.
+  why: 체위는 수술포를 덮기 전에 팀이 함께 확인하는 것이 일반적인 실무예요. 덮고 나면 몸이 가려지므로 확인을 앞으로 당겨 말해요.
+[1] who=수술 테크와 · 안전대 조임 확인 words=['w-strap', 'w-snug', 'w-tight', 'w-slip']
+  before=['', "Pull it as tight as it goes, he can't slip.", '']
+  ko: 꼭 맞게 채우고 손가락이 들어가는지 확인해 볼게요
+     Leave it loose so he's comfortable.  -- 헐겁게 두면 편해 보이지만 환자가 미끄러지거나 몸이 움직일 수 있다.
+   * Let's make it snug, then check we can slip fingers under it.  -- 꼭 맞게 채운 뒤 손가락이 들어가는지로 조임을 확인한다. 헐겁지도 너무 조이지도 않게 점검하는 방법이다.
+     Pull it as tight as it goes, he can't slip.  -- 최대한 조이는 것을 안전으로 여긴다. 피부와 혈류에 부담이 갈 수 있다.
+  why: 안전대는 헐겁지 않으면서도 지나치게 조이지 않아야 해요. 조임을 어떻게 확인하는지(손가락이 들어가는지)는 기관 정책을 따라요.
+[2] who=순회간호사와 · 팔 받침대 점검 words=['w-arm', 'w-angle', 'w-board', 'w-palm']
+  before=['', "The arm is fine out there, we'll look later.", '']
+  ko: 지금 팔 받침대 각도와 손 위치를 확인할게요
+     The arm is fine out there, we'll look later.  -- 나중에 보겠다고 미룬다. 어긋난 채 시간이 흐를 수 있다.
+     Just tape the arm down so it stays put.  -- 테이프로 고정하는 것은 각도 점검이 아니다. 각도가 틀린 채로 굳어질 수 있다.
+   * Let's check the arm board angle and the hand position now.  -- 팔을 올리자마자 각도와 손 자세를 보자는 말이다. 확인 시점이 앞이라 안전하다.
+  why: 팔은 받침대에 올린 직후 각도와 손 방향을 함께 확인하는 것이 좋아요. 정확한 한계와 손바닥 방향은 기관 지침과 수술팀의 판단을 따라요.
+[3] who=수술 테크와 · 발꿈치 띄우기 words=['w-pillow', 'w-calf', 'w-heel', 'w-pressure']
+  before=['', 'Put the pillow right under his heels.', '']
+  ko: 발꿈치가 뜨도록 베개를 종아리 밑에 받칠게요
+     Let's pad the heels and lay them on the mattress.  -- 패딩을 해도 발꿈치가 매트리스에 닿아 있으면 눌림이 이어진다.
+   * Let's put the pillow under the calves so the heels float.  -- 베개를 종아리 밑에 받쳐 발꿈치가 떠 있게 한다. 발꿈치 압력을 줄이는 방법이다.
+     Put the pillow right under his heels.  -- 발꿈치 밑에 베개를 괴면 발꿈치가 그대로 눌린다.
+  why: 발꿈치를 띄우려면 종아리 밑을 받쳐요. 발꿈치 자체를 받치거나 매트리스에 두면 같은 자리가 계속 눌려요.
+[4] who=순회간호사와 · 체위 변경 전 역할 확인 words=['w-airway', 'w-line', 'w-move', 'w-roll']
+  before=['', "We'll just roll him and sort out roles as we go.", '']
+  ko: 돌리기 전에 기도랑 라인을 누가 맡는지 정해요
+     We'll just roll him and sort out roles as we go.  -- 움직이면서 역할을 정하자는 말이다. 가장 위험한 순간에 담당이 비는 사람이 생길 수 있다.
+     Everyone knows their jobs, so let's roll.  -- 알 것이라 넘겨 버려서 실제로 누가 맡았는지 확인되지 않는다.
+   * Let's agree who has the airway and the lines before we roll.  -- 돌리기 전에 기도와 라인 담당을 정한다. 움직이는 순간에 빠지는 것이 없게 한다.
+  why: 체위를 바꿀 때는 움직이기 전에 기도·라인·도뇨관 담당을 소리 내어 정해요. 기도는 마취과가 맡는 것이 일반적이라, 간호사는 그 담당이 누구인지를 확인해요.
+[5] who=순회간호사와 · 유도 직후 확인 words=['w-asleep', 'w-recheck', 'w-shift']
+  before=['', "He's asleep, so the position can't have changed.", '']
+  ko: 이제 잠드셨으니 밀린 게 없는지 다시 확인해요
+   * He's asleep now, so let's recheck that nothing shifted.  -- 잠든 뒤에는 환자가 스스로 고칠 수 없으니 팀이 다시 본다. 유도 직후 확인이다.
+     We checked before induction, so we can skip it.  -- 유도 전에 본 것으로 충분하다고 여긴다. 유도 중에 달라졌을 수 있다.
+     He's asleep, so the position can't have changed.  -- 잠들었으니 그대로일 것이라고 단정한다. 유도 중에 밀렸을 가능성을 놓친다.
+  why: 마취가 들어가면 근육이 풀려 자세가 달라질 수 있어서 유도 뒤에 다시 확인하는 것이 실무예요.
+[6] who=마취과 의사와 · 복와위 전 준비 words=['w-flip', 'w-prone', 'w-position', 'w-roll']
+  before=['', "We're ready, so I'll flip him now.", '']
+  ko: 롤은 준비됐어요. 준비되시면 말씀해 주세요, 그때 뒤집을게요
+     We're ready, so I'll flip him now.  -- 마취과의 신호 없이 혼자 시작한다. 기도 관리 중인 사람과 박자가 어긋난다.
+     We're ready, so you can finish later.  -- 마취과가 하던 일을 나중으로 미루게 한다. 뒤집는 순간의 기도 준비를 건너뛰게 만든다.
+   * The rolls are set. Tell us when you're ready, then we'll flip.  -- 준비가 끝났음을 알리되 마취과가 신호를 줄 때까지 기다린다. 기도를 맡은 사람의 준비를 존중한다.
+  why: 체위를 바꾸는 순간에는 기도를 맡은 마취과가 신호를 주도록 맞춰요. 간호사는 준비 상태를 알리고 신호를 기다려요.
+[7] who=수술 테크와 · 다리 거치 words=['w-raise', 'w-leg', 'w-stirrup', 'w-hip', 'w-protect']
+  before=['', 'Just lift one leg, then the other.', '']
+  ko: 고관절을 보호하려고 양쪽 다리를 함께 올릴게요
+   * Let's raise both legs together to protect his hips.  -- 두 다리를 같이 올려 고관절이 틀어지지 않게 한다. 쇄석위에서 흔히 지키는 방법이다.
+     Let's lift both legs as high as they'll go.  -- 높이만 앞세운다. 다리와 고관절이 편안한 범위를 넘을 수 있다.
+     Just lift one leg, then the other.  -- 한쪽씩 올리면 올리는 사이 고관절이 한쪽으로 틀어질 수 있다.
+  why: 쇄석위에서 다리는 두 다리를 함께 올리고 함께 내리는 것이 일반적이에요. 높이와 각도는 기관 정책과 집도의의 필요에 맞춰요.
+[8] who=순회간호사와 · 측와위 고정 words=['w-secure', 'w-bag', 'w-check', 'w-pressure', 'w-point']
+  before=['', 'The bean bag is firm, so the pressure points are fine.', '']
+  ko: 빈백을 고정하고 나서 압력점을 확인해요
+     The bean bag is firm, so the pressure points are fine.  -- 빈백이 단단하면 압력점도 괜찮다고 단정한다. 눌린 곳이 있어도 놓친다.
+   * Let's secure the bean bag, then check the pressure points.  -- 빈백으로 고정한 뒤 압력점을 직접 확인한다. 고정과 점검을 순서대로 한다.
+     Let's secure the bean bag and skip the recheck.  -- 고정한 뒤의 점검을 빼 버린다. 고정하는 과정에서 눌린 곳이 생겨도 놓친다.
+  why: 측와위에서는 빈백으로 고정한 다음에도 압력점과 팔의 지지를 다시 눈으로 확인해요.
+[9] who=순회간호사와 · 트렌델렌버그 전 확인 words=['w-confirm', 'w-slip', 'w-pad', 'w-tilt']
+  before=['', "He's strapped in, so we can tilt him as far as we like.", '']
+  ko: 미끄럼 방지 패드를 확인하고, 집도의가 원하는 대로 기울일게요
+   * Let's confirm the anti-slip pad is under him, then tilt as the surgeon asks.  -- 미끄럼 방지 패드를 확인하고 집도의가 원하는 만큼 기울인다. 기울이는 정도는 집도의와 함께 정한다.
+     Let's tilt first and watch to see if he slides.  -- 미끄러지는지 보면서 기울이면 이미 미끄러진 뒤에야 알게 된다.
+     He's strapped in, so we can tilt him as far as we like.  -- 띠만 믿고 임의로 기울인다. 기울이는 정도는 집도의와 정할 일이고, 어깨 쪽으로 미끄러질 수 있다.
+  why: 가파른 트렌델렌버그 전에는 미끄럼 방지 패드와 어깨 지지를 확인해요. 기울이는 정도와 시점은 집도의·마취과와 함께 정해요.
+[10] who=순회간호사와 · 체구가 큰 환자 이동 전 words=['w-staff', 'w-bariatric', 'w-distribute', 'w-weight']
+  before=['', "The usual crew can handle him, so let's move.", '']
+  ko: 옮기기 전에 인력과 정격 장비를 더 확보할게요
+     The usual crew can handle him, so let's move.  -- 평소 인원으로 충분하다고 단정한다. 사람이 모자라면 환자가 떨어지거나 팀이 다친다.
+     Let's move him first and call for help if needed.  -- 도움을 필요한 뒤에 부르면 이미 이동 중에 위험이 생긴다.
+   * Let's get extra staff and rated equipment before we move him.  -- 사람과 정격 장비를 더 확보한 뒤 옮긴다. 환자도 팀도 다치지 않게 한다.
+  why: 체중이 많이 나가는 환자는 이동 전에 인력과 장비를 먼저 갖춰요. 얼마나 필요한지는 기관 정책과 장비 사용 설명을 따라요.
+[11] who=마취과 간호사와 · 체위 변경 중 기도 words=['w-airway', 'w-tube', 'w-turn']
+  before=['', "I'll hold the tube myself during the turn.", '']
+  ko: 돌리는 동안 튜브와 기도를 잡고 계신가요
+     The tube will be fine, so just turn him.  -- 튜브가 괜찮을 것이라 단정한다. 돌리는 동안 가장 빠지기 쉬운 것이 튜브다.
+   * Are you holding the tube and airway during the turn?  -- 기관 튜브와 기도를 누가 잡는지 묻는다. 기도는 마취과 쪽 일이고 간호사는 담당을 확인한다.
+     I'll hold the tube myself during the turn.  -- 기관 튜브를 임의로 맡겠다고 한다. 기도 관리는 마취과의 몫이다.
+  why: 체위를 바꿀 때 기도와 기관 튜브는 마취과 쪽이 맡아요. 간호사는 누가 잡는지를 소리 내어 확인해요.
+[12] who=수술 테크와 · 압력점 패딩 words=['w-pad', 'w-elbow', 'w-heel', 'w-sacrum', 'w-stay']
+  before=['', "I padded him already, so we're done.", '']
+  ko: 뼈가 튀어나온 곳을 패딩하고 제자리에 있는지 확인해요
+   * Let's pad each bony point, then check the padding stays in place.  -- 패딩을 한 뒤 제자리에 있는지 다시 본다. 눌림이 생기는 곳을 계속 지킨다.
+     I padded him already, so we're done.  -- 한 번 했으니 끝났다고 여긴다. 자세를 잡는 동안 패딩이 밀릴 수 있다.
+     Let's pad only where we can reach.  -- 닿는 곳만 하면 손이 닿지 않는 압력점이 비어 있게 된다.
+  why: 패딩은 한 번 대는 것으로 끝나지 않고, 자세를 잡은 뒤에도 제자리에 있는지 확인해요.
+[13] who=마취과 의사와 · 팔 늘어짐 방지 words=['w-support', 'w-limb', 'w-hang', 'w-joint']
+  before=['', "Let the arm hang off the table, it's fine.", '']
+  ko: 팔이 수술대 밖으로 늘어지지 않게 받칠게요
+     I'll tuck the arm under him so it stays put.  -- 팔을 몸 밑에 끼우면 눌려서 오히려 신경 압박이 생길 수 있다.
+   * I'll support his arm so it doesn't hang off the table.  -- 팔을 받쳐서 수술대 밖으로 늘어지지 않게 한다. 간호사가 직접 할 수 있는 지지다.
+     Let the arm hang off the table, it's fine.  -- 팔이 늘어져도 괜찮다고 한다. 어깨와 신경에 당김이 간다.
+  why: 팔이나 다리는 수술대 밖으로 늘어지지 않게 받쳐요. 수술 중 팔의 위치를 바꾸는 일은 집도의·마취과와 함께 정해요.
+[14] who=순회간호사와 · 장시간 수술 중 점검 기록 words=['w-document', 'w-record', 'w-correct', 'w-redness']
+  before=['', "Nothing changed, so there's nothing to record.", '']
+  ko: 무엇을 확인했고 누가 확인했는지 기록할게요
+     Nothing changed, so there's nothing to record.  -- 변화가 없으면 기록할 것이 없다고 여긴다. 확인했다는 사실 자체가 남지 않는다.
+     I'll record it at the end of the case.  -- 끝나고 몰아서 쓰면 중간에 본 것이 흐려지고 확인 시점이 남지 않는다.
+   * I'll record what we checked and who checked it.  -- 무엇을 봤고 누가 봤는지를 남긴다. 나중에 같은 정보를 이어받을 수 있다.
+  why: 재점검은 한 일을 바로 기록으로 남겨야 이어받는 사람이 알 수 있어요. 기록 양식과 항목은 기관 정책을 따라요.
+[15] who=마취과 의사와 · 체위 변경 직후 words=['w-grab', 'w-fluid', 'w-anesthesia', 'w-drop']
+  before=['', "I'll start a fluid bolus now, don't worry about it.", '']
+  ko: 자세를 바꾸자마자 혈압이 떨어졌어요. 제가 뭘 도울까요?
+     His pressure dropped, but it'll probably come back.  -- 곧 오를 것이라고 안심시킨다. 마취과가 바로 대응해야 할 일을 늦춘다.
+     I'll start a fluid bolus now, don't worry about it.  -- 수액 처치를 마취과와 상의 없이 시작하겠다고 한다. 혈압 처치는 마취과의 몫이다.
+   * His pressure dropped right after the turn. What do you need from me?  -- 사실을 알리고 무엇을 도울지 묻는다. 수액이나 약 같은 처치는 마취과가 정한다.
+  why: 체위를 바꾼 뒤 혈압이 떨어지면 먼저 사실을 알리고 도울 일을 물어요. 수액이나 승압제 같은 처치는 마취과가 결정해요.
+[16] who=외과 의사와 · 쇄석위 오래 유지 words=['w-lower', 'w-leg', 'w-worry', 'w-concern']
+  before=['', "I'm lowering his legs now, I'll tell you after.", '']
+  ko: 다리를 오랫동안 올려 두었어요. 낮춰도 될까요?
+   * His legs have been up a long time. Can we lower them?  -- 걱정을 사실로 알리고 낮출 수 있는지 묻는다. 수술 중 다리를 낮추는 일은 집도의와 함께 정한다.
+     I'm lowering his legs now, I'll tell you after.  -- 집도의 허락 없이 다리를 내리겠다고 한다. 수술 중 체위 변경은 집도의·마취과와 정한다.
+     His legs have been up a while, but he's probably fine.  -- 괜찮을 것이라고 넘긴다. 구획증후군은 조기에 말해야 하는 위험이다.
+  why: 다리를 오래 들어 둔 것이 걱정되면 사실과 걱정을 집도의에게 알리고 어떻게 할지 함께 정해요. 간호사가 먼저 낮추겠다고 하는 말은 맞지 않아요.
+[17] who=마취과 의사와 · 복와위 중 산소포화도 저하 words=['w-tube', 'w-displace', 'w-sat', 'w-lose']
+  before=['', "I'll pull the tube and reseat it myself.", '']
+  ko: 튜브가 밀린 것 같고 산소포화도가 떨어지고 있어요. 뭐가 필요하세요?
+     Sats are low, so let's finish this step first.  -- 하던 일을 끝낸 뒤로 미룬다. 위기에서는 즉시 알려야 한다.
+   * The tube looks shifted and sats are falling. What do you need?  -- 본 것을 사실대로 알리고 무엇이 필요한지 묻는다. 튜브 처치는 마취과가 한다.
+     I'll pull the tube and reseat it myself.  -- 간호사가 기관 튜브를 직접 다루겠다고 한다. 기도 처치는 마취과의 몫이다.
+  why: 복와위에서 튜브가 밀리고 산소포화도가 떨어지면 마취과에 바로 알리고 도울 일을 물어요. 기도 처치와 앙와위로 돌릴지는 마취과가 결정해요.
+[18] who=이송 담당과 · 환자 이동 words=['w-lock', 'w-transfer', 'w-firm', 'w-hold', 'w-fall']
+  before=['', "He'll be fine, so just slide him over.", '']
+  ko: 먼저 침대를 잠그고 다들 확실히 잡은 뒤에 옮겨요
+     He'll be fine, so just slide him over.  -- 괜찮을 것이라고 넘기고 서둘러 민다. 떨어질 위험을 막는 준비가 없다.
+     Let's move him fast and lock up afterwards.  -- 잠금을 나중으로 미룬다. 바퀴가 풀린 채 옮기면 침대가 밀려 환자가 떨어질 수 있다.
+   * Lock the bed first, and everyone take a firm hold before we move.  -- 바퀴를 잠그고 모두가 확실히 잡은 뒤 옮긴다. 떨어질 위험을 먼저 막는다.
+  why: 옮기기 전에 바퀴를 잠그고 모두가 잡을 자세를 갖춰요. 이동 방법은 기관 정책을 따라요.
+[19] who=마취과 의사와 · 팔 눌림 발견 words=['w-arm', 'w-slip', 'w-board', 'w-document', 'w-reposition']
+  before=['', "It's nothing, I'll just move it and carry on.", '']
+  ko: 팔이 받침대에서 빠졌어요. 자세를 다시 잡고 기록할게요
+     His arm slipped, but arms are tough. I'll recheck at closing.  -- 괜찮을 것이라 믿고 확인을 마지막으로 미룬다. 신경 손상은 빨리 확인해야 한다.
+   * His arm slipped off the board. I'm repositioning it and will document it.  -- 일어난 일을 알리고 바로잡으며 기록하겠다고 한다. 팀이 신경 확인을 이어갈 수 있다.
+     It's nothing, I'll just move it and carry on.  -- 별일 아니라며 넘긴다. 눌렸던 사실이 팀과 기록에 남지 않는다.
+  why: 팔이 눌린 것을 발견하면 바로 알리고 자세를 바로잡고 기록해요. 이후 신경 확인은 팀의 판단과 기관 절차를 따라요.
+[20] who=정형외과 의사와 · 척추 손상 의심 환자 이동 words=['w-count', 'w-move', 'w-spine']
+  before=['', "Just roll him over quickly, we'll sort it out after.", '']
+  ko: 옮기기 전에 누가 구령을 붙이고 누가 머리를 잡을지 정해요
+   * Before we move him, who's calling the count and who has the head?  -- 움직이기 전에 구령과 머리 담당을 정한다. 척추를 지키는 데 필요한 역할을 먼저 확인한다.
+     Just roll him over quickly, we'll sort it out after.  -- 서둘러 굴리고 나중에 정리하자고 한다. 척추 손상이 의심되는 환자에게 맞지 않는다.
+     He's probably fine, so let's turn him like normal.  -- 손상이 의심되는데 평소처럼 돌린다. 척추를 일직선으로 지키지 못한다.
+  why: 척추 손상이 의심될 때는 움직이기 전에 누가 구령을 붙이고 누가 머리를 잡는지를 정해요. 구체적인 방법은 기관 정책과 정형외과의 지시를 따라요.
