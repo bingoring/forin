@@ -13,13 +13,19 @@
                16.3 decoy, 빈칸 16.3·18.0·16.4, 16.4 en(`once it's out`의 it이 튜브·불 둘로 읽힘), 18.1 ko(why의 「공기 중 산소는 남아서」와 어긋남 — w-starve exKo도)
   리뷰 2 NIT   사실문 20.1②·15.1①·11.3②, order 20 줄 3 `any of those`
   seed  tagline 19(리뷰 2 MEDIUM (가)안 — 학습자의 order 줄 1·19.3을 먼저 말함, DECISIONS 2026-12-03 기준) → seed-or-surgical-fire-r2.yaml
-메인 세션이 쓴 값(재확인 대상):
-  order 6·7·1·8·9·16·20의 새 줄 ko(줄 ko는 순서 카드에 그리지 않음 — SentPrompt.tsx OrderPrompt), order 6·9 why, 16.4 why
+메인 세션이 쓴 값(Opus 재확인, RECHECK-opus-b11.md):
+  order 6·7·1·8·9·16·20의 새 줄 ko(줄 ko는 순서 카드에 그리지 않음 — SentPrompt.tsx OrderPrompt), order 6·9 why, 16.4 why — 통과,
+  order 9 줄 2 ko·why만 「그게 준비됐으니」 → 「그게 준비되면」(줄 1은 쓰자고 정하는 말, 재확인 LOW)
+  tagline 19는 오너가 승인한 seed를 바꾼 것이라 결과 검토 「정할 것」에 올림(재확인 — DECISIONS 2026-12-03의 「고칠 범위는 오너가 정함」)
+재확인으로 더 고친 것(둔 이유가 서지 않음 — 재확인자 값): 19.1 decoy `in the hall` → `by phone`(조립하면 도움 요청이 빠진 지시, 리뷰어 값 `and call for lunch`는
+  위기 장면의 우스개라 받지 않음), 7.3 `Can you check under the patient's back for any pooling?`(멸균 상태의 스크럽이 환자 등 아래를 직접 볼 수 없음 —
+  같은 상황 slider·swap과 맞춤, ko·tag·why·오답①), NIT 16.4 ko 「빼시면」(튜브 제거는 마취과 몫)
 그대로 둔 것:
-  19.1 decoy `in the hall`(리뷰 2 LOW) — 조립해도 경보를 울리는 행동이 남아 처치를 대신하지 않고, 리뷰어 값 `and call for lunch`는 위기 장면에 장면과 동떨어진 우스개를 더함(실패 7)
-  7.3 역할·3.3과 order 3 줄 3 `I set it down`(리뷰 1 LOW) — 스크럽이 눈으로 보는 것·「저부터」로 읽혀 약하고, en을 바꾸면 v46 필드를 다시 써야 함
-  나머지 장면과 동떨어진 decoy 16곳(리뷰 1 묶음) — 묶음 10과 같이 OR 전 주제 일괄 정비로 넘김
-  16.2 오답①(묻는 항목 바꿈, 리뷰어도 대안 없음·해 없음), order 20 줄 1의 tagline 되풀이(리뷰어 「둬도 됨」), NIT 6.4 ko 직역 투·8.3 오답② 겹침·12.0 오답①·label·lobby 되풀이
+  3.3과 order 3 줄 3 `I set it down`(리뷰 1 LOW) — 스크럽도 소작기를 건네받고 내려놓아, 자기 습관으로 모범을 보이는 말(재확인 통과)
+  나머지 장면과 동떨어진 decoy 15곳(리뷰 1 묶음 19곳 가운데 5.1·6.4·9.2·8.4를 뺀 것) — 묶음 10과 같이 OR 전 주제 일괄 정비로 넘김.
+      16.4 decoy `for the label`(조각 확인을 라벨 확인으로)·16.3·19.4 decoy가 둘 다 `until`인 것(재확인 NIT)도 함께
+  16.2 오답①(묻는 항목 바꿈, 리뷰어도 대안 없음·해 없음, 재확인 통과), order 20 줄 1의 tagline 되풀이(리뷰어 「둬도 됨」),
+  order 6 줄 2↔3이 약하게 열림(재확인 LOW 선택 — 반영 전부터 같던 상태), NIT 6.4 ko 직역 투·8.3 오답② 겹침·12.0 오답①·label·lobby 되풀이
 오너 확인으로 넘김: keyPhrase 18.1 `starves the fire` 과장(오너 유지 결정, ko만 고침), 9.0 튜브를 스크럽이 순회간호사에게 가져오게 하는 꼴(리뷰 1 §3, 위험 없음).
 """
 import io, os, sys
@@ -41,16 +47,17 @@ def s(i, j, en_head):
 
 
 def setv(x, key, old, new):
+    """old는 값 하나 또는 거쳐 온 값들의 tuple(재확인으로 한 번 더 바꾼 곳 — 어느 단계에서 돌려도 같음)."""
     if x[key] == new:
         return
-    assert x[key] == old, (key, x[key])
+    assert x[key] in (old if isinstance(old, tuple) else (old,)), (key, x[key])
     x[key] = new
 
 
 def dk(x, k, old, new):
     if x['distractorsKo'][k] == new:
         return
-    assert x['distractorsKo'][k] == old, (x['en'], k, x['distractorsKo'][k])
+    assert x['distractorsKo'][k] in (old if isinstance(old, tuple) else (old,)), (x['en'], k, x['distractorsKo'][k])
     x['distractorsKo'][k] = new
 
 
@@ -68,7 +75,7 @@ def line(oi, li, old_en, new):
     l = S[oi]['order']['lines'][li]
     if l['en'] == new.get('en', old_en) and all(l.get(k) == v for k, v in new.items()):
         return
-    assert l['en'] == old_en, (oi, li, l['en'])
+    assert l['en'] in (old_en, new.get('en', old_en)), (oi, li, l['en'])
     l.update(new)
 
 
@@ -76,7 +83,7 @@ def owhy(oi, old, new):
     o = S[oi]['order']
     if o['why'] == new:
         return
-    assert o['why'] == old, (oi, o['why'])
+    assert o['why'] in (old if isinstance(old, tuple) else (old,)), (oi, o['why'])
     o['why'] = new
 
 
@@ -91,11 +98,12 @@ dk(x, 0, '들어오면서 소화기 위치를 팀에 전할게요.', '들어오�
 dk(x, 1, '들어오면서 소화기 위치를 크게 말해 드릴게요.', '들어오면서 경보기 위치를 짚어 드릴게요.')
 
 line(9, 1, 'Now can we lower the oxygen before the laser fires?',
-     {'en': 'With those ready, can we lower the oxygen before the laser fires?', 'ko': '그게 준비됐으니 레이저를 쏘기 전에 산소를 낮출 수 있을까요?'})
+     {'en': 'With those ready, can we lower the oxygen before the laser fires?', 'ko': '그게 준비되면 레이저를 쏘기 전에 산소를 낮출 수 있을까요?'})  # 재확인 LOW: 줄 1은 쓰자고 정하는 말
 line(9, 2, "With that done, let's put on eye protection before it fires.",
      {'en': "While anesthesia adjusts that, let's put on eye protection before it fires.", 'ko': '마취과에서 맞추는 동안 쏘기 전에 눈 보호 장비를 착용합시다'})
-owhy(9, '레이저 안전 물품을 먼저 정하고, 산소를 낮출 수 있는지 묻고, 켜지기 전에 보호 장비를 착용한 뒤, 모두 착용했는지 확인하고 시작해요.',
-     '레이저 안전 물품을 먼저 정하고, 그게 준비됐으니 산소를 낮출 수 있는지 묻고, 마취과에서 맞추는 동안 보호 장비를 착용한 뒤, 모두 착용했는지 확인하고 시작해요.')
+owhy(9, ('레이저 안전 물품을 먼저 정하고, 산소를 낮출 수 있는지 묻고, 켜지기 전에 보호 장비를 착용한 뒤, 모두 착용했는지 확인하고 시작해요.',
+         '레이저 안전 물품을 먼저 정하고, 그게 준비됐으니 산소를 낮출 수 있는지 묻고, 마취과에서 맞추는 동안 보호 장비를 착용한 뒤, 모두 착용했는지 확인하고 시작해요.'),
+     '레이저 안전 물품을 먼저 정하고, 그게 준비되면 산소를 낮출 수 있는지 묻고, 마취과에서 맞추는 동안 보호 장비를 착용한 뒤, 모두 착용했는지 확인하고 시작해요.')
 
 line(6, 1, 'Can we titrate the FiO2 down before cautery?',
      {'en': 'With that risk, can we titrate the FiO2 down before cautery?', 'ko': '그런 위험이 있으니 소작 전에 FiO2를 낮출 수 있을까요?'})
@@ -216,10 +224,11 @@ if x['en'] == OLD164:
     assert not [w for w in d['words'] if w.get('example') == OLD164]
     x['en'] = NEW164
     x['chunks'] = ['Once', 'the tube is out', ", let's check it", 'for any missing pieces', '.']
-    x['ko'] = '튜브를 빼면 떨어져 나간 조각이 없는지 같이 확인해요.'
+    x['ko'] = '튜브를 빼시면 떨어져 나간 조각이 없는지 같이 확인해요.'
     x['why'] = ('Once the tube is out으로 튜브가 빠진 뒤라는 시점을 먼저 걸고, for any missing pieces로 찾을 대상을 정해요. '
                 '기도 화재 뒤에는 빼낸 튜브에서 떨어져 나간 조각이 기도에 남지 않았는지 살펴요.')
 assert x['en'] == NEW164 and join_chunks(x['chunks']) == NEW164
+setv(x, 'ko', '튜브를 빼면 떨어져 나간 조각이 없는지 같이 확인해요.', '튜브를 빼시면 떨어져 나간 조각이 없는지 같이 확인해요.')  # 재확인 NIT: 튜브 제거는 마취과 몫(16.1 「빼시면」)
 blank(x, {'pages': 'needles'})
 
 # 18.1 ko — why의 「공기 중 산소는 남아서」와 맞게(en은 오너 유지 결정)
@@ -236,6 +245,28 @@ dk(s(15, 1, 'Smother it and pull'), 0, '덮어 끌 때는 젖은 수건을 주�
 dk(s(11, 3, "Let's open up the drapes a bit"), 1, '조금만 열어도 갇힌 기체가 빠집니다.', '조금만 열어도 갇힌 기체가 덜 고입니다.')
 line(20, 2, 'If you see those, do we need early intubation and ICU transfer?',
      {'en': 'If you see any of those, do we need early intubation and ICU transfer?', 'ko': '그중 하나라도 보이면 조기 삽관과 중환자실 이송이 필요할까요?'})
+
+# =========================== 재확인(Opus, RECHECK-opus-b11.md) 반영
+# 19.1 decoy — 메인은 `in the hall`을 뒀으나 조립하면 도움 요청이 빠진 지시(재확인 LOW). 리뷰어 값 `and call for lunch`는 위기 장면의 우스개라 받지 않고
+# 재확인자 값(`now` 자리와 같은 부사구 — 두 행동이 다 남음)
+setv(s(19, 1, 'Pull the alarm and call for help now'), 'decoy', 'in the hall', 'by phone')
+
+# 7.3 — 멸균 상태의 스크럽이 환자 등 아래를 직접 보겠다는 말(같은 상황 slider·swap은 순회간호사에게 부탁하게 가르침). 둔 이유가 서지 않음(재확인 LOW) → 재확인자 값
+OLD73 = "I'll check under the patient's back for any pooling."
+NEW73 = "Can you check under the patient's back for any pooling?"
+x = S[7]['sentences'][3]
+if x['en'] == OLD73:
+    assert x['chunks'] == ["I'll", 'check', "under the patient's back", 'for any pooling', '.'], x['chunks']
+    assert not [w for w in d['words'] if w.get('example') == OLD73]
+    x['en'] = NEW73
+    x['chunks'] = ['Can you', 'check', "under the patient's back", 'for any pooling', '?']
+    x['ko'] = '환자 등 아래 고인 곳이 없는지 확인해 주실래요?'
+    x['tag'] = '점검 부탁'
+    x['why'] = ('Can you check ...?로 멸균 가운을 입은 스크럽이 손댈 수 없는 환자 등 아래를 순회간호사에게 부탁해요. '
+                "under the patient's back처럼 눈에 안 띄는 곳을 짚어 고인 곳을 놓치지 않게 해요.")
+    assert x['distractorsKo'] == ['환자 등 아래 고인 곳을 닦을 수건을 챙길게요.', '환자 등 아래 고인 곳은 눈에 잘 안 띄어요.'], x['distractorsKo']
+    x['distractorsKo'][0] = '환자 등 아래 고인 곳을 바로 닦아 주실래요?'
+assert x['en'] == NEW73 and join_chunks(x['chunks']) == NEW73 and OLD73 not in str(d)
 
 dump(d, P)
 raw = io.open(P, encoding='utf-8').read()
@@ -256,6 +287,13 @@ if TAG not in raw:
         c['why'] = f"{TAG}: {c['why']}"
     if not raw.endswith('\n'):
         raw += '\n'
+    io.open(CH, 'w', encoding='utf-8').write(raw + yaml.safe_dump(ent, allow_unicode=True, sort_keys=False, width=10000))
+    print('changes', len(ent))
+TAG2 = '재확인 반영(2026-12-04, 묶음 11)'
+raw = io.open(CH, encoding='utf-8').read()
+if TAG2 not in raw:
+    ent = [{'kind': 'sentence', 'situation': S[7]['title'], 'index': 3, 'fields': ['en', 'chunks', 'ko'],
+            'why': f"{TAG2}: I'll check under the patient's back … → Can you check …?(멸균 상태의 스크럽은 환자 등 아래를 직접 볼 수 없음 — 같은 상황 slider·swap처럼 순회간호사에게 부탁; 재확인 LOW)"}]
     io.open(CH, 'w', encoding='utf-8').write(raw + yaml.safe_dump(ent, allow_unicode=True, sort_keys=False, width=10000))
     print('changes', len(ent))
 print('ok')

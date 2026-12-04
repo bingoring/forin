@@ -92349,24 +92349,24 @@
             - en: ignite
             - en: dissolve
             - en: stain
-    - en: I'll check under the patient's back for any pooling.
-      ko: 환자 등 아래 고인 곳이 없는지 확인할게요.
+    - en: Can you check under the patient's back for any pooling?
+      ko: 환자 등 아래 고인 곳이 없는지 확인해 주실래요?
       chunks:
-        - I'll
+        - Can you
         - check
         - under the patient's back
         - for any pooling
-        - .
+        - '?'
       words:
         - w-check
         - w-pool
       goal: 1
-      tag: 점검 약속
+      tag: 점검 부탁
       icon: magnify
-      why: I'll check ... for any pooling으로 하는 행동과 찾는 대상을 한 번에 말해서, 놓치기 쉬운 곳을 맡겠다는 말이에요.
+      why: Can you check ...?로 멸균 가운을 입은 스크럽이 손댈 수 없는 환자 등 아래를 순회간호사에게 부탁해요. under the patient's back처럼 눈에 안 띄는 곳을 짚어 고인 곳을 놓치지 않게 해요.
       decoy: under the vending machine
       distractorsKo:
-        - 환자 등 아래 고인 곳을 닦을 수건을 챙길게요.
+        - 환자 등 아래 고인 곳을 바로 닦아 주실래요?
         - 환자 등 아래 고인 곳은 눈에 잘 안 띄어요.
       blank:
         answer: back
@@ -93008,7 +93008,7 @@
     tag: 대화 흐름
     icon: compass
     ko: 레이저 화재 예방 4문장 순서
-    why: 레이저 안전 물품을 먼저 정하고, 그게 준비됐으니 산소를 낮출 수 있는지 묻고, 마취과에서 맞추는 동안 보호 장비를 착용한 뒤, 모두 착용했는지 확인하고 시작해요.
+    why: 레이저 안전 물품을 먼저 정하고, 그게 준비되면 산소를 낮출 수 있는지 묻고, 마취과에서 맞추는 동안 보호 장비를 착용한 뒤, 모두 착용했는지 확인하고 시작해요.
     lines:
         - en: Let's use laser-safe drapes and an appropriate tube.
           icon: shield
@@ -93016,7 +93016,7 @@
           note: 물품
         - en: With those ready, can we lower the oxygen before the laser fires?
           icon: gear
-          ko: 그게 준비됐으니 레이저를 쏘기 전에 산소를 낮출 수 있을까요?
+          ko: 그게 준비되면 레이저를 쏘기 전에 산소를 낮출 수 있을까요?
           note: 산소
         - en: While anesthesia adjusts that, let's put on eye protection before it fires.
           icon: shield
@@ -94846,7 +94846,7 @@
             - en: drain
             - en: circuit
     - en: Once the tube is out, let's check it for any missing pieces.
-      ko: 튜브를 빼면 떨어져 나간 조각이 없는지 같이 확인해요.
+      ko: 튜브를 빼시면 떨어져 나간 조각이 없는지 같이 확인해요.
       chunks:
         - Once
         - the tube is out
@@ -95602,7 +95602,7 @@
       tag: 경보·도움
       icon: siren
       why: Pull the alarm과 call for help를 and로 이어 두 일을 한 번에 시키고, now가 둘 다 지금 하라는 뜻이에요.
-      decoy: in the hall
+      decoy: by phone
       distractorsKo:
         - 화재 경보는 대개 출입문 옆 벽에 붙어요.
         - 경보를 울리면 방 밖에도 화재가 알려져요.
@@ -108879,7 +108879,7 @@
   profession: ""
   eventId: EVT-OR-00133
   title: 과일 교차반응 식품력 · Beth Callahan
-  tagline: Bananas and avocado make my mouth itch — could that be related to my latex allergy?
+  tagline: Bananas and avocado make my mouth itch — could that have anything to do with latex?
   persona:
     name: Beth Callahan
     role: patient
@@ -109682,9 +109682,9 @@
         answer: examined
         options:
             - en: examined
-            - en: covered
-            - en: cleaned
-            - en: measured
+            - en: scheduled
+            - en: registered
+            - en: interviewed
     - en: We'll take extra care and watch you closely this time.
       ko: 이번에는 각별히 주의하고 가까이서 지켜볼게요.
       chunks:
@@ -110308,7 +110308,7 @@
       goal: 2
       tag: 진행 알림
       icon: pill
-      why: This vial is latex-free를 먼저 말해 근거를 밝히고, so I'll add it으로 그래서 쓰겠다고 이어요. 라텍스 프리가 확인된 약병만 수액백에 넣어요.
+      why: This vial is latex-free를 먼저 말해 근거를 밝히고, so I'll add the dose로 그래서 약을 수액백에 넣겠다고 이어요. 라텍스 프리가 확인된 약병만 수액백에 넣어요.
       decoy: while we wait
       distractorsKo:
         - 이 약병은 라텍스 프리라서 따로 정리할게요.
@@ -111788,8 +111788,8 @@
         options:
             - en: pneumonia
             - en: anaphylaxis
-            - en: appendicitis
-            - en: hernia
+            - en: hypothermia
+            - en: pneumothorax
     - en: Her pressure is still tanking — should I get more epinephrine?
       ko: 혈압이 계속 급격히 떨어져요 — 에피네프린을 더 가져올까요?
       chunks:
@@ -111810,7 +111810,7 @@
       why: 혈압이 계속 떨어진다는 사실을 먼저 알리고, should I get ...?로 약을 가져올지 묻기만 해요. 쓸지 정하는 일은 마취과 의사 몫이에요.
       decoy: is still cycling
       distractorsKo:
-        - 혈압이 계속 급격히 떨어져요 — 수액을 더 가져올까요?
+        - 에피네프린은 혈관을 좁혀서 떨어진 혈압을 다시 올려 줘요.
         - 혈압이 계속 급격히 떨어져요 — 방금 잰 값이 화면에 떴어요.
       blank:
         answer: pressure
@@ -111918,11 +111918,11 @@
           note: 준비
         - en: With that ready, I'm opening fluids wide and calling for help.
           icon: siren
-          ko: 그게 준비됐으니 수액을 활짝 열고 도움을 부를게요
+          ko: 그게 준비됐으니 수액을 활짝 열고 도움을 부르고 있어요
           note: 조치
         - en: While help comes, I'm removing all latex from the field.
           icon: run
-          ko: 도움이 오는 동안 필드에서 라텍스를 전부 제거할게요
+          ko: 도움이 오는 동안 필드에서 라텍스를 전부 제거하고 있어요
           note: 제거
         - en: Once it's all off, I'll keep her pressure and skin in view.
           icon: monitor
@@ -112310,7 +112310,7 @@
       tag: 제거 지시
       icon: run
       why: Remove every latex item처럼 every로 하나도 남기지 않는 범위를 밝히고, now로 지금 하라는 시점을 분명히 해요.
-      decoy: every plastic item
+      decoy: from the whole room
       distractorsKo:
         - 제거한 라텍스 물품은 봉투에 담아 주세요.
         - 필드 위 물품은 전부 멸균포 위에 놓여요.
@@ -113356,12 +113356,12 @@
         - 케이스가 끝나면 회복실에 인계할게요.
         - 모니터 알람은 낮은 혈압에 맞춰 뒀어요.
       blank:
-        answer: her
+        answer: rest
         options:
-            - en: you
-            - en: her
-            - en: us
-            - en: it
+            - en: start
+            - en: rest
+            - en: prep
+            - en: setup
   nuance:
     - kind: slider
       words:

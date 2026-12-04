@@ -5651,9 +5651,9 @@ situations:
       answer: examined
       options:
       - en: examined
-      - en: covered
-      - en: cleaned
-      - en: measured
+      - en: scheduled
+      - en: registered
+      - en: interviewed
   - en: We'll take extra care and watch you closely this time.
     ko: 이번에는 각별히 주의하고 가까이서 지켜볼게요.
     chunks:
@@ -6161,7 +6161,7 @@ situations:
     goal: 2
     tag: 진행 알림
     icon: pill
-    why: This vial is latex-free를 먼저 말해 근거를 밝히고, so I'll add it으로 그래서 쓰겠다고 이어요. 라텍스 프리가 확인된 약병만 수액백에 넣어요.
+    why: This vial is latex-free를 먼저 말해 근거를 밝히고, so I'll add the dose로 그래서 약을 수액백에 넣겠다고 이어요. 라텍스 프리가 확인된 약병만 수액백에 넣어요.
     decoy: while we wait
     distractorsKo:
     - 이 약병은 라텍스 프리라서 따로 정리할게요.
@@ -7351,8 +7351,8 @@ situations:
       options:
       - en: pneumonia
       - en: anaphylaxis
-      - en: appendicitis
-      - en: hernia
+      - en: hypothermia
+      - en: pneumothorax
   - en: Her pressure is still tanking — should I get more epinephrine?
     ko: 혈압이 계속 급격히 떨어져요 — 에피네프린을 더 가져올까요?
     chunks:
@@ -7373,7 +7373,7 @@ situations:
     why: 혈압이 계속 떨어진다는 사실을 먼저 알리고, should I get ...?로 약을 가져올지 묻기만 해요. 쓸지 정하는 일은 마취과 의사 몫이에요.
     decoy: is still cycling
     distractorsKo:
-    - 혈압이 계속 급격히 떨어져요 — 수액을 더 가져올까요?
+    - 에피네프린은 혈관을 좁혀서 떨어진 혈압을 다시 올려 줘요.
     - 혈압이 계속 급격히 떨어져요 — 방금 잰 값이 화면에 떴어요.
     blank:
       answer: pressure
@@ -7481,11 +7481,11 @@ situations:
       note: 준비
     - en: With that ready, I'm opening fluids wide and calling for help.
       icon: siren
-      ko: 그게 준비됐으니 수액을 활짝 열고 도움을 부를게요
+      ko: 그게 준비됐으니 수액을 활짝 열고 도움을 부르고 있어요
       note: 조치
     - en: While help comes, I'm removing all latex from the field.
       icon: run
-      ko: 도움이 오는 동안 필드에서 라텍스를 전부 제거할게요
+      ko: 도움이 오는 동안 필드에서 라텍스를 전부 제거하고 있어요
       note: 제거
     - en: Once it's all off, I'll keep her pressure and skin in view.
       icon: monitor
@@ -7757,7 +7757,7 @@ situations:
     tag: 제거 지시
     icon: run
     why: Remove every latex item처럼 every로 하나도 남기지 않는 범위를 밝히고, now로 지금 하라는 시점을 분명히 해요.
-    decoy: every plastic item
+    decoy: from the whole room
     distractorsKo:
     - 제거한 라텍스 물품은 봉투에 담아 주세요.
     - 필드 위 물품은 전부 멸균포 위에 놓여요.
@@ -8629,12 +8629,12 @@ situations:
     - 케이스가 끝나면 회복실에 인계할게요.
     - 모니터 알람은 낮은 혈압에 맞춰 뒀어요.
     blank:
-      answer: her
+      answer: rest
       options:
-      - en: you
-      - en: her
-      - en: us
-      - en: it
+      - en: start
+      - en: rest
+      - en: prep
+      - en: setup
   nuance:
   - kind: slider
     words:
