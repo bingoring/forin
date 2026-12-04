@@ -1,0 +1,254 @@
+# 문장 수정 데이터 — 키 "상황.문장"(0부터). old = 고치기 전 en(검증용). 있는 필드만 덮어쓴다.
+# blank는 {answer, options: [정답, 나머지 셋]} — 정답 칸 자리는 B 사본과 같게 스크립트가 맞춘다. 없으면 B 사본 값 그대로.
+# distractorsKo는 새 ko의 틀에 맞춰 다시 쓴 것만 적는다(없으면 B 사본 값 그대로). why/tag/icon/decoy도 같음.
+# 앞의 주석 S1~S14·KO1~KO4는 fix-or-latex-allergy-A.md의 번호.
+sentences:
+  "15.4":    # S1 ★ [범위] — 마취과 의사의 말 → 간호사가 알리고 묻는 꼴
+    old: Her pressure is tanking, so get me epinephrine now.
+    en: Her pressure is still tanking — should I get more epinephrine?
+    ko: 혈압이 계속 급격히 떨어져요 — 에피네프린을 더 가져올까요?
+    chunks: [Her pressure, is still tanking, "— should I get", more epinephrine, "?"]
+    words: [w-pressure, w-tank, w-still, w-get, w-epinephrine]
+    tag: 알리고 묻기
+    icon: pill
+    why: 혈압이 계속 떨어진다는 사실을 먼저 알리고, should I get ...?로 약을 가져올지 묻기만 해요. 쓸지 정하는 일은 마취과 의사 몫이에요.
+    decoy: The room is cold,
+    distractorsKo:
+      - 맥박이 계속 급격히 빨라져요 — 에피네프린을 더 가져올까요?
+      - 호흡이 계속 급격히 거칠어져요 — 에피네프린을 더 가져올까요?
+    changes_why: 마취과 의사의 말(지시)이 간호사 문장으로 들어 있음 — 상태를 알리고 더 가져올지 묻는 꼴로(A S1 범위)
+  "18.3":    # S2 ★ [범위]
+    old: Her pressure's bottoming out — I need epinephrine now.
+    en: Her pressure's bottoming out — I'm calling for help now.
+    ko: 혈압이 바닥을 치고 있어요 — 지금 도움을 부르고 있어요.
+    chunks: ["Her pressure's bottoming out", "— I'm calling", for help, now, "."]
+    words: [w-pressure, w-bottom, w-call, w-help]
+    tag: 상황 알림
+    icon: siren
+    distractorsKo:
+      - 혈압이 바닥을 치고 있어요 — 알람이 계속 울려요.
+      - 혈압이 바닥을 치고 있어요 — 맥박도 계속 빨라져요.
+    why: 상황을 먼저 알린 뒤 — I'm calling for help now로 지금 하는 행동을 이어 말해요. 진행형이라 도움이 이미 움직이고 있음이 분명해요.
+    changes_why: 마취과 의사의 말(에피네프린 요청)이 간호사 문장으로 들어 있음 — 도움을 부르는 보고로(A S2 범위)
+  "18.4":    # S3 ★ [범위]
+    old: Open the fluid bolus wide through the large-bore line.
+    en: The fluid bolus is running wide through the large-bore line.
+    ko: 대구경 라인으로 수액 볼루스가 활짝 들어가고 있어요.
+    chunks: [The fluid bolus, is running wide, through, the large-bore line, "."]
+    words: [w-fluid, w-bolus, w-wide, w-largebore, w-line]
+    tag: 수액 보고
+    icon: gear
+    why: is running wide로 수액이 지금 활짝 들어가고 있다는 상태를 보고하고, through the large-bore line으로 어느 통로인지 밝혀요.
+    distractorsKo:
+      - 대구경 라인으로 수액 볼루스가 천천히 들어가고 있어요.
+      - 대구경 라인은 보통 팔이나 손등에 잡아 두어요.
+    changes_why: 마취과 의사의 오더가 간호사 문장으로 들어 있음 — 수액이 들어가는 상태 보고로(A S3 범위)
+  "19.3":    # S4 ★ [범위]
+    old: She's tight and I can barely ventilate her.
+    en: You can barely ventilate her — I'm calling for help.
+    ko: 환기가 겨우 되고 있네요 — 도움을 부를게요.
+    chunks: [You can barely, ventilate her, "— I'm calling", for help, "."]
+    words: [w-barely, w-ventilate, w-call, w-help]
+    tag: 상황 알림
+    icon: siren
+    why: You can barely ventilate her로 지금 환기가 거의 안 되는 상태를 짚고, — I'm calling for help로 내가 하는 행동을 붙여요. barely가 심각함을 전해요.
+    distractorsKo:
+      - 맥박이 겨우 잡히네요 — 도움을 부를게요.
+      - 환기가 겨우 되고 있네요 — 가슴이 얕게 오르내려요.
+    changes_why: 백을 짜는 사람(마취과 의사)의 말이 간호사 문장으로 들어 있음 — 상대의 상태를 짚고 도움을 부르는 꼴로(A S4 범위)
+  "19.5":    # S5 ★ [범위]
+    old: Get me a bronchodilator and increase her oxygen now.
+    en: Here's the bronchodilator, and help is on the way.
+    ko: 기관지 확장제 여기 있어요, 도움도 오고 있어요.
+    chunks: ["Here's", "the bronchodilator,", and help, is on the way, "."]
+    words: [w-bronchodilator, w-help]
+    tag: 건네며 알림
+    icon: pill
+    why: Here's ...로 준비한 약을 건네고, and help is on the way로 도움이 오고 있음을 덧붙여요. 쓸지, 얼마나 쓸지는 건네받는 쪽이 정해요.
+    decoy: is out of date
+    distractorsKo:
+      - 기관지 확장제는 기관 튜브로 뿌려 넣어요.
+      - 기관지 확장제는 보통 호흡 회로로 들어가요.
+    changes_why: 마취과 의사의 오더(확장제·산소)가 간호사 문장으로 들어 있음 — 확장제를 건네고 도움이 오고 있다고 알리는 꼴로(A S5 범위)
+  "19.4":    # S6 (약)
+    old: This looks like bronchospasm from the latex.
+    en: Bronchospasm from the latex — I'll pull every latex item.
+    ko: 라텍스로 인한 기관지 경련이네요 — 라텍스 물품은 전부 치울게요.
+    chunks: [Bronchospasm, from the latex, "— I'll pull", every latex item, "."]
+    words: [w-bronchospasm, w-latex, w-pull, w-item]
+    tag: 상황 판단
+    icon: siren
+    why: Bronchospasm from the latex로 병명과 원인을 명사구로 짧게 말하고, — I'll pull ...로 곧바로 노출원을 치우겠다고 이어요.
+    distractorsKo:
+      - 라텍스로 인한 기관지 경련이네요 — 기도 압력도 계속 높아져요.
+      - 라텍스로 인한 기관지 경련이네요 — 노출원이 아직 필드에 남았어요.
+    blank:
+      answer: Bronchospasm
+      options: [Bronchospasm, Pneumonia, Appendicitis, Hernia]
+    changes_why: 마취과 의사가 tagline에서 이미 말한 진단을 학습자가 되풀이 — 원인을 짚고 라텍스 물품을 치우겠다는 꼴로(A S6 약)
+  "10.5":    # S7 ★ [사실]
+    old: I'll remove the stopper before I spike the bag.
+    en: This vial is latex-free, so I'll add it to the bag.
+    ko: 이 약병은 라텍스 프리라서 수액백에 섞을게요.
+    chunks: [This vial, "is latex-free,", so I'll add it, to the bag, "."]
+    words: [w-vial, w-latex, w-free, w-bag]
+    tag: 진행 알림
+    icon: pill
+    why: This vial is latex-free를 먼저 말해 근거를 밝히고, so I'll add it으로 그래서 쓰겠다고 이어요. 라텍스 프리가 확인된 약병만 수액백에 넣어요.
+    decoy: while we wait
+    distractorsKo:
+      - 이 약병은 라텍스 프리라서 따로 정리할게요.
+      - 수액백 입구는 약을 넣는 곳과 꽂는 곳이 따로 있어요.
+    blank:
+      answer: vial
+      options: [vial, bracelet, tape, clamp]
+    changes_why: 약병 마개를 벗기는 방법을 정답으로 가르침(현행 리뷰는 권하지 않음)이고 약병 마개와 수액백 spike를 섞음 — 라텍스 프리 약병을 수액백에 섞는 문장으로(A S7 사실)
+  "12.3":    # S8 ★ [사실]
+    old: Powdered latex gloves were just used next door.
+    en: Latex gloves were used in this room for the last case.
+    ko: 지난 케이스 때 이 방에서 라텍스 장갑을 썼어요.
+    chunks: [Latex gloves, were used, in this room, for the last case, "."]
+    words: [w-latex, w-glove, w-use, w-last, w-case]
+    tag: 상황 보고
+    icon: bell
+    why: were used in this room으로 이 방에서 라텍스 장갑을 이미 썼다는 사실을 수동태로 짧게 알려요. for the last case로 어느 케이스였는지 밝혀 환기할 이유를 만들어요.
+    decoy: all morning
+    distractorsKo:
+      - 이번 케이스 때 이 방에서 라텍스 장갑을 썼어요.
+      - 지난 케이스 때 이 방에서 라텍스 장갑을 버렸어요.
+    changes_why: 미국에서 파우더 장갑은 2017년부터 금지(FDA) — 지난 케이스에 이 방에서 라텍스 장갑을 썼다는 보고로(A S8 사실)
+  "5.4":    # S9 (약)
+    old: Latex dust settles overnight, so morning is safest for you.
+    en: Latex dust settles overnight, so there's less in the air in the morning.
+    ko: 라텍스 먼지는 밤새 가라앉아서 아침에는 공기 중에 적어요.
+    chunks: ["Latex dust settles overnight,", "so there's less", in the air, in the morning, "."]
+    words: [w-latex, w-dust, w-settle, w-overnight, w-air]
+    tag: 이유 설명
+    icon: bulb
+    why: dust가 밤새 가라앉는다는 사실을 앞에 두고, so there's less in the air로 아침에 입자가 적은 이유를 설명해요. 가장 안전하다고 단정하지 않고 적다고만 말해요.
+    distractorsKo:
+      - 라텍스 먼지는 밤새 가라앉아서 아침에는 방이 한가해요.
+      - 라텍스 먼지는 밤새 가라앉아서 아침에는 방이 조용해요.
+    changes_why: '"아침이 가장 안전하다"는 근거(밤사이 분진이 빠짐)보다 센 단정 — 아침에는 공기 중에 적다는 사실로(A S9 약)'
+  "14.4":    # S10 (약)
+    old: If she was exposed, the first signs show up fast.
+    en: If she was exposed, the first signs can show up fast.
+    ko: 노출됐다면 첫 징후가 빠르게 나타날 수 있어요.
+    chunks: ["If she was exposed,", the first signs, can show up, fast, "."]
+    tag: 이른 징후
+    icon: chartup
+    why: can show up fast로 빠르게 나타날 수도 있다고 가능성으로 말하고, 서둘러 봐야 하는 이유를 알려요. 언제나 빠르다고 단정하지 않아요.
+    distractorsKo:
+      - 노출됐다면 첫 징후가 피부에 나타날 수 있어요.
+      - 노출됐다면 첫 징후가 모니터에 보일 수 있어요.
+    changes_why: 반응 시점을 단정함 — 빠르게 나타날 수 있다는 가능성으로(A S10 약)
+  "13.3":    # S11 (약)
+    old: Yes, that's true, and spina bifida is a high risk.
+    en: Yes, that's true — spina bifida puts her at high risk.
+    ko: 네, 맞아요 — 척수이분증이 있으면 고위험이에요.
+    chunks: ["Yes, that's true —", spina bifida, puts her, at high risk, "."]
+    tag: 위험 확인
+    icon: check
+    why: Yes, that's true —로 보호자의 확인 질문에 먼저 답하고, puts her at high risk로 위험을 사실대로 말해요. 아이가 이미 알레르기라고 단정하지는 않아요.
+    distractorsKo:
+      - 네, 맞아요 — 척수이분증은 선천성 질환이에요.
+      - 네, 맞아요 — 그래서 저희가 미리 여쭤봐요.
+    changes_why: '"척수이분증이 고위험이다"는 어색(고위험인 것은 아이) — 척수이분증이 있으면 고위험이라는 꼴로(A S11 약)'
+  "8.4":    # S12 (약)
+    old: Was your throat examined right after the reaction started?
+    en: Were they wearing latex gloves when they examined you?
+    ko: 진찰할 때 라텍스 장갑을 끼고 있었나요?
+    chunks: [Were they wearing, latex gloves, when, they examined you, "?"]
+    words: [w-latex, w-glove, w-examine]
+    tag: 접촉 묻기
+    icon: magnify
+    why: Were they wearing ...?로 진찰한 사람이 낀 장갑을 묻고, when they examined you로 어느 때인지 짚어 라텍스 접촉이 있었는지 알아봐요.
+    decoy: your throat
+    distractorsKo:
+      - 진찰할 때 라텍스 장갑을 보셨나요?
+      - 진찰할 때는 보통 설압자와 불빛을 써요.
+    changes_why: tagline(진찰 때 라텍스에 닿음)을 거꾸로 읽음 — 진찰할 때 라텍스 장갑을 끼고 있었는지 묻는 꼴로(A S12 약)
+  # ── keyPhrase 문장 — ko만 (en·chunks 그대로) ──
+  "16.0":    # KO1
+    old: Let's check what latex she may have contacted.
+    ko: 환자가 어떤 라텍스에 닿았을 수 있는지 확인합시다.
+    distractorsKo:
+      - 환자가 닿았을 라텍스를 찾으면 바로 빼냅시다.
+      - 라텍스는 카테터나 지혈대, 튜브에도 쓰여요.
+    changes_why: 번역투 '그녀' — 환자(A KO1)
+  "20.1":    # KO2
+    old: Let's document her reaction in the record.
+    ko: 환자의 반응을 기록에 남깁시다.
+    distractorsKo:
+      - 환자의 반응을 인계 때 전합시다.
+      - 환자의 반응을 시간 순서로 정리합시다.
+    changes_why: 번역투 '그녀의' — 환자의(A KO2)
+  "12.2":    # KO3
+    old: No powdered latex gloves anywhere near this case.
+    ko: 이 케이스 근처 어디에도 파우더 묻은 라텍스 장갑은 안 돼요.
+    distractorsKo:
+      - 이 케이스 근처 장갑 상자는 모두 니트릴이에요.
+      - 파우더 장갑은 벗을 때 파우더가 많이 날릴 수 있어요.
+    changes_why: '가루 라텍스 장갑은 가루로 된 장갑으로 읽힘 — 파우더가 묻은 장갑(A KO3)'
+  "9.0":    # KO4 (약)
+    old: This is a latex-free case for everyone in the room.
+    ko: 이건 방 안 모두가 지켜야 하는 라텍스 프리 케이스예요.
+    distractorsKo:
+      - 이건 복도까지 모두가 지켜야 하는 라텍스 프리 케이스예요.
+      - 이건 방 안 모두가 지켜야 하는 격리 케이스예요.
+    changes_why: '"모두를 위한"은 대상이 어색 — 방 안 모두가 지켜야 하는(A KO4 약)'
+  # ── 비KP — ko / chunks / words ──
+  "18.5":    # S14 + S13
+    old: I'll cycle her blood pressure every single minute.
+    ko: 매분 환자 혈압을 반복 측정할게요.
+    chunks: ["I'll cycle", her blood pressure, every single minute, "."]
+    distractorsKo:
+      - 환자 혈압은 화면 맨 위에 떠요.
+      - 환자 혈압은 커프로 팔에서 재요.
+    changes_why: 번역투 '그녀의' — 환자 혈압(A S14) / 청크가 every single / minute으로 끊김 — 구 경계로(A S13)
+  "0.3":     # S13
+    old: Hives after touching latex are a real allergy sign.
+    chunks: [Hives, after touching latex, are, a real allergy sign, "."]
+    changes_why: 청크가 are a real / allergy sign으로 명사구를 끊음 — 구 경계로(A S13)
+  "5.5":     # S13
+    old: Thank you for trusting us with this extra step.
+    chunks: [Thank you, for trusting us, with, this extra step, "."]
+    changes_why: 청크가 with this extra / step으로 끊김 — 구 경계로(A S13)
+  "6.3":     # S13
+    old: Do kiwi or chestnuts ever bother your mouth too?
+    chunks: [Do, kiwi or chestnuts, ever bother, your mouth too, "?"]
+    changes_why: 청크가 Do kiwi / or chestnuts로 끊김 — 구 경계로(A S13)
+  "6.4":     # S13
+    old: Reacting to these foods raises your latex allergy risk.
+    chunks: [Reacting, to these foods, raises, your latex allergy risk, "."]
+    changes_why: 청크가 raises your latex allergy / risk로 끊김 — 구 경계로(A S13)
+  "9.5":     # S13
+    old: Thank you all for speaking up about the latex case.
+    chunks: [Thank you all, for speaking up, about, the latex case, "."]
+    changes_why: 청크가 about the latex / case로 끊김 — 구 경계로(A S13)
+  "10.4":    # S13
+    old: We need a latex-free vial for this medication.
+    chunks: [We need, a latex-free vial, for this medication, "."]
+    changes_why: 청크가 a latex-free / vial로 끊김 — 구 경계로(A S13)
+  "12.4":    # S13 + W15
+    old: Let's air the room out before the patient comes in.
+    chunks: [Let's air, the room out, before, the patient comes in, "."]
+    words_remove: [w-air]
+    changes_why: 청크가 before the patient / comes in으로 끊김 — 구 경계로(A S13) / air는 동사(환기하다)라 카드 ko(공기)와 어긋남 — w-air 태그를 뺌(A W15)
+  "14.3":    # S13
+    old: Keep an eye on her skin and airway.
+    chunks: [Keep an eye, on her skin, and airway, "."]
+    changes_why: 청크가 Keep / an eye로 구동사 관용구를 끊음 — 구 경계로(A S13)
+  "20.5":    # S13
+    old: I'll watch her for the rest of this case.
+    chunks: ["I'll", watch her, for the rest, of this case, "."]
+    changes_why: 청크가 I'll watch / her로 끊김 — 구 경계로(A S13)
+  # ── 태그만 ──
+  "16.3":    # W14
+    old: She's reacting, and we need to rule out latex first.
+    words_remove: [w-first]
+    changes_why: 이 first는 부사(먼저)라 카드 ko(첫 번째)와 어긋남 — w-first 태그를 뺌(A W14)
+  "3.2":     # W13 — w-set이 set aside가 되므로 w-aside 태그를 뺌
+    old: I'll set aside anything we're unsure about.
+    words_remove: [w-aside]
+    changes_why: set aside를 한 구 헤드워드로 올려 w-aside를 지움 — 태그를 뺌(A W13)

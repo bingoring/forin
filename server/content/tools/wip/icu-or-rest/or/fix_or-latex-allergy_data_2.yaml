@@ -1,0 +1,135 @@
+# 단어 수정 데이터 — dEn은 {단어 id: [새 오답 둘]}(A W1·W2·W16·W17), set은 필드를 통째로 덮는다.
+# 이 단계에서 건드리지 않는 것: w-worsen(W18, K3의 연쇄 — 다음 단계), W16 56번 aside(W13으로 w-aside를 지움).
+dEn:
+  w-everyone: [everything, no one]          # W1
+  w-check: [chuck, cheer]                   # W2 (W16 10)
+  w-count: [mount, cough]
+  w-flag: [flap, flip]
+  w-note: [nod, vote]
+  w-free: [fresh, frank]
+  w-need: [feed, heed]
+  w-nitrile: [nitrate, nitride]
+  w-sure: [sore, pure]
+  w-pull: [poll, pour]
+  w-field: [fiend, feud]
+  w-unsure: [unsafe, unused]
+  w-door: [floor, dock]
+  w-read: [lead, roam]
+  w-first: [firm, fierce]
+  w-particle: [article, parcel]
+  w-extra: [expert, exact]
+  w-keep: [kick, peek]
+  w-safe: [sane, same]
+  w-schedule: [scheme, scramble]
+  w-trust: [truss, twist]
+  w-food: [foot, hood]
+  w-gauge: [gouge, gaze]
+  w-risk: [rush, rink]
+  w-drain: [grain, drum]
+  w-silicone: [lacquer, sulfite]
+  w-last: [lost, least]
+  w-find: [fund, bind]
+  w-serious: [various, curious]
+  w-strict: [stiff, stray]
+  w-spot: [spin, swat]
+  w-anything: [everything, nothing]
+  w-vial: [trial, dial]
+  w-spike: [slice, spoil]
+  w-remove: [remark, revive]
+  w-accessory: [accuracy, ancestry]
+  w-still: [soon, steadily]
+  w-airborne: [airtight, airsick]
+  w-near: [past, among]
+  w-treat: [tread, trim]
+  w-true: [trite, tame]
+  w-repeat: [rapid, regal]
+  w-skin: [skid, skit]
+  w-fast: [last, fairly]
+  w-open: [offer, own]
+  w-fluid: [flood, flute]
+  w-call: [calm, cull]
+  w-tank: [tack, tick]
+  w-get: [let, bet]
+  w-hold: [fold, hoard]
+  w-drug: [drum, rug]
+  w-strip: [strap, stroll]
+  w-cycle: [circle, curdle]
+  w-blood: [bloom, brood]
+  w-must: [might, would]
+  w-nothing: [something, nobody]
+  w-clean: [clever, clumsy]                 # W17
+  w-whiteboard: [dashboard, keyboard]       # W17
+  w-recurrence: [reference, resonance]      # W17
+dKo:
+  w-anywhere: [여기만, 위에만]                # W3
+  w-powder: [코팅, 물기]                     # W5
+  w-contain: [빼다, 녹이다]                   # W11
+  w-open: [닫다, 비우다]
+  w-bolus: [점적, 경구 투여]
+  w-free: ['~이 든', '~에 강한']
+  w-confirm: [취소하다, 미루다]
+  w-wipe: [적시다, 칠하다]
+decoyChips:
+  w-gauge: [cage]                           # W4
+set:
+  w-powder:                                 # W5
+    ko: 파우더
+    cue: 장갑을 끼기 쉽도록 안쪽에 바르던 고운 가루
+  w-hive:                                   # W6 — 두드러기는 복수형이 의학 용어
+    en: hives
+    ipa: /haɪvz/
+    chips: [[hives]]
+    decoyChips: [dives]
+  w-spike:                                  # W8
+    cue: 날카로운 연결구를 약병 마개나 수액백 입구에 찔러 넣는 것
+  w-ventilate:                              # W9
+    cue: 공기를 바꿔 넣는 것 — 방 공기를 갈거나 환자의 폐에 공기를 보낼 때
+  w-strip:                                  # W10
+    ko: 벗겨 내다
+  w-anything:                               # W12
+    cue: 종류를 가리지 않고 하나라도 보이면 알려 달라고 할 때
+  w-anyone:
+    cue: 어떤 사람이 들어오든 가리지 않을 때
+  w-dust:
+    cue: 공기 중에 떠다니다 바닥에 내려앉는 고운 가루
+  w-label:                                  # W7 — 예문을 명사 label이 나오는 3.4로
+    example: Let's swap out anything with a latex label.
+  w-set:                                    # W13 — 구동사 헤드워드
+    en: set aside
+    ipa: /sɛt əˈsaɪd/
+    chips: [[set], [a, side]]
+    distractorsEn: [sit aside, set inside]
+  w-bottom:
+    en: bottom out
+    ipa: /ˈbɑːtəm aʊt/
+    chips: [[bot, tom], [out]]
+    distractorsEn: [bottle out, button out]
+  w-stand:
+    en: stand by
+    ipa: /stænd baɪ/
+    chips: [[stand], [by]]
+    distractorsEn: [stand up, stamp by]
+  w-speak:
+    en: speak up
+    ipa: /spiːk ʌp/
+    chips: [[speak], [up]]
+    distractorsEn: [speak in, spark up]
+  w-draw:
+    en: draw up
+    ipa: /drɔː ʌp/
+    chips: [[draw], [up]]
+    distractorsEn: [drag up, drown up]
+remove: [w-aside]                           # W13 — set aside로 올라가 어느 문장도 따로 태그하지 않게 됨
+whyChanges:
+  w-powder: '헤드워드가 명사 powder인데 ko가 형용사 — 파우더(A W5)'
+  w-hive: '단수 hive는 벌집 — 두드러기는 복수형 hives(A W6)'
+  w-label: '헤드워드가 명사 label인데 예문 2.4는 동사 labeled — 명사가 나오는 3.4로(A W7)'
+  w-strip: '예문은 남의 손에서 벗겨 내는 뜻 — 벗겨 내다(A W10)'
+  w-set: 'ko가 이미 구동사 뜻(따로 두다) — 구동사 헤드워드로(A W13)'
+  w-bottom: 'ko가 이미 구동사 뜻(바닥을 치다) — 구동사 헤드워드로(A W13)'
+  w-stand: 'ko가 이미 구동사 뜻(대기하다) — 구동사 헤드워드로(A W13)'
+  w-speak: 'ko가 이미 구동사 뜻(말을 꺼내다) — 구동사 헤드워드로(A W13)'
+  w-draw: 'ko가 이미 구동사 뜻(뽑다) — 구동사 헤드워드로(A W13)'
+  w-get: '예문으로 쓰는 15.4가 바뀌어 새 문장으로(A W19)'
+removeWhy:
+  w-aside: 'set aside를 한 구 헤드워드(w-set)로 올려 어느 문장도 따로 태그하지 않게 됨(A W13)'
