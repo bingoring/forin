@@ -13,7 +13,7 @@ stage: 09-lesson-four-steps
   2. **오너가 승인한 seed를 독립 리뷰 뒤 세 곳 바꿨다**(PR 브랜치에만 적용했고 되돌릴 수 있다. 학습 카드는 바뀌지 않는다)
      - surgical-fire tagline 19: `It's spreading past the field — what do we do?!` → `It's getting bigger — what do we do?!`. 상대가 학습자의 order 19 줄 1과 19.3을 먼저 말하고 있었다(리뷰 2 MEDIUM, DECISIONS 2026-12-03 기준).
      - latex persona 16 speakingStyle: 「감별 과정을 짚어 말한다」 → 「약물부터 의심하며 의견을 묻는다」. 학습자 몫인 감별을 상대가 먼저 늘어놓게 된다(리뷰어가 오너 확인으로 지목). DECISIONS 2026-12-03(persona가 학습자 몫을 묘사하면 상대에 맞게)과 12-04(상대가 학습자 몫을 먼저 말하지 않음)를 speakingStyle까지 넓혀 적용한 것이고, 결정 문구에 직접 있지는 않다(재확인 지적).
-     - latex tagline 6: `…could that be related to my latex allergy?` → `…could that have anything to do with latex?`. 상황 6은 과일 교차반응으로 라텍스 알레르기 **위험을 가늠하는** 장면인데(6.2 `This helps us gauge your latex allergy risk.`, 6.4 `…raises your latex allergy risk.`), 상대가 「내 라텍스 알레르기」라고 하면 가늠할 이유가 약해진다(리뷰어가 오너 확인으로 지목). 재확인자가 persona 16과 처리가 엇갈린다고 지적해 함께 적용했다.
+     - latex tagline 6: `…could that be related to my latex allergy?` → `…could that have anything to do with latex?`. 상황 6은 과일 교차반응으로 라텍스 알레르기 **위험을 가늠하는** 장면인데(6.2 `This helps us gauge your latex allergy risk.`, 6.4 `…raises your latex allergy risk.`), 상대가 「내 라텍스 알레르기」라고 하면 가늠할 이유가 약해진다(리뷰어가 오너 확인으로 지목). 재확인자는 이 값을 넘긴 것을 통과로 보고, persona 16과 처리가 엇갈린다는 점만 지적했다. 같은 리뷰의 오너 확인 항목 둘을 같게 다루려고 메인 세션이 함께 적용했다.
      - **추천:** 세 건 그대로 머지한다. 다른 선택: 되돌릴 것을 고르면 그 seed만 옛 값으로 되돌린 뒤 머지한다.
 - 이번 결과: 두 주제를 Sonnet이 저작하고, Opus가 검토(A‖B)하고, Sonnet이 수정했다. 오너 결정(2026-12-04 「권고대로」)에 따라 다음을 했다(Opus).
   - keyPhrase en 9문장 교체(surgical-fire 5 — 기도 화재 16.0~16.2, 산소 차단 18.0, 20.2 / latex 4 — 10.1·16.1·19.1·19.2), chunks 28문장 다시 자르기(surgical-fire 9·latex 19)
@@ -33,7 +33,7 @@ stage: 09-lesson-four-steps
   - 세 리뷰 모두 임상 사실 판정의 일부는 원문을 다시 열지 않고 기억에 기댔다(파일에 「기억」으로 표시).
 - **결정 밖에서 바꾼 것(메인 세션 판단):**
   - seed 3건(`_apply_canon.py seed r2`·`r3`): 위 「정할 것」 2
-  - 비keyPhrase en 3문장: latex 18.4 `running wide` → `running wide open`(관용구가 끊김), latex 10.5 `add it` → `add the dose`(빈칸 `tape`·`clamp`도 맞던 것), surgical-fire 16.4 `Once the tube is out, let's check it for any missing pieces.`(`once it's out`의 it이 튜브·불 둘로 읽힘)
+  - 비keyPhrase en 4문장: latex 18.4 `running wide` → `running wide open`(관용구가 끊김), latex 10.5 `add it` → `add the dose`(빈칸 `tape`·`clamp`도 맞던 것), surgical-fire 16.4 `Once the tube is out, let's check it for any missing pieces.`(`once it's out`의 it이 튜브·불 둘로 읽힘), surgical-fire 7.3 `I'll check under the patient's back for any pooling.` → `Can you check under the patient's back for any pooling?`(멸균 상태의 스크럽은 환자 등 아래를 직접 볼 수 없어 순회간호사에게 부탁하는 꼴로, 재확인 LOW — ko·chunks·tag·why·오답①도 바꿈)
   - surgical-fire keyPhrase 18.1 ko: 「불을 키우던 산소가 줄어」로 바꿔 같은 문장 why(「공기 중 산소는 남아서」)와 맞췄다. en은 오너 유지 결정 그대로다.
 - **가정(오너 확인):**
   - surgical-fire keyPhrase 18.1 `Cutting the oxidizer starves the fire.`는 검토 B와 독립 리뷰가 과장이라고 다시 적었다. 오너가 유지한 값이라 ko만 고쳤다.
