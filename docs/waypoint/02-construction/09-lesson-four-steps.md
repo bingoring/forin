@@ -8,7 +8,17 @@ stage: 09-lesson-four-steps
 
 ## 검토 요약
 
-- **정할 것:** OR 묶음 10(or-sterile-field·or-scrub-gowning)을 담은 PR #48의 머지 여부. 머지 뒤 콘텐츠 배포 묶음은 OR 1~10이 된다(운영 배포는 쌓아서 한 번에). 남은 OR 13주제
+- **정할 것:**
+  1. OR 묶음 10(or-sterile-field·or-scrub-gowning)을 담은 PR #48의 머지 여부. 머지 뒤 콘텐츠 배포 묶음은 OR 1~10이 된다(운영 배포는 쌓아서 한 번에). 남은 OR 13주제
+  2. **tagline 세 곳이 DECISIONS 2026-12-04의 기준과 어긋난다.** 그 기준은 「상대는 학습자가 이어서 묻거나 확인할 내용을 먼저 말하지 않는다」이고, sterile-field tagline 0을 독립 리뷰가 HIGH로 잡은 것과 같은 결함이다. 지금 정본에 들어가 있다.
+     - scrub-gowning 5(12-03 승인 seed 값): `I'm already gowned and gloved—hold your hand out and I'll glove you.` 상대가 이미 끼워 주겠다고 하는데, 5.0·order 5 줄 1에서 학습자가 다시 끼워 달라고 청한다. 독립 리뷰 제안 값은 `I'm already gowned and gloved—want me to glove you?`(LOW).
+     - scrub-gowning 15(12-03 승인 seed 값): `Your glove's torn—what do you need from me?` 학습자의 첫 보고(15.0·15.1 「장갑이 찢어졌어요」)를 상대가 먼저 말한다. 독립 리뷰 제안 값은 `You just pulled your hand back—what do you need from me?`(LOW, persona는 그대로).
+     - sterile-field 17: 상대가 학습자의 17.0과 같은 질문(즉시 사용 증기멸균이 되느냐)을 먼저 한다. 이번 묶음에서는 flash 용어만 바꿨고, 꼴은 이전부터 있었다. 리뷰어 값은 없다.
+     - **추천:** 5·15는 리뷰어 값으로 seed 두 건을 바꾼 뒤 머지한다(학습 카드는 바뀌지 않음). 17은 이번 묶음 전부터 있던 sterile-field tagline 7·9·18·20 점검과 함께 후속으로 고친다. 다른 선택: 셋 다 지금 값으로 머지하고 후속.
+  3. **sterile-field 상황 10의 「일상복 차림 견학자」 전제**(독립 리뷰 MEDIUM, 종합 판정이 오너 확인으로 지목, 리뷰어 기억)
+     - 미국 수술실의 제한 구역에는 수술 복장으로만 들어온다. 그런데 수업은 「물러서면 된다」로 가르치고, 10.3 오답② 「일상복 차림으로는 이 방에 들어올 수 없어요.」는 오히려 참인 규칙이다.
+     - 이 전제는 이번 묶음 전 저작 때부터 있었다(옛 tagline에도 `in street clothes`). 주제 파일에는 `street clothes` 7곳, 「일상복」 9곳이 있다.
+     - **추천:** 이번 PR에서 고친다. persona를 「수술복은 입었지만 스크럽하지 않은 견학자」로 두고, 비keyPhrase 10.3(`Unscrubbed visitors can't come this close to the field.` 꼴)·context 10·1 장면 1·slider 10·order 10 줄 2와 그 오답을 맞춘 뒤 다른 모델로 재확인한다. keyPhrase 10.0~10.2는 그대로 맞다. 다른 선택: 지금 값으로 머지하고 후속.
 - 이번 결과: 두 주제를 Sonnet이 저작하고, Opus가 검토(A‖B)하고, Sonnet이 수정했다. 오너 결정(2026-12-03 「추천대로」, 2026-12-04 「권고안대로」)에 따라 다음을 했다(Opus).
   - scrub-gowning keyPhrase 7문장 교체, chunks 23문장 다시 자르기(sterile-field 11·scrub-gowning 12)
   - 정본 seed 78건(scrub-gowning 57·sterile-field 21)
@@ -28,14 +38,9 @@ stage: 09-lesson-four-steps
   - scrub-gowning 18.0 decoy: 조립하면 `…and we can help just cover it up`, 곧 은폐를 돕는 말이 되어 고쳤다.
   - sterile-field 4.4: `you`를 `we`로 바꿨다.
 - **가정(오너 확인):**
-  - sterile-field 상황 10의 「평상복 차림 견학자」 전제(독립 리뷰 MEDIUM·기억)
-    - 미국 수술실의 제한 구역에는 수술 복장으로만 들어온다.
-    - 바꾸려면 persona를 「수술복은 입었지만 스크럽하지 않은 견학자」로 두고, 10.3·slider 10·context 10·1 장면 1·order 10 줄 2를 함께 고친다.
-  - sterile-field의 나머지:
-    - keyPhrase 2.1 `Drop it onto the sterile field…`는 학습자가 여는 사람이 된 뒤로 들을 사람이 없다.
-    - tagline 17은 학습자의 17.0과 같은 질문을 상대가 먼저 한다(이전부터 있던 꼴).
+  - sterile-field keyPhrase 2.1 `Drop it onto the sterile field…`는 학습자가 여는 사람이 된 뒤로 들을 사람이 없다(독립 리뷰 LOW, 검토 A도 지적).
   - scrub-gowning:
-    - tagline 5·15, brief 0·4(독립 리뷰 LOW)
+    - brief 0·4(독립 리뷰 LOW — 학습자가 가르치는 쪽이라 「신규 동료에게 …안내하세요」가 맞음). tagline 5·15는 위 「정할 것」 2
     - 6.3 keyPhrase를 순회간호사에게 하는 것(why만 보탬)
     - 5.0 `open-glove` 용어
   - **후속으로 넘긴 것:**
