@@ -1,6 +1,6 @@
 # kp-2026-12-04 — OR 묶음 11 keyPhrase·seed 교체
 
-2026-12-04 오너 결정: 요청서 `../icu-or-rest/prompts/batch11/owner-decisions.md`(a662cb5a)의 권고 전부 **「권고대로」**(중재자 경유).
+2026-12-04 오너 결정: 요청서 `../icu-or-rest/prompts/batch11/owner-decisions.md`(058d4961)의 권고 전부 **「권고대로」**(중재자 경유).
 근거와 대안 원문: `../icu-or-rest/or/fix-or-latex-allergy-A.md` §9, `../icu-or-rest/or/fix-or-surgical-fire-A.md` §9.
 seed 기준: DECISIONS 2026-12-03(tagline이 학습자 대사와 겹치면 keyPhrase는 두고 seed를 고친다)·2026-12-04(persona만 바꾸는 상황도 tagline을 새 상대가 할 수 있는 말로).
 

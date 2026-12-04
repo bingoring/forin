@@ -1,6 +1,6 @@
 # 묶음 11 재확인(Opus) — 메인 값·그대로 둔 값
 
-- 대상: `or/or-latex-allergy.yaml`, `or/or-surgical-fire.yaml`(반영 뒤, cda38fab), `or/seed-*-r2.yaml`, 반영 스크립트 `_fable_or-*.py` docstring
+- 대상: `or/or-latex-allergy.yaml`, `or/or-surgical-fire.yaml`(반영 뒤, f53b29ed), `or/seed-*-r2.yaml`, 반영 스크립트 `_fable_or-*.py` docstring
 - 기준: `lesson_author_brief.md` v46 절, `pipeline/TASK.md` B 절·실패 목록, `BRIEF.md`, DECISIONS 2026-12-03·12-04
 - 파일은 읽기만 했고 이 파일만 썼다. 커밋하지 않았다.
 - 검사 도구: `verify_lesson_content.length_tell`(V20)·`_ko_stems`(W19)·`check_theme_repetition`(W18~W21)을 직접 불렀다. 제안 값은 deepcopy에 넣고 주제 전체로 다시 셌다.
