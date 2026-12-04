@@ -1,0 +1,204 @@
+# 뉘앙스 1/3 — 상황 0~6. 스키마: slider/context/swap 각 하나. 위치는 build 스크립트가 정해 둔 일정(SCHED)에 따라 배치한다.
+- sit: 0
+  slider:
+    words: [w-oxygen, w-bovie, w-fire]
+    cue: "순회간호사 → 수술팀: 시작 전에 화재 위험이 어디서 오는지 팀이 같은 그림을 보게 하려고, 요소를 이름으로 짚어 말한다."
+    scale: ["Let's stay careful with fire today.", "Let's watch the oxygen and the Bovie.", "Let's name oxygen, Bovie, and drapes."]
+    at: 2
+    why: "화재는 산화제(산소)·발화원(소작기)·가연물(드레이프 등)이 한곳에 모일 때 난다는 틀이 화재 삼각이에요. 막연히 조심하자는 말보다 세 요소를 이름으로 짚어야 팀이 무엇을 떼어 놓아야 하는지 알아요."
+    example: "Let's name oxygen, Bovie, and drapes before we start."
+    exKo: "시작 전에 산소, 보비, 드레이프를 하나씩 짚어 봅시다."
+  context:
+    words: [w-fire, w-risk]
+    word: fire risk
+    ko: 화재 위험
+    scenes:
+      ok1: {who: "순회간호사 → 수술팀", icon: me, en: "High oxygen plus the Bovie raises our fire risk here."}
+      ok2: {who: "수술 기록", icon: board, en: "Fire risk reviewed with the team before the first incision."}
+      odd: {who: "마취 전 환자에게", icon: me, en: "Your fire risk is elevated: oxidizer, ignition source, and fuel are all present.", fix: "Because you'll get extra oxygen, we take extra care to keep sparks away."}
+    why: "의료진끼리는 화재 위험의 세 요소를 그대로 말해도 돼요. 하지만 환자에게 같은 말을 풀이 없이 쓰면 겁만 주고 무슨 뜻인지 남지 않아요. 환자에게는 우리가 무엇을 조심하는지를 쉬운 말로 알려 줘요."
+  swap:
+    words: [w-identify, w-oxidizer, w-ignition, w-source, w-fuel]
+    who: "순회간호사 → 수술팀 · 시작 전 화재 삼각 확인"
+    icon: me
+    before: ["", "Don't forget the fire triangle — you all know it.", ""]
+    opts:
+      ans: ["Let's identify our oxidizer, ignition source, and fuel.", "함께 하자고 청하면서 세 요소를 이름으로 짚는다. 팀이 같은 목록을 보게 된다."]
+      orig: ["Don't forget the fire triangle — you all know it.", "알고 있다고 넘겨 버려서 실제로 무엇이 이 방의 요소인지 짚지 않는다."]
+      other: ["Fire's unlikely, so we can skip the triangle.", "확률을 낮게 보고 점검을 건너뛰게 한다. 위험을 줄이는 말이 아니라 점검을 빼는 말이다."]
+    why: "같은 수술팀에게는 '우리 함께'로 시작해 요소를 이름으로 짚는 말이 부담도 적고 점검도 남아요."
+    ko: "산화제, 발화원, 가연물이 어디 있는지 같이 확인합시다"
+- sit: 1
+  slider:
+    words: [w-oxygen, w-number]
+    cue: "순회간호사 → 마취과 의사: 마취과 의사가 한창 산소를 맞추는 중이라 바빠 보인다. 부담 주지 않고 지금 수치만 가볍게 묻는다."
+    scale: ["Mind sharing the oxygen number?", "I need the oxygen number now.", "Tell me the oxygen number right now."]
+    at: 0
+    why: "수치는 마취과 의사가 가장 정확히 알고 있어요. 바쁜 사람에게는 '괜찮으면 알려 주실래요?' 같은 가벼운 부탁이 가장 자연스럽고, 똑같은 질문이라도 몰아세우듯 하면 서로 불편해져요."
+    example: "Mind sharing the oxygen number when you get a second?"
+    exKo: "잠깐 여유 되실 때 산소 수치를 알려 주실래요?"
+  context:
+    words: [w-oxygen, w-level]
+    word: oxygen level
+    ko: 산소 농도
+    scenes:
+      ok1: {who: "순회간호사 → 마취과 의사", icon: me, en: "What's the oxygen level on your monitor right now?"}
+      ok2: {who: "수술 기록", icon: board, en: "Oxygen level documented before the case began."}
+      odd: {who: "마취 전 환자에게", icon: me, en: "Your FiO2 and oxygen level are set per protocol before we begin.", fix: "Before we start, we make sure you're getting the right amount of oxygen."}
+    why: "FiO2는 마취과 의사와 나누는 말이에요. 환자에게 같은 정보를 전할 때는 약어와 설정값 대신 '산소를 알맞게 드리고 있다'는 쉬운 말이 맞아요."
+  swap:
+    words: [w-current, w-oxygen, w-concentration]
+    who: "순회간호사 → 마취과 의사 · 시작 전 수치 확인"
+    icon: me
+    before: ["", "Tell me the oxygen concentration right now.", ""]
+    opts:
+      ans: ["What's the current oxygen concentration?", "무엇을 알고 싶은지 분명한 질문이라 마취과 의사가 수치 하나로 바로 답할 수 있다."]
+      orig: ["Tell me the oxygen concentration right now.", "뜻은 같지만 명령조라 바쁜 동료에게 거칠게 들린다."]
+      other: ["Is the oxygen okay or not?", "묻는 것이 흐려서 수치가 아니라 기분을 답하게 된다. 기록할 수치가 남지 않는다."]
+    why: "수치를 묻는 말은 '지금 얼마인가'를 그대로 물을 때 가장 정확해요. 정중하게 묻되 무엇을 묻는지는 분명하게."
+    ko: "지금 산소 농도가 어떻게 되나요?"
+- sit: 2
+  slider:
+    words: [w-prep, w-dry, w-drape]
+    cue: "스크럽 → 집도의: 집도의가 곧 드레이프를 덮으려는데 소독제가 아직 덜 말랐다. 지금은 기다려 달라고 분명히 말한다."
+    scale: ["Go ahead and drape whenever you like.", "Let's hold off — the prep isn't dry yet.", "Nobody drapes until I say the prep is dry."]
+    at: 1
+    why: "알코올이 든 소독제는 덜 마른 채로 덮으면 증기가 남아 발화원과 만날 수 있어요. 막 덮으려는 순간에는 이유와 함께 '지금은 기다리자'고 말하는 것이 분명하고도 팀답게 들려요."
+    example: "Let's hold off — the prep isn't dry yet."
+    exKo: "잠깐 기다립시다 — 소독제가 아직 안 말랐어요."
+  context:
+    words: [w-dry, w-prep]
+    word: dry
+    ko: 마른
+    scenes:
+      ok1: {who: "스크럽 → 집도의", icon: me, en: "Let's wait until the prep is completely dry before draping."}
+      odd: {who: "마취 전 환자에게", icon: me, en: "The prep film is not yet dry per the label, so the ignition risk persists.", fix: "We're letting the cleaner dry fully first — it keeps your surgery safe."}
+      ok2: {who: "수술 기록", icon: board, en: "Prep dry before draping, per the manufacturer's instructions."}
+    why: "의료진끼리는 '라벨 기준으로 마르지 않았다'처럼 정확한 말이 맞지만, 환자에게는 겁을 주고 이해되지도 않아요. 환자에게는 왜 기다리는지를 쉬운 말로 알려 줘요."
+  swap:
+    words: [w-prep, w-wait, w-dry, w-drape]
+    who: "스크럽 → 집도의 · 소독제가 아직 안 말랐을 때"
+    icon: me
+    before: ["", "Wait. Don't drape.", ""]
+    opts:
+      ans: ["Let's wait until the prep is fully dry before draping.", "이유를 함께 말하는 부탁이라 집도의가 이유를 알고 기다린다."]
+      orig: ["Wait. Don't drape.", "멈추라는 말만 있고 이유가 없어 퉁명스럽다. 왜 기다리는지 알 수 없다."]
+      other: ["It's probably dry by now, so go ahead.", "마르기를 확인하지 않고 괜찮다고 가정한다. 덜 마른 채 덮으면 위험하다."]
+    why: "멈춰 달라고 할 때는 이유를 한 마디 붙이면 같은 팀원이 기분 상하지 않고 바로 따라요."
+    ko: "소독제가 완전히 마를 때까지 기다린 뒤에 덮읍시다"
+- sit: 3
+  slider:
+    words: [w-cautery, w-holster]
+    cue: "스크럽 → 집도의: 집도의가 소작기를 막 내려놓으려 한다. 급할 것 없이 가볍게 상기시킨다."
+    scale: ["Cautery back in the holster, please.", "Cautery goes in the holster right now.", "Holster the cautery — it's active on the drape!"]
+    at: 0
+    why: "소작기는 쓰지 않을 때 holster에 넣어 두는 것이 수술실의 기본 관행이에요. 평소 상기는 부드럽게, 활성 팁이 드레이프 위에 있을 때만 급하게 외쳐요."
+    example: "Cautery back in the holster, please."
+    exKo: "소작기는 holster에 넣어 주세요."
+  context:
+    words: [w-holster]
+    word: holster
+    ko: 홀스터
+    scenes:
+      odd: {who: "마취 전 환자에게", icon: me, en: "We holster the Bovie whenever it's idle, so no active tip sits near your drapes.", fix: "We keep the cautery pen in a safe holder whenever it's not in use."}
+      ok1: {who: "스크럽 → 집도의", icon: me, en: "Let's holster the cautery between uses."}
+      ok2: {who: "수술 기록", icon: board, en: "Cautery holstered between uses; no active tip on the drapes."}
+    why: "holster와 Bovie는 수술팀이 쓰는 말이에요. 환자에게 풀이 없이 쓰면 무슨 얘기인지 몰라요. 환자에게는 '쓰지 않을 땐 안전하게 보관한다'고 쉬운 말로."
+  swap:
+    words: [w-return, w-cautery, w-holster]
+    who: "스크럽 → 집도의 · 소작기를 드레이프에 놓았을 때"
+    icon: me
+    before: ["", "You laid it on the drapes again — put it away.", ""]
+    opts:
+      ans: ["Let's return the cautery to its holster between uses.", "함께 하자는 말로 부탁해서 기분을 상하게 하지 않고 같은 행동을 요청한다."]
+      orig: ["You laid it on the drapes again — put it away.", "'또'라는 말이 책망으로 들린다. 같은 팀에게는 행동만 짚는 편이 낫다."]
+      other: ["It's fine on the drapes if the tip is cool.", "팁이 식었는지 확신할 수 없고, 드레이프 위에 두는 것 자체가 화재 위험이다."]
+    why: "책망 없이 '다 같이 이렇게 하자'로 말하면 습관 이야기가 되어 팀이 쉽게 받아들여요."
+    ko: "쓰지 않을 때는 소작기를 holster에 돌려놓읍시다"
+- sit: 4
+  slider:
+    words: [w-drape, w-gap]
+    cue: "순회간호사 → 스크럽: 드레이프가 텐트처럼 올라와 산소가 갇힐 수 있다. 시작 전에 틈을 남기자고 부탁한다."
+    scale: ["The drapes look fine to me for now.", "Let's leave a gap under the drapes.", "Strip the drapes off and start over."]
+    at: 1
+    why: "드레이프 아래에 갇힌 산소는 화재 위험을 높여요. 문제를 알아챘다면 상황을 평가만 하는 말이나 전부 다시 하라는 과한 말보다, 틈을 남기자는 구체적인 부탁이 팀이 바로 움직이게 해요."
+    example: "Let's leave a gap under the drapes."
+    exKo: "드레이프 아래에 틈을 남겨 둡시다."
+  context:
+    words: [w-oxygen]
+    word: oxygen
+    ko: 산소
+    scenes:
+      ok1: {who: "순회간호사 → 스크럽", icon: me, en: "Let's leave a small gap so the oxygen can vent."}
+      ok2: {who: "수술 기록", icon: board, en: "Drapes tented; no oxygen pooling noted."}
+      odd: {who: "국소마취 중인 환자에게", icon: me, en: "Supplemental oxygen pools beneath the drape, which raises the combustion risk.", fix: "The air under the cloth can get stuffy, so we're leaving an opening for it."}
+    why: "산소가 갇히면 위험하다는 말은 수술팀이 서로 쓰는 정확한 말이에요. 깨어 있는 환자에게 '연소 위험'이라고 하면 겁만 주니, 환자 시점의 쉬운 말로 바꿔요."
+  swap:
+    words: [w-leave, w-gap, w-oxygen, w-vent]
+    who: "순회간호사 → 스크럽 · 드레이프 아래 산소가 갇힐 때"
+    icon: me
+    before: ["", "Fix the drapes — oxygen's building up.", ""]
+    opts:
+      ans: ["Let's leave a small gap so oxygen can vent.", "무엇을 하면 되는지 구체적이라 스크럽이 바로 손을 쓸 수 있다."]
+      orig: ["Fix the drapes — oxygen's building up.", "'고쳐라'만 있고 어떻게 고칠지 없어 스크럽이 짐작해야 한다."]
+      other: ["The oxygen will find its own way out.", "갇힌 산소가 알아서 빠진다고 가정한다. 길을 만들어 주지 않으면 계속 고인다."]
+    why: "같은 수술 부위를 보는 동료에게는 '무엇을 어떻게'가 들어 있는 부탁이 가장 빨리 통해요."
+    ko: "산소가 빠질 수 있게 작은 틈을 남겨 둡시다"
+- sit: 5
+  slider:
+    words: [w-saline, w-extinguisher, w-everyone]
+    cue: "책임 간호사 → 팀: 시작 전에 소화 도구 위치를 모두가 실제로 알고 있는지 분명히 확인하려 한다."
+    scale: ["Is there saline somewhere close by?", "Does anyone know where the extinguisher is?", "Everyone, show me the saline and extinguisher."]
+    at: 2
+    why: "불이 났을 때 소화기와 생리식염수를 찾느라 몇 초가 걸리면 그만큼 늦어져요. '아는 사람 있나요?'보다 모두가 위치를 가리키게 하면 정말 아는지 확인돼요."
+    example: "Everyone, show me the saline and extinguisher."
+    exKo: "모두 생리식염수와 소화기가 어디 있는지 가리켜 보세요."
+  context:
+    words: [w-extinguisher]
+    word: extinguisher
+    ko: 소화기
+    scenes:
+      ok1: {who: "책임 간호사 → 수술팀", icon: me, en: "Let's confirm where the saline and extinguisher are."}
+      odd: {who: "불이 난 순간, 동료에게", icon: siren, en: "For your reference, the extinguisher is mounted by the door, and I'll walk you through how it works.", fix: "Extinguisher by the door — grab it!"}
+      ok2: {who: "수술 기록", icon: board, en: "Extinguisher and saline locations confirmed with the team."}
+    why: "시작 전 점검 때는 천천히 위치를 알려 줘도 되지만, 불이 난 순간에는 설명이 길어질수록 대응이 늦어요. 위기 때는 짧게 위치와 할 일만."
+  swap:
+    words: [w-confirm, w-saline, w-extinguisher]
+    who: "책임 간호사 → 수술팀 · 시작 전 소화 도구 확인"
+    icon: me
+    before: ["", "You should all know where the extinguisher is already.", ""]
+    opts:
+      ans: ["Let's confirm where the saline and extinguisher are.", "함께 확인하자는 말이라 모르는 사람도 부담 없이 알려 달라고 할 수 있다."]
+      orig: ["You should all know where the extinguisher is already.", "아는 것을 당연시하며 나무라는 말투라 모르는 사람이 말하기 어렵다."]
+      other: ["I assume somebody checked where the extinguisher is.", "누가 확인했는지 모른 채 넘어간다. 확인되지 않은 채로 남을 수 있다."]
+    why: "소화 도구 위치는 모두가 아는 것이 중요하므로, 모르는 사람이 편하게 말할 수 있는 분위기가 안전해요."
+    ko: "생리식염수와 소화기가 어디 있는지 확인합시다"
+- sit: 6
+  slider:
+    words: [w-fio2, w-airway, w-case]
+    cue: "순회간호사 → 마취과 의사: 기도 수술이라 소작 전에 산소를 어떻게 할지 궁금하다. 마취과 의사가 기도에 집중하고 있으니 부담 주지 않고 의견만 묻는다."
+    scale: ["Any thoughts on the oxygen for cautery?", "Can we plan the oxygen before cautery?", "We must settle the oxygen before cautery."]
+    at: 0
+    why: "기도 수술에서는 산소 농도를 어떻게 할지가 화재 위험과 환자 산소화 사이의 균형이라 마취과 의사가 판단해요. 간호사는 먼저 가볍게 의견을 묻고, 그 판단을 존중하는 것이 맞아요."
+    example: "Any thoughts on the oxygen for cautery?"
+    exKo: "소작 전 산소는 어떻게 생각하세요?"
+  context:
+    words: [w-airway, w-case]
+    word: airway case
+    ko: 기도 수술
+    scenes:
+      ok1: {who: "순회간호사 → 마취과 의사", icon: me, en: "This is an airway case, so let's plan the oxygen with care."}
+      odd: {who: "보호자 대기실에서 보호자에게", icon: me, en: "This is an airway case with high ignition risk, so the FiO2 will be titrated.", fix: "Because the surgery is near your husband's breathing tube, we take extra fire-safety steps."}
+      ok2: {who: "수술 기록", icon: board, en: "Airway case: fire risk reviewed with anesthesia and the surgeon."}
+    why: "airway case와 FiO2는 의료진끼리 쓰는 말이에요. 보호자에게 풀이 없이 전하면 무슨 뜻인지, 무엇이 걱정인지 알기 어려워요. 보호자에게는 어디가 수술 부위이고 무엇을 더 조심하는지 쉽게."
+  swap:
+    words: [w-fio2, w-titrate, w-surgeon]
+    who: "순회간호사 → 마취과 의사 · 소작 전 산소 계획"
+    icon: me
+    before: ["", "Turn the oxygen down before the surgeon starts.", ""]
+    opts:
+      ans: ["Before cautery, what's your plan for the oxygen?", "산소를 어떻게 할지는 마취과 의사가 정하므로, 계획을 묻는 질문이 간호사의 몫에 맞는다."]
+      orig: ["Turn the oxygen down before the surgeon starts.", "산소를 내리라는 지시다. 환자 산소화와 균형을 보는 마취과 의사의 판단을 간호사가 대신하는 꼴이다."]
+      other: ["I'll turn the oxygen down myself before cautery.", "간호사가 혼자 산소를 조절하겠다는 말이다. 산소는 마취과 의사의 몫이라 맞지 않다."]
+    why: "산소 농도는 화재 위험과 환자 산소화를 함께 보며 마취과 의사가 정해요. 간호사는 계획을 묻고 확인해요."
+    ko: "소작 전에 산소를 어떻게 하실 계획이세요?"

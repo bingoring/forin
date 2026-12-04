@@ -1,0 +1,61 @@
+# or-surgical-fire — 검토 B가 새로 쓴 사실문 오답(최종에 그대로 남은 것)
+
+- 0.0 [화재 삼각 요소 인지] `Let's identify our oxidizer, ignition source, and fuel.` / ko 산화제, 발화원, 가연물을 하나씩 짚어 봅시다.
+  - 이 세 가지가 함께 화재 삼각을 이룹니다.
+- 0.3 [화재 삼각 요소 인지] `Let's stay aware of the fire triangle throughout the case.` / ko 케이스 내내 화재 삼각을 계속 인지합시다.
+  - 화재 삼각은 케이스 도중에도 바뀔 수 있습니다.
+- 1.1 [산소 농도 확인] `Can we lower the FiO2 if it's clinically safe?` / ko 임상적으로 안전하다면 FiO2를 낮출 수 있을까요?
+  - FiO2를 낮추기 전에 산소포화도를 같이 볼까요?
+  - FiO2가 높으면 수술 부위 화재 위험이 커져요.
+- 3.4 [소작기 안전 보관] `Let's remind each other to holster the cautery.` / ko 소작기를 홀스터에 넣자고 서로 상기시킵시다.
+  - 드레이프 위에 둔 소작기는 실수로 눌려 켜질 수 있습니다.
+- 4.0 [드레이프 산소 고임 방지] `Let's tent the drapes to prevent oxygen pooling.` / ko 산소가 고이지 않도록 드레이프를 텐트처럼 세웁시다.
+  - 산소는 공기보다 조금 무거워서 덮인 곳 아래에 고입니다.
+- 4.3 [드레이프 산소 고임 방지] `Let's leave a small gap so oxygen can vent.` / ko 산소가 배출되도록 작은 틈을 남겨 둡시다.
+  - 틈으로 빠진 산소는 방 공기와 섞입니다.
+- 6.1 [기도 수술 산소 저감] `Can we titrate the FiO2 down before cautery?` / ko 소작 전에 FiO2를 낮출 수 있을까요?
+  - FiO2는 환자 상태에 따라 달라져요.
+- 7.1 [소독제 고임 제거] `Let's blot it out before we drape.` / ko 드레이프를 덮기 전에 흡수시켜 제거합시다.
+  - 흡수시키기 전에 고인 곳을 모두 찾읍시다.
+- 8.1 [소작 전 산소 조정 요청] `Can anesthesia adjust the FiO2 now?` / ko 마취과에서 지금 FiO2를 조정할 수 있을까요?
+  - FiO2는 들이마시는 산소의 비율이에요.
+- 8.2 [소작 전 산소 조정 요청] `Let's verbalize when the oxygen is safe.` / ko 산소가 안전할 때 말로 알립시다.
+  - 산소는 마취과에서 맞춥니다.
+- 9.1 [레이저 사용 화재 예방] `Can we lower the oxygen before the laser fires?` / ko 레이저를 쏘기 전에 산소를 낮출 수 있을까요?
+  - 레이저는 쏘는 순간 아주 강한 열을 내요.
+- 10.1 [두경부 수술 산소 관리] `Can we scavenge or lower the supplemental oxygen?` / ko 보충 산소를 배출하거나 낮출 수 있을까요?
+  - 낮추기 전에 지금 유량이 얼마예요?
+  - 보충 산소는 보통 코 캐뉼라로 줘요.
+- 11.0 [드레이프 아래 산소 환기] `Let's ventilate under the drapes before we start.` / ko 시작 전에 드레이프 아래를 환기시킵시다.
+  - 갇힌 산소는 작은 불씨도 크게 키웁니다.
+- 11.3 [드레이프 아래 산소 환기] `Let's open up the drapes a bit before cautery.` / ko 소작 전에 드레이프를 조금 열어 둡시다.
+  - 드레이프를 열기 전에 집도의에게 물어봅시다.
+  - 조금만 열어도 갇힌 기체가 빠집니다.
+- 12.2 [발화원 사용 팀 경고] `Let's keep oxygen and fuel clear of the tip.` / ko 산소와 가연물을 팁에서 멀리 둡시다.
+  - 소작기 팁은 쓰고 나서도 한동안 뜨겁습니다.
+- 13.2 [상체 고위험 부위 확인] `Let's stay extra cautious with ignition here.` / ko 여기서는 발화원에 각별히 조심합시다.
+  - 발화원을 쓸 때마다 복창합시다.
+- 14.0 [화재 위험 사전 평가] `Let's run our fire risk assessment now.` / ko 지금 화재 위험 평가를 실행합시다.
+  - 먼저 점수표부터 꺼냅시다.
+- 14.4 [화재 위험 사전 평가] `I'll confirm our precautions with the whole team.` / ko 팀 전체와 예방 조치를 확인할게요.
+  - 먼저 팀 전체를 한자리에 모을게요.
+- 15.1 [드레이프 발화 초기 대응] `Smother it and pull the burning drape away.` / ko 덮어 끄고 타는 드레이프를 떼어 내세요.
+  - 덮어 끌 때는 젖은 수건을 주로 써요.
+- 17.0 [환자 화상 화재 진화] `Smother the flames on the patient immediately.` / ko 환자에게 붙은 불꽃을 즉시 덮어 끄세요.
+  - 덮으면 불꽃에 공기가 닿지 않아요.
+- 17.2 [환자 화상 화재 진화] `Cool the area with saline once the fire's out.` / ko 불이 꺼지면 생리식염수로 부위를 식히세요.
+  - 부위를 식힌 뒤에 화상 정도를 살피세요.
+  - 빨리 식힐수록 화상이 덜 깊게 남아요.
+- 19.0 [화재 확산 대피 판단] `If we can't control it, we evacuate the patient.` / ko 통제할 수 없다면 환자를 대피시킵니다.
+  - 대피 경로는 문 밖 복도로 이어집니다.
+- 19.1 [화재 확산 대피 판단] `Pull the alarm and call for help now.` / ko 경보를 울리고 지금 도움을 요청하세요.
+  - 화재 경보는 대개 출입문 옆 벽에 붙어요.
+  - 경보를 울리면 병원 전체에 화재가 알려져요.
+- 19.3 [화재 확산 대피 판단] `This is spreading past the field — do we evacuate the room or can we knock it down?` / ko 이건 수술 부위를 넘어 번지고 있어요 — 방을 비울까요, 아니면 진압할 수 있을까요?
+  - 불이 수술 부위를 넘어 번지면 이 방 안의 모두가 위험해질 수 있어요.
+  - 불이 번지면 연기가 수술실 전체로 금방 퍼져 숨쉬기 어려워질 수 있어요.
+- 20.0 [화재 후 기도 손상 평가] `Let's assess for airway burns and inhalation injury.` / ko 기도 화상과 흡입 손상을 평가합시다.
+  - 평가한 뒤 결과를 차트에 남깁시다.
+  - 흡입 손상은 점점 심해질 때가 많습니다.
+- 20.1 [화재 후 기도 손상 평가] `Watch for soot, stridor, or facial swelling.` / ko 그을음, 협착음, 얼굴 부종을 지켜보세요.
+  - 협착음은 들이쉴 때 나는 높은 소리예요.

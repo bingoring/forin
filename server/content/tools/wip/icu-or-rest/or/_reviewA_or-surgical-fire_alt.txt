@@ -1,0 +1,41 @@
+## 비KP 대안
+4.4 "I'll check that the drapes are tented before we start." ['V5·V8·V9 ✓'] words ✓
+6.4 "Let's share the plan with the surgeon before cautery." ['V5·V8·V9 ✓'] words ✓
+8.3 "Let's wait to hear it's safe before cautery starts." ['V5·V8·V9 ✓'] words ✓
+10.4 "I'll watch the field carefully while you manage the FiO2." ['V5·V8·V9 ✓'] words ✓
+12.3 "I'll call it out every time before you activate it." ['V5·V8·V9 ✓'] words ✓
+16.3 "I'll call for help while you stop ventilation and disconnect the circuit!" ['V5·V8·V9 ✓'] words ✓
+16.4 "Let's check the tube for any missing pieces once it's out." ['V5·V8·V9 ✓'] words ✓
+18.3 "While you shut off the gas, I'll pull the burning drapes away!" ['V5·V8·V9 ✓'] words ✓
+## chunks만
+7.3 ["I'll", 'check', "under the patient's back", 'for any pooling', '.'] ['V5·V8·V9 ✓']
+7.4 ["Let's", 'make sure', 'nothing is wet', 'before we start', '.'] ['V5·V8·V9 ✓']
+8.4 ["Let's speak up", 'so the whole team', 'hears', '.'] ['V5·V8·V9 ✓']
+8.4 ["Let's speak up", 'so', 'the whole team hears', '.'] ['V5·V8·V9 ✓']
+9.4 ["Let's put on", 'eye protection', 'before', 'the laser fires', '.'] ['V5·V8·V9 ✓']
+9.4 ["Let's put on", 'eye protection', 'before the laser fires', '.'] ['V8✗(3<4)']
+12.3 ["I'll call it out", 'every time', 'before', 'I activate it', '.'] ['V5·V8·V9 ✓']
+13.4 ["Let's share", 'this risk', 'with the whole team', '.'] ['V5·V8·V9 ✓']
+14.3 ['During time-out', ", let's score", "this case's fire risk", '.'] ['V5·V8·V9 ✓']
+20.4 ["Let's watch", 'closely', 'for any signs of swelling', '.'] ['V5·V8·V9 ✓']
+## KP 대안
+16.0 'Airway fire — there are flames in the tube!' ['V5·V8·V9 ✓'] words ✓
+16.1 "Saline's ready for the airway once you remove the tube." ['V5·V8·V9 ✓'] words ✓
+16.2 'What do you need to re-establish the airway?' ['V5·V8·V9 ✓'] words ✓
+18.0 'Is the oxygen to the patient shut off?' ['V5·V8·V9 ✓'] words ✓
+20.2 'Do we need early intubation and ICU transfer?' ['V5·V8·V9 ✓'] words ✓
+13.0 'Surgery above the xiphoid is higher fire risk.' ['V5·V8·V9 ✓'] words ✓
+## KP chunks(보고만)
+0.3 ["Let's stay aware", 'of the fire triangle', 'throughout the case', '.'] ['V8✗(3<4)']
+2.1 ["Let's wait", 'the full dry time', 'the manufacturer recommends', '.'] ['V8✗(3<4)']
+11.2 ['A minute of airflow', 'lowers', 'the concentration', '.'] ['V5·V8·V9 ✓']
+13.0 ['Surgery above the chest', 'is higher fire risk', '.'] ['V8✗(2<3)']
+18.1 ['Cutting the oxidizer', 'starves', 'the fire', '.'] ['V5·V8·V9 ✓']
+
+## 모의 반영 (KP 대안 미적용, w-right 삭제)
+  orphan: []
+  example on changed sentence: [('w-activate', (12, 3)), ('w-anesthesia', (6, 4)), ('w-call', (12, 3)), ('w-carefully', (10, 4)), ('w-manage', (10, 4)), ('w-spread', (18, 3)), ('w-ventilation', (16, 3))]
+
+## 모의 반영 (KP 대안 적용, w-right 삭제)
+  orphan: ['w-flood']
+  example on changed sentence: [('w-activate', (12, 3)), ('w-anesthesia', (6, 4)), ('w-call', (12, 3)), ('w-carefully', (10, 4)), ('w-circuit', (16, 0)), ('w-disconnect', (16, 0)), ('w-early', (20, 2)), ('w-flood', (16, 1)), ('w-icu', (20, 2)), ('w-intubation', (20, 2)), ('w-manage', (10, 4)), ('w-off', (18, 0)), ('w-reestablish', (16, 2)), ('w-remove', (16, 1)), ('w-shut', (18, 0)), ('w-spread', (18, 3)), ('w-stop', (16, 0)), ('w-transfer', (20, 2)), ('w-ventilation', (16, 3))]

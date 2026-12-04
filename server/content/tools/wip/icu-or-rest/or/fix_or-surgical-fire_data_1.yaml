@@ -1,0 +1,114 @@
+# 단어 수정(A W1~W22). rep: 오답 목록에서 old -> new 로 한 칸씩 바꿈. set: 필드 통째로.
+rep:
+  # W1~W13 (정답 둘·다른 뜻·가까운 뜻)
+  - {id: w-alarm, f: distractorsEn, o: [alert], n: [harm]}
+  - {id: w-flame, f: distractorsEn, o: [flare], n: [fluke]}
+  - {id: w-circuit, f: distractorsEn, o: [circuitry], n: [circus]}
+  - {id: w-holster, f: distractorsEn, o: [holder, hoster], n: [bolster, lobster]}
+  - {id: w-ignition, f: distractorsKo, o: [점화 장치], n: [가연물]}
+  - {id: w-reestablish, f: distractorsEn, o: [reinstate], n: [reassemble]}
+  - {id: w-element, f: distractorsKo, o: [원소], n: [원인]}
+  - {id: w-case, f: distractorsKo, o: [상자(보관함)], n: [병실(입원실)]}
+  - {id: w-concentration, f: distractorsKo, o: [집중력], n: [유량]}
+  - {id: w-solution, f: distractorsKo, o: [해결책], n: [분말]}
+  - {id: w-area, f: distractorsKo, o: [면적(넓이)], n: [자세(체위)]}
+  - {id: w-timeout, f: distractorsKo, o: [휴식 시간], n: [회복 관찰]}
+  - {id: w-second, f: distractorsKo, o: [순번], n: [분]}
+  - {id: w-number, f: distractorsEn, o: [numeral], n: [lumber]}
+  - {id: w-number, f: distractorsKo, o: [숫자 표기], n: [경고음]}
+  - {id: w-emergency, f: distractorsEn, o: [urgency], n: [agency]}
+  - {id: w-supplemental, f: distractorsEn, o: [supplement, complemental], n: [sentimental, incremental]}
+  # W21
+  - {id: w-check, f: distractorsEn, o: [chick, chuck], n: [choke, chuck]}
+  - {id: w-wear, f: distractorsEn, o: [weir, swear], n: [weave, tear]}
+  # W22 (품사가 다른 오답)
+  - {id: w-fuel, f: distractorsEn, o: [full], n: [fuse]}
+  - {id: w-bovie, f: distractorsEn, o: [Bovine], n: [Bowie]}
+  - {id: w-aware, f: distractorsEn, o: [beware], n: [awake]}
+  - {id: w-current, f: distractorsEn, o: [currency, curtain], n: [cursory, coherent]}
+  - {id: w-lower, f: distractorsEn, o: [lover, louder], n: [loosen, lure]}
+  - {id: w-safe, f: distractorsEn, o: [save], n: [same]}
+  - {id: w-start, f: distractorsEn, o: [stark], n: [stall]}
+  - {id: w-cut, f: distractorsEn, o: [cup, cot], n: [cue, coat]}
+  - {id: w-dry, f: distractorsEn, o: [dye, dray], n: [drab, dire]}
+  - {id: w-wait, f: distractorsEn, o: [weight], n: [wake]}
+  - {id: w-linger, f: distractorsEn, o: [finger, singer], n: [lunge, hinge]}
+  - {id: w-field, f: distractorsEn, o: [feel, filed], n: [fold, feud]}
+  - {id: w-keep, f: distractorsEn, o: [keen], n: [seep]}
+  - {id: w-leave, f: distractorsEn, o: [leaf], n: [heave]}
+  - {id: w-plan, f: distractorsEn, o: [plain], n: [plank]}
+  - {id: w-save, f: distractorsEn, o: [safe], n: [salve]}
+  - {id: w-coordinate, f: distractorsEn, o: [coordinator], n: [coagulate]}
+  - {id: w-wet, f: distractorsEn, o: [west, net], n: [weak, white]}
+  - {id: w-team, f: distractorsEn, o: [tame], n: [theme]}
+  - {id: w-appropriate, f: distractorsEn, o: [appreciate], n: [approachable]}
+  - {id: w-supply, f: distractorsEn, o: [supple, apply], n: [supper, sample]}
+  - {id: w-scavenge, f: distractorsEn, o: [savage], n: [scrounge]}
+  - {id: w-low, f: distractorsEn, o: [law], n: [lone]}
+  - {id: w-manage, f: distractorsEn, o: [manager, manual], n: [mangle, massage]}
+  - {id: w-ventilate, f: distractorsEn, o: [ventricle], n: [vindicate]}
+  - {id: w-escape, f: distractorsEn, o: [scape], n: [escort]}
+  - {id: w-open, f: distractorsEn, o: [oven], n: [omit]}
+  - {id: w-clear, f: distractorsEn, o: [clerk], n: [cheer]}
+  - {id: w-activate, f: distractorsEn, o: [activity], n: [captivate]}
+  - {id: w-high, f: distractorsEn, o: [hide, height], n: [shy, hind]}
+  - {id: w-stay, f: distractorsEn, o: [stairs], n: [sway]}
+  - {id: w-share, f: distractorsEn, o: [shore], n: [shear]}
+  - {id: w-run, f: distractorsEn, o: [rug], n: [ruin]}
+  - {id: w-pour, f: distractorsEn, o: [poor], n: [purr]}
+  - {id: w-smother, f: distractorsEn, o: [smoother, mother], n: [smolder, smear]}
+  - {id: w-burn, f: distractorsEn, o: [bun], n: [churn]}
+  - {id: w-remove, f: distractorsEn, o: [remote], n: [renew]}
+  - {id: w-flood, f: distractorsEn, o: [blood], n: [flock]}
+  - {id: w-material, f: distractorsEn, o: [maternal], n: [maternity]}
+  - {id: w-gown, f: distractorsEn, o: [gone], n: [gong]}
+  - {id: w-off, f: distractorsEn, o: [offer], n: [odd]}
+  - {id: w-starve, f: distractorsEn, o: [starch], n: [strive]}
+  - {id: w-help, f: distractorsEn, o: [held, hello], n: [heap, kelp]}
+  - {id: w-soot, f: distractorsEn, o: [soft], n: [soup]}
+  - {id: w-facial, f: distractorsEn, o: [facet], n: [fiscal]}
+  - {id: w-transfer, f: distractorsEn, o: [transform], n: [transistor]}
+  - {id: w-lasersafe, f: distractorsEn, o: [later-safe], n: [latex-safe]}
+  - {id: w-extinguisher, f: distractorsEn, o: [distinguisher], n: [distributor]}
+  # W20 (모욕·술 조각)
+  - {id: w-careful, f: decoyChips, o: [fool], n: [fill]}
+  - {id: w-off, f: decoyChips, o: [oaf], n: [aff]}
+  - {id: w-control, f: decoyChips, o: [troll], n: [trail]}
+  - {id: w-cautery, f: decoyChips, o: [cow], n: [caw]}
+  - {id: w-cautious, f: decoyChips, o: [cow], n: [caw]}
+  - {id: w-precaution, f: decoyChips, o: [cow], n: [caw]}
+  - {id: w-oxygen, f: decoyChips, o: [gin], n: [jen]}
+  - {id: w-surgeon, f: decoyChips, o: [gin], n: [jun]}
+  - {id: w-laser, f: decoyChips, o: [lo], n: [le]}
+  - {id: w-lasersafe, f: decoyChips, o: [lo], n: [le]}
+  - {id: w-transport, f: decoyChips, o: [pork], n: [part]}
+set:
+  # W15 구 헤드워드
+  - id: w-loud
+    v: {en: out loud, ipa: "/aʊt ˈlaʊd/", ko: 소리 내어, chips: [[out], [loud]], decoyChips: [owl, load],
+        distractorsEn: [out cold, out back], distractorsKo: [속으로, 글로],
+        cue: 속으로 하지 않고 남들이 듣게 소리를 내서 — 가스가 꺼졌는지 이렇게 확인받는다}
+  - id: w-speak
+    v: {en: speak up, ipa: "/spiːk ʌp/", ko: 목소리를 내다, chips: [[speak], [up]], decoyChips: [peak, op],
+        distractorsEn: [speed up, sneak up],
+        cue: 걱정을 속에 두지 않고 팀이 듣게 입 밖으로 꺼낸다는 구동사}
+  # W16·W17 ko
+  - id: w-transport
+    v: {ko: 이송(옮겨 감), distractorsKo: [보관(쌓아 둠), 교육(가르침)]}
+  - id: w-clear
+    v: {ko: 치워진(비우다), distractorsKo: [채워진(가득 넣다), 표시된(표를 하다)],
+        cue: 걸리적거리는 것 없이 비어 있는, 또는 그렇게 비우는 — 소작기 팁 주변은 늘 이래야 한다}
+  # W18 cue
+  - {id: w-cautery, v: {cue: 열이나 전기로 조직을 지지거나 출혈을 막는 기구 — 쓰지 않을 때는 전용 집에 꽂아 둔다}}
+  - {id: w-step, v: {cue: 절차를 차례로 나눈 한 토막 — 서두르면 이 부분을 건너뛰게 된다}}
+  - {id: w-supply, v: {cue: 수술에 쓰려고 갖춰 둔 드레이프·튜브·거즈 같은 것들}}
+  - {id: w-low, v: {cue: 수치가 아래쪽에 머무는 — 산소 농도는 안전한 한도 안에서 이렇게 둔다}}
+  - {id: w-possible, v: {cue: 할 수 있는 한도 안에 드는 — '안전한 한도 안에서 최대한'이라고 할 때 쓴다}}
+  - {id: w-surgery, v: {cue: 몸을 열어 치료하는 일 — 가슴 위쪽에서 하면 화재 위험이 높다}}
+  - {id: w-incision, v: {cue: 수술하려고 칼로 피부를 가른 자리}}
+  - {id: w-ventilation, v: {cue: 폐로 공기를 드나들게 하는 호흡 지원, 또는 공기를 바꿔 주는 일}}
+  - {id: w-alarm, v: {cue: 위험을 건물 전체에 알리려고 울리는 시끄러운 장치}}
+  - {id: w-help, v: {cue: 손이 모자랄 때 다른 사람에게 청하는 손길}}
+  - {id: w-airflow, v: {cue: 공기가 한쪽에서 다른 쪽으로 움직이는 것 — 드레이프 아래 산소를 빼낸다}}
+  - {id: w-surgeon, v: {cue: 수술을 직접 맡아 하는 의사}}
+remove: [w-right]

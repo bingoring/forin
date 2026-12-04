@@ -1,0 +1,164 @@
+## A. 단어
+  dEn-WORD w-check: 'chick'
+  CUE-KO w-step: ko '단계' in cue: 절차를 이루는 한 단계
+  DECOY-WORD w-cautery: decoy 'cow'
+  DECOY-WORD w-careful: decoy 'fool'
+  DECOY-COMBO w-lasersafe: 'loser-'
+  DECOY-COMBO w-laser: 'loser'
+  dEn-WORD w-wear: 'swear'
+  CUE-KO w-supply: ko '물품' in cue: 수술에 쓰려고 갖춰 둔 물품들
+  CUE-KO w-low: ko '낮은' in cue: 수치가 낮은 쪽에 있을 때
+  CUE-KO w-possible: ko '가능한' in cue: 할 수 있는 한도 안에서 가능한
+  CUE-KO w-surgery: ko '수술' in cue: 몸을 절개해서 치료하는 수술
+  DECOY-WORD w-cautious: decoy 'cow'
+  CUE-KO w-incision: ko '절개' in cue: 수술하려고 피부에 칼로 낸 절개 자리
+  DECOY-WORD w-precaution: decoy 'cow'
+  CUE-KO w-ventilation: ko '환기' in cue: 폐로 공기를 드나들게 하는 호흡 지원, 또는 공기를 바꿔 주는 환기
+  DECOY-WORD w-off: decoy 'oaf'
+  DECOY-WORD w-control: decoy 'troll'
+  CUE-KO w-alarm: ko '경보' in cue: 위험을 건물 전체에 알리는 시끄러운 경보 장치
+  CUE-KO w-help: ko '도움' in cue: 손이 모자랄 때 다른 사람의 도움을 청하거나 주는 일
+  DECOY-WORD w-transport: decoy 'pork'
+
+## B. 문장 chunks·blank
+0.0 KP Let's identify / our oxidizer / , ignition source / , and fuel / .  ['blankLEN:extinguisher']
+0.1 KP High oxygen / plus the Bovie / is our main fire risk / here / .  ['blankLEN:retractor']
+0.2 KP Everyone should know / where those three elements / are / .  
+0.3    Let's stay aware / of the fire triangle / throughout / the case / .  ['blankLEN:before', 'blankLEN:after']
+0.4    I'll point out / the oxidizer / , the ignition source / , and the fuel / .  
+1.0 KP What's / the current / oxygen concentration / ?  
+1.1 KP Can we lower / the FiO2 / if it's / clinically safe / ?  
+1.2 KP Let's document / the oxygen level / before we begin / .  
+1.3    I'll check / the monitor / and confirm / the number / .  
+1.4    We should confirm / this / before the surgeon / starts cutting / .  
+2.0 KP The prep / needs to be / fully dry / before draping / .  
+2.1 KP Let's wait / the full dry time / the manufacturer / recommends / .  ['blankLEN:surgeon', 'blankLEN:resident']
+2.2 KP Flammable vapors / linger if we rush / this step / .  
+2.3    A few more minutes / now / can prevent / a fire later / .  
+2.4    Let's check / for any pooling / before we drape / .  
+3.0 KP Let's return / the cautery / to its holster / between uses / .  
+3.1 KP An active tip / on the drapes / is / a fire risk / .  
+3.2 KP Keeping it holstered / protects / the whole field / .  
+3.3    I'll holster / the Bovie / every time / I set it down / .  ['blankLEN:bag']
+3.4    Let's remind each other / to holster / the cautery / .  
+4.0 KP Let's tent the drapes / to prevent / oxygen pooling / .  
+4.1 KP Trapped oxygen / under the drapes / raises / the fire risk / .  
+4.2 KP Good airflow / keeps / the concentration down / .  
+4.3    Let's leave / a small gap / so oxygen / can vent / .  
+4.4    I'll check / the drapes / for any tenting / before we start / .  
+5.0 KP Let's confirm / where the saline / and extinguisher are / .  
+5.1 KP Everyone should know / our fire response / plan / .  
+5.2 KP Knowing the location / saves seconds / in an emergency / .  
+5.3    I'll point out / the extinguisher / on my way / in / .  
+5.4    Let's make sure / the saline / is within reach / .  
+6.0 KP Airway cases / carry a high / fire risk / with oxygen / .  
+6.1 KP Can we titrate / the FiO2 down / before cautery / ?  
+6.2 KP Let's coordinate / the oxygen level / with the surgeon / .  
+6.3    This is / an airway case / , so let's be / extra careful / .  
+6.4    I'll let anesthesia know / before the surgeon / starts / .  
+7.0 KP There's / prep pooling / under the patient / .  
+7.1 KP Let's blot / it out / before we drape / .  
+7.2 KP Pooled solution / can ignite / with cautery / .  
+7.3    I'll check / under the patient's back / for any / pooling / .  
+7.4    Let's make sure / nothing is wet / before we / start / .  
+8.0 KP Before cautery / , let's confirm / the oxygen level / .  
+8.1 KP Can anesthesia / adjust the FiO2 / now / ?  
+8.2 KP Let's verbalize / when the oxygen / is safe / .  
+8.3    I'll wait / to hear / it's safe / before I start / .  
+8.4    Let's speak up / so the whole team / hears / .  
+9.0 KP Let's use / laser-safe drapes / and an appropriate tube / .  
+9.1 KP Can we lower / the oxygen / before the laser / fires / ?  
+9.2 KP Everyone should wear / the right / eye protection / .  
+9.3    I'll switch / to laser-safe supplies / before we start / .  ['blankLEN:plain']
+9.4    Let's put on / eye protection / before the laser / fires / .  
+10.0 KP Oxygen near the face / raises / the fire risk / here / .  
+10.1 KP Can we scavenge / or lower / the supplemental oxygen / ?  ['blankLEN:portable', 'blankLEN:bottled']
+10.2 KP Let's keep / the concentration / as low as / safely possible / .  ['blankLEN:volume', 'blankLEN:humidity']
+10.3    This is / a head and neck case / near / the oxygen source / .  
+10.4    I'll manage / the FiO2 carefully / during this case / .  
+11.0 KP Let's ventilate / under the drapes / before we start / .  
+11.1 KP Trapped oxygen / needs a path / to escape / .  
+11.2 KP A minute of airflow / lowers / the concentration / .  
+11.3    Let's open up / the drapes / a bit / before cautery / .  
+11.4    I'll check / the airflow / before we begin / .  
+12.0 KP Announcing: / cautery is going / active now / .  
+12.1 KP Everyone / , be aware / the ignition source / is in use / .  
+12.2 KP Let's keep / oxygen and fuel / clear / of the tip / .  
+12.3    I'll call it out / every time / before I / activate it / .  ['blankLEN:drop']
+12.4    Let's make sure / the field / is clear / before cautery / .  
+13.0 KP Surgery above the chest / is higher / fire risk / .  ['blankLEN:bleeding', 'blankLEN:infection']
+13.1 KP Oxygen tends / to collect / near the head / and neck / .  
+13.2 KP Let's stay extra cautious / with ignition / here / .  
+13.3    This incision's / above the xiphoid / , so we're in / a high-risk zone / .  
+13.4    Let's share / this risk / with the whole / team / .  
+14.0 KP Let's run / our fire risk assessment / now / .  ['blankLEN:alarm', 'blankLEN:poster']
+14.1 KP We have oxygen / , an ignition source / , and fuel / — that's high risk / .  ['blankLEN:irrigation']
+14.2 KP Let's agree / on our precautions / before starting / .  ['blankLEN:breaks']
+14.3    During time-out / , let's score / this case's / fire risk / .  
+14.4    I'll confirm / our precautions / with the whole team / .  
+15.0 KP Fire on the drapes / — pour saline / now / !  
+15.1 KP Smother it / and pull / the burning drape away / .  ['blankLEN:wet', 'blankLEN:old']
+15.2 KP Call it out / so the whole team / responds / .  
+15.3    The drape just caught / — grab the saline / , I'm smothering it / now / !  
+15.4    Let's pull / the burning drape / off the field / .  
+16.0 KP Airway fire / — stop the gas / and disconnect / the circuit / !  
+16.1 KP Remove the tube / and flood / the field / with saline / .  
+16.2 KP Re-establish / the airway / once it's out / .  
+16.3    Airway fire / — stop ventilation / , disconnect the circuit / , we need to act / right now / !  
+16.4    Let's flood / the field / with saline / right away / .  
+17.0 KP Smother the flames / on the patient / immediately / .  
+17.1 KP Pull / the burning material / away / from the skin / .  
+17.2 KP Cool the area / with saline / once the fire's / out / .  
+17.3    The patient's gown / is burning / — smother it / , get the flames / off the skin now / !  ['blankLEN:wet']
+17.4    Let's cool / her skin / with saline right away / .  
+18.0 KP Shut off the oxygen / at the source / immediately / .  
+18.1 KP Cutting the oxidizer / starves / the fire / .  ['blankLEN:tray', 'blankLEN:gown']
+18.2 KP Confirm the gas / is off / out loud / .  
+18.3    Cut the oxygen / — shut off / the source / now before this spreads / !  
+18.4    Let's make sure / the gas / is off / before we go further / .  
+19.0 KP If we can't / control it / , we evacuate / the patient / .  
+19.1 KP Pull the alarm / and call for help / now / .  
+19.2 KP Let's decide: / contain it / or clear the room / .  
+19.3    This is spreading / past the field / — do we evacuate the room / or can we knock it down / ?  
+19.4    I'll call / for help / while you pull / the alarm / .  
+20.0 KP Let's assess / for airway burns / and inhalation injury / .  
+20.1 KP Watch for soot / , stridor / , or facial swelling / .  
+20.2 KP We may need / early intubation / and ICU transfer / .  
+20.3    The fire's out / — now we need / to assess her airway / for inhalation injury / before transport / .  ['blankLEN:reschedule']
+20.4    Let's watch closely / for any signs / of swelling / .  
+
+## C. 뉘앙스 분포·context word·자기모순
+  slider[6] WRONG[1] 'Can we plan the oxygen before cautery?' ~ [('6.1', 0.76, 'Can we titrate the FiO2 down before cautery?'), ('9.1', 0.73, 'Can we lower the oxygen before the laser fires?')]
+  swap[6] WRONG 'Turn the oxygen down before the surgeon starts.' ~ [('6.4', 0.73, "I'll let anesthesia know before the surgeon starts.")]
+  swap[6] answer has none of its words
+  swap[10] WRONG "I'll manage the FiO2 carefully during this case." ~ [('10.4', 1.0, "I'll manage the FiO2 carefully during this case.")]
+  swap[14] WRONG "I'll confirm the precautions with the surgeon later." ~ [('14.4', 0.79, "I'll confirm our precautions with the whole team.")]
+  slider[15] WRONG[1] 'Fire on the drape — saline, please!' ~ [('15.0', 0.78, 'Fire on the drapes — pour saline now!')]
+  slider[15] WRONG[2] 'Fire on the drape — saline and smother!' ~ [('15.0', 0.79, 'Fire on the drapes — pour saline now!')]
+  swap[16] WRONG 'Please remove the tube and flood the airway with saline.' ~ [('16.1', 0.85, 'Remove the tube and flood the field with saline.')]
+  swap[18] WRONG 'Shut off the oxygen at the source immediately.' ~ [('18.0', 1.0, 'Shut off the oxygen at the source immediately.')]
+  slider answerAt: {0: 7, 1: 7, 2: 7}  context bad-scene idx: {0: 7, 1: 7, 2: 7}  swap answer idx: {0: 7, 1: 7, 2: 7}
+
+## D. 단어 쓰임(상황별 개수·고아)
+  0: 14 words
+  1: 17 words
+  2: 16 words
+  3: 12 words
+  4: 17 words
+  5: 10 words
+  6: 14 words
+  7: 10 words
+  8: 13 words
+  9: 14 words
+  10: 17 words
+  11: 14 words
+  12: 14 words
+  13: 14 words
+  14: 17 words
+  15: 12 words
+  16: 13 words
+  17: 11 words
+  18: 13 words
+  19: 11 words
+  20: 15 words
+  orphan: []

@@ -1,0 +1,64 @@
+- sit: 17
+  rows:
+    - ["제거 지시", "run", "Remove every latex item처럼 every로 하나도 남기지 않는 범위를 밝히고, now로 지금 하라는 시점을 분명히 해요.", "every plastic item", "라텍스 물품을 전부 제거하려고 카트를 당겨 주세요.", "필드 위 물품은 전부 멸균 포장돼 있어요.", "pf", "latex", "metal", "paper", "steel", ""]
+    - ["장갑 교체", "bandage", "re-glove는 장갑을 다시 낀다는 한 단어이고, with latex-free gloves로 무엇으로 끼는지 못 박아요.", "at the sink", "모두 다시 끼려고 새 장갑을 꺼내세요.", "라텍스 프리 장갑은 카트 위쪽 칸에 있어요.", "pf", "re-glove", "re-gown", "re-scrub", "re-drape", ""]
+    - ["닦기 지시", "gear", "anything that touched latex에서 that절이 어떤 물건인지 한정해 닦을 범위를 정해요.", "the floor", "닿은 건 보통 장갑이나 지혈대예요.", "닦으려고 소독포를 꺼내 주세요.", "fp", "latex", "blood", "saline", "water", ""]
+    - ["제거 지시", "run", "still로 이미 알려 줬는데도 남아 있다는 급박함을 담고, strip them off는 거칠게 벗겨 내는 말이에요.", "— they're torn", "필드의 라텍스 장갑을 벗겨 내려고 서두르세요.", "필드에는 라텍스 프리 장갑 상자도 있어요.", "pf", "still", "already", "just", "again", ""]
+    - ["장갑 교체", "bandage", "needs to ... right now로 필요와 시점을 한 문장에 담아 급한 지시를 부드럽게 전해요.", "in the hall", "다들 장갑은 문 옆 상자에서 꺼낼 수 있어요.", "다들 지금 바로 다시 끼려고 새 장갑을 꺼내요.", "fp", "re-glove", "re-gown", "re-scrub", "re-drape", ""]
+    - ["진행 알림", "gear", "I'm wiping down처럼 진행형으로 지금 하고 있다는 걸 알리고, everything that으로 범위를 크게 잡아요.", "the drapes", "닿은 걸 닦으려고 소독포를 꺼내고 있어요.", "라텍스 물품에 닿은 건 장갑과 지혈대예요.", "pf", "wiping", "writing", "counting", "taking", ""]
+  order:
+    ko: 노출원 즉시 제거 4문장 순서
+    why: 필드의 라텍스 물품을 제거하라고 먼저 지시하고, 아직 남은 장갑을 벗기고, 모두 라텍스 프리 장갑으로 다시 끼고, 닿은 것을 닦아요.
+  lines:
+    - ["Remove every latex item from the field now.", "run", "지금 필드의 라텍스 물품을 전부 제거하세요", "제거"]
+    - ["Latex gloves are still on the field — strip them off.", "run", "라텍스 장갑이 아직 필드에 있어요 — 벗겨 내세요", "추가"]
+    - ["Once they're off, everyone needs to re-glove with latex-free gloves.", "bandage", "벗겨 내면 모두 라텍스 프리 장갑으로 다시 껴야 해요", "교체"]
+    - ["After that, wipe down anything that touched latex.", "gear", "그 뒤 라텍스가 닿은 건 전부 닦아 주세요", "청소"]
+- sit: 18
+  rows:
+    - ["준비 보고", "pill", "ready 뒤에 대시로 tell me the dose를 이어 준비는 끝났으니 지시만 달라는 뜻을 전해요.", "the time", "에피네프린은 방금 약 카트에서 꺼냈어요.", "에피네프린은 주사기에 라벨까지 붙였어요.", "ff", "ready", "sealed", "stored", "labeled", "위기 문장 - 용량을 마취과 의사에게 묻는 행동(정답)을 확인·기록·준비 보고로 바꾸면 투여 지시가 늦어짐. 같은 장면의 참인 말로 대체"]
+    - ["수액 보고", "gear", "wide open through처럼 열린 정도와 통로를 함께 말해 수액이 얼마나 빨리 들어가는지 그림이 그려져요.", "from the new bag", "대구경 라인은 굵은 바늘로 잡은 정맥로예요.", "수액 걸이대는 침대 머리맡에 있어요.", "ff", "line", "bag", "pole", "tray", "위기 문장 - 수액을 활짝 연 상태를 다른 상태로 바꾸면 순환 허탈 처치가 늦어짐. 같은 장면의 참인 말로 대체"]
+    - ["감시 보고", "monitor", "every minute으로 측정 간격을 숫자로 못 박아 혈압을 놓치지 않겠다는 뜻을 전해요.", "on the left arm", "혈압 측정 값은 모니터에 바로 나와요.", "혈압 커프는 팔 위쪽에 감아요.", "ff", "pressure", "weight", "height", "temperature", "위기 문장 - 혈압을 자주 재는 간격과 대상을 바꾸면 감시가 줄어듦. 같은 장면의 참인 말로 대체"]
+    - ["요청 받기", "pill", "I need는 필요한 것을 직접 말하는 꼴이라 마취과 의사가 급할 때 짧게 요구하는 표현이에요.", "the monitor", "혈압이 바닥을 치고 있어요 — 모니터가 계속 울려요.", "혈압이 바닥을 치고 있어요 — 에피네프린이 카트에 있어요.", "ff", "Her", "His", "My", "Your", "위기 문장(마취과 의사의 말) - 에피네프린이 필요하다는 요청을 확인·준비로 바꾸면 투여가 늦어짐. 같은 장면의 참인 말로 대체"]
+    - ["수액 지시", "gear", "wide ... through the large-bore line에서 wide가 열림 정도를, 뒤 구절이 쓸 통로를 정해요.", "from the warmer", "수액 볼루스는 한꺼번에 많이 주는 수액이에요.", "대구경 라인은 팔이나 손등에 잡아요.", "ff", "bolus", "pole", "cart", "chart", "위기 문장(마취과 의사의 말) - 수액을 활짝 여는 지시를 확인·준비로 바꾸거나 통로를 바꾸면 처치가 늦어짐. 같은 장면의 참인 말로 대체"]
+    - ["감시 보고", "monitor", "every single minute에서 single이 매분 하나도 빠지지 않는다는 뜻을 더 강하게 만들어요.", "on the screen", "그녀의 혈압은 모니터 맨 위에 나와요.", "그녀의 혈압은 커프로 팔에서 재요.", "ff", "her", "his", "my", "your", "위기 문장 - 혈압을 매분 재는 간격과 대상을 바꾸면 감시가 줄어듦. 같은 장면의 참인 말로 대체"]
+  order:
+    ko: 순환 허탈 대응 4문장 순서
+    why: 혈압이 떨어졌음을 알리며 도움을 부르고, 수액을 활짝 열고, 에피네프린이 준비됐으니 용량을 달라고 하고, 혈압을 계속 재요.
+  lines:
+    - ["Her pressure's bottoming out, so I'm calling for help.", "siren", "혈압이 바닥을 치고 있어서 도움을 부르고 있어요", "알림"]
+    - ["Fluids are wide open through the large-bore line.", "gear", "대구경 라인으로 수액이 활짝 열려 있어요", "수액"]
+    - ["With that running, epinephrine is ready — tell me the dose.", "pill", "그게 들어가는 동안 에피네프린 준비됐어요 — 용량을 말해 주세요", "투약"]
+    - ["After that, I'm cycling the blood pressure every minute.", "monitor", "그 뒤 매분 혈압을 반복 측정하고 있어요", "감시"]
+- sit: 19
+  rows:
+    - ["준비 알림", "pill", "I'll get ... ready처럼 I'll로 바로 하겠다는 결심을 알리고, now로 지금 준비한다는 점을 덧붙여요.", "the suction", "확장제를 준비하려고 카트를 열게요.", "기관지 확장제는 약 카트에 있어요.", "pf", "ready", "sealed", "labeled", "stored", ""]
+    - ["산소 조치", "gear", "Increasing처럼 주어 없이 진행형만 써서 위급한 순간 동작만 짧게 알려요.", "at the wall", "산소는 벽 공급관에 연결돼 있어요.", "산소 모니터는 환자 손가락에 있어요.", "ff", "oxygen", "humidity", "volume", "brightness", "위기 문장 - 산소를 올리는 행동을 확인·준비로 바꾸거나 수치를 바꾸면 처치가 어긋남. 같은 장면의 참인 말로 대체"]
+    - ["대기 알림", "pill", "standing by는 곧바로 쓸 수 있게 옆에 두었다는 뜻이고, if she worsens로 쓸 때를 밝혀요.", "if she wakes", "악화되면 보도록 모니터 소리를 켜 뒀어요.", "에피네프린은 마취과 카트에도 들어 있어요.", "ff", "worsens", "sleeps", "leaves", "calls", "위기 문장 - 에피네프린을 대기시킨 상태(준비)를 다른 준비나 확인으로 바꾸면 투여가 늦어짐. 같은 장면의 참인 말로 대체"]
+    - ["상황 알림", "siren", "can barely처럼 barely가 거의 안 된다는 심각함을 전하고, tight로 기도가 조인 상태를 말해요.", "see her", "기관지가 갑자기 좁아지는 거예요.", "환기는 숨을 불어 넣어 주는 거예요.", "ff", "ventilate", "hear", "reach", "wake", "위기 문장(마취과 의사의 말) - 환기가 겨우 된다는 관찰을 완화하면 잘못된 안심. 같은 장면의 참인 말로 대체"]
+    - ["상황 판단", "siren", "looks like로 확정이 아닌 판단을 말하고, from the latex로 원인을 짚어 라텍스 노출원 제거로 이어져요.", "in the lungs", "기관지 경련은 숨길이 좁아져 쌕쌕거려요.", "라텍스는 고무나무에서 나오는 물질이에요.", "ff", "bronchospasm", "pneumonia", "appendicitis", "hernia", "위기 판단 문장 - 라텍스로 인한 기관지 경련이라는 판단을 바꾸면 원인 대응이 어긋남. 같은 장면의 참인 말로 대체"]
+    - ["요청 받기", "pill", "Get me ... and increase처럼 명령 두 개를 and로 이어 한 번에 두 가지를 요청해요.", "a stethoscope", "산소 유량은 벽에 달린 유량계에서 조절해요.", "기관지 확장제는 숨쉬기 힘들 때 쓰는 약이에요.", "ff", "bronchodilator", "thermometer", "clipboard", "pillow", "위기 문장(마취과 의사의 말) - 기관지 확장제와 산소를 늘리는 요청을 확인·준비로 바꾸면 처치가 늦어짐. 같은 장면의 참인 말로 대체"]
+  order:
+    ko: 기관지 경련 대응 4문장 순서
+    why: 기관지 경련으로 보인다고 알리고, 도움을 부르며 노출원을 치우고, 마취과의 지시에 맞춰 기관지 확장제를 준비하고, 악화에 대비해 에피네프린을 대기시켜요.
+  lines:
+    - ["This looks like bronchospasm from the latex.", "siren", "라텍스로 인한 기관지 경련 같아요", "알림"]
+    - ["I'm calling for help and removing the latex source now.", "run", "지금 도움을 부르고 라텍스 노출원을 제거하고 있어요", "조치"]
+    - ["I'll get the bronchodilator ready now for your order.", "pill", "지금 지시에 맞춰 기관지 확장제를 준비할게요", "준비"]
+    - ["Epinephrine is standing by in case she worsens after that.", "pill", "그 뒤 악화되면 쓰도록 에피네프린을 대기시켜 뒀어요", "대기"]
+- sit: 20
+  rows:
+    - ["재노출 방지", "lock", "from here on으로 이 시점부터 계속이라는 기간을 분명히 하고, must be로 의무임을 알려요.", "in this room", "지금부터 모든 물품은 라텍스 프리인지 두 번 확인해요.", "오늘부터 모든 물품은 라텍스 프리여야 해요.", "ss", "latex-free", "sterile", "labeled", "counted", ""]
+    - ["기록 제안", "pencil", "Let's document로 함께 남기자는 제안 꼴이고, in the record로 어디에 남길지 밝혀요.", "in the hall", "그녀의 반응을 인계 때 전합시다.", "그녀의 반응을 시간 순서로 정리합시다.", "ss", "reaction", "weight", "height", "schedule", ""]
+    - ["재발 감시", "magnify", "Keep watching은 지켜보는 일을 멈추지 말라는 뜻이고, for any recurrence로 무엇을 볼지 밝혀요.", "Keep asking her", "재발이 있는지 지켜보려고 모니터를 봐요.", "재발은 반응 뒤에 다시 올 수 있어요.", "pf", "watching", "asking", "calling", "paging", ""]
+    - ["주의 유지", "shield", "so로 이미 한 번 반응했다는 이유와 계속 조심하자는 결론을 이어 말해요.", "calm", "이미 두 번 반응했으니 계속 조심합시다.", "이미 한 번 반응한 기록이 차트에 있어요.", "sf", "careful", "late", "quick", "loud", ""]
+    - ["재노출 방지", "lock", "nothing latex touches her again에서 nothing이 어떤 라텍스도 예외 없다는 뜻이고, again이 재노출을 짚어요.", "wakes her again", "라텍스가 다시 닿지 않도록 확인할 사람을 정합시다.", "라텍스가 다시 닿지 않도록 복도까지 확실히 합시다.", "ps", "again", "twice", "today", "later", ""]
+    - ["감시 약속", "magnify", "for the rest of this case로 케이스가 끝날 때까지라는 기간을 밝혀 감시를 끝까지 하겠다는 약속이에요.", "from my chair", "이 케이스가 끝난 뒤에도 계속 지켜볼게요.", "지켜보려고 가까운 의자를 가져올게요.", "sp", "her", "him", "them", "it", ""]
+  order:
+    ko: 반복 노출 재발 방지 4문장 순서
+    why: 이미 한 번 반응했다는 이유로 계속 조심하자고 하고, 모든 물품을 라텍스 프리로 하고, 재발을 계속 지켜보고, 케이스가 끝나면 반응을 기록해요.
+  lines:
+    - ["She reacted once already, so let's stay careful.", "shield", "이미 한 번 반응했으니 계속 조심합시다", "이유"]
+    - ["Every item from here on must be latex-free.", "lock", "지금부터 모든 물품은 라텍스 프리여야 해요", "방지"]
+    - ["Keep watching her for any recurrence.", "magnify", "재발이 있는지 계속 지켜봐 주세요", "감시"]
+    - ["After the case, let's document her reaction in the record.", "pencil", "케이스가 끝나면 그녀의 반응을 기록에 남깁시다", "기록"]

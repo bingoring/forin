@@ -1,0 +1,486 @@
+w-identify | identify | 식별하다 | tag=일반 동작 | icon=magnify | dEn=['notify', 'classify'] | dKo=['분류하다', '통보하다'] | chips=i+den+ti+fy | decoy=['dan', 'ni']
+    cue: 무엇이 어떤 요소인지 하나하나 짚어서 가려낼 때
+    ex: Let's identify our oxidizer, ignition source, and fuel. / 산화제, 발화원, 그리고 가연물을 확인합시다.
+w-oxidizer | oxidizer | 산화제 | tag=화재 요소 | icon=siren | dEn=['oxygenator', 'sterilizer'] | dKo=['산화방지제', '소독제'] | chips=ox+i+diz+er | decoy=['ax', 'dis']
+    cue: 불이 타는 데 필요한 세 요소 중, 연소를 돕는 쪽
+    ex: Let's identify our oxidizer, ignition source, and fuel. / 산화제, 발화원, 그리고 가연물을 확인합시다.
+w-ignition | ignition | 발화원 | tag=화재 요소 | icon=siren | dEn=['injection', 'ignorance'] | dKo=['점화 장치', '연소 속도'] | chips=ig+ni+tion | decoy=['ge', 'nu']
+    cue: 불이 처음 붙게 하는 불꽃이나 열 — 소작기·레이저가 여기에 든다
+    ex: Let's identify our oxidizer, ignition source, and fuel. / 산화제, 발화원, 그리고 가연물을 확인합시다.
+w-source | source | 근원(공급원) | tag=화재 요소 | icon=pushpin | dEn=['sauce', 'course'] | dKo=['출구(배출구)', '저장고(보관소)'] | chips=source | decoy=['sorce']
+    cue: 무언가가 나오는 곳 — 열이든 가스든 그 출처
+    ex: Let's identify our oxidizer, ignition source, and fuel. / 산화제, 발화원, 그리고 가연물을 확인합시다.
+w-fuel | fuel | 가연물 | tag=화재 요소 | icon=board | dEn=['full', 'foil'] | dKo=['연료통', '방화벽'] | chips=fu+el | decoy=['fi', 'ol']
+    cue: 불이 타 들어가는 재료 — 드레이프나 소독제가 될 수 있다
+    ex: Let's identify our oxidizer, ignition source, and fuel. / 산화제, 발화원, 그리고 가연물을 확인합시다.
+w-oxygen | oxygen | 산소 | tag=산소·가스 | icon=monitor | dEn=['hydrogen', 'nitrogen'] | dKo=['수소', '질소'] | chips=ox+y+gen | decoy=['ex', 'gin']
+    cue: 숨 쉴 때 필요하지만 수술실에서는 불을 키울 수도 있는 기체
+    ex: High oxygen plus the Bovie is our main fire risk here. / 고농도 산소와 보비(전기소작기)가 이 자리의 주된 화재 위험입니다.
+w-bovie | Bovie | 보비(전기소작기) | tag=소작기 | icon=gear | dEn=['Bovine', 'bonnet'] | dKo=['수술용 칼(메스)', '지혈용 겸자(집게)'] | chips=Bo+vie | decoy=['Ba', 'vee']
+    cue: 수술 중 조직을 지지거나 출혈을 막을 때 쓰는 전기 기구의 상표 이름
+    ex: High oxygen plus the Bovie is our main fire risk here. / 고농도 산소와 보비(전기소작기)가 이 자리의 주된 화재 위험입니다.
+w-fire | fire | 화재 | tag=화재 요소 | icon=siren | dEn=['fever', 'fiber'] | dKo=['폭발', '연기'] | chips=fi+re | decoy=['fo', 'ra']
+    cue: 수술실에서 가장 피하고 싶은, 불이 붙어 번지는 사고
+    ex: High oxygen plus the Bovie is our main fire risk here. / 고농도 산소와 보비(전기소작기)가 이 자리의 주된 화재 위험입니다.
+w-risk | risk | 위험 | tag=위험 평가 | icon=siren | dEn=['rush', 'disk'] | dKo=['안전', '이득'] | chips=risk | decoy=['rusk']
+    cue: 나쁜 일이 생길 가능성 — 확률이 높은 부위나 상황에 붙인다
+    ex: High oxygen plus the Bovie is our main fire risk here. / 고농도 산소와 보비(전기소작기)가 이 자리의 주된 화재 위험입니다.
+w-element | element | 요소 | tag=화재 요소 | icon=board | dEn=['elevator', 'elevation'] | dKo=['원소', '측정'] | chips=el+e+ment | decoy=['il', 'mint']
+    cue: 무언가를 이루는 세 가지 중 하나
+    ex: Everyone should know where those three elements are. / 이 세 요소가 어디 있는지 모두 알아야 합니다.
+w-everyone | everyone | 모두 | tag=팀 소통 | icon=speaker | dEn=['everything', 'anyone'] | dKo=['모든 것', '누군가'] | chips=ev+ery+one | decoy=['ov', 'ary']
+    cue: 방 안의 한 사람도 빠뜨리지 않고 전부를 부를 때
+    ex: Everyone should know where those three elements are. / 이 세 요소가 어디 있는지 모두 알아야 합니다.
+w-aware | aware | 인지하는 | tag=팀 소통 | icon=bulb | dEn=['beware', 'unaware'] | dKo=['조심하는', '무관심한'] | chips=a+ware | decoy=['o', 'wear']
+    cue: 위험이 있다는 걸 알고 신경 쓰고 있는 상태
+    ex: Let's stay aware of the fire triangle throughout the case. / 케이스 내내 화재 삼각을 계속 인지합시다.
+w-triangle | triangle | 삼각형 | tag=화재 요소 | icon=board | dEn=['rectangle', 'angle'] | dKo=['사각형', '각도'] | chips=tri+an+gle | decoy=['try', 'ang']
+    cue: 변이 셋인 도형 — 화재가 나려면 필요한 세 요소를 이 모양으로 그린다
+    ex: Let's stay aware of the fire triangle throughout the case. / 케이스 내내 화재 삼각을 계속 인지합시다.
+w-case | case | 케이스(수술 건) | tag=수술 용어 | icon=board | dEn=['cause', 'chase'] | dKo=['원인(까닭)', '상자(보관함)'] | chips=case | decoy=['cose']
+    cue: 수술실에서 오늘 하는 수술 한 건을 부르는 말
+    ex: Let's stay aware of the fire triangle throughout the case. / 케이스 내내 화재 삼각을 계속 인지합시다.
+w-current | current | 현재의 | tag=일반 동작 | icon=monitor | dEn=['currency', 'curtain'] | dKo=['이전의', '예정된'] | chips=cur+rent | decoy=['car', 'rant']
+    cue: 지금 이 순간 화면에 떠 있는 상태
+    ex: What's the current oxygen concentration? / 현재 산소 농도가 어떻게 되나요?
+w-concentration | concentration | 농도 | tag=산소·가스 | icon=chartup | dEn=['contraction', 'consideration'] | dKo=['집중력', '수축'] | chips=con+cen+tra+tion | decoy=['can', 'cin']
+    cue: 기체나 약이 공기·혈액 중 얼마나 짙은지를 나타낼 때
+    ex: What's the current oxygen concentration? / 현재 산소 농도가 어떻게 되나요?
+w-lower | lower | 낮추다 | tag=산소·가스 | icon=chartup | dEn=['lover', 'louder'] | dKo=['높이다', '유지하다'] | chips=low+er | decoy=['law', 'or']
+    cue: 수치나 정도를 지금보다 내릴 때
+    ex: Can we lower the FiO2 if it's clinically safe? / 임상적으로 안전하다면 FiO2를 낮출 수 있을까요?
+w-fio2 | FiO2 | 흡입산소농도 | tag=산소·가스 | icon=monitor | dEn=['SpO2', 'EtCO2'] | dKo=['산소포화도', '호기말 이산화탄소'] | chips=FiO2 | decoy=['FiCO2']
+    cue: 인공호흡기나 마스크로 들어가는 기체 중 산소가 차지하는 비율
+    ex: Can we lower the FiO2 if it's clinically safe? / 임상적으로 안전하다면 FiO2를 낮출 수 있을까요?
+w-clinically | clinically | 임상적으로 | tag=위험 평가 | icon=board | dEn=['chronically', 'critically'] | dKo=['화학적으로', '기술적으로'] | chips=clin+i+cal+ly | decoy=['clan', 'cyl']
+    cue: 환자의 실제 상태를 놓고 따져 볼 때 붙이는 말
+    ex: Can we lower the FiO2 if it's clinically safe? / 임상적으로 안전하다면 FiO2를 낮출 수 있을까요?
+w-safe | safe | 안전한 | tag=위험 평가 | icon=shield | dEn=['save', 'sane'] | dKo=['위험한', '불안정한'] | chips=safe | decoy=['sage']
+    cue: 위험하지 않아서 진행해도 되는 상태
+    ex: Can we lower the FiO2 if it's clinically safe? / 임상적으로 안전하다면 FiO2를 낮출 수 있을까요?
+w-document | document | 기록하다 | tag=일반 동작 | icon=pencil | dEn=['dominate', 'decrement'] | dKo=['서명하다', '삭제하다'] | chips=doc+u+ment | decoy=['dock', 'mant']
+    cue: 나중에 확인할 수 있게 차트에 남길 때
+    ex: Let's document the oxygen level before we begin. / 시작 전에 산소 농도를 기록해 둡시다.
+w-level | level | 농도(수준) | tag=산소·가스 | icon=chartup | dEn=['lever', 'label'] | dKo=['경사(기울기)', '범위(구간)'] | chips=lev+el | decoy=['liv', 'ill']
+    cue: 수치가 어느 정도인지 나타내는 값
+    ex: Let's document the oxygen level before we begin. / 시작 전에 산소 농도를 기록해 둡시다.
+w-begin | begin | 시작하다 | tag=일반 동작 | icon=gear | dEn=['beg', 'bind'] | dKo=['끝내다', '멈추다'] | chips=be+gin | decoy=['bi', 'gan']
+    cue: 일을 처음 시작할 때, 특히 절차의 첫 단계
+    ex: Let's document the oxygen level before we begin. / 시작 전에 산소 농도를 기록해 둡시다.
+w-check | check | 살펴보다(점검하다) | tag=일반 동작 | icon=check | dEn=['chick', 'chuck'] | dKo=['수리하다(고치다)', '기록하다(적어 두다)'] | chips=check | decoy=['chock']
+    cue: 이상이 없는지 눈으로 살펴볼 때
+    ex: I'll check the monitor and confirm the number. / 모니터를 확인하고 수치를 확인할게요.
+w-monitor | monitor | 모니터 | tag=산소·가스 | icon=monitor | dEn=['mentor', 'motor'] | dKo=['경보기', '주입기'] | chips=mon+i+tor | decoy=['men', 'ter']
+    cue: 환자의 수치를 계속 보여 주는 화면 장비
+    ex: I'll check the monitor and confirm the number. / 모니터를 확인하고 수치를 확인할게요.
+w-confirm | confirm | 확인하다 | tag=일반 동작 | icon=check | dEn=['conform', 'confront'] | dKo=['변경하다', '요청하다'] | chips=con+firm | decoy=['can', 'farm']
+    cue: 맞는지 한 번 더 확실히 해 둘 때
+    ex: I'll check the monitor and confirm the number. / 모니터를 확인하고 수치를 확인할게요.
+w-number | number | 수치 | tag=산소·가스 | icon=board | dEn=['numeral', 'member'] | dKo=['숫자 표기', '기호'] | chips=num+ber | decoy=['nam', 'bar']
+    cue: 화면에 뜬 숫자 하나하나 — 읽어서 확인하는 대상
+    ex: I'll check the monitor and confirm the number. / 모니터를 확인하고 수치를 확인할게요.
+w-surgeon | surgeon | 집도의 | tag=수술 용어 | icon=scalpel | dEn=['sergeant', 'sturgeon'] | dKo=['마취의', '조수'] | chips=sur+geon | decoy=['sir', 'gin']
+    cue: 수술을 직접 집도하는 의사
+    ex: We should confirm this before the surgeon starts cutting. / 집도의가 절개를 시작하기 전에 이걸 확인해야 합니다.
+w-start | start | 시작하다 | tag=일반 동작 | icon=gear | dEn=['stare', 'stark'] | dKo=['멈추다', '마치다'] | chips=start | decoy=['stort']
+    cue: 일이나 수술을 막 시작할 때
+    ex: We should confirm this before the surgeon starts cutting. / 집도의가 절개를 시작하기 전에 이걸 확인해야 합니다.
+w-cut | cut | 자르다(끊다) | tag=일반 동작 | icon=scalpel | dEn=['cup', 'cot'] | dKo=['꿰매다(봉합하다)', '붙이다(접합하다)'] | chips=cut | decoy=['cat']
+    cue: 칼로 가르거나 흐름을 끊을 때
+    ex: We should confirm this before the surgeon starts cutting. / 집도의가 절개를 시작하기 전에 이걸 확인해야 합니다.
+w-prep | prep | 소독제 | tag=준비·건조 | icon=bandage | dEn=['prop', 'prey'] | dKo=['세척액', '마취제'] | chips=prep | decoy=['prap']
+    cue: 수술 부위에 바르는 소독 용액 — 알코올이 든 것도 있다
+    ex: The prep needs to be fully dry before draping. / 소독제는 드레이프를 덮기 전에 완전히 말라야 합니다.
+w-fully | fully | 완전히 | tag=준비·건조 | icon=check | dEn=['fairly', 'finely'] | dKo=['대략', '거의'] | chips=ful+ly | decoy=['fol', 'li']
+    cue: 조금도 남김없이 전부
+    ex: The prep needs to be fully dry before draping. / 소독제는 드레이프를 덮기 전에 완전히 말라야 합니다.
+w-dry | dry | 마른(건조한) | tag=준비·건조 | icon=board | dEn=['dye', 'dray'] | dKo=['젖은(축축한)', '미끄러운(매끈한)'] | chips=dry | decoy=['drie']
+    cue: 젖은 곳 없이 물기나 용액이 다 사라진 상태
+    ex: The prep needs to be fully dry before draping. / 소독제는 드레이프를 덮기 전에 완전히 말라야 합니다.
+w-drape | drape | 드레이프 | tag=준비·건조 | icon=shield | dEn=['drip', 'grape'] | dKo=['가운', '거즈'] | chips=drape | decoy=['draip']
+    cue: 수술 부위만 남기고 환자를 덮는 멸균 천
+    ex: The prep needs to be fully dry before draping. / 소독제는 드레이프를 덮기 전에 완전히 말라야 합니다.
+w-wait | wait | 기다리다 | tag=준비·건조 | icon=board | dEn=['weight', 'wade'] | dKo=['서두르다', '되풀이하다'] | chips=wait | decoy=['weit']
+    cue: 다음 일을 하기 전에 정해진 때가 올 때까지 그대로 두고 있을 때
+    ex: Let's wait the full dry time the manufacturer recommends. / 제조사가 권장하는 건조 시간을 온전히 기다립시다.
+w-manufacturer | manufacturer | 제조사 | tag=준비·건조 | icon=board | dEn=['manipulator', 'mannequin'] | dKo=['유통업체', '구매자'] | chips=manu+fac+tur+er | decoy=['men', 'fic']
+    cue: 제품을 만든 회사 — 사용 설명서를 쓴 곳
+    ex: Let's wait the full dry time the manufacturer recommends. / 제조사가 권장하는 건조 시간을 온전히 기다립시다.
+w-recommend | recommend | 권장하다 | tag=준비·건조 | icon=bulb | dEn=['recommit', 'reprimand'] | dKo=['금지하다', '허락받다'] | chips=rec+om+mend | decoy=['rek', 'mand']
+    cue: 전문가나 제조사가 이렇게 하라고 권고할 때
+    ex: Let's wait the full dry time the manufacturer recommends. / 제조사가 권장하는 건조 시간을 온전히 기다립시다.
+w-flammable | flammable | 인화성의 | tag=화재 요소 | icon=siren | dEn=['flexible', 'formidable'] | dKo=['폭발성의', '부식성의'] | chips=flam+ma+ble | decoy=['flim', 'mo']
+    cue: 불꽃이 닿으면 쉽게 불이 붙는 성질
+    ex: Flammable vapors linger if we rush this step. / 서두르면 인화성 증기가 남아 있습니다.
+w-vapor | vapor | 증기 | tag=화재 요소 | icon=board | dEn=['paper', 'valor'] | dKo=['연기', '먼지'] | chips=va+por | decoy=['vo', 'pur']
+    cue: 액체가 공기 중으로 날아올라 눈에 잘 안 보이는 기체 상태
+    ex: Flammable vapors linger if we rush this step. / 서두르면 인화성 증기가 남아 있습니다.
+w-linger | linger | 남아있다 | tag=준비·건조 | icon=board | dEn=['finger', 'singer'] | dKo=['사라지다', '퍼지다'] | chips=lin+ger | decoy=['lan', 'gur']
+    cue: 없어질 줄 알았는데 한동안 그 자리에 계속 남아 있을 때
+    ex: Flammable vapors linger if we rush this step. / 서두르면 인화성 증기가 남아 있습니다.
+w-rush | rush | 서두르다 | tag=일반 동작 | icon=siren | dEn=['brush', 'crush'] | dKo=['미루다', '중단하다'] | chips=rush | decoy=['resh']
+    cue: 충분히 기다리지 않고 급하게 해 치울 때
+    ex: Flammable vapors linger if we rush this step. / 서두르면 인화성 증기가 남아 있습니다.
+w-step | step | 단계 | tag=일반 동작 | icon=board | dEn=['stem', 'stop'] | dKo=['순서표', '교대'] | chips=step | decoy=['stap']
+    cue: 절차를 이루는 한 단계
+    ex: Flammable vapors linger if we rush this step. / 서두르면 인화성 증기가 남아 있습니다.
+w-prevent | prevent | 예방하다 | tag=위험 평가 | icon=shield | dEn=['present', 'prevail'] | dKo=['일으키다', '발견하다'] | chips=pre+vent | decoy=['pri', 'vint']
+    cue: 나쁜 일이 일어나기 전에 막을 때
+    ex: A few more minutes now can prevent a fire later. / 지금 몇 분 더 기다리면 나중에 화재를 막을 수 있습니다.
+w-pool | pool | 고이다 | tag=준비·건조 | icon=board | dEn=['poll', 'pull'] | dKo=['흐르다', '마르다'] | chips=pool | decoy=['poal']
+    cue: 액체가 한 곳에 모여 고여 있을 때
+    ex: Let's check for any pooling before we drape. / 드레이프를 덮기 전에 고인 곳이 없는지 확인합시다.
+w-return | return | 되돌려놓다 | tag=소작기 | icon=compass | dEn=['retain', 'remove'] | dKo=['가져가다', '교체하다'] | chips=re+turn | decoy=['ri', 'torn']
+    cue: 쓰던 것을 원래 있던 자리로 도로 놓을 때
+    ex: Let's return the cautery to its holster between uses. / 쓰지 않을 때는 소작기를 드레이프가 아니라 holster에 돌려놓읍시다.
+w-cautery | cautery | 소작기 | tag=소작기 | icon=scalpel | dEn=['cavity', 'catheter'] | dKo=['지혈대', '흡인기'] | chips=cau+ter+y | decoy=['cow', 'tar']
+    cue: 열이나 전기로 조직을 지지거나 출혈을 막는 기구 — 이 말을 쓸 때가 많다
+    ex: Let's return the cautery to its holster between uses. / 쓰지 않을 때는 소작기를 드레이프가 아니라 holster에 돌려놓읍시다.
+w-holster | holster | 홀스터(에 넣다) | tag=소작기 | icon=shield | dEn=['holder', 'hoster'] | dKo=['서랍에 넣다(보관)', '벽에 걸다(고정)'] | chips=hol+ster | decoy=['hal', 'stir']
+    cue: 쓰지 않는 기구를 꽂아 두는 전용 집, 또는 거기에 넣는 일
+    ex: Let's return the cautery to its holster between uses. / 쓰지 않을 때는 소작기를 드레이프가 아니라 holster에 돌려놓읍시다.
+w-active | active | 활성화된 | tag=소작기 | icon=siren | dEn=['actual', 'acute'] | dKo=['고장난', '대기 중인'] | chips=ac+tive | decoy=['ec', 'tave']
+    cue: 전원이 들어와 지금 작동하고 있는 상태
+    ex: An active tip on the drapes is a fire risk. / 드레이프 위의 활성 팁은 화재 위험입니다.
+w-tip | tip | 팁(끝부분) | tag=소작기 | icon=scalpel | dEn=['tap', 'tub'] | dKo=['손잡이(그립)', '전선(코드)'] | chips=tip | decoy=['tep']
+    cue: 기구의 맨 끝, 열이나 전류가 나오는 부분
+    ex: An active tip on the drapes is a fire risk. / 드레이프 위의 활성 팁은 화재 위험입니다.
+w-protect | protect | 보호하다 | tag=소화·진압 | icon=shield | dEn=['protest', 'project'] | dKo=['공격하다', '노출하다'] | chips=pro+tect | decoy=['pre', 'tact']
+    cue: 해를 입지 않게 막아서 지킬 때
+    ex: Keeping it holstered protects the whole field. / 홀스터에 넣어 두면 수술 부위 전체를 보호합니다.
+w-field | field | 수술 부위(필드) | tag=수술 용어 | icon=pushpin | dEn=['feel', 'filed'] | dKo=['수술대(침대)', '복도(통로)'] | chips=field | decoy=['fiald']
+    cue: 수술에서 절개하고 일하는 멸균 영역
+    ex: Keeping it holstered protects the whole field. / 홀스터에 넣어 두면 수술 부위 전체를 보호합니다.
+w-remind | remind | 상기시키다 | tag=팀 소통 | icon=bell | dEn=['remain', 'rewind'] | dKo=['지시하다', '묻다'] | chips=re+mind | decoy=['ri', 'mend']
+    cue: 잊지 않게 옆 사람에게 다시 한번 짚어 줄 때
+    ex: Let's remind each other to holster the cautery. / 소작기를 holster에 넣자고 서로 상기시킵시다.
+w-tent | tent | 텐트 모양으로 세우다 | tag=준비·건조 | icon=shield | dEn=['tend', 'tense'] | dKo=['접어 올리다(말다)', '당겨 팽팽하게 하다'] | chips=tent | decoy=['tint']
+    cue: 천을 위로 들어 올려 그 아래에 빈 공간을 만들 때
+    ex: Let's tent the drapes to prevent oxygen pooling. / 산소가 수술 부위 주변에 고이지 않도록 드레이프를 텐트처럼 세웁시다.
+w-trap | trap | 가두다(고이게 하다) | tag=산소·가스 | icon=board | dEn=['trip', 'trim'] | dKo=['내보내다(빼내다)', '채우다(가득 넣다)'] | chips=trap | decoy=['trep']
+    cue: 빠져나가지 못하게 안에 가두어 둘 때
+    ex: Trapped oxygen under the drapes raises the fire risk. / 드레이프 아래 갇힌 산소는 화재 위험을 높입니다.
+w-raise | raise | 높이다 | tag=위험 평가 | icon=chartup | dEn=['rise', 'praise'] | dKo=['내리다', '줄이다'] | chips=raise | decoy=['rase']
+    cue: 수치나 정도를 지금보다 올릴 때
+    ex: Trapped oxygen under the drapes raises the fire risk. / 드레이프 아래 갇힌 산소는 화재 위험을 높입니다.
+w-airflow | airflow | 공기 흐름 | tag=산소·가스 | icon=board | dEn=['airway', 'overflow'] | dKo=['통풍구', '호흡수'] | chips=air+flow | decoy=['ear', 'flaw']
+    cue: 공기가 한쪽에서 다른 쪽으로 움직이는 흐름
+    ex: Good airflow keeps the concentration down. / 공기 흐름이 좋으면 농도가 낮게 유지됩니다.
+w-keep | keep | 유지하다 | tag=일반 동작 | icon=shield | dEn=['keen', 'kneel'] | dKo=['바꾸다', '버리다'] | chips=keep | decoy=['kep']
+    cue: 상태를 바뀌지 않게 계속 그대로 둘 때
+    ex: Good airflow keeps the concentration down. / 공기 흐름이 좋으면 농도가 낮게 유지됩니다.
+w-leave | leave | 남기다(두다) | tag=일반 동작 | icon=board | dEn=['leaf', 'live'] | dKo=['막다(가로막다)', '닫다(잠가 두다)'] | chips=leave | decoy=['lave']
+    cue: 채워 넣지 않고 일부러 비워 두거나 남겨 둘 때
+    ex: Let's leave a small gap so oxygen can vent. / 산소가 배출되도록 작은 틈을 남겨 둡시다.
+w-gap | gap | 틈 | tag=산소·가스 | icon=board | dEn=['gasp', 'cap'] | dKo=['주름', '구멍'] | chips=gap | decoy=['gep']
+    cue: 맞닿은 두 면 사이에 생긴 좁은 빈자리
+    ex: Let's leave a small gap so oxygen can vent. / 산소가 배출되도록 작은 틈을 남겨 둡시다.
+w-vent | vent | 배출되다 | tag=산소·가스 | icon=board | dEn=['vet', 'went'] | dKo=['주입되다', '농축되다'] | chips=vent | decoy=['vint']
+    cue: 갇힌 기체가 밖으로 빠져나가게 할 때
+    ex: Let's leave a small gap so oxygen can vent. / 산소가 배출되도록 작은 틈을 남겨 둡시다.
+w-saline | saline | 생리식염수 | tag=소화·진압 | icon=lab | dEn=['saliva', 'sanitizer'] | dKo=['소독약', '포도당액'] | chips=sa+line | decoy=['so', 'lane']
+    cue: 소금물 — 상처를 씻거나 불을 끄는 데 쓰는 맑은 수액
+    ex: Let's confirm where the saline and extinguisher are. / 생리식염수와 소화기가 어디 있는지 확인합시다.
+w-extinguisher | extinguisher | 소화기 | tag=소화·진압 | icon=shield | dEn=['distinguisher', 'exhauster'] | dKo=['경보기', '스프링클러'] | chips=ex+tin+guish+er | decoy=['ix', 'ten']
+    cue: 붙은 불에 뿌려 끄는 통 모양의 장비
+    ex: Let's confirm where the saline and extinguisher are. / 생리식염수와 소화기가 어디 있는지 확인합시다.
+w-plan | plan | 계획 | tag=소화·진압 | icon=board | dEn=['plant', 'plain'] | dKo=['일정표', '기록지'] | chips=plan | decoy=['plen']
+    cue: 무슨 일이 생기면 누가 무엇을 할지 미리 정해 둔 것
+    ex: Everyone should know our fire response plan. / 모두가 우리 화재 대응 계획을 알아야 합니다.
+w-location | location | 위치 | tag=소화·진압 | icon=pushpin | dEn=['allocation', 'relocation'] | dKo=['방향', '거리'] | chips=lo+ca+tion | decoy=['la', 'kay']
+    cue: 무언가가 어디에 있는지를 말할 때
+    ex: Knowing the location saves seconds in an emergency. / 위치를 알면 응급 상황에서 몇 초를 아낍니다.
+w-save | save | 절약하다(구하다) | tag=소화·진압 | icon=shield | dEn=['safe', 'shave'] | dKo=['낭비하다(허비하다)', '계산하다(셈하다)'] | chips=save | decoy=['seve']
+    cue: 시간이나 비용이 덜 들게 아껴 줄 때
+    ex: Knowing the location saves seconds in an emergency. / 위치를 알면 응급 상황에서 몇 초를 아낍니다.
+w-second | second | 초 | tag=소화·진압 | icon=calendar | dEn=['secret', 'section'] | dKo=['시간대', '순번'] | chips=sec+ond | decoy=['sic', 'and']
+    cue: 시계에서 분보다 짧은 단위, 급한 순간에 아끼는 시간
+    ex: Knowing the location saves seconds in an emergency. / 위치를 알면 응급 상황에서 몇 초를 아낍니다.
+w-emergency | emergency | 응급 상황 | tag=소화·진압 | icon=siren | dEn=['urgency', 'efficiency'] | dKo=['예약 진료', '정기 점검'] | chips=e+mer+gen+cy | decoy=['i', 'mur']
+    cue: 당장 대응해야 하는 갑작스러운 위급한 일
+    ex: Knowing the location saves seconds in an emergency. / 위치를 알면 응급 상황에서 몇 초를 아낍니다.
+w-airway | airway | 기도 | tag=기도·손상 | icon=monitor | dEn=['airflow', 'highway'] | dKo=['식도', '혈관'] | chips=air+way | decoy=['ear', 'wey']
+    cue: 입과 코에서 폐로 이어지는 숨길
+    ex: Airway cases carry a high fire risk with oxygen. / 기도 수술은 산소로 인한 화재 위험이 높습니다.
+w-titrate | titrate | 적정하다(단계적으로 조절하다) | tag=산소·가스 | icon=chartup | dEn=['titter', 'irritate'] | dKo=['희석하다(물을 섞어 묽게 하다)', '주입하다(한 번에 모두 넣다)'] | chips=ti+trate | decoy=['te', 'trait']
+    cue: 효과를 보면서 용량이나 수치를 조금씩 단계적으로 맞춰 갈 때
+    ex: Can we titrate the FiO2 down before cautery? / 소작 전에 FiO2를 낮출 수 있을까요?
+w-coordinate | coordinate | 조율하다 | tag=팀 소통 | icon=speech | dEn=['cooperate', 'coordinator'] | dKo=['지휘하다', '복종하다'] | chips=co+or+di+nate | decoy=['ca', 'dun']
+    cue: 여러 사람이 서로 맞춰서 한 방향으로 일하도록 조정할 때
+    ex: Let's coordinate the oxygen level with the surgeon. / 집도의와 산소 농도를 조율합시다.
+w-careful | careful | 조심스러운 | tag=위험 평가 | icon=shield | dEn=['careless', 'carefree'] | dKo=['부주의한', '태평한'] | chips=care+ful | decoy=['core', 'fool']
+    cue: 실수하지 않도록 조심하고 신경 쓰는 모양
+    ex: This is an airway case, so let's be extra careful. / 이건 기도 수술이니 각별히 조심합시다.
+w-anesthesia | anesthesia | 마취(과) | tag=수술 용어 | icon=monitor | dEn=['anesthetic', 'analgesia'] | dKo=['진통', '소독'] | chips=an+es+the+sia | decoy=['en', 'thi']
+    cue: 수술 중 환자가 아프지 않게 하고 호흡·산소를 맡아 관리하는 분야나 그 팀
+    ex: I'll let anesthesia know before the surgeon starts. / 집도의가 시작하기 전에 마취과에 알릴게요.
+w-blot | blot | 흡수시켜 제거하다 | tag=준비·건조 | icon=bandage | dEn=['blow', 'plot'] | dKo=['문지르다(비비다)', '씻어 내다(헹구다)'] | chips=blot | decoy=['blat']
+    cue: 문지르지 않고 천이나 거즈를 눌러 액체를 빨아들일 때
+    ex: Let's blot it out before we drape. / 드레이프를 덮기 전에 흡수시켜 제거합시다.
+w-solution | solution | 용액 | tag=준비·건조 | icon=lab | dEn=['situation', 'salvation'] | dKo=['처방', '해결책'] | chips=so+lu+tion | decoy=['sa', 'lou']
+    cue: 물에 약품이 녹아 있는 액체 — 소독액도 이렇게 부른다
+    ex: Pooled solution can ignite with cautery. / 고인 용액은 소작기와 만나 발화할 수 있습니다.
+w-ignite | ignite | 발화하다 | tag=화재 요소 | icon=siren | dEn=['ignore', 'invite'] | dKo=['꺼지다', '식다'] | chips=ig+nite | decoy=['eg', 'night']
+    cue: 불이 붙기 시작할 때
+    ex: Pooled solution can ignite with cautery. / 고인 용액은 소작기와 만나 발화할 수 있습니다.
+w-wet | wet | 젖은 | tag=준비·건조 | icon=board | dEn=['west', 'net'] | dKo=['더러운', '차가운'] | chips=wet | decoy=['wat']
+    cue: 물이나 액체가 묻어 있는 상태
+    ex: Let's make sure nothing is wet before we start. / 시작 전에 젖은 곳이 없는지 확인합시다.
+w-adjust | adjust | 조정하다 | tag=산소·가스 | icon=gear | dEn=['adjourn', 'adhere'] | dKo=['고정하다', '측정하다'] | chips=ad+just | decoy=['ed', 'gist']
+    cue: 수치나 설정을 상황에 맞게 알맞은 쪽으로 맞출 때
+    ex: Can anesthesia adjust the FiO2 now? / 마취과에서 지금 FiO2를 조정할 수 있을까요?
+w-verbalize | verbalize | 말로 표현하다 | tag=팀 소통 | icon=speech | dEn=['visualize', 'verify'] | dKo=['글로 적다', '손짓하다'] | chips=ver+bal+ize | decoy=['vir', 'bel']
+    cue: 눈짓이나 고개 끄덕임 말고 입으로 소리 내어 알릴 때
+    ex: Let's verbalize when the oxygen is safe. / 산소가 안전할 때 말로 알립시다.
+w-speak | speak | 말하다 | tag=팀 소통 | icon=speech | dEn=['spike', 'speed'] | dKo=['침묵하다', '속삭이다'] | chips=speak | decoy=['spake']
+    cue: 의견이나 걱정을 입 밖으로 내어 말할 때
+    ex: Let's speak up so the whole team hears. / 팀 전체가 듣도록 소리 내어 말합시다.
+w-team | team | 팀 | tag=팀 소통 | icon=speaker | dEn=['tame', 'steam'] | dKo=['부서', '환자군'] | chips=team | decoy=['tem']
+    cue: 한 수술을 같이 하는 사람들 전체
+    ex: Let's speak up so the whole team hears. / 팀 전체가 듣도록 소리 내어 말합시다.
+w-lasersafe | laser-safe | 레이저 안전용의 | tag=수술 용어 | icon=shield | dEn=['laser-cut', 'later-safe'] | dKo=['일회용의(버리는)', '멸균된(소독한)'] | chips=la+ser-+safe | decoy=['lo', 'sir-']
+    cue: 레이저 빛과 열에 견디도록 만든 용품에 붙는 말
+    ex: Let's use laser-safe drapes and an appropriate tube. / 레이저 안전 드레이프와 적절한 튜브를 씁시다.
+w-appropriate | appropriate | 적절한 | tag=일반 동작 | icon=check | dEn=['approximate', 'appreciate'] | dKo=['부적절한', '충분한'] | chips=ap+pro+pri+ate | decoy=['op', 'pry']
+    cue: 그 상황에 알맞고 어울리는
+    ex: Let's use laser-safe drapes and an appropriate tube. / 레이저 안전 드레이프와 적절한 튜브를 씁시다.
+w-tube | tube | 튜브(관) | tag=기도·손상 | icon=board | dEn=['tune', 'tuba'] | dKo=['주사기', '마스크'] | chips=tube | decoy=['tibe']
+    cue: 기도나 몸속에 넣는 길고 속이 빈 관
+    ex: Let's use laser-safe drapes and an appropriate tube. / 레이저 안전 드레이프와 적절한 튜브를 씁시다.
+w-laser | laser | 레이저 | tag=소작기 | icon=siren | dEn=['razor', 'lacer'] | dKo=['초음파', '방사선'] | chips=la+ser | decoy=['lo', 'sir']
+    cue: 좁은 빛줄기로 조직을 자르거나 태우는 장비
+    ex: Can we lower the oxygen before the laser fires? / 레이저를 쏘기 전에 산소를 낮출 수 있을까요?
+w-wear | wear | 착용하다 | tag=일반 동작 | icon=shield | dEn=['weir', 'swear'] | dKo=['벗다', '세탁하다'] | chips=wear | decoy=['wair']
+    cue: 보호 장비를 몸에 걸치고 있을 때
+    ex: Everyone should wear the right eye protection. / 모두 알맞은 눈 보호 장비를 착용해야 합니다.
+w-right | right | 올바른(오른쪽) | tag=일반 동작 | icon=compass | dEn=['write', 'light'] | dKo=['왼쪽의(좌측)', '평평한(고른)'] | chips=right | decoy=['rite']
+    cue: 그 일에 알맞고 틀리지 않은 것
+    ex: Everyone should wear the right eye protection. / 모두 알맞은 눈 보호 장비를 착용해야 합니다.
+w-protection | protection | 보호 장비 | tag=수술 용어 | icon=shield | dEn=['protein', 'projection'] | dKo=['소독 장비', '측정 장비'] | chips=pro+tec+tion | decoy=['pre', 'tac']
+    cue: 눈이나 몸을 다치지 않도록 착용하는 장비
+    ex: Everyone should wear the right eye protection. / 모두 알맞은 눈 보호 장비를 착용해야 합니다.
+w-switch | switch | 전환하다 | tag=일반 동작 | icon=gear | dEn=['stitch', 'twitch'] | dKo=['유지하다', '보충하다'] | chips=switch | decoy=['swatch']
+    cue: 쓰던 것을 다른 것으로 바꿔 쓰기 시작할 때
+    ex: I'll switch to laser-safe supplies before we start. / 시작 전에 레이저 안전 물품으로 바꿀게요.
+w-supply | supply | 물품 | tag=수술 용어 | icon=board | dEn=['supple', 'apply'] | dKo=['수요', '폐기물'] | chips=sup+ply | decoy=['sip', 'pli']
+    cue: 수술에 쓰려고 갖춰 둔 물품들
+    ex: I'll switch to laser-safe supplies before we start. / 시작 전에 레이저 안전 물품으로 바꿀게요.
+w-scavenge | scavenge | (가스를) 배출시키다 | tag=산소·가스 | icon=gear | dEn=['savage', 'salvage'] | dKo=['주입하다(밀어 넣다)', '압축하다(눌러 줄이다)'] | chips=scav+enge | decoy=['skiv', 'inge']
+    cue: 새어 나온 마취 가스를 모아 장비 밖으로 빼낼 때
+    ex: Can we scavenge or lower the supplemental oxygen? / 보충 산소를 배출하거나 낮출 수 있을까요?
+w-supplemental | supplemental | 보충의 | tag=산소·가스 | icon=pill | dEn=['supplement', 'complemental'] | dKo=['핵심의', '예비의'] | chips=sup+ple+men+tal | decoy=['sop', 'mon']
+    cue: 기본에 더해서 추가로 주는
+    ex: Can we scavenge or lower the supplemental oxygen? / 보충 산소를 배출하거나 낮출 수 있을까요?
+w-low | low | 낮은 | tag=산소·가스 | icon=chartup | dEn=['law', 'slow'] | dKo=['높은', '일정한'] | chips=low | decoy=['lau']
+    cue: 수치가 낮은 쪽에 있을 때
+    ex: Let's keep the concentration as low as safely possible. / 안전한 한도 안에서 농도를 최대한 낮게 유지합시다.
+w-safely | safely | 안전하게 | tag=위험 평가 | icon=shield | dEn=['surely', 'softly'] | dKo=['급하게', '천천히'] | chips=safe+ly | decoy=['sage', 'li']
+    cue: 위험에 빠지지 않는 범위에서
+    ex: Let's keep the concentration as low as safely possible. / 안전한 한도 안에서 농도를 최대한 낮게 유지합시다.
+w-possible | possible | 가능한 | tag=위험 평가 | icon=bulb | dEn=['positive', 'portable'] | dKo=['필수적인', '불가능한'] | chips=pos+si+ble | decoy=['pas', 'so']
+    cue: 할 수 있는 한도 안에서 가능한
+    ex: Let's keep the concentration as low as safely possible. / 안전한 한도 안에서 농도를 최대한 낮게 유지합시다.
+w-manage | manage | 관리하다 | tag=일반 동작 | icon=gear | dEn=['manager', 'manual'] | dKo=['포기하다', '방치하다'] | chips=man+age | decoy=['men', 'eg']
+    cue: 수치나 일을 맡아 알맞게 다룰 때
+    ex: I'll manage the FiO2 carefully during this case. / 이 케이스 동안 FiO2를 조심스럽게 관리할게요.
+w-carefully | carefully | 조심스럽게 | tag=위험 평가 | icon=shield | dEn=['carelessly', 'cheerfully'] | dKo=['서둘러', '대충'] | chips=care+ful+ly | decoy=['core', 'fal']
+    cue: 실수하지 않도록 신경을 쏟아서
+    ex: I'll manage the FiO2 carefully during this case. / 이 케이스 동안 FiO2를 조심스럽게 관리할게요.
+w-ventilate | ventilate | 환기하다 | tag=산소·가스 | icon=board | dEn=['venerate', 'ventricle'] | dKo=['밀폐하다', '냉각하다'] | chips=ven+ti+late | decoy=['van', 'lete']
+    cue: 막힌 공간에 바깥 공기가 드나들게 할 때
+    ex: Let's ventilate under the drapes before we start. / 시작 전에 드레이프 아래를 환기시킵시다.
+w-path | path | 경로 | tag=산소·가스 | icon=compass | dEn=['bath', 'patch'] | dKo=['장벽', '상처'] | chips=path | decoy=['peth']
+    cue: 어디론가 지나갈 수 있는 길
+    ex: Trapped oxygen needs a path to escape. / 갇힌 산소는 빠져나갈 경로가 필요합니다.
+w-escape | escape | 빠져나가다 | tag=산소·가스 | icon=board | dEn=['escalate', 'scape'] | dKo=['머무르다', '고이다'] | chips=es+cape | decoy=['is', 'cope']
+    cue: 갇힌 곳에서 밖으로 벗어나 나갈 때
+    ex: Trapped oxygen needs a path to escape. / 갇힌 산소는 빠져나갈 경로가 필요합니다.
+w-open | open | 열다 | tag=일반 동작 | icon=board | dEn=['oven', 'opine'] | dKo=['덮다', '봉하다'] | chips=o+pen | decoy=['a', 'pan']
+    cue: 닫혀 있던 것을 열어서 틈을 낼 때
+    ex: Let's open up the drapes a bit before cautery. / 소작 전에 드레이프를 조금 열어 둡시다.
+w-clear | clear | 치우다(비우다) | tag=일반 동작 | icon=check | dEn=['clean', 'clerk'] | dKo=['채우다(가득 넣다)', '표시하다(표를 하다)'] | chips=clear | decoy=['cleer']
+    cue: 방해되는 것이 없게 치우거나 비울 때
+    ex: Let's keep oxygen and fuel clear of the tip. / 산소와 가연물을 팁에서 멀리 둡시다.
+w-call | call | 알리다(요청하다) | tag=팀 소통 | icon=speaker | dEn=['fall', 'coil'] | dKo=['침묵하다(말 안 하다)', '보고서 쓰다(작성하다)'] | chips=call | decoy=['cull']
+    cue: 다른 사람 귀에 들리도록 소리 내어 알리거나 도움을 청할 때
+    ex: I'll call it out every time before I activate it. / 작동시킬 때마다 매번 소리 내어 알릴게요.
+w-activate | activate | 작동시키다 | tag=소작기 | icon=gear | dEn=['activity', 'evaluate'] | dKo=['수리하다', '해제하다'] | chips=ac+ti+vate | decoy=['ec', 'veit']
+    cue: 꺼져 있던 기구가 작동하도록 켤 때
+    ex: I'll call it out every time before I activate it. / 작동시킬 때마다 매번 소리 내어 알릴게요.
+w-surgery | surgery | 수술 | tag=수술 용어 | icon=scalpel | dEn=['sorcery', 'circuitry'] | dKo=['처치실', '검진'] | chips=sur+ger+y | decoy=['sir', 'gur']
+    cue: 몸을 절개해서 치료하는 수술
+    ex: Surgery above the chest is higher fire risk. / 가슴 위쪽 수술은 화재 위험이 더 높습니다.
+w-high | high | 높은 | tag=위험 평가 | icon=siren | dEn=['hide', 'height'] | dKo=['낮은', '보통인'] | chips=high | decoy=['hugh']
+    cue: 정도가 평소보다 훨씬 위쪽인
+    ex: Surgery above the chest is higher fire risk. / 가슴 위쪽 수술은 화재 위험이 더 높습니다.
+w-collect | collect | 모이다 | tag=산소·가스 | icon=board | dEn=['correct', 'connect'] | dKo=['흩어지다', '빠지다'] | chips=col+lect | decoy=['cal', 'lact']
+    cue: 흩어져 있던 것이 한곳으로 모여 쌓일 때
+    ex: Oxygen tends to collect near the head and neck. / 산소는 머리와 목 근처에 모이는 경향이 있습니다.
+w-stay | stay | 머무르다(유지하다) | tag=일반 동작 | icon=shield | dEn=['stray', 'stairs'] | dKo=['떠나다(자리를 뜨다)', '바꾸다(교체하다)'] | chips=stay | decoy=['stey']
+    cue: 한 상태를 바꾸지 않고 그대로 이어 갈 때
+    ex: Let's stay extra cautious with ignition here. / 여기서는 발화원에 각별히 조심합시다.
+w-cautious | cautious | 조심스러운 | tag=위험 평가 | icon=shield | dEn=['cautionary', 'curious'] | dKo=['대담한', '무심한'] | chips=cau+tious | decoy=['cow', 'tius']
+    cue: 위험할 수 있으니 한 걸음씩 조심스럽게 구는
+    ex: Let's stay extra cautious with ignition here. / 여기서는 발화원에 각별히 조심합시다.
+w-incision | incision | 절개 | tag=수술 용어 | icon=scalpel | dEn=['decision', 'incident'] | dKo=['봉합', '삽입'] | chips=in+ci+sion | decoy=['an', 'see']
+    cue: 수술하려고 피부에 칼로 낸 절개 자리
+    ex: This incision's above the xiphoid, so we're in a high-risk zone. / 이 절개 부위는 검상돌기보다 위라 고위험 구역입니다.
+w-xiphoid | xiphoid | 검상돌기 | tag=수술 용어 | icon=board | dEn=['xylophone', 'thyroid'] | dKo=['갈비뼈', '쇄골'] | chips=xiph+oid | decoy=['zif', 'void']
+    cue: 가슴뼈 맨 아래쪽에 달린 작은 돌기 — 위험 부위를 가르는 기준점
+    ex: This incision's above the xiphoid, so we're in a high-risk zone. / 이 절개 부위는 검상돌기보다 위라 고위험 구역입니다.
+w-highrisk | high-risk | 고위험의 | tag=위험 평가 | icon=siren | dEn=['high-rise', 'low-risk'] | dKo=['저위험의', '중증의'] | chips=high-+risk | decoy=['hug-', 'rusk']
+    cue: 나쁜 일이 생길 가능성이 크다고 따로 분류된
+    ex: This incision's above the xiphoid, so we're in a high-risk zone. / 이 절개 부위는 검상돌기보다 위라 고위험 구역입니다.
+w-share | share | 공유하다 | tag=팀 소통 | icon=speech | dEn=['shape', 'shore'] | dKo=['숨기다', '맡기다'] | chips=share | decoy=['shere']
+    cue: 알고 있는 걸 혼자 두지 않고 모두와 나눌 때
+    ex: Let's share this risk with the whole team. / 이 위험을 팀 전체와 공유합시다.
+w-run | run | 실행하다 | tag=일반 동작 | icon=gear | dEn=['rub', 'rug'] | dKo=['멈추다', '생략하다'] | chips=run | decoy=['ron']
+    cue: 정해 둔 절차나 점검을 처음부터 끝까지 돌릴 때
+    ex: Let's run our fire risk assessment now. / 지금 화재 위험 평가를 실행합시다.
+w-assessment | assessment | 평가 | tag=위험 평가 | icon=chartup | dEn=['assessor', 'assignment'] | dKo=['처방', '보고'] | chips=as+sess+ment | decoy=['is', 'ses']
+    cue: 상태나 위험이 어느 정도인지 살펴보고 따져 보는 일
+    ex: Let's run our fire risk assessment now. / 지금 화재 위험 평가를 실행합시다.
+w-agree | agree | 동의하다 | tag=팀 소통 | icon=check | dEn=['engage', 'disagree'] | dKo=['반대하다', '양보하다'] | chips=a+gree | decoy=['o', 'grey']
+    cue: 서로 의견을 맞춰 같은 결론에 이를 때
+    ex: Let's agree on our precautions before starting. / 시작 전에 예방 조치에 합의합시다.
+w-precaution | precaution | 예방 조치 | tag=위험 평가 | icon=shield | dEn=['precision', 'prescription'] | dKo=['사후 조치', '응급 처치'] | chips=pre+cau+tion | decoy=['pri', 'cow']
+    cue: 나쁜 일이 생기기 전에 미리 취해 두는 조치
+    ex: Let's agree on our precautions before starting. / 시작 전에 예방 조치에 합의합시다.
+w-timeout | time-out | 타임아웃 | tag=팀 소통 | icon=shield | dEn=['time-lag', 'time-lapse'] | dKo=['휴식 시간', '종료 보고'] | chips=time-+out | decoy=['tam-', 'owt']
+    cue: 수술 시작 직전 팀 전원이 멈추고 환자와 계획을 함께 확인하는 절차
+    ex: During time-out, let's score this case's fire risk. / 타임아웃 중에 이 케이스의 화재 위험을 평가합시다.
+w-score | score | 점수 매기다(평가하다) | tag=위험 평가 | icon=chartup | dEn=['scare', 'store'] | dKo=['기록하다(적어 두다)', '비교하다(견주어 보다)'] | chips=score | decoy=['scoar']
+    cue: 정해 둔 기준으로 점수를 매겨 정도를 나타낼 때
+    ex: During time-out, let's score this case's fire risk. / 타임아웃 중에 이 케이스의 화재 위험을 평가합시다.
+w-pour | pour | 붓다 | tag=소화·진압 | icon=board | dEn=['poor', 'pore'] | dKo=['닦다', '흡인하다'] | chips=pour | decoy=['pawr']
+    cue: 액체를 용기에서 기울여 한꺼번에 쏟아 부을 때
+    ex: Fire on the drapes — pour saline now! / 드레이프에 불이 붙었습니다 — 지금 생리식염수를 부으세요!
+w-smother | smother | 덮어 끄다(질식소화하다) | tag=소화·진압 | icon=shield | dEn=['smoother', 'mother'] | dKo=['부채질하다(바람을 보내다)', '태우다(불을 붙이다)'] | chips=smoth+er | decoy=['smeth', 'or']
+    cue: 공기가 닿지 않게 천 등으로 덮어서 불길을 꺼뜨릴 때
+    ex: Smother it and pull the burning drape away. / 덮어 끄고 타는 드레이프를 떼어 내세요.
+w-pull | pull | 떼어 내다(당기다) | tag=소화·진압 | icon=board | dEn=['pool', 'push'] | dKo=['밀어 넣다(들이밀다)', '고정하다(붙들어 매다)'] | chips=pull | decoy=['pell']
+    cue: 붙어 있는 것을 잡아당겨 떼거나, 손잡이를 당겨 작동시킬 때
+    ex: Smother it and pull the burning drape away. / 덮어 끄고 타는 드레이프를 떼어 내세요.
+w-burn | burn | 타다 | tag=소화·진압 | icon=siren | dEn=['burst', 'bun'] | dKo=['녹다', '얼다'] | chips=burn | decoy=['barn']
+    cue: 불길에 휩싸여 타고 있을 때
+    ex: Smother it and pull the burning drape away. / 덮어 끄고 타는 드레이프를 떼어 내세요.
+w-respond | respond | 대응하다 | tag=소화·진압 | icon=speech | dEn=['respect', 'respire'] | dKo=['반대하다', '기다리다'] | chips=re+spond | decoy=['ri', 'spand']
+    cue: 일이 터졌을 때 알리는 소리를 듣고 각자 움직여 대응할 때
+    ex: Call it out so the whole team responds. / 소리 내어 알려서 팀 전체가 대응하게 합시다.
+w-catch | catch | 불이 붙다 | tag=소화·진압 | icon=siren | dEn=['cash', 'match'] | dKo=['던지다', '꺼지다'] | chips=catch | decoy=['ketch']
+    cue: 불똥이 튀어 천이나 물건에 불이 옮겨붙었을 때
+    ex: The drape just caught — grab the saline, I'm smothering it now! / 드레이프에 방금 불이 붙었어요 — 생리식염수 주세요, 지금 덮어 끄고 있습니다!
+w-stop | stop | 멈추다 | tag=소화·진압 | icon=siren | dEn=['step', 'shop'] | dKo=['늘리다', '이어가다'] | chips=stop | decoy=['stup']
+    cue: 진행 중인 흐름을 그 자리에서 멈출 때
+    ex: Airway fire — stop the gas and disconnect the circuit! / 기도 화재입니다 — 가스를 멈추고 회로를 분리하세요!
+w-disconnect | disconnect | 분리하다 | tag=기도·손상 | icon=gear | dEn=['reconnect', 'disinfect'] | dKo=['연결하다', '점검하다'] | chips=dis+con+nect | decoy=['des', 'cin']
+    cue: 이어져 있던 연결 부위를 떼어 끊을 때
+    ex: Airway fire — stop the gas and disconnect the circuit! / 기도 화재입니다 — 가스를 멈추고 회로를 분리하세요!
+w-circuit | circuit | 회로 | tag=기도·손상 | icon=gear | dEn=['circle', 'circuitry'] | dKo=['밸브', '필터'] | chips=cir+cuit | decoy=['cor', 'quit']
+    cue: 마취기와 환자의 숨길을 잇는 호흡 관로
+    ex: Airway fire — stop the gas and disconnect the circuit! / 기도 화재입니다 — 가스를 멈추고 회로를 분리하세요!
+w-remove | remove | 제거하다(빼다) | tag=기도·손상 | icon=gear | dEn=['remote', 'remind'] | dKo=['삽입하다(끼워 넣다)', '교체하다(바꿔 끼우다)'] | chips=re+move | decoy=['ri', 'mauve']
+    cue: 들어가 있거나 붙어 있던 것을 빼내어 치울 때
+    ex: Remove the tube and flood the field with saline. / 관을 빼고 생리식염수로 부위를 흘려 씻으세요.
+w-flood | flood | 흘려붓다 | tag=소화·진압 | icon=board | dEn=['blood', 'float'] | dKo=['말리다', '닦아 내다'] | chips=flood | decoy=['flud']
+    cue: 액체를 많이 부어 그 자리가 잠기도록 덮을 때
+    ex: Remove the tube and flood the field with saline. / 관을 빼고 생리식염수로 부위를 흘려 씻으세요.
+w-reestablish | re-establish | 재확보하다 | tag=기도·손상 | icon=shield | dEn=['reestimate', 'reinstate'] | dKo=['폐쇄하다', '철수하다'] | chips=re-+es+tab+lish | decoy=['ri-', 'tib']
+    cue: 끊겼거나 없어진 것을 다시 만들어 세울 때
+    ex: Re-establish the airway once it's out. / 불이 꺼지면 기도를 다시 확보하세요.
+w-ventilation | ventilation | 환기(인공호흡) | tag=기도·손상 | icon=monitor | dEn=['ventilator', 'ventricle'] | dKo=['산소 투여(공급)', '흉부 압박(심폐소생)'] | chips=ven+ti+la+tion | decoy=['van', 'lo']
+    cue: 폐로 공기를 드나들게 하는 호흡 지원, 또는 공기를 바꿔 주는 환기
+    ex: Airway fire — stop ventilation, disconnect the circuit, we need to act right now! / 기도 화재입니다 — 환기를 멈추고 회로를 분리하세요, 지금 바로 행동해야 합니다!
+w-flame | flame | 불꽃 | tag=소화·진압 | icon=siren | dEn=['frame', 'flare'] | dKo=['연기', '재'] | chips=flame | decoy=['flem']
+    cue: 불이 탈 때 눈에 보이는 일렁이는 불길
+    ex: Smother the flames on the patient immediately. / 환자에게 붙은 불꽃을 즉시 덮어 끄세요.
+w-immediately | immediately | 즉시 | tag=소화·진압 | icon=siren | dEn=['intermediately', 'immaturely'] | dKo=['천천히', '나중에'] | chips=im+me+di+ately | decoy=['em', 'dey']
+    cue: 한 순간도 지체하지 않고 곧바로
+    ex: Smother the flames on the patient immediately. / 환자에게 붙은 불꽃을 즉시 덮어 끄세요.
+w-material | material | 물질(천) | tag=소화·진압 | icon=board | dEn=['maternal', 'memorial'] | dKo=['장비', '용액'] | chips=ma+te+ri+al | decoy=['mi', 'tay']
+    cue: 옷이나 천처럼 무언가를 이루고 있는 재료
+    ex: Pull the burning material away from the skin. / 타는 물질을 피부에서 떼어 내세요.
+w-cool | cool | 식히다 | tag=소화·진압 | icon=board | dEn=['coil', 'cull'] | dKo=['데우다', '문지르다'] | chips=cool | decoy=['coal']
+    cue: 뜨겁거나 데인 자리의 열을 식힐 때
+    ex: Cool the area with saline once the fire's out. / 불이 꺼지면 생리식염수로 부위를 식히세요.
+w-area | area | 부위(부분) | tag=소화·진압 | icon=pushpin | dEn=['aria', 'ear'] | dKo=['면적(넓이)', '경계(테두리)'] | chips=ar+ea | decoy=['or', 'ia']
+    cue: 몸이나 방에서 어느 한 구역을 가리킬 때
+    ex: Cool the area with saline once the fire's out. / 불이 꺼지면 생리식염수로 부위를 식히세요.
+w-gown | gown | 가운 | tag=수술 용어 | icon=shield | dEn=['town', 'gone'] | dKo=['모자', '시트'] | chips=gown | decoy=['goan']
+    cue: 환자가 입는 얇은 수술용 겉옷
+    ex: The patient's gown is burning — smother it, get the flames off the skin now! / 환자 가운에 불이 붙었어요 — 덮어 끄고, 피부에서 불꽃을 지금 떼어 내세요!
+w-shut | shut | 잠그다(차단하다) | tag=산소·가스 | icon=lock | dEn=['shout', 'shot'] | dKo=['열다(벌려 두다)', '켜다(전원 넣다)'] | chips=shut | decoy=['shat']
+    cue: 밸브나 스위치를 잠가 흐름을 막을 때
+    ex: Shut off the oxygen at the source immediately. / 즉시 근원에서 산소를 차단하세요.
+w-off | off | 꺼진(차단된) | tag=산소·가스 | icon=lock | dEn=['on', 'offer'] | dKo=['켜진(작동 중)', '연결된(이어진)'] | chips=off | decoy=['oaf']
+    cue: 전원이나 흐름이 끊겨 작동하지 않는 상태
+    ex: Shut off the oxygen at the source immediately. / 즉시 근원에서 산소를 차단하세요.
+w-starve | starve | 굶주리게 하다(고갈시키다) | tag=화재 요소 | icon=siren | dEn=['starch', 'carve'] | dKo=['키우다(자라게 하다)', '달래다(마음을 가라앉히다)'] | chips=starve | decoy=['sterve']
+    cue: 먹을 것이나 공급이 끊겨 힘을 잃도록 만들 때
+    ex: Cutting the oxidizer starves the fire. / 산화제를 끊으면 화재가 굶주려 꺼집니다.
+w-gas | gas | 가스 | tag=산소·가스 | icon=monitor | dEn=['gap', 'glass'] | dKo=['액체', '연기'] | chips=gas | decoy=['gis']
+    cue: 마취기나 벽에서 나오는 호흡용 기체
+    ex: Confirm the gas is off out loud. / 가스가 꺼졌다고 소리 내어 확인하세요.
+w-loud | loud | 큰 소리로 | tag=팀 소통 | icon=speaker | dEn=['cloud', 'load'] | dKo=['작은 소리로', '글로'] | chips=loud | decoy=['lood']
+    cue: 방 안 모두가 들을 만큼 큰 목소리로
+    ex: Confirm the gas is off out loud. / 가스가 꺼졌다고 소리 내어 확인하세요.
+w-spread | spread | 번지다(확산되다) | tag=소화·진압 | icon=siren | dEn=['spare', 'thread'] | dKo=['줄어들다(작아지다)', '멈추다(그치다)'] | chips=spread | decoy=['sprad']
+    cue: 한 곳에서 시작한 것이 주변으로 퍼져 나갈 때
+    ex: Cut the oxygen — shut off the source now before this spreads! / 산소를 끊으세요 — 번지기 전에 지금 근원을 차단하세요!
+w-control | control | 통제하다 | tag=소화·진압 | icon=gear | dEn=['contract', 'console'] | dKo=['퍼뜨리다', '포기하다'] | chips=con+trol | decoy=['can', 'troll']
+    cue: 번지거나 날뛰지 못하게 눌러 다스릴 때
+    ex: If we can't control it, we evacuate the patient. / 통제할 수 없다면 환자를 대피시킵니다.
+w-evacuate | evacuate | 대피시키다 | tag=소화·진압 | icon=siren | dEn=['evaluate', 'evaporate'] | dKo=['수용하다', '격리하다'] | chips=e+vac+u+ate | decoy=['i', 'vic']
+    cue: 위험한 곳에서 사람들을 안전한 곳으로 옮겨 비울 때
+    ex: If we can't control it, we evacuate the patient. / 통제할 수 없다면 환자를 대피시킵니다.
+w-alarm | alarm | 경보(알람) | tag=소화·진압 | icon=bell | dEn=['alert', 'arm'] | dKo=['안내 방송', '비상구'] | chips=a+larm | decoy=['o', 'lerm']
+    cue: 위험을 건물 전체에 알리는 시끄러운 경보 장치
+    ex: Pull the alarm and call for help now. / 경보를 울리고 지금 도움을 요청하세요.
+w-help | help | 도움 | tag=팀 소통 | icon=siren | dEn=['held', 'hello'] | dKo=['위로', '허락'] | chips=help | decoy=['halp']
+    cue: 손이 모자랄 때 다른 사람의 도움을 청하거나 주는 일
+    ex: Pull the alarm and call for help now. / 경보를 울리고 지금 도움을 요청하세요.
+w-decide | decide | 결정하다 | tag=팀 소통 | icon=bulb | dEn=['divide', 'decline'] | dKo=['미루다', '논의하다'] | chips=de+cide | decoy=['di', 'side']
+    cue: 여러 갈래 중에서 하나로 정할 때
+    ex: Let's decide: contain it or clear the room. / 결정합시다: 진압할지 방을 비울지.
+w-contain | contain | 진압하다(억제하다) | tag=소화·진압 | icon=shield | dEn=['contact', 'complain'] | dKo=['방치하다(내버려두다)', '확대하다(넓혀 가다)'] | chips=con+tain | decoy=['can', 'tane']
+    cue: 번지지 못하게 일정한 범위 안에 가둬 둘 때
+    ex: Let's decide: contain it or clear the room. / 결정합시다: 진압할지 방을 비울지.
+w-assess | assess | 평가하다 | tag=기도·손상 | icon=magnify | dEn=['assist', 'access'] | dKo=['치료하다', '보고하다'] | chips=as+sess | decoy=['is', 'ses']
+    cue: 상태가 어떤지 살펴보고 정도를 따져 볼 때
+    ex: Let's assess for airway burns and inhalation injury. / 기도 화상과 흡입 손상을 평가합시다.
+w-inhalation | inhalation | 흡입 | tag=기도·손상 | icon=monitor | dEn=['exhalation', 'inflation'] | dKo=['호기', '분비'] | chips=in+ha+la+tion | decoy=['an', 'hel']
+    cue: 숨을 들이마시는 일 — 연기나 뜨거운 공기를 이렇게 마신다
+    ex: Let's assess for airway burns and inhalation injury. / 기도 화상과 흡입 손상을 평가합시다.
+w-injury | injury | 손상 | tag=기도·손상 | icon=bandage | dEn=['injection', 'inquiry'] | dKo=['감염', '질환'] | chips=in+ju+ry | decoy=['an', 'jo']
+    cue: 다치거나 상해를 입은 정도나 그 부위
+    ex: Let's assess for airway burns and inhalation injury. / 기도 화상과 흡입 손상을 평가합시다.
+w-watch | watch | 지켜보다 | tag=기도·손상 | icon=magnify | dEn=['wash', 'match'] | dKo=['무시하다', '기록하다'] | chips=watch | decoy=['wetch']
+    cue: 변화가 있는지 눈을 떼지 않고 지켜볼 때
+    ex: Watch for soot, stridor, or facial swelling. / 그을음, 협착음, 얼굴 부종을 지켜보세요.
+w-soot | soot | 그을음 | tag=기도·손상 | icon=board | dEn=['suit', 'soft'] | dKo=['곰팡이', '연기'] | chips=soot | decoy=['sut']
+    cue: 불에 타고 남은 검은 가루 — 입이나 코 주변에서 보이면 숨길 손상을 의심한다
+    ex: Watch for soot, stridor, or facial swelling. / 그을음, 협착음, 얼굴 부종을 지켜보세요.
+w-stridor | stridor | 협착음(스트라이더) | tag=기도·손상 | icon=siren | dEn=['stricture', 'strider'] | dKo=['천명음(쌕쌕거림)', '기침 소리(마른기침)'] | chips=stri+dor | decoy=['stra', 'door']
+    cue: 숨길이 좁아져 숨을 들이쉴 때 나는 거친 쇳소리
+    ex: Watch for soot, stridor, or facial swelling. / 그을음, 협착음, 얼굴 부종을 지켜보세요.
+w-facial | facial | 얼굴의 | tag=기도·손상 | icon=me | dEn=['factual', 'facet'] | dKo=['손의', '복부의'] | chips=fa+cial | decoy=['fe', 'shell']
+    cue: 얼굴에 관한, 얼굴에 생긴
+    ex: Watch for soot, stridor, or facial swelling. / 그을음, 협착음, 얼굴 부종을 지켜보세요.
+w-swelling | swelling | 부종 | tag=기도·손상 | icon=bandage | dEn=['swallowing', 'shelling'] | dKo=['출혈', '발진'] | chips=swell+ing | decoy=['swil', 'ang']
+    cue: 다치거나 염증이 생겨 부어오른 상태
+    ex: Watch for soot, stridor, or facial swelling. / 그을음, 협착음, 얼굴 부종을 지켜보세요.
+w-early | early | 조기의 | tag=기도·손상 | icon=calendar | dEn=['earthy', 'yearly'] | dKo=['늦은', '정기적인'] | chips=ear+ly | decoy=['or', 'li']
+    cue: 나중이 아니라 이른 시기에
+    ex: We may need early intubation and ICU transfer. / 조기 삽관과 중환자실 이송이 필요할 수 있습니다.
+w-intubation | intubation | 삽관 | tag=기도·손상 | icon=monitor | dEn=['intuition', 'incubation'] | dKo=['발관', '흡인'] | chips=in+tu+ba+tion | decoy=['en', 'toe']
+    cue: 숨길 확보를 위해 기도 안에 관을 넣는 처치 — 마취과나 의사가 한다
+    ex: We may need early intubation and ICU transfer. / 조기 삽관과 중환자실 이송이 필요할 수 있습니다.
+w-icu | ICU | 중환자실 | tag=기도·손상 | icon=hospital | dEn=['ER', 'PACU'] | dKo=['응급실', '회복실'] | chips=ICU | decoy=['ACU']
+    cue: 상태가 위중해 집중 감시와 치료를 받는 병동
+    ex: We may need early intubation and ICU transfer. / 조기 삽관과 중환자실 이송이 필요할 수 있습니다.
+w-transfer | transfer | 이송 | tag=기도·손상 | icon=plane | dEn=['transplant', 'transform'] | dKo=['퇴원', '입원'] | chips=trans+fer | decoy=['tran', 'fur']
+    cue: 환자를 다른 병동이나 병원으로 옮겨 보낼 때
+    ex: We may need early intubation and ICU transfer. / 조기 삽관과 중환자실 이송이 필요할 수 있습니다.
+w-transport | transport | 이송하다 | tag=기도·손상 | icon=plane | dEn=['transplant', 'transcript'] | dKo=['보관하다', '교육하다'] | chips=trans+port | decoy=['tran', 'pork']
+    cue: 환자를 침대째 이동시키거나 실어 나를 때
+    ex: The fire's out — now we need to assess her airway for inhalation injury before transport. / 불은 꺼졌습니다 — 이송 전에 기도의 흡입 손상을 평가해야 합니다.
