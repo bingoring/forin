@@ -1,0 +1,204 @@
+# 뉘앙스 2/3 — 상황 7~13
+- sit: 7
+  slider:
+    words: [w-reassess, w-pressure, w-point]
+    cue: "순회간호사 → 동료 간호사: 수술이 길어지고 있다. 집도의가 집중하는 중이라 흐름을 끊지 않고, 압력점을 곧 다시 보자고 말한다."
+    scale: ["We could look at the padding sometime.", "Let's reassess the pressure points soon.", "Everyone stop — reassess the pressure points."]
+    at: 1
+    why: "재평가 시점과 간격은 기관 정책과 수술 진행에 따라 정해져요. 집도 중이면 방해가 적은 때를 골라 곧 하자고 말하는 것이 자연스러워요. 이미 눌린 흔적이 보이면 기다리지 않고 바로 말해요."
+    example: "Let's reassess the pressure points soon."
+    exKo: "곧 압력점을 다시 평가해요."
+  context:
+    words: [w-reassess, w-pressure, w-point]
+    word: reassess
+    ko: 재평가하다
+    scenes:
+      ok1: {who: "순회간호사 → 동료 간호사", icon: me, en: "Let's reassess the pressure points at the next pause."}
+      ok2: {who: "수술 기록", icon: board, en: "Pressure points reassessed; skin intact under the padding."}
+      odd: {who: "대기실 보호자에게", icon: me, en: "We reassess his pressure points regularly to rule out tissue ischemia.", fix: "We keep checking that nothing is pressing on his skin during the long surgery."}
+    why: "동료끼리는 재평가한다는 말이 정확하고 짧아요. 보호자에게 '조직 허혈을 배제한다'는 식으로 풀이 없이 말하면 겁만 나고 무슨 일인지 알 수 없어요. 보호자에게는 눌리는 곳이 없는지 계속 본다고 쉬운 말로 알려요."
+  swap:
+    words: [w-reassess, w-pressure, w-point, w-pad, w-check]
+    who: "순회간호사 → 동료 간호사 · 장시간 수술 중"
+    icon: me
+    before: ["", "We've been in here a while, but I'm sure the padding is probably still fine.", ""]
+    opts:
+      ans: ["Let's tell the team we're reassessing pressure points, then check them.", "팀에 알리고 확인해서 흐름을 깨지 않으면서 실제로 본다."]
+      orig: ["We've been in here a while, but I'm sure the padding is probably still fine.", "'아마 괜찮다'고 짐작만 해서 눌린 곳이 있어도 알 수 없다."]
+      other: ["I'll turn him to a new position and tell the surgeon later.", "혼자 자세를 바꾸고 나중에 알린다는 말이라 수술 중 체위를 함께 정하는 일을 건너뛴다."]
+    why: "오래 걸리는 수술에서는 짐작이 아니라 실제로 보는 것이 중요해요. 팀에 알리고 확인하면 흐름도 지키고 압박도 놓치지 않아요. 체위를 바꾸는 일은 집도의·마취팀과 함께 정해요."
+    ko: "압력점을 다시 평가한다고 팀에 알리고 확인해요"
+- sit: 8
+  slider:
+    words: [w-eye, w-pressure, w-check]
+    cue: "순회간호사 → 동료 간호사: 엎드린 자세로 돌린 뒤 얼굴이 부어 보이고 눈이 신경 쓰인다. 눈 압박부터 지금 확인하자고 분명히 말한다."
+    scale: ["The face looks a bit puffy.", "Let's keep an eye on the face.", "Let's check the eyes for pressure now."]
+    at: 2
+    why: "엎드린 자세에서는 얼굴이 아래로 향해 부기가 생기기 쉽고, 눈이 눌리는지는 가장 먼저 볼 일이에요. 부기를 본 대로 말하는 데서 그치지 말고 '눈 압박부터 확인'이라는 행동까지 말해야 동료가 바로 움직여요. 머리 위치 조정은 마취팀과 함께 해요."
+    example: "Let's check the eyes for pressure now."
+    exKo: "지금 눈이 눌리는지 확인해요."
+  context:
+    words: [w-swollen, w-face, w-prone]
+    word: swollen
+    ko: 부어 있는
+    scenes:
+      ok1: {who: "순회간호사 → 동료 간호사", icon: me, en: "His face looks swollen since we turned him prone."}
+      ok2: {who: "수술 기록", icon: board, en: "Face noted as swollen after prone positioning; eyes free of pressure."}
+      odd: {who: "대기실 보호자에게", icon: me, en: "His face is swollen from dependent edema in the prone position.", fix: "His face is a little puffy from lying face down, and we're watching it closely."}
+    why: "동료끼리는 '의존성 부종' 같은 말이 정확해요. 보호자에게 풀이 없이 쓰면 심각한 병명처럼 들려 불안만 커져요. 보호자에게는 엎드려 있어서 조금 부었고 계속 본다고 쉬운 말로 알려요."
+  swap:
+    words: [w-swollen, w-eye, w-prone, w-check]
+    who: "순회간호사 → 동료 간호사 · 엎드린 자세"
+    icon: me
+    before: ["", "He's just a little swollen, which is normal when patients are prone like this.", ""]
+    opts:
+      ans: ["His face looks swollen — I'll check the eyes and tell the anesthesia team.", "본 것을 말하고 눈을 확인한 뒤 머리 위치를 맡는 팀에 알린다."]
+      orig: ["He's just a little swollen, which is normal when patients are prone like this.", "정상이라고 단정해서 눈이 눌리는지 확인하는 일을 건너뛴다."]
+      other: ["I'll turn his head to one side myself to take the pressure off the eyes.", "혼자 머리 방향을 바꾸겠다는 말이라 기도와 위치를 책임지는 팀과 함께 정하는 일을 건너뛴다."]
+    why: "엎드린 자세에서는 머리 위치가 기도와 눈에 영향을 주기 때문에 마취팀과 함께 정해요. 간호사는 본 것을 말하고 눈을 확인해 알려요."
+    ko: "얼굴이 부어 보여서 눈을 확인하고 마취팀에 알릴게요"
+- sit: 9
+  slider:
+    words: [w-float, w-heel, w-sacrum, w-pad]
+    cue: "순회간호사 → 동료 간호사: 눕힌 자세에서 엉치뼈와 발꿈치가 가장 눌린다. 막연히 조심하자는 말이 아니라 무엇을 할지 말한다."
+    scale: ["Let's be gentle with the heels and sacrum.", "Let's float the heels and pad the sacrum.", "Let's rebuild the whole bed setup from scratch."]
+    at: 1
+    why: "발꿈치는 매트에서 띄우고 엉치뼈 밑에는 패딩을 대는 것이 압박을 줄이는 대표적인 조치예요. '조심하자'는 행동이 담기지 않고, 처음부터 다시 꾸미자는 말은 흐름과 시간을 깨요. 구체적인 조치를 짧게 말해요."
+    example: "Let's float the heels and pad the sacrum."
+    exKo: "발꿈치를 띄우고 엉치뼈에 패딩을 대요."
+  context:
+    words: [w-heel, w-surface, w-pressure]
+    word: heels
+    ko: 발꿈치
+    scenes:
+      ok1: {who: "순회간호사 → 동료 간호사", icon: me, en: "Let's float the heels off the bed."}
+      ok2: {who: "수술 기록", icon: board, en: "Heels floated; sacral padding in place."}
+      odd: {who: "마취 전 환자에게", icon: me, en: "Your heels will be offloaded to prevent tissue breakdown.", fix: "We'll rest your heels on a soft pillow so nothing presses on them."}
+    why: "동료끼리는 '띄운다', '하중을 덜다' 같은 말이 정확해요. 환자에게 '조직 손상을 예방한다'는 식으로 풀이 없이 말하면 알아듣기 어렵고 걱정만 늘어요. 환자에게는 푹신한 베개에 올려 눌리지 않게 한다고 말해요."
+  swap:
+    words: [w-float, w-heel, w-sacrum, w-pad, w-skin]
+    who: "순회간호사 → 동료 간호사 · 누운 자세 점검"
+    icon: me
+    before: ["", "Heels and sacrum are the same for everyone — nothing special.", ""]
+    opts:
+      ans: ["Let's float the heels, pad the sacrum, and look at the skin.", "조치 두 가지에 피부 확인까지 짚어서 예방과 확인이 같이 남는다."]
+      orig: ["Heels and sacrum are the same for everyone — nothing special.", "특별할 것 없다고 넘겨서 이 부위가 눌리기 쉬운 곳이라는 점을 놓친다."]
+      other: ["Let's pad everything thickly and skip checking the skin.", "패딩만 늘리고 피부 확인을 빼서 이미 눌린 곳이 있어도 알 수 없다."]
+    why: "엉치뼈와 발꿈치는 눌리기 쉬운 부위라서 예방 조치와 피부 확인을 함께 말해야 해요. 패딩만 두껍게 하고 보지 않으면 눌린 흔적을 놓쳐요."
+    ko: "발꿈치를 띄우고 엉치뼈에 패딩을 대고 피부를 봐요"
+- sit: 10
+  slider:
+    words: [w-board, w-lower, w-abduction]
+    cue: "순회간호사 → 동료 간호사: 수술포를 덮기 직전에 팔 받침대가 높은 것이 보인다. 망설이지 않고 바로 낮추자고 분명히 말한다."
+    scale: ["The board might be a little high.", "I think the board should come down.", "The board's too high — let's lower it."]
+    at: 2
+    why: "덮고 나면 각도를 보기 어려워서, 보이는 지금 분명히 말하는 것이 가장 쉬워요. '일지도 몰라요'나 '내려야 할 것 같아요'는 동료가 그냥 지나칠 수 있고, '낮추자'는 바로 움직이게 해요. 실제 조정은 팀과 함께 해요."
+    example: "The board's too high — let's lower it before we drape."
+    exKo: "받침대가 너무 높아요, 수술포 덮기 전에 낮춰요."
+  context:
+    words: [w-board, w-abduction]
+    word: arm board
+    ko: 팔 받침대
+    scenes:
+      ok1: {who: "순회간호사 → 동료 간호사", icon: me, en: "The arm board is a notch too high."}
+      ok2: {who: "수술 기록", icon: board, en: "Arm board lowered; angle rechecked before draping."}
+      odd: {who: "마취 전 환자에게", icon: me, en: "Your arm board will be lowered to prevent brachial plexus traction.", fix: "We'll rest your arm at a comfortable level so nothing pulls on it."}
+    why: "동료끼리는 '상완신경총 견인'이라는 말이 정확해요. 환자에게 풀이 없이 쓰면 무슨 뜻인지 알 수 없고 겁이 나요. 환자에게는 팔이 편한 높이에 놓이고 당겨지지 않는다고 말해요."
+  swap:
+    words: [w-bring, w-board, w-drape, w-abduction]
+    who: "순회간호사 → 동료 간호사 · 수술포 직전"
+    icon: me
+    before: ["", "It's a little high, but I'm sure it'll probably be fine for now.", ""]
+    opts:
+      ans: ["It looks a bit high — can we bring the board down before we drape?", "본 것을 말하고 덮기 전에 같이 내리자고 제안해서, 시기와 방법이 분명하다."]
+      orig: ["It's a little high, but I'm sure it'll probably be fine for now.", "'아마 괜찮다'고 넘겨서 덮은 뒤에는 고치기 어려워진다."]
+      other: ["I'll move the board and the arm however I think is best, then tell you.", "혼자 판단해서 옮기겠다는 말이라 팀과 함께 정하는 일을 건너뛴다."]
+    why: "팔 각도는 덮기 전에 맞춰야 해요. 본 것을 말하고 같이 내리자고 하면 동료도 편하고, 덮은 뒤 놓치는 일도 없어요."
+    ko: "조금 높아 보여요, 수술포 전에 받침대를 내릴까요?"
+- sit: 11
+  slider:
+    words: [w-pad, w-bony]
+    cue: "순회간호사 → 동료 간호사: 마른 체형 환자를 눕혔다. 이미 패딩은 있지만 뼈 돌출부가 걱정돼서, 부담 주지 않고 더 대 보자고 제안한다."
+    scale: ["Could we add a little more padding?", "We need more padding at the bony points.", "Pad every bony point, thick, no exceptions."]
+    at: 0
+    why: "마른 체형은 뼈가 피부 가까이 있어 돌출부에 압력이 몰리기 쉬워요. 이미 패딩이 있는 상태라면 '더 대 볼까요?'가 협조적으로 들리고 확인으로 이어져요. 위험이 눈에 띄게 크면 더 분명하게 말해도 돼요."
+    example: "Could we add a little more padding?"
+    exKo: "패딩을 조금 더 대 볼까요?"
+  context:
+    words: [w-bony, w-prominence, w-pad]
+    word: bony
+    ko: 뼈가 튀어나온
+    scenes:
+      ok1: {who: "순회간호사 → 동료 간호사", icon: me, en: "He's thin, so the bony points need extra padding."}
+      ok2: {who: "수술 기록", icon: board, en: "Bony prominences padded; skin checked at each site."}
+      odd: {who: "마취 전 환자에게", icon: me, en: "You're thin, so your bony prominences are at risk for pressure necrosis.", fix: "Because you're slim, we'll add extra cushioning where your bones sit close to the skin."}
+    why: "동료끼리는 뼈 돌출부라는 말이 정확해요. 환자에게 '압박 괴사' 같은 말을 풀이 없이 하면 몸 상태를 탓하는 듯하고 겁만 나요. 환자에게는 뼈가 가까운 곳을 푹신하게 해 준다고 말해요."
+  swap:
+    words: [w-thin, w-bony, w-pad, w-check]
+    who: "순회간호사 → 동료 간호사 · 체형에 맞춘 패딩"
+    icon: me
+    before: ["", "He's skinny, so the bones are going to be a big problem tonight.", ""]
+    opts:
+      ans: ["He's thin, so let's pad the bony points and check them often.", "이유를 말하고 할 일과 확인을 함께 말해서, 동료가 바로 같이 할 수 있다."]
+      orig: ["He's skinny, so the bones are going to be a big problem tonight.", "문제가 된다고만 말해서 무엇을 할지가 없고, 체형을 가리키는 말도 거칠다."]
+      other: ["The standard padding should be enough for him too, like everyone else.", "환자마다 다르다는 점을 건너뛰고 기본 패딩으로 충분하다고 단정한다."]
+    why: "체형에 따라 눌리는 곳이 달라요. 이유와 조치와 확인을 함께 말하면 동료가 바로 움직이고, 확인 횟수는 기관 지침에 맞춰요."
+    ko: "마른 체형이니 뼈 튀어나온 곳을 패딩하고 자주 확인해요"
+- sit: 12
+  slider:
+    words: [w-check, w-extremity]
+    cue: "순회간호사 → 동료 간호사: 당뇨와 순환 저하가 있는 환자를 눕히고 있다. 막연한 걱정이 아니라 점검 횟수를 늘리자고 분명히 말한다."
+    scale: ["Could we peek at her hands and feet?", "Let's check her hands and feet more often.", "Let's make her extremities our top priority."]
+    at: 1
+    why: "당뇨와 순환 저하는 압박 손상 위험을 높이는 요인이에요. 위험이 큰 환자는 확인을 더 자주 하는 것이 맞고, 얼마나 자주인지는 기관 지침을 따라요. '한번 볼까요?'는 약하고, '최우선'은 다른 일과의 균형을 말해 주지 않아요."
+    example: "Let's check her hands and feet more often."
+    exKo: "그분 손과 발을 더 자주 확인해요."
+  context:
+    words: [w-circulation, w-extremity]
+    word: circulation
+    ko: 순환
+    scenes:
+      ok1: {who: "순회간호사 → 동료 간호사", icon: me, en: "Her circulation is poor, so let's protect her extremities."}
+      ok2: {who: "수술 기록", icon: board, en: "Impaired circulation noted; extremities padded and checked."}
+      odd: {who: "마취 전 환자에게", icon: me, en: "Your circulation is compromised, so your extremities are at risk for ischemic injury.", fix: "Blood flow to your hands and feet isn't as strong, so we'll take extra care of them."}
+    why: "동료끼리는 순환 저하와 사지 말단이라는 말이 정확해요. 환자에게 '허혈성 손상' 같은 말을 풀이 없이 하면 겁이 나요. 환자에게는 손과 발로 가는 피 흐름이 약해서 더 신경 쓴다고 쉬운 말로 알려요."
+  swap:
+    words: [w-circulation, w-extremity, w-check]
+    who: "순회간호사 → 동료 간호사 · 취약한 환자 체위"
+    icon: me
+    before: ["", "Her circulation is fine for now, so we can check it again a bit later.", ""]
+    opts:
+      ans: ["Her circulation is poor, so let's check her extremities more often.", "위험 요인을 말하고 확인을 더 자주 하자고 해서 이유와 행동이 같이 간다."]
+      orig: ["Her circulation is fine for now, so we can check it again a bit later.", "지금 괜찮다는 이유로 확인을 미뤄서 위험이 높은 환자에게 맞지 않는다."]
+      other: ["I'll change her position on my own to help her circulation, then tell you.", "혼자 체위를 바꾸겠다는 말이라 팀과 함께 정하는 일을 건너뛴다."]
+    why: "위험이 높은 환자는 확인을 더 자주 해요. 체위를 바꾸는 일은 팀과 함께 정하고, 간호사는 점검을 늘리자고 말해요."
+    ko: "순환이 안 좋으니 사지 말단을 더 자주 확인해요"
+- sit: 13
+  slider:
+    words: [w-pulse, w-strap]
+    cue: "순회간호사 → 동료 간호사: 안전대 아래 맥박이 약한지 확신이 없다. 단정하지 않고 느낀 대로 말하고 같이 짚어 달라고 한다."
+    scale: ["The pulse below the strap feels faint.", "There is no pulse below the strap.", "The limb below the strap is ischemic."]
+    at: 0
+    why: "확신이 없을 때는 느낀 것을 있는 그대로 말하고 같이 확인하자고 하는 것이 맞아요. '맥박이 없다'나 '허혈'은 확인하기 전에 단정하는 말이고, 진단은 간호사의 몫이 아니에요. 확인한 뒤에도 이상하면 바로 보고해요."
+    example: "The pulse below the strap feels faint — can you feel it too?"
+    exKo: "안전대 아래 맥박이 약하게 느껴져요, 같이 짚어 봐 주실래요?"
+  context:
+    words: [w-pulse, w-strap, w-distal]
+    word: pulse
+    ko: 맥박
+    scenes:
+      ok1: {who: "순회간호사 → 동료 간호사", icon: me, en: "Let me check the pulse below the strap again."}
+      ok2: {who: "수술 기록", icon: board, en: "Distal pulse present; skin warm below the strap."}
+      odd: {who: "마취 전 환자에게", icon: me, en: "Your distal pulse will be monitored for signs of vascular compromise.", fix: "We'll keep feeling the pulse in your foot to make sure blood is flowing well."}
+    why: "동료끼리는 말초 맥박과 혈관 문제라는 말이 정확해요. 환자에게 풀이 없이 쓰면 혈관에 문제가 있다는 말처럼 들려 걱정만 커져요. 환자에게는 발의 맥박을 계속 짚어서 피가 잘 흐르는지 본다고 말해요."
+  swap:
+    words: [w-pulse, w-recheck, w-strap, w-color, w-skin]
+    who: "순회간호사 → 동료 간호사 · 안전대 아래 말초 확인"
+    icon: me
+    before: ["", "The pulse is probably fine; it's hard to feel in the OR anyway, so let's go on.", ""]
+    opts:
+      ans: ["Let me recheck the pulse and skin color below the strap, then tell the team.", "다시 보고 본 대로 알리겠다고 해서 짐작이 아닌 확인이 남는다."]
+      orig: ["The pulse is probably fine; it's hard to feel in the OR anyway, so let's go on.", "짐작과 핑계로 확인하지 않아서 놓친 이상이 보고되지 않는다."]
+      other: ["I'll loosen the strap myself right now and see what happens, then tell you.", "혼자 안전대를 풀어 보겠다는 말이라 고정과 안전을 함께 정하는 일을 건너뛴다."]
+    why: "맥박이 약한지 모르겠으면 다시 확인하고 본 대로 팀에 알려요. 짐작으로 넘기거나 혼자 안전대를 푸는 것은 안전한 방법이 아니에요."
+    ko: "안전대 아래 맥박과 피부색을 다시 보고 팀에 알릴게요"

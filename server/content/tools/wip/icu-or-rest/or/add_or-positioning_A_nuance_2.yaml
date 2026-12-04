@@ -1,0 +1,204 @@
+# 뉘앙스 2/3 — 상황 7~13
+- sit: 7
+  slider:
+    words: [w-raise, w-leg, w-stirrup, w-hip]
+    cue: "수술 테크와: 쇄석위로 다리를 올리려 하는데, 한쪽씩 올릴지 양쪽을 한 번에 올릴지 방법을 짚어 맞춘다."
+    scale: ["Can we lift his legs now?", "Can we raise both legs together?", "Both legs up together, hips not twisted?"]
+    at: 1
+    why: "쇄석위에서는 한쪽 다리만 먼저 올리면 고관절이 틀어질 수 있어서 두 다리를 함께 올려요. 이 장면은 방법을 짚는 상황이라 '함께'를 말한 가운데 문장이 맞고, 마지막 문장은 고관절 상태까지 덧붙여 지금 필요한 확인보다 앞서가요."
+    example: "Can we raise both legs together?"
+    exKo: "양쪽 다리를 함께 올릴까요?"
+  context:
+    words: [w-peroneal, w-nerve, w-watch, w-stirrup]
+    word: peroneal nerve
+    ko: 비골신경
+    scenes:
+      ok1: {who: "수술 테크와", icon: me, en: "Watch the peroneal nerve where the leg meets the stirrup post."}
+      ok2: {who: "수술 기록", icon: board, en: "Peroneal nerve padded at both stirrup posts; no pressure noted."}
+      odd: {who: "유도 전 환자에게", icon: me, en: "The stirrup could compress your peroneal nerve and cause foot drop.", fix: "We'll cushion the outside of your knee so nothing presses on the nerve there."}
+    why: "peroneal nerve는 팀끼리 압박 부위를 가리킬 때 쓰는 정확한 말이에요. 환자에게 'foot drop' 같은 결과를 먼저 말하면 겁만 커져요. 어디를 어떻게 받치는지를 쉬운 말로 알려 줘요."
+  swap:
+    words: [w-raise, w-leg, w-stirrup, w-hip, w-protect]
+    who: "수술 테크와 · 다리 거치"
+    icon: me
+    before: ["", "Just lift one leg, then the other.", ""]
+    opts:
+      ans: ["Let's raise both legs together to protect his hips.", "두 다리를 같이 올려 고관절이 틀어지지 않게 한다. 쇄석위에서 흔히 지키는 방법이다."]
+      orig: ["Just lift one leg, then the other.", "한쪽씩 올리면 올리는 사이 고관절이 한쪽으로 틀어질 수 있다."]
+      other: ["Let's lift both legs as high as they'll go.", "높이만 앞세운다. 다리와 고관절이 편안한 범위를 넘을 수 있다."]
+    why: "쇄석위에서 다리는 두 다리를 함께 올리고 함께 내리는 것이 일반적이에요. 높이와 각도는 기관 정책과 집도의의 필요에 맞춰요."
+    ko: "고관절을 보호하려고 양쪽 다리를 함께 올릴게요"
+- sit: 8
+  slider:
+    words: [w-axillary, w-roll, w-down, w-shoulder]
+    cue: "순회간호사와: 측와위 자세를 잡으며, 겨드랑이 롤이 아래쪽 어깨 밑에 제대로 있는지 확인한다."
+    scale: ["Is the roll under him okay?", "Is the axillary roll below the down shoulder?", "Roll below shoulder, arm supported, bag firm?"]
+    at: 1
+    why: "측와위에서는 아래쪽 어깨와 팔이 눌리지 않도록 겨드랑이 롤을 놓는 자리가 중요해요. 이 장면은 롤의 위치를 묻는 상황이라 어디에 있는지를 짚는 가운데 문장이 맞고, 첫 문장은 막연하고 마지막은 확인 항목을 더 많이 얹었어요."
+    example: "Is the axillary roll below the down shoulder?"
+    exKo: "겨드랑이 롤이 아래쪽 어깨 밑에 있나요?"
+  context:
+    words: [w-down, w-arm, w-compress, w-support]
+    word: down arm
+    ko: 아래쪽 팔
+    scenes:
+      ok1: {who: "순회간호사와", icon: me, en: "Is the down arm supported and free of pressure?"}
+      ok2: {who: "수술 기록", icon: board, en: "Down arm padded and supported on a board; no compression."}
+      odd: {who: "유도 전 환자에게", icon: me, en: "Your down arm is at risk of compression, so we'll monitor it for nerve injury.", fix: "We'll rest your lower arm on a soft support so it doesn't get pressed."}
+    why: "down arm은 측와위에서 침대 쪽으로 눌리는 팔을 가리키는 팀의 말이에요. 환자에게 nerve injury 위험을 먼저 말하면 불안만 커져서, 팔을 어떻게 받치는지를 쉬운 말로 전해요."
+  swap:
+    words: [w-secure, w-bag, w-check, w-pressure, w-point]
+    who: "순회간호사와 · 측와위 고정"
+    icon: me
+    before: ["", "The bean bag is firm, so the pressure points are fine.", ""]
+    opts:
+      ans: ["Let's secure the bean bag, then check the pressure points.", "빈백으로 고정한 뒤 압력점을 직접 확인한다. 고정과 점검을 순서대로 한다."]
+      orig: ["The bean bag is firm, so the pressure points are fine.", "빈백이 단단하면 압력점도 괜찮다고 단정한다. 눌린 곳이 있어도 놓친다."]
+      other: ["Let's secure the bean bag and skip the recheck.", "고정한 뒤의 점검을 빼 버린다. 고정하는 과정에서 눌린 곳이 생겨도 놓친다."]
+    why: "측와위에서는 빈백으로 고정한 다음에도 압력점과 팔의 지지를 다시 눈으로 확인해요."
+    ko: "빈백을 고정하고 나서 압력점을 확인해요"
+- sit: 9
+  slider:
+    words: [w-tilt, w-table, w-confirm, w-secure]
+    cue: "순회간호사와: 테이블을 기울이기 전에, 환자가 미끄러지지 않게 고정되었는지 확인한다."
+    scale: ["Is he all set for the tilt?", "Is he secured against sliding on the table?", "Secured, padded shoulders, pad snug: tilt?"]
+    at: 2
+    why: "가파른 트렌델렌버그에서는 환자가 머리 쪽으로 미끄러질 수 있어서 미끄럼 방지 패드와 고정을 먼저 확인해요. 마지막 문장은 고정·어깨 지지대·패드를 한꺼번에 확인한 뒤 기울이자는 말이라 이 장면에 가장 꼭 맞아요."
+    example: "Secured, shoulders padded, pad snug: ready to tilt?"
+    exKo: "고정했고 어깨도 패딩했고 패드도 맞아요. 기울일까요?"
+  context:
+    words: [w-tilt, w-table, w-slide]
+    word: Trendelenburg
+    ko: 트렌델렌버그
+    scenes:
+      ok1: {who: "순회간호사와", icon: me, en: "Before we go steep Trendelenburg, is he secured on the table?"}
+      ok2: {who: "수술 기록", icon: board, en: "Placed in steep Trendelenburg with anti-slip pad and padded shoulder braces."}
+      odd: {who: "유도 전 환자에게", icon: me, en: "We'll place you in steep Trendelenburg and tilt the table down.", fix: "We'll tilt the table so your head is lower than your feet; you'll be asleep and well supported."}
+    why: "Trendelenburg는 머리를 발보다 낮추는 체위의 이름이에요. 팀끼리는 이 한 단어면 돼요. 환자에게는 이름만 말하면 무슨 일이 생기는지 모르니, 몸이 어떻게 놓이는지 풀어서 전해요."
+  swap:
+    words: [w-confirm, w-slip, w-pad, w-tilt]
+    who: "순회간호사와 · 트렌델렌버그 전 확인"
+    icon: me
+    before: ["", "He's strapped in, so we can tilt him as far as we like.", ""]
+    opts:
+      ans: ["Let's confirm the anti-slip pad is under him, then tilt as the surgeon asks.", "미끄럼 방지 패드를 확인하고 집도의가 원하는 만큼 기울인다. 기울이는 정도는 집도의와 함께 정한다."]
+      orig: ["He's strapped in, so we can tilt him as far as we like.", "띠만 믿고 임의로 기울인다. 기울이는 정도는 집도의와 정할 일이고, 어깨 쪽으로 미끄러질 수 있다."]
+      other: ["Let's tilt first and watch to see if he slides.", "미끄러지는지 보면서 기울이면 이미 미끄러진 뒤에야 알게 된다."]
+    why: "가파른 트렌델렌버그 전에는 미끄럼 방지 패드와 어깨 지지를 확인해요. 기울이는 정도와 시점은 집도의·마취과와 함께 정해요."
+    ko: "미끄럼 방지 패드를 확인하고, 집도의가 원하는 대로 기울일게요"
+- sit: 10
+  slider:
+    words: [w-staff, w-move, w-bariatric, w-support]
+    cue: "순회간호사와: 체구가 큰 환자를 옮기기 전에 사람 수만 먼저 확인한다."
+    scale: ["Do we have enough people?", "Do we have extra staff for this move?", "Extra staff and rated equipment, set?"]
+    at: 0
+    why: "체중이 많이 나가는 환자를 옮길 때는 평소보다 사람과 정격 장비가 더 필요해요. 이 장면은 우선 사람 수부터 확인하는 상황이라 간단히 묻는 첫 문장이 맞고, 뒤의 문장은 확인 범위를 넓혀 가요."
+    example: "Do we have enough people for this move?"
+    exKo: "이번에 옮기기에 사람이 충분한가요?"
+  context:
+    words: [w-bariatric, w-support, w-staff]
+    word: bariatric
+    ko: 고체중 환자용의
+    scenes:
+      ok1: {who: "순회간호사와", icon: me, en: "We need bariatric-rated supports and extra hands before we move him."}
+      ok2: {who: "수술 기록", icon: board, en: "Bariatric equipment and extra staff confirmed before positioning."}
+      odd: {who: "유도 전 환자에게", icon: me, en: "As a bariatric patient, you need special equipment, so we'll bring extra staff.", fix: "We'll bring extra people and equipment made for your size to keep you safe."}
+    why: "bariatric은 체중이 많이 나가는 환자를 위한 장비·인력을 가리키는 팀의 말이에요. 환자 본인에게 분류하듯 말하면 부끄럽게 느낄 수 있어서, 안전을 위해 필요한 준비라고 쉬운 말로 전해요."
+  swap:
+    words: [w-staff, w-bariatric, w-distribute, w-weight]
+    who: "순회간호사와 · 체구가 큰 환자 이동 전"
+    icon: me
+    before: ["", "The usual crew can handle him, so let's move.", ""]
+    opts:
+      ans: ["Let's get extra staff and rated equipment before we move him.", "사람과 정격 장비를 더 확보한 뒤 옮긴다. 환자도 팀도 다치지 않게 한다."]
+      orig: ["The usual crew can handle him, so let's move.", "평소 인원으로 충분하다고 단정한다. 사람이 모자라면 환자가 떨어지거나 팀이 다친다."]
+      other: ["Let's move him first and call for help if needed.", "도움을 필요한 뒤에 부르면 이미 이동 중에 위험이 생긴다."]
+    why: "체중이 많이 나가는 환자는 이동 전에 인력과 장비를 먼저 갖춰요. 얼마나 필요한지는 기관 정책과 장비 사용 설명을 따라요."
+    ko: "옮기기 전에 인력과 정격 장비를 더 확보할게요"
+- sit: 11
+  slider:
+    words: [w-secure, w-airway, w-turn, w-tube]
+    cue: "마취과 간호사와: 돌리는 동안 기관 튜브를 누가 잡을지 확인한다."
+    scale: ["Who's got the airway?", "Who's got the tube during the turn?", "Who has tube, IV lines, and Foley?"]
+    at: 1
+    why: "체위를 바꿀 때 기관 튜브와 기도는 마취과 쪽이 맡아요. 간호사는 그 담당이 누구인지 확인해요. 가운데 문장은 튜브를 돌리는 동안 누가 잡는지를 정확히 묻고, 마지막 문장은 IV와 도뇨관까지 한꺼번에 묻는 질문이라 지금 필요한 범위를 넘어요."
+    example: "Who's got the tube during the turn?"
+    exKo: "돌리는 동안 기관 튜브는 누가 잡나요?"
+  context:
+    words: [w-tube, w-turn, w-airway]
+    word: ET tube
+    ko: 기관 튜브
+    scenes:
+      ok1: {who: "마취과 간호사와", icon: me, en: "Are you holding the ET tube during the turn?"}
+      ok2: {who: "수술 기록", icon: board, en: "ET tube secured and lines checked before and after the turn."}
+      odd: {who: "유도 전 환자에게", icon: me, en: "Once you're out, we'll turn you with the ET tube taped in place.", fix: "While you're asleep, we'll turn you carefully and keep your breathing tube steady."}
+    why: "ET tube는 팀끼리 쓰는 약어예요. 환자에게는 breathing tube라고 풀어 쓰고, 잠든 뒤 어떻게 돌리는지도 쉬운 말로 전해요."
+  swap:
+    words: [w-airway, w-tube, w-turn]
+    who: "마취과 간호사와 · 체위 변경 중 기도"
+    icon: me
+    before: ["", "I'll hold the tube myself during the turn.", ""]
+    opts:
+      ans: ["Are you holding the tube and airway during the turn?", "기관 튜브와 기도를 누가 잡는지 묻는다. 기도는 마취과 쪽 일이고 간호사는 담당을 확인한다."]
+      orig: ["I'll hold the tube myself during the turn.", "기관 튜브를 임의로 맡겠다고 한다. 기도 관리는 마취과의 몫이다."]
+      other: ["The tube will be fine, so just turn him.", "튜브가 괜찮을 것이라 단정한다. 돌리는 동안 가장 빠지기 쉬운 것이 튜브다."]
+    why: "체위를 바꿀 때 기도와 기관 튜브는 마취과 쪽이 맡아요. 간호사는 누가 잡는지를 소리 내어 확인해요."
+    ko: "돌리는 동안 튜브와 기도를 잡고 계신가요"
+- sit: 12
+  slider:
+    words: [w-pad, w-bony, w-elbow, w-heel, w-sacrum]
+    cue: "수술 테크와: 수술포를 덮기 전에, 팔꿈치와 발꿈치와 엉치뼈를 하나씩 짚어 패딩을 확인한다."
+    scale: ["Is he padded everywhere?", "Are the bony areas padded?", "Elbows, heels, sacrum: all padded?"]
+    at: 2
+    why: "압력점은 뼈가 겉으로 도드라진 곳이에요. '다 패딩됐어요?'는 어디를 봤는지 남지 않아요. 이 장면은 부위를 이름으로 하나씩 짚는 상황이라 가장 구체적인 마지막 문장이 맞아요."
+    example: "Elbows, heels, sacrum: all padded?"
+    exKo: "팔꿈치, 발꿈치, 엉치뼈 모두 패딩됐나요?"
+  context:
+    words: [w-bony, w-prominence, w-pad]
+    word: bony prominence
+    ko: 뼈 돌출부
+    scenes:
+      ok1: {who: "수술 테크와", icon: me, en: "Did we pad every bony prominence before the drapes?"}
+      ok2: {who: "수술 기록", icon: board, en: "Bony prominences padded; skin intact at start of case."}
+      odd: {who: "유도 전 환자에게", icon: me, en: "Your bony prominences make you prone to pressure injury, so we'll pad them.", fix: "We'll add soft cushions under your hips and heels so nothing presses on your skin."}
+    why: "bony prominence는 팀끼리 압력이 몰리는 부위를 가리키는 말이에요. 환자에게 '상처 입기 쉽다'고 하면 몸을 탓하는 말로 들릴 수 있어서, 어디를 받쳐 주는지를 쉬운 말로 전해요."
+  swap:
+    words: [w-pad, w-elbow, w-heel, w-sacrum, w-stay]
+    who: "수술 테크와 · 압력점 패딩"
+    icon: me
+    before: ["", "I padded him already, so we're done.", ""]
+    opts:
+      ans: ["Let's pad each bony point, then check the padding stays in place.", "패딩을 한 뒤 제자리에 있는지 다시 본다. 눌림이 생기는 곳을 계속 지킨다."]
+      orig: ["I padded him already, so we're done.", "한 번 했으니 끝났다고 여긴다. 자세를 잡는 동안 패딩이 밀릴 수 있다."]
+      other: ["Let's pad only where we can reach.", "닿는 곳만 하면 손이 닿지 않는 압력점이 비어 있게 된다."]
+    why: "패딩은 한 번 대는 것으로 끝나지 않고, 자세를 잡은 뒤에도 제자리에 있는지 확인해요."
+    ko: "뼈가 튀어나온 곳을 패딩하고 제자리에 있는지 확인해요"
+- sit: 13
+  slider:
+    words: [w-joint, w-neutral, w-range, w-extend]
+    cue: "마취과 의사와: 환자의 목과 어깨가 중립 범위 안에 있는지 가볍게 물어 확인한다."
+    scale: ["Is his neck all right?", "Is his neck in a neutral range?", "Neck and shoulder neutral, no over-extension?"]
+    at: 0
+    why: "수술 중 관절은 자연스러운 중립 범위에 두어요. 이 장면은 목 하나를 가볍게 확인하는 상황이라 짧게 묻는 첫 문장이 맞고, 뒤의 문장은 확인 대상과 기준을 더 구체적으로 짚어 가요."
+    example: "Is his neck all right from where you are?"
+    exKo: "거기서 보시기에 목은 괜찮은가요?"
+  context:
+    words: [w-neutral, w-joint, w-range]
+    word: neutral
+    ko: 중립
+    scenes:
+      ok1: {who: "마취과 의사와", icon: me, en: "Is his neck still in a neutral range from where you are?"}
+      ok2: {who: "수술 기록", icon: board, en: "Joints kept neutral; no over-extension noted at shoulder or neck."}
+      odd: {who: "유도 전 환자에게", icon: me, en: "Your cervical spine and shoulders will be neutral and not hyperextended.", fix: "We'll keep your neck and shoulders comfortably straight, with nothing stretched."}
+    why: "neutral은 관절이 꺾이거나 늘어나지 않은 자연스러운 위치를 가리키는 팀의 말이에요. 환자에게 cervical spine이나 hyperextended 같은 말을 쓰면 알아듣기 어려워서, 편하게 곧게 둔다고 풀어 줘요."
+  swap:
+    words: [w-support, w-limb, w-hang, w-joint]
+    who: "마취과 의사와 · 팔 늘어짐 방지"
+    icon: me
+    before: ["", "Let the arm hang off the table, it's fine.", ""]
+    opts:
+      ans: ["I'll support his arm so it doesn't hang off the table.", "팔을 받쳐서 수술대 밖으로 늘어지지 않게 한다. 간호사가 직접 할 수 있는 지지다."]
+      orig: ["Let the arm hang off the table, it's fine.", "팔이 늘어져도 괜찮다고 한다. 어깨와 신경에 당김이 간다."]
+      other: ["I'll tuck the arm under him so it stays put.", "팔을 몸 밑에 끼우면 눌려서 오히려 신경 압박이 생길 수 있다."]
+    why: "팔이나 다리는 수술대 밖으로 늘어지지 않게 받쳐요. 수술 중 팔의 위치를 바꾸는 일은 집도의·마취과와 함께 정해요."
+    ko: "팔이 수술대 밖으로 늘어지지 않게 받칠게요"

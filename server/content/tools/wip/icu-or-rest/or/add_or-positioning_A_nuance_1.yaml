@@ -1,0 +1,204 @@
+# 뉘앙스 1/3 — 상황 0~6. slider/context/swap 각 하나. 정답 위치는 build 스크립트의 일정(SCHED)에 따라 배치하고 slider 정답 칸 at은 데이터에 쓴다.
+- sit: 0
+  slider:
+    words: [w-position, w-check, w-straight, w-alignment]
+    cue: "순회간호사와: 드레이프 직전, 머리와 엉덩이가 일직선인지 둘이 같이 눈으로 확인하려 한다."
+    scale: ["Does he look okay to you now?", "Are his head and hips lined up?", "Spine neutral, arms padded, heels off?"]
+    at: 1
+    why: "확인을 청할 때 '괜찮아 보여요?'는 상대가 어디를 볼지 몰라 대답이 막연해져요. 확인할 부위를 짚어 물으면 같은 곳을 보게 돼요. 이 장면은 머리와 엉덩이의 정렬이 목적이라 그 부위만 짚는 가운데 문장이 맞고, 점검 전체를 한꺼번에 나열하는 말은 지금 묻는 범위를 넘어요."
+    example: "Are his head and hips lined up before we drape?"
+    exKo: "수술포를 덮기 전에 머리와 엉덩이가 일직선으로 맞춰졌나요?"
+  context:
+    words: [w-alignment, w-position, w-neutral]
+    word: alignment
+    ko: 정렬
+    scenes:
+      ok1: {who: "수술 테크와", icon: me, en: "Let's recheck his alignment before we drape.", }
+      ok2: {who: "수술 기록", icon: board, en: "Supine alignment verified before prep and drape."}
+      odd: {who: "유도 전 환자에게", icon: me, en: "Your spinal alignment will be neutral, with shoulders and hips level on the table.", fix: "We'll lay you flat and straight on the table and make sure you're comfortable."}
+    why: "수술팀끼리는 alignment 한 단어로 척추·어깨·엉덩이의 정렬을 정확하게 말해요. 같은 말도 환자에게는 척추·중립 같은 전문어가 겹치면 낯설어서, 어디가 어떻게 놓이는지 쉬운 말로 풀어 줘야 해요."
+  swap:
+    words: [w-check, w-alignment, w-drape]
+    who: "순회간호사와 · 드레이프 전 정렬 확인"
+    icon: me
+    before: ["", "He looks fine to me, so let's drape.", ""]
+    opts:
+      ans: ["Let's check his alignment first, then we'll drape.", "수술포를 덮으면 몸이 가려져 정렬을 다시 보기 어렵다. 덮기 전에 확인하자는 순서가 안전하다."]
+      orig: ["He looks fine to me, so let's drape.", "눈대중만으로 확인을 건너뛴다. 어느 부위를 봤는지가 팀에 남지 않는다."]
+      other: ["We can fix his alignment after we drape.", "덮은 뒤에는 몸이 가려져 정렬을 바로잡기 어려워진다. 확인 시점을 뒤로 미룬다."]
+    why: "체위는 수술포를 덮기 전에 팀이 함께 확인하는 것이 일반적인 실무예요. 덮고 나면 몸이 가려지므로 확인을 앞으로 당겨 말해요."
+    ko: "먼저 정렬을 확인하고 나서 수술포를 덮을게요"
+- sit: 1
+  slider:
+    words: [w-strap, w-snug, w-tight]
+    cue: "수술 테크와: 안전대를 채운 직후, 헐거운지 너무 조이는지 같이 살펴 달라고 부탁한다."
+    scale: ["Is the strap on all right?", "Is it snug but not too tight?", "Is it snug, and is the skin clear?"]
+    at: 0
+    why: "안전대는 환자가 움직이지 않도록 꼭 맞아야 하지만, 지나치게 조이면 피부와 혈류에 부담이 가요. 막연히 '괜찮아요?'로 묻는 말은 이 장면의 목적인 조임 정도를 직접 묻지 않으므로 가장 약한 쪽에 놓이고, 구체적으로 짚는 말이 더 강해요."
+    example: "Is it snug but not too tight?"
+    exKo: "꼭 맞으면서 너무 조이지는 않나요?"
+  context:
+    words: [w-strap, w-snug, w-tight]
+    word: safety strap
+    ko: 안전대
+    scenes:
+      ok1: {who: "수술 테크와", icon: me, en: "I'll put the safety strap on once his legs are positioned."}
+      ok2: {who: "수술 기록", icon: board, en: "Safety strap applied; skin checked under the strap."}
+      odd: {who: "유도 전 환자에게", icon: me, en: "The safety strap will immobilize you across the thighs so you can't move.", fix: "A soft strap will rest across your legs to keep you safe and steady during surgery."}
+    why: "수술팀끼리는 safety strap을 위치와 조임으로 말하면 충분해요. 환자에게 '움직이지 못하게 한다'고 풀어 말하면 갇힌다는 느낌을 주니, 안전을 위한 부드러운 띠라고 전하는 말이 맞아요."
+  swap:
+    words: [w-strap, w-snug, w-tight, w-slip]
+    who: "수술 테크와 · 안전대 조임 확인"
+    icon: me
+    before: ["", "Pull it as tight as it goes, he can't slip.", ""]
+    opts:
+      ans: ["Let's make it snug, then check we can slip fingers under it.", "꼭 맞게 채운 뒤 손가락이 들어가는지로 조임을 확인한다. 헐겁지도 너무 조이지도 않게 점검하는 방법이다."]
+      orig: ["Pull it as tight as it goes, he can't slip.", "최대한 조이는 것을 안전으로 여긴다. 피부와 혈류에 부담이 갈 수 있다."]
+      other: ["Leave it loose so he's comfortable.", "헐겁게 두면 편해 보이지만 환자가 미끄러지거나 몸이 움직일 수 있다."]
+    why: "안전대는 헐겁지 않으면서도 지나치게 조이지 않아야 해요. 조임을 어떻게 확인하는지(손가락이 들어가는지)는 기관 정책을 따라요."
+    ko: "꼭 맞게 채우고 손가락이 들어가는지 확인해 볼게요"
+- sit: 2
+  slider:
+    words: [w-arm, w-board, w-angle, w-abduct]
+    cue: "순회간호사와: 팔 받침대를 펼친 정도가 기관 기준 안에 있는지 확인해 달라고 청한다."
+    scale: ["Does the arm look okay out there?", "Is the arm board angle where we want it?", "Is the arm abducted within our policy?"]
+    at: 2
+    why: "팔을 지나치게 벌리면 어깨 쪽 신경총이 늘어나 손상될 수 있어서, 받침대의 각도는 기관이 정한 한계 안에 두어요. 이 장면은 그 한계를 직접 묻는 상황이라 기준을 짚는 마지막 문장이 가장 정확하고, 앞의 말들은 점점 막연해져요."
+    example: "Is the arm abducted within our policy?"
+    exKo: "팔 벌린 각도가 우리 기관 기준 안에 있나요?"
+  context:
+    words: [w-plexus, w-protect, w-stretch]
+    word: brachial plexus
+    ko: 상완신경총
+    scenes:
+      ok1: {who: "순회간호사와", icon: me, en: "Keep the arm board angle down to protect the brachial plexus."}
+      ok2: {who: "수술 기록", icon: board, en: "Arm board angle checked; brachial plexus protected from stretch."}
+      odd: {who: "유도 전 환자에게", icon: me, en: "We're protecting your brachial plexus from stretch by limiting arm abduction.", fix: "We'll rest your arm so the nerves in your shoulder don't get pulled."}
+    why: "brachial plexus와 abduction은 팀끼리의 정확한 해부학 용어예요. 환자에게는 풀이 없는 전문어라서 알아듣기 어렵고, 어깨 신경이 당기지 않게 팔을 놓는다고 말해야 해요."
+  swap:
+    words: [w-arm, w-angle, w-board, w-palm]
+    who: "순회간호사와 · 팔 받침대 점검"
+    icon: me
+    before: ["", "The arm is fine out there, we'll look later.", ""]
+    opts:
+      ans: ["Let's check the arm board angle and the hand position now.", "팔을 올리자마자 각도와 손 자세를 보자는 말이다. 확인 시점이 앞이라 안전하다."]
+      orig: ["The arm is fine out there, we'll look later.", "나중에 보겠다고 미룬다. 어긋난 채 시간이 흐를 수 있다."]
+      other: ["Just tape the arm down so it stays put.", "테이프로 고정하는 것은 각도 점검이 아니다. 각도가 틀린 채로 굳어질 수 있다."]
+    why: "팔은 받침대에 올린 직후 각도와 손 방향을 함께 확인하는 것이 좋아요. 정확한 한계와 손바닥 방향은 기관 지침과 수술팀의 판단을 따라요."
+    ko: "지금 팔 받침대 각도와 손 위치를 확인할게요"
+- sit: 3
+  slider:
+    words: [w-float, w-heel, w-mattress]
+    cue: "수술 테크와: 발꿈치가 매트리스에서 떠 있는지만 가볍게 확인한다."
+    scale: ["Are his heels floating off the mattress?", "Are heels floating and calves supported?", "Heels floating, calves supported, pads set?"]
+    at: 0
+    why: "발꿈치는 매트리스에 닿으면 눌리기 쉬운 곳이라 띄워 두는 것이 목적이에요. 이 장면은 그 한 가지만 묻는 상황이라 발꿈치가 떠 있는지만 묻는 첫 문장이 맞고, 뒤의 말은 점검 항목을 더 얹은 것이에요."
+    example: "Are his heels floating off the mattress?"
+    exKo: "발꿈치가 매트리스에서 떠 있나요?"
+  context:
+    words: [w-pressure, w-point, w-pad]
+    word: pressure points
+    ko: 압력점
+    scenes:
+      ok1: {who: "수술 테크와", icon: me, en: "Let's pad the pressure points before the drapes go on."}
+      ok2: {who: "수술 기록", icon: board, en: "Pressure points padded and heels floated off the mattress."}
+      odd: {who: "유도 전 환자에게", icon: me, en: "Your pressure points are at risk of injury from the mattress.", fix: "We'll cushion your heels and any bony spots so nothing presses on them."}
+    why: "pressure points는 팀이 압력이 몰리는 곳을 짚는 말이에요. 환자에게 'at risk of injury'라고 하면 겁만 주니, 어디를 어떻게 받쳐 주는지 쉬운 말로 알려 줘요."
+  swap:
+    words: [w-pillow, w-calf, w-heel, w-pressure]
+    who: "수술 테크와 · 발꿈치 띄우기"
+    icon: me
+    before: ["", "Put the pillow right under his heels.", ""]
+    opts:
+      ans: ["Let's put the pillow under the calves so the heels float.", "베개를 종아리 밑에 받쳐 발꿈치가 떠 있게 한다. 발꿈치 압력을 줄이는 방법이다."]
+      orig: ["Put the pillow right under his heels.", "발꿈치 밑에 베개를 괴면 발꿈치가 그대로 눌린다."]
+      other: ["Let's pad the heels and lay them on the mattress.", "패딩을 해도 발꿈치가 매트리스에 닿아 있으면 눌림이 이어진다."]
+    why: "발꿈치를 띄우려면 종아리 밑을 받쳐요. 발꿈치 자체를 받치거나 매트리스에 두면 같은 자리가 계속 눌려요."
+    ko: "발꿈치가 뜨도록 베개를 종아리 밑에 받칠게요"
+- sit: 4
+  slider:
+    words: [w-watch, w-airway, w-line, w-confirm]
+    cue: "순회간호사와: 환자를 돌리기 직전, 기도와 라인을 각각 누가 맡는지 짚어 확인하려 한다."
+    scale: ["Is everyone set to move him?", "Who's on the airway and the lines?", "Airway, lines, Foley: who has each?"]
+    at: 1
+    why: "체위를 바꾸기 전에는 누가 무엇을 맡는지를 확인해요. '다들 준비됐어요?'는 아무도 구체적으로 답하지 않아도 넘어가기 쉬워요. 기도와 라인을 짚어 묻는 가운데 문장이 지금 필요한 확인이고, 마지막 문장은 도뇨관까지 한꺼번에 나열해 이 장면이 묻는 범위를 넘어요."
+    example: "Who's on the airway and the lines?"
+    exKo: "기도랑 라인은 누가 맡나요?"
+  context:
+    words: [w-count, w-roll, w-ready]
+    word: count
+    ko: 구령
+    scenes:
+      ok1: {who: "순회간호사와", icon: me, en: "Let's agree who calls the count before we roll him."}
+      ok2: {who: "수술팀 전체에게", icon: me, en: "Wait for the count, then we all roll together."}
+      odd: {who: "유도 전 환자에게", icon: me, en: "On the count, we'll roll you once your airway and lines are secured.", fix: "We'll turn you together, slowly, and I'll tell you before we start."}
+    why: "count는 여럿이 동시에 움직이려고 박자를 맞추는 말이에요. 팀끼리는 누가 구령을 붙일지 정해 두면 돼요. 환자에게는 기도·라인 같은 말이 낯설고 불안하니, 천천히 함께 돌린다고 쉬운 말로 전해요."
+  swap:
+    words: [w-airway, w-line, w-move, w-roll]
+    who: "순회간호사와 · 체위 변경 전 역할 확인"
+    icon: me
+    before: ["", "We'll just roll him and sort out roles as we go.", ""]
+    opts:
+      ans: ["Let's agree who has the airway and the lines before we roll.", "돌리기 전에 기도와 라인 담당을 정한다. 움직이는 순간에 빠지는 것이 없게 한다."]
+      orig: ["We'll just roll him and sort out roles as we go.", "움직이면서 역할을 정하자는 말이다. 가장 위험한 순간에 담당이 비는 사람이 생길 수 있다."]
+      other: ["Everyone knows their jobs, so let's roll.", "알 것이라 넘겨 버려서 실제로 누가 맡았는지 확인되지 않는다."]
+    why: "체위를 바꿀 때는 움직이기 전에 기도·라인·도뇨관 담당을 소리 내어 정해요. 기도는 마취과가 맡는 것이 일반적이라, 간호사는 그 담당이 누구인지를 확인해요."
+    ko: "돌리기 전에 기도랑 라인을 누가 맡는지 정해요"
+- sit: 5
+  slider:
+    words: [w-asleep, w-recheck, w-induction, w-shift]
+    cue: "순회간호사와: 마취 유도가 끝난 직후, 유도 중에 자세가 밀렸는지를 확인하려 한다."
+    scale: ["Does he look the same as before?", "Did anything shift during induction?", "Did induction shift his head, arms, or hips?"]
+    at: 0
+    why: "유도 뒤에는 환자가 스스로 자세를 바로잡지 못하므로 팀이 다시 확인해요. 이 장면은 유도 전후가 같은지를 가볍게 확인하는 상황이라 첫 문장이 맞고, 뒤의 문장은 확인 항목을 더 구체적으로 좁혀 가요."
+    example: "Did anything shift during induction?"
+    exKo: "유도 중에 밀린 게 있나요?"
+  context:
+    words: [w-recheck, w-position, w-alignment]
+    word: recheck
+    ko: 다시 확인하다
+    scenes:
+      ok1: {who: "순회간호사와", icon: me, en: "Now that he's asleep, let's recheck his position."}
+      ok2: {who: "수술 기록", icon: board, en: "Position recheck done after induction; arms padded and neutral."}
+      odd: {who: "유도 전 환자에게", icon: me, en: "After induction we'll recheck your positioning for any shift in alignment.", fix: "Once you're asleep, we'll check again that you're lying comfortably and safely."}
+    why: "recheck는 유도 뒤에 자세를 다시 보는 팀의 확인이에요. 환자에게 shift나 alignment 같은 말을 쓰면 낯설어요. 잠든 뒤에도 다시 살펴 편하고 안전하게 해 둔다고 전해요."
+  swap:
+    words: [w-asleep, w-recheck, w-shift]
+    who: "순회간호사와 · 유도 직후 확인"
+    icon: me
+    before: ["", "He's asleep, so the position can't have changed.", ""]
+    opts:
+      ans: ["He's asleep now, so let's recheck that nothing shifted.", "잠든 뒤에는 환자가 스스로 고칠 수 없으니 팀이 다시 본다. 유도 직후 확인이다."]
+      orig: ["He's asleep, so the position can't have changed.", "잠들었으니 그대로일 것이라고 단정한다. 유도 중에 밀렸을 가능성을 놓친다."]
+      other: ["We checked before induction, so we can skip it.", "유도 전에 본 것으로 충분하다고 여긴다. 유도 중에 달라졌을 수 있다."]
+    why: "마취가 들어가면 근육이 풀려 자세가 달라질 수 있어서 유도 뒤에 다시 확인하는 것이 실무예요."
+    ko: "이제 잠드셨으니 밀린 게 없는지 다시 확인해요"
+- sit: 6
+  slider:
+    words: [w-flip, w-prone, w-ready]
+    cue: "마취과 의사와: 복와위로 뒤집기 전에, 기도가 확보되었는지 마취과의 신호를 기다리며 확인한다."
+    scale: ["Ready when you are.", "Are you ready for us to flip him?", "Airway secure? Then we flip on your say."]
+    at: 2
+    why: "복와위로 뒤집는 순간에는 기도 관리가 마취과의 몫이라 신호도 마취과에서 받아요. 가장 강한 마지막 문장은 기도 확보를 먼저 묻고 마취과의 신호에 맞추겠다고 해서 이 장면이 필요로 하는 순서를 모두 담았어요."
+    example: "Airway secure? Then we'll flip him on your say."
+    exKo: "기도 확보됐나요? 그럼 말씀하시면 뒤집을게요."
+  context:
+    words: [w-prone, w-flip, w-ready]
+    word: prone
+    ko: 복와위의
+    scenes:
+      ok1: {who: "마취과 의사와", icon: me, en: "We'll turn him prone once you say the airway is secure."}
+      ok2: {who: "수술 기록", icon: board, en: "Placed prone with chest rolls; face and eyes padded."}
+      odd: {who: "유도 전 환자에게", icon: me, en: "Prone positioning carries a risk of pressure injury and vision loss.", fix: "After you're asleep, we'll turn you onto your stomach and cushion your face and eyes carefully."}
+    why: "prone은 팀끼리의 정확한 체위 용어예요. 환자에게 위험을 나열하듯 말하면 겁이 나요. 어떻게 돌리고 얼굴과 눈을 어떻게 받치는지를 쉬운 말로 전해요."
+  swap:
+    words: [w-flip, w-prone, w-position, w-roll]
+    who: "마취과 의사와 · 복와위 전 준비"
+    icon: me
+    before: ["", "We're ready, so I'll flip him now.", ""]
+    opts:
+      ans: ["The rolls are set. Tell us when you're ready, then we'll flip.", "준비가 끝났음을 알리되 마취과가 신호를 줄 때까지 기다린다. 기도를 맡은 사람의 준비를 존중한다."]
+      orig: ["We're ready, so I'll flip him now.", "마취과의 신호 없이 혼자 시작한다. 기도 관리 중인 사람과 박자가 어긋난다."]
+      other: ["We're ready, so you can finish later.", "마취과가 하던 일을 나중으로 미루게 한다. 뒤집는 순간의 기도 준비를 건너뛰게 만든다."]
+    why: "체위를 바꾸는 순간에는 기도를 맡은 마취과가 신호를 주도록 맞춰요. 간호사는 준비 상태를 알리고 신호를 기다려요."
+    ko: "롤은 준비됐어요. 준비되시면 말씀해 주세요, 그때 뒤집을게요"

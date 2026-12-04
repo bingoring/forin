@@ -1,0 +1,204 @@
+# 뉘앙스 3/3 — 상황 14~20
+- sit: 14
+  slider:
+    words: [w-shift, w-surgeon, w-small]
+    cue: "순회간호사 → 집도의: 수술이 길어져 압박 부위를 덜어 주고 싶다. 집도의가 손을 쓰고 있어서, 허락을 구하는 말로 분명하게 요청한다."
+    scale: ["We might shift him a bit sometime.", "Could we shift him a bit later on?", "May we shift him slightly now, if you agree?"]
+    at: 2
+    why: "수술 중 체위를 바꾸는 일은 집도의·마취팀과 함께 정해요. '언젠가'나 '나중에'로 막연히 말하면 압박이 계속되고, '괜찮으시면 지금'처럼 허락을 구하며 분명히 요청해야 팀이 판단할 수 있어요."
+    example: "May we shift him slightly now, if you agree?"
+    exKo: "괜찮으시면 지금 살짝 자세를 옮겨도 될까요?"
+  context:
+    words: [w-reposition, w-pressure, w-point]
+    word: reposition
+    ko: 자세를 다시 잡다
+    scenes:
+      ok1: {who: "순회간호사 → 집도의", icon: me, en: "With your okay, we'd like to reposition him slightly."}
+      ok2: {who: "수술 기록", icon: board, en: "Slight reposition done with surgeon's approval; pressure points rechecked."}
+      odd: {who: "대기실 보호자에게", icon: me, en: "We'll micro-reposition him to offload his pressure points once the surgeon approves.", fix: "With the surgeon's okay, we'll gently shift him to ease the pressure on his body."}
+    why: "집도의에게는 허락을 구하는 정확한 말이 맞고 기록에도 그대로 남겨요. 보호자에게 '미세 재배치'와 '압박점 덜기'를 풀이 없이 말하면 알아듣기 어려워요. 보호자에게는 의사 허락을 받아 살짝 옮겨 눌림을 줄인다고 쉬운 말로 알려요."
+  swap:
+    words: [w-small, w-shift, w-offload, w-pressure, w-point]
+    who: "순회간호사 → 집도의 · 수술 중 재배치 요청"
+    icon: me
+    before: ["", "I'm just going to shift him a bit to relieve the pressure on him.", ""]
+    opts:
+      ans: ["Would you be okay with a small shift to offload the pressure points?", "허락을 구하는 질문이라 집도의가 판단할 자리를 남긴다."]
+      orig: ["I'm just going to shift him a bit to relieve the pressure on him.", "통보하는 말이라 수술 중 체위를 함께 정하는 일을 건너뛴다."]
+      other: ["Let's just wait until the surgeon tells us that it's okay to move him.", "먼저 말하지 않고 기다리기만 해서 압박이 그대로 이어진다."]
+    why: "수술 중 체위는 집도의·마취팀과 함께 정해요. 압박이 걱정되면 먼저 말하되, 통보가 아니라 허락을 구하는 질문으로 해요."
+    ko: "압력점을 덜도록 살짝 옮겨도 괜찮을까요?"
+- sit: 15
+  slider:
+    words: [w-check, w-team, w-evaluate]
+    cue: "간호사 → 환자: 수술 뒤 한 손이 저리고 힘이 없다는 환자가 자세 때문이냐고 묻는다. 원인을 단정하지 않고, 지금 확인하고 팀에 알린다고 분명하게 말한다."
+    scale: ["It's probably nothing — let's wait and see.", "It could be from positioning; the team will look.", "I'm checking your hand and telling the team now."]
+    at: 2
+    why: "원인이 자세인지 다른 것인지, 얼마나 심한지는 의사가 평가할 일이에요. 간호사는 원인을 짐작해 말하거나 지켜보자고 하지 않고, 지금 확인하고 팀에 알린다고 분명히 말해야 해요. 그래야 환자도 안심하고 필요한 평가도 빨리 시작돼요."
+    example: "I'm checking your hand and telling the team now."
+    exKo: "지금 손을 확인하고 팀에 알리고 있어요."
+  context:
+    words: [w-numbness, w-document, w-team]
+    word: numbness
+    ko: 저림
+    scenes:
+      ok1: {who: "회복실 간호사 → 동료 간호사", icon: me, en: "Patient reports numbness in her hand since waking up."}
+      ok2: {who: "회복실 기록", icon: board, en: "Numbness and weak grip in the left hand; documented and reported."}
+      odd: {who: "회복실 환자에게", icon: me, en: "Your numbness is consistent with ulnar neuropathy from positioning.", fix: "I hear you — your hand feels numb, so I'm checking it and getting the team to look."}
+    why: "동료에게는 증상을 정확히 말하는 것이 맞아요. 환자에게 간호사가 '자세 때문에 생긴 척골신경병증'이라고 진단하듯 말하면 근거 없는 단정이고 풀이도 없어 겁만 나요. 환자에게는 증상을 인정하고 지금 확인해 팀이 보게 한다고 말해요."
+  swap:
+    words: [w-check, w-team, w-numbness, w-improve]
+    who: "회복실 간호사 → 환자 · 손 저림 호소"
+    icon: me
+    before: ["", "It's from the way you were lying, and it should get better soon.", ""]
+    opts:
+      ans: ["Let me check your hand now, and I'll have the team take a look.", "원인이나 경과를 말하지 않고 지금 할 일을 말해서, 약속할 수 있는 것만 말한다."]
+      orig: ["It's from the way you were lying, and it should get better soon.", "원인과 호전을 단정해서 간호사가 할 수 없는 진단과 예측을 하고, 평가가 늦어질 수 있다."]
+      other: ["Don't worry about it — lots of people feel that after surgery.", "걱정 말라는 말로 증상을 가볍게 만들어 환자가 더 말하기를 멈추게 한다."]
+    why: "수술 뒤 저림과 힘 빠짐은 환자에게 중요한 말이에요. 원인과 경과는 의사가 평가하므로 간호사는 지금 확인하고 팀이 보게 한다고만 말해요. '곧 나아질 거예요' 같은 보장은 할 수 없어요."
+    ko: "지금 손을 확인하고 팀이 보도록 할게요"
+- sit: 16
+  slider:
+    words: [w-vision, w-change, w-evaluate]
+    cue: "간호사 → 환자: 한쪽 눈이 흐리고 어둡다는 환자 앞이다. 응급으로 다루되 놀라게 하지 않고, 지금 의사를 부르겠다고 말한다."
+    scale: ["I'll mention this at the next check.", "I'm calling the doctor about this now.", "I'm paging the whole team to your bed."]
+    at: 1
+    why: "수술 뒤 시력이 달라지면 응급으로 다뤄서 바로 의사에게 알려요. 다음 점검 때로 미루는 말은 늦고, 팀 전체를 부르겠다는 말은 환자를 더 놀라게 해요. 지금 의사를 부르고 있다고 분명하고 차분하게 말해요."
+    example: "I'm calling the doctor about this now."
+    exKo: "지금 이 일로 의사를 부르고 있어요."
+  context:
+    words: [w-vision, w-blurry, w-change]
+    word: vision
+    ko: 시력(시야)
+    scenes:
+      ok1: {who: "회복실 간호사 → 동료 간호사", icon: me, en: "Patient has new blurry vision in one eye since waking."}
+      ok2: {who: "회복실 기록", icon: board, en: "New change in vision after surgery; doctor notified immediately."}
+      odd: {who: "회복실 환자에게", icon: me, en: "Your vision loss may indicate ischemic optic neuropathy.", fix: "I know that's scary — I'm calling the doctor now to check your eyes right away."}
+    why: "동료에게는 증상을 있는 그대로 말해야 해요. 환자에게 간호사가 '허혈성 시신경병증'이라고 병명을 말하면 근거 없는 단정이고 겁만 나요. 환자에게는 놀랐을 마음을 받아 주고 지금 의사를 불러 바로 눈을 보게 한다고 말해요."
+  swap:
+    words: [w-vision, w-change, w-blurry, w-seriously]
+    who: "회복실 간호사 → 환자 · 시야 이상 호소"
+    icon: me
+    before: ["", "It's probably just the drops from surgery, so it should clear up.", ""]
+    opts:
+      ans: ["Thank you for telling me — I'm calling the doctor right now.", "말해 준 것에 감사하고 지금 할 일을 분명히 말해서, 응급으로 다루고 있다는 것이 전해진다."]
+      orig: ["It's probably just the drops from surgery, so it should clear up.", "원인을 짐작해 안심시켜서 응급으로 봐야 할 변화를 가볍게 만든다."]
+      other: ["Try closing your eyes and resting for a while.", "쉬라는 말이라 의사에게 알리는 일이 미뤄지고 환자도 말하기를 멈춘다."]
+    why: "수술 뒤 시력 변화는 원인을 짐작해 안심시키거나 쉬라고 하지 말고 바로 알려야 해요. 말해 준 것에 고마워하고, 지금 의사를 부른다고 분명히 전해요."
+    ko: "말씀해 주셔서 고마워요, 지금 바로 의사를 부를게요"
+- sit: 17
+  slider:
+    words: [w-calf, w-tight, w-firm]
+    cue: "회복실 간호사 → 동료 간호사: 환자의 종아리가 팽팽하다. 진단을 단정하지 않고, 본 것과 만져 본 것을 객관적으로 말한다."
+    scale: ["The calf feels tight and firm to me.", "This is definitely compartment syndrome.", "He needs a fasciotomy right now."]
+    at: 0
+    why: "구획증후군인지 판단하고 수술 같은 처치를 정하는 것은 의사의 몫이에요. 간호사는 본 것과 만져 본 것, 통증 정도를 객관적으로 말하고 바로 보고해요. 진단 이름이나 처치를 말하면 근거 없이 단정하는 말이 돼요."
+    example: "The calf feels tight and firm to me."
+    exKo: "종아리가 땅기고 단단하게 느껴져요."
+  context:
+    words: [w-compartment, w-tense, w-firm]
+    word: compartment
+    ko: 구획(근육 구획)
+    scenes:
+      ok1: {who: "회복실 간호사 → 동료 간호사", icon: me, en: "The calf compartment feels tense, and the pain is out of proportion."}
+      ok2: {who: "회복실 기록", icon: board, en: "Calf compartment tense and firm; surgeon notified."}
+      odd: {who: "회복실 환자에게", icon: me, en: "I'm worried about compartment syndrome.", fix: "Your calf is tight and painful, so I'm getting the surgeon to examine it right away."}
+    why: "동료에게는 구획이 팽팽하다는 말이 정확하고 빨라요. 환자에게 풀이 없이 병명을 말하면 겁만 나고 간호사가 진단하는 말처럼 들려요. 환자에게는 종아리가 땅기고 아프니 외과의가 바로 본다고 쉬운 말로 알려요."
+  swap:
+    words: [w-calf, w-tense, w-pain, w-proportion, w-surgeon]
+    who: "회복실 간호사 → 동료 간호사 · 종아리 이상"
+    icon: me
+    before: ["", "It's probably just swelling after a long case — let's wait and watch for now.", ""]
+    opts:
+      ans: ["The calf is tense and the pain is out of proportion — I'm calling the surgeon now.", "본 것을 객관적으로 말하고 지금 부르겠다고 해서 보고가 바로 간다."]
+      orig: ["It's probably just swelling after a long case — let's wait and watch for now.", "부기라고 짐작해서 지켜보자고 하므로 보고가 늦어진다."]
+      other: ["I'm sure it's compartment syndrome, so I'll tell the surgeon it's confirmed.", "진단을 단정해서 의사가 판단할 일을 간호사가 정해 버린다."]
+    why: "소견이 심상치 않으면 지켜보지 말고 본 것을 객관적으로 말하며 바로 부르세요. 진단을 단정하거나 부기라고 짐작하는 것은 간호사의 일이 아니에요."
+    ko: "종아리가 팽팽하고 통증이 소견에 비해 심해서 지금 외과의를 부를게요"
+- sit: 18
+  slider:
+    words: [w-urine, w-dark, w-teacolored]
+    cue: "회복실 간호사 → 동료 간호사: 긴 수술 뒤 소변이 진한 찻빛이다. 진단이나 검사를 정하지 않고, 본 것을 객관적으로 말하며 보고하겠다고 한다."
+    scale: ["His urine looks a bit darker than before.", "His urine is dark and tea-colored — we should report it.", "He's in rhabdo — start fluids and send labs."]
+    at: 1
+    why: "횡문근융해인지 판단하고 수액이나 CK 같은 검사를 정하는 것은 의사의 몫이에요. 간호사는 소변 색과 소변량을 객관적으로 보고하고 기록해요. '조금 진해졌다'는 너무 약하고, 진단과 처치를 말하는 것은 간호사의 일이 아니에요."
+    example: "His urine is dark and tea-colored — we should report it."
+    exKo: "소변이 진한 찻빛이에요, 보고해야 해요."
+  context:
+    words: [w-urine, w-dark, w-output]
+    word: urine
+    ko: 소변
+    scenes:
+      ok1: {who: "회복실 간호사 → 동료 간호사", icon: me, en: "His urine is dark, and the output has been low."}
+      ok2: {who: "회복실 기록", icon: board, en: "Urine dark, tea-colored; output low since the long case; surgeon notified."}
+      odd: {who: "회복실 환자에게", icon: me, en: "Your urine is positive for myoglobin, which suggests rhabdomyolysis.", fix: "Your urine is darker than normal, so I'm telling the team and we'll watch it closely."}
+    why: "동료에게는 소변 색과 양을 있는 그대로 말하는 것이 맞아요. 환자에게 간호사가 검사 결과와 병명을 말하면 근거 없는 단정이고 풀이도 없어 겁만 나요. 환자에게는 평소보다 진하니 팀에 알리고 계속 본다고 쉬운 말로 알려요."
+  swap:
+    words: [w-urine, w-notify, w-team, w-ck, w-send]
+    who: "회복실 간호사 → 동료 간호사 · 진한 소변"
+    icon: me
+    before: ["", "Dark urine isn't urgent, so it can wait until the end of the shift.", ""]
+    opts:
+      ans: ["I'll tell the team about the urine and ask if they want labs.", "본 것을 알리고 검사는 팀이 정하도록 물어서 간호사와 의사의 역할이 지켜진다."]
+      orig: ["Dark urine isn't urgent, so it can wait until the end of the shift.", "교대 때까지 미루자는 말이라 보고가 늦어진다."]
+      other: ["I'll send a CK now so the results are ready for the team.", "오더 없이 검사를 보내겠다는 말이라 검사를 정하는 의사의 몫을 대신한다."]
+    why: "진한 소변은 바로 알려야 하지만, 어떤 검사를 할지는 의사가 정해요. 간호사는 본 것을 알리고 검사를 원하는지 물어요."
+    ko: "소변 소견을 팀에 알리고 검사를 원하시는지 물어볼게요"
+- sit: 19
+  slider:
+    words: [w-skin, w-neuro, w-check]
+    cue: "회복실 간호사 → 동료 간호사: 긴 수술이 끝나 인계 전이다. 동료에게 피부와 신경 재평가를 같이 하자고 가볍게 청한다."
+    scale: ["Can we do a skin and neuro check together?", "We have to finish a full reassessment first.", "Nobody leaves until every finding is documented."]
+    at: 0
+    why: "긴 수술 뒤 인계 전에는 피부와 신경 상태를 다시 보고 소견을 기록하는 것이 좋아요. 동료에게는 같이 하자고 청하는 말이 서로 편하고, 시기와 항목은 기관 지침을 따라요. 소견이 있으면 기록에서 그치지 않고 바로 보고해요."
+    example: "Can we do a skin and neuro check together?"
+    exKo: "피부와 신경 상태를 같이 확인해 볼까요?"
+  context:
+    words: [w-reassessment, w-neuro, w-skin]
+    word: reassessment
+    ko: 재평가
+    scenes:
+      ok1: {who: "회복실 간호사 → 동료 간호사", icon: me, en: "Let's do a skin and neuro reassessment before handoff."}
+      ok2: {who: "회복실 기록", icon: board, en: "Full skin and neuro reassessment completed; findings documented."}
+      odd: {who: "회복실 환자에게", icon: me, en: "We're completing your neurovascular reassessment per post-op protocol.", fix: "We're checking your skin and how well you can feel and move, since you were on the table a long time."}
+    why: "동료끼리는 재평가와 절차를 말하는 것이 정확해요. 환자에게 '신경혈관 재평가'와 '프로토콜'을 풀이 없이 말하면 무슨 일을 하는지 알 수 없어요. 환자에게는 피부와 감각, 움직임을 본다고 쉬운 말로 알려요."
+  swap:
+    words: [w-check, w-skin, w-neuro, w-document]
+    who: "회복실 간호사 → 동료 간호사 · 인계 전"
+    icon: me
+    before: ["", "After a case that long, everyone's skin is probably fine, so let's not worry.", ""]
+    opts:
+      ans: ["Let's check the skin and neuro status together before we hand off.", "같이 확인하자고 해서 인계 전에 실제로 보는 일이 남는다."]
+      orig: ["After a case that long, everyone's skin is probably fine, so let's not worry.", "짐작으로 괜찮다고 해서 긴 수술 뒤 확인이 빠진다."]
+      other: ["I'll write 'skin intact' in the chart now so we can hand off sooner.", "확인하기 전에 기록부터 써서 사실이 아닌 기록이 남는다."]
+    why: "기록은 실제로 보고 나서 써야 사실이에요. 긴 수술 뒤에는 짐작으로 넘기지 말고 같이 확인한 뒤에 기록하고 인계해요."
+    ko: "인계하기 전에 피부와 신경 상태를 같이 확인해요"
+- sit: 20
+  slider:
+    words: [w-finding, w-incident, w-report]
+    cue: "회복실 간호사 → 동료 간호사: 체위와 관련된 손상을 발견했다. 객관적인 사실만 차트에 쓰고 사건 보고까지 마친다고 분명하게 말한다."
+    scale: ["I'll make a note if I get the chance.", "I'll chart what I saw and what I did.", "I'll chart the findings and file the incident report."]
+    at: 2
+    why: "체위 관련 손상은 본 것과 시각, 한 조치를 객관적으로 기록하고, 사건 보고는 기관 절차에 따라 올려요. '기회가 되면'은 기록이 밀릴 수 있고, 차트만 쓰면 사건 보고가 빠져요. 원인 추측이나 누구 탓인지는 쓰지 않아요."
+    example: "I'll chart the findings and file the incident report."
+    exKo: "소견을 차트에 쓰고 사건 보고서를 제출할게요."
+  context:
+    words: [w-document, w-finding, w-injury]
+    word: document
+    ko: 기록하다
+    scenes:
+      ok1: {who: "회복실 간호사 → 동료 간호사", icon: me, en: "I'll document exactly what I found and when."}
+      ok2: {who: "회복실 기록", icon: board, en: "Findings documented: area reddened, surgeon notified."}
+      odd: {who: "회복실 환자에게", icon: me, en: "We've documented that you sustained a pressure injury in the OR, and a report was filed.", fix: "I've noted what we found in your chart, and the surgeon will talk with you about it."}
+    why: "동료에게는 무엇을 기록했는지 정확히 말하는 것이 맞아요. 환자에게 간호사가 손상이라는 말과 보고 사실을 한꺼번에 통보하면 설명이 빠져 불안해져요. 환자에게는 본 것을 차트에 적었고 의사가 직접 설명할 거라고 알려요."
+  swap:
+    words: [w-describe, w-notice, w-incident, w-report, w-file, w-objective]
+    who: "회복실 간호사 → 동료 간호사 · 체위 손상 기록"
+    icon: me
+    before: ["", "I'll write that the circulator positioned him badly.", ""]
+    opts:
+      ans: ["I'll describe what I saw and when, and file the incident report.", "본 것과 시각만 적고 보고는 따로 올려서 사실과 절차가 둘 다 지켜진다."]
+      orig: ["I'll write that the circulator positioned him badly.", "누구 탓인지를 적어서 사실이 아닌 해석이 기록에 들어간다."]
+      other: ["I'll write that it's probably a positioning injury and leave it there.", "원인을 짐작해 적고 보고는 건너뛴다. 진단은 간호사의 몫이 아니다."]
+    why: "기록에는 본 것과 시각, 한 조치만 적고 누구 탓인지나 원인 추측은 쓰지 않아요. 사건 보고는 기관 절차에 따라 따로 올려요."
+    ko: "본 것과 시각을 적고 사건 보고서를 제출할게요"

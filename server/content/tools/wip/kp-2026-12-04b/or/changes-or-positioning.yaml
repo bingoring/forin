@@ -1,0 +1,470 @@
+theme: or-positioning
+changes:
+- kind: word-remove
+  id: w-head
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-hand
+  why: 너무 쉬움 — 신체 부위 기초어
+- kind: word-remove
+  id: w-face
+  why: 너무 쉬움 — 신체 부위 기초어
+- kind: word-remove
+  id: w-eye
+  why: 너무 쉬움 — 신체 부위 기초어
+- kind: word-remove
+  id: w-neck
+  why: 너무 쉬움 — 신체 부위 기초어
+- kind: word-remove
+  id: w-chest
+  why: 너무 쉬움 — 신체 부위 기초어
+- kind: word-remove
+  id: w-skin
+  why: 너무 쉬움 — 신체 부위 기초어
+- kind: word-remove
+  id: w-bed
+  why: 너무 쉬움 — 간호사가 이미 아는 말
+- kind: word-remove
+  id: w-team
+  why: 너무 쉬움 — 간호사가 이미 아는 말
+- kind: word-remove
+  id: w-side
+  why: 너무 쉬움 — 간호사가 이미 아는 말
+- kind: word-remove
+  id: w-extra
+  why: 너무 쉬움 — 간호사가 이미 아는 말
+- kind: word
+  id: w-check
+  fields:
+  - ko
+  why: confirm(확인하다)과 뜻이 같아 듣고 뜻 고르기에서 정답이 둘이 되므로 가른다
+- kind: word
+  id: w-record
+  fields:
+  - ko
+  why: document(기록하다)와 뜻이 같아 정답이 둘이 되므로 가른다
+- kind: word
+  id: w-concern
+  fields:
+  - ko
+  why: worry(걱정하다)와 뜻이 같아 정답이 둘이 되므로 가른다 / 형용사 쓰임에 맞춰 ko 품사를 맞춘다(검토 A W11)
+- kind: word
+  id: w-grab
+  fields:
+  - ko
+  why: hold(붙잡다)와 뜻이 같아 정답이 둘이 되므로 가른다
+- kind: word
+  id: w-slip
+  fields:
+  - ko
+  why: 문장 4개 중 3개가 미끄러지다(slip off, slips past, anti-slip)로 쓴다 — 밀어 넣다만으로는 어긋난다
+- kind: word
+  id: w-slide
+  fields:
+  - ko
+  why: slip(미끄러지다)과 뜻이 같아 정답이 둘이 되므로 가른다
+- kind: word
+  id: w-hang
+  fields:
+  - ko
+  why: heels hanging off the edge·arm hang off the table — 매달리다는 장면과 맞지 않는다
+- kind: word
+  id: w-extend
+  fields:
+  - ko
+  why: over-extended는 관절을 과하게 펴다(과신전)로 쓴다 — 늘리다는 맞지 않는다
+- kind: word
+  id: w-tight
+  fields:
+  - ko
+  why: line gets tight는 팽팽해지다 — 너무 조인만으로는 어긋난다
+- kind: word
+  id: w-blood
+  fields:
+  - ko
+  why: blood pressure에서 blood는 혈액 — 혈압은 pressure가 맡는다
+- kind: word
+  id: w-bag
+  fields:
+  - ko
+  why: bean bag은 빈백 — 모래주머니는 장면과 맞지 않는다
+- kind: sentence
+  situation: 앙와위 정렬
+  index: 1
+  fields:
+  - words
+  why: '태그 빼기: w-head'
+- kind: sentence
+  situation: 앙와위 정렬
+  index: 4
+  fields:
+  - words
+  why: '태그 빼기: w-side'
+- kind: sentence
+  situation: 앙와위 정렬
+  index: 5
+  fields:
+  - words
+  why: '태그 빼기: w-head'
+- kind: sentence
+  situation: 안전대 고정 적용
+  index: 4
+  fields:
+  - words
+  why: '태그 빼기: w-skin'
+- kind: sentence
+  situation: 복와위 준비
+  index: 0
+  fields:
+  - words
+  why: '태그 빼기: w-chest'
+- kind: sentence
+  situation: 복와위 준비
+  index: 1
+  fields:
+  - words
+  why: '태그 빼기: w-hand'
+- kind: sentence
+  situation: 복와위 준비
+  index: 2
+  fields:
+  - words
+  why: '태그 빼기: w-face, w-eye'
+- kind: sentence
+  situation: 복와위 준비
+  index: 3
+  fields:
+  - words
+  why: '태그 빼기: w-chest'
+- kind: sentence
+  situation: 복와위 준비
+  index: 5
+  fields:
+  - words
+  why: '태그 빼기: w-face'
+- kind: sentence
+  situation: 쇄석위 다리 거치
+  index: 4
+  fields:
+  - words
+  why: '태그 빼기: w-side'
+- kind: sentence
+  situation: 트렌델렌버그 안전
+  index: 1
+  fields:
+  - words
+  why: '태그 빼기: w-down'
+- kind: sentence
+  situation: 비만 환자 체위 지지
+  index: 0
+  fields:
+  - words
+  why: '태그 빼기: w-extra'
+- kind: sentence
+  situation: 비만 환자 체위 지지
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: '태그 빼기: w-extra, w-hand / 검토 A S6 — 환자를 가리키는 허물없는 말을 바꿈'
+- kind: sentence
+  situation: 관절 과신전 방지
+  index: 1
+  fields:
+  - words
+  why: '태그 빼기: w-neck'
+- kind: sentence
+  situation: 관절 과신전 방지
+  index: 3
+  fields:
+  - words
+  why: '태그 빼기: w-neck'
+- kind: sentence
+  situation: 복와위 기도 이탈
+  index: 1
+  fields:
+  - words
+  why: '태그 빼기: w-head'
+- kind: sentence
+  situation: 복와위 기도 이탈
+  index: 4
+  fields:
+  - words
+  why: '태그 빼기: w-head'
+- kind: sentence
+  situation: 이동 중 낙상 위험
+  index: 0
+  fields:
+  - words
+  why: '태그 빼기: w-side'
+- kind: sentence
+  situation: 이동 중 낙상 위험
+  index: 2
+  fields:
+  - words
+  why: '태그 빼기: w-bed'
+- kind: sentence
+  situation: 이동 중 낙상 위험
+  index: 3
+  fields:
+  - words
+  why: '태그 빼기: w-side'
+- kind: sentence
+  situation: 급성 신경 압박 발견
+  index: 5
+  fields:
+  - words
+  why: '태그 빼기: w-hand'
+- kind: sentence
+  situation: 척추 손상 주의 이동
+  index: 1
+  fields:
+  - words
+  why: '태그 빼기: w-head, w-neck / 검토 A W14 — 뜻이 다른 태그를 뺌(in line은 일직선으로, w-line(라인)이 아님)'
+- kind: sentence
+  situation: 척추 손상 주의 이동
+  index: 4
+  fields:
+  - words
+  why: '태그 빼기: w-team'
+- kind: word
+  id: w-position
+  fields:
+  - ko
+  why: 문장 10개 중 6개가 명사 쓰임이라 ko에 명사를 앞세운다(검토 A W12)
+- kind: word
+  id: w-leg
+  fields:
+  - example
+  why: example로 쓰는 문장이 바뀌어 같은 문장으로 맞춤
+- kind: word
+  id: w-hold
+  fields:
+  - example
+  why: example로 쓰는 문장이 바뀌어 같은 문장으로 맞춤
+- kind: word
+  id: w-pad
+  fields:
+  - example
+  why: example로 쓰는 문장이 바뀌어 같은 문장으로 맞춤
+- kind: word
+  id: w-move
+  fields:
+  - ko
+  why: roll과 같은 ko(이동시키다)를 가르고, 문장 대부분이 자동사(움직이다)(검토 A W8)
+- kind: word
+  id: w-count
+  fields:
+  - ko
+  why: 형식을 뜻(보충) 꼴로 통일(검토 A W13)
+- kind: word
+  id: w-roll
+  fields:
+  - ko
+  why: ko 명사 쓰임(롤 받침)이 대부분이고 move와 이동시키다가 겹쳐 정답이 둘이 되므로 가른다(검토 A W8)
+- kind: word
+  id: w-shift
+  fields:
+  - ko
+  why: 형식을 뜻(보충) 꼴로 통일(검토 A W13)
+- kind: word
+  id: w-induce
+  fields:
+  - example
+  why: example로 쓰는 문장이 바뀌어 같은 문장으로 맞춤
+- kind: word
+  id: w-support
+  fields:
+  - ko
+  why: 문장 5개 중 3개가 명사 쓰임이라 ko에 받침을 덧붙인다(검토 A W12)
+- kind: word
+  id: w-worry
+  fields:
+  - ko
+  why: 형용사 쓰임에 맞춰 ko 품사를 맞춘다(검토 A W11)
+- kind: word
+  id: w-displace
+  fields:
+  - ko
+  why: 형용사 쓰임에 맞춰 ko 품사를 맞춘다(검토 A W11)
+- kind: word
+  id: w-notice
+  fields:
+  - en
+  - ipa
+  - example
+  why: 과거형 헤드워드(noticed)를 원형으로 — 유일한 쓰임은 19.4(검토 A W10) / example을 바뀐 문장에 맞춤
+- kind: word
+  id: w-injury
+  fields:
+  - example
+  why: example로 쓰는 문장이 바뀌어 같은 문장으로 맞춤
+- kind: word-add
+  id: w-inline
+  why: '`in line`(일직선으로)에 w-line(라인·관)이 붙어 뜻이 달라 새 단어로 — 상황 20 단어 수(V3)를 지킨다(검토 A W14)'
+- kind: sentence
+  situation: 안전대 고정 적용
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 검토 A S1 — 손가락 두 마디는 위치가 아니라 조임을 재는 방법 — 안전대 위치를 약 2인치(KP 1.0)에 맞춘다
+- kind: sentence
+  situation: 안전대 고정 적용
+  index: 5
+  fields:
+  - chunks
+  why: 검토 A S14 — 구 경계에서 다시 자름
+- kind: sentence
+  situation: 발꿈치 압력 완화
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 검토 A S2 — 발꿈치는 패딩해 매트리스에 두는 것이 아니라 띄운다 — KP 3.0·3.1과 맞춘다
+- kind: sentence
+  situation: 유도 후 체위 확인
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 검토 A S3 — swap 5 오답과 같은 뜻이고 간호사가 유도하는 꼴 — 유도 뒤 근육이 풀리는 이유와 압력점 확인으로
+- kind: sentence
+  situation: 복와위 준비
+  index: 4
+  fields:
+  - chunks
+  why: 검토 A S14 — 구 경계에서 다시 자름
+- kind: sentence
+  situation: 측와위 고정
+  index: 0
+  fields:
+  - ko
+  why: 검토 A KO1 — ko만 고침(롤은 어깨 주름보다 아래, 발 쪽)
+- kind: sentence
+  situation: 측와위 고정
+  index: 4
+  fields:
+  - chunks
+  why: 검토 A S14 — 구 경계에서 다시 자름
+- kind: sentence
+  situation: 측와위 고정
+  index: 5
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 검토 A S4 — 롤은 패딩하는 물건이 아니라 겨드랑이를 누르지 않게 놓는 받침
+- kind: sentence
+  situation: 트렌델렌버그 안전
+  index: 0
+  fields:
+  - words
+  why: 검토 A W15 — 뜻이 다른 태그를 뺌(anti-slip pad는 매트이지 패딩하다가 아님)
+- kind: sentence
+  situation: 트렌델렌버그 안전
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 검토 A S5 — 어깨 지지대를 쓰는 것으로 가르치지 않게 — 팔을 몸 옆에 고정했는지 확인으로
+- kind: sentence
+  situation: 트렌델렌버그 안전
+  index: 5
+  fields:
+  - words
+  why: 검토 A W15 — 뜻이 다른 태그를 뺌(anti-slip pad는 매트이지 패딩하다가 아님)
+- kind: sentence
+  situation: 비만 환자 체위 지지
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 검토 A S7 — 수술실에서 눕히는 것은 수술대
+- kind: sentence
+  situation: 장시간 수술 체위 재점검
+  index: 5
+  fields:
+  - chunks
+  why: 검토 A S14 — 구 경계에서 다시 자름
+- kind: sentence
+  situation: 체위 변경 중 활력 급강하
+  index: 1
+  fields:
+  - ko
+  why: 검토 A KO2 — ko만 고침(Let's는 함께하자는 말이라 되돌려요)
+- kind: sentence
+  situation: 체위 변경 중 활력 급강하
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 검토 A S8 — 15의 상대가 마취과 의사라 마취과를 3인칭으로 부르지 않게
+- kind: sentence
+  situation: 쇄석위 구획증후군 위험
+  index: 4
+  fields:
+  - chunks
+  why: 검토 A S14 — 구 경계에서 다시 자름
+- kind: sentence
+  situation: 쇄석위 구획증후군 위험
+  index: 5
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 검토 A S9 — swap 16 오답과 같은 뜻 — 다리를 내리는 일은 집도의와 함께 정한다
+- kind: sentence
+  situation: 복와위 기도 이탈
+  index: 5
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 검토 A S10 — 앙와위 전환은 마취과 지시에 맞춘다(swap 17 why와 맞춤)
+- kind: sentence
+  situation: 이동 중 낙상 위험
+  index: 5
+  fields:
+  - chunks
+  why: 검토 A S14 — 구 경계에서 다시 자름
+- kind: sentence
+  situation: 급성 신경 압박 발견
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 검토 A S11 — 알리는 말이 아니라 자기 평가라서 방금 발견했다는 보고로
+- kind: sentence
+  situation: 척추 손상 주의 이동
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 검토 A S12 — 구령을 두 사람이 맡지 않게(제 구령 → 구령)
+- kind: sentence
+  situation: 척추 손상 주의 이동
+  index: 5
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 검토 A S13+W14 — 구령을 두 사람이 맡지 않게, in line 은 w-inline 으로(W14)
