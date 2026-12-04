@@ -1,0 +1,86 @@
+[
+{"sit": 0, "nuance": [
+ {"kind": "slider", "words": ["w-red", "w-itchy", "w-hive"], "cue": "환자: \"라텍스 장갑을 만진 뒤에 손이 붉어지고 가렵고, 두드러기까지 올라와요.\" 이 중 가장 눈에 띄는 증상을 그대로 받아 적는다면?", "scale": ["My hands turn red and feel warm.", "My hands get itchy and a bit sore.", "I break out in hives."], "answerAt": 2, "why": "붉어지는 것, 가려운 것, 두드러기는 알레르기 반응으로서 점점 눈에 띄는 쪽이에요. 환자가 말한 증상 중 가장 눈에 띄는 것까지 빠뜨리지 않고 받아 적어야 차트가 정확해요.", "ex": 1},
+ {"kind": "context", "words": ["w-allergy"], "word": "allergy", "ko": "알레르기", "scenes": [
+   {"who": "간호사 → 환자", "icon": "me", "en": "Let's treat it as a latex allergy and flag your chart.", "ok": true},
+   {"who": "간호사 → 환자", "icon": "me", "en": "Your presentation is consistent with an IgE-mediated latex allergy.", "ok": false, "fix": "Getting hives from latex can mean you have an allergy, so I'll note it in your chart."},
+   {"who": "수술 기록", "icon": "board", "en": "Latex allergy: hives after glove contact.", "ok": true}],
+  "why": "뜻은 셋 다 '알레르기'예요. 차트에는 짧은 임상 표현이 맞지만, 환자에게 'IgE-mediated' 같은 전문어를 풀이 없이 쓰면 못 알아듣고 겁먹어요. 환자에게는 일어난 일과 우리가 할 일을 쉬운 말로 말해요."},
+ {"kind": "swap", "words": ["w-note", "w-hive", "w-record"], "who": "간호사 → 환자 · 두드러기 얘기를 기록에 남기며", "icon": "me", "before": ["", "Hives noted in the record.", ""],
+  "options": ["That's a minor thing, but I'll write it down.", "Hives noted in the record.", "Your hives matter, so I'm adding them to your record too."], "answer": "Your hives matter, so I'm adding them to your record too.",
+  "notes": {"That's a minor thing, but I'll write it down.": "'minor'라고 깎아내려 환자가 다음에 증상을 말하지 않게 만든다.", "Hives noted in the record.": "의료진끼리 쓰는 차트 문체라 환자에게는 차갑고, 왜 적는지 설명이 없다.", "Your hives matter, so I'm adding them to your record too.": "증상이 중요하다는 것과 기록에 남긴다는 행동을 쉬운 말로 함께 말해 준다."},
+  "why": "환자가 말한 증상은 가볍게 넘기지 말고 왜 기록하는지 쉬운 말로 알려 주면, 환자가 다음에도 편하게 말해 줘요.", "ko": "두드러기도 중요하니 기록에 함께 남길게요"}
+]},
+{"sit": 1, "nuance": [
+ {"kind": "slider", "words": ["w-doublecheck", "w-cart", "w-start"], "cue": "동료가 카트 준비가 어디까지 됐는지 물었는데, 나는 확인을 아직 시작도 못 했을 때.", "scale": ["I haven't started on the cart yet.", "I checked part of the cart.", "I double-checked the whole cart."], "answerAt": 0, "why": "double-check는 이미 한 번 확인한 것을 다시 보는 일이라, 아직 시작도 안 했다면 쓰면 안 돼요. 보고는 실제로 한 만큼만 말해야 동료가 그 카트를 믿고 쓸 수 있어요.", "ex": 2},
+ {"kind": "context", "words": ["w-latex"], "word": "latex", "ko": "라텍스", "scenes": [
+   {"who": "간호사 → 동료", "icon": "me", "en": "Pursuant to our latex precautions policy, all latex-containing devices must be removed prior to case commencement.", "ok": false, "fix": "This is a latex allergy case, so let's pull anything with latex before we start."},
+   {"who": "간호사 → 동료", "icon": "me", "en": "Heads up — latex allergy case, so everything in here has to be latex-free.", "ok": true},
+   {"who": "수술 기록", "icon": "board", "en": "Latex allergy case: room and cart set up latex-free.", "ok": true}],
+  "why": "뜻은 셋 다 '라텍스'예요. 세팅하는 중에 동료에게는 짧게 상황과 할 일을 말해야 바로 움직여요. 정책 문구를 읽듯이 말하면 길고 늦어요."},
+ {"kind": "swap", "words": ["w-team", "w-case"], "who": "간호사 → 동료 · 다음 팀에게 알리겠다고", "icon": "me", "before": ["", "Somebody should probably tell the next team.", ""],
+  "options": ["Everyone knows already, so there's no need to tell the next team.", "I'll tell the next team about the latex case before they come in.", "Somebody should probably tell the next team."], "answer": "I'll tell the next team about the latex case before they come in.",
+  "notes": {"Everyone knows already, so there's no need to tell the next team.": "다 안다고 가정하면 바로 다음에 들어올 팀이 모른 채 들어올 수 있다.", "I'll tell the next team about the latex case before they come in.": "누가 언제 알릴지 분명해서 다음 팀이 들어오기 전에 정보가 닿는다.", "Somebody should probably tell the next team.": "누가 할지 정하지 않아 아무도 알리지 않을 수 있다."},
+  "why": "라텍스 케이스라는 정보는 다음 팀이 들어오기 전에 닿아야 해요. 내가 맡겠다고 분명히 말해야 빠지지 않아요.", "ko": "다음 팀에게 들어오기 전에 라텍스 케이스라고 알릴게요"}
+]},
+{"sit": 2, "nuance": [
+ {"kind": "slider", "words": ["w-label", "w-nitrile", "w-box"], "cue": "동료가 장갑 상자를 가리켜요. 나는 상자 겉면에 '라텍스 프리'라고 적힌 것만 확인했어요. 알맞게 말하려면?", "scale": ["This box may be latex-free.", "This box is labeled latex-free.", "Every glove in this box is nitrile."], "answerAt": 1, "why": "라벨만 읽었다면 '라벨에 그렇게 적혀 있다'까지만 말해야 해요. 'may be'는 확인이 덜 된 말이고, 'every glove is nitrile'은 안의 장갑까지 직접 본 뒤에야 할 수 있는 말이에요.", "ex": 4},
+ {"kind": "context", "words": ["w-glove"], "word": "glove", "ko": "장갑", "scenes": [
+   {"who": "간호사 → 동료", "icon": "me", "en": "Heads up, these gloves are nitrile, so they're fine for this case.", "ok": true},
+   {"who": "수술 기록", "icon": "board", "en": "Nitrile gloves set out for the latex allergy case.", "ok": true},
+   {"who": "간호사 → 동료", "icon": "me", "en": "These gloves are nitrile, a synthetic polymer made without the latex proteins that cause the allergy, so they should be acceptable for use in this case.", "ok": false, "fix": "These gloves are nitrile, so we're good."}],
+  "why": "뜻은 셋 다 '장갑'이에요. 같은 팀에게는 이미 아는 설명을 늘어놓지 말고 결론만 말해요. 길게 설명하면 확인이 늦어져요."},
+ {"kind": "swap", "words": ["w-confirm", "w-everyone", "w-glove", "w-nitrile", "w-start"], "who": "간호사 → 동료 · 장갑 확인을 부탁하며", "icon": "me", "before": ["", "I assume everyone already has nitrile gloves on.", ""],
+  "options": ["Can everyone confirm their gloves are nitrile before we start?", "I assume everyone already has nitrile gloves on.", "Somebody please make sure the gloves are nitrile."], "answer": "Can everyone confirm their gloves are nitrile before we start?",
+  "notes": {"Can everyone confirm their gloves are nitrile before we start?": "모두에게 정중하게 확인을 청하고, 무엇을 언제까지 할지 분명하다.", "I assume everyone already has nitrile gloves on.": "확인하지 않고 짐작으로 넘어가서 다른 장갑을 낀 사람을 놓칠 수 있다.", "Somebody please make sure the gloves are nitrile.": "'somebody'라 맡은 사람이 없어 아무도 안 할 수 있다."},
+  "why": "장갑 확인은 모두에게 직접 청해야 빠지는 사람이 없어요. 짐작하거나 아무에게나 미루면 확인이 되지 않아요.", "ko": "시작 전에 다들 장갑이 니트릴인지 확인해 줄래요?"}
+]},
+{"sit": 3, "nuance": [
+ {"kind": "slider", "words": ["w-packaging", "w-content", "w-unsure"], "cue": "포장에 라텍스 얘기가 있기는 한데 문구가 모호해서, 있는지 없는지 알 수 없어요. 동료에게 어떻게 보고할까요?", "scale": ["The packaging doesn't mention latex.", "The packaging is unclear about latex.", "The packaging says it contains latex."], "answerAt": 1, "why": "포장에 라텍스가 없다고 적혀 있지 않다면 '없다'가 아니라 '모른다'가 정확해요. 모호한 물품은 안전하다고 하지 말고 따로 빼 두고 확인해요.", "ex": 0},
+ {"kind": "context", "words": ["w-swap"], "word": "swap", "ko": "교체하다", "scenes": [
+   {"who": "간호사 → 동료", "icon": "me", "en": "This tourniquet is latex — let's swap it for a latex-free one.", "ok": true},
+   {"who": "수술 기록", "icon": "board", "en": "Latex tourniquet swapped for a latex-free one.", "ok": true},
+   {"who": "간호사 → 동료", "icon": "me", "en": "Per policy, you are to swap any latex-containing device upon identification.", "ok": false, "fix": "Let's swap this one out."}],
+  "why": "뜻은 셋 다 '교체하다'예요. 물품을 고르는 중에는 짧게 하자고 말해야 동료가 바로 바꿔요. 정책 문장을 읽듯이 말하면 딱딱하고 늦어요."},
+ {"kind": "swap", "words": ["w-set", "w-aside", "w-unsure"], "who": "간호사 → 동료 · 확신 없는 물품을 두고", "icon": "me", "before": ["", "I'll just use anything we're unsure about.", ""],
+  "options": ["I'll just use anything we're unsure about.", "I'll set aside anything we're unsure about.", "I'll put anything we're unsure about back on the shelf."], "answer": "I'll set aside anything we're unsure about.",
+  "notes": {"I'll just use anything we're unsure about.": "확신 없는 물품을 쓰면 라텍스 알레르기 환자에게 위험하다.", "I'll set aside anything we're unsure about.": "따로 빼 두어 쓰지 않고, 나중에 확인할 수 있다.", "I'll put anything we're unsure about back on the shelf.": "선반에 되돌리면 다음에 누가 확인 없이 다시 집어 올 수 있다."},
+  "why": "확신이 없는 물품은 쓰지도 되돌려 놓지도 말고 따로 빼 두어요. 그래야 확인이 끝날 때까지 아무도 쓰지 않아요.", "ko": "확신 없는 건 전부 따로 빼 둘게요"}
+]},
+{"sit": 4, "nuance": [
+ {"kind": "slider", "words": ["w-anyone", "w-alert", "w-door"], "cue": "문에 붙이는 표지는 방 안 사람들뿐 아니라 들어오려는 누구에게든 닿아야 해요. 이 목적을 가장 잘 말한 것은?", "scale": ["Tell the nurse standing beside you right now.", "Tell the team who is working in the room.", "Post it where anyone entering sees it."], "answerAt": 2, "why": "표지는 문밖에서도 읽혀서 들어오는 사람 누구에게든 알릴 수 있어요. 한 사람이나 방 안의 팀에게만 알리면 새로 들어오는 사람을 놓쳐요.", "ex": 1},
+ {"kind": "context", "words": ["w-door"], "word": "door", "ko": "문", "scenes": [
+   {"who": "간호사 → 동료", "icon": "me", "en": "The sign's on the door, so everyone entering will see it.", "ok": true},
+   {"who": "간호사 → 동료", "icon": "me", "en": "Per policy, signage shall be affixed to the door of the operating room whenever a latex allergy case is scheduled.", "ok": false, "fix": "I'm putting the sign on the door right now."},
+   {"who": "수술 기록", "icon": "board", "en": "Latex allergy sign placed on the door.", "ok": true}],
+  "why": "뜻은 셋 다 '문'이에요. 지금 표지를 붙이는 동료에게는 하는 일만 짧게 말해요. 규정 문장을 읽듯이 말하면 길기만 해요."},
+ {"kind": "swap", "words": ["w-read"], "who": "간호사 → 동료 · 표지를 읽고 들어오라고", "icon": "me", "before": ["", "Read the sign, or don't come in.", ""],
+  "options": ["Please read the sign before you come in.", "Read the sign, or don't come in.", "You should have read the sign already."], "answer": "Please read the sign before you come in.",
+  "notes": {"Please read the sign before you come in.": "정중하게 해야 할 일 하나만 말해서 동료가 기분 상하지 않고 따른다.", "Read the sign, or don't come in.": "조건을 거는 말투라 같은 팀 동료에게 거칠게 들린다.", "You should have read the sign already.": "탓하는 말이라 지금 무엇을 해야 하는지 알려 주지 않는다."},
+  "why": "같은 팀에게는 분명하게 말하되 정중한 부탁의 형태로 하면 서로 불편하지 않고 행동도 바로 따라와요.", "ko": "들어오기 전에 표지를 읽어 주세요"}
+]},
+{"sit": 5, "nuance": [
+ {"kind": "slider", "words": ["w-extra", "w-step", "w-safe"], "cue": "환자가 \"제가 문제라서 그런 건가요?\" 하고 걱정해요. 일상이라고 얼버무리지도, 겁주지도 않고 안전을 위한 한 단계라고 말하려면?", "scale": ["Just a routine slot for you.", "An extra step to keep you safe.", "A high-alert case because of you."], "answerAt": 1, "why": "'routine'이라고 얼버무리면 이유를 숨기는 듯하고, 'high-alert'라고 하면 환자가 겁을 먹어요. 안전을 위한 추가 단계라고 이유를 쉬운 말로 말해요.", "ex": 2},
+ {"kind": "context", "words": ["w-extra"], "word": "extra", "ko": "추가의", "scenes": [
+   {"who": "간호사 → 환자", "icon": "me", "en": "As a latex-sensitized patient, you require an extra mitigation step per our latex protocol.", "ok": false, "fix": "We're adding an extra step to keep you safe."},
+   {"who": "간호사 → 환자", "icon": "me", "en": "This is an extra step to keep you safe.", "ok": true},
+   {"who": "수술 기록", "icon": "board", "en": "Extra latex precautions in place, including first-case scheduling.", "ok": true}],
+  "why": "뜻은 셋 다 '추가의'예요. 환자에게는 프로토콜 용어 없이, 무엇을 왜 더 하는지 쉬운 말로 말해야 해요."},
+ {"kind": "swap", "words": ["w-trust", "w-extra", "w-step"], "who": "간호사 → 환자 · 일정 설명을 마치며", "icon": "me", "before": ["", "No need to worry — nothing will go wrong this way.", ""],
+  "options": ["No need to worry — nothing will go wrong this way.", "This is just how we do it, so you don't need details.", "Thank you for trusting us with this extra step."], "answer": "Thank you for trusting us with this extra step.",
+  "notes": {"No need to worry — nothing will go wrong this way.": "잘못되지 않는다고 보장할 수는 없다. 지킬 수 없는 약속이다.", "This is just how we do it, so you don't need details.": "이유를 알고 싶어 하는 환자의 질문을 막는다.", "Thank you for trusting us with this extra step.": "약속 없이 환자의 협조에 고마움을 말해서 신뢰를 이어 간다."},
+  "why": "환자가 걱정할 때는 결과를 약속하지 말고, 우리가 하는 일과 환자의 협조에 대한 고마움을 말해요.", "ko": "이 추가 단계를 믿고 따라 주셔서 감사해요"}
+]},
+{"sit": 6, "nuance": [
+ {"kind": "slider", "words": ["w-bother", "w-react", "w-kiwi"], "cue": "환자: \"키위를 먹으면 입이 조금 불편한 정도예요.\" 이 말에 가장 가까운 한 줄은?", "scale": ["It bothers my mouth a little.", "My mouth reacts every time.", "I react to it all over."], "answerAt": 0, "why": "환자가 '조금 불편한 정도'라고 했다면 가장 약한 'bother' 쪽이에요. 반응이라고 키워 적지도, 그냥 넘기지도 말고 환자가 말한 세기만큼 받아 적어요.", "ex": 3},
+ {"kind": "context", "words": ["w-food"], "word": "food", "ko": "음식", "scenes": [
+   {"who": "간호사 → 환자", "icon": "me", "en": "Dietary antigens that cross-react with latex proteins include certain foods.", "ok": false, "fix": "Some foods, like banana and avocado, can set off the same kind of reaction as latex."},
+   {"who": "간호사 → 환자", "icon": "me", "en": "Tell me about any foods that bother your mouth too.", "ok": true},
+   {"who": "수술 기록", "icon": "board", "en": "Food history: mouth irritation after banana and avocado.", "ok": true}],
+  "why": "뜻은 셋 다 '음식'이에요. 환자에게 'cross-react' 같은 전문어를 풀이 없이 쓰면 못 알아들어요. 먹어 본 경험을 쉽게 묻고, 쉬운 말로 설명해요."},
+ {"kind": "swap", "words": ["w-kiwi", "w-chestnut", "w-bother"], "who": "간호사 → 환자 · 키위와 밤을 물으며", "icon": "me", "before": ["", "Any kiwi or chestnut cross-reactivity on your part?", ""],
+  "options": ["You don't have trouble with kiwi or chestnuts, do you?", "Do kiwi or chestnuts ever bother your mouth too?", "Any kiwi or chestnut cross-reactivity on your part?"], "answer": "Do kiwi or chestnuts ever bother your mouth too?",
+  "notes": {"You don't have trouble with kiwi or chestnuts, do you?": "'아니죠?'로 끝나서 환자가 있었다고 말하기 어렵다. 있었던 증상을 못 듣게 된다.", "Do kiwi or chestnuts ever bother your mouth too?": "열린 질문이라 환자가 실제 경험을 편하게 말할 수 있다.", "Any kiwi or chestnut cross-reactivity on your part?": "전문어라 환자가 무슨 뜻인지 모른다."},
+  "why": "식품력은 환자가 있는 그대로 말하도록 열린 질문으로 묻고, 전문어는 풀어서 써요.", "ko": "키위나 밤도 입을 불편하게 한 적 있나요?"}
+]}
+]

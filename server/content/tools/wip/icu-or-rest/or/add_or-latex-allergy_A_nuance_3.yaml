@@ -1,0 +1,86 @@
+[
+{"sit": 14, "nuance": [
+ {"kind": "slider", "words": ["w-flush", "w-wheeze", "w-pressure", "w-drop"], "cue": "아직 홍조만 약간 보이고 쌕쌕거림이나 혈압 변화는 없어요. 마취과 의사에게 지금 보이는 것만 알리는 한 줄은?", "scale": ["She's a little flushed.", "She's flushed and wheezing.", "She's wheezing, flushed, and her pressure's dropping."], "answerAt": 0, "why": "지금 보이는 것만 부풀리지도 줄이지도 않고 정확히 알려요. 홍조뿐이면 홍조만 말하고, 다른 증상이 생기면 그때 바로 덧붙여요. 처치는 마취과 의사가 정하고, 간호사는 본 것을 정확히 말해요.", "ex": 1},
+ {"kind": "context", "words": ["w-closely"], "word": "closely", "ko": "가까이서", "scenes": [
+   {"who": "간호사 → 마취과 의사", "icon": "me", "en": "I'm watching her skin and airway closely, and I'll tell you right away if anything changes.", "ok": true},
+   {"who": "간호사 → 마취과 의사", "icon": "me", "en": "In accordance with the latex exposure monitoring policy, I am closely observing the patient's integumentary and respiratory status.", "ok": false, "fix": "I'm watching her skin and airway closely."},
+   {"who": "수술 기록", "icon": "board", "en": "Skin, airway, and pressure monitored closely after possible latex exposure.", "ok": true}],
+  "why": "뜻은 셋 다 '가까이서'예요. 위기 순간에 마취과 의사에게는 지금 무엇을 보고 있는지만 짧게 말해요. 정책 문장처럼 길게 말하면 중요한 말이 늦게 닿아요."},
+ {"kind": "swap", "words": ["w-watch", "w-pressure", "w-skin", "w-closely"], "who": "간호사 → 마취과 의사 · 지금 보고 있는 것을 알리며", "icon": "me", "before": ["", "I'm sure she's fine so far.", ""],
+  "options": ["I'm sure she's fine so far.", "Everything looks okay from here, I think.", "I'm watching her pressure and skin closely right now."], "answer": "I'm watching her pressure and skin closely right now.",
+  "notes": {"I'm sure she's fine so far.": "확인되지 않은 안심이라 마취과 의사가 잘못 판단할 수 있다.", "Everything looks okay from here, I think.": "'I think'라 불확실한 짐작이고 무엇을 보고 있는지도 없다.", "I'm watching her pressure and skin closely right now.": "무엇(혈압·피부)을 어떻게(가까이서) 보고 있는지 구체적으로 알린다."},
+  "why": "마취과 의사가 판단하려면 안심시키는 말이 아니라 내가 지금 무엇을 보고 있는지가 필요해요.", "ko": "지금 혈압과 피부를 가까이서 지켜보고 있어요"}
+]},
+{"sit": 15, "nuance": [
+ {"kind": "slider", "words": ["w-remove", "w-call", "w-help", "w-field"], "cue": "증상이 뚜렷해졌어요. 내가 맡은 노출원 제거와 도움 요청을 함께 하고 있다고 마취과 의사에게 알리는 한 줄은?", "scale": ["I'm watching her closely and checking the monitor.", "I'm removing the latex from the field.", "I'm removing the latex and calling for help."], "answerAt": 2, "why": "내가 맡은 일은 노출원을 치우고 도움을 부르는 일이에요. 지켜보는 것만 말하면 부족해요. 약과 수액 같은 처치는 마취과 의사가 정해서 말해요.", "ex": 2},
+ {"kind": "context", "words": ["w-help"], "word": "help", "ko": "도움", "scenes": [
+   {"who": "간호사 → 마취과 의사", "icon": "me", "en": "No need to panic — I'm calling for help now, so just stay calm.", "ok": false, "fix": "I'm calling for help right now."},
+   {"who": "간호사 → 마취과 의사", "icon": "me", "en": "I'm calling for help now, and the latex is coming off the field.", "ok": true},
+   {"who": "수술 기록", "icon": "board", "en": "Help called; latex removed from the field.", "ok": true}],
+  "why": "뜻은 셋 다 '도움'이에요. 마취과 의사에게 '당황하지 마세요' 하고 달래는 말투는 환자·보호자에게나 맞아요. 의료진끼리는 부르고 있다고 짧고 분명하게 알려요."},
+ {"kind": "swap", "words": ["w-remove", "w-field", "w-latex"], "who": "간호사 → 마취과 의사 · 노출원을 치우며", "icon": "me", "before": ["", "I'll remove the latex whenever things settle down.", ""],
+  "options": ["I'll remove the latex whenever things settle down.", "I'll look into where the latex might be in a moment.", "Removing all latex from the field now."], "answer": "Removing all latex from the field now.",
+  "notes": {"I'll remove the latex whenever things settle down.": "노출원 제거를 나중으로 미루면 노출이 이어진다.", "I'll look into where the latex might be in a moment.": "찾아보겠다는 말은 지금 치우고 있다는 보고가 아니다.", "Removing all latex from the field now.": "지금 하고 있는 행동을 짧게 보고한다."},
+  "why": "노출이 의심되면 노출원 제거는 미루지 않아요. 지금 하고 있다는 사실을 짧게 알려야 마취과 의사가 처치에 집중해요.", "ko": "지금 필드에서 라텍스를 전부 제거하고 있어요"}
+]},
+{"sit": 16, "nuance": [
+ {"kind": "slider", "words": ["w-react", "w-ruleout"], "cue": "이미 반응이 나타나고 있는데 원인은 모르는 상황이에요. 마취과 의사에게 사실만 알리는 한 줄은?", "scale": ["She might be reacting.", "She's reacting, and we don't know why.", "She's reacting to the latex."], "answerAt": 1, "why": "반응이 이미 나타났으면 'might be'로 흐리지 말고 'reacting'이라고 분명히 말하되 원인은 모른다고 말해요. 'to the latex'라고 원인까지 정하면 아직 모르는 것을 아는 것처럼 말하게 돼요.", "ex": 3},
+ {"kind": "context", "words": ["w-item"], "word": "item", "ko": "물품", "scenes": [
+   {"who": "간호사 → 마취과 의사", "icon": "me", "en": "Pulling every latex item off the field now.", "ok": true},
+   {"who": "수술 기록", "icon": "board", "en": "Latex items removed from the field; cause of reaction still under review.", "ok": true},
+   {"who": "간호사 → 마취과 의사", "icon": "me", "en": "Let's gently take the latex items off the field, nice and easy, okay?", "ok": false, "fix": "I'll pull all latex items off the field."}],
+  "why": "뜻은 셋 다 '물품'이에요. '천천히, 부드럽게, 괜찮죠?' 하는 달래는 말투는 환자에게나 맞아요. 급할 때 동료에게는 무엇을 지금 치우는지 짧고 분명하게 말해요."},
+ {"kind": "swap", "words": ["w-pull", "w-latex", "w-item", "w-off", "w-field"], "who": "간호사 → 마취과 의사 · 원인을 모를 때 노출원부터", "icon": "me", "before": ["", "I'll leave the latex items on the field for now.", ""],
+  "options": ["I'll leave the latex items on the field for now.", "I'll pull all latex items off the field.", "I'll ask someone to look at the latex items later."], "answer": "I'll pull all latex items off the field.",
+  "notes": {"I'll leave the latex items on the field for now.": "라텍스 물품을 필드에 두면 노출이 이어질 수 있다.", "I'll pull all latex items off the field.": "내가 지금 할 수 있는 노출원 제거를 분명히 말한다.", "I'll ask someone to look at the latex items later.": "남에게 넘기고 나중으로 미뤄 지금 치우지 않는다."},
+  "why": "원인을 모르는 반응에서도 노출원일 수 있는 라텍스 물품을 필드에서 치우는 것은 간호사가 바로 할 수 있는 일이에요. 미루지 않고 내가 한다고 말해요.", "ko": "라텍스 물품은 전부 필드에서 빼낼게요"}
+]},
+{"sit": 17, "nuance": [
+ {"kind": "slider", "words": ["w-everyone", "w-reglove", "w-glove"], "cue": "필드에 라텍스 장갑이 남아 있었어요. 방 안의 모두가 지금 바꿔 끼워야 하는 상황에서, 가장 넓게 지시하는 말은?", "scale": ["Whoever touched latex, re-glove.", "The scrub team, re-glove.", "Everyone re-glove right now."], "answerAt": 2, "why": "범위가 점점 넓어지는 지시예요. 필드에 라텍스 장갑이 있었다면 방 안 모두가 같은 기준으로 바꿔야 해서 'Everyone'이 맞아요.", "ex": 4},
+ {"kind": "context", "words": ["w-remove"], "word": "remove", "ko": "제거하다", "scenes": [
+   {"who": "간호사 → 동료", "icon": "me", "en": "Latex gloves are still on the field — remove them now.", "ok": true},
+   {"who": "간호사 → 동료", "icon": "me", "en": "Let's calmly remove all the latex items from the field when we get a chance, okay?", "ok": false, "fix": "Remove every latex item from the field now."},
+   {"who": "수술 기록", "icon": "board", "en": "Latex items removed from the field; team re-gloved.", "ok": true}],
+  "why": "뜻은 셋 다 '제거하다'예요. '여유 될 때 차분히, 괜찮죠?' 하는 느긋한 말투는 급한 지시에 맞지 않아요. 위기에서는 무엇을 지금 하라고 분명히 말해요."},
+ {"kind": "swap", "words": ["w-wipe", "w-touch", "w-latex"], "who": "간호사 → 동료 · 닿은 물건을 닦으라고", "icon": "me", "before": ["", "Just leave anything that touched latex, it's probably fine.", ""],
+  "options": ["Wipe down anything that touched latex.", "Wipe down only what looks dirty.", "Just leave anything that touched latex, it's probably fine."], "answer": "Wipe down anything that touched latex.",
+  "notes": {"Wipe down anything that touched latex.": "범위(라텍스가 닿은 모든 것)를 분명히 말한다.", "Wipe down only what looks dirty.": "눈에 보이는 것만 닦으면 라텍스가 묻은 곳을 놓친다.", "Just leave anything that touched latex, it's probably fine.": "그대로 두면 라텍스가 남아 반응이 이어질 수 있다."},
+  "why": "노출원이 닿은 물건은 눈에 보이든 아니든 모두 닦도록, 범위를 분명하게 말해요.", "ko": "라텍스가 닿은 건 전부 닦아 주세요"}
+]},
+{"sit": 18, "nuance": [
+ {"kind": "slider", "words": ["w-epinephrine", "w-ready", "w-dose", "w-tell"], "cue": "에피네프린을 카트에서 막 꺼냈을 뿐, 아직 뽑아 올리지는 않았어요.", "scale": ["Epinephrine is on the cart.", "Epinephrine is drawn up.", "Epinephrine is ready — tell me the dose."], "answerAt": 0, "why": "카트에 있는 것, 뽑아 올린 것, 쓸 준비가 끝나 용량을 기다리는 것은 단계가 달라요. 단계를 정확히 말해야 마취과 의사가 지금 쓸 수 있는지 알아요.", "ex": 0},
+ {"kind": "context", "words": ["w-dose"], "word": "dose", "ko": "용량", "scenes": [
+   {"who": "간호사 → 마취과 의사", "icon": "me", "en": "Epinephrine is ready — tell me the dose.", "ok": true},
+   {"who": "수술 기록", "icon": "board", "en": "Epinephrine prepared; dose confirmed before drawing up.", "ok": true},
+   {"who": "간호사 → 마취과 의사", "icon": "me", "en": "Sorry to bother you — whenever you're ready, could you perhaps tell me the dose?", "ok": false, "fix": "Epinephrine's ready — what's the dose?"}],
+  "why": "뜻은 셋 다 '용량'이에요. 위기에서 '죄송한데 괜찮으실 때' 하고 조심스럽게 물으면 답이 늦어져요. 의료진끼리는 필요한 것(용량)만 짧고 분명하게 물어요."},
+ {"kind": "swap", "words": ["w-epinephrine", "w-ready", "w-tell", "w-dose"], "who": "간호사 → 마취과 의사 · 에피네프린을 준비하고", "icon": "me", "before": ["", "I'll draw up whatever dose seems right.", ""],
+  "options": ["I'll draw up whatever dose seems right.", "Epinephrine is ready — tell me the dose.", "Epinephrine is ready, so just say when."], "answer": "Epinephrine is ready — tell me the dose.",
+  "notes": {"I'll draw up whatever dose seems right.": "용량은 마취과 의사가 정한다. 간호사가 정하면 안 된다.", "Epinephrine is ready — tell me the dose.": "준비가 끝났다는 것과 용량을 물어보는 것을 함께 말한다.", "Epinephrine is ready, so just say when.": "용량을 묻지 않아 어떤 양을 쓸지 확인되지 않는다."},
+  "why": "약을 준비하는 것은 간호사의 일이지만 용량을 정하는 것은 마취과 의사예요. 준비됐다는 말과 용량을 묻는 말을 함께 해요.", "ko": "에피네프린 준비됐어요, 용량을 말해 주세요"}
+]},
+{"sit": 19, "nuance": [
+ {"kind": "slider", "words": ["w-bronchodilator", "w-ready", "w-get"], "cue": "기관지 확장제를 이미 준비해 두어서 지금 바로 쓸 수 있어요.", "scale": ["I'll look for the bronchodilator.", "I'll get the bronchodilator ready.", "The bronchodilator is ready."], "answerAt": 2, "why": "찾는 중, 준비하는 중, 준비가 끝난 상태는 달라요. 마취과 의사가 바로 쓸 수 있는지 알도록 지금 단계를 정확히 말해요. 쓸지 말지는 마취과 의사가 정해요.", "ex": 0},
+ {"kind": "context", "words": ["w-bronchodilator"], "word": "bronchodilator", "ko": "기관지 확장제", "scenes": [
+   {"who": "간호사 → 마취과 의사", "icon": "me", "en": "I'll get the bronchodilator ready now.", "ok": true},
+   {"who": "간호사 → 마취과 의사", "icon": "me", "en": "A bronchodilator is a medication that relaxes the smooth muscle around the airways, so I'm going to get one.", "ok": false, "fix": "Getting the bronchodilator now."},
+   {"who": "수술 기록", "icon": "board", "en": "Bronchodilator prepared for bronchospasm.", "ok": true}],
+  "why": "뜻은 셋 다 '기관지 확장제'예요. 마취과 의사는 이 약을 이미 잘 알아요. 위기에 약의 작용을 설명하면 시간이 가요. 무엇을 가져오는지만 말해요."},
+ {"kind": "swap", "words": ["w-epinephrine", "w-stand", "w-worsen"], "who": "간호사 → 마취과 의사 · 에피네프린을 대기시켜 두고", "icon": "me", "before": ["", "I'll give epinephrine if she worsens.", ""],
+  "options": ["Epinephrine is standing by if she worsens.", "I'll give epinephrine if she worsens.", "Epinephrine is somewhere in the room if you need it."], "answer": "Epinephrine is standing by if she worsens.",
+  "notes": {"Epinephrine is standing by if she worsens.": "준비하고 기다리고 있다는 사실만 알린다. 쓰는 결정은 마취과 의사가 한다.", "I'll give epinephrine if she worsens.": "투여를 간호사가 결정하겠다는 말이라 마취과 의사의 몫을 가져간다.", "Epinephrine is somewhere in the room if you need it.": "어디 있는지 모호해서 필요할 때 바로 쓸 수 없다."},
+  "why": "투여할지 말지는 마취과 의사가 정해요. 간호사는 바로 쓸 수 있게 준비해 두었다고 알려요.", "ko": "악화되면 쓰도록 에피네프린을 대기시켜 뒀어요"}
+]},
+{"sit": 20, "nuance": [
+ {"kind": "slider", "words": ["w-item", "w-must", "w-free"], "cue": "남은 케이스 동안 모든 물품에 적용되는 가장 넓은 규칙을 말할 때예요.", "scale": ["I'll check the next item before I hand it over.", "I'll check every item I hand over.", "Every item from here on must be latex-free."], "answerAt": 2, "why": "점점 넓어지는 범위예요. 다음 물품 하나, 내가 건네는 물품, 지금부터 케이스가 끝날 때까지 모든 물품은 다음 노출을 막는 정도가 달라요.", "ex": 0},
+ {"kind": "context", "words": ["w-careful"], "word": "careful", "ko": "조심스러운", "scenes": [
+   {"who": "간호사 → 팀", "icon": "me", "en": "Let's all try to be careful, everyone — nice and gentle with all the supplies, okay?", "ok": false, "fix": "Let's stay careful with every item for the rest of this case."},
+   {"who": "간호사 → 팀", "icon": "me", "en": "She reacted once already, so let's stay careful.", "ok": true},
+   {"who": "수술 기록", "icon": "board", "en": "Reaction earlier in the case: staff staying careful with all supplies.", "ok": true}],
+  "why": "뜻은 셋 다 '조심스러운'이에요. 같은 팀에게는 무엇에 대해 조심하자는지 분명히 말해요. 얼버무리면 지켜야 할 일이 되지 않아요."},
+ {"kind": "swap", "words": ["w-sure", "w-nothing", "w-latex", "w-touch"], "who": "간호사 → 팀 · 재노출을 막겠다고", "icon": "me", "before": ["", "I'll check for latex when I remember.", ""],
+  "options": ["I'll check for latex when I remember.", "Latex shouldn't be a problem again, so we can relax.", "Let's make sure nothing latex touches her again."], "answer": "Let's make sure nothing latex touches her again.",
+  "notes": {"I'll check for latex when I remember.": "기억나면 확인한다는 말은 확인 체계가 아니다.", "Latex shouldn't be a problem again, so we can relax.": "다시 문제가 없다고 안심하는 말은 지킬 수 없고 경계를 늦춘다.", "Let's make sure nothing latex touches her again.": "다시 닿지 않게 확실히 하자는 분명한 목표를 말한다."},
+  "why": "한 번 반응이 있었다면 경계를 늦추지 말고, 다시 닿지 않게 하자는 목표를 팀에 분명히 말해요.", "ko": "라텍스가 다시 닿지 않도록 확실히 합시다"}
+]}
+]
