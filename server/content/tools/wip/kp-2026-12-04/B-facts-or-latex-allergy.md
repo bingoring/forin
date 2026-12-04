@@ -1,0 +1,60 @@
+# or-latex-allergy — 검토 B가 새로 쓴 사실문 오답(최종에 그대로 남은 것)
+
+- 0.1 [라텍스 알레르기 문진] `Do your hands turn red or itchy in rubber gloves?` / ko 고무장갑을 끼면 손이 빨개지거나 가려우세요?
+  - 고무장갑은 라텍스로 만든 것이 많아요.
+- 0.4 [라텍스 알레르기 문진] `I'll flag your chart as a latex allergy.` / ko 차트에 라텍스 알레르기로 표시할게요.
+  - 차트 알레르기 항목은 맨 위에 올라와요.
+- 1.4 [라텍스 프리 환경 준비] `This case is latex-free from now on.` / ko 이 케이스는 지금부터 라텍스 프리예요.
+  - 라텍스 프리 방은 문에 표지를 붙여요.
+- 2.3 [라텍스 프리 장갑 사용] `Can everyone confirm their gloves are nitrile before we start?` / ko 시작 전에 다들 장갑이 니트릴인지 확인해 줄래요?
+  - 니트릴은 합성 고무라서 라텍스 단백질이 없어요.
+- 3.2 [라텍스 함유 물품 파악] `I'll set aside anything we're unsure about.` / ko 확신 없는 건 전부 따로 빼 둘게요.
+  - 성분을 알아낸 뒤 빼 둔 건 돌려놓을게요.
+- 4.3 [알레르기 경고 표지] `Please read the sign before you come in.` / ko 들어오기 전에 표지를 읽어 주세요.
+  - 표지를 읽고 나서 손 소독을 해 주세요.
+- 4.4 [알레르기 경고 표지] `I'm putting the sign on the door right now.` / ko 지금 바로 문에 표지를 붙일게요.
+  - 문에 붙인 표지는 케이스 끝까지 둘게요.
+- 6.3 [과일 교차반응 식품력] `Do kiwi or chestnuts ever bother your mouth too?` / ko 키위나 밤도 입을 불편하게 한 적 있나요?
+  - 이런 반응은 보통 먹은 직후에 나타나요.
+- 8.0 [이전 라텍스 반응 병력] `Tell me exactly what happened last time.` / ko 지난번에 정확히 무슨 일이 있었는지 말씀해 주세요.
+  - 지난번 반응은 이번 수술 계획에 꼭 반영해요.
+- 8.1 [이전 라텍스 반응 병력] `Did you need any emergency treatment for that?` / ko 그때 응급 치료가 필요했나요?
+  - 그 반응엔 에피네프린을 써요.
+- 8.5 [이전 라텍스 반응 병력] `We'll take extra care and watch you closely this time.` / ko 이번에는 각별히 주의하고 가까이서 지켜볼게요.
+  - 이번에는 문에 라텍스 경고 표지가 붙어요.
+- 9.1 [팀 라텍스 프리 공지] `Please check your gloves and supplies before entering.` / ko 들어오기 전에 장갑과 물품을 확인해 주세요.
+  - 장갑과 물품은 늘 입구 옆 선반에 둬요.
+- 9.2 [팀 라텍스 프리 공지] `Speak up if you spot anything with latex.` / ko 라텍스가 있는 걸 발견하면 소리 내 말해 주세요.
+  - 라텍스는 고무로 된 작은 부품에도 쓰여요.
+- 11.1 [지혈대·튜브 라텍스 확인] `Check the injection ports on the tubing too.` / ko 튜브의 주입 포트도 확인해 주세요.
+  - 일부 주입 포트는 고무 격막으로 만들어요.
+- 11.2 [지혈대·튜브 라텍스 확인] `I'll verify each accessory is latex-free.` / ko 각 부속품이 라텍스 프리인지 검증할게요.
+  - 검증한 부속품은 카트 위쪽에 올려 둘게요.
+- 12.4 [라텍스 분진 공기 노출] `Let's air the room out before the patient comes in.` / ko 환자분이 오기 전에 방을 환기해 둡시다.
+  - 방 공기는 한 시간에 스무 번쯤 바뀌어요.
+- 13.5 [척수이분증 고위험 선별] `We'll go latex-free for your daughter's whole case.` / ko 따님의 케이스 전체를 라텍스 프리로 진행할게요.
+  - 척수이분증 아이는 라텍스에 일찍 노출돼요.
+- 14.0 [노출 초기 증상 감시] `Watch for flushing, hives, or wheezing.` / ko 홍조나 두드러기, 쌕쌕거림을 지켜보세요.
+  - 두드러기는 드레이프에 가려질 수 있어요.
+  - 쌕쌕거림은 청진기를 대면 더 일찍 들려요.
+- 14.2 [노출 초기 증상 감시] `Tell me immediately if you see any change.` / ko 변화가 보이면 바로 말해 주세요.
+  - 변화는 몇 분 안에도 생겨요.
+- 14.3 [노출 초기 증상 감시] `Keep an eye on her skin and airway.` / ko 피부와 기도를 계속 지켜봐 주세요.
+  - 피부 변화는 조명이 밝아야 잘 보여요.
+  - 기도가 부으면 숨소리가 거칠어요.
+- 15.3 [라텍스 아나필락시스] `She's flushed and wheezing — this looks like anaphylaxis.` / ko 홍조에 쌕쌕거려요 — 아나필락시스 같아요.
+  - 홍조가 얼굴에서 가슴까지 번졌어요.
+  - 쌕쌕거림이 양쪽 폐에서 다 들리기 시작했어요.
+- 17.3 [노출원 즉시 제거] `Latex gloves are still on the field — strip them off.` / ko 라텍스 장갑이 아직 필드에 있어요 — 벗겨 내세요.
+  - 벗긴 장갑은 필드 밖 봉투에 바로 버려요.
+- 17.4 [노출원 즉시 제거] `Everyone needs to re-glove right now.` / ko 다들 지금 바로 다시 장갑을 껴야 해요.
+  - 장갑을 바꾸면 노출이 바로 줄어요.
+- 17.5 [노출원 즉시 제거] `I'm wiping down everything that touched the latex items.` / ko 라텍스 물품에 닿은 걸 전부 닦고 있어요.
+  - 닦은 물품은 다 마르면 다시 써요.
+- 18.0 [순환 허탈 epinephrine] `Epinephrine is ready — tell me the dose.` / ko 에피네프린 준비됐어요 — 용량을 말해 주세요.
+  - 에피네프린은 아직 약병째 그대로예요.
+- 20.0 [반복 노출 재발 방지] `Every item from here on must be latex-free.` / ko 지금부터 모든 물품은 라텍스 프리여야 해요.
+  - 회복실에도 라텍스 알레르기를 알릴게요.
+  - 라텍스 프리 물품은 전용 카트에 모아 뒀어요.
+- 20.5 [반복 노출 재발 방지] `I'll watch her for the rest of this case.` / ko 이 케이스가 끝날 때까지 계속 지켜볼게요.
+  - 모니터 알람은 낮은 혈압에 맞춰 뒀어요.
