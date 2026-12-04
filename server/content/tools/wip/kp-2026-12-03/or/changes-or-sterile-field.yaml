@@ -634,3 +634,20 @@ changes:
   fields:
   - example
   why: '독립 리뷰 반영(2026-12-04, 묶음 10): 예문을 바꾼 4.4 문장으로'
+- kind: sentence
+  situation: 비멸균자 필드 접근
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: '결과 검토 오너 답 반영(2026-12-04, 묶음 10): Street clothes can''t come this close… → Unscrubbed observers can''t come this close to the field.(미국 수술실 제한 구역은 수술 복장으로만 — 상대를 수술복 차림 견학자로; 독립 리뷰 §5 MEDIUM); −w-street, +w-observer 태그'
+- kind: word-remove
+  id: w-street
+  why: '결과 검토 오너 답 반영(2026-12-04, 묶음 10): 10.3을 바꿔 어느 문장도 태그하지 않게 됨(일상복 전제를 뺌)'
+- kind: word
+  id: w-close
+  fields:
+  - example
+  why: '결과 검토 오너 답 반영(2026-12-04, 묶음 10): 예문을 바꾼 10.3 문장으로'

@@ -76903,7 +76903,7 @@
     - 비멸균자에게 거리 유지를 요청한다
     - 필드 접근을 통제한다
   acuity: routine
-  persona: { name: Brian Walsh, ageRange: 30s, sub: "견학자", mood: neutral, personality: "호기심이 많다", speakingStyle: "가까이 와서 묻는다", gender: male }
+  persona: { name: Brian Walsh, ageRange: 30s, sub: "수술복 차림 견학자", mood: neutral, personality: "호기심이 많다", speakingStyle: "가까이 와서 묻는다", gender: male }
   sentences:
     - en: "Please step back from the sterile field."
       ko: "멸균 필드에서 물러서 주세요."
@@ -76956,16 +76956,16 @@
           - {en: "operate"}
           - {en: "scrub"}
           - {en: "assist"}
-    - en: "Street clothes can't come this close to the field."
-      ko: "일상복 차림으로는 이렇게 가까이 올 수 없어요."
-      chunks: ["Street clothes", "can't come", "this close", "to the field", "."]
-      words: [w-street, w-close, w-field]
+    - en: "Unscrubbed observers can't come this close to the field."
+      ko: "스크럽하지 않은 참관자는 필드에 이렇게 가까이 올 수 없어요."
+      chunks: ["Unscrubbed observers", "can't come", "this close", "to the field", "."]
+      words: [w-observer, w-close, w-field]
       goal: 1
       tag: "복장 기준"
       icon: "lock"
-      why: "can't는 개인 판단이 아니라 규칙이라는 느낌을 줘서, 상대를 탓하지 않고 기준을 전해요."
+      why: "수술복을 입었어도 손을 씻고 멸균 가운·장갑을 갖추지 않았으면 멸균이 아니에요. can't는 개인 판단이 아니라 규칙이라는 느낌을 줘서, 상대를 탓하지 않고 기준을 전해요."
       decoy: "to the entrance"
-      distractorsKo: ["복장은 탈의실에서 갈아입으시면 돼요.", "일상복 차림으로는 이 방에 들어올 수 없어요."]
+      distractorsKo: ["참관자도 수술 내내 마스크를 계속 쓰고 있어야 해요.", "스크럽하지 않은 참관자는 이 방에 들어올 수 없어요."]
       blank:
         answer: "field"
         options:
@@ -76997,13 +76997,13 @@
     - w-back
     - w-sterile
     - w-field
-    cue: 일상복 차림의 사람이 멸균 필드 쪽으로 다가와요.
+    cue: 스크럽하지 않은 참관자가 멸균 필드 쪽으로 다가와요.
     scale:
     - Please step back.
     - You can stay there.
     - You can come closer.
     answerAt: 0
-    why: 일상복 차림은 멸균이 아니니 필드에서 물러나 달라고 분명히 말해요. 정중하게 하되 '그냥 계셔도 된다'는 식으로 흐리면 안 돼요.
+    why: 수술복을 입었어도 스크럽하지 않은 사람은 멸균이 아니니 필드에서 물러나 달라고 분명히 말해요. 정중하게 하되 '그냥 계셔도 된다'는 식으로 흐리면 안 돼요.
     example: Please step back from the sterile field.
     exKo: 멸균 필드에서 물러서 주세요.
   - kind: context
@@ -77012,9 +77012,9 @@
     word: close
     ko: 가까이
     scenes:
-    - who: 스크럽 → 일상복 차림 방문자
+    - who: 스크럽 → 수술복 차림 견학자
       icon: me
-      en: Street clothes can't come this close to the field.
+      en: Unscrubbed observers can't come this close to the field.
       ok: true
     - who: 수술 기록
       icon: board
@@ -77059,9 +77059,9 @@
       icon: lock
       ko: 실례지만 멸균 필드에 너무 가까이 계세요
       note: 알림
-    - en: Please step back — street clothes can't come this close.
+    - en: Please step back — unscrubbed observers can't come this close.
       icon: lock
-      ko: 물러서 주세요, 일상복 차림으로는 이렇게 가까이 올 수 없어요
+      ko: 물러서 주세요, 스크럽하지 않은 참관자는 이렇게 가까이 올 수 없어요
       note: 요청
     - en: Right there is fine; you can observe safely from that spot.
       icon: magnify
@@ -85276,7 +85276,7 @@
 
 - theme: or-scrub-gowning
   title: 두 번째 착용자 보조
-  tagline: "I'm already gowned and gloved—hold your hand out and I'll glove you."
+  tagline: "I'm already gowned and gloved—want me to glove you?"
   room: OR 3
   brief: "이미 무균인 동료에게 개방식으로 장갑을 끼워 달라고 하고 무균을 지키며 받으세요."
   role: colleague
@@ -87106,7 +87106,7 @@
 
 - theme: or-scrub-gowning
   title: 수술 중 장갑 관통
-  tagline: "Your glove's torn—what do you need from me?"
+  tagline: "You just pulled your hand back—what do you need from me?"
   room: OR 6
   brief: 수술 중 장갑 관통을 즉시 교체하고 보고하도록 대응하세요.
   role: colleague

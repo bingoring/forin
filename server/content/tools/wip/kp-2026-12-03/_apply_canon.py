@@ -2,6 +2,7 @@
 
     python3 _apply_canon.py kp     → in-json과 다른 keyPhrase 줄을 바꾼다(scrub-gowning 7줄, sterile-field 0줄)
     python3 _apply_canon.py seed   → or/seed-<주제>.yaml의 항목(situation·field·old·new)을 적용한다
+    python3 _apply_canon.py seed r2 → or/seed-<주제>-r2.yaml(2026-12-04 결과 검토 오너 답, 첫 seed 적용 뒤 추가분)
 
 줄 단위로만 고치고, 고친 뒤 파일 전체를 다시 읽어 고친 값 말고는 아무것도 바뀌지 않았는지 대조한다.
 같은 모드를 두 번 돌리면 old가 맞지 않아 멈춘다(이미 적용됨).
@@ -58,10 +59,13 @@ def apply_kp(lines, data, expect):
     return n
 
 
+SUFFIX = ''
+
+
 def apply_seed(lines, data, expect):
     n = 0
     for t in THEMES:
-        p = os.path.join(HERE, 'or', f'seed-{t}.yaml')
+        p = os.path.join(HERE, 'or', f'seed-{t}{SUFFIX}.yaml')
         if not os.path.exists(p):
             print('seed 파일 없음, 건너뜀:', p)
             continue
@@ -122,4 +126,6 @@ def main(mode):
 
 
 if __name__ == '__main__':
+    if len(sys.argv) > 2:
+        SUFFIX = '-' + sys.argv[2]
     main(sys.argv[1])
