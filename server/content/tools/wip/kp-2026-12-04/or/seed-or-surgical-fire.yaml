@@ -1,0 +1,427 @@
+# or-surgical-fire seed 변경 목록 — 메인 세션이 정본 nurse/topics/or.yaml(theme: or-surgical-fire)에 적용한다.
+# situation은 0부터(정본의 이 주제 항목 순서), old는 지금 정본 값 그대로(kp_or-surgical-fire.py가 대조), goals는 목록 전체.
+# 항목의 title·source는 참고용(적용에는 situation·field·old·new만 씀). source: '§9-1' = fix-or-surgical-fire-A.md §9-1 값 ·
+#   '제안(§9-1에 없음)' = 지금 값이 옛 역할(학습자 쪽)을 묘사해 새로 제안한 값.
+# 선택 A: persona.sub를 뉘앙스 카드의 청자로(name·ageRange·gender 그대로). 10은 바꾸지 않음. 17 mood는 이미 panic이라 뺌.
+# keyPhrases 5줄(같은 상황의 keyPhrases 목록에서 옛 → 새, 순서 그대로 — in-json과 같음):
+#   16: Airway fire — stop the gas and disconnect the circuit!  →  Airway fire — there are flames in the tube!
+#   16: Remove the tube and flood the field with saline.  →  Saline's ready for the airway once you remove the tube.
+#   16: Re-establish the airway once it's out.  →  What do you need to re-establish the airway?
+#   18: Shut off the oxygen at the source immediately.  →  Is the oxygen to the patient shut off?
+#   20: We may need early intubation and ICU transfer.  →  Do we need early intubation and ICU transfer?
+- situation: 2
+  title: 소독제 건조 대기
+  field: persona.sub
+  old: Scrub Tech / Female
+  new: 집도의
+  source: §9-1
+- situation: 2
+  title: 소독제 건조 대기
+  field: persona.personality
+  old: 성실하고 절차에 충실
+  new: 일을 빨리 진행하려 함
+  source: §9-1
+- situation: 2
+  title: 소독제 건조 대기
+  field: persona.speakingStyle
+  old: 또박또박 확인한다
+  new: 바로 다음 단계로 넘어간다
+  source: §9-1
+- situation: 2
+  title: 소독제 건조 대기
+  field: tagline
+  old: Let's give the alcohol prep the full three minutes to dry before we drape.
+  new: Prep's on — let's get the drapes up.
+  source: §9-1
+- situation: 3
+  title: 소작기 안전 보관
+  field: persona.sub
+  old: Surgical Tech / Male
+  new: 집도의
+  source: §9-1
+- situation: 3
+  title: 소작기 안전 보관
+  field: persona.personality
+  old: 침착하고 안전 의식이 높음
+  new: 손이 빠름
+  source: §9-1
+- situation: 3
+  title: 소작기 안전 보관
+  field: persona.speakingStyle
+  old: 간결하게 상기시킨다
+  new: 편한 대로 한다
+  source: §9-1
+- situation: 3
+  title: 소작기 안전 보관
+  field: tagline
+  old: When the Bovie's not in use, let's keep it in the holster, not on the drapes.
+  new: I'll just set the Bovie down on the drape for a sec.
+  source: §9-1
+- situation: 12
+  title: 발화원 사용 팀 경고
+  field: persona.sub
+  old: Scrub Tech / Female
+  new: 집도의
+  source: §9-1
+- situation: 12
+  title: 발화원 사용 팀 경고
+  field: persona.personality
+  old: 목소리 크고 소통 명확
+  new: 집중하면 말이 짧음
+  source: §9-1
+- situation: 12
+  title: 발화원 사용 팀 경고
+  field: persona.speakingStyle
+  old: 팀에 크게 알린다
+  new: 필요한 것만 말한다
+  source: §9-1
+- situation: 12
+  title: 발화원 사용 팀 경고
+  field: tagline
+  old: Heads up, everyone — surgeon's activating the Bovie now, so watch the field.
+  new: Bovie, please — I'm ready to start.
+  source: §9-1
+- situation: 14
+  title: 화재 위험 사전 평가
+  field: persona.sub
+  old: Charge Nurse / Female
+  new: 집도의
+  source: §9-1
+- situation: 14
+  title: 화재 위험 사전 평가
+  field: persona.personality
+  old: 체계적이고 예방 중심
+  new: 빨리 시작하고 싶어 함
+  source: §9-1
+- situation: 14
+  title: 화재 위험 사전 평가
+  field: persona.speakingStyle
+  old: 체크리스트를 짚는다
+  new: 서둘러 넘어가려 한다
+  source: §9-1
+- situation: 14
+  title: 화재 위험 사전 평가
+  field: tagline
+  old: During time-out, let's score this case's fire risk before we begin.
+  new: Patient, site, and procedure are confirmed — anything else before we begin?
+  source: §9-1
+- situation: 0
+  title: 화재 삼각 요소 인지
+  field: persona.sub
+  old: Circulating RN / Female
+  new: Scrub Tech / Female
+  source: §9-1
+- situation: 0
+  title: 화재 삼각 요소 인지
+  field: persona.speakingStyle
+  old: 차분히 브리핑한다
+  new: 시작 전에 묻는다
+  source: §9-1
+- situation: 0
+  title: 화재 삼각 요소 인지
+  field: tagline
+  old: Before we start, let's make sure we're all aware of the oxygen, the Bovie, and the drapes as our fire triangle.
+  new: Before we start, anything we should cover on fire safety for this case?
+  source: §9-1
+- situation: 4
+  title: 드레이프 산소 고임 방지
+  field: persona.sub
+  old: Circulating RN / Female
+  new: Scrub Tech / Female
+  source: §9-1
+- situation: 4
+  title: 드레이프 산소 고임 방지
+  field: persona.personality
+  old: 예방 지향적
+  new: 협조적이고 세심함
+  source: 제안(§9-1에 없음)
+- situation: 4
+  title: 드레이프 산소 고임 방지
+  field: persona.speakingStyle
+  old: 팀에 제안하듯 말한다
+  new: 배치를 묻는다
+  source: §9-1
+- situation: 4
+  title: 드레이프 산소 고임 방지
+  field: tagline
+  old: Let's tent the drapes so oxygen doesn't build up around the surgical site.
+  new: How do you want the drapes set up around the patient's face?
+  source: §9-1
+- situation: 5
+  title: 소화 도구 위치 확인
+  field: persona.sub
+  old: Charge Nurse / Male
+  new: Scrub Tech / Male
+  source: §9-1
+- situation: 5
+  title: 소화 도구 위치 확인
+  field: persona.personality
+  old: 리더십 있고 준비성이 철저
+  new: 준비성이 좋음
+  source: §9-1
+- situation: 5
+  title: 소화 도구 위치 확인
+  field: persona.speakingStyle
+  old: 팀에게 확인 질문을 던진다
+  new: 시작 전에 확인을 구한다
+  source: §9-1
+- situation: 5
+  title: 소화 도구 위치 확인
+  field: tagline
+  old: Does everyone know where the saline and the fire extinguisher are before we start?
+  new: We're all set up in here — anything to check before the patient comes in?
+  source: §9-1
+- situation: 8
+  title: 소작 전 산소 조정 요청
+  field: persona.sub
+  old: Circulating RN / Female
+  new: Scrub Tech / Female
+  source: §9-1
+- situation: 8
+  title: 소작 전 산소 조정 요청
+  field: persona.speakingStyle
+  old: 팀에 명확히 요청한다
+  new: 준비됐다고 알린다
+  source: §9-1
+- situation: 8
+  title: 소작 전 산소 조정 요청
+  field: tagline
+  old: Doctor's about to cauterize — can we confirm the oxygen's been adjusted first?
+  new: Surgeon's ready to start cautery — are we good to go?
+  source: §9-1
+- situation: 11
+  title: 드레이프 아래 산소 환기
+  field: persona.sub
+  old: Circulating RN / Male
+  new: Scrub Tech / Male
+  source: §9-1
+- situation: 11
+  title: 드레이프 아래 산소 환기
+  field: persona.personality
+  old: 예방 지향적이고 침착
+  new: 침착하고 협조적
+  source: 제안(§9-1에 없음)
+- situation: 11
+  title: 드레이프 아래 산소 환기
+  field: persona.speakingStyle
+  old: 팀에 차분히 제안한다
+  new: 진행 상황을 알린다
+  source: §9-1
+- situation: 11
+  title: 드레이프 아래 산소 환기
+  field: tagline
+  old: Let's open up the drapes a bit so trapped oxygen can escape before cautery.
+  new: Drapes are all up — the surgeon's reaching for the Bovie.
+  source: §9-1
+- situation: 13
+  title: 상체 고위험 부위 확인
+  field: persona.sub
+  old: Circulating RN / Male
+  new: Scrub Tech / Male
+  source: §9-1
+- situation: 13
+  title: 상체 고위험 부위 확인
+  field: persona.personality
+  old: 위험 감지에 민감
+  new: 배우려는 자세가 있음
+  source: 제안(§9-1에 없음)
+- situation: 13
+  title: 상체 고위험 부위 확인
+  field: persona.speakingStyle
+  old: 위험을 짚어 알린다
+  new: 궁금한 것을 묻는다
+  source: §9-1
+- situation: 13
+  title: 상체 고위험 부위 확인
+  field: tagline
+  old: This incision's above the xiphoid, so we're in a high-risk zone for fire — let's be careful.
+  new: This one's a neck incision — anything special we should watch for?
+  source: §9-1
+- situation: 17
+  title: 환자 화상 화재 진화
+  field: persona.sub
+  old: Circulating RN / Female
+  new: Scrub Tech / Female
+  source: §9-1
+- situation: 17
+  title: 환자 화상 화재 진화
+  field: persona.personality
+  old: 급박한 상황에 단호
+  new: 당황하면 지시를 구함
+  source: 제안(§9-1에 없음)
+- situation: 17
+  title: 환자 화상 화재 진화
+  field: persona.speakingStyle
+  old: 큰 소리로 지시한다
+  new: 놀라 외친다
+  source: §9-1
+- situation: 17
+  title: 환자 화상 화재 진화
+  field: tagline
+  old: The patient's gown is burning — smother it, get the flames off the skin now!
+  new: Wait — her gown's smoking!
+  source: §9-1
+- situation: 19
+  title: 화재 확산 대피 판단
+  field: persona.sub
+  old: Charge Nurse / Female
+  new: Scrub Tech / Female
+  source: §9-1
+- situation: 19
+  title: 화재 확산 대피 판단
+  field: persona.personality
+  old: 위기 지휘에 강함
+  new: 당황했지만 지시를 따름
+  source: §9-1
+- situation: 19
+  title: 화재 확산 대피 판단
+  field: persona.speakingStyle
+  old: 결단력 있게 지시한다
+  new: 다급하게 묻는다
+  source: §9-1
+- situation: 19
+  title: 화재 확산 대피 판단
+  field: tagline
+  old: This is spreading past the field — do we evacuate the room or can we knock it down?
+  new: It's spreading past the field — what do we do?!
+  source: §9-1
+- situation: 7
+  title: 소독제 고임 제거
+  field: persona.sub
+  old: Scrub Tech / Female
+  new: Circulating RN / Female
+  source: §9-1
+- situation: 7
+  title: 소독제 고임 제거
+  field: persona.personality
+  old: 관찰력이 좋고 세심함
+  new: 진행을 챙김
+  source: §9-1
+- situation: 7
+  title: 소독제 고임 제거
+  field: persona.speakingStyle
+  old: 즉시 알린다
+  new: 다음 단계를 묻는다
+  source: §9-1
+- situation: 7
+  title: 소독제 고임 제거
+  field: tagline
+  old: There's some prep solution pooling under the patient's back — let's wick it out.
+  new: Prep's done on my end — are you set to drape?
+  source: §9-1
+- situation: 9
+  title: 레이저 사용 화재 예방
+  field: persona.sub
+  old: Surgical Tech / Male
+  new: Circulating RN / Male
+  source: §9-1
+- situation: 9
+  title: 레이저 사용 화재 예방
+  field: persona.speakingStyle
+  old: 항목별로 확인한다
+  new: 필요한 것을 묻는다
+  source: §9-1
+- situation: 9
+  title: 레이저 사용 화재 예방
+  field: tagline
+  old: We're using the laser next — let's switch to laser-safe supplies and lower the oxygen.
+  new: Surgeon wants the laser next — what do you need me to bring in?
+  source: §9-1
+- situation: 15
+  title: 드레이프 발화 초기 대응
+  field: persona.sub
+  old: Scrub Tech / Male
+  new: Circulating RN / Male
+  source: §9-1
+- situation: 15
+  title: 드레이프 발화 초기 대응
+  field: persona.mood
+  old: panic
+  new: worried
+  source: §9-1
+- situation: 15
+  title: 드레이프 발화 초기 대응
+  field: persona.personality
+  old: 위기에 빠르게 반응
+  new: 확신이 없으면 머뭇거림
+  source: 제안(§9-1에 없음)
+- situation: 15
+  title: 드레이프 발화 초기 대응
+  field: persona.speakingStyle
+  old: 다급하게 지시한다
+  new: 머뭇거리며 묻는다
+  source: §9-1
+- situation: 15
+  title: 드레이프 발화 초기 대응
+  field: tagline
+  old: The drape just caught — grab the saline, I'm smothering it now!
+  new: Is that smoke coming off the drape?!
+  source: §9-1
+- situation: 1
+  title: 산소 농도 확인
+  field: tagline
+  old: Can we confirm what FiO2 the patient's running at before the surgeon starts cutting?
+  new: We're almost ready to start — anything you need from me before the surgeon cuts?
+  source: §9-1
+- situation: 6
+  title: 기도 수술 산소 저감
+  field: tagline
+  old: For this airway case, can we bring the oxygen down before the surgeon uses cautery?
+  new: It's an airway case today, and he'll need some oxygen — anything on your mind before we start?
+  source: §9-1
+- situation: 16
+  title: 기도 화재 발생
+  field: persona.mood
+  old: panic
+  new: worried
+  source: §9-1
+- situation: 16
+  title: 기도 화재 발생
+  field: tagline
+  old: Airway fire — stop ventilation, disconnect the circuit, we need to act right now!
+  new: Did you hear that pop near the airway?!
+  source: §9-1
+- situation: 16
+  title: 기도 화재 발생
+  field: brief
+  old: 기도 화재 발생 시 환기 중단과 회로 분리로 즉시 대응하세요.
+  new: 기도 화재를 보면 즉시 알리고, 마취과 의사가 처치하는 동안 생리식염수를 준비해 도우세요.
+  source: §9-1
+- situation: 16
+  title: 기도 화재 발생
+  field: goals
+  old:
+  - 기도 화재에 즉시 대응한다
+  - 환기 중단과 회로 분리를 수행한다
+  new:
+  - 기도 화재를 즉시 알린다
+  - 생리식염수를 준비하고 마취과 의사의 기도 처치를 돕는다
+  source: §9-1
+- situation: 18
+  title: 산소 공급 즉시 차단
+  field: tagline
+  old: Cut the oxygen — shut off the source now before this spreads!
+  new: Flames under the drapes near the patient's face!
+  source: §9-1
+- situation: 18
+  title: 산소 공급 즉시 차단
+  field: brief
+  old: 화재 시 산소 공급을 즉시 차단해 확산을 막으세요.
+  new: 화재 때 환자에게 가는 산소가 차단됐는지 즉시 확인하고, 타는 드레이프를 치워 확산을 막으세요.
+  source: §9-1
+- situation: 18
+  title: 산소 공급 즉시 차단
+  field: goals
+  old:
+  - 산소 공급을 즉시 차단한다
+  - 화재 확산을 막는다
+  new:
+  - 산소 차단 여부를 즉시 확인받는다
+  - 타는 드레이프를 치워 확산을 막는다
+  source: §9-1
+- situation: 20
+  title: 화재 후 기도 손상 평가
+  field: tagline
+  old: The fire's out — now we need to assess her airway for inhalation injury before transport.
+  new: Okay, it's out — the drapes are off now.
+  source: §9-1

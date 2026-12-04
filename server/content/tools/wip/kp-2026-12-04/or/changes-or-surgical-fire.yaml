@@ -479,3 +479,188 @@ changes:
   fields:
   - example
   why: 예문으로 쓰던 문장이 바뀜
+- kind: sentence
+  situation: 기도 화재 발생
+  index: 0
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): Airway fire — stop the gas and disconnect the circuit → Airway fire — there are flames in the tube!(상대가 마취과 의사 — 그 사람 앞에서 그 사람의 처치를 명령하지 않고 무엇이 어디서 났는지 알림; 검토 A K1); −w-stop·w-gas·w-disconnect·w-circuit 태그(16.3·18.x에 남음), +w-flame·w-tube'
+- kind: word
+  id: w-stop
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): 옛 예문 문장을 바꿔 그 단어가 없어짐 — 같은 상황의 다른 문장으로 옮김'
+- kind: word
+  id: w-disconnect
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): 옛 예문 문장을 바꿔 그 단어가 없어짐 — 같은 상황의 다른 문장으로 옮김'
+- kind: word
+  id: w-circuit
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): 옛 예문 문장을 바꿔 그 단어가 없어짐 — 같은 상황의 다른 문장으로 옮김'
+- kind: word-remove
+  id: w-flood
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): 16.1 문장(…flood the field with saline)을 바꿔(K2) 어느 문장도 태그하지 않게 됨 — 16.4는 수정 단계에서 이미 바뀜(swap 16 오답 보기 ''Please remove the tube and flood the airway with saline.''에 낱말만 남음, 태그 아님)'
+- kind: sentence
+  situation: 기도 화재 발생
+  index: 1
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): Remove the tube and flood the field with saline → Saline''s ready for the airway once you remove the tube.(식염수는 필드가 아니라 기도에, 튜브 제거는 마취과 몫; 검토 A K2); −w-flood(은행에서 지움)·w-field 태그(3.2 등에 남음), +w-airway'
+- kind: word
+  id: w-remove
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): 예문을 바꾼 문장으로'
+- kind: sentence
+  situation: 기도 화재 발생
+  index: 2
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): Re-establish the airway once it''s out → What do you need to re-establish the airway?(기도 재확보는 마취과 몫이라 명령 대신 필요한 것을 물음, ''it''이 흐림; 검토 A K3); words 그대로'
+- kind: word
+  id: w-reestablish
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): 예문을 바꾼 문장으로'
+- kind: sentence
+  situation: 산소 공급 즉시 차단
+  index: 0
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): Shut off the oxygen at the source immediately → Is the oxygen to the patient shut off?(swap 18 note와 어긋남·산소 차단은 마취과 몫·at the source가 벽 밸브로 읽힘; 검토 A K4); −w-source(0.0·0.4·10.3·12.1·14.1에 남음)·w-immediately(17.0에 남음) 태그'
+- kind: word
+  id: w-shut
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): 예문을 바꾼 문장으로'
+- kind: word
+  id: w-off
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): 예문을 바꾼 문장으로'
+- kind: sentence
+  situation: 화재 후 기도 손상 평가
+  index: 2
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): We may need early intubation and ICU transfer → Do we need early intubation and ICU transfer?(삽관·이송은 마취과·의사가 판단 — 질문 꼴로; 검토 A K5); words 그대로'
+- kind: word
+  id: w-early
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): 예문을 바꾼 문장으로'
+- kind: word
+  id: w-intubation
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): 예문을 바꾼 문장으로'
+- kind: word
+  id: w-icu
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): 예문을 바꾼 문장으로'
+- kind: word
+  id: w-transfer
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): 예문을 바꾼 문장으로'
+- kind: sentence
+  situation: 기도 화재 발생
+  index: 0
+  fields:
+  - goal
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): seed goals 16을 「알린다 · 식염수 준비·처치 돕기」로 바꿈(검토 A §9-1) — 문장 goal을 새 목표에 맞춤(알림·도움 요청 1, 준비·묻기·점검 2)'
+- kind: sentence
+  situation: 기도 화재 발생
+  index: 1
+  fields:
+  - goal
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): seed goals 16을 「알린다 · 식염수 준비·처치 돕기」로 바꿈(검토 A §9-1) — 문장 goal을 새 목표에 맞춤(알림·도움 요청 1, 준비·묻기·점검 2)'
+- kind: sentence
+  situation: 기도 화재 발생
+  index: 2
+  fields:
+  - goal
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): seed goals 16을 「알린다 · 식염수 준비·처치 돕기」로 바꿈(검토 A §9-1) — 문장 goal을 새 목표에 맞춤(알림·도움 요청 1, 준비·묻기·점검 2)'
+- kind: sentence
+  situation: 기도 화재 발생
+  index: 3
+  fields:
+  - goal
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): seed goals 16을 「알린다 · 식염수 준비·처치 돕기」로 바꿈(검토 A §9-1) — 문장 goal을 새 목표에 맞춤(알림·도움 요청 1, 준비·묻기·점검 2)'
+- kind: sentence
+  situation: 기도 화재 발생
+  index: 4
+  fields:
+  - goal
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): seed goals 16을 「알린다 · 식염수 준비·처치 돕기」로 바꿈(검토 A §9-1) — 문장 goal을 새 목표에 맞춤(알림·도움 요청 1, 준비·묻기·점검 2)'
+- kind: sentence
+  situation: 소독제 건조 대기
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): keyPhrase chunks가 구 경계를 끊음(Let''s wait / the full dry time / the manufacturer / recommends) → Let''s / wait / the full dry time / the manufacturer recommends — 문장은 그대로'
+- kind: sentence
+  situation: 레이저 사용 화재 예방
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): keyPhrase chunks가 구 경계를 끊음(Can we lower / the oxygen / before the laser / fires) → Can we lower / the oxygen / before / the laser fires — 문장은 그대로'
+- kind: sentence
+  situation: 상체 고위험 부위 확인
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): keyPhrase chunks가 구 경계를 끊음(Surgery above the chest / is higher / fire risk) → Surgery / above the chest / is higher fire risk — 문장은 그대로'
+- kind: sentence
+  situation: 환자 화상 화재 진화
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): keyPhrase chunks가 구 경계를 끊음(Cool the area / with saline / once the fire''s / out) → Cool the area / with saline / once / the fire''s out — 문장은 그대로'
+- kind: sentence
+  situation: 소화 도구 위치 확인
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): keyPhrase chunks가 구 경계를 끊음(Let''s confirm / where the saline / and extinguisher are) → Let''s confirm / where the saline and extinguisher / are — 문장은 그대로'
+- kind: sentence
+  situation: 기도 수술 산소 저감
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): keyPhrase chunks가 구 경계를 끊음(Airway cases / carry a high / fire risk / with oxygen) → Airway cases / carry / a high fire risk / with oxygen — 문장은 그대로'
+- kind: sentence
+  situation: 레이저 사용 화재 예방
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): keyPhrase chunks가 구 경계를 끊음(Everyone should wear / the right / eye protection) → Everyone / should wear / the right eye protection — 문장은 그대로'
+- kind: sentence
+  situation: 발화원 사용 팀 경고
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): keyPhrase chunks가 구 경계를 끊음(Announcing: / cautery is going / active now) → Announcing: / cautery / is going active now — 문장은 그대로'
+- kind: sentence
+  situation: 소화 도구 위치 확인
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 11): keyPhrase chunks가 구 경계를 끊음(Everyone should know / our fire response / plan) → Everyone / should know / our fire response plan — 문장은 그대로'
