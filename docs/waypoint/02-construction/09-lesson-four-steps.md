@@ -25,16 +25,16 @@ stage: 09-lesson-four-steps
   - positioning 11~20: HIGH 2를 모두 고쳤다.
     - 15.2 빈칸 `tape`: 새 tagline에서 상대가 튜브를 다시 고정하고 있어 `grab some tape`도 정답이었다. `sponges`로 바꿨다.
     - 13.1 오답① 「꺾이면」: over-extended(과신전)에 정답 ko 「과하게 늘어나면」보다 더 가까웠다. keyPhrase ko를 「과하게 젖혀지면」으로 고치고 오답을 「눌리면」으로 바꿨다.
-  - MEDIUM은 네 리뷰에서 34건이 나왔고, 일괄 정비로 넘긴 주제 단위 1건(positioning 「다음 단계」 꼴 오답)을 빼고 모두 고쳤다. 정답을 품거나 정답과 거의 같은 오답, 새 tagline 뒤에서 순서가 둘로 읽히던 order(position-injury 13, positioning 17), 사실이 틀린 오답(마른 체형은 피부가 얇다, 구획증후군이 혈관을 상하게 한다 등)이 중심이었다.
+  - MEDIUM은 네 리뷰에서 34건이 나왔고, 주제 단위 두 건을 뺀 32건은 모두 고쳤다. 주제 단위 두 건 가운데 positioning 「다음 단계」 꼴 오답(17칸)은 일괄 정비로 넘겼다. position-injury 11~20의 「~면」 조건절 오답은 리뷰어가 값을 준 7칸만 고쳐 18칸에서 11칸으로 줄였고, 나머지 11칸은 일괄 정비로 넘겼다. 고친 32건은 정답을 품거나 정답과 거의 같은 오답, 새 tagline 뒤에서 순서가 둘로 읽히던 order(position-injury 13, positioning 17), 사실이 틀린 오답(마른 체형은 피부가 얇다, 구획증후군이 혈관을 상하게 한다 등)이 중심이었다.
   - 리뷰어 제안과 다르게 넣거나 그대로 둔 값은 리뷰어와 다른 모델(Opus)로 재확인했다. 판정은 조건부 통과였고, 고칠 것 7건(MEDIUM 1·LOW 4·NIT 2)을 모두 반영했다(98d42ac6). MEDIUM은 position-injury 14.3②였다. 메인 값 「살짝 자세를 바꾸고 마취과에 알릴게요」는 「다시 확인」이 빠지고 옮긴 뒤에 알리는 순서라, 같은 틀의 「천천히 자세를 바꾸고 압력점을 다시 확인할게요」로 바꿨다.
-  - 재확인자의 범위 밖 메모 가운데, 리뷰어 값 넷이 「오답 하나는 정답 길이 이하」를 어기는 것과 positioning 17.3 why에 남은 옛 en도 고쳤다.
+  - 재확인자의 범위 밖 메모 가운데, 리뷰어 값 넷이 「오답 하나는 정답 길이 이하」를 어기는 것과 positioning 17.3 why에 남은 옛 en도 고쳤다. 길이 때문에 줄인 오답 넷(position-injury 0.2①, positioning 4.5①·14.1①·14.2②)은 메인 값이고 다시 리뷰하지 않았다. 이 규칙은 기계 검사가 없어 두 주제 전체를 스크립트로 세었고, 어긴 문장은 0이다.
   - 네 리뷰와 재확인 모두 임상 사실 판정의 일부는 원문을 다시 열지 않고 기억에 기댔다(파일에 「기억」으로 표시).
 - **결정 밖에서 바꾼 것(메인 세션 판단):**
   - keyPhrase ko 3문장(en은 그대로): position-injury 3.0(학습자가 직접 눈을 보호했다는 말로 읽힘 → 상태 보고), 14.0(「압력점을 덜어 주도록」 번역투), positioning 13.1(위 HIGH). 비keyPhrase ko는 positioning 10.3(「손과 맞는 지지대」가 일손을 지지대로 읽게 함)·19.4(「방금」의 걸림)를 고쳤다.
   - 비keyPhrase en 1문장: positioning 17.3과 order 17 줄 1의 `I need help now` → `we need help now`. 새 seed에서 기도를 맡아 도움이 필요한 쪽은 상대(마취과 의사)다.
   - positioning 9.2 오답①: 교체 단계에서 정답과 뜻이 같던 「…머리 쪽으로 미끄러질 수 있어요」를 옆 방향으로 바꿨다.
 - **가정(오너 확인):**
-  - 오답 모양 단서 두 가지는 이번 교체로 늘지 않아 일괄 정비로 넘겼다. positioning은 「다음 단계」 꼴(`~았/었으면`·`~고 나서`)이 오답에만 27칸 있고, position-injury는 정답만 표지 없는 행동문인 틀(행동문 37개 중 26개)과 「~기에 앞서」 오답 4칸이 있다.
+  - 오답 모양 단서 세 가지는 이번 교체로 늘지 않아 일괄 정비로 넘겼다. positioning은 「다음 단계」 꼴(`~았/었으면`·`~고 나서`)이 오답에만 27칸 있다. position-injury는 정답만 표지 없는 행동문인 틀(행동문 37개 중 26개)과 「~기에 앞서」 오답 4칸이 있고, 11~20의 「~면」 조건절이 오답에 11칸(정답 1칸) 남았다.
   - position-injury 17.4①은 위기 호출 문장이라 오답 둘을 사실문으로 두었다(재확인 통과).
   - **후속으로 넘긴 것:** 장면과 동떨어진 decoy와 decoy 낱말 되풀이(positioning `light(s)` 6·`pillow` 6·`bed` 9), position-injury 20.1①·20.3①·20.4①이 모두 「사건 보고서는…」으로 시작하는 것, 리뷰어 값에서 온 「~할 X부터 꺼낼·밝힐」 꼴 오답 4칸. OR 전 주제 일괄 정비로 넘겼다.
 - 근거: `server/content/tools/wip/icu-or-rest/README.md`의 OR 묶음 12, `server/content/tools/wip/kp-2026-12-07/BRIEF.md`·`REVIEW-fable-*.md`·`RECHECK-opus-b12.md`, `server/content/tools/wip/icu-or-rest/prompts/batch12/owner-decisions.md`
@@ -113,7 +113,7 @@ stage: 09-lesson-four-steps
 | 3ed145b | Fable | or-positioning 상황 0~10, 새 seed 11상황 | 24(MEDIUM 6·LOW 14·NIT 4) — 10.3 ko 「손과 맞는 지지대」, 9.4 오답①(간호사가 기울일 때를 정함), slider 9 cue와 정답 보기의 범위, 4.5 오답②, 2.1 빈칸 결합, slider 2 cue 방향 | 20(메인 값 5: slider 9 why, 9.4②는 재확인 뒤 재확인자 값, 9.4①·1.3② 낱말, 2.1 why, 10.0②는 재확인 뒤 리뷰어 값) | 0 | 4(8.0①·8.5① — 리뷰어 값은 정답 둘·9.2 decoy·9.5①, 재확인 통과) |
 | 3ed145b | Fable | or-positioning 상황 11~20, 새 seed 10상황 | 31(HIGH 2·MEDIUM 9·LOW 17·NIT 3) — 15.2 빈칸 `tape`(새 tagline에서 정답 둘), 13.1 오답① 「꺾이면」, 15.2①·16.2 빈칸·16.5 오답·order 17 줄 3·12.3②·14.1①·14.2②·14.5②·20.0② | 26(HIGH 2·MEDIUM 8, 메인 값 3: order 14·15 줄 3 ko·order 17 why) | 0 | 5(주제 단위 「다음 단계」 꼴 — 일괄 정비, tagline 12 — 오너 확인, persona 16·20.3 why NIT, 12.0① 선택) |
 | 3ed145b | Fable | or-position-injury 상황 0~10, 새 seed 11상황 | MEDIUM 5·LOW 13·NIT — 3.0 ko 능동(학습자가 눈을 보호한 말로 읽힘), 0.3 decoy·오답②, order 4 머리 받치기, 10.0② | MEDIUM 5·LOW 13·NIT 2(8.1①, order 1은 재확인 뒤), 메인 값 3: order 4·3·7 줄 ko | 0 | NIT(tagline 6·9·10, 빈칸 4, persona 5 시제), 오너 확인 2(1.0 비골두, 6.2·10.1 `lower`) |
-| 3ed145b | Fable | or-position-injury 상황 11~20, 새 seed 8상황 | 60(MEDIUM 14·LOW 44·NIT 2) — 오답에만 있는 「~면」 18칸, 11.0①②·11.3 빈칸 정답 둘·12.2①·12.4①·order 13·13.3②·14.1①·17.0·18.2①·18.2 빈칸·19.0①·19.1 | 57(메인 값 6: 14.0①, 14.3②는 재확인 뒤 다시 고침, order 13 why, order 14·15·19 줄 ko, 15.2 빈칸은 재확인 뒤) | 0 | 3(17.4① 위기 호출, 20.4② — 리뷰어 값은 「~기 전에」를 늘림, context 14 why) |
+| 3ed145b | Fable | or-position-injury 상황 11~20, 새 seed 8상황 | 60(MEDIUM 14·LOW 44·NIT 2) — 오답에만 있는 「~면」 18칸, 11.0①②·11.3 빈칸 정답 둘·12.2①·12.4①·order 13·13.3②·14.1①·17.0·18.2①·18.2 빈칸·19.0①·19.1 | 56(주제 단위 「~면」은 리뷰어 값 7칸만 — 18 → 11, 메인 값 6: 14.0①, 14.3②는 재확인 뒤 다시 고침, order 13 why, order 14·15·19 줄 ko, 15.2 빈칸은 재확인 뒤) | 0 | 4(「~면」 남은 11칸 — 일괄 정비, 17.4① 위기 호출, 20.4② — 리뷰어 값은 「~기 전에」를 늘림, context 14 why) |
 | 639411b | Opus(재확인 — 리뷰어와 다른 모델) | 리뷰어 제안과 다르게 넣거나 그대로 둔 값(position-injury 10항목, positioning 7항목), 오너 확인 3건의 사실과 선택지 | 조건부 통과, 고칠 것 7(MEDIUM 1·LOW 4·NIT 2) — 14.3② 「다시 확인」 빠짐, order 4 줄 3 주어, 15.2 빈칸, 9.4② 「~면」 늘림, 10.0② 길이·뜻 겹침, order 14 줄 2 ko, order 1 줄 2·3 en. 범위 밖 메모: 17.3 why 옛 en, 리뷰어 값 넷의 길이 규칙 | 7 + 범위 밖 5(98d42ac) | 0 | 0 |
 
 ## 진행 기록
