@@ -1,7 +1,7 @@
-"""kp-2026-12-04b — OR 묶음 12 keyPhrase 결정과 keyPhrase chunks 다시 자르기 교체 스크립트들이 같이 쓰는 도우미."""
+"""kp-2026-12-07 — OR 묶음 12 keyPhrase 결정과 keyPhrase chunks 다시 자르기 교체 스크립트들이 같이 쓰는 도우미."""
 import io, os, yaml
 
-MARK = 'keyPhrase 교체(2026-12-04 사용자 결정, 묶음 12)'
+MARK = 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12)'
 
 
 def load(path):

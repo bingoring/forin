@@ -1,4 +1,4 @@
-"""정본 nurse/topics/or.yaml의 keyPhrases와 seed를 텍스트로 고친다(2026-12-04, OR 묶음 12).
+"""정본 nurse/topics/or.yaml의 keyPhrases와 seed를 텍스트로 고친다(2026-12-07, OR 묶음 12).
 
     python3 _apply_canon.py kp     → in-json과 다른 keyPhrase 줄을 바꾼다(positioning·position-injury, 오너 결정 수만큼)
     python3 _apply_canon.py seed   → or/seed-<주제>.yaml의 항목(situation·field·old·new)을 적용한다
