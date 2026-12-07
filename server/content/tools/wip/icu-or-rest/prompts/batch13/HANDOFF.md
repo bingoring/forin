@@ -6,5 +6,6 @@
 - 본보기: `prompts/batch12/`(reviewA·reviewB·fix·kp·fable·gen_fable.py·recheck-opus·owner-decisions), `../kp-2026-12-07/`(BRIEF·_review_input.py·_b_authored.py·RECHECK).
 - 검토 A 범위에 넣을 의심 후보는 저작 지시문 「지킬 것」의 목록과 진행 기록 2026-12-07 항목에 있다. hypothermia 20(38.5)은 마취과 알림·감별 필요 여부를 원문으로 판정(조회일·URL·확인 수준 기록).
 - 커밋에 공동작업 트레일러를 넣지 않는다. 체크포인트마다 커밋·push. STATUS·DECISIONS는 고치지 않는다.
-- 2026-12-07 상태: 저작 A‖B 네 개(Sonnet, 백그라운드) 실행 중. 검토 A 지시문 둘(`reviewA-*.md`)은 써 둠(changes 건수만 저작 뒤 채우면 됨). 검토 B 지시문은 저작 B 결과(세기·개별 문제)를 보고 `batch12/reviewB-or-positioning.md` 본보기로 쓸 것 — 첫 일은 저작 B가 돌려준 모양 단서·사실문 둘·길이 규칙 위반을 줄이는 것.
+- (지난 상태) 저작 A‖B 네 개(Sonnet, 백그라운드) 실행 중. 검토 A 지시문 둘(`reviewA-*.md`)은 써 둠(changes 건수만 저작 뒤 채우면 됨). 검토 B 지시문은 저작 B 결과(세기·개별 문제)를 보고 `batch12/reviewB-or-positioning.md` 본보기로 쓸 것 — 첫 일은 저작 B가 돌려준 모양 단서·사실문 둘·길이 규칙 위반을 줄이는 것.
 - 저작이 끝나면: `python3 ROOT/combine_halves.py ROOT/wip/icu-or-rest/or <주제>` → `python3 ROOT/verify_one_theme.py or ROOT/wip/icu-or-rest/or/<주제>.yaml` → 커밋 → 검토 A‖B(Opus) 네 개.
+- 2026-12-07 저작 A‖B·합침 끝(두 주제 검사 통과·63/63, 사실문 둘 hypothermia 29·esu 31), 검토 B 지시문 둘(f9300333·42cf8f1c), Opus 검토 A‖B 네 개 실행 중. 결과 파일: `or/fix-<주제>-A.md`·`or/fix-<주제>-B.md`·`or/_reviewB_<주제>_after.yaml`. 다음: Sonnet 수정(본보기 `prompts/batch12/fix-*.md`) → 오너 결정 요청서(`prompts/batch12/owner-decisions.md` 본보기)
