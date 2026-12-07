@@ -30,6 +30,11 @@ kp 스크립트는 처음 in-json에서만 다시 돌릴 수 있으니(seed 단�
   order 15 줄 2 en(리뷰어 값)·ko, order 19 줄 3 ko
 그대로 둔 것: 17.4①(리뷰어 값은 「~려고」를 늘림 — 위기 호출 문장이라 사실문 둘을 둠), 15.2 빈칸(제안 co-sign·witness는 장면에서 정답이 될 수 있음),
   20.4②(리뷰어 값은 「~기 전에」를 늘림, 정답 ko에는 없음), context 14 why의 「'압력점 덜기'」(용어를 따옴표로 든 해설)
+
+재확인(Opus, RECHECK-opus-b12.md, 조건부 통과): 통과 — order 4 줄 2 ko·why, order 3 줄 3 ko, order 7 줄 2, 14.0①, order 13 why, order 15·19 줄 ko,
+  17.4①·20.4② 그대로, tagline 9. 고친 것 — MEDIUM 14.3②(메인 값은 「다시 확인」이 빠짐 → 「천천히 …압력점을 다시 확인할게요」), LOW order 4 줄 3 ko
+  (주어 없는 「들고 있는 동안」), LOW 15.2 빈칸(transcribe·dictate·upload), NIT order 14 줄 2 ko(「자리를 옮기다」), NIT order 1 줄 2·3 en(ko 그대로),
+  범위 밖 메모 0.2①(리뷰어 값이 「오답 하나는 정답 길이 이하」를 어김 → 메인 값으로 줄임)
 """
 import io, json, os, sys
 import yaml
@@ -152,7 +157,7 @@ x = s(6, 3, "Let's check the arm angle")
 dk(x, 1, '팔 각도는 받침대 높이에 좌우돼요.', '팔 각도는 받침대 방향에 좌우돼요.')
 
 x = s(0, 2, 'Make sure the arm')
-dk(x, 0, '난간은 팔 높이에 끼워서 고정해 써요.', '난간은 수술대 옆에 길게 달린 쇠막대예요.')
+dk(x, 0, ('난간은 팔 높이에 끼워서 고정해 써요.', '난간은 수술대 옆에 달린 쇠막대예요.'), '난간은 수술대 옆에 길게 달린 쇠막대예요.')
 
 x = s(9, 0, 'The sacrum and heels')
 dk(x, 0, '엉치뼈와 발꿈치는 패딩을 더 대야 하는 부위예요.', '엉치뼈와 발꿈치는 수술 뒤에 꼭 다시 보는 부위예요.')
@@ -265,7 +270,7 @@ dk(x, 0, '외과의가 괜찮다고 하면 옮길게요.', '먼저 외과의 손
 blank(x, {'file': 'chart', 'print': 'count', 'label': 'prep'})
 blank(s(14, 2, 'Even small shifts'), {'measure': 'detect', 'photograph': 'document', 'describe': 'map'})
 # 14.3② 리뷰어 값 「바꾸려고 …」는 「~려고」를 늘림 → 메인 값(같은 틀, 다시 확인 대신 알림)
-dk(s(14, 3, "Let's do a small reposition"), 1, '살짝 자세를 바꾸고 온몸을 다시 확인할게요.', '살짝 자세를 바꾸고 마취과에 알릴게요.')
+dk(s(14, 3, "Let's do a small reposition"), 1, ('살짝 자세를 바꾸고 온몸을 다시 확인할게요.', '천천히 자세를 바꾸고 압력점을 다시 확인할게요.'), '살짝 자세를 바꾸고 마취과에 알릴게요.')
 n = nu(14, 'swap')
 OLDW = "Let's just wait until the surgeon tells us that it's okay to move him."
 NEWW = "I'll just wait until you tell us that it's okay to move him."
@@ -333,6 +338,23 @@ dk(s(20, 1, 'This needs an incident report'), 1, '사건 보고서는 병원 절
 x = s(20, 2, 'Accurate records')
 setv(x, 'decoy', 'the bed and the room', 'the surgeon and the hospital')
 blank(x, {'replace': 'identify', 'remove': 'schedule', 'delay': 'bill'})
+
+# ======== 재확인(Opus, RECHECK-opus-b12.md) — 고칠 것 반영
+# LOW order 4 줄 3 ko — 주어 없는 「들고 있는 동안」이 학습자가 머리를 드는 말로 읽힘
+line(4, 2, "While they hold it up, I'll ease the ear flat.", {'ko': '머리를 들어 주는 동안 귀를 조심히 펴 둘게요'})
+# MEDIUM 14.3② — 메인 값은 「다시 확인」이 빠지고 옮긴 뒤에 알리는 순서 → 같은 틀(small에서 갈림)
+dk(s(14, 3, "Let's do a small reposition"), 1, ('살짝 자세를 바꾸고 온몸을 다시 확인할게요.', '살짝 자세를 바꾸고 마취과에 알릴게요.'),
+   '천천히 자세를 바꾸고 압력점을 다시 확인할게요.')
+# NIT order 14 줄 2 ko — 「자리를 옮기다」는 다른 데로 간다는 익은 말
+line(14, 1, "Before we shift anything there, I'll ask the surgeon.", {'ko': '거기서 뭐든 옮기기 전에 외과의에게 물을게요'})
+# LOW 15.2 빈칸 — 장면과 동떨어진 replace·relocate·restock → 기록 쪽의 틀린 말(정답 칸 그대로)
+blank(s(15, 2, "I'll document this"), {'replace': 'transcribe', 'relocate': 'dictate', 'restock': 'upload'})
+# NIT order 1 줄 2·3 en(ko 그대로) — see it too의 it이 흐림, 줄 3 Then 표지
+line(1, 1, 'The outer side presses on the nerve, so please see it too.',
+     {'en': 'The outer side presses on the nerve, so please take a look too.'})
+line(1, 2, "Then we'll pad that side together before we begin.", {'en': "We'll pad that side together before we begin."})
+# 범위 밖 메모 — 「오답 하나는 정답 길이 이하」(리뷰어 값 0.2①, 메인 값으로 줄임)
+dk(s(0, 2, 'Make sure the arm'), 0, '난간은 수술대 옆에 길게 달린 쇠막대예요.', '난간은 수술대 옆에 달린 쇠막대예요.')
 
 dump(d, P)
 raw = io.open(P, encoding='utf-8').read()
