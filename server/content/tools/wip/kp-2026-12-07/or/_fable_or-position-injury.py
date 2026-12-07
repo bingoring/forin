@@ -84,8 +84,11 @@ def nu(i, kind):
     return n[0]
 
 
-def line(oi, li, old_en, new):
+def line(oi, li, old_en, new, later=()):
+    """later: 뒤 단계(_owner_or-position-injury.py)가 다시 바꾼 최종 en — 다시 돌릴 때 그대로 둔다."""
     l = S[oi]['order']['lines'][li]
+    if l['en'] in later:
+        return
     if l['en'] == new.get('en', old_en) and all(l.get(k) == v for k, v in new.items()):
         return
     assert l['en'] in (old_en, new.get('en', old_en)), (oi, li, l['en'])
@@ -351,7 +354,8 @@ line(14, 1, "Before we shift anything there, I'll ask the surgeon.", {'ko': '거
 blank(s(15, 2, "I'll document this"), {'replace': 'transcribe', 'relocate': 'dictate', 'restock': 'upload'})
 # NIT order 1 줄 2·3 en(ko 그대로) — see it too의 it이 흐림, 줄 3 Then 표지
 line(1, 1, 'The outer side presses on the nerve, so please see it too.',
-     {'en': 'The outer side presses on the nerve, so please take a look too.'})
+     {'en': 'The outer side presses on the nerve, so please take a look too.'},
+     later=('The nerve runs along the outer side, so please take a look too.',))  # 오너 결정 1.0 연쇄(_owner)
 line(1, 2, "Then we'll pad that side together before we begin.", {'en': "We'll pad that side together before we begin."})
 # 범위 밖 메모 — 「오답 하나는 정답 길이 이하」(리뷰어 값 0.2①, 메인 값으로 줄임)
 dk(s(0, 2, 'Make sure the arm'), 0, '난간은 수술대 옆에 길게 달린 쇠막대예요.', '난간은 수술대 옆에 달린 쇠막대예요.')
