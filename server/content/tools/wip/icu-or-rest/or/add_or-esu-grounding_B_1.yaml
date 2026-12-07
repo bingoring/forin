@@ -1,0 +1,48 @@
+- sit: 0
+  rows:
+    - {en: "Pick a spot with good muscle, like the thigh.", tag: "부위 고르기", icon: pushpin, why: "Pick이 명령형이라 곧바로 행동을 말하고, like the thigh가 근육 좋은 자리의 예를 하나 들어 줘요.", decoy: "with good circulation", dk: ["근육이 좋은 자리를 고를 수 있게 시트를 걷어 주세요.", "허벅지처럼 근육이 좋은 자리를 알려 주세요."], kd: "pv", ans: "muscle", wr: ["fat", "bone", "hair"]}
+    - {en: "Skin needs to be clean and dry first.", tag: "피부 준비", icon: bandage, why: "needs to be는 권하는 정도가 아니라 필수 조건이고, first가 패드를 붙이기 전이라는 순서를 알려 줘요.", decoy: "warm and soft", dk: ["패드는 포장을 뜯고 바로 붙여야 합니다.", "접지 패드는 일회용으로 써야 합니다."], kd: "ff", ans: "dry", wr: ["wet", "oily", "cold"], reason: "상태 판정 문장 - 피부 조건을 바꾸거나 빼면 젖은 피부를 안심시킴"}
+    - {en: "Keep it close to the surgical site but not over bone.", tag: "금지 부위", icon: shield, why: "but이 앞의 가까이 두기와 뒤의 뼈 위는 안 된다는 조건을 맞세워 한 문장에 담아요.", decoy: "over the drapes", dk: ["접지 패드 전선은 몸 아래에 깔리지 않게 두세요.", "패드 전선은 금속 기구에 감지 말고 두세요."], kd: "aa", ans: "bone", wr: ["muscle", "drapes", "wires"]}
+    - {en: "Let's place the grounding pad here.", tag: "패드 부착", icon: pushpin, why: "Let's place는 제안 꼴이라 동료와 함께 하자는 부드러운 말이고, here가 손으로 짚는 자리를 알려 줘요.", decoy: "the cable clip", dk: ["접지 패드를 붙일 자리를 여기에 표시할게요.", "접지 패드 포장을 여기에서 뜯을게요."], kd: "pp", ans: "place", wr: ["trim", "fold", "tape"]}
+    - {en: "The whole pad has to touch the skin.", tag: "밀착 기준", icon: check, why: "has to는 선택이 아니라 필수 조건이고, whole이 일부만 닿아서는 안 된다고 못 박아요.", decoy: "the cable", dk: ["패드 전체가 보이게 이불을 걷어 주세요.", "패드 젤이 마르지 않았는지 봐 주세요."], kd: "pa", ans: "whole", wr: ["wet", "small", "folded"]}
+    - {en: "Muscle carries the current well.", tag: "근육 이유", icon: bulb, why: "Muscle을 주어로 앞세워 왜 근육 자리인가의 이유를 한 문장으로 주고, well이 끝에서 정도를 보태요.", decoy: "the signal", dk: ["근육은 전류를 잘 가둬 둡니다.", "근육은 전류를 한쪽으로만 보냅니다."], kd: "aa", ans: "carries", wr: ["blocks", "stores", "traps"]}
+  order:
+    ko: "접지 패드 부착 4문장 순서"
+    why: "근육 좋은 자리를 먼저 고르고, 그 자리 피부를 준비한 뒤 붙이고, 마지막에 가장자리가 붙었는지 손으로 확인해요."
+  lines:
+    - ["Let's pick a spot with good muscle near the site.", pushpin, "수술 부위 가까운 근육 좋은 자리를 고릅시다", "부위"]
+    - ["Make sure the skin there is clean and dry.", check, "그 자리 피부가 깨끗하고 마른지 확인하세요", "피부"]
+    - ["Place the pad flat on that skin.", bandage, "그 피부에 패드를 평평하게 붙이세요", "부착"]
+    - ["Run your hand around its edges to check for lifting.", magnify, "가장자리를 손으로 훑어 들뜸을 확인하세요", "밀착"]
+- sit: 1
+  rows:
+    - {en: "What settings do you want for cut and coag?", tag: "설정 묻기", icon: speech, why: "What settings ...?는 열린 질문이라 예·아니오가 아니라 값이 대답으로 돌아와요.", decoy: "did you use", dk: ["절개와 응고 설정값을 적어 주시겠어요?", "절개와 응고 설정을 화면에 띄워 주시겠어요?"], kd: "qq", ans: "settings", wr: ["pads", "alarms", "cables"]}
+    - {en: "I'll set it and read it back to you.", tag: "복창 약속", icon: speech, why: "read it back은 설정한 값을 소리 내어 되읽는 복창이라, 잘못 알아들은 것을 바로 잡을 수 있어요.", decoy: "and show it", dk: ["출력 설정은 집도의가 정한 값을 따라요.", "복창은 집도의가 말한 수치를 맞춰 보는 방법이에요."], kd: "ff", ans: "set", wr: ["clear", "print", "lock"], reason: "복창 문장 - 복창을 빼거나 값을 바꾸면 설정 오류를 못 잡음, 복창 동사를 남기면 정답 둘"}
+    - {en: "Lowest effective setting keeps the patient safer.", tag: "낮은 출력", icon: gear, why: "Lowest effective에서 effective가 효과가 나는 범위 안에서라는 하한을 붙여, 무조건 낮추라는 뜻이 아님을 알려 줘요.", decoy: "the surgeon", dk: ["효과가 있는 한 가장 낮은 설정이 연기를 덜 만들어 냅니다.", "효과가 있는 한 가장 낮은 설정이 전극 끝을 덜 달궈 줍니다."], kd: "aa", ans: "effective", wr: ["standard", "visible", "default"]}
+    - {en: "Let's confirm the cut and coag settings with the surgeon before we start.", tag: "설정 확인", icon: check, why: "Let's로 함께 하자는 제안 꼴이라 혼자 정하지 않고 맞춰 본다는 태도가 담기고, before we start가 시점을 못 박아요.", decoy: "on the screen", dk: ["집도의와 절개·응고 설정을 확인할 수 있게 기기를 켭시다.", "절개·응고 설정은 시작 전에 집도의가 정합니다."], kd: "pf", ans: "before", wr: ["after", "once", "until"]}
+    - {en: "We'll use the lowest setting that still works.", tag: "최소 출력", icon: gear, why: "that still works가 lowest를 제한해서, 일이 되는 범위의 맨 아래라는 뜻을 만들어요.", decoy: "that we saw earlier", dk: ["효과가 약하면 패드와 케이블을 먼저 볼게요.", "그래도 작동하는 가장 낮은 설정을 화면에 띄울게요."], kd: "ap", ans: "lowest", wr: ["highest", "usual", "default"]}
+    - {en: "I heard forty for cut and thirty for coag.", tag: "수치 복창", icon: speech, why: "I heard로 들은 값을 그대로 돌려줘서, 상대가 틀린 곳을 바로 바로잡을 수 있게 해요.", decoy: "I asked for", dk: ["절개는 40, 응고는 30으로 적었어요.", "절개는 40, 응고는 30으로 표시했어요."], kd: "vv", ans: "heard", wr: ["set", "saw", "wrote"]}
+  order:
+    ko: "출력 설정 확인 4문장 순서"
+    why: "설정을 먼저 묻고, 설정한 값을 복창하고, 맞게 들었는지 확인받은 뒤, 효과가 나는 가장 낮은 출력으로 가요."
+  lines:
+    - ["What settings do you want for cut and coag?", speech, "절개와 응고 설정을 어떻게 원하세요?", "질문"]
+    - ["I'll set it and read the numbers back to you.", gear, "설정하고 수치를 다시 읽어 드릴게요", "복창"]
+    - ["Did I read that back correctly?", check, "제가 맞게 읽었나요?", "확인"]
+    - ["With that confirmed, we'll use the lowest setting that still works.", shield, "확인됐으니 그래도 작동하는 가장 낮은 설정을 쓸게요", "최소 출력"]
+- sit: 2
+  rows:
+    - {en: "Check that all edges are flat with no lifting.", tag: "가장자리", icon: magnify, why: "all edges와 no lifting을 한 문장에 두어, 어디를 무엇으로 확인하는지 대상과 기준을 같이 말해요.", decoy: "that all wires", dk: ["가장자리가 다 보이게 드레이프를 걷어 주세요.", "패드 젤이 마르면 접촉이 나빠져요."], kd: "pf", ans: "flat", wr: ["loose", "wet", "wrinkled"]}
+    - {en: "No gaps, or you risk a burn.", tag: "틈 위험", icon: siren, why: "No gaps를 먼저 말하고 or you risk로 어길 때의 결과를 잇는 경고 짜임이에요.", decoy: "or you'll see", dk: ["틈이 있으면 접촉 경보가 울릴 수 있어요.", "틈이 있으면 패드 교체가 필요할 수 있어요."], kd: "aa", ans: "burn", wr: ["delay", "leak", "fault"]}
+    - {en: "The whole pad should contact the skin evenly.", tag: "고른 접촉", icon: check, why: "should는 단정 대신 기준을 제시하는 말이고, evenly가 전체가 같은 정도로 닿아야 함을 보태요.", decoy: "the sheet", dk: ["패드 전체가 고르게 닿도록 몸을 반듯하게 눕혀요.", "패드 크기는 환자 체격에 맞아야 해요."], kd: "pf", ans: "evenly", wr: ["partly", "loosely", "briefly"]}
+    - {en: "Run your hand around the pad edge to check for lifting.", tag: "손으로 확인", icon: magnify, why: "Run your hand around는 눈으로만 보지 말고 손끝으로 훑으라는 방법을 구체적으로 알려 줘요.", decoy: "over the drape", dk: ["패드 가장자리를 손으로 훑을 수 있게 드레이프를 걷으세요.", "패드 가장자리는 몸을 돌리면 들뜨기 쉬워요."], kd: "pf", ans: "edge", wr: ["center", "label", "cable"]}
+    - {en: "Even a small gap can cause a burn.", tag: "작은 틈", icon: siren, why: "Even이 크지 않아도라는 뜻을 더해, 작은 틈이라고 가볍게 넘기지 말라는 경고가 돼요.", decoy: "can hide", dk: ["작은 주름도 화상을 일으킬 수 있어요.", "작은 틈도 경보를 울릴 수 있어요."], kd: "aa", ans: "cause", wr: ["stop", "treat", "relieve"]}
+    - {en: "Feel for any lifted corner before we start.", tag: "시작 전 점검", icon: check, why: "Feel for는 눈보다 손으로 더듬어 찾는 감각 동사라 눈에 안 띄는 들뜸까지 찾고, before we start가 시점이에요.", decoy: "for any loose cable", dk: ["들뜬 모서리가 있으면 새 패드로 바꿔요.", "들뜬 모서리가 있는지 느껴 볼 수 있게 시트를 펴요."], kd: "fp", ans: "corner", wr: ["label", "tube", "wheel"]}
+  order:
+    ko: "패드 밀착 확인 4문장 순서"
+    why: "손으로 가장자리를 훑고, 들뜬 모서리를 찾고, 모든 모서리를 확인한 뒤, 전체가 고르게 닿는다고 알려요."
+  lines:
+    - ["Run your hand around the pad edge.", magnify, "패드 가장자리를 손으로 훑으세요", "훑기"]
+    - ["Feel for any lifted corner as you go around it.", check, "돌면서 들뜬 모서리가 없는지 느껴 보세요", "촉감"]
+    - ["With every corner checked, confirm all edges are flat.", bandage, "모든 모서리를 봤으면 가장자리가 평평한지 확인하세요", "확인"]
+    - ["Tell me when the whole pad contacts the skin evenly.", speech, "패드 전체가 피부에 고르게 닿으면 알려 주세요", "보고"]

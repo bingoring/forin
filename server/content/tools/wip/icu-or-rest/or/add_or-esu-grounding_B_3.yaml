@@ -1,0 +1,112 @@
+- sit: 8
+  rows:
+    - {en: "The evacuator nozzle needs to be right at the tip.", tag: "바로 옆", icon: pushpin, why: "needs to be는 선택이 아니라 필수 요건이고, right at이 바로 그 자리로 거리를 가장 좁혀요.", decoy: "the wall", dk: ["배출기 필터는 가득 차면 교체해야 합니다.", "배출기 호스는 꼬이지 않아야 합니다."], kd: "ff", ans: "tip", wr: ["wall", "foot", "door"], reason: "위치 요건 문장 - 거리나 위치를 바꾸면 연기를 놓침"}
+    - {en: "Bump up the suction so we capture the plume.", tag: "흡입력 올리기", icon: gear, why: "Bump up은 조금 올리다의 가벼운 구동사라 크게 바꾸지 않고 한 단계 높이는 느낌이에요. so we capture the plume이 올리는 이유예요.", decoy: "so we measure", dk: ["연기를 포집할 수 있게 흡입력 조절 노브를 찾으세요.", "연기를 포집하도록 배출기 필터 상태를 확인하세요."], kd: "pa", ans: "suction", wr: ["volume", "light", "heat"]}
+    - {en: "Nobody should be inhaling this smoke.", tag: "연기 금지", icon: siren, why: "should be inhaling은 진행형이라 지금 이 순간에도 마시지 않아야 한다는 느낌이고, Nobody가 예외 없이를 뜻해요.", decoy: "should be watching", dk: ["이 연기는 소작할 때마다 올라옵니다.", "연기가 짙으면 시야도 가려집니다."], kd: "ff", ans: "inhaling", wr: ["watching", "touching", "moving"], reason: "금지 판정 문장 - 마시지 않아야 한다는 판정을 바꾸면 흡입 노출을 부추김"}
+    - {en: "Let's tighten up smoke capture at the source.", tag: "포집 강화", icon: gear, why: "tighten up은 느슨한 것을 조이다에서 온 말이라 이미 하던 일을 더 확실하게 다잡자는 뜻이고, at the source가 어디서 하는지 정해요.", decoy: "at the table", dk: ["발생원에서 연기 포집을 더 확실하게 할 수 있게 위치를 봅시다.", "연기는 발생원에서 가장 짙습니다."], kd: "pf", ans: "source", wr: ["table", "door", "edge"]}
+    - {en: "The plume is drifting toward the team.", tag: "상태 보고", icon: siren, why: "is drifting의 진행형이 지금 연기가 움직이는 중이라는 현재 상황을 알려 주고, toward the team이 방향이에요.", decoy: "toward the door", dk: ["연기가 환자 쪽으로 흘러가고 있습니다.", "연기가 집도의 쪽으로 흘러가고 있습니다."], kd: "aa", ans: "drifting", wr: ["falling", "shrinking", "resting"]}
+    - {en: "Move the nozzle closer so nobody breathes the smoke.", tag: "흡인구 이동", icon: pushpin, why: "closer로 거리를 줄이라고 방향을 분명히 하고, so nobody breathes the smoke로 이유를 붙여요.", decoy: "so nobody hears", dk: ["아무도 연기를 마시지 않도록 흡인구를 옮길 자리를 먼저 보세요.", "아무도 연기를 마시지 않도록 흡입력을 점검하세요."], kd: "pa", ans: "closer", wr: ["higher", "wider", "slower"]}
+  order:
+    ko: "소작 연기 흡입 저감 4문장 순서"
+    why: "연기가 팀 쪽으로 간다고 먼저 알리고, 발생원 포집을 다잡자고 하고, 흡인구를 가까이 옮기고, 흡입력까지 올려 나머지를 잡아요."
+  lines:
+    - ["The plume is drifting toward the team.", siren, "연기가 팀 쪽으로 흘러가고 있어요", "상황"]
+    - ["Let's tighten up smoke capture at the source.", gear, "발생원에서 연기 포집을 더 확실하게 합시다", "제안"]
+    - ["Move the nozzle closer so nobody breathes it.", pushpin, "아무도 마시지 않도록 흡인구를 더 가까이 옮기세요", "이동"]
+    - ["With the nozzle there, bump up the suction so we capture the rest.", gear, "그 자리에서 흡입력을 높여 나머지도 포집하세요", "보강"]
+- sit: 9
+  rows:
+    - {en: "An adult pad on a child concentrates the current.", tag: "크기 위험", icon: baby, why: "An adult pad on a child 전체가 주어이고, 동사 concentrates 하나로 결과를 말해요.", decoy: "on a cart", dk: ["소아용 패드는 크기가 작게 만들어져 있습니다.", "패드 크기는 제조사 사용 설명서에 따릅니다."], kd: "ff", ans: "concentrates", wr: ["delays", "cools", "records"], reason: "위험 판정 문장 - 패드 종류나 결과를 바꾸면 소아에게 성인용 패드를 허용"}
+    - {en: "Match the pad to the patient's weight range.", tag: "체중 맞춤", icon: check, why: "Match A to B 틀로 패드를 환자 몸에 맞추라는 방향을 분명히 하고, weight range는 정확한 값이 아니라 범위예요.", decoy: "room number", dk: ["체중 범위에 맞는 패드를 고를 수 있게 포장 라벨을 읽으세요.", "패드 유통기한은 포장에 적혀 있어요."], kd: "pf", ans: "weight", wr: ["height", "age", "room"]}
+    - {en: "Confirm full skin contact on smaller anatomy.", tag: "밀착 확인", icon: check, why: "Confirm은 한 번 보는 것보다 확실히 해 두라는 동사이고, on smaller anatomy가 작은 부위일수록 더 신경 쓰라는 범위를 붙여요.", decoy: "on the label", dk: ["작은 부위에도 완전 밀착을 확인할 수 있게 불을 밝히세요.", "작은 부위일수록 패드 가장자리가 들뜨기 쉬워요."], kd: "pf", ans: "full", wr: ["light", "brief", "slight"]}
+    - {en: "This is a pediatric case, so we need the correctly sized child pad.", tag: "소아 패드", icon: baby, why: "This is a pediatric case가 이유를, so we need가 그 결과를 이어요. correctly sized는 정확히 맞는 크기를 한 덩어리로 말해요.", decoy: "child gown", dk: ["소아 환자이니 크기가 맞는 소아용 마스크가 필요합니다.", "소아 환자이니 소아용 패드가 있는지 먼저 확인합니다."], kd: "ap", ans: "pediatric", wr: ["complex", "routine", "long"]}
+    - {en: "Let's confirm the whole pad contacts her skin.", tag: "전체 밀착", icon: check, why: "Let's confirm으로 같이 확인하자는 제안을 하고, the whole pad가 일부가 아니라 전체가 대상임을 못 박아요.", decoy: "contacts her bed", dk: ["패드 전체가 피부에 닿는지 확인할 수 있게 담요를 걷읍시다.", "패드는 몸이 움직이면 밀릴 수 있습니다."], kd: "pf", ans: "whole", wr: ["wet", "small", "folded"]}
+    - {en: "Check her weight range before you grab a pad.", tag: "집기 전 확인", icon: check, why: "before you grab a pad가 패드를 손에 쥐기 전이라는 시점을 정해, 크기를 먼저 보고 고르는 순서를 만들어요.", decoy: "a tray", dk: ["패드를 집기 전에 체중 범위를 확인할 수 있게 차트를 여세요.", "체중 범위는 포장 겉면에 표시돼 있어요."], kd: "pf", ans: "grab", wr: ["open", "hang", "tape"]}
+  order:
+    ko: "소아 접지 패드 크기 4문장 순서"
+    why: "소아 환자임을 먼저 말하고, 패드를 집기 전에 체중 범위를 보고, 그 범위에 맞는 패드를 고른 뒤, 붙인 다음 밀착을 확인해요."
+  lines:
+    - ["This is a pediatric case, so we need the correctly sized child pad.", baby, "소아 환자이니 크기가 맞는 소아용 패드가 필요합니다", "상황"]
+    - ["Check her weight range before you grab a pad.", check, "패드를 집기 전에 체중 범위를 확인하세요", "확인"]
+    - ["Match the pad to that range.", pushpin, "그 범위에 맞는 패드를 고르세요", "선택"]
+    - ["Confirm full skin contact on her smaller anatomy.", bandage, "작은 부위에도 완전 밀착을 확인하세요", "밀착"]
+- sit: 10
+  rows:
+    - {en: "Wet skin under the pad can cause a burn.", tag: "젖은 피부", icon: siren, why: "Wet skin under the pad가 위험한 조건이고 can cause a burn이 가능한 결과예요. can은 반드시가 아니라 가능성을 말해요.", decoy: "a rash", dk: ["패드 아래 젖은 피부는 패드를 들뜨게 할 수 있습니다.", "패드 아래 젖은 피부는 접촉 경보를 울릴 수 있습니다."], kd: "aa", ans: "Wet", wr: ["Dry", "Pale", "Thin"]}
+    - {en: "Wick away any pooled prep before we drape.", tag: "고임 제거", icon: check, why: "Wick away는 심지처럼 빨아들여 없애다라는 구동사라 문지르지 않고 흡수시켜 걷어 내는 방법을 말해요. any는 하나도 남기지 말라는 뉘앙스예요.", decoy: "before we gown", dk: ["드레이프를 덮기 전에 고인 소독제를 흡수시킬 거즈를 펴 두세요.", "드레이프를 덮기 전에 소독제 병을 멀리 치워 두세요."], kd: "pa", ans: "Wick", wr: ["Spray", "Pour", "Sweep"]}
+    - {en: "Let the alcohol prep dry fully first.", tag: "충분히 말리기", icon: calendar, why: "Let은 사역 구조라 소독제가 스스로 마르게 놔두라는 뜻이고, fully는 겉만이 아니라 끝까지를 말해요.", decoy: "soak in", dk: ["알코올 소독제가 마르도록 드레이프를 잠시 걷어 두세요.", "알코올 소독제 병을 먼저 멀리 치우세요."], kd: "pa", ans: "fully", wr: ["partly", "briefly", "slowly"]}
+    - {en: "Let's make sure no prep solution pooled under the pad.", tag: "고임 확인", icon: check, why: "make sure는 틀림없이 하도록 확인하다라는 뜻이라 한 번 훑는 것보다 확실히 하자는 느낌이고, pooled는 이미 일어난 일이라 과거형이에요.", decoy: "under the sheet", dk: ["패드 아래 소독액이 고이지 않았는지 보게 조명을 켭시다.", "소독액은 낮은 곳으로 흘러 고입니다."], kd: "pf", ans: "under", wr: ["beside", "above", "behind"]}
+    - {en: "Give the prep enough time to dry before we drape.", tag: "건조 시간", icon: calendar, why: "enough time to dry에서 enough가 짧게 넘기지 말라는 기준이에요. 필요한 시간은 제품 사용 설명서를 따라요.", decoy: "to cool", dk: ["드레이프를 덮기 전에 소독제가 마를 시간을 충분히 주려고 드레이프를 잠시 걷어 두세요.", "소독제마다 마르는 시간이 달라요."], kd: "pf", ans: "enough", wr: ["little", "no", "limited"]}
+    - {en: "Check that the drapes are dry too.", tag: "드레이프 건조", icon: check, why: "too가 앞에서 말한 피부와 소독제에 이어 드레이프도 같은 조건이라는 점을 덧붙여요.", decoy: "are tight too", dk: ["드레이프도 말랐는지 확인할 수 있게 불빛 아래에서 보세요.", "드레이프가 젖으면 교체해야 해요."], kd: "pf", ans: "dry", wr: ["flat", "folded", "open"]}
+  order:
+    ko: "습기·소독액 화상 예방 4문장 순서"
+    why: "고인 소독제를 먼저 걷어 내고, 충분히 말리고, 드레이프도 말랐는지 확인한 뒤에야 덮을 수 있어요."
+  lines:
+    - ["Wick away any pooled prep before we drape.", check, "드레이프를 덮기 전에 고인 소독제를 흡수시켜 제거하세요", "고임"]
+    - ["After that, let the alcohol prep dry fully.", calendar, "그다음 알코올 소독제를 완전히 말리세요", "건조"]
+    - ["Once it's dry, check that the drapes are dry before we drape.", magnify, "마르면 덮기 전에 드레이프도 말랐는지 확인하세요", "점검"]
+    - ["Only then do we drape.", shield, "그제야 드레이프를 덮어요", "덮기"]
+- sit: 11
+  rows:
+    - {en: "Bipolar keeps the current between the tips.", tag: "양극 원리", icon: gear, why: "keeps ... between the tips는 전류가 새지 않고 두 끝 사이에 머문다는 뜻이에요.", decoy: "between the pads", dk: ["양극 집게는 끝이 두 갈래입니다.", "양극은 주로 섬세한 조직에 씁니다."], kd: "ff", ans: "tips", wr: ["pads", "hands", "rooms"], reason: "원리 판정 문장 - 전류가 머무는 곳을 바꾸면 틀린 원리를 가르침"}
+    - {en: "Monopolar needs a return pad, bipolar doesn't.", tag: "패드 필요", icon: check, why: "needs와 doesn't를 쉼표로 맞세워 단극과 양극의 차이를 한 문장에 나란히 놓아요.", decoy: "a heat pad,", dk: ["단극은 전류가 환자 몸을 지나갑니다.", "양극 집게는 끝 두 개로 조직을 잡습니다."], kd: "ff", ans: "return", wr: ["heat", "foam", "paper"], reason: "원리 판정 문장 - 패드 필요 여부를 바꾸면 접지 패드를 빠뜨리거나 잘못 붙임"}
+    - {en: "Near a pacemaker, bipolar is safer.", tag: "심박동기", icon: shield, why: "Near a pacemaker가 조건을 문장 앞에 먼저 놓아 어떤 상황의 판단인지 밝히고, safer는 단극보다 낫다는 비교예요.", decoy: "is quieter", dk: ["심박동기가 있으면 장치 종류를 먼저 확인합니다.", "심박동기 환자는 심전도를 계속 봅니다."], kd: "ff", ans: "safer", wr: ["faster", "louder", "slower"], reason: "안전 판정 문장 - 어느 쪽이 안전한지를 바꾸면 단극을 부추김"}
+    - {en: "For this delicate tissue, let's set up bipolar instead of monopolar.", tag: "모드 선택", icon: gear, why: "instead of로 고르지 않을 쪽을 함께 밝혀 단극 대신 양극이라는 선택을 한 문장에 담고, For this delicate tissue가 이유를 앞에서 줘요.", decoy: "instead of suction", dk: ["섬세한 조직이니 단극 대신 양극을 쓸 수 있게 코드를 확인합시다.", "섬세한 조직이니 단극 대신 양극을 쓸 수 있는지 물어봅시다."], kd: "pq", ans: "delicate", wr: ["thick", "dense", "scarred"]}
+    - {en: "Bipolar doesn't need a return pad at all.", tag: "패드 불필요", icon: check, why: "at all은 조금도라는 강조예요. 양극은 전류가 집게 끝 사이에서 돌아와서 접지 패드가 필요 없어요.", decoy: "a fresh pad", dk: ["양극은 집게 끝 사이로 전류가 흐릅니다.", "양극 코드는 전용 소켓에 꽂습니다."], kd: "ff", ans: "need", wr: ["touch", "hold", "wear"], reason: "원리 판정 문장 - 패드 필요 여부를 바꾸면 틀린 안내가 됨"}
+    - {en: "Let's choose the mode that fits this tissue.", tag: "모드 고르기", icon: gear, why: "Let's choose는 같이 정하자는 제안이고, that fits this tissue가 mode를 꾸며 기준을 줘요. 어떤 모드인지는 말하지 않고 기준만 말해요.", decoy: "this cable", dk: ["이 조직에 맞는 모드를 고를 수 있게 설정 화면을 엽시다.", "단극과 양극 표시는 기기마다 다릅니다."], kd: "pf", ans: "fits", wr: ["heals", "hurts", "stains"]}
+  order:
+    ko: "단극·양극 선택 4문장 순서"
+    why: "조직에 맞는 모드를 고르자고 먼저 말하고, 섬세한 조직이라 양극을 정하고, 양극은 접지 패드가 필요 없다는 점을 알리고, 그래서 패드를 생략해요."
+  lines:
+    - ["Let's choose the mode that fits this tissue.", gear, "이 조직에 맞는 모드를 고릅시다", "선택"]
+    - ["For this delicate tissue, let's set up bipolar instead of monopolar.", check, "섬세한 조직이니 단극 대신 양극을 준비합시다", "결정"]
+    - ["Bipolar doesn't need a return pad at all.", bulb, "양극은 접지 패드가 아예 필요 없습니다", "이유"]
+    - ["So we can leave the pad out this time.", pushpin, "그러니 이번에는 패드를 생략할 수 있어요", "결과"]
+- sit: 12
+  rows:
+    - {en: "That alarm means the pad contact is poor.", tag: "알람 뜻", icon: bell, why: "That alarm means ...는 소리의 뜻을 풀어 주는 설명 틀이고, poor는 접촉이 부족하다는 상태를 말해요.", decoy: "the battery", dk: ["그 알람은 소작기 화면에 함께 표시됩니다.", "패드 접촉 알람은 기기가 스스로 감지합니다."], kd: "ff", ans: "poor", wr: ["strong", "wet", "slow"], reason: "알람 해석 문장 - 알람의 뜻을 바꾸면 접촉 불량을 놓침"}
+    - {en: "Check for a lifted edge or a loose cable.", tag: "원인 찾기", icon: magnify, why: "Check for a ... or a ...는 확인할 후보를 or로 나열해 하나만 보지 말고 둘 다 보라는 뜻이에요.", decoy: "or a spare cable", dk: ["들뜬 가장자리나 헐거운 케이블이 있는지 확인할 수 있게 패드 쪽을 비춰 주세요.", "알람이 울리는 동안 화면에 뜨는 메시지를 읽으세요."], kd: "pa", ans: "lifted", wr: ["clean", "flat", "thin"]}
+    - {en: "Don't reactivate until we clear the fault.", tag: "재작동 금지", icon: siren, why: "Don't ... until은 할 때까지 하지 마라는 틀로, 조건이 풀리기 전의 금지를 말해요. fault를 해결해야 금지가 풀려요.", decoy: "the screen", dk: ["결함을 찾는 동안 알람 소리를 줄여 두지 마세요.", "결함을 해결할 때까지 알람 메시지를 지우지 마세요."], kd: "aa", ans: "reactivate", wr: ["unplug", "reset", "replace"]}
+    - {en: "The unit's throwing a pad contact alarm, let's find the fault.", tag: "결함 찾기", icon: magnify, why: "throwing은 알람을 던지듯 울린다는 구어 표현이고, let's find the fault가 곧바로 할 일을 같이 하자고 말해요.", decoy: "a power alarm,", dk: ["기기가 패드 접촉 알람을 울리니 결함을 찾을 수 있게 화면 메시지를 읽읍시다.", "패드 접촉 알람은 소리와 불빛으로 알립니다."], kd: "pf", ans: "throwing", wr: ["pulling", "hiding", "filling"]}
+    - {en: "Once we fix it, we can reactivate safely.", tag: "재작동 조건", icon: check, why: "Once we fix it가 조건이 풀리는 순간을 말하고, we can reactivate safely가 그때 허락되는 일이에요. safely가 허락의 이유예요.", decoy: "we can restock", dk: ["고치고 나면 화면 메시지를 닫을 수 있습니다.", "고치고 나면 새 패드를 뜯을 수 있습니다."], kd: "aa", ans: "safely", wr: ["quickly", "quietly", "twice"]}
+    - {en: "Let's check the cable connection first.", tag: "케이블 점검", icon: gear, why: "first가 여러 원인 중 손쉬운 것부터 순서를 정해요. Let's check는 같이 보자는 제안이에요.", decoy: "the cable holder", dk: ["먼저 케이블 연결을 확인할 수 있게 선을 풀어 봅시다.", "케이블은 전용 소켓에만 맞습니다."], kd: "pf", ans: "connection", wr: ["length", "color", "brand"]}
+  order:
+    ko: "오류 알람 대응 4문장 순서"
+    why: "알람을 알리고, 결함을 풀기 전에는 다시 켜지 않기로 하고, 원인을 찾은 뒤, 고쳐야 안전하게 다시 켜요."
+  lines:
+    - ["The unit's throwing a pad contact alarm.", bell, "기기가 패드 접촉 알람을 울리고 있어요", "알람"]
+    - ["Don't reactivate until we clear the fault.", siren, "결함을 해결할 때까지 재작동하지 마세요", "금지"]
+    - ["Check for a lifted edge or a loose cable to find it.", magnify, "그걸 찾으려면 들뜬 가장자리나 헐거운 케이블을 확인하세요", "원인"]
+    - ["Once we fix it, we can reactivate safely.", check, "고치고 나면 안전하게 다시 작동시킬 수 있어요", "재개"]
+- sit: 13
+  rows:
+    - {en: "Clip, don't shave, to avoid nicks.", tag: "털 정리", icon: check, why: "Clip, don't shave는 할 것과 하지 말 것을 쉼표로 나란히 놓아 대비를 만들고, to avoid nicks가 이유예요.", decoy: "don't rub,", dk: ["상처를 피하도록 클리핑하기 전에 클리퍼 날을 확인하세요.", "체모는 패드가 붙는 면을 줄입니다."], kd: "pf", ans: "shave", wr: ["scrub", "pluck", "scratch"]}
+    - {en: "Wipe off lotion or moisture first.", tag: "닦아 내기", icon: check, why: "Wipe off는 표면에 붙은 것을 닦아 떼어 내는 구동사이고, lotion or moisture는 두 가지를 or로 나열해요. first가 순서예요.", decoy: "dust or lint", dk: ["먼저 로션이나 습기를 닦아 낼 수 있게 거즈를 펴세요.", "로션은 패드의 접착을 방해해요."], kd: "pf", ans: "moisture", wr: ["dust", "lint", "ink"]}
+    - {en: "Good prep means good contact and no burns.", tag: "준비의 결과", icon: bulb, why: "Good prep means good contact...는 준비가 결과로 이어진다는 등식 꼴이고, good이 두 번 반복돼 준비와 접촉을 짝지어요.", decoy: "and no leaks", dk: ["좋은 소독 준비는 좋은 접촉과 깔끔한 정리를 뜻합니다.", "좋은 소독 준비는 좋은 접촉과 적은 경보를 뜻합니다."], kd: "aa", ans: "burns", wr: ["delays", "leaks", "noise"]}
+    - {en: "Let's clip the hair and wipe the site so the pad seats well.", tag: "털·피부 준비", icon: check, why: "clip과 wipe 두 동작을 and로 이어 순서대로 하자고 하고, so the pad seats well이 둘을 하는 목적이에요.", decoy: "and mark the site", dk: ["패드가 잘 안착하도록 체모를 깎을 자리를 표시합시다.", "체모를 깎고 부위를 닦을 수 있게 클리퍼와 거즈를 챙깁시다."], kd: "pp", ans: "wipe", wr: ["scrub", "paint", "wrap"]}
+    - {en: "A clean, dry site helps the pad seat evenly.", tag: "깨끗·건조", icon: check, why: "A clean, dry site가 주어이고 helps the pad seat evenly가 도움이 되는 결과예요. helps라서 이것이 유일한 조건은 아니에요.", decoy: "hand", dk: ["깨끗하고 마른 부위는 패드가 오래 붙어 있도록 돕습니다.", "깨끗하고 마른 부위는 경보가 덜 울리도록 돕습니다."], kd: "aa", ans: "dry", wr: ["warm", "soft", "pale"]}
+    - {en: "Let's check the skin is ready before we apply it.", tag: "붙이기 전 확인", icon: check, why: "before we apply it가 확인을 마쳐야 하는 때를 못 박고, skin is ready는 준비가 끝난 상태를 말해요.", decoy: "before we clean it", dk: ["부착하기 전에 피부가 준비됐는지 확인할 수 있게 장갑을 바꿉시다.", "피부 준비는 패드를 붙이기 전에 끝냅니다."], kd: "pf", ans: "ready", wr: ["red", "tight", "new"]}
+  order:
+    ko: "부착면 피부 준비 4문장 순서"
+    why: "털을 먼저 깎고, 로션과 습기를 닦아 낸 뒤, 피부가 준비됐는지 확인하고, 좋은 준비가 좋은 접촉으로 이어진다고 닫아요."
+  lines:
+    - ["Clip, don't shave, to avoid nicks.", check, "상처를 피하려면 면도 말고 클리핑하세요", "털"]
+    - ["After that, wipe off lotion or moisture.", bandage, "그다음 로션이나 습기를 닦아 내세요", "닦기"]
+    - ["Check that the skin is clean and dry before we apply the pad.", magnify, "패드를 붙이기 전에 피부가 깨끗하고 마른지 확인하세요", "확인"]
+    - ["Good prep means good contact and no burns.", bulb, "좋은 준비는 좋은 접촉과 화상 없음을 뜻해요", "결과"]
+- sit: 14
+  rows:
+    - {en: "After repositioning, always recheck the pad.", tag: "체위 후 확인", icon: redo, why: "After repositioning이 때를 앞에 놓은 부사구이고 always가 예외 없이를 강조해요. re-가 이미 한 번 한 것을 다시라는 뜻이에요.", decoy: "After charting,", dk: ["체위를 바꿀 때 패드가 눌리지 않게 손으로 받쳐 주세요.", "체위를 바꾸면 패드가 밀릴 수 있어요."], kd: "pf", ans: "recheck", wr: ["relabel", "resize", "restock"]}
+    - {en: "Feel for any edge that lifted during the move.", tag: "들뜸 확인", icon: magnify, why: "Feel for는 손으로 더듬어 찾는 감각 동사이고, that lifted during the move가 어떤 가장자리인지 때와 함께 좁혀요.", decoy: "during the prep", dk: ["옮기는 동안 들뜬 가장자리가 없는지 느껴 볼 수 있게 담요를 걷어 주세요.", "옮기는 동안 패드 선이 당겨질 수 있어요."], kd: "pf", ans: "lifted", wr: ["cooled", "faded", "shrank"]}
+    - {en: "If it shifted, we replace it, not press it back.", tag: "교체 원칙", icon: redo, why: "If it shifted로 조건을 먼저 말하고, replace it과 not press it back을 나란히 놓아 할 일과 하지 말 일을 대비해요.", decoy: "we mark it,", dk: ["들떴다면 교체할 수 있게 새 패드를 미리 꺼내 두세요.", "들뜬 패드는 접착력이 약해져요."], kd: "pf", ans: "replace", wr: ["tape", "trim", "fold"]}
+    - {en: "We repositioned him, so let's recheck the pad hasn't shifted.", tag: "이동 후 점검", icon: redo, why: "We repositioned him이 이유가 되는 사실이고 so let's recheck가 그 결과로 할 일이에요. hasn't shifted는 지금까지 이어지는 상태를 확인하는 현재완료예요.", decoy: "so let's record", dk: ["체위를 바꿨으니 패드가 밀리지 않았는지 다시 확인할 수 있게 이불을 걷읍시다.", "체위를 바꾸면 전선이 몸 밑에 깔릴 수 있습니다."], kd: "pf", ans: "shifted", wr: ["dried", "expired", "faded"]}
+    - {en: "Don't press a lifted pad back down, replace it.", tag: "눌러 붙임 금지", icon: cross, why: "쉼표 뒤 replace it이 하지 말 일을 대신할 올바른 행동이고, press back down은 이미 들뜬 패드를 다시 눌러 붙이는 동작이에요.", decoy: "Don't rub", dk: ["들뜬 패드를 교체할 새 패드를 밀봉 상태로 꺼내 두세요.", "들뜬 패드를 교체하기 전에 피부 상태를 보세요."], kd: "pp", ans: "lifted", wr: ["wet", "torn", "used"]}
+    - {en: "Let's recheck contact after every move.", tag: "매번 재확인", icon: redo, why: "after every move가 기준 시점을 매번으로 정해요. recheck의 re-가 이미 한 번 본 것을 또 본다는 뜻이에요.", decoy: "the count", dk: ["접촉을 다시 확인할 수 있게 담요를 걷읍시다.", "옮기면 접촉이 달라질 수 있습니다."], kd: "pf", ans: "after", wr: ["before", "during", "between"]}
+  order:
+    ko: "이동 후 접촉 재확인 4문장 순서"
+    why: "체위를 바꿨으니 다시 확인하자고 하고, 들뜬 가장자리를 손으로 찾고, 들떴으면 교체하고, 옮길 때마다 되풀이하자고 닫아요."
+  lines:
+    - ["We repositioned him, so let's recheck the pad hasn't shifted.", redo, "체위를 바꿨으니 패드가 밀리지 않았는지 다시 확인합시다", "재확인"]
+    - ["Feel for any edge that lifted during the move.", magnify, "옮기는 동안 들뜬 가장자리가 없는지 느껴 보세요", "촉감"]
+    - ["If it shifted, we replace it, not press it back.", cross, "들떴다면 눌러 붙이지 말고 교체하세요", "교체"]
+    - ["Let's recheck contact again after every move.", redo, "옮길 때마다 접촉을 또 확인합시다", "반복"]
