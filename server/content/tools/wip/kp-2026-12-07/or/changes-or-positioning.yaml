@@ -468,3 +468,184 @@ changes:
   - chunks
   - words
   why: 검토 A S13+W14 — 구령을 두 사람이 맡지 않게, in line 은 w-inline 으로(W14)
+- kind: sentence
+  situation: 팔 받침대 각도
+  index: 1
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): Palm up, so the arm is in a neutral position → Palm up, with the arm in neutral alignment.(손바닥 방향과 팔 정렬을 함께 — 검토 A K1); −w-position 태그(다른 문장에 있음), +w-alignment'
+- kind: word
+  id: w-palm
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): 예문을 바꾼 문장으로'
+- kind: word-remove
+  id: w-brace
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): 9.2 문장(…no pressure on the braces)을 바꿔(K2) 어느 문장·order·nuance도 쓰지 않게 됨 — W19·W9(w-frame과 같은 ko) 해소'
+- kind: sentence
+  situation: 트렌델렌버그 안전
+  index: 2
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): Watch his shoulders — no pressure on the braces → Watch his shoulders — he shouldn''t slide toward the head.(어깨 지지대는 권장되지 않음 — 검토 A K2); −w-pressure 태그(다른 문장에 있음), −w-brace(은행에서 지움), +w-slide'
+- kind: word-remove
+  id: w-anesthesia
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): 15.2 문장(…let anesthesia know)을 바꿔(K3) 어느 문장도 태그하지 않게 됨 — W19. 대화 상대(마취과 의사)를 그 앞에서 3인칭으로 부르던 말도 함께 빠짐'
+- kind: sentence
+  situation: 체위 변경 중 활력 급강하
+  index: 2
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): I''ll grab fluids and let anesthesia know → Do you want me to grab some fluids?(수액을 쓸지는 마취과 의사가 정함 — 간호사는 묻는다, 상대를 3인칭으로 부르지 않음; 검토 A K3); −w-anesthesia(은행에서 지움)'
+- kind: word
+  id: w-grab
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): 예문을 바꾼 문장으로'
+- kind: word
+  id: w-fluid
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): 예문을 바꾼 문장으로'
+- kind: sentence
+  situation: 쇄석위 구획증후군 위험
+  index: 2
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): I''m concerned about compartment syndrome — let''s lower the legs → I''m concerned about compartment syndrome — can we lower the legs?(수술 중 다리를 내릴지는 집도의와 함께 정함 — 간호사는 묻는다; 검토 A K4); words 그대로'
+- kind: word
+  id: w-concern
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): 예문을 바꾼 문장으로'
+- kind: word
+  id: w-compartment
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): 예문을 바꾼 문장으로'
+- kind: word
+  id: w-syndrome
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): 예문을 바꾼 문장으로'
+- kind: word
+  id: w-lower
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): 예문을 바꾼 문장으로'
+- kind: sentence
+  situation: 복와위 기도 이탈
+  index: 2
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): Be ready to turn him supine if we lose the airway → Should we get ready to turn him supine if we lose the airway?(앙와위 전환은 마취과 의사가 정함 — 간호사는 묻는다; 검토 A K5); words 그대로'
+- kind: word
+  id: w-lose
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): 예문을 바꾼 문장으로'
+- kind: sentence
+  situation: 척추 손상 주의 이동
+  index: 2
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): Move only on my count → Move only on the count.(구령을 두 사람이 맡는 꼴을 없앰 — 검토 A K6); words 그대로'
+- kind: sentence
+  situation: 앙와위 정렬
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): keyPhrase chunks가 구 경계를 끊음(Let''s make sure / his spine / is in neutral / alignment) → Let''s make sure / his spine / is in / neutral alignment — 문장은 그대로'
+- kind: sentence
+  situation: 안전대 고정 적용
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): keyPhrase chunks가 구 경계를 끊음(The safety strap / goes about / two inches / above the knees) → The safety strap / goes / about two inches / above the knees — 문장은 그대로'
+- kind: sentence
+  situation: 압력점 패딩
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): keyPhrase chunks가 구 경계를 끊음(Let''s pad / every bony / prominence) → Let''s / pad / every bony prominence — 문장은 그대로'
+- kind: sentence
+  situation: 복와위 기도 이탈
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): keyPhrase chunks가 구 경계를 끊음(The airway looks / displaced / and his sats / are falling) → The airway / looks displaced / and his sats / are falling — 문장은 그대로'
+- kind: sentence
+  situation: 체위 변경 팀 조율
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): keyPhrase chunks가 구 경계를 끊음(Everyone ready / before we / roll) → Everyone ready / before / we roll — 문장은 그대로'
+- kind: sentence
+  situation: 복와위 준비
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): keyPhrase chunks가 구 경계를 끊음(We need / enough hands / before we flip / him prone) → We need / enough hands / before / we flip him prone — 문장은 그대로'
+- kind: sentence
+  situation: 트렌델렌버그 안전
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): keyPhrase chunks가 구 경계를 끊음(Confirm / he''s secured / before we tilt / the table down) → Confirm / he''s secured / before / we tilt the table down — 문장은 그대로'
+- kind: sentence
+  situation: 관절 과신전 방지
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): keyPhrase chunks가 구 경계를 끊음(Keep the joints / in a natural, / neutral range) → Keep / the joints / in a natural, neutral range — 문장은 그대로'
+- kind: sentence
+  situation: 관절 과신전 방지
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): keyPhrase chunks가 구 경계를 끊음(Support the limb / so it doesn''t / hang) → Support / the limb / so it doesn''t hang — 문장은 그대로'
+- kind: sentence
+  situation: 장시간 수술 체위 재점검
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): keyPhrase chunks가 구 경계를 끊음(I''ll document / the position / check) → I''ll / document / the position check — 문장은 그대로'
+- kind: sentence
+  situation: 이동 중 낙상 위험
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): keyPhrase chunks가 구 경계를 끊음(Lock the bed / and the table / before we / transfer) → Lock the bed / and the table / before / we transfer — 문장은 그대로'
+- kind: sentence
+  situation: 장시간 수술 체위 재점검
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): keyPhrase chunks가 구 경계를 끊음(It''s / been a while / — let''s reassess / the pressure points) → It''s been a while / — / let''s reassess / the pressure points — 문장은 그대로'
+- kind: sentence
+  situation: 이동 중 낙상 위험
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): keyPhrase chunks가 구 경계를 끊음(Don''t move / until we all / have a firm / hold) → Don''t move / until / we all have / a firm hold — 문장은 그대로'
+- kind: sentence
+  situation: 복와위 준비
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): keyPhrase chunks가 구 경계를 끊음(Protect the face / and eyes / with proper padding) → Protect / the face and eyes / with proper padding — 문장은 그대로'

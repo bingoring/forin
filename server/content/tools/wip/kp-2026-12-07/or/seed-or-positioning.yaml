@@ -1,0 +1,270 @@
+# or-positioning seed 변경 목록 — 메인 세션이 정본 nurse/topics/or.yaml(theme: or-positioning)에 적용한다.
+# situation은 0부터(정본의 이 주제 항목 순서), old는 지금 정본 값 그대로(kp_or-positioning.py가 대조), goals는 목록 전체.
+# 항목의 title·source는 참고용(적용에는 situation·field·old·new만 씀). source: '§9-1' = fix-or-positioning-A.md §9-1 값 ·
+#   '제안(§9-1에 없음)' = 지금 값이 새 tagline·말투와 어긋나 새로 제안한 값(돌려줄 말에 따로 적음).
+# persona.sub·name·ageRange·gender·mood와 상황 제목·role은 21상황 모두 그대로.
+# keyPhrases 6줄(같은 상황의 keyPhrases 목록에서 옛 → 새, 순서 그대로 — in-json과 같음):
+#   2: Palm up, so the arm is in a neutral position.  →  Palm up, with the arm in neutral alignment.
+#   9: Watch his shoulders — no pressure on the braces.  →  Watch his shoulders — he shouldn't slide toward the head.
+#   15: I'll grab fluids and let anesthesia know.  →  Do you want me to grab some fluids?
+#   16: I'm concerned about compartment syndrome — let's lower the legs.  →  I'm concerned about compartment syndrome — can we lower the legs?
+#   17: Be ready to turn him supine if we lose the airway.  →  Should we get ready to turn him supine if we lose the airway?
+#   20: Move only on my count.  →  Move only on the count.
+- situation: 0
+  title: 앙와위 정렬
+  field: tagline
+  old: Let's get him supine and lined up straight before we drape.
+  new: He's on the table and anesthesia's all set — where do you want to start?
+  source: §9-1
+- situation: 1
+  title: 안전대 고정 적용
+  field: tagline
+  old: I'll place the safety strap two fingers above the knees — can you hold his leg?
+  new: Safety strap's here — where do you want it?
+  source: §9-1
+- situation: 2
+  title: 팔 받침대 각도
+  field: tagline
+  old: Let's keep his arm boards under ninety degrees to protect the brachial plexus.
+  new: I've put his arms out on the boards — how do they look to you?
+  source: §9-1
+- situation: 2
+  title: 팔 받침대 각도
+  field: goals
+  old:
+  - 팔 외전 각도를 90도 이내로 유지한다
+  - 손바닥을 위로 한 중립 자세로 신경을 보호한다
+  new:
+  - 팔 외전 각도를 90도 이내로 유지한다
+  - 손바닥을 위로 두고 팔과 손목을 곧게 맞춰 신경을 보호한다
+  source: §9-1
+- situation: 3
+  title: 발꿈치 압력 완화
+  field: tagline
+  old: Let's float his heels on a pillow so they're off the table completely.
+  new: I've got a pillow here for his legs — where do you want it?
+  source: §9-1
+- situation: 3
+  title: 발꿈치 압력 완화
+  field: brief
+  old: 발꿈치의 압력을 완화하도록 패딩하세요.
+  new: 발꿈치를 띄워 압력을 없애세요.
+  source: §9-1(약)
+- situation: 4
+  title: 체위 변경 팀 조율
+  field: persona.personality
+  old: 리더십 있음
+  new: 협조적
+  source: §9-1
+- situation: 4
+  title: 체위 변경 팀 조율
+  field: persona.speakingStyle
+  old: 명확히 구령한다
+  new: 지시를 받아 손을 맞춘다
+  source: §9-1
+- situation: 4
+  title: 체위 변경 팀 조율
+  field: tagline
+  old: On my count, we'll roll him together — everybody ready?
+  new: He's all set to turn whenever you're ready.
+  source: §9-1
+- situation: 5
+  title: 유도 후 체위 확인
+  field: persona.speakingStyle
+  old: 항목별로 확인한다
+  new: 진행을 서두르는 편이다
+  source: §9-1
+- situation: 5
+  title: 유도 후 체위 확인
+  field: persona.personality
+  old: 꼼꼼함
+  new: 효율을 중시함
+  source: 제안(§9-1에 없음)
+- situation: 5
+  title: 유도 후 체위 확인
+  field: tagline
+  old: Now that he's under, let's recheck his alignment and all the pressure points.
+  new: Induction's done and anesthesia's happy — okay to start prepping?
+  source: §9-1
+- situation: 6
+  title: 복와위 준비
+  field: tagline
+  old: Let's set up the prone frame and get our chest rolls ready before we flip him.
+  new: We're about to go prone — what do you need set up on your end?
+  source: §9-1
+- situation: 7
+  title: 쇄석위 다리 거치
+  field: tagline
+  old: Let's raise both legs into the stirrups at the same time to protect his hips.
+  new: Stirrups are up and locked — want me to start with his left leg?
+  source: §9-1
+- situation: 8
+  title: 측와위 고정
+  field: persona.speakingStyle
+  old: 침착하게 지시한다
+  new: 차분히 손을 보탠다
+  source: §9-1
+- situation: 8
+  title: 측와위 고정
+  field: tagline
+  old: Let's secure him in the lateral position with the axillary roll placed correctly.
+  new: He's over on his side now — what do you need from me?
+  source: §9-1
+- situation: 9
+  title: 트렌델렌버그 안전
+  field: persona.speakingStyle
+  old: 확인을 반복한다
+  new: 집도의 요청을 전한다
+  source: §9-1
+- situation: 9
+  title: 트렌델렌버그 안전
+  field: tagline
+  old: Before we go steep Trendelenburg, let's confirm he won't slide on the table.
+  new: The surgeon wants him steep head-down as soon as we're ready.
+  source: §9-1
+- situation: 9
+  title: 트렌델렌버그 안전
+  field: goals
+  old:
+  - 미끄럼 방지 패드와 고정을 확인한다
+  - 어깨 지지대의 과압박을 방지한다
+  new:
+  - 미끄럼 방지 패드와 고정을 확인한다
+  - 팔을 몸 옆에 고정하고 머리 쪽으로 밀리지 않는지 살핀다
+  source: §9-1
+- situation: 10
+  title: 비만 환자 체위 지지
+  field: persona.speakingStyle
+  old: 인력을 조직한다
+  new: 필요한 것을 묻는다
+  source: §9-1
+- situation: 10
+  title: 비만 환자 체위 지지
+  field: tagline
+  old: He's a big guy — let's get extra hands and the right supports before we position him.
+  new: Our next patient is much heavier than average — how do you want to set up?
+  source: §9-1
+- situation: 11
+  title: 체위 변경 관·라인 보호
+  field: persona.speakingStyle
+  old: 역할을 지정한다
+  new: 준비 상황을 묻는다
+  source: §9-1
+- situation: 11
+  title: 체위 변경 관·라인 보호
+  field: tagline
+  old: Before we turn him, who's got the ET tube and who's got the IV lines?
+  new: We're about ready to turn him — anything you need first?
+  source: §9-1
+- situation: 12
+  title: 압력점 패딩
+  field: persona.speakingStyle
+  old: 항목을 따라 확인한다
+  new: 다음 단계를 묻는다
+  source: §9-1
+- situation: 12
+  title: 압력점 패딩
+  field: tagline
+  old: Let's pad the elbows, heels, and any bony point before the drapes go on.
+  new: He's positioned — should I start draping?
+  source: §9-1
+- situation: 13
+  title: 관절 과신전 방지
+  field: persona.speakingStyle
+  old: 정확히 짚어준다
+  new: 손을 보태며 묻는다
+  source: §9-1
+- situation: 13
+  title: 관절 과신전 방지
+  field: tagline
+  old: Let's make sure his shoulder and neck aren't over-extended in this position.
+  new: I'm adjusting his arm and neck — how do you want them?
+  source: §9-1
+- situation: 14
+  title: 장시간 수술 체위 재점검
+  field: persona.speakingStyle
+  old: 시간을 챙긴다
+  new: 진행 상황을 전한다
+  source: §9-1
+- situation: 14
+  title: 장시간 수술 체위 재점검
+  field: tagline
+  old: We've been going a few hours now — let's recheck the pressure points and padding.
+  new: This one's turning into a long case — they're only about halfway done.
+  source: §9-1
+- situation: 15
+  title: 체위 변경 중 활력 급강하
+  field: tagline
+  old: His pressure just dropped hard after we repositioned — let's level the table and check.
+  new: He's turned — I'm just re-securing the tube. How's he looking?
+  source: §9-1
+- situation: 16
+  title: 쇄석위 구획증후군 위험
+  field: persona.personality
+  old: 위험 인지가 빠름
+  new: 수술에 몰두함
+  source: §9-1
+- situation: 16
+  title: 쇄석위 구획증후군 위험
+  field: persona.speakingStyle
+  old: 우려를 분명히 말한다
+  new: 수술에 집중한다
+  source: §9-1
+- situation: 16
+  title: 쇄석위 구획증후군 위험
+  field: tagline
+  old: His legs have been up in stirrups for hours — I'm worried about compartment syndrome.
+  new: We've still got a couple of hours to go on this one.
+  source: §9-1
+- situation: 16
+  title: 쇄석위 구획증후군 위험
+  field: goals
+  old:
+  - 장시간 거상에 따른 구획증후군 위험을 감시한다
+  - 다리를 낮추고 팀에 보고한다
+  new:
+  - 장시간 거상에 따른 구획증후군 위험을 감시한다
+  - 다리를 낮출지 집도의와 정하고 팀에 알린다
+  source: §9-1
+- situation: 17
+  title: 복와위 기도 이탈
+  field: tagline
+  old: The tube shifted while he's prone — his sats are dropping, I need help now.
+  new: Something's off — can you get down and look at his face for me?
+  source: §9-1
+- situation: 18
+  title: 이동 중 낙상 위험
+  field: persona.speakingStyle
+  old: 급히 외친다
+  new: 서두르는 편이다
+  source: §9-1
+- situation: 18
+  title: 이동 중 낙상 위험
+  field: tagline
+  old: He's sedated and sliding toward the edge — grab that side before he falls.
+  new: I've got the foot end — ready to slide him over?
+  source: §9-1
+- situation: 19
+  title: 급성 신경 압박 발견
+  field: persona.speakingStyle
+  old: 즉시 조치를 지시한다
+  new: 확인을 부탁한다
+  source: §9-1
+- situation: 19
+  title: 급성 신경 압박 발견
+  field: tagline
+  old: His arm slipped off the board and it's been compressed — let's reposition it now.
+  new: Can you check his arms from your side? I can't see them under the drapes.
+  source: §9-1
+- situation: 20
+  title: 척추 손상 주의 이동
+  field: persona.speakingStyle
+  old: 절차를 분명히 지시한다
+  new: 필요한 것을 짧게 말한다
+  source: §9-1
+- situation: 20
+  title: 척추 손상 주의 이동
+  field: tagline
+  old: He's got a possible spine injury — we log-roll as one unit on my count.
+  new: I need him on his side so I can check his back.
+  source: §9-1
