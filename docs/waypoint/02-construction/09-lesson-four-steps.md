@@ -10,7 +10,7 @@ stage: 09-lesson-four-steps
 
 - **정할 것:**
   1. OR 묶음 12(or-positioning·or-position-injury)를 담은 PR #50의 머지 여부. 머지 뒤 콘텐츠 배포 묶음은 OR 1~12가 된다(운영 배포는 쌓아서 한 번에). 남은 OR은 9주제다.
-  2. **독립 리뷰와 재확인에서 오너 확인으로 넘어온 세 건**(지금 PR에는 반영하지 않았다)
+  2. **독립 리뷰와 재확인에서 오너 확인으로 넘어온 세 건**: 결과 검토에서 오너가 추천대로 정했다(2026-12-07, 아래 「승인 결과」). 이 PR에 반영했고(c2fec5e6), 바뀐 값만 작성자와 다른 모델(Fable)로 다시 리뷰해 반영했다(679c63be). 아래는 결과 검토 때 올린 질문이다.
      - position-injury keyPhrase 1.0 `The fibular head can compress the peroneal nerve.`: 해부로는 신경을 누르는 것이 등자 가장자리 같은 바깥 물체이고, 신경은 단단한 비골두에 대어 눌린다. 뼈가 신경을 누른다는 말은 방향이 거꾸로다(위험한 행동으로 이어지지는 않는다). 선택지는 (a) 그대로 둔다, (b) `The peroneal nerve can get compressed at the fibular head.`(「비골신경은 비골두에서 눌릴 수 있어요」)로 바꾸고 1.0의 chunks·빈칸·오답·why, 낱말 셋의 예문, order 1 줄 2를 맞춘다, (c) `A hard edge can press the peroneal nerve against the fibular head.`(가장 정확하지만 길고 지금 오답①과 겹친다)이다.
      - position-injury keyPhrase 6.2 `Let's reposition the arm board a bit lower.`·10.1 `Let's bring the arm board down a notch.`: 의도는 외전 각도를 90도 아래로 줄이는 것인데, `lower`·「낮추다」가 받침대 높이로도 읽힌다. 받침대를 매트보다 낮추면 어깨가 젖혀져 상완신경총이 당겨지므로, 높이로 읽으면 이 주제가 막으려는 손상을 가르치게 된다(재확인자의 기억에 기댄 판정). 선택지는 (a) 그대로 둔다(현장의 말버릇으로 받아들임), (b) `Let's bring the arm board in a little.`처럼 각도 말로 바꾸고 6.4·10.4와 오답·decoy·order 6·10의 문자열 6~8곳을 함께 고친다이다.
      - positioning tagline 12 `He's positioned — should I start draping?`(수술 테크): 수술포를 덮을 테크는 보통 이미 스크럽한 상태라 비멸균 부위(팔꿈치·발꿈치·엉치뼈) 패딩을 만지지 않는데, order 12와 12.1이 그 테크에게 패딩 확인을 시킨다. 선택지는 (a) seed만 `He's positioned — should I go scrub in?`으로 바꾼다, (b) 그대로 둔다, (c) 상대를 순회간호사로 바꾼다(sub를 두기로 한 결정 ⑤와 부딪힌다)이다.
@@ -20,7 +20,7 @@ stage: 09-lesson-four-steps
   - keyPhrase en 10문장 교체(position-injury 4 — 0.0·15.1·18.2·19.1 / positioning 6 — 2.1·9.2·15.2·16.2·17.2·20.2), chunks 26문장 다시 자르기(position-injury 12·positioning 14)
   - 정본 seed 120건(position-injury 79 — 선택 A로 0~14 상대를 신규 순회간호사, 17~20을 신규 회복실간호사로 / positioning 41 — tagline 21·speakingStyle 13 등)
   - 정본 합침, Fable 독립 리뷰 넷(주제마다 상황 0~10·11~20)과 Opus 재확인 반영. **독립 리뷰 뒤 바꾼 seed는 없다.**
-- 테스트(재확인 반영 뒤, 98d42ac6): `verify_lesson_content.py --dept or --baseline origin/master --changes changes/or`(HEAD 기준도) → 위반 0(경고 21은 이전 주제 MH·timeout), `go test ./...` → 30개 패키지 통과, `npx jest src/theme/contentIcons.test.ts` → 9 passed, `kpcheck.py` → 63/63 ×2. gencontent 산출물(gen-or.yaml)에서 바뀐 것은 두 주제의 시나리오뿐이다.
+- 테스트(오너 결정 반영과 바뀐 값 독립 리뷰 반영 뒤, 679c63be): `verify_lesson_content.py --dept or --baseline origin/master --changes changes/or`(HEAD 기준도) → 위반 0(경고 21은 이전 주제 MH·timeout), `go test ./...` → 30개 패키지 통과, `npx jest src/theme/contentIcons.test.ts` → 9 passed, `kpcheck.py` → 63/63 ×2, 두 주제 검사 경고 0. gencontent 산출물(gen-or.yaml)에서 바뀐 것은 두 주제의 시나리오뿐이다.
 - **독립 리뷰:** 검토 A 51·27건, 검토 B 162·150건을 반영했다. 결과 검토 전에, 검토 B를 거치지 않은 값과 **바꾼 keyPhrase, seed가 바뀐 상황의 값 전부**(중재자 지시), 검토 B가 쓴 사실문 오답을 작성자와 다른 모델(Fable)로 다시 리뷰했다(아래 「독립 리뷰」). 두 주제 모두 seed가 바뀐 상황이 많아 상황 0~10과 11~20을 두 리뷰어로 나눴다. CRITICAL은 없었다.
   - positioning 11~20: HIGH 2를 모두 고쳤다.
     - 15.2 빈칸 `tape`: 새 tagline에서 상대가 튜브를 다시 고정하고 있어 `grab some tape`도 정답이었다. `sponges`로 바꿨다.
@@ -29,6 +29,7 @@ stage: 09-lesson-four-steps
   - 리뷰어 제안과 다르게 넣거나 그대로 둔 값은 리뷰어와 다른 모델(Opus)로 재확인했다. 판정은 조건부 통과였고, 고칠 것 7건(MEDIUM 1·LOW 4·NIT 2)을 모두 반영했다(98d42ac6). MEDIUM은 position-injury 14.3②였다. 메인 값 「살짝 자세를 바꾸고 마취과에 알릴게요」는 「다시 확인」이 빠지고 옮긴 뒤에 알리는 순서라, 같은 틀의 「천천히 자세를 바꾸고 압력점을 다시 확인할게요」로 바꿨다.
   - 재확인자의 범위 밖 메모 가운데, 리뷰어 값 넷이 「오답 하나는 정답 길이 이하」를 어기는 것과 positioning 17.3 why에 남은 옛 en도 고쳤다. 길이 때문에 줄인 오답 넷(position-injury 0.2①, positioning 4.5①·14.1①·14.2②)은 메인 값이고 다시 리뷰하지 않았다. 이 규칙은 기계 검사가 없어 두 주제 전체를 스크립트로 세었고, 어긴 문장은 0이다.
   - 네 리뷰와 재확인 모두 임상 사실 판정의 일부는 원문을 다시 열지 않고 기억에 기댔다(파일에 「기억」으로 표시).
+  - 결과 검토 뒤 오너 결정 세 건을 반영한 값은 Fable로 다시 리뷰했다(`REVIEW-fable-owner-b12.md`). CRITICAL·HIGH는 없었고, MEDIUM 1·LOW 4·NIT 6 가운데 9건을 리뷰어 값 그대로 고쳤다. 그대로 둔 2건은 L1(1.0 ko 「눌릴」 → 「압박될」, 오너가 고른 문구를 바꾸게 됨)과 N5(positioning 12.2①, 결정 3은 「seed만」)다. 리뷰어의 범위 밖 3건은 후속으로 넘겼다(「승인 결과」).
 - **결정 밖에서 바꾼 것(메인 세션 판단):**
   - keyPhrase ko 3문장(en은 그대로): position-injury 3.0(학습자가 직접 눈을 보호했다는 말로 읽힘 → 상태 보고), 14.0(「압력점을 덜어 주도록」 번역투), positioning 13.1(위 HIGH). 비keyPhrase ko는 positioning 10.3(「손과 맞는 지지대」가 일손을 지지대로 읽게 함)·19.4(「방금」의 걸림)를 고쳤다.
   - 비keyPhrase en 1문장: positioning 17.3과 order 17 줄 1의 `I need help now` → `we need help now`. 새 seed에서 기도를 맡아 도움이 필요한 쪽은 상대(마취과 의사)다.
@@ -98,6 +99,29 @@ stage: 09-lesson-four-steps
 
 운영 배포는 앞 묶음처럼 쌓아 두었다가 한 번에 한다(콘텐츠 배포 묶음 OR 1~11). 묶음 12는 중재자가 새 작업 세션으로 시작한다.
 
+#### 결과 승인 — OR 묶음 12, 중간 PR #50 (2026-12-07, 오너)
+
+| 질문 | 답 |
+|---|---|
+| OR 묶음 12(or-positioning·or-position-injury)를 담은 PR #50을 머지하는가 | 승인. 오너 답 「추천대로·묶음 13 시작」(중재자가 전함). 검수 판정 「바로 승인 가능」(head ef37f05). 「정할 것」 2를 이 PR에 반영하고, 바뀐 값을 독립 리뷰한 뒤 머지한다 |
+| 정할 것 2: 독립 리뷰·재확인에서 넘어온 세 건 | 추천대로 이 PR에서 반영했다(c2fec5e6). position-injury keyPhrase 1.0은 (b) `The peroneal nerve can get compressed at the fibular head.`(「비골신경은 비골두에서 눌릴 수 있어요」)로 바꾸고, chunks·빈칸·decoy·why와 낱말 셋(w-fibular·w-compress·w-peroneal)의 예문, order 1 줄 2를 맞췄다. 6.2·10.1은 (b) 각도 말로 바꿨다(6.2 `Let's reposition the arm board a bit closer in.`, 10.1 `Let's bring the arm board in a notch.`). 6.4·10.4 en과 오답·decoy, order 6·10, 뉘앙스 6·10의 문자열도 함께 고쳤고, 높이를 잘못 가르치던 6.4②·10.4②는 받침대 높이를 바르게 가르치는 사실문(매트와 같은 높이, 매트보다 낮으면 어깨가 젖혀짐)으로 바꿨다. w-lower 예문은 9.4로 옮겼다. positioning tagline 12는 (a) seed만 `He's positioned — should I go scrub in?`으로 바꿨다(seed r2) |
+| 바뀐 값의 독립 리뷰(작성자와 다른 모델) | Fable(`REVIEW-fable-owner-b12.md`): CRITICAL·HIGH 0, MEDIUM 1·LOW 4·NIT 6. 9건을 리뷰어 값 그대로 고쳤다(679c63be). M1은 1.0 chunks에서 `at the fibular head`가 통째로 움직여 `The peroneal nerve at the fibular head can get compressed.`도 정답이 되던 것(`compressed at` + `the fibular head`로 자름), L4는 상황 6에 남은 마지막 높이 읽기(context 6 장면 1 `looks high` → `looks over ninety`)다. 그대로 둔 것은 2건이다. L1(1.0 ko 「눌릴」 → 「압박될」)은 오너가 고른 (b)의 ko 문구를 바꾸게 되고, N5(positioning 12.2①)는 결정 3이 「seed만」이었기 때문이다. 세 결정의 범위를 넘는 판단이 필요한 결함은 없었다(아래 후속 3건은 이번 머지를 막지 않는다) |
+| 정할 것 3: positioning 5 personality 「효율을 중시함」 | 추천대로 그대로 둔다 |
+
+**검수 대상 head ef37f05 뒤에 바뀐 것:**
+- 정본 `server/content/nurse/topics/or.yaml`: keyPhrases(position-injury 1.0·6.2·10.1), seed(positioning tagline 12), position-injury 상황 1·6·10의 문장·뉘앙스·order, 9.4로 옮긴 w-lower 예문
+- `nurse/scenarios/gen-or.yaml`·`nurse/lexicon/or.yaml`: 위 정본에서 다시 만든 결과(두 주제만 바뀜)
+- 작업 파일(`server/content/tools/wip/kp-2026-12-07/`): `or/_owner_or-position-injury.py`(오너 결정 반영과 독립 리뷰 반영), `or/seed-or-positioning-r2.yaml`, `in-or-position-injury.json`의 keyPhrases, changes 15건(「오너 결정 반영(2026-12-07, 묶음 12 결과 검토)」), `REVIEW-fable-owner-b12.md`, 지시문 `server/content/tools/wip/icu-or-rest/prompts/batch12/fable-owner.md`
+- 문서: 이 문서의 검토 요약·승인 결과·독립 리뷰 표·진행 기록, `server/content/tools/wip/icu-or-rest/README.md`의 OR 묶음 12, rebase에 따른 커밋 해시
+- 학습 카드가 바뀐 곳은 position-injury 상황 1·6·10과 낱말 여덟의 예문(w-fibular·w-compress·w-peroneal·w-reposition·w-board·w-bring·w-notch·w-lower)이다. positioning은 tagline 한 줄만 바뀌었다.
+
+**후속으로 넘긴 것(독립 리뷰의 범위 밖 3건):**
+- positioning tagline 12 장면의 현실감: 스크럽 테크는 보통 체위 전에 이미 스크럽한다(리뷰어의 기억). 오너는 (c)(상대를 순회간호사로)와 결정 ⑤의 충돌을 알고 (a)를 골랐으므로 다시 열지 않는다.
+- position-injury tagline 10 `I've set up the arm board — okay to start draping?`: 수술포는 멸균 팀이 덮는다. 오너가 승인한 seed이고 앞선 독립 리뷰가 「그대로」로 판정했으며, 순회간호사가 멸균 팀의 다음 단계를 묻는 말로도 읽힌다.
+- position-injury 11.2① 「환자의 체형에 맞춰 팔 받침대 높이를 조정할게요.」: 새 6.4②(매트와 같은 높이)와 나란히 놓이면 높이를 체형에 따라 바꿔도 된다는 말로 읽힌다. 오답이고 상황 11은 이번 범위 밖이라 OR 일괄 정비로 넘긴다. 두 주제에서 받침대 높이로 읽히는 말이 정답이나 keyPhrase에 남은 곳은 없다.
+
+운영 배포는 앞 묶음처럼 쌓아 두었다가 한 번에 한다(콘텐츠 배포 묶음 OR 1~12). 묶음 13은 새 작업 세션이 맡고, PR #50이 머지될 때까지 주제 고르기만 한다.
+
 ## 독립 리뷰
 
 결과 검토 전에 다음 값들을 작성자(Opus·Sonnet)와 다른 모델로 리뷰했다.
@@ -115,6 +139,7 @@ stage: 09-lesson-four-steps
 | 3ed145b | Fable | or-position-injury 상황 0~10, 새 seed 11상황 | MEDIUM 5·LOW 13·NIT — 3.0 ko 능동(학습자가 눈을 보호한 말로 읽힘), 0.3 decoy·오답②, order 4 머리 받치기, 10.0② | MEDIUM 5·LOW 13·NIT 2(8.1①, order 1은 재확인 뒤), 메인 값 3: order 4·3·7 줄 ko | 0 | NIT(tagline 6·9·10, 빈칸 4, persona 5 시제), 오너 확인 2(1.0 비골두, 6.2·10.1 `lower`) |
 | 3ed145b | Fable | or-position-injury 상황 11~20, 새 seed 8상황 | 60(MEDIUM 14·LOW 44·NIT 2) — 오답에만 있는 「~면」 18칸, 11.0①②·11.3 빈칸 정답 둘·12.2①·12.4①·order 13·13.3②·14.1①·17.0·18.2①·18.2 빈칸·19.0①·19.1 | 56(주제 단위 「~면」은 리뷰어 값 7칸만 — 18 → 11, 메인 값 6: 14.0①, 14.3②는 재확인 뒤 다시 고침, order 13 why, order 14·15·19 줄 ko, 15.2 빈칸은 재확인 뒤) | 0 | 4(「~면」 남은 11칸 — 일괄 정비, 17.4① 위기 호출, 20.4② — 리뷰어 값은 「~기 전에」를 늘림, context 14 why) |
 | 639411b | Opus(재확인 — 리뷰어와 다른 모델) | 리뷰어 제안과 다르게 넣거나 그대로 둔 값(position-injury 10항목, positioning 7항목), 오너 확인 3건의 사실과 선택지 | 조건부 통과, 고칠 것 7(MEDIUM 1·LOW 4·NIT 2) — 14.3② 「다시 확인」 빠짐, order 4 줄 3 주어, 15.2 빈칸, 9.4② 「~면」 늘림, 10.0② 길이·뜻 겹침, order 14 줄 2 ko, order 1 줄 2·3 en. 범위 밖 메모: 17.3 why 옛 en, 리뷰어 값 넷의 길이 규칙 | 7 + 범위 밖 5(98d42ac) | 0 | 0 |
+| c2fec5e | Fable(결과 검토 뒤 — 오너 결정 반영 값) | position-injury 상황 1·6·10의 바뀐 값과 9.4로 옮긴 w-lower 예문, positioning tagline 12와 상황 12 | 11(MEDIUM 1·LOW 4·NIT 6) — 1.0 chunks 조립 정답 둘, 1.0 ko 낱말 뜻, 6.2 chunks 자리 바꿈, 6.4 decoy `the pillow`, context 6 장면 1 `looks high`, slider 6 cue·swap 6·slider 10 어순, 10.1·w-lower tag, positioning 12.2①, 10.4 빈칸 `pad`. 범위 밖 3(tagline 12 현실감, position-injury tagline 10, 11.2①) | 9(679c63b, 리뷰어 값 그대로) | 0 | 2(L1 — 오너가 고른 ko 문구, N5 — 결정 3은 seed만). 범위 밖 3은 후속 |
 
 ## 진행 기록
 
@@ -187,3 +212,4 @@ stage: 09-lesson-four-steps
 - 2026-12-07 keyPhrase·seed 결정: 오너 「권고대로」(중재자 경유, 요청서 `prompts/batch12/owner-decisions.md` d62ab36c의 권고 전부). 질문은 결정 1~6이었다. ① position-injury keyPhrase 바꿈 4(K1 0.0 「On arm boards,」 조건 넣기, K2 15.1 「I can't say yet what's causing the numbness.」, K3 18.2 「Let's notify the team and ask whether to send a CK.」, K4 19.1 「After a long case like this, …」) ② position-injury seed 선택 A(0~14 상대를 「신규 순회간호사」, 17~20을 「신규 회복실간호사」(새 sub 값)로 좁히고 tagline을 묻는 말로, 0 tagline 사실 고침·18 goals 2·(약) 3 brief·goals 포함, 15·16 그대로) ③ position-injury keyPhrase chunks 12문장 ④ positioning keyPhrase 바꿈 6(K1 2.1 「neutral alignment」, K2 9.2 어깨 지지대 빼기, K3 15.2 「Do you want me to grab some fluids?」, K4 16.2 「can we lower the legs?」, K5 17.2 질문 꼴, K6 20.2 「on the count」) ⑤ positioning seed(sub·이름은 두고 tagline 21개·speakingStyle 13·personality 2·goals 9·16·2·(약) brief 3) ⑥ positioning keyPhrase chunks 14문장(K를 유지할 때만 쓰는 2문장 제외). 새 일반 규칙은 없어 DECISIONS 초안은 보내지 않음(중재자 안내). 교체 폴더는 결정일에 맞춰 `wip/kp-2026-12-07/`로 / 다음: BRIEF·교체 지시문 → Opus keyPhrase·seed 교체 → 정본 합침 → Fable 독립 리뷰(바꾼 keyPhrase와 seed가 바뀐 상황의 값 전부 포함)
 - 2026-12-07 Opus keyPhrase·seed 교체와 정본 합침(fe5059ba·95a0e625·f0300c34·4ad7c4de): BRIEF와 주제별 교체 지시문(`prompts/batch12/kp-*.md`)으로 Opus 둘이 병렬 교체. position-injury: K1~K4, chunks 12(decoy 5 고침), w-improve 삭제, seed 79항목(19상황 sub·personality·speakingStyle·tagline, brief 3, goals 3·18), seed가 바뀐 19상황에서 역할에 어긋나 고친 곳 0. positioning: K1~K6, chunks 14(decoy 10 고침), w-brace·w-anesthesia 삭제, order 2·9·20 줄(K 연쇄)과 order 10 줄 1(새 tagline이 말한 체구를 되풀이하지 않게), seed 41항목(tagline 21·speakingStyle 13·personality 3·goals 3·brief 1). §9-1에 없던 제안 값 1건: positioning 5 personality `꼼꼼함` → `효율을 중시함`(새 tagline의 서두르는 상대와 맞게, 검토 요약 「정할 것」에 올림). 메인 세션 판정: positioning 9.2 오답1 「…머리 쪽으로 미끄러질 수 있어요」는 정답과 실제 뜻이 같아 「어깨를 살피세요 — 몸이 옆으로 미끄러지면 안 돼요.」로 바꿈(발 쪽·무릎은 방향 뒤집기·확인 대상 바꾸기). position-injury K4 19.1은 오답 둘 다 사실문으로 둠(같은 모양은 범위 좁히기·대상 바꾸기·반의어 뒤집기뿐). 독립 리뷰 입력은 정본을 바꾸기 전에 만듦(keyPhrases는 in-json에서): position-injury 문장 101·뉘앙스 60·order 20, positioning 문장 124·뉘앙스 63·order 21, 검토 B 사실문 오답 42·21칸. 테스트: OR 위반 0(HEAD·origin/master, 경고 21은 이전 주제 MH·timeout), go test 30 패키지, 아이콘 9/9(메인 체크아웃 node_modules를 잠시 symlink), kpcheck 63/63 ×2, gen-or는 두 주제 42시나리오만 바뀜 / 다음: Fable 독립 리뷰(주제마다 0~10·11~20 둘씩)
 - 2026-12-07 Fable 독립 리뷰와 반영(3ed145b8·00dd85e0·639411bd): 주제마다 상황 0~10·11~20 두 리뷰어. positioning 결함 24·31(HIGH 2 — 15.2 빈칸 `tape`, 13.1 오답 「꺾이면」), position-injury 결함 MEDIUM 5·LOW 13·NIT와 60. 리뷰어 값은 그대로 받되, 표지(position-injury 「~려고」·「~기 전에」, positioning 「~면」)를 늘리거나 W18·W19에 걸리거나 정답이 둘이 되는 값은 메인 값으로 바꿔 재확인 목록에 넣음. 반영 스크립트는 kp 스크립트 결과 위에 돌리고(다시 돌려도 같음), 반영 뒤 검사 경고 0·63/63 ×2. 정본에 합침(7ab3ad31). Opus 재확인(지시문 be53bd31, `RECHECK-opus-b12.md`): 조건부 통과, 고칠 것 7(MEDIUM 1 — position-injury 14.3② 메인 값에 「다시 확인」이 빠짐)과 범위 밖 메모 5(17.3 why 옛 en, 리뷰어 값 넷의 「오답 하나는 정답 길이 이하」)를 반영하고 다시 합침(98d42ac6). 독립 리뷰 뒤 바꾼 seed 없음. 오너 확인 3건(position-injury 1.0 비골두, 6.2·10.1 `lower`, positioning tagline 12)은 반영하지 않고 검토 요약 「정할 것」 2로 올림. 테스트: OR 위반 0(HEAD·origin/master, 경고 21은 MH·timeout), go test 30개 패키지, 아이콘 9/9(메인 체크아웃 node_modules를 잠시 symlink), kpcheck 63/63 ×2, gen-or는 두 주제만 바뀜. README 묶음 12 기록과 검토 요약을 채움 / 다음: 오너 결과 검토(PR #50 머지, 「정할 것」 2·3)
+- 2026-12-07 결과 승인: 오너 「추천대로·묶음 13 시작」(중재자 경유, 검수 「바로 승인 가능」 head ef37f05). 「정할 것」 2의 세 건을 추천대로 이 PR에 반영(c2fec5e6): position-injury keyPhrase 1.0 (b) `The peroneal nerve can get compressed at the fibular head.`, 6.2·10.1 (b) 각도 말(`…a bit closer in.`·`…in a notch.`)과 연쇄(6.4·10.4 en, 오답·decoy, order 1·6·10, 뉘앙스 6·10, 6.4②·10.4②는 받침대 높이를 바르게 가르치는 사실문, w-lower 예문 → 9.4), positioning tagline 12 (a) seed r2. 「정할 것」 3은 그대로. 바뀐 값만 Fable로 독립 리뷰(지시문 4fd6db8c, `REVIEW-fable-owner-b12.md` 77a4dea2): CRITICAL·HIGH 0, MEDIUM 1·LOW 4·NIT 6 가운데 9건을 리뷰어 값 그대로 반영(M1 1.0 chunks 조립 정답 둘, L4 context 6 장면 1의 마지막 높이 읽기 등), L1(1.0 ko 「압박될」)·N5(positioning 12.2①)는 오너가 고른 문구와 「seed만」 범위라 그대로. 범위 밖 3건(tagline 12 현실감, position-injury tagline 10, 11.2① 받침대 높이 오답)은 세 결정의 범위를 넘는 판단이 필요한 결함이 아니라고 보고 후속으로 넘김(메인 세션 판단: tagline 12는 오너가 (c)와 결정 ⑤의 충돌을 알고 (a)를 골랐고, tagline 10은 앞선 리뷰가 「그대로」로 판정한 승인 seed, 11.2①은 상황 11의 오답이며 두 주제의 정답·keyPhrase에 받침대 높이 말은 남지 않음). 반영 스크립트는 뒤 블록에 리뷰 값을 더하고 앞 단계가 최종 값을 받게 해 두 번 돌려도 같음. 정본에 다시 합침(679c63be). 테스트: OR 위반 0(HEAD·origin/master, 경고 21은 이전 주제), go test 30개 패키지, 아이콘 9/9, kpcheck 63/63 ×2, 두 주제 검사 경고 0. 「승인 결과」에 기록 / 다음: 머지 준비(master rebase → 검사 → push), 묶음 13은 새 작업 세션
