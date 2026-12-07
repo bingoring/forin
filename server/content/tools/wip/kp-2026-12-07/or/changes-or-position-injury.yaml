@@ -1,0 +1,652 @@
+theme: or-position-injury
+changes:
+- kind: word-remove
+  id: w-head
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-time
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-hour
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-patient
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-body
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-hand
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-see
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-doctor
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-nurse
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-arm
+  why: 너무 쉬움 — 신체 부위 기초어
+- kind: word-remove
+  id: w-leg
+  why: 너무 쉬움 — 신체 부위 기초어
+- kind: word-remove
+  id: w-knee
+  why: 너무 쉬움 — 신체 부위 기초어
+- kind: word-remove
+  id: w-toe
+  why: 너무 쉬움 — 신체 부위 기초어
+- kind: word-remove
+  id: w-finger
+  why: 너무 쉬움 — 신체 부위 기초어
+- kind: word
+  id: w-check
+  fields:
+  - ko
+  why: confirm(확인하다)과 뜻이 같아 듣고 뜻 고르기에서 정답이 둘이 되므로 가른다
+- kind: word
+  id: w-watch
+  fields:
+  - ko
+  why: check(점검하다)와 뜻이 겹치지 않게 가른다
+- kind: word
+  id: w-note
+  fields:
+  - ko
+  why: document(기록하다)와 뜻이 같아 정답이 둘이 되므로 가른다
+- kind: word
+  id: w-firm
+  fields:
+  - ko
+  why: hard(딱딱한)와 뜻이 같아 정답이 둘이 되므로 가른다
+- kind: word
+  id: w-tight
+  fields:
+  - ko
+  why: tense(팽팽한)와 뜻이 같아 정답이 둘이 되므로 가른다 — 문장은 skin feels tight
+- kind: word
+  id: w-clear
+  fields:
+  - ko
+  why: free(압박이 없는)와 뜻이 같아 가른다 — clear of pressure는 닿는 것이 없다는 뜻
+- kind: word
+  id: w-free
+  fields:
+  - ko
+  why: clear와 뜻이 같아 가르고, free of pressure의 쓰임에 맞춘다
+- kind: word
+  id: w-integrity
+  fields:
+  - ko
+  why: intact(온전한)와 뜻이 같아 정답이 둘이 되므로 가른다
+- kind: word
+  id: w-pad
+  fields:
+  - ko
+  why: 14문장 중 9문장이 명사(padding·the pad·padded)라 동사만으로는 맞지 않는다
+- kind: word
+  id: w-temperature
+  fields:
+  - ko
+  why: 문장이 skin temperature(피부 온도)라 체온만으로는 맞지 않는다
+- kind: word
+  id: w-pinch
+  fields:
+  - ko
+  why: press(누르다/눌리다)와 뜻이 같아 정답이 둘이 되므로 가른다
+- kind: sentence
+  situation: 척골신경 보호
+  index: 2
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-arm'
+- kind: sentence
+  situation: 척골신경 보호
+  index: 3
+  fields:
+  - words
+  - en
+  - ko
+  - chunks
+  why: '쉬운 단어 태그 빼기: w-arm / 몸에 붙인 팔에 손바닥 위(뒤침)는 틀림 — ASA·AORN은 붙인 팔은 중립. 팔 받침대 위 장면으로(검토 A S1 권함 안)'
+- kind: sentence
+  situation: 비골신경 압박 예방
+  index: 0
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-head'
+- kind: sentence
+  situation: 비골신경 압박 예방
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-knee'
+- kind: sentence
+  situation: 비골신경 압박 예방
+  index: 2
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-leg'
+- kind: sentence
+  situation: 비골신경 압박 예방
+  index: 3
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-leg'
+- kind: sentence
+  situation: 비골신경 압박 예방
+  index: 4
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-knee'
+- kind: sentence
+  situation: 압력점 점검
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-head'
+- kind: sentence
+  situation: 압력점 점검
+  index: 3
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-head'
+- kind: sentence
+  situation: 보호대 패딩 적용
+  index: 2
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-finger'
+- kind: sentence
+  situation: 보호대 패딩 적용
+  index: 4
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-finger'
+- kind: sentence
+  situation: 상완신경총 견인 예방
+  index: 0
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-arm'
+- kind: sentence
+  situation: 상완신경총 견인 예방
+  index: 2
+  fields:
+  - words
+  why: '헤드워드 어긋남(a bit lower는 비교 형용사): w-arm, w-lower'
+- kind: sentence
+  situation: 상완신경총 견인 예방
+  index: 3
+  fields:
+  - words
+  - chunks
+  why: '쉬운 단어 태그 빼기: w-arm / 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)'
+- kind: sentence
+  situation: 장시간 압박 조직 감시
+  index: 4
+  fields:
+  - words
+  - en
+  - ko
+  - chunks
+  why: '쉬운 단어 태그 빼기: w-time / 근거로 정해진 재평가 간격이 없다 — in an hour를 정해진 간격처럼 말하지 않게(검토 A S2)'
+- kind: sentence
+  situation: 팔 외전 각도 제한
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-arm'
+- kind: sentence
+  situation: 체형별 압박 관리
+  index: 0
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-patient'
+- kind: sentence
+  situation: 체형별 압박 관리
+  index: 2
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-body'
+- kind: sentence
+  situation: 체형별 압박 관리
+  index: 4
+  fields:
+  - words
+  - chunks
+  why: '쉬운 단어 태그 빼기: w-body / 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)'
+- kind: sentence
+  situation: 취약군 말초 보호
+  index: 4
+  fields:
+  - words
+  - chunks
+  why: '쉬운 단어 태그 빼기: w-finger, w-toe / 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)'
+- kind: sentence
+  situation: 술후 신경 손상 발견
+  index: 0
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-hand'
+- kind: sentence
+  situation: 술후 신경 손상 발견
+  index: 3
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-finger'
+- kind: sentence
+  situation: 술후 신경 손상 발견
+  index: 4
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-hand'
+- kind: sentence
+  situation: 급성 시력 손상 의심
+  index: 0
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-see'
+- kind: sentence
+  situation: 급성 시력 손상 의심
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-doctor'
+- kind: sentence
+  situation: 급성 시력 손상 의심
+  index: 4
+  fields:
+  - words
+  - chunks
+  why: '쉬운 단어 태그 빼기: w-time, w-doctor / 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)'
+- kind: sentence
+  situation: 장시간 수술 손상 재평가
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-hour / 쉬운 단어 태그 빼기: w-eight(숫자 단어, 검토 A W5)'
+- kind: sentence
+  situation: 장시간 수술 손상 재평가
+  index: 4
+  fields:
+  - words
+  - chunks
+  why: '쉬운 단어 태그 빼기: w-nurse / 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)'
+- kind: sentence
+  situation: 손상 발생 기록·보고
+  index: 2
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-patient'
+- kind: word
+  id: w-stretch
+  fields:
+  - ko
+  why: 쓰임 셋(6.1·6.4·10.2)이 모두 타동사라 자동사 `늘어나다`를 타동으로(검토 A W11)
+- kind: word
+  id: w-shift
+  fields:
+  - ko
+  why: 14.4 shift his position은 자세를 바꾸는 타동 쓰임이라 `밀리다`만으로는 어긋난다(검토 A W12)
+- kind: word
+  id: w-position
+  fields:
+  - ko
+  why: 8.2 headrest position은 위치, 14.4 shift his position은 자세라 두 뜻을 다 담는다(검토 A W13)
+- kind: word
+  id: w-palm
+  fields:
+  - example
+  why: 몸에 붙인 팔에 손바닥 위(뒤침)는 틀림 — ASA·AORN은 붙인 팔은 중립. 팔 받침대 위 장면으로(검토 A S1 권함 안)
+- kind: sentence
+  situation: 천골·발꿈치 욕창 위험
+  index: 3
+  fields:
+  - chunks
+  why: 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)
+- kind: sentence
+  situation: 말초 순환 감시
+  index: 4
+  fields:
+  - chunks
+  why: 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)
+- kind: sentence
+  situation: 구획증후군 조기 징후
+  index: 4
+  fields:
+  - chunks
+  why: 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)
+- kind: sentence
+  situation: 각막 눈 보호
+  index: 4
+  fields:
+  - chunks
+  why: 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)
+- kind: sentence
+  situation: 압박성 횡문근융해 의심
+  index: 4
+  fields:
+  - chunks
+  why: 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)
+- kind: sentence
+  situation: 손상 발생 기록·보고
+  index: 4
+  fields:
+  - chunks
+  why: 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)
+- kind: sentence
+  situation: 말초 순환 감시
+  index: 0
+  fields:
+  - ko
+  why: 피부는 체온이 아니라 온도 — w-temperature ko를 온도로 고친 이유 그대로(검토 A KO1)
+- kind: sentence
+  situation: 체위 재조정 압박 완화
+  index: 0
+  fields:
+  - ko
+  why: 주제의 다른 문장은 모두 압력점(검토 A KO2)
+- kind: word-remove
+  id: w-eight
+  why: 숫자 단어 — 공통 쉬운 단어 목록의 ten과 같은 꼴(검토 A W5). 19.1 words에서도 뺐다
+- kind: word-remove
+  id: w-tuck
+  why: 0.3을 팔 받침대 장면으로 바꿔 어느 문장도 태그하지 않게 됐다(검토 A W6, S1 권함 안)
+- kind: sentence
+  situation: 척골신경 보호
+  index: 0
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): Keep the forearms supinated to protect the ulnar nerve → On arm boards, keep the forearms supinated to protect the ulnar nerve.(조건 없는 뒤침 — 팔 받침대 위에서만 맞음, 몸 옆에 붙인 팔은 중립; 검토 A K1); +w-board'
+- kind: word
+  id: w-protect
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): 예문을 바꾼 문장으로'
+- kind: word
+  id: w-ulnar
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): 예문을 바꾼 문장으로'
+- kind: word
+  id: w-nerve
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): 예문을 바꾼 문장으로'
+- kind: word
+  id: w-forearm
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): 주제 밖 예문이 조건 없는 뒤침과 같은 꼴 — 새 0.0(팔 받침대 조건)으로(검토 A W15)'
+- kind: word
+  id: w-supinate
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): 주제 밖 예문이 조건 없는 뒤침과 같은 꼴 — 새 0.0(팔 받침대 조건)으로(검토 A W15)'
+- kind: word-remove
+  id: w-improve
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): 15.1 문장(…often improves)을 바꿔(K2) 어느 문장도 태그하지 않게 됨 — swap 15 words에서도 뺐다(검토 A W7)'
+- kind: sentence
+  situation: 술후 신경 손상 발견
+  index: 1
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): Some positioning-related numbness can happen and often improves → I can''t say yet what''s causing the numbness.(환자에게 원인을 사실상 인정하고 호전을 예측 — 원인·경과는 의사가 평가, swap 15가 오답으로 가르치는 말; 검토 A K2); −w-improve(은행에서 지움)'
+- kind: word
+  id: w-numbness
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): 예문을 바꾼 문장으로'
+- kind: sentence
+  situation: 압박성 횡문근융해 의심
+  index: 2
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): Let''s send a CK and notify the team → Let''s notify the team and ask whether to send a CK.(오더 없이 간호사가 검사를 보내는 꼴 — 검사는 오더·프로토콜에 따라, 간호사는 알리고 묻는다; 검토 A K3); words 순서를 새 문장 순으로'
+- kind: word
+  id: w-send
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): 예문을 바꾼 문장으로'
+- kind: word
+  id: w-ck
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): 예문을 바꾼 문장으로'
+- kind: word
+  id: w-notify
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): 예문을 바꾼 문장으로'
+- kind: sentence
+  situation: 장시간 수술 손상 재평가
+  index: 1
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): After eight hours we check every pressure point → After a long case like this, we check every pressure point.(여덟 시간이 지나야 본다는 규칙으로 읽힘 — 정해진 시간 기준 없음; 검토 A K4); words 그대로'
+- kind: sentence
+  situation: 안면 압박 확인
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): keyPhrase chunks가 구 경계를 끊음(Nothing on / the face / is being pinched) → Nothing / on the face / is being pinched — 문장은 그대로(검토 A §9-3)'
+- kind: sentence
+  situation: 체형별 압박 관리
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): keyPhrase chunks가 구 경계를 끊음(This patient is thin, / so bony prominences / are at / higher risk) → This patient is thin, / so bony prominences / are / at higher risk — 문장은 그대로(검토 A §9-3)'
+- kind: sentence
+  situation: 취약군 말초 보호
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): keyPhrase chunks가 구 경계를 끊음(She''s diabetic / with compromised / circulation) → She''s diabetic / with / compromised circulation — 문장은 그대로(검토 A §9-3)'
+- kind: sentence
+  situation: 구획증후군 조기 징후
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): keyPhrase chunks가 구 경계를 끊음(Pain is / out of proportion / to the exam) → Pain / is out of proportion / to the exam — 문장은 그대로(검토 A §9-3)'
+- kind: sentence
+  situation: 압박성 횡문근융해 의심
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): keyPhrase chunks가 구 경계를 끊음(The urine is / dark, / tea-colored) → The urine / is dark, / tea-colored — 문장은 그대로(검토 A §9-3)'
+- kind: sentence
+  situation: 장시간 수술 손상 재평가
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): keyPhrase chunks가 구 경계를 끊음(Document findings / before we / hand off) → Document findings / before / we hand off — 문장은 그대로(검토 A §9-3)'
+- kind: sentence
+  situation: 말초 순환 감시
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): keyPhrase chunks가 구 경계를 끊음(I''ll recheck / perfusion periodically) → I''ll recheck / perfusion / periodically — 문장은 그대로(검토 A §9-3)'
+- kind: sentence
+  situation: 척골신경 보호
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): keyPhrase chunks가 구 경계를 끊음(Make sure / the arm isn''t / pressing against / the rail) → Make sure / the arm / isn''t pressing / against the rail — 문장은 그대로(검토 A §9-3)'
+- kind: sentence
+  situation: 압력점 점검
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): keyPhrase chunks가 구 경계를 끊음(Heels, elbows, sacrum, / and back / of the head) → Heels, elbows, / sacrum, / and back of the head — 문장은 그대로(검토 A §9-3)'
+- kind: sentence
+  situation: 안면 압박 확인
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): keyPhrase chunks가 구 경계를 끊음(Let me / make sure / the ear isn''t / folded under) → Let me / make sure / the ear / isn''t folded under — 문장은 그대로(검토 A §9-3)'
+- kind: sentence
+  situation: 각막 눈 보호
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): keyPhrase chunks가 구 경계를 끊음(Nothing should / rest against / the eyes) → Nothing / should rest / against the eyes — 문장은 그대로(검토 A §9-3)'
+- kind: sentence
+  situation: 구획증후군 조기 징후
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-07 사용자 결정, 묶음 12): keyPhrase chunks가 구 경계를 끊음(We need to / escalate this / immediately) → We need / to escalate this / immediately — 문장은 그대로(검토 A §9-3)'
+- kind: sentence
+  situation: 각막 눈 보호
+  index: 0
+  fields:
+  - ko
+  why: '독립 리뷰 반영(2026-12-07, 묶음 12): 주어 없는 능동 「바르고 감았어요」가 학습자가 직접 눈을 보호했다는 말로 읽힘 → 상태 보고(새 seed의 확인하는 학습자, order 3 줄 1과 같은 꼴; 독립 리뷰 MEDIUM)'
+- kind: word
+  id: w-eye
+  fields:
+  - exKo
+  why: '독립 리뷰 반영(2026-12-07, 묶음 12): 예문 3.0의 ko를 고친 것에 맞춤'
+- kind: word
+  id: w-lubricate
+  fields:
+  - exKo
+  why: '독립 리뷰 반영(2026-12-07, 묶음 12): 예문 3.0의 ko를 고친 것에 맞춤'
+- kind: word
+  id: w-tape
+  fields:
+  - exKo
+  why: '독립 리뷰 반영(2026-12-07, 묶음 12): 예문 3.0의 ko를 고친 것에 맞춤'
+- kind: word
+  id: w-shut
+  fields:
+  - exKo
+  why: '독립 리뷰 반영(2026-12-07, 묶음 12): 예문 3.0의 ko를 고친 것에 맞춤'
+- kind: sentence
+  situation: 체위 재조정 압박 완화
+  index: 0
+  fields:
+  - ko
+  why: '독립 리뷰 반영(2026-12-07, 묶음 12): 「압력점을 덜어 주도록」은 번역투(덜어 주는 것은 압박) → 「압력점에 실린 압박을 덜도록」(독립 리뷰 LOW, swap 14 ko·w-offload exKo도 같은 꼴로)'
+- kind: word
+  id: w-offload
+  fields:
+  - exKo
+  why: '독립 리뷰 반영(2026-12-07, 묶음 12): 14.0 ko와 같은 꼴로(덜어 주는 것은 압박)'
+- kind: sentence
+  situation: 비골신경 압박 예방
+  index: 0
+  fields:
+  - en
+  - ko
+  - chunks
+  why: '오너 결정 반영(2026-12-07, 묶음 12 결과 검토): keyPhrase 1.0 교체(오너 결정, 결과 검토 정할 것 2-(b)) — 뼈가 신경을 누른다는 말은 해부로 거꾸로(신경이 비골두에 대어 눌림)'
+- kind: word
+  id: w-fibular
+  fields:
+  - example
+  - exKo
+  why: '오너 결정 반영(2026-12-07, 묶음 12 결과 검토): 예문 1.0 교체에 맞춤'
+- kind: word
+  id: w-compress
+  fields:
+  - example
+  - exKo
+  why: '오너 결정 반영(2026-12-07, 묶음 12 결과 검토): 예문 1.0 교체에 맞춤'
+- kind: word
+  id: w-peroneal
+  fields:
+  - example
+  - exKo
+  why: '오너 결정 반영(2026-12-07, 묶음 12 결과 검토): 예문 1.0 교체에 맞춤'
+- kind: sentence
+  situation: 상완신경총 견인 예방
+  index: 2
+  fields:
+  - en
+  - ko
+  - chunks
+  why: '오너 결정 반영(2026-12-07, 묶음 12 결과 검토): keyPhrase 6.2 교체(오너 결정, 정할 것 2-(b)) — a bit lower가 받침대 높이로 읽히면 매트보다 낮춰 상완신경총을 당기는 쪽을 가르침 → 각도 말'
+- kind: word
+  id: w-reposition
+  fields:
+  - example
+  - exKo
+  why: '오너 결정 반영(2026-12-07, 묶음 12 결과 검토): 예문 6.2 교체에 맞춤'
+- kind: word
+  id: w-board
+  fields:
+  - example
+  - exKo
+  why: '오너 결정 반영(2026-12-07, 묶음 12 결과 검토): 예문 6.2 교체에 맞춤'
+- kind: sentence
+  situation: 상완신경총 견인 예방
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: '오너 결정 반영(2026-12-07, 묶음 12 결과 검토): keyPhrase 6.2를 각도 말로 바꾼 연쇄 — I''ll lower the board도 높이로 읽힘 → bring the board in(w-lower 대신 w-bring)'
+- kind: sentence
+  situation: 팔 외전 각도 제한
+  index: 1
+  fields:
+  - en
+  - ko
+  - chunks
+  why: '오너 결정 반영(2026-12-07, 묶음 12 결과 검토): keyPhrase 10.1 교체(오너 결정, 정할 것 2-(b)) — bring…down이 받침대 높이로 읽힘 → 각도 말 in a notch'
+- kind: word
+  id: w-bring
+  fields:
+  - example
+  - exKo
+  why: '오너 결정 반영(2026-12-07, 묶음 12 결과 검토): 예문 10.1 교체에 맞춤'
+- kind: word
+  id: w-notch
+  fields:
+  - example
+  - exKo
+  why: '오너 결정 반영(2026-12-07, 묶음 12 결과 검토): 예문 10.1 교체에 맞춤'
+- kind: sentence
+  situation: 팔 외전 각도 제한
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: '오너 결정 반영(2026-12-07, 묶음 12 결과 검토): keyPhrase 10.1을 각도 말로 바꾼 연쇄 — I''ll lower the board도 높이로 읽힘 → bring the board in(w-lower 대신 w-bring)'
+- kind: word
+  id: w-lower
+  fields:
+  - example
+  - exKo
+  why: '오너 결정 반영(2026-12-07, 묶음 12 결과 검토): 예문 6.4가 bring the board in으로 바뀌어 w-lower를 쓰는 9.4로 옮김'
+- kind: sentence
+  situation: 비골신경 압박 예방
+  index: 0
+  fields:
+  - chunks
+  why: '오너 결정 반영(2026-12-07, 묶음 12 결과 검토): 바뀐 값 독립 리뷰(REVIEW-fable-owner-b12.md) M1 — at the fibular head가 한 조각이라 The peroneal nerve at the fibular head can get compressed.도 조립됨 → compressed at + the fibular head'
+- kind: sentence
+  situation: 상완신경총 견인 예방
+  index: 2
+  fields:
+  - chunks
+  why: '오너 결정 반영(2026-12-07, 묶음 12 결과 검토): 바뀐 값 독립 리뷰(REVIEW-fable-owner-b12.md) L2 — a bit과 closer in을 바꾼 …closer in a bit.도 자연스러움 → a bit closer in 한 조각'

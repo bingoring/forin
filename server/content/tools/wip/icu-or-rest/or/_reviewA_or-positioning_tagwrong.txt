@@ -1,0 +1,187 @@
+=== 0 TAG: He's on the table and anesthesia's all set — where do you want to start?
+  0.0 dKo ['중립 정렬 상태를 확인할 곳으로 옮길게요.', '척추 정렬은 자세에 따라 틀어져요.']  blank {"answer": "neutral", "options": [{"en": "flexed"}, {"en": "neutral"}, {"en": "rotated"}, {"en": "tilted"}]}
+  0.1 dKo ['머리, 어깨, 엉덩이가 다 일직선인지 발치에서 보셨어요?', '머리와 어깨와 엉덩이는 정렬의 기준점이 돼요.']  blank {"answer": "shoulders", "options": [{"en": "shoulders"}, {"en": "knees"}, {"en": "ankles"}, {"en": "elbows"}]}
+  0.2 dKo ['발꿈치를 확인할 침대 끝쪽으로 먼저 가 보세요.', '침대 가장자리에 걸친 발꿈치는 압박을 더 받아요.']  blank {"answer": "edge", "options": [{"en": "rail"}, {"en": "cart"}, {"en": "edge"}, {"en": "pad"}]}
+  0.3 dKo ['앙와위 자세를 잡을 인원부터 모을게요.', '수술포를 덮은 뒤에는 자세를 고치기 어려워요.']  blank {"answer": "supine", "options": [{"en": "prone"}, {"en": "lateral"}, {"en": "upright"}, {"en": "supine"}]}
+  0.4 dKo ['팔이 양옆에 잘 놓여 있는지 직접 보셨어요?', '양옆에 놓인 팔에도 눌림이 생길 때가 있어요.']  blank {"answer": "resting", "options": [{"en": "stretching"}, {"en": "folding"}, {"en": "lifting"}, {"en": "resting"}]}
+  0.5 dKo ['머리가 중앙에 있는지 확인할 조명부터 켤게요.', '수술대 중앙선이 머리 정렬의 기준이 돼요.']  blank {"answer": "centered", "options": [{"en": "strapped"}, {"en": "centered"}, {"en": "tucked"}, {"en": "covered"}]}
+  slider ['Does he look okay to you now?', 'Are his head and hips lined up?', 'Spine neutral, arms padded, heels off?'] 1
+  swap {"options": ["Let's check his alignment first, then we'll drape.", "He looks fine to me, so let's drape.", "We can fix his alignment after we drape."], "answer": "Let's check his alignment first, then we'll drape.", "answerAt": null, "before": ["", "He looks fine to me, so let's drape.", ""]}
+=== 1 TAG: Safety strap's here — where do you want it?
+  1.0 dKo ['안전대를 채울 무릎 위 지점을 표시합니다.', '안전대는 다리가 밀리지 않게 잡아 둡니다.']  blank {"answer": "strap", "options": [{"en": "cuff"}, {"en": "strap"}, {"en": "drape"}, {"en": "pillow"}]}
+  1.1 dKo ['너무 조이면 다리 순환을 방해해요.', '느슨하면 고정 효과가 떨어져요.']  blank {"answer": "snug", "options": [{"en": "tidy"}, {"en": "dry"}, {"en": "snug"}, {"en": "sterile"}]}
+  1.2 dKo ['안전대를 손으로 눌러 조임을 보셨어요?', '안전대 밑으로 시트가 구겨져 들어갔나요?']  blank {"answer": "slip", "options": [{"en": "fold"}, {"en": "slip"}, {"en": "pull"}, {"en": "bend"}]}
+  1.3 dKo ['무릎 위 손가락 두 마디쯤에 안전대를 채울게요 — 베개 좀 건네 주시겠어요?', '무릎 위 손가락 두 마디쯤에 안전대를 채울게요 — 장갑 좀 건네 주시겠어요?']  blank {"answer": "place", "options": [{"en": "wash"}, {"en": "cut"}, {"en": "order"}, {"en": "place"}]}
+  1.4 dKo ['피부 상태를 확인할 쪽부터 시트를 접을게요.', '안전대 자국은 오래 두면 피부에 남아요.']  blank {"answer": "skin", "options": [{"en": "skin"}, {"en": "tube"}, {"en": "chart"}, {"en": "wrist"}]}
+  1.5 dKo ['다리 자세가 잡히면 안전대를 확인할 자리부터 비울게요.', '다리 자세가 바뀌면 안전대 조임도 달라져요.']  blank {"answer": "strap", "options": [{"en": "strap"}, {"en": "cuff"}, {"en": "pillow"}, {"en": "pad"}]}
+  slider ['Is the strap on all right?', 'Is it snug but not too tight?', 'Is it snug, and is the skin clear?'] 0
+  swap {"options": ["Leave it loose so he's comfortable.", "Let's make it snug, then check we can slip fingers under it.", "Pull it as tight as it goes, he can't slip."], "answer": "Let's make it snug, then check we can slip fingers under it.", "answerAt": null, "before": ["", "Pull it as tight as it goes, he can't slip.", ""]}
+=== 2 TAG: I've put his arms out on the boards — how do they look to you?
+  2.0 dKo ['팔을 너무 벌리면 신경이 당겨져요.', '팔이 닿는 면에는 패딩을 덧대요.']  blank {"answer": "arm", "options": [{"en": "leg"}, {"en": "arm"}, {"en": "knee"}, {"en": "neck"}]}
+  2.1 dKo ['중립 자세로 두면 신경에 걸리는 당김이 줄어요.', '올려 둔 팔도 시간이 가면 차츰 늘어져요.']  blank {"answer": "neutral", "options": [{"en": "neutral"}, {"en": "folded"}, {"en": "crossed"}, {"en": "raised"}]}
+  2.2 dKo ['그래야 팔이 한쪽으로 기울지 않게 고정돼요.', '상완신경총은 목에서 팔로 이어져 내려가요.']  blank {"answer": "protects", "options": [{"en": "checks"}, {"en": "exposes"}, {"en": "measures"}, {"en": "protects"}]}
+  2.3 dKo ['상완신경총을 보호하려면 팔 받침대에 패딩을 한 겹 더 댈게요.', '팔도 높이 벌릴수록 상완신경총이 더 팽팽하게 당겨져요.']  blank {"answer": "protect", "options": [{"en": "weigh"}, {"en": "protect"}, {"en": "scan"}, {"en": "trim"}]}
+  2.4 dKo ['끈을 고정하기 전에 각도를 볼 높이부터 잡을게요.', '고정한 뒤에는 각도를 바꾸기 번거로워요.']  blank {"answer": "angle", "options": [{"en": "weight"}, {"en": "color"}, {"en": "length"}, {"en": "angle"}]}
+  2.5 dKo ['각도가 넘어가면 팔의 신경도 같이 늘어나요.', '수술대 끝쪽에서 팔이 바깥으로 떨어지는 일도 있어요.']  blank {"answer": "back", "options": [{"en": "up"}, {"en": "back"}, {"en": "out"}, {"en": "away"}]}
+  slider ['Does the arm look okay out there?', 'Is the arm board angle where we want it?', 'Is the arm abducted within our policy?'] 2
+  swap {"options": ["The arm is fine out there, we'll look later.", "Just tape the arm down so it stays put.", "Let's check the arm board angle and the hand position now."], "answer": "Let's check the arm board angle and the hand position now.", "answerAt": null, "before": ["", "The arm is fine out there, we'll look later.", ""]}
+=== 3 TAG: I've got a pillow here for his legs — where do you want it?
+  3.0 dKo ['발꿈치를 완전히 띄울 베개부터 챙겨 올게요.', '눌린 발꿈치는 피부가 금세 상해요.']  blank {"answer": "heels", "options": [{"en": "heels"}, {"en": "toes"}, {"en": "knees"}, {"en": "elbows"}]}
+  3.1 dKo ['베개를 받칠 종아리 밑 자리부터 비워 주세요.', '종아리 밑 베개는 발꿈치가 뜨게 도와줘요.']  blank {"answer": "calves", "options": [{"en": "thighs"}, {"en": "ankles"}, {"en": "shins"}, {"en": "calves"}]}
+  3.2 dKo ['뼈가 튀어나온 부위를 확인할 시트부터 걷으세요.', '튀어나온 뼈 부위에는 압력이 한곳에 모여요.']  blank {"answer": "bony", "options": [{"en": "sore"}, {"en": "wet"}, {"en": "bony"}, {"en": "dry"}]}
+  3.3 dKo ['발꿈치를 패딩해서 시트 끝에 걸리지 않게 할게요.', '발꿈치는 매트리스에 닿으면 압력이 걸려요.']  blank {"answer": "nothing", "options": [{"en": "no one"}, {"en": "nothing"}, {"en": "anyone"}, {"en": "someone"}]}
+  3.4 dKo ['압력점을 한 번 더 확인할 순서부터 잡을게요.', '수술포를 덮고 나면 압력점은 눈에 안 보여요.']  blank {"answer": "pressure", "options": [{"en": "pulse"}, {"en": "entry"}, {"en": "pain"}, {"en": "pressure"}]}
+  slider ['Are his heels floating off the mattress?', 'Are heels floating and calves supported?', 'Heels floating, calves supported, pads set?'] 0
+  swap {"options": ["Let's pad the heels and lay them on the mattress.", "Let's put the pillow under the calves so the heels float.", "Put the pillow right under his heels."], "answer": "Let's put the pillow under the calves so the heels float.", "answerAt": null, "before": ["", "Put the pillow right under his heels.", ""]}
+=== 4 TAG: He's all set to turn whenever you're ready.
+  4.0 dKo ['제 구령에 맞춰 옮길 자리부터 정해요.', '구령은 팀이 동시에 움직이게 해 줘요.']  blank {"answer": "move", "options": [{"en": "tilt"}, {"en": "move"}, {"en": "lock"}, {"en": "stop"}]}
+  4.1 dKo ['기도랑 라인은 몇 분이 보시나요?', '라인은 돌릴 때 가장 앞서 당겨져요.']  blank {"answer": "airway", "options": [{"en": "monitor"}, {"en": "airway"}, {"en": "stretcher"}, {"en": "cart"}]}
+  4.2 dKo ['옮기기 전에 다들 장갑 끼셨나요?', '옮길 때는 여럿이 함께 힘을 써요.']  blank {"answer": "ready", "options": [{"en": "quiet"}, {"en": "gloved"}, {"en": "ready"}, {"en": "seated"}]}
+  4.3 dKo ['제 구령에 맞춰 같이 돌릴게요 — 다들 라인 정리하셨나요?', '돌릴 때는 한 분이 구령을 맡아서 같이 맞춰요.']  blank {"answer": "roll", "options": [{"en": "roll"}, {"en": "lift"}, {"en": "slide"}, {"en": "carry"}]}
+  4.4 dKo ['옮기기 전에 기도를 맡을 분께 먼저 말할게요.', '기도를 미리 맡겨 두면 혼선이 줄어요.']  blank {"answer": "airway", "options": [{"en": "airway"}, {"en": "suction"}, {"en": "bed"}, {"en": "pole"}]}
+  4.5 dKo ['제가 다섯까지 세면 그때 같이 돌릴게요.', '구령이 있으면 힘이 쏠리지 않아요.']  blank {"answer": "roll", "options": [{"en": "lower"}, {"en": "tilt"}, {"en": "roll"}, {"en": "slide"}]}
+  slider ['Is everyone set to move him?', "Who's on the airway and the lines?", 'Airway, lines, Foley: who has each?'] 1
+  swap {"options": ["We'll just roll him and sort out roles as we go.", "Everyone knows their jobs, so let's roll.", "Let's agree who has the airway and the lines before we roll."], "answer": "Let's agree who has the airway and the lines before we roll.", "answerAt": null, "before": ["", "We'll just roll him and sort out roles as we go.", ""]}
+=== 5 TAG: Induction's done and anesthesia's happy — okay to start prepping?
+  5.0 dKo ['잠드셨으니 모니터 선을 다시 정리할게요.', '유도 뒤엔 스스로 몸을 못 가눠요.']  blank {"answer": "positioning", "options": [{"en": "bedding"}, {"en": "positioning"}, {"en": "clothing"}, {"en": "monitoring"}]}
+  5.1 dKo ['팔이 아직 중립으로 잘 패딩됐는지 눈으로 보셨어요?', '마취 중에는 팔에 힘이 하나도 없어요.']  blank {"answer": "arms", "options": [{"en": "legs"}, {"en": "hips"}, {"en": "feet"}, {"en": "arms"}]}
+  5.2 dKo ['자세가 밀리지 않았는지 확인할 테이블 옆에 설게요.', '유도 중에는 조금씩 밀릴 때도 종종 생겨요.']  blank {"answer": "shifted", "options": [{"en": "bled"}, {"en": "shifted"}, {"en": "dripped"}, {"en": "spilled"}]}
+  5.3 dKo ['마취가 들어갔으니 정렬을 확인할 동료를 부를게요.', '정렬이 마취 뒤에 틀어지는 때가 많아요.']  blank {"answer": "alignment", "options": [{"en": "sedation"}, {"en": "breathing"}, {"en": "alignment"}, {"en": "pulse"}]}
+  5.4 dKo ['유도하는 동안 아무도 몸을 건드리지 않았어야 해요.', '유도하는 동안 근육에서 점점 힘이 빠져요.']  blank {"answer": "moved", "options": [{"en": "dropped"}, {"en": "leaked"}, {"en": "expired"}, {"en": "moved"}]}
+  slider ['Does he look the same as before?', 'Did anything shift during induction?', 'Did induction shift his head, arms, or hips?'] 0
+  swap {"options": ["He's asleep now, so let's recheck that nothing shifted.", "We checked before induction, so we can skip it.", "He's asleep, so the position can't have changed."], "answer": "He's asleep now, so let's recheck that nothing shifted.", "answerAt": null, "before": ["", "He's asleep, so the position can't have changed.", ""]}
+=== 6 TAG: We're about to go prone — what do you need set up on your end?
+  6.0 dKo ['복부가 눌리지 않게 가슴 롤을 놓을 자리부터 볼게요.', '복부가 눌리면 숨쉬기가 더 힘들어요.']  blank {"answer": "free", "options": [{"en": "warm"}, {"en": "free"}, {"en": "dry"}, {"en": "quiet"}]}
+  6.1 dKo ['뒤집을 때는 머리와 몸이 나란히 돌아가요.', '복와위에서는 얼굴을 한쪽으로 돌려 둬요.']  blank {"answer": "hands", "options": [{"en": "gowns"}, {"en": "chairs"}, {"en": "hands"}, {"en": "tables"}]}
+  6.2 dKo ['얼굴과 눈을 보호할 패딩이 제자리인지 확인하세요.', '복와위에서는 얼굴과 눈에 압력이 걸려요.']  blank {"answer": "proper", "options": [{"en": "thin"}, {"en": "wet"}, {"en": "proper"}, {"en": "spare"}]}
+  6.3 dKo ['뒤집기 전에 복와위 지지대를 세팅할 공간부터 비울게요.', '복와위 지지대는 가슴과 골반을 받쳐서 복부를 비워 줘요.']  blank {"answer": "frame", "options": [{"en": "stirrup"}, {"en": "tower"}, {"en": "frame"}, {"en": "monitor"}]}
+  6.4 dKo ['인력이 충분한지 확인할 책임자부터 정하세요.', '인력이 부족하면 돌리는 도중에 균형을 잃어요.']  blank {"answer": "staff", "options": [{"en": "staff"}, {"en": "pumps"}, {"en": "pens"}, {"en": "pillows"}]}
+  6.5 dKo ['얼굴을 패딩할 패드를 뒤집기 전에 꺼내 둘게요.', '뒤집힌 얼굴은 한쪽 뺨에 압력이 걸려요.']  blank {"answer": "carefully", "options": [{"en": "tightly"}, {"en": "roughly"}, {"en": "carefully"}, {"en": "loosely"}]}
+  slider ['Ready when you are.', 'Are you ready for us to flip him?', 'Airway secure? Then we flip on your say.'] 2
+  swap {"options": ["We're ready, so I'll flip him now.", "We're ready, so you can finish later.", "The rolls are set. Tell us when you're ready, then we'll flip."], "answer": "The rolls are set. Tell us when you're ready, then we'll flip.", "answerAt": null, "before": ["", "We're ready, so I'll flip him now.", ""]}
+=== 7 TAG: Stirrups are up and locked — want me to start with his left leg?
+  7.0 dKo ['양쪽 다리를 올릴 등자부터 봐 주세요.', '등자는 다리를 받치는 높이가 조절돼요.']  blank {"answer": "together", "options": [{"en": "slowly"}, {"en": "together"}, {"en": "quietly"}, {"en": "firmly"}]}
+  7.1 dKo ['고관절을 굽히되 과하게 돌리지 않을 쿠션부터 두세요.', '고관절은 과하게 돌리면 손상을 입어요.']  blank {"answer": "flexed", "options": [{"en": "locked"}, {"en": "tucked"}, {"en": "flexed"}, {"en": "lowered"}]}
+  7.2 dKo ['등자 기둥 쪽 비골신경을 살펴볼 조명부터 맞추세요.', '비골신경은 무릎 바깥쪽 얕은 곳을 지나가요.']  blank {"answer": "peroneal", "options": [{"en": "peroneal"}, {"en": "radial"}, {"en": "ulnar"}, {"en": "femoral"}]}
+  7.3 dKo ['고관절을 보호하려면 양쪽 다리를 올릴 등자 높이부터 맞출게요.', '고관절은 다리를 벌린 채 오래 굽히면 부담을 받아요.']  blank {"answer": "protect", "options": [{"en": "measure"}, {"en": "protect"}, {"en": "mark"}, {"en": "drape"}]}
+  7.4 dKo ['양쪽 다 압박을 확인할 순서부터 세울게요.', '비골신경은 등자 기둥에 닿으면 압박을 받아요.']  blank {"answer": "pressure", "options": [{"en": "tension"}, {"en": "pressure"}, {"en": "bleeding"}, {"en": "swelling"}]}
+  7.5 dKo ['등자 안에서 고관절이 돌아갔는지 확인할 동료를 양쪽에 세우세요.', '등자 안에서 고관절이 과하게 돌아가면 골반이 틀어져요.']  blank {"answer": "far", "options": [{"en": "far"}, {"en": "long"}, {"en": "fast"}, {"en": "often"}]}
+  slider ['Can we lift his legs now?', 'Can we raise both legs together?', 'Both legs up together, hips not twisted?'] 1
+  swap {"options": ["Let's raise both legs together to protect his hips.", "Let's lift both legs as high as they'll go.", "Just lift one leg, then the other."], "answer": "Let's raise both legs together to protect his hips.", "answerAt": null, "before": ["", "Just lift one leg, then the other.", ""]}
+=== 8 TAG: He's over on his side now — what do you need from me?
+  8.0 dKo ['겨드랑이 롤을 놓을 아래쪽 어깨부터 살피세요.', '겨드랑이 롤은 아래쪽 팔에 압박이 가지 않게 도와줘요.']  blank {"answer": "roll", "options": [{"en": "strap"}, {"en": "roll"}, {"en": "board"}, {"en": "tray"}]}
+  8.1 dKo ['빈백으로 고정할 자세부터 확인하세요.', '빈백은 공기를 빼면 단단하게 굳어요.']  blank {"answer": "bean bag", "options": [{"en": "bean bag"}, {"en": "pillow"}, {"en": "blanket"}, {"en": "towel roll"}]}
+  8.2 dKo ['아래쪽 팔 상태를 확인할 곳으로 가세요.', '아래쪽 팔이 몸 아래 깔리면 부담이 커요.']  blank {"answer": "compressed", "options": [{"en": "stretched"}, {"en": "compressed"}, {"en": "bandaged"}, {"en": "covered"}]}
+  8.3 dKo ['측와위에서는 아래쪽 어깨가 체중을 받아요.', '겨드랑이 롤은 어깨 아래쪽 신경을 보호해 줘요.']  blank {"answer": "lateral", "options": [{"en": "lateral"}, {"en": "supine"}, {"en": "prone"}, {"en": "sitting"}]}
+  8.4 dKo ['아래쪽 팔이 지지되는지 확인할 테이블 옆에 설게요.', '아래쪽 팔도 지지가 없으면 늘어져요.']  blank {"answer": "support", "options": [{"en": "slack"}, {"en": "support"}, {"en": "stitches"}, {"en": "height"}]}
+  8.5 dKo ['겨드랑이 롤을 패딩해서 피부에 자국이 남지 않게 할게요.', '롤이 단단하면 겨드랑이 쪽 신경이 눌려요.']  blank {"answer": "nerve", "options": [{"en": "skin"}, {"en": "vein"}, {"en": "nerve"}, {"en": "bone"}]}
+  slider ['Is the roll under him okay?', 'Is the axillary roll below the down shoulder?', 'Roll below shoulder, arm supported, bag firm?'] 1
+  swap {"options": ["The bean bag is firm, so the pressure points are fine.", "Let's secure the bean bag, then check the pressure points.", "Let's secure the bean bag and skip the recheck."], "answer": "Let's secure the bean bag, then check the pressure points.", "answerAt": null, "before": ["", "The bean bag is firm, so the pressure points are fine.", ""]}
+=== 9 TAG: The surgeon wants him steep head-down as soon as we're ready.
+  9.0 dKo ['패드가 깔려 있는지 확인할 쪽부터 살펴볼게요.', '미끄럼 방지 패드는 한쪽으로 밀리는 걸 막아 줘요.']  blank {"answer": "under", "options": [{"en": "under"}, {"en": "over"}, {"en": "behind"}, {"en": "beside"}]}
+  9.1 dKo ['테이블을 기울이기 전에 고정할 끈부터 확인하세요.', '테이블을 기울이면 체중이 위쪽으로 몰려요.']  blank {"answer": "secured", "options": [{"en": "sedated"}, {"en": "draped"}, {"en": "warmed"}, {"en": "secured"}]}
+  9.2 dKo ['어깨를 살피세요 — 지지대가 헐거워지면 안 돼요.', '어깨 지지대는 머리 쪽으로 밀리는 것을 막아요.']  blank {"answer": "braces", "options": [{"en": "rails"}, {"en": "cuffs"}, {"en": "lights"}, {"en": "braces"}]}
+  9.3 dKo ['가파른 트렌델렌버그로 가기 전에 미끄러지지 않을지 확인할 담당부터 정할게요.', '가파른 트렌델렌버그에서는 체중이 위쪽으로 몰려요.']  blank {"answer": "slide", "options": [{"en": "tilt"}, {"en": "turn"}, {"en": "bend"}, {"en": "slide"}]}
+  9.4 dKo ['어깨 지지대를 패딩해서 피부가 쓸리지 않게 할게요.', '지지대가 너무 단단하면 어깨에 압박이 심해져요.']  blank {"answer": "pad", "options": [{"en": "trim"}, {"en": "wipe"}, {"en": "stack"}, {"en": "pad"}]}
+  9.5 dKo ['기울이기 전에 패드가 고정됐는지 확인할 곳부터 볼게요.', '패드가 한 번 밀리면 환자도 따라서 내려가요.']  blank {"answer": "secure", "options": [{"en": "clean"}, {"en": "soft"}, {"en": "thin"}, {"en": "secure"}]}
+  slider ['Is he all set for the tilt?', 'Is he secured against sliding on the table?', 'Secured, padded shoulders, pad snug: tilt?'] 2
+  swap {"options": ["Let's confirm the anti-slip pad is under him, then tilt as the surgeon asks.", "Let's tilt first and watch to see if he slides.", "He's strapped in, so we can tilt him as far as we like."], "answer": "Let's confirm the anti-slip pad is under him, then tilt as the surgeon asks.", "answerAt": null, "before": ["", "He's strapped in, so we can tilt him as far as we like.", ""]}
+=== 10 TAG: Our next patient is much heavier than average — how do you want to set up?
+  10.0 dKo ['인력을 확보할 연락처부터 찾을게요.', '무거운 분용 침대는 폭이 넓어요.']  blank {"answer": "extra", "options": [{"en": "local"}, {"en": "senior"}, {"en": "night"}, {"en": "extra"}]}
+  10.1 dKo ['고체중 환자용 지지대와 끈이 있나요?', '고체중용 장비는 허용 체중이 따로 정해져요.']  blank {"answer": "supports", "options": [{"en": "stirrups"}, {"en": "blankets"}, {"en": "gowns"}, {"en": "supports"}]}
+  10.2 dKo ['압력점을 보호하려면 체중 분산할 침대부터 보세요.', '체중이 클수록 압력점에 걸리는 힘도 커져요.']  blank {"answer": "Distribute", "options": [{"en": "Distribute"}, {"en": "Measure"}, {"en": "Record"}, {"en": "Report"}]}
+  10.3 dKo ['체구가 크시니 자세 잡기 전에 인력과 장비를 확보할 계획부터 세울게요.', '고체중 환자는 자세 하나 바꾸는 데도 힘이 많이 들어요.']  blank {"answer": "hands", "options": [{"en": "chairs"}, {"en": "lights"}, {"en": "tables"}, {"en": "hands"}]}
+  10.4 dKo ['체중을 고르게 분산할 침대부터 확인할게요.', '고체중용 침대는 폭과 허용 하중이 달라요.']  blank {"answer": "evenly", "options": [{"en": "quickly"}, {"en": "evenly"}, {"en": "quietly"}, {"en": "carefully"}]}
+  10.5 dKo ['이 정도 체구는 돌리기 전에 인력을 확인할 책임자부터 정하세요.', '체구가 큰 환자를 돌릴 때는 손이 닿는 범위도 중요해요.']  blank {"answer": "enough", "options": [{"en": "enough"}, {"en": "extra"}, {"en": "spare"}, {"en": "senior"}]}
+  slider ['Do we have enough people?', 'Do we have extra staff for this move?', 'Extra staff and rated equipment, set?'] 0
+  swap {"options": ["The usual crew can handle him, so let's move.", "Let's move him first and call for help if needed.", "Let's get extra staff and rated equipment before we move him."], "answer": "Let's get extra staff and rated equipment before we move him.", "answerAt": null, "before": ["", "The usual crew can handle him, so let's move.", ""]}
+=== 11 TAG: We're about ready to turn him — anything you need first?
+  11.0 dKo ['돌리는 동안 기도는 어느 쪽에서 고정하나요?', '돌릴 때 기도 튜브가 빠질 위험이 커요.']  blank {"answer": "airway", "options": [{"en": "pump"}, {"en": "bed rail"}, {"en": "airway"}, {"en": "IV pole"}]}
+  11.1 dKo ['IV 라인이랑 유치도뇨관을 살펴볼 동료부터 불러 주세요.', '라인이 당겨지면 정맥로가 빠질 위험이 훨씬 커요.']  blank {"answer": "pulls", "options": [{"en": "leaks"}, {"en": "drips"}, {"en": "clogs"}, {"en": "pulls"}]}
+  11.2 dKo ['라인이 팽팽해지면 손을 들어 알려 주세요.', '라인이 팽팽하면 삽입 부위가 당겨져요.']  blank {"answer": "tight", "options": [{"en": "wet"}, {"en": "dirty"}, {"en": "tight"}, {"en": "long"}]}
+  11.3 dKo ['돌리기 전에 기관튜브와 IV 라인을 맡을 분들께 말할까요?', '기관튜브와 IV 라인은 담당이 따로 있으면 덜 꼬여요.']  blank {"answer": "ET tube", "options": [{"en": "chest tube"}, {"en": "drain tube"}, {"en": "suction tube"}, {"en": "ET tube"}]}
+  11.4 dKo ['옮기기 전에 기도를 볼 분부터 찾을게요.', '기도 담당이 없으면 돌리는 순간 공백이 생겨요.']  blank {"answer": "airway", "options": [{"en": "circuit"}, {"en": "bed"}, {"en": "cuff"}, {"en": "airway"}]}
+  11.5 dKo ['돌리는 동안 유치도뇨관이 꼬이지 않게 잡고 있을게요.', '유치도뇨관은 소변 주머니와 길게 이어져 있어요.']  blank {"answer": "steady", "options": [{"en": "warm"}, {"en": "low"}, {"en": "neat"}, {"en": "steady"}]}
+  slider ["Who's got the airway?", "Who's got the tube during the turn?", 'Who has tube, IV lines, and Foley?'] 1
+  swap {"options": ["The tube will be fine, so just turn him.", "Are you holding the tube and airway during the turn?", "I'll hold the tube myself during the turn."], "answer": "Are you holding the tube and airway during the turn?", "answerAt": null, "before": ["", "I'll hold the tube myself during the turn.", ""]}
+=== 12 TAG: He's positioned — should I start draping?
+  12.0 dKo ['튀어나온 곳을 패딩할 패드부터 꺼낼게요.', '뼈가 튀어나온 곳은 피부가 얇아요.']  blank {"answer": "bony", "options": [{"en": "soft"}, {"en": "swollen"}, {"en": "bony"}, {"en": "loose"}]}
+  12.1 dKo ['팔꿈치, 발꿈치, 엉치뼈를 볼 곳부터 정하세요.', '누우면 엉치뼈에 하중이 실려 있어요.']  blank {"answer": "sacrum", "options": [{"en": "scalp"}, {"en": "knuckle"}, {"en": "sacrum"}, {"en": "wrist"}]}
+  12.2 dKo ['패딩은 시간이 지나면 납작해져요.', '패딩이 밀리면 뼈 부위가 그대로 드러나요.']  blank {"answer": "padding", "options": [{"en": "strap"}, {"en": "sheet"}, {"en": "padding"}, {"en": "tray"}]}
+  12.3 dKo ['수술포를 덮기 전에 팔꿈치, 발꿈치, 뼈 부위를 패딩할 패드를 챙길게요.', '수술포를 덮기 전에 패딩을 끝내 두면 나중에 다시 손볼 일이 없어요.']  blank {"answer": "drapes", "options": [{"en": "gloves"}, {"en": "drapes"}, {"en": "masks"}, {"en": "gowns"}]}
+  12.4 dKo ['엉치뼈 패딩을 확인할 때 쓸 손전등부터 켤게요.', '엉치뼈 패딩은 체중을 제일 많이 받아요.']  blank {"answer": "shifted", "options": [{"en": "shifted"}, {"en": "bunched"}, {"en": "soaked"}, {"en": "torn"}]}
+  12.5 dKo ['모든 압력점을 패딩할 패드가 남았는지 확인할게요.', '수술이 길어질수록 압력점의 부담이 커져요.']  blank {"answer": "padded", "options": [{"en": "lit"}, {"en": "heated"}, {"en": "sealed"}, {"en": "padded"}]}
+  slider ['Is he padded everywhere?', 'Are the bony areas padded?', 'Elbows, heels, sacrum: all padded?'] 2
+  swap {"options": ["Let's pad each bony point, then check the padding stays in place.", "I padded him already, so we're done.", "Let's pad only where we can reach."], "answer": "Let's pad each bony point, then check the padding stays in place.", "answerAt": null, "before": ["", "I padded him already, so we're done.", ""]}
+=== 13 TAG: I'm adjusting his arm and neck — how do you want them?
+  13.0 dKo ['관절을 자연스러운 범위로 유지할 받침부터 확인하세요.', '관절은 중립 범위를 벗어나면 통증이 생겨요.']  blank {"answer": "range", "options": [{"en": "rule"}, {"en": "limit"}, {"en": "level"}, {"en": "range"}]}
+  13.1 dKo ['목과 어깨가 늘어나지 않을 받침부터 보세요.', '목과 어깨는 과하게 꺾이면 아파요.']  blank {"answer": "shouldn't", "options": [{"en": "can't"}, {"en": "won't"}, {"en": "wouldn't"}, {"en": "shouldn't"}]}
+  13.2 dKo ['사지를 지지할 패드부터 가져와 주세요.', '늘어진 사지는 관절을 잡아당겨요.']  blank {"answer": "limb", "options": [{"en": "cord"}, {"en": "limb"}, {"en": "hose"}, {"en": "pad"}]}
+  13.3 dKo ['이 자세에서 어깨와 목이 과신전됐는지 확인할 곳부터 둘러볼게요.', '이 자세에서는 어깨와 목이 뒤로 젖혀지기 쉬워요.']  blank {"answer": "position", "options": [{"en": "position"}, {"en": "room"}, {"en": "bed"}, {"en": "chair"}]}
+  13.4 dKo ['수술 내내 모든 관절을 살필 간격부터 정할게요.', '수술이 길어지면 자세가 서서히 변해요.']  blank {"answer": "case", "options": [{"en": "case"}, {"en": "shift"}, {"en": "visit"}, {"en": "walk"}]}
+  13.5 dKo ['팔 아래 받칠 쿠션을 수술대 옆에 놓을게요.', '수술대 밖으로 나온 팔은 금방 저려 와요.']  blank {"answer": "support", "options": [{"en": "wash"}, {"en": "support"}, {"en": "count"}, {"en": "weigh"}]}
+  slider ['Is his neck all right?', 'Is his neck in a neutral range?', 'Neck and shoulder neutral, no over-extension?'] 0
+  swap {"options": ["I'll tuck the arm under him so it stays put.", "I'll support his arm so it doesn't hang off the table.", "Let the arm hang off the table, it's fine."], "answer": "I'll support his arm so it doesn't hang off the table.", "answerAt": null, "before": ["", "Let the arm hang off the table, it's fine.", ""]}
+=== 14 TAG: This one's turning into a long case — they're only about halfway done.
+  14.0 dKo ['시간이 좀 지났으니 압력점을 평가할 기록부터 펼칠게요.', '압력점은 시간이 갈수록 상태가 달라져요.']  blank {"answer": "while", "options": [{"en": "while"}, {"en": "day"}, {"en": "month"}, {"en": "year"}]}
+  14.1 dKo ['바로잡을 발적이나 밀림을 보셨어요?', '바로잡아야 할 발적이나 밀림이 어디 있나요?']  blank {"answer": "shifting", "options": [{"en": "shifting"}, {"en": "noise"}, {"en": "smell"}, {"en": "glare"}]}
+  14.2 dKo ['자세 확인 내용을 적을 서식을 열게요.', '자세 확인은 기록에 남아요.']  blank {"answer": "document", "options": [{"en": "announce"}, {"en": "order"}, {"en": "document"}, {"en": "print"}]}
+  14.3 dKo ['몇 시간째 진행 중이니 압력점과 패딩을 확인할 담당을 지정할게요.', '몇 시간째 지나면 패딩이 눌려서 두께가 줄어요.']  blank {"answer": "recheck", "options": [{"en": "rewrite"}, {"en": "relabel"}, {"en": "recheck"}, {"en": "reorder"}]}
+  14.4 dKo ['패딩이 있던 자리를 확인할 거울부터 켤게요.', '패딩을 길게 대고 있으면 붉은 자국이 남아요.']  blank {"answer": "padding", "options": [{"en": "tape"}, {"en": "gauze"}, {"en": "padding"}, {"en": "glue"}]}
+  14.5 dKo ['무엇을 바로잡았고 누가 확인했는지 적을 서식부터 열게요.', '교정 내용과 확인한 사람은 기록에 남아요.']  blank {"answer": "record", "options": [{"en": "order"}, {"en": "print"}, {"en": "record"}, {"en": "count"}]}
+  slider ['Should we look at him again?', 'Time to recheck pressure points and padding?', 'Recheck points, padding, and chart it now?'] 1
+  swap {"options": ["Nothing changed, so there's nothing to record.", "I'll record it at the end of the case.", "I'll record what we checked and who checked it."], "answer": "I'll record what we checked and who checked it.", "answerAt": null, "before": ["", "Nothing changed, so there's nothing to record.", ""]}
+=== 15 TAG: He's turned — I'm just re-securing the tube. How's he looking?
+  15.0 dKo ['자세를 바꾼 직후부터 혈압이 계속 떨어졌어요.', '마취 중에는 혈압이 체위에 민감해요.']  blank {"answer": "pressure", "options": [{"en": "sugar"}, {"en": "flow"}, {"en": "volume"}, {"en": "pressure"}]}
+  15.1 dKo ['테이블을 되돌리기 전에 잠금부터 풀게요.', '수술대 경사는 조작 장치로 바꿔요.']  blank {"answer": "back", "options": [{"en": "up"}, {"en": "out"}, {"en": "over"}, {"en": "back"}]}
+  15.2 dKo ['수액을 가져오고 알릴 호출기부터 챙길게요.', '수액 라인은 팔에 미리 잡아 둬요.']  blank {"answer": "fluids", "options": [{"en": "gloves"}, {"en": "fluids"}, {"en": "tape"}, {"en": "towels"}]}
+  15.3 dKo ['자세를 바꾸자마자 혈압이 확 떨어졌어요 — 테이블을 수평으로 맞출 손부터 부를게요.', '자세를 바꾸자마자 혈압이 확 떨어졌어요 — 혈압은 체위 변화에 바로 반응해요.']  blank {"answer": "level", "options": [{"en": "lock"}, {"en": "level"}, {"en": "raise"}, {"en": "fold"}]}
+  15.4 dKo ['혈압이 떨어지고 있다고 알릴 번호부터 찾을게요.', '혈압은 모니터에서 숫자로 바로 보여요.']  blank {"answer": "pressure", "options": [{"en": "pressure"}, {"en": "pulse"}, {"en": "oxygen"}, {"en": "fever"}]}
+  15.5 dKo ['다시 중립으로 되돌릴 준비부터 맞춰 둘게요.', '혈압 수치는 모니터에 그래프로도 나와요.']  blank {"answer": "neutral", "options": [{"en": "neutral"}, {"en": "upright"}, {"en": "seated"}, {"en": "standing"}]}
+  slider ['His pressure just dropped.', 'Pressure dropped after we repositioned.', 'Pressure dropped after the turn: level the table?'] 0
+  swap {"options": ["His pressure dropped, but it'll probably come back.", "I'll start a fluid bolus now, don't worry about it.", "His pressure dropped right after the turn. What do you need from me?"], "answer": "His pressure dropped right after the turn. What do you need from me?", "answerAt": null, "before": ["", "I'll start a fluid bolus now, don't worry about it.", ""]}
+=== 16 TAG: We've still got a couple of hours to go on this one.
+  16.0 dKo ['다리를 오래 올렸는데 종아리가 뻣뻣해요.', '등자에 올린 다리는 혈류가 줄어요.']  blank {"answer": "elevated", "options": [{"en": "padded"}, {"en": "wrapped"}, {"en": "elevated"}, {"en": "strapped"}]}
+  16.1 dKo ['종아리 상태를 확인할 쪽 가림막부터 걷을게요.', '뻣뻣하고 부은 종아리는 압력이 높다는 신호로 봐요.']  blank {"answer": "tightness", "options": [{"en": "dryness"}, {"en": "itching"}, {"en": "tightness"}, {"en": "odor"}]}
+  16.2 dKo ['걱정돼요 — 다리를 낮출 지지대부터 챙길게요.', '구획증후군은 근육 압력이 높아져 생겨요.']  blank {"answer": "lower", "options": [{"en": "raise"}, {"en": "slide"}, {"en": "lower"}, {"en": "rotate"}]}
+  16.3 dKo ['몇 시간째 다리가 등자에 올려져 있어서 종아리가 부은 것 같아요.', '다리를 장시간 올려 두면 종아리 근육에 하중이 쌓여요.']  blank {"answer": "stirrups", "options": [{"en": "stirrups"}, {"en": "cuffs"}, {"en": "pillows"}, {"en": "sheets"}]}
+  16.4 dKo ['더 심해지기 전에 부종을 살필 줄자부터 찾을게요.', '부종은 종아리가 굵어지는 모습으로 보여요.']  blank {"answer": "swelling", "options": [{"en": "bleeding"}, {"en": "drainage"}, {"en": "swelling"}, {"en": "tremor"}]}
+  16.5 dKo ['지금 팀에 알리려고 호출기를 챙길게요.', '구획증후군은 빨리 알려야 해요.']  blank {"answer": "lower", "options": [{"en": "lower"}, {"en": "raise"}, {"en": "lift"}, {"en": "wrap"}]}
+  slider ['His legs have been up a while.', 'His legs have been up a while. Any concern?', "I'm concerned about compartment syndrome."] 2
+  swap {"options": ["His legs have been up a long time. Can we lower them?", "I'm lowering his legs now, I'll tell you after.", "His legs have been up a while, but he's probably fine."], "answer": "His legs have been up a long time. Can we lower them?", "answerAt": null, "before": ["", "I'm lowering his legs now, I'll tell you after.", ""]}
+=== 17 TAG: Something's off — can you get down and look at his face for me?
+  17.0 dKo ['기도가 완전히 빠졌고 산소포화도가 계속 떨어지고 있어요.', '복와위에서는 튜브 위치가 바뀌는 일이 있어요.']  blank {"answer": "displaced", "options": [{"en": "clogged"}, {"en": "cleaned"}, {"en": "clamped"}, {"en": "displaced"}]}
+  17.1 dKo ['머리를 고정하도록 다들 곳을 비워 주세요.', '머리를 받치는 손이 따로 필요해요.']  blank {"answer": "stabilize", "options": [{"en": "stabilize"}, {"en": "measure"}, {"en": "clean"}, {"en": "wrap"}]}
+  17.2 dKo ['기도를 놓치면 바로 앙와위로 돌릴 구령부터 정하세요.', '기도를 놓치면 산소포화도가 빠르게 떨어져요.']  blank {"answer": "supine", "options": [{"en": "supine"}, {"en": "lateral"}, {"en": "upright"}, {"en": "seated"}]}
+  17.3 dKo ['복와위 중에 튜브가 밀렸어요 — 산소포화도가 떨어지고 있어서 지금 도움을 부를 번호가 필요해요.', '복와위에서는 얼굴 쪽 튜브가 침이나 땀에 젖어 고정이 많이 헐거워져요.']  blank {"answer": "shifted", "options": [{"en": "leaked"}, {"en": "dried"}, {"en": "shifted"}, {"en": "expired"}]}
+  17.4 dKo ['기도를 확인하려면 머리가 흔들리지 않아야 해요.', '머리를 고정하면 튜브도 함께 안정돼요.']  blank {"answer": "check", "options": [{"en": "trace"}, {"en": "wash"}, {"en": "check"}, {"en": "weigh"}]}
+  17.5 dKo ['기도를 놓치면 앙와위로 돌릴 인원부터 모을게요.', '기도를 놓치면 산소가 바로 떨어져요.']  blank {"answer": "airway", "options": [{"en": "circuit"}, {"en": "strap"}, {"en": "frame"}, {"en": "airway"}]}
+  slider ["Something's wrong with the airway.", 'The tube looks shifted and sats are falling.', "Tube shifted, sats falling. I'm calling for help."] 1
+  swap {"options": ["Sats are low, so let's finish this step first.", "The tube looks shifted and sats are falling. What do you need?", "I'll pull the tube and reseat it myself."], "answer": "The tube looks shifted and sats are falling. What do you need?", "answerAt": null, "before": ["", "I'll pull the tube and reseat it myself.", ""]}
+=== 18 TAG: I've got the foot end — ready to slide him over?
+  18.0 dKo ['그쪽을 보세요 — 가장자리로 이미 반쯤 미끄러졌어요.', '진정된 환자는 스스로 몸을 잡지 못해요.']  blank {"answer": "sliding", "options": [{"en": "sitting"}, {"en": "sliding"}, {"en": "waking"}, {"en": "turning"}]}
+  18.1 dKo ['다들 확실히 붙잡을 곳부터 정하세요.', '다 같이 붙잡으면 무게가 나뉘어 들려요.']  blank {"answer": "firm", "options": [{"en": "light"}, {"en": "soft"}, {"en": "firm"}, {"en": "quick"}]}
+  18.2 dKo ['침대와 테이블을 잠글 쪽으로 바짝 붙이세요.', '바퀴가 풀리면 침대가 저절로 밀려요.']  blank {"answer": "transfer", "options": [{"en": "scan"}, {"en": "transfer"}, {"en": "clean"}, {"en": "count"}]}
+  18.3 dKo ['진정된 환자는 균형을 잡는 반응이 거의 없어서 한번 미끄러지면 막기 어려워요.', '수술대 가장자리 쪽은 난간이 낮아서 떨어지는 일이 가장 많이 생겨요.']  blank {"answer": "sedated", "options": [{"en": "sedated"}, {"en": "coughing"}, {"en": "shaking"}, {"en": "bleeding"}]}
+  18.4 dKo ['움직이기 전에 바퀴를 잠글 공간부터 확보할게요.', '바퀴가 잠기면 침대는 움직이지 않아요.']  blank {"answer": "wheels", "options": [{"en": "doors"}, {"en": "wheels"}, {"en": "lights"}, {"en": "drawers"}]}
+  18.5 dKo ['확실히 붙잡을 순서부터 정해야 해요.', '다들 같은 쪽에서 붙잡으면 편해요.']  blank {"answer": "firm", "options": [{"en": "quick"}, {"en": "loose"}, {"en": "brief"}, {"en": "firm"}]}
+  slider ["He's moving on the table.", "He's sliding toward the edge.", 'Sliding to the edge. Grab that side now!'] 2
+  swap {"options": ["He'll be fine, so just slide him over.", "Let's move him fast and lock up afterwards.", "Lock the bed first, and everyone take a firm hold before we move."], "answer": "Lock the bed first, and everyone take a firm hold before we move.", "answerAt": null, "before": ["", "He'll be fine, so just slide him over.", ""]}
+=== 19 TAG: Can you check his arms from your side? I can't see them under the drapes.
+  19.0 dKo ['팔이 난간에 눌려 있었고 저려요.', '난간은 팔을 받치지 않아요.']  blank {"answer": "compressed", "options": [{"en": "stretched"}, {"en": "scanned"}, {"en": "labeled"}, {"en": "compressed"}]}
+  19.1 dKo ['중립 자세로 다시 잡을 손부터 부를게요.', '압박이 길면 손상이 커져요.']  blank {"answer": "reposition", "options": [{"en": "reposition"}, {"en": "rewrap"}, {"en": "rewrite"}, {"en": "repack"}]}
+  19.2 dKo ['신경이 눌리면 손가락 감각이 먼저 무뎌져요.', '신경 징후는 저림과 힘 빠짐이 있어요.']  blank {"answer": "document", "options": [{"en": "paste"}, {"en": "copy"}, {"en": "document"}, {"en": "stamp"}]}
+  19.3 dKo ['팔이 받침대에서 미끄러져 눌려 있었어요 — 지금 다시 자세를 잡을 손부터 부를게요.', '팔이 눌려 있던 시간이 길수록 신경이 받는 손상도 커져요.']  blank {"answer": "slipped", "options": [{"en": "slipped"}, {"en": "dripped"}, {"en": "ripped"}, {"en": "jumped"}]}
+  19.4 dKo ['팔에 눌린 압력을 이제야 알아챘어요.', '팔 압력은 모니터에 나오지 않아요.']  blank {"answer": "noticed", "options": [{"en": "measured"}, {"en": "noticed"}, {"en": "charted"}, {"en": "heard"}]}
+  19.5 dKo ['이후로 손에 신경 징후를 살필 표부터 만들게요.', '손 색깔은 혈류를 보여 주는 단서가 돼요.']  blank {"answer": "hand", "options": [{"en": "foot"}, {"en": "hand"}, {"en": "knee"}, {"en": "ear"}]}
+  slider ['His arm was pressed.', 'His arm slipped and was compressed.', 'Arm slipped, compressed. May I reposition it?'] 0
+  swap {"options": ["His arm slipped, but arms are tough. I'll recheck at closing.", "His arm slipped off the board. I'm repositioning it and will document it.", "It's nothing, I'll just move it and carry on."], "answer": "His arm slipped off the board. I'm repositioning it and will document it.", "answerAt": null, "before": ["", "It's nothing, I'll just move it and carry on.", ""]}
+=== 20 TAG: I need him on his side so I can check his back.
+  20.0 dKo ['한 몸처럼 통나무 굴리듯 옮길 인원부터 모을게요.', '척추 손상이 의심되면 머리와 몸통을 함께 돌려요.']  blank {"answer": "unit", "options": [{"en": "pair"}, {"en": "line"}, {"en": "unit"}, {"en": "team"}]}
+  20.1 dKo ['머리, 목, 척추를 유지할 손부터 맞추세요.', '목과 척추는 한 줄로 이어져서 함께 기울어요.']  blank {"answer": "in line", "options": [{"en": "in pairs"}, {"en": "in turns"}, {"en": "in line"}, {"en": "in rows"}]}
+  20.2 dKo ['구령이 있으면 다 같은 순간에 움직여요.', '구령은 큰 소리로 짧게 세요.']  blank {"answer": "Move", "options": [{"en": "Stop"}, {"en": "Move"}, {"en": "Lift"}, {"en": "Turn"}]}
+  20.3 dKo ['척추 손상 가능성이 있어요 — 제 구령에 맞춰 한 몸처럼 통나무 굴리듯 옮길 사람부터 모을게요.', '통나무 굴리기에서는 머리 쪽을 맡은 사람이 보통 구령을 말해요.']  blank {"answer": "spine", "options": [{"en": "spine"}, {"en": "hip"}, {"en": "knee"}, {"en": "rib"}]}
+  20.4 dKo ['척추를 보호하면서 함께 움직일 순서를 정할게요.', '함께 움직이면 한 사람에게 힘이 안 쏠려요.']  blank {"answer": "together", "options": [{"en": "together"}, {"en": "slowly"}, {"en": "gently"}, {"en": "calmly"}]}
+  20.5 dKo ['구령 없이 움직이면 몸이 한쪽으로 먼저 돌아가요.', '척추를 일직선으로 두려면 머리와 몸통이 한 덩어리로 돌아가야 해요.']  blank {"answer": "keep", "options": [{"en": "trace"}, {"en": "scan"}, {"en": "guard"}, {"en": "keep"}]}
+  slider ["Let's move him carefully.", "Let's log-roll him as one unit.", 'Log-roll as one unit, head and neck in line.'] 2
+  swap {"options": ["Before we move him, who's calling the count and who has the head?", "Just roll him over quickly, we'll sort it out after.", "He's probably fine, so let's turn him like normal."], "answer": "Before we move him, who's calling the count and who has the head?", "answerAt": null, "before": ["", "Just roll him over quickly, we'll sort it out after.", ""]}

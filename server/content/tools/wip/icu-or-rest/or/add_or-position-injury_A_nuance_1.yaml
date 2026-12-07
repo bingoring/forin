@@ -1,0 +1,204 @@
+# 뉘앙스 1/3 — 상황 0~6. slider/context/swap 각 하나. 정답 위치는 build 스크립트의 일정(SCHED)이 정한다.
+- sit: 0
+  slider:
+    words: [w-check, w-elbow, w-pad, w-rail]
+    cue: "순회간호사 → 동료 간호사: 마취가 끝나고 팔을 놓는 중이다. 팔꿈치 안쪽을 지나는 신경이 눌릴 수 있어서, 무엇을 볼지 이름으로 짚어 같이 확인하자고 한다."
+    scale: ["Let's check how both arms are lying.", "Let's check the elbows for any pressure.", "Let's check elbow padding and rail contact."]
+    at: 2
+    why: "팔꿈치 안쪽 홈을 지나는 척골신경은 눌리기 쉬워요. 그냥 팔을 보자고 하면 서로 다른 곳을 보게 되니, 패딩과 난간처럼 눌릴 만한 자리를 이름으로 짚으면 같은 곳을 확인해요. 팔을 어떻게 둘지는 팀 계획과 기관 지침을 따라요."
+    example: "Let's check elbow padding and rail contact before we go on."
+    exKo: "넘어가기 전에 팔꿈치 패딩과 난간에 닿는 곳을 확인해요."
+  context:
+    words: [w-elbow, w-pressure]
+    word: elbow
+    ko: 팔꿈치
+    scenes:
+      ok1: {who: "순회간호사 → 동료 간호사", icon: me, en: "Let's pad the elbow before the drape goes on."}
+      ok2: {who: "수술 기록", icon: board, en: "Elbow padding checked; no direct pressure on the nerve noted."}
+      odd: {who: "마취 전 환자에게", icon: me, en: "Your elbow is a pressure-injury site, so ulnar neuropathy precautions are in place.", fix: "We'll cushion your elbows so they stay comfortable during surgery."}
+    why: "의료진끼리는 정확한 임상어가 빠르고 분명해요. 하지만 환자에게 같은 말을 풀이 없이 하면 무슨 뜻인지 남지 않고 겁만 나요. 환자에게는 무엇을 해 주는지를 쉬운 말로 전해요."
+  swap:
+    words: [w-check, w-pad, w-elbow, w-rail]
+    who: "순회간호사 → 동료 간호사 · 팔 체위 확인"
+    icon: me
+    before: ["", "Arms look fine to me from here, so let's keep moving on.", ""]
+    opts:
+      ans: ["Let's check the elbow padding and the rail together first.", "무엇을 볼지 이름으로 짚고 같이 하자고 해서, 눈으로 훑는 것보다 확인이 남는다."]
+      orig: ["Arms look fine to me from here, so let's keep moving on.", "한 번 훑어보고 괜찮다고 넘겨서 눌릴 만한 자리를 실제로 확인하지 않는다."]
+      other: ["I'll reposition both arms my way and fill you in on it later.", "혼자 팔을 다시 놓고 나중에 알리겠다는 말이라 같이 정하는 일을 건너뛴다."]
+    why: "같은 팀 동료에게는 '같이 확인하자'가 부담이 적고 확인도 남아요. 눈으로 보고 괜찮다고 넘기거나, 혼자 팔을 다시 놓고 나중에 알리는 것은 안전한 방법이 아니에요."
+    ko: "넘어가기 전에 팔꿈치 패딩과 난간을 같이 확인해요"
+- sit: 1
+  slider:
+    words: [w-outer, w-check, w-pad]
+    cue: "순회간호사 → 동료 간호사: 다리를 거치대에 올리는 중이다. 동료가 이미 패딩을 하고 있어서, 흐름을 끊지 않고 무릎 바깥쪽을 같이 보자고 가볍게 청한다."
+    scale: ["Can we look at the outer knee together?", "Check the outer knee before anything else.", "Nobody moves until the outer knee is checked."]
+    at: 0
+    why: "무릎 바깥쪽 비골두는 뼈가 피부 가까이에 있어 비골신경이 눌리기 쉬워요. 동료가 작업 중일 때는 '같이 볼까요?'가 협조적이고, 몰아붙이지 않아도 확인은 남아요."
+    example: "Can we look at the outer knee together?"
+    exKo: "무릎 바깥쪽을 같이 봐도 될까요?"
+  context:
+    words: [w-stirrup, w-pad, w-pressure]
+    word: stirrups
+    ko: 다리 거치대(등자)
+    scenes:
+      ok1: {who: "순회간호사 → 동료 간호사", icon: me, en: "Let's check the pressure where the stirrups touch the leg."}
+      ok2: {who: "수술 기록", icon: board, en: "Lithotomy position; legs padded in stirrups, no pressure points noted."}
+      odd: {who: "마취 전 환자에게", icon: me, en: "Your legs will go in the stirrups, with the fibular head padded to protect the peroneal nerve.", fix: "Your legs will rest in padded supports, and we'll check that nothing presses on them."}
+    why: "동료에게는 신경 이름까지 짚는 임상어가 정확해요. 환자에게 같은 말을 풀이 없이 하면 알아듣지 못하고 걱정만 커져요. 환자에게는 다리가 편하게 놓이도록 하겠다는 쉬운 말이 맞아요."
+  swap:
+    words: [w-pad, w-hard, w-stirrup, w-outer]
+    who: "순회간호사 → 동료 간호사 · 다리 거치대 확인"
+    icon: me
+    before: ["", "Legs are in the stirrups, so there's nothing more to check.", ""]
+    opts:
+      ans: ["Let's pad the outer knee and check nothing hard touches it.", "패딩할 곳과 확인할 것을 함께 짚어서 동료가 같이 볼 수 있다."]
+      orig: ["Legs are in the stirrups, so there's nothing more to check.", "다리가 올라갔다는 이유로 확인을 끝내 버려서 눌리는 곳을 보지 않는다."]
+      other: ["I'll lower the stirrups myself; the surgeon can fix it later.", "혼자 거치대를 바꾸고 수술팀과의 상의는 나중으로 미룬다."]
+    why: "다리 체위는 수술팀과 함께 정하는 일이에요. 간호사는 눌릴 만한 곳을 짚어 같이 확인하자고 말하고, 확인이 끝났다고 넘기거나 혼자 바꾸지 않아요."
+    ko: "무릎 바깥쪽을 패딩하고 딱딱한 것이 닿지 않는지 봐요"
+- sit: 2
+  slider:
+    words: [w-check, w-heel, w-elbow, w-sacrum, w-drape]
+    cue: "순회간호사 → 동료 간호사: 곧 드레이프를 덮는다. 시간이 빠듯해서 길게 끌지 않되, 빠뜨리기 쉬운 부위를 이름으로 짚는다."
+    scale: ["Let's give everything a quick look.", "Let's check heels, elbows, sacrum, occiput.", "Let's stop and go over each spot slowly."]
+    at: 1
+    why: "드레이프를 덮은 뒤에는 압력점이 가려져 보기 어려워요. 빠듯할 때는 '대충 보자'도, 느리게 하나씩 따지자도 아닌, 놓치기 쉬운 부위를 이름으로 짚는 말이 가장 빠르고 정확해요."
+    example: "Let's check heels, elbows, sacrum, occiput before we drape."
+    exKo: "수술포 덮기 전에 발꿈치, 팔꿈치, 엉치뼈, 뒤통수를 확인해요."
+  context:
+    words: [w-pressure, w-point]
+    word: pressure points
+    ko: 압력점
+    scenes:
+      ok1: {who: "순회간호사 → 동료 간호사", icon: me, en: "Let's go over the pressure points before we drape."}
+      ok2: {who: "수술 기록", icon: board, en: "Pressure points checked and padded before draping."}
+      odd: {who: "마취 전 환자에게", icon: me, en: "Your pressure points will be assessed for tissue ischemia.", fix: "We'll cushion the spots that carry your weight, like your heels and lower back."}
+    why: "동료끼리는 압력점이라는 말이 바로 통해요. 환자에게 '조직 허혈' 같은 말을 풀이 없이 쓰면 무슨 일을 하는지 알 수 없고 겁만 나요. 환자에게는 체중이 실리는 곳을 푹신하게 해 준다고 말해요."
+  swap:
+    words: [w-check, w-pressure, w-point, w-drape]
+    who: "순회간호사 → 동료 간호사 · 드레이프 전 점검"
+    icon: me
+    before: ["", "I looked earlier and it's all padded, so go ahead and drape away.", ""]
+    opts:
+      ans: ["Let's look at each pressure point again and tell the team.", "방금 본 것을 근거로 팀에 알리자는 말이라, 안심할 근거가 말과 함께 간다."]
+      orig: ["I looked earlier and it's all padded, so go ahead and drape away.", "이전에 본 것을 지금 상태처럼 말해서, 덮은 뒤에 문제가 가려져도 알 수 없다."]
+      other: ["Let's pad everything thickly and just skip the final look.", "패딩만 늘리고 마지막 확인을 빼서, 눌린 곳이 남았는지 알 수 없다."]
+    why: "'다 됐다'는 말은 방금 확인한 사람이 본 것과 함께 말할 때 의미가 있어요. 드레이프 전에는 마지막으로 한 번 더 보고, 본 대로 팀에 알려요."
+    ko: "압력점을 하나씩 다시 보고 팀에 알려요"
+- sit: 3
+  slider:
+    words: [w-eye, w-secure, w-tape]
+    cue: "순회간호사 → 동료 간호사: 눈 보호가 이미 진행 중이다. 흐름을 끊지 않고 같이 한 번 더 확인하자고 가볍게 청한다."
+    scale: ["Mind if we double-check the eyes together?", "Let's double-check the eyes before we drape.", "Nobody drapes until the eyes are checked."]
+    at: 0
+    why: "눈 보호는 이미 진행 중일 수 있어서, 같이 보자고 청하는 말이 흐름을 끊지 않으면서 확인을 남겨요. 눈을 누가 어떻게 보호하는지는 기관 지침과 팀의 역할 분담에 따라요."
+    example: "Mind if we double-check the eyes together?"
+    exKo: "눈을 같이 한 번 더 확인해도 될까요?"
+  context:
+    words: [w-corneal, w-abrasion, w-prevent]
+    word: corneal abrasion
+    ko: 각막 찰과상
+    scenes:
+      ok1: {who: "순회간호사 → 동료 간호사", icon: me, en: "We're protecting the eyes to prevent a corneal abrasion."}
+      ok2: {who: "수술 기록", icon: board, en: "Eye protection in place; corneal abrasion precautions followed."}
+      odd: {who: "수술 전 보호자에게", icon: me, en: "Your husband is at risk of a corneal abrasion under general anesthesia.", fix: "We're protecting his eyes so they don't get scratched while he's asleep."}
+    why: "동료에게는 각막 찰과상이라는 정확한 이름이 맞아요. 보호자에게 같은 말을 풀이 없이 쓰면 위험하다는 말만 남아 불안해져요. 보호자에게는 눈이 긁히지 않게 지키고 있다고 쉬운 말로 알려요."
+  swap:
+    words: [w-eye, w-tape, w-drape, w-secure]
+    who: "순회간호사 → 동료 간호사 · 눈 보호 확인"
+    icon: me
+    before: ["", "The anesthesia team usually handles the eyes, so I won't look.", ""]
+    opts:
+      ans: ["Let's confirm who protects the eyes, then check them together.", "누가 하는지 먼저 맞추고 마지막에 같이 본다. 역할도 지키고 확인도 남는다."]
+      orig: ["The anesthesia team usually handles the eyes, so I won't look.", "맡은 팀이 있다는 이유만으로 확인하지 않아서, 빠진 곳이 있어도 잡을 사람이 없다."]
+      other: ["I'll tape and lubricate the eyes myself right now.", "누가 하는지 맞추지 않고 혼자 나서서 역할이 겹치거나 어긋날 수 있다."]
+    why: "눈 보호는 기관 지침과 역할 분담에 따라 누가 하는지가 다를 수 있어요. 누가 하는지 확인하고 마지막에 같이 보는 것이 서로 편하고 가장 안전해요."
+    ko: "눈 보호를 누가 하는지 확인하고 같이 봐요"
+- sit: 4
+  slider:
+    words: [w-ear, w-fold, w-headrest]
+    cue: "순회간호사 → 동료 간호사: 머리를 받침대에 눕힌 직후 귀가 접혀 있는 것이 보인다. 지금 바로 펴 달라고 분명하게 말한다."
+    scale: ["The ear might be folded a little.", "I think the ear is folded under.", "The ear is folded under — let's fix it."]
+    at: 2
+    why: "접힌 귀가 머리 아래에 눌린 채 오래가면 피부가 상할 수 있어요. 눈에 보이는 문제는 '일지도 몰라요'보다 본 대로 분명히 말하고 '같이 고치자'로 이어야 동료가 바로 움직여요."
+    example: "The ear is folded under — let's fix it now."
+    exKo: "귀가 접혀 있어요, 지금 바로 펴요."
+  context:
+    words: [w-headrest, w-ear, w-pressure]
+    word: headrest
+    ko: 머리받침대
+    scenes:
+      ok1: {who: "순회간호사 → 동료 간호사", icon: me, en: "Let me check the ears against the headrest first."}
+      ok2: {who: "수술 기록", icon: board, en: "Headrest padded; ears and face free of pressure."}
+      odd: {who: "마취 전 환자에게", icon: me, en: "Your face will rest on a headrest placed to avoid facial pressure injury.", fix: "Your head will rest on a soft cushion, and we'll check that nothing presses on your face."}
+    why: "동료끼리는 얼굴 압박 손상이라는 말이 바로 통해요. 환자에게 같은 말을 풀이 없이 하면 부담스럽고 무슨 뜻인지 남지 않아요. 환자에게는 머리를 부드럽게 받치고 눌리는 곳이 없는지 살핀다고 말해요."
+  swap:
+    words: [w-ear, w-nose, w-headrest, w-check]
+    who: "순회간호사 → 동료 간호사 · 머리 위치 확인"
+    icon: me
+    before: ["", "The ear looks okay from here, so there's no real need to touch the headrest.", ""]
+    opts:
+      ans: ["Let me look at both ears and the nose, then we'll adjust the headrest together.", "먼저 보고, 머리받침대는 같이 조정하자고 해서 역할을 존중하면서 확인이 남는다."]
+      orig: ["The ear looks okay from here, so there's no real need to touch the headrest.", "멀리서 본 것으로 끝내서 가려진 쪽 귀와 코는 확인하지 않는다."]
+      other: ["I'll just shift the headrest sideways on my own without asking anyone first.", "머리 위치를 혼자 바꿔서 마취팀과 수술팀이 함께 정하는 일을 건너뛴다."]
+    why: "머리 위치는 마취팀·수술팀과 함께 정하는 일이에요. 간호사는 귀와 코를 확인해서 본 대로 말하고, 조정은 같이 해요."
+    ko: "양쪽 귀와 코를 보고 머리받침대는 같이 조정해요"
+- sit: 5
+  slider:
+    words: [w-pad, w-strap, w-dig]
+    cue: "순회간호사 → 동료 간호사: 시작 직전이다. 환자가 움직이지 않게 고정은 하되, 피부를 파고들지 않게 하려고 짚어 말한다."
+    scale: ["Let's just put the strap on and go.", "Let's pad under it so it won't dig in.", "Let's pad, check, recheck, and log the strap."]
+    at: 1
+    why: "안전대는 환자가 움직이지 않게 해야 하지만 단단한 가장자리가 살을 파고들면 압박 손상이 생겨요. 패딩과 '파고들지 않게'라는 목적을 함께 말하면 짧고 분명하고, 지나치게 늘어지지도 않아요."
+    example: "Let's pad under it so it won't dig in."
+    exKo: "파고들지 않게 그 아래에 패딩을 대요."
+  context:
+    words: [w-strap, w-safety, w-pad]
+    word: strap
+    ko: 안전대(보호대)
+    scenes:
+      ok1: {who: "순회간호사 → 동료 간호사", icon: me, en: "Let's pad under the safety strap before we start."}
+      ok2: {who: "수술 기록", icon: board, en: "Safety strap padded; skin checked under the strap."}
+      odd: {who: "마취 전 환자에게", icon: me, en: "The strap will be cinched across your thighs, with distal circulation monitored.", fix: "We'll place a soft strap to keep you safe on the table, and we'll check that it's comfortable."}
+    why: "동료끼리는 말초 순환을 본다는 말이 정확하고 빨라요. 환자에게 같은 말을 풀이 없이 쓰면 졸라맨다는 느낌만 남아요. 환자에게는 안전하게 있도록 부드러운 띠를 두고 편한지 확인한다고 말해요."
+  swap:
+    words: [w-pad, w-strap, w-dig, w-secure]
+    who: "순회간호사 → 동료 간호사 · 안전대 적용"
+    icon: me
+    before: ["", "The strap's on nice and tight, so I think we're good to go.", ""]
+    opts:
+      ans: ["Let's pad under the strap, then check it doesn't dig in.", "고정과 눌림 방지를 함께 짚고 확인으로 마무리해서, 두 목적이 다 남는다."]
+      orig: ["The strap's on nice and tight, so I think we're good to go.", "세게 고정했다는 것만 말해서 파고들거나 눌리는 곳은 확인하지 않는다."]
+      other: ["If it digs in later, I'll move the strap lower on my own.", "문제가 생기면 혼자 위치를 바꾸겠다고 해서 지금 하는 확인이 빠진다."]
+    why: "안전대는 단단히 고정하는 것과 파고들지 않게 하는 것이 둘 다 필요해요. 패딩을 먼저 말하고 확인으로 닫으면 두 가지가 다 남아요."
+    ko: "안전대 아래에 패딩을 대고 파고들지 않는지 확인해요"
+- sit: 6
+  slider:
+    words: [w-abduction, w-board]
+    cue: "순회간호사 → 동료 간호사: 팔을 막 놓은 직후 팔 받침대가 조금 높아 보인다. 부담 주지 않고 각도를 같이 보자고 말한다."
+    scale: ["Can we look at the arm angle together?", "The arm angle needs fixing right away.", "Stop — that arm board comes down now."]
+    at: 0
+    why: "팔을 너무 벌리면 상완신경총이 당겨져요. 막 놓은 직후라 동료도 같은 곳을 보고 있을 수 있으니 '같이 볼까요?'가 부드럽고, 확인은 분명히 남아요. 실제 각도와 조정은 팀 계획과 기관 지침을 따라요."
+    example: "Can we look at the arm angle together?"
+    exKo: "팔 각도를 같이 봐도 될까요?"
+  context:
+    words: [w-abduction, w-brachial, w-plexus]
+    word: abduction
+    ko: 외전(팔을 옆으로 벌림)
+    scenes:
+      ok1: {who: "순회간호사 → 동료 간호사", icon: me, en: "The abduction on the left arm looks high to me."}
+      ok2: {who: "수술 기록", icon: board, en: "Arm abduction checked after positioning."}
+      odd: {who: "마취 전 환자에게", icon: me, en: "Your arm abduction will be limited to avoid brachial plexus stretch.", fix: "We'll rest your arm at a comfortable angle so nothing pulls on it."}
+    why: "동료끼리는 외전이라는 말이 정확하고 짧아요. 환자에게 '상완신경총 견인' 같은 말을 풀이 없이 하면 무슨 뜻인지 알 수 없고 겁만 나요. 환자에게는 팔이 편한 각도로 놓이고 당겨지지 않는다고 말해요."
+  swap:
+    words: [w-abduction, w-board, w-lower]
+    who: "순회간호사 → 동료 간호사 · 팔 각도 확인"
+    icon: me
+    before: ["", "That arm looks way too high — fix it before we do anything else.", ""]
+    opts:
+      ans: ["The angle looks high to me — can we lower the board together?", "본 것을 말하고 같이 고치자고 해서, 동료의 작업을 존중하면서 바로잡는다."]
+      orig: ["That arm looks way too high — fix it before we do anything else.", "명령조로 말해서 같이 정하는 분위기를 깨고 상대를 몰아세운다."]
+      other: ["Leave it as is; we'll see how the nerve does after the case.", "수술 뒤에 지켜보자는 말이라 지금 막을 수 있는 당김을 놓친다."]
+    why: "팔 각도는 팀 계획과 함께 맞추는 일이에요. 본 것을 말하고 같이 낮추자고 제안하면 동료도 편하고 예방 기회도 놓치지 않아요."
+    ko: "각도가 높아 보여요, 받침대를 같이 낮출까요?"

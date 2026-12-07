@@ -1,0 +1,115 @@
+# 단어 수정 (검토 A W1~W17, W20) — fix_or-positioning.py가 읽는다. old는 pre-fix 값 대조용.
+word_set:
+  # W1 ~ W7, W20의 ko 오답은 아래 distractors_en / distractors_ko 로
+  - {id: w-roll, item: "A:W8", set: {ko: "롤(굴리다)", distractorsKo: ["패드(덧대다)", "띠(묶다)"]}, old: {ko: "굴리다/이동시키다"}}
+  - {id: w-move, item: "A:W8", set: {ko: "움직이다"}, old: {ko: "이동시키다"}}
+  - {id: w-concern, item: "A:W11", set: {ko: "우려하는", distractorsKo: ["확신하는", "무시하는"]}, old: {ko: "우려하다"}}
+  - {id: w-worry, item: "A:W11", set: {ko: "걱정되는", distractorsKo: ["안심되는", "확신하는"]}, old: {ko: "걱정하다"}}
+  - {id: w-displace, item: "A:W11", set: {ko: "이탈된", distractorsKo: ["삽입된", "고정된"]}, old: {ko: "이탈되다"}}
+  - {id: w-position, item: "A:W12", set: {ko: "자세(자세를 잡다)", distractorsKo: ["방향(방향을 틀다)", "간격(간격을 두다)"]}}
+  - {id: w-support, item: "A:W12", set: {ko: "지지하다(받침)", distractorsKo: ["내려놓다(바닥)", "감추다(덮개)"]}}
+  - {id: w-count, item: "A:W13", set: {ko: "구령(세다)", distractorsKo: ["측정(재다)", "표시(적다)"]}}
+  - {id: w-shift, item: "A:W13", set: {ko: "밀리다(움직이다)", distractorsKo: ["고정되다(굳다)", "가라앉다(잠기다)"]}, old: {ko: "밀리다/움직이다"}}
+  - {id: w-board, item: "A:W5", set: {distractorsKo: ["덮개", "쿠션"]}, old: {distractorsKo: ["거치대", "쿠션"]}}
+  - {id: w-case, item: "A:W6", set: {distractorsKo: ["원인", "병실"]}, old: {distractorsKo: ["원인", "상자"]}}
+  - {id: w-line, item: "A:W7", set: {distractorsKo: ["붕대", "시트"]}, old: {distractorsKo: ["전선", "붕대"]}}
+  - id: w-notice
+    item: "A:W10"
+    set:
+      en: notice
+      ipa: "/ˈnoʊtɪs/"
+      chips: [["no", tice]]
+      distractorsEn: [nudge, nourish]
+    old: {en: noticed}
+  # W16 cue (ko를 그대로 말하거나 되풀이한 cue)
+  - {id: w-axillary, item: "A:W16", set: {cue: "팔이 몸통에 붙는 안쪽 오목한 곳의 — 측와위에서는 그보다 조금 아래 가슴 밑에 롤을 괸다"}}
+  - {id: w-sat, item: "A:W16", set: {cue: "모니터에 뜨는, 피 속 산소가 얼마나 찼는지 보여 주는 수치를 줄여 부르는 말"}}
+  - {id: w-stirrup, item: "A:W16", set: {cue: "쇄석위에서 발과 종아리를 올려 거는 받침 — 말 탈 때 발을 거는 고리에서 온 이름"}}
+  - {id: w-post, item: "A:W16", set: {cue: "다리 받침을 수술대에 세워 붙드는 세로 막대 — 다리가 닿으면 신경이 눌린다"}}
+  - {id: w-anesthesia, item: "A:W16", set: {cue: "수술 중 아픔과 의식을 없애는 일, 또는 그 일을 맡은 의료진"}}
+  - {id: w-place, item: "A:W16", set: {cue: "물건이 있어야 할 바로 그 위치 — 패딩이 여기서 벗어나면 다시 댄다"}}
+  - {id: w-unit, item: "A:W16", set: {cue: "여럿이 떨어지지 않고 한 덩어리로 묶인 것 — 척추 손상 환자는 몸 전체를 이렇게 돌린다"}}
+  - {id: w-tube, item: "A:W16", set: {cue: "기도에 넣어 숨길을 확보하는 가늘고 긴 통로 — 체위를 바꿀 때 가장 조심한다"}}
+  # W17
+  - {id: w-check, item: "A:W17", set: {cue: "이상이 없는지 눈과 손으로 하나하나 짚어 볼 때"}}
+  - {id: w-watch, item: "A:W17", set: {cue: "눈을 떼지 않고 계속 주의를 기울이고 있을 때"}}
+  - {id: w-concern, item: "A:W17", set: {cue: "문제가 생길까 마음에 걸려 의료진에게 그 위험을 꺼낼 때"}}
+  - {id: w-worry, item: "A:W17", set: {cue: "나쁜 일이 생길까 마음이 놓이지 않을 때"}}
+  - {id: w-stabilize, item: "A:W17", set: {cue: "흔들리거나 움직이지 않게 꼭 붙잡아 자리를 지키게 할 때"}}
+  - {id: w-sedate, item: "A:W17", set: {cue: "약을 써서 의식이 흐리고 몸에 힘이 풀린 상태"}}
+  - {id: w-firm, item: "A:W17", set: {cue: "흔들림 없이 꽉 쥐어 놓치지 않는 상태"}}
+
+# distractorsEn: old → new 만 바꾼다 (자리 유지)
+distractors_en:
+  - {id: w-check, item: "A:W1", rep: {chick: chase}}
+  - {id: w-slide, item: "A:W3", rep: {glide: stride}}
+  - {id: w-displace, item: "A:W4", rep: {disgrace: disgraced, misplace: dispersed}}
+  # W20 (§7 표)
+  - {id: w-straight, item: "A:W20", rep: {strait: strictly, stranger: slightly}}
+  - {id: w-hang, item: "A:W20", rep: {hand: haul}}
+  - {id: w-supine, item: "A:W20", rep: {supply: sublime}}
+  - {id: w-drape, item: "A:W20", rep: {grape: scrape}}
+  - {id: w-knee, item: "A:W20", rep: {need: knot, knit: niece}}
+  - {id: w-snug, item: "A:W20", rep: {snack: snide}}
+  - {id: w-tight, item: "A:W20", rep: {tide: tidy, title: trite}}
+  - {id: w-finger, item: "A:W20", rep: {flinger: figure}}
+  - {id: w-hold, item: "A:W20", rep: {hole: fold, hood: hoard}}
+  - {id: w-abduct, item: "A:W20", rep: {abduce: induct}}
+  - {id: w-board, item: "A:W20", rep: {bold: boar}}
+  - {id: w-secure, item: "A:W20", rep: {secret: seclude, sure: sever}}
+  - {id: w-mattress, item: "A:W20", rep: {maltreat: actress}}
+  - {id: w-bony, item: "A:W20", rep: {bonus: phony}}
+  - {id: w-move, item: "A:W20", rep: {mode: prove, mood: mope}}
+  - {id: w-watch, item: "A:W20", rep: {watt: wash}}
+  - {id: w-shift, item: "A:W20", rep: {shaft: sift, swift: shove}}
+  - {id: w-free, item: "A:W20", rep: {tree: fresh, freeze: frail}}
+  - {id: w-prone, item: "A:W20", rep: {prune: proud, phone: prime}}
+  - {id: w-turn, item: "A:W20", rep: {term: churn}}
+  - {id: w-flex, item: "A:W20", rep: {flax: flick, flux: fix}}
+  - {id: w-rotate, item: "A:W20", rep: {rotary: donate}}
+  - {id: w-down, item: "A:W20", rep: {dawn: dull, gown: damp}}
+  - {id: w-bag, item: "A:W20", rep: {beg: badge}}
+  - {id: w-tilt, item: "A:W20", rep: {tile: tint}}
+  - {id: w-weight, item: "A:W20", rep: {wait: freight}}
+  - {id: w-pull, item: "A:W20", rep: {pill: poll}}
+  - {id: w-call, item: "A:W20", rep: {cell: crawl, cull: coil}}
+  - {id: w-elbow, item: "A:W20", rep: {below: eyebrow}}
+  - {id: w-extend, item: "A:W20", rep: {extent: attend}}
+  - {id: w-limb, item: "A:W20", rep: {limp: lime}}
+  - {id: w-document, item: "A:W20", rep: {doctrine: decorate}}
+  - {id: w-blood, item: "A:W20", rep: {blond: flood}}
+  - {id: w-drop, item: "A:W20", rep: {drug: prop}}
+  - {id: w-grab, item: "A:W20", rep: {crab: grade}}
+  - {id: w-fluid, item: "A:W20", rep: {fluent: fluke}}
+  - {id: w-concern, item: "A:W20", rep: {concert: conceited}}
+  - {id: w-lower, item: "A:W20", rep: {lover: cower, louder: lure}}
+  - {id: w-worry, item: "A:W20", rep: {worth: wordy, worse: weary}}
+  - {id: w-lose, item: "A:W20", rep: {lone: lease}}
+  - {id: w-firm, item: "A:W20", rep: {farm: fine, form: foamy}}
+  - {id: w-lock, item: "A:W20", rep: {luck: lack}}
+  - {id: w-sedate, item: "A:W20", rep: {secrete: seated, senate: sedentary}}
+  - {id: w-sign, item: "A:W20", rep: {sing: scene}}
+  - {id: w-heel, item: "A:W20", rep: {heal: hall}}
+  - {id: w-pad, item: "A:W20", rep: {pod: pack}}
+  - {id: w-reposition, item: "A:W20", rep: {repetition: repossess, supposition: reorganize}}
+
+decoy_chips:
+  - {id: w-recheck, item: "A:W2", rep: {chick: cheek}}
+  - {id: w-prominence, item: "A:W2", rep: {nance: nince}}
+  - {id: w-injury, item: "A:W2", rep: {jerry: jary}}
+
+# W14: 새 단어 w-inline
+word_add:
+  - id: w-inline
+    en: in line
+    ipa: "/ɪn laɪn/"
+    ko: 일직선으로
+    icon: compass
+    example: "Keep his head, neck, and spine in line."
+    exKo: "머리, 목, 척추를 일직선으로 유지하세요."
+    cue: "머리와 목과 척추가 꺾이지 않고 한 줄로 이어지게 — 통나무 굴리기 내내 지킨다"
+    tag: "자세·정렬"
+    distractorsEn: [in time, in turn]
+    distractorsKo: [비스듬히, 차례대로]
+    chips: [[in], [line]]
+    decoyChips: [en, lane]

@@ -1,0 +1,43 @@
+# or-positioning — 검토 B가 새로 쓴 사실문 오답(최종에 그대로 남은 것)
+
+- 0.5 [앙와위 정렬] `I'll check that his head is centered on the table.` / ko 머리가 수술대 중앙에 있는지 확인할게요.
+  - 머리가 중앙이면 목 정렬도 이어서 볼게요.
+- 1.4 [안전대 고정 적용] `Let's double-check the strap isn't pressing on his skin.` / ko 안전대가 피부를 누르지 않는지 다시 확인할게요.
+  - 피부를 다시 확인하기 전에 시트를 걷어 둘게요.
+- 3.0 [발꿈치 압력 완화] `Let's float the heels off the mattress.` / ko 발꿈치를 매트리스에서 완전히 띄울게요.
+  - 발꿈치를 띄우려고 베개를 챙겨 올게요.
+- 3.1 [발꿈치 압력 완화] `Place a pillow under the calves, not the heels.` / ko 베개는 발꿈치가 아니라 종아리 밑에 받쳐 주세요.
+  - 종아리 밑에 받쳤으면 발꿈치가 떴는지 봐 주세요.
+- 4.0 [체위 변경 팀 조율] `Let's move on my count — one, two, three.` / ko 제 구령에 맞춰 옮길게요 — 하나, 둘, 셋.
+  - 구령에 맞춰 옮기기 전에 손 위치를 잡을게요.
+- 6.2 [복와위 준비] `Protect the face and eyes with proper padding.` / ko 얼굴과 눈은 적절한 패딩으로 보호하세요.
+  - 얼굴과 눈을 보호하고 나서 거울로 한 번 보세요.
+- 6.4 [복와위 준비] `Make sure we have enough staff before we turn him prone.` / ko 복와위로 돌리기 전에 인력이 충분한지 확인하세요.
+  - 인력이 충분하면 누가 구령을 맡을지 정하세요.
+- 7.1 [쇄석위 다리 거치] `Keep the hips flexed but not over-rotated.` / ko 고관절은 굽히되 과하게 회전시키지 마세요.
+  - 고관절을 굽혔으면 무릎 바깥쪽 패딩을 보세요.
+- 7.4 [쇄석위 다리 거치] `Let's check both sides for pressure on the peroneal nerve.` / ko 양쪽 다 비골신경에 압박이 있는지 확인할게요.
+  - 압박이 보이면 바로 등자를 조정할게요.
+- 8.3 [측와위 고정] `Let's secure him in the lateral position with the axillary roll placed correctly.` / ko 겨드랑이 롤을 제대로 놓고 측와위로 고정할게요.
+  - 측와위로 고정한 시각을 차트에 적을게요.
+- 9.1 [트렌델렌버그 안전] `Confirm he's secured before we tilt the table down.` / ko 테이블을 기울이기 전에 고정됐는지 확인하세요.
+  - 고정된 게 확인되면 천천히 기울이세요.
+- 9.3 [트렌델렌버그 안전] `Before we go steep Trendelenburg, let's confirm he won't slide on the table.` / ko 가파른 트렌델렌버그로 가기 전에 미끄러지지 않을지 확인할게요.
+  - 미끄러지지 않을지 확인하기 전에 테이블 잠금을 걸어 둘게요.
+- 9.5 [트렌델렌버그 안전] `I'll double-check the pad is secure before we tilt him.` / ko 기울이기 전에 패드가 잘 고정됐는지 다시 확인할게요.
+  - 패드를 다시 확인하기 전에 밑의 시트 주름을 펼게요.
+- 10.0 [비만 환자 체위 지지] `Let's get extra staff before we move him.` / ko 옮기기 전에 인력을 더 확보할게요.
+  - 인력이 모이면 옮길 순서를 정할게요.
+- 10.2 [비만 환자 체위 지지] `Distribute his weight to protect the pressure points.` / ko 압력점을 보호하려면 체중을 분산시키세요.
+  - 체중을 분산했으면 압력점 패딩을 보세요.
+- 12.5 [압력점 패딩] `I'll make sure every pressure point stays padded.` / ko 모든 압력점이 계속 패딩되어 있는지 확인할게요.
+  - 압력점 패딩이 얇아지면 새 패드로 바꿀게요.
+- 13.2 [관절 과신전 방지] `Support the limb so it doesn't hang.` / ko 사지가 늘어지지 않게 지지해 주세요.
+  - 사지를 지지한 다음에 맥박을 봐 주세요.
+- 15.4 [체위 변경 중 활력 급강하] `Let's tell the surgeon his pressure is dropping.` / ko 집도의에게 혈압이 떨어지고 있다고 알려요.
+  - 혈압이 떨어진다고 알린 다음에 시각을 적을게요.
+- 18.4 [이동 중 낙상 위험] `Let's lock the wheels before anyone moves him.` / ko 누구든 움직이기 전에 바퀴부터 잠글게요.
+  - 바퀴를 잠그고 나면 제가 구령을 셀게요.
+- 18.5 [이동 중 낙상 위험] `Everybody needs a firm hold before we transfer him.` / ko 옮기기 전에 다들 확실히 붙잡아야 해요.
+  - 확실히 붙잡았으면 바퀴 잠금을 봐야 해요.
+  - 다들 붙잡으면 몸이 덜 흔들려요.

@@ -1,0 +1,82 @@
+# or-position-injury — 검토 B가 새로 쓴 사실문 오답(최종에 그대로 남은 것)
+
+- 0.1 [척골신경 보호] `Pad the elbows so there's no direct pressure.` / ko 팔꿈치에 직접 압력이 가지 않게 패딩하세요.
+  - 팔꿈치 패딩은 보통 젤이나 폼 패드로 대요.
+  - 팔꿈치에 패딩한 다음 손목 끈을 채우세요.
+- 1.1 [비골신경 압박 예방] `Let's pad the outer knee in the stirrups.` / ko 등자에서 무릎 바깥쪽에 패딩할게요.
+  - 패딩한 뒤 등자 높이를 맞출게요.
+- 1.4 [비골신경 압박 예방] `Let's confirm the lateral knee has enough padding on each side.` / ko 무릎 바깥쪽 양쪽 다 패딩이 충분한지 확인할게요.
+  - 양쪽을 다 확인하려고 반대편으로 갈게요.
+- 2.0 [압력점 점검] `Let's check all the pressure points before draping.` / ko 수술포를 덮기 전에 압력점을 전부 확인할게요.
+  - 압력점을 전부 확인하기 전에 시트를 반듯하게 펼게요.
+- 2.1 [압력점 점검] `Heels, elbows, sacrum, and back of the head.` / ko 발꿈치, 팔꿈치, 엉치뼈, 그리고 뒤통수요.
+  - 바로 누우면 뼈가 튀어나온 곳에 체중이 실려요.
+- 3.3 [각막 눈 보호] `Let's double-check the tape is secure before we drape.` / ko 수술포를 덮기 전에 테이프가 잘 고정됐는지 다시 확인할게요.
+  - 테이프를 다시 확인하기에 앞서 눈꺼풀이 다 감겼는지 살필게요.
+- 3.4 [각막 눈 보호] `I'll make sure nothing heavy rests on his face.` / ko 무거운 것이 얼굴에 눌리지 않게 할게요.
+  - 얼굴을 살핀 뒤 회로 줄을 정리할게요.
+- 4.0 [안면 압박 확인] `Let me make sure the ear isn't folded under.` / ko 귀가 접혀 있지 않은지 확인할게요.
+  - 귀를 본 뒤 젤 패드를 댈게요.
+- 4.3 [안면 압박 확인] `I'll check both ears for any folding under the headrest.` / ko 머리받침대 아래에서 양쪽 귀가 접히지 않았는지 확인할게요.
+  - 양쪽 귀를 확인하기 전에 머리를 마취과와 같이 살짝 들게요.
+- 5.0 [보호대 패딩 적용] `I'll pad under the safety strap.` / ko 보호대 아래에 패딩을 댈게요.
+  - 패딩한 뒤 보호대를 채울게요.
+- 5.1 [보호대 패딩 적용] `It should be secure but not digging in.` / ko 고정은 되어 있되 파고들면 안 돼요.
+  - 보호대가 넓으면 압력이 퍼져요.
+- 5.2 [보호대 패딩 적용] `Two fingers of space under the strap.` / ko 보호대 아래에 손가락 두 개 들어갈 공간이요.
+  - 보호대는 무릎 위로 5센티쯤 되는 자리요.
+- 5.3 [보호대 패딩 적용] `Let's pad it well so it doesn't dig into the skin.` / ko 피부를 파고들지 않게 잘 패딩할게요.
+  - 패딩하기에 앞서 피부를 말릴게요.
+- 6.3 [상완신경총 견인 예방] `Let's check the arm angle is under ninety degrees.` / ko 팔 각도가 90도 미만인지 확인할게요.
+  - 팔 각도를 확인하고 나서 받침대를 잠글게요.
+- 6.4 [상완신경총 견인 예방] `I'll lower the board so we don't stretch the plexus.` / ko 신경총이 당겨지지 않도록 받침대를 낮출게요.
+  - 받침대를 낮추고 나서 팔 끈을 고정할게요.
+- 7.0 [장시간 압박 조직 감시] `We're past the two-hour mark — let's reassess pressure points.` / ko 두 시간이 지났으니 압력점을 다시 평가할게요.
+  - 압력점을 다시 평가하기에 앞서 외과의에게 알릴게요.
+- 7.1 [장시간 압박 조직 감시] `Check the skin integrity where padding sits.` / ko 패딩이 닿은 자리의 피부 상태를 확인하세요.
+  - 피부를 확인하고 나서 패딩을 다시 대세요.
+- 8.1 [복와위 안면 부종] `Confirm the eyes are free of any pressure.` / ko 눈에 압박이 없는지 확인하세요.
+  - 눈을 본 다음 시각을 적으세요.
+- 8.2 [복와위 안면 부종] `Let me recheck the headrest position.` / ko 머리받침대 위치를 다시 확인할게요.
+  - 다시 확인하려고 수술포 끝을 들게요.
+- 9.1 [천골·발꿈치 욕창 위험] `Let's float the heels off the surface.` / ko 발꿈치를 바닥에서 띄울게요.
+  - 띄운 다음 무릎을 살짝 굽힐게요.
+  - 띄우면 압력이 줄어요.
+- 9.2 [천골·발꿈치 욕창 위험] `Add padding under the sacrum.` / ko 엉치뼈 아래에 패딩을 추가하세요.
+  - 추가하고 나면 밀리지 않게 고정하세요.
+- 9.3 [천골·발꿈치 욕창 위험] `I'll check the sacrum and heels for any early skin breakdown.` / ko 엉치뼈와 발꿈치에 초기 피부 손상이 있는지 확인할게요.
+  - 엉치뼈와 발꿈치를 확인하고 나서 결과를 적을게요.
+- 9.4 [천골·발꿈치 욕창 위험] `Let's add extra padding to lower the pressure at the sacrum.` / ko 엉치뼈 압력을 줄이도록 패딩을 더 추가할게요.
+  - 패딩을 더 추가한 다음 엉치뼈 피부를 다시 살필게요.
+- 10.1 [팔 외전 각도 제한] `Let's bring the arm board down a notch.` / ko 팔 받침대를 한 칸 낮출게요.
+  - 내리려고 잠금을 풀게요.
+- 11.1 [체형별 압박 관리] `Let's add extra padding at the pressure points.` / ko 압력점에 패딩을 더 추가할게요.
+  - 패딩을 더 넣으려고 폼 패드를 자를게요.
+  - 압력점은 뼈 돌출부와 겹쳐요.
+- 12.0 [취약군 말초 보호] `She's diabetic with compromised circulation.` / ko 당뇨가 있고 순환이 저하된 환자예요.
+  - 당뇨는 순환을 떨어뜨리기 쉬워요.
+- 12.2 [취약군 말초 보호] `We'll check distal perfusion more often.` / ko 말초 관류를 더 자주 확인할게요.
+  - 발끝을 보려고 양말을 벗길게요.
+- 13.0 [말초 순환 감시] `Let me check distal pulses and skin temperature.` / ko 말초 맥박과 피부 온도를 확인할게요.
+  - 확인이 끝나면 차트에 남길게요.
+- 13.2 [말초 순환 감시] `I'll recheck perfusion periodically.` / ko 관류를 주기적으로 다시 확인할게요.
+  - 다시 확인하려고 담요를 걷을게요.
+- 14.1 [체위 재조정 압박 완화] `I'll clear it with the surgeon first.` / ko 먼저 외과의와 확인할게요.
+  - 외과의가 괜찮다고 하면 옮길게요.
+  - 옮기면 시야가 달라져요.
+- 14.4 [체위 재조정 압박 완화] `I'll ask the surgeon before we shift his position.` / ko 자세를 바꾸기 전에 외과의에게 물어볼게요.
+  - 외과의에게 묻기 전에 압력점을 훑어볼게요.
+- 15.0 [술후 신경 손상 발견] `Let me check the strength and sensation in your hand.` / ko 손의 힘과 감각을 확인해볼게요.
+  - 손을 보려고 담요를 걷을게요.
+- 16.1 [급성 시력 손상 의심] `I'm going to have the doctor evaluate this right away.` / ko 바로 의사가 이걸 평가하도록 할게요.
+  - 의사가 올 때까지 제가 옆에 있을게요.
+- 17.2 [구획증후군 조기 징후] `We need to escalate this immediately.` / ko 이건 즉시 상급 보고해야 해요.
+  - 늦으면 근육과 신경이 상해요.
+- 17.4 [구획증후군 조기 징후] `Let's call the surgeon now before it gets worse.` / ko 더 나빠지기 전에 지금 외과의를 부를게요.
+  - 압력이 계속 오르면 조직이 망가져요.
+- 19.3 [장시간 수술 손상 재평가] `I'll compare today's skin findings with the ones from before surgery.` / ko 오늘 피부 소견을 수술 전과 비교할게요.
+  - 비교하려고 수술 전 차트를 열게요.
+- 20.3 [손상 발생 기록·보고] `I'll describe exactly what happened and when we noticed it.` / ko 정확히 무슨 일이 있었고 언제 알아챘는지 적을게요.
+  - 사건 보고서는 의무기록과 따로 작성해서 내요.
+- 20.4 [손상 발생 기록·보고] `I'll file the report today and update the team at handoff.` / ko 오늘 보고서를 제출하고 인계 때 팀에 업데이트할게요.
+  - 사건 보고서는 누구를 탓하려는 게 아니에요.

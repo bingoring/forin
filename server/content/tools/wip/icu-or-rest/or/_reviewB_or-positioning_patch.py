@@ -1,0 +1,66 @@
+# 새 값 적용 → _reviewB_or-positioning_after.yaml (+ _proposal.json). 대상 파일은 읽기만 한다.
+import yaml,re,copy,json,sys,os,importlib,glob,subprocess
+W=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,W); os.chdir(W)
+P={};ORD={}
+for m in sorted(os.path.splitext(os.path.basename(p))[0] for p in glob.glob(os.path.join(W,'_reviewB_or-positioning_prop*.py'))):
+    mod=importlib.import_module(m)
+    for k in mod.P: assert k not in P,k
+    P.update(mod.P); ORD.update(getattr(mod,'ORD',{}))
+src=yaml.safe_load(open('or-positioning.yaml'))
+d=copy.deepcopy(src)
+def ln(s): return len(re.sub(r'\s','',s))
+errs=[]
+F=('d0','d1','blank','decoy','tag','why')
+for k,v in P.items():
+    si,j=map(int,k.split('.')); x=d['situations'][si]['sentences'][j]
+    for f in v['c']: assert f in F and f in v,(k,'reason without value',f)
+    for f in F:
+        if f in v: assert f in v['c'],(k,'value without reason',f)
+    assert 'shape' in v and re.fullmatch(r'[SPNFW]{2}',v['shape']),(k,'shape')
+    dk=list(x['distractorsKo'])
+    if 'd0' in v: assert v['d0']!=dk[0],k; dk[0]=v['d0']
+    if 'd1' in v: assert v['d1']!=dk[1],k; dk[1]=v['d1']
+    x['distractorsKo']=dk
+    if 'blank' in v:
+        a,ops=v['blank']
+        old=[o['en'] for o in x['blank']['options']]
+        if old.index(x['blank']['answer'])!=ops.index(a): errs.append((k,'answer slot moved',old.index(x['blank']['answer']),ops.index(a)))
+        x['blank']={'answer':a,'options':[{'en':o} for o in ops]}
+    if 'decoy' in v: x['decoy']=v['decoy']
+    if 'tag' in v: x['tag']=v['tag']
+    if 'why' in v: x['why']=v['why']
+for k,v in ORD.items():
+    o=d['situations'][int(k)]['order']
+    for i,ch in v['lines'].items(): o['lines'][i].update(ch)
+    if 'why' in v: o['why']=v['why']
+for si,s in enumerate(d['situations']):
+    for j,x in enumerate(s['sentences']):
+        k=f'{si}.{j}'; ko=x['ko']; dk=x['distractorsKo']
+        if len(set(dk))!=2 or ko in dk: errs.append((k,'dk dup'))
+        for t in dk:
+            a,b=ln(ko),ln(t)
+            if abs(a-b)>3 and (max(a,b)>1.25*min(a,b)): errs.append((k,'V20',t,a,b))
+        if min(ln(t) for t in dk)>ln(ko): errs.append((k,'both longer',dk))
+        a=x['blank']['answer']; ops=[o['en'] for o in x['blank']['options']]
+        if a not in ops or len(set(ops))!=4: errs.append((k,'blank ops'))
+        if len(re.findall(r'(?<![A-Za-z])'+re.escape(a)+r'(?![A-Za-z])',x['en']))!=1: errs.append((k,'blank answer occurrences'))
+        dc=x['decoy']
+        if dc in x['chunks'] or dc.lower() in x['en'].lower(): errs.append((k,'decoy in en',dc))
+    for l in s['order']['lines']:
+        if len(l['en'].split())>15: errs.append((si,'order >15 words',l['en']))
+for si,(a,b) in enumerate(zip(src['situations'],d['situations'])):
+    assert a['title']==b['title'] and a['nuance']==b['nuance']
+    for x,y in zip(a['sentences'],b['sentences']):
+        for f in ('en','ko','chunks','words','goal'): assert x[f]==y[f]
+    assert set(a['order'])==set(b['order'])
+assert src['words']==d['words'] and src['theme']==d['theme']
+print('errors',len(errs))
+for e in errs: print('  ',e)
+yaml.safe_dump(d,open('_reviewB_or-positioning_after.yaml','w'),allow_unicode=True,sort_keys=False,width=1000)
+json.dump({'P':P,'ORD':{k:{'lines':{str(i):c for i,c in v['lines'].items()},**{kk:vv for kk,vv in v.items() if kk!='lines'}} for k,v in ORD.items()}},open('_reviewB_or-positioning_proposal.json','w'),ensure_ascii=False,indent=1)
+print('changed sentences',len(P),'orders',len(ORD))
+import importlib as il
+T=il.import_module('_reviewB_or-positioning_tags')
+ff,pc,crisis,two,cells=T.summary(T.AFTER)
+print(f'모양: FF {len(ff)} {ff}')
+print(f'모양: P칸 {len(pc)} · 위기 P칸 {len(crisis)} {sorted(set(crisis))} · PP {two} · cells {dict(cells)}')

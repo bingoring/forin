@@ -1,0 +1,358 @@
+theme: or-position-injury
+changes:
+- kind: word-remove
+  id: w-head
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-time
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-hour
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-patient
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-body
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-hand
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-see
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-doctor
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-nurse
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-arm
+  why: 너무 쉬움 — 신체 부위 기초어
+- kind: word-remove
+  id: w-leg
+  why: 너무 쉬움 — 신체 부위 기초어
+- kind: word-remove
+  id: w-knee
+  why: 너무 쉬움 — 신체 부위 기초어
+- kind: word-remove
+  id: w-toe
+  why: 너무 쉬움 — 신체 부위 기초어
+- kind: word-remove
+  id: w-finger
+  why: 너무 쉬움 — 신체 부위 기초어
+- kind: word
+  id: w-check
+  fields:
+  - ko
+  why: confirm(확인하다)과 뜻이 같아 듣고 뜻 고르기에서 정답이 둘이 되므로 가른다
+- kind: word
+  id: w-watch
+  fields:
+  - ko
+  why: check(점검하다)와 뜻이 겹치지 않게 가른다
+- kind: word
+  id: w-note
+  fields:
+  - ko
+  why: document(기록하다)와 뜻이 같아 정답이 둘이 되므로 가른다
+- kind: word
+  id: w-firm
+  fields:
+  - ko
+  why: hard(딱딱한)와 뜻이 같아 정답이 둘이 되므로 가른다
+- kind: word
+  id: w-tight
+  fields:
+  - ko
+  why: tense(팽팽한)와 뜻이 같아 정답이 둘이 되므로 가른다 — 문장은 skin feels tight
+- kind: word
+  id: w-clear
+  fields:
+  - ko
+  why: free(압박이 없는)와 뜻이 같아 가른다 — clear of pressure는 닿는 것이 없다는 뜻
+- kind: word
+  id: w-free
+  fields:
+  - ko
+  why: clear와 뜻이 같아 가르고, free of pressure의 쓰임에 맞춘다
+- kind: word
+  id: w-integrity
+  fields:
+  - ko
+  why: intact(온전한)와 뜻이 같아 정답이 둘이 되므로 가른다
+- kind: word
+  id: w-pad
+  fields:
+  - ko
+  why: 14문장 중 9문장이 명사(padding·the pad·padded)라 동사만으로는 맞지 않는다
+- kind: word
+  id: w-temperature
+  fields:
+  - ko
+  why: 문장이 skin temperature(피부 온도)라 체온만으로는 맞지 않는다
+- kind: word
+  id: w-pinch
+  fields:
+  - ko
+  why: press(누르다/눌리다)와 뜻이 같아 정답이 둘이 되므로 가른다
+- kind: sentence
+  situation: 척골신경 보호
+  index: 2
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-arm'
+- kind: sentence
+  situation: 척골신경 보호
+  index: 3
+  fields:
+  - words
+  - en
+  - ko
+  - chunks
+  why: '쉬운 단어 태그 빼기: w-arm / 몸에 붙인 팔에 손바닥 위(뒤침)는 틀림 — ASA·AORN은 붙인 팔은 중립. 팔 받침대 위 장면으로(검토 A S1 권함 안)'
+- kind: sentence
+  situation: 비골신경 압박 예방
+  index: 0
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-head'
+- kind: sentence
+  situation: 비골신경 압박 예방
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-knee'
+- kind: sentence
+  situation: 비골신경 압박 예방
+  index: 2
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-leg'
+- kind: sentence
+  situation: 비골신경 압박 예방
+  index: 3
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-leg'
+- kind: sentence
+  situation: 비골신경 압박 예방
+  index: 4
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-knee'
+- kind: sentence
+  situation: 압력점 점검
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-head'
+- kind: sentence
+  situation: 압력점 점검
+  index: 3
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-head'
+- kind: sentence
+  situation: 보호대 패딩 적용
+  index: 2
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-finger'
+- kind: sentence
+  situation: 보호대 패딩 적용
+  index: 4
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-finger'
+- kind: sentence
+  situation: 상완신경총 견인 예방
+  index: 0
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-arm'
+- kind: sentence
+  situation: 상완신경총 견인 예방
+  index: 2
+  fields:
+  - words
+  why: '헤드워드 어긋남(a bit lower는 비교 형용사): w-arm, w-lower'
+- kind: sentence
+  situation: 상완신경총 견인 예방
+  index: 3
+  fields:
+  - words
+  - chunks
+  why: '쉬운 단어 태그 빼기: w-arm / 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)'
+- kind: sentence
+  situation: 장시간 압박 조직 감시
+  index: 4
+  fields:
+  - words
+  - en
+  - ko
+  - chunks
+  why: '쉬운 단어 태그 빼기: w-time / 근거로 정해진 재평가 간격이 없다 — in an hour를 정해진 간격처럼 말하지 않게(검토 A S2)'
+- kind: sentence
+  situation: 팔 외전 각도 제한
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-arm'
+- kind: sentence
+  situation: 체형별 압박 관리
+  index: 0
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-patient'
+- kind: sentence
+  situation: 체형별 압박 관리
+  index: 2
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-body'
+- kind: sentence
+  situation: 체형별 압박 관리
+  index: 4
+  fields:
+  - words
+  - chunks
+  why: '쉬운 단어 태그 빼기: w-body / 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)'
+- kind: sentence
+  situation: 취약군 말초 보호
+  index: 4
+  fields:
+  - words
+  - chunks
+  why: '쉬운 단어 태그 빼기: w-finger, w-toe / 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)'
+- kind: sentence
+  situation: 술후 신경 손상 발견
+  index: 0
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-hand'
+- kind: sentence
+  situation: 술후 신경 손상 발견
+  index: 3
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-finger'
+- kind: sentence
+  situation: 술후 신경 손상 발견
+  index: 4
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-hand'
+- kind: sentence
+  situation: 급성 시력 손상 의심
+  index: 0
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-see'
+- kind: sentence
+  situation: 급성 시력 손상 의심
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-doctor'
+- kind: sentence
+  situation: 급성 시력 손상 의심
+  index: 4
+  fields:
+  - words
+  - chunks
+  why: '쉬운 단어 태그 빼기: w-time, w-doctor / 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)'
+- kind: sentence
+  situation: 장시간 수술 손상 재평가
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-hour / 쉬운 단어 태그 빼기: w-eight(숫자 단어, 검토 A W5)'
+- kind: sentence
+  situation: 장시간 수술 손상 재평가
+  index: 4
+  fields:
+  - words
+  - chunks
+  why: '쉬운 단어 태그 빼기: w-nurse / 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)'
+- kind: sentence
+  situation: 손상 발생 기록·보고
+  index: 2
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-patient'
+- kind: word
+  id: w-stretch
+  fields:
+  - ko
+  why: 쓰임 셋(6.1·6.4·10.2)이 모두 타동사라 자동사 `늘어나다`를 타동으로(검토 A W11)
+- kind: word
+  id: w-shift
+  fields:
+  - ko
+  why: 14.4 shift his position은 자세를 바꾸는 타동 쓰임이라 `밀리다`만으로는 어긋난다(검토 A W12)
+- kind: word
+  id: w-position
+  fields:
+  - ko
+  why: 8.2 headrest position은 위치, 14.4 shift his position은 자세라 두 뜻을 다 담는다(검토 A W13)
+- kind: word
+  id: w-palm
+  fields:
+  - example
+  why: 몸에 붙인 팔에 손바닥 위(뒤침)는 틀림 — ASA·AORN은 붙인 팔은 중립. 팔 받침대 위 장면으로(검토 A S1 권함 안)
+- kind: sentence
+  situation: 천골·발꿈치 욕창 위험
+  index: 3
+  fields:
+  - chunks
+  why: 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)
+- kind: sentence
+  situation: 말초 순환 감시
+  index: 4
+  fields:
+  - chunks
+  why: 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)
+- kind: sentence
+  situation: 구획증후군 조기 징후
+  index: 4
+  fields:
+  - chunks
+  why: 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)
+- kind: sentence
+  situation: 각막 눈 보호
+  index: 4
+  fields:
+  - chunks
+  why: 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)
+- kind: sentence
+  situation: 압박성 횡문근융해 의심
+  index: 4
+  fields:
+  - chunks
+  why: 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)
+- kind: sentence
+  situation: 손상 발생 기록·보고
+  index: 4
+  fields:
+  - chunks
+  why: 명사구·전치사구를 끊은 chunks를 구 경계로 다시 자름(검토 A S3)
+- kind: sentence
+  situation: 말초 순환 감시
+  index: 0
+  fields:
+  - ko
+  why: 피부는 체온이 아니라 온도 — w-temperature ko를 온도로 고친 이유 그대로(검토 A KO1)
+- kind: sentence
+  situation: 체위 재조정 압박 완화
+  index: 0
+  fields:
+  - ko
+  why: 주제의 다른 문장은 모두 압력점(검토 A KO2)
+- kind: word-remove
+  id: w-eight
+  why: 숫자 단어 — 공통 쉬운 단어 목록의 ten과 같은 꼴(검토 A W5). 19.1 words에서도 뺐다
+- kind: word-remove
+  id: w-tuck
+  why: 0.3을 팔 받침대 장면으로 바꿔 어느 문장도 태그하지 않게 됐다(검토 A W6, S1 권함 안)

@@ -1,0 +1,228 @@
+theme: or-positioning
+changes:
+- kind: word-remove
+  id: w-head
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-hand
+  why: 너무 쉬움 — 신체 부위 기초어
+- kind: word-remove
+  id: w-face
+  why: 너무 쉬움 — 신체 부위 기초어
+- kind: word-remove
+  id: w-eye
+  why: 너무 쉬움 — 신체 부위 기초어
+- kind: word-remove
+  id: w-neck
+  why: 너무 쉬움 — 신체 부위 기초어
+- kind: word-remove
+  id: w-chest
+  why: 너무 쉬움 — 신체 부위 기초어
+- kind: word-remove
+  id: w-skin
+  why: 너무 쉬움 — 신체 부위 기초어
+- kind: word-remove
+  id: w-bed
+  why: 너무 쉬움 — 간호사가 이미 아는 말
+- kind: word-remove
+  id: w-team
+  why: 너무 쉬움 — 간호사가 이미 아는 말
+- kind: word-remove
+  id: w-side
+  why: 너무 쉬움 — 간호사가 이미 아는 말
+- kind: word-remove
+  id: w-extra
+  why: 너무 쉬움 — 간호사가 이미 아는 말
+- kind: word
+  id: w-check
+  fields:
+  - ko
+  why: confirm(확인하다)과 뜻이 같아 듣고 뜻 고르기에서 정답이 둘이 되므로 가른다
+- kind: word
+  id: w-record
+  fields:
+  - ko
+  why: document(기록하다)와 뜻이 같아 정답이 둘이 되므로 가른다
+- kind: word
+  id: w-concern
+  fields:
+  - ko
+  why: worry(걱정하다)와 뜻이 같아 정답이 둘이 되므로 가른다
+- kind: word
+  id: w-grab
+  fields:
+  - ko
+  why: hold(붙잡다)와 뜻이 같아 정답이 둘이 되므로 가른다
+- kind: word
+  id: w-slip
+  fields:
+  - ko
+  why: 문장 4개 중 3개가 미끄러지다(slip off, slips past, anti-slip)로 쓴다 — 밀어 넣다만으로는 어긋난다
+- kind: word
+  id: w-slide
+  fields:
+  - ko
+  why: slip(미끄러지다)과 뜻이 같아 정답이 둘이 되므로 가른다
+- kind: word
+  id: w-hang
+  fields:
+  - ko
+  why: heels hanging off the edge·arm hang off the table — 매달리다는 장면과 맞지 않는다
+- kind: word
+  id: w-extend
+  fields:
+  - ko
+  why: over-extended는 관절을 과하게 펴다(과신전)로 쓴다 — 늘리다는 맞지 않는다
+- kind: word
+  id: w-tight
+  fields:
+  - ko
+  why: line gets tight는 팽팽해지다 — 너무 조인만으로는 어긋난다
+- kind: word
+  id: w-blood
+  fields:
+  - ko
+  why: blood pressure에서 blood는 혈액 — 혈압은 pressure가 맡는다
+- kind: word
+  id: w-bag
+  fields:
+  - ko
+  why: bean bag은 빈백 — 모래주머니는 장면과 맞지 않는다
+- kind: sentence
+  situation: 앙와위 정렬
+  index: 1
+  fields:
+  - words
+  why: '태그 빼기: w-head'
+- kind: sentence
+  situation: 앙와위 정렬
+  index: 4
+  fields:
+  - words
+  why: '태그 빼기: w-side'
+- kind: sentence
+  situation: 앙와위 정렬
+  index: 5
+  fields:
+  - words
+  why: '태그 빼기: w-head'
+- kind: sentence
+  situation: 안전대 고정 적용
+  index: 4
+  fields:
+  - words
+  why: '태그 빼기: w-skin'
+- kind: sentence
+  situation: 복와위 준비
+  index: 0
+  fields:
+  - words
+  why: '태그 빼기: w-chest'
+- kind: sentence
+  situation: 복와위 준비
+  index: 1
+  fields:
+  - words
+  why: '태그 빼기: w-hand'
+- kind: sentence
+  situation: 복와위 준비
+  index: 2
+  fields:
+  - words
+  why: '태그 빼기: w-face, w-eye'
+- kind: sentence
+  situation: 복와위 준비
+  index: 3
+  fields:
+  - words
+  why: '태그 빼기: w-chest'
+- kind: sentence
+  situation: 복와위 준비
+  index: 5
+  fields:
+  - words
+  why: '태그 빼기: w-face'
+- kind: sentence
+  situation: 쇄석위 다리 거치
+  index: 4
+  fields:
+  - words
+  why: '태그 빼기: w-side'
+- kind: sentence
+  situation: 트렌델렌버그 안전
+  index: 1
+  fields:
+  - words
+  why: '태그 빼기: w-down'
+- kind: sentence
+  situation: 비만 환자 체위 지지
+  index: 0
+  fields:
+  - words
+  why: '태그 빼기: w-extra'
+- kind: sentence
+  situation: 비만 환자 체위 지지
+  index: 3
+  fields:
+  - words
+  why: '태그 빼기: w-extra, w-hand'
+- kind: sentence
+  situation: 관절 과신전 방지
+  index: 1
+  fields:
+  - words
+  why: '태그 빼기: w-neck'
+- kind: sentence
+  situation: 관절 과신전 방지
+  index: 3
+  fields:
+  - words
+  why: '태그 빼기: w-neck'
+- kind: sentence
+  situation: 복와위 기도 이탈
+  index: 1
+  fields:
+  - words
+  why: '태그 빼기: w-head'
+- kind: sentence
+  situation: 복와위 기도 이탈
+  index: 4
+  fields:
+  - words
+  why: '태그 빼기: w-head'
+- kind: sentence
+  situation: 이동 중 낙상 위험
+  index: 0
+  fields:
+  - words
+  why: '태그 빼기: w-side'
+- kind: sentence
+  situation: 이동 중 낙상 위험
+  index: 2
+  fields:
+  - words
+  why: '태그 빼기: w-bed'
+- kind: sentence
+  situation: 이동 중 낙상 위험
+  index: 3
+  fields:
+  - words
+  why: '태그 빼기: w-side'
+- kind: sentence
+  situation: 급성 신경 압박 발견
+  index: 5
+  fields:
+  - words
+  why: '태그 빼기: w-hand'
+- kind: sentence
+  situation: 척추 손상 주의 이동
+  index: 1
+  fields:
+  - words
+  why: '태그 빼기: w-head, w-neck'
+- kind: sentence
+  situation: 척추 손상 주의 이동
+  index: 4
+  fields:
+  - words
+  why: '태그 빼기: w-team'
