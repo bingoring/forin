@@ -80600,7 +80600,7 @@
 
 - theme: or-positioning
   title: 압력점 패딩
-  tagline: "He's positioned — should I start draping?"
+  tagline: "He's positioned — should I go scrub in?"
   room: OR 3
   brief: 압력점을 적절히 패딩하세요.
   role: colleague
@@ -88436,7 +88436,7 @@
   difficulty: 1
   skills: [비골신경 보호, 체위 관리, 압박부 확인]
   keyPhrases:
-    - "The fibular head can compress the peroneal nerve."
+    - "The peroneal nerve can get compressed at the fibular head."
     - "Let's pad the outer knee in the stirrups."
     - "No hard surface should press against the lateral leg."
   goals:
@@ -88445,23 +88445,23 @@
   acuity: routine
   persona: { name: Jason Flores, ageRange: 30s, sub: "신규 순회간호사", mood: neutral, personality: "성실하지만 경험이 적음", speakingStyle: "다음 단계를 알리고 볼 것을 묻는다", gender: male }
   sentences:
-    - en: "The fibular head can compress the peroneal nerve."
-      ko: "비골두가 비골신경을 압박할 수 있어요."
-      chunks: ["The fibular head", "can compress", "the peroneal nerve", "."]
+    - en: "The peroneal nerve can get compressed at the fibular head."
+      ko: "비골신경은 비골두에서 눌릴 수 있어요."
+      chunks: ["The peroneal nerve", "can get", "compressed", "at the fibular head", "."]
       words: [w-fibular, w-compress, w-peroneal, w-nerve]
       goal: 1
       tag: "해부 설명"
       icon: "stetho"
-      why: "can이 가능성을 말해 단정하지 않고 위험을 알려요. 신경 이름과 압박하는 뼈를 한 문장에 묶어 말해요."
-      decoy: "the outer thigh"
+      why: "can get compressed는 눌릴 수 있다는 가능성을 말해 단정하지 않고 위험을 알려요. 신경 이름과 눌리는 자리(fibular head)를 한 문장에 묶어 말해요."
+      decoy: "at the outer thigh"
       distractorsKo: ["등자 가장자리가 비골신경을 압박할 수 있어요.", "쇄석위에서는 다리가 등자에 걸쳐져요."]
       blank:
-        answer: "compress"
+        answer: "compressed"
         options:
-          - {en: "cover"}
-          - {en: "guide"}
-          - {en: "compress"}
-          - {en: "follow"}
+          - {en: "covered"}
+          - {en: "guided"}
+          - {en: "compressed"}
+          - {en: "followed"}
     - en: "Let's pad the outer knee in the stirrups."
       ko: "등자에서 무릎 바깥쪽에 패딩할게요."
       chunks: ["Let's pad", "the outer knee", "in the stirrups", "."]
@@ -88600,9 +88600,9 @@
       icon: magnify
       ko: 다리를 올렸으니 양쪽 무릎을 볼게요
       note: 확인
-    - en: The outer side presses on the nerve, so please take a look too.
+    - en: The nerve runs along the outer side, so please take a look too.
       icon: speech
-      ko: 바깥쪽이 신경을 누르니 같이 봐 주세요
+      ko: 바깥쪽으로 신경이 지나가니 같이 봐 주세요
       note: 공유
     - en: We'll pad that side together before we begin.
       icon: bandage
@@ -89364,7 +89364,7 @@
   keyPhrases:
     - "Keep arm abduction under ninety degrees."
     - "Over-abduction stretches the brachial plexus."
-    - "Let's reposition the arm board a bit lower."
+    - "Let's reposition the arm board a bit closer in."
   goals:
     - 팔 외전 각도를 안전 범위로 제한한다
     - 상완신경총 견인을 예방한다
@@ -89405,16 +89405,16 @@
           - {en: "brachial"}
           - {en: "sacral"}
           - {en: "cervical"}
-    - en: "Let's reposition the arm board a bit lower."
-      ko: "팔 받침대를 조금 낮춰서 다시 놓을게요."
-      chunks: ["Let's reposition", "the arm board", "a bit lower", "."]
+    - en: "Let's reposition the arm board a bit closer in."
+      ko: "팔 받침대를 몸 쪽으로 조금 모아서 다시 놓을게요."
+      chunks: ["Let's reposition", "the arm board", "a bit", "closer in", "."]
       words: [w-reposition, w-board]
       goal: 1
       tag: "받침대 조정"
       icon: "compass"
-      why: "Let's reposition…a bit lower는 정도를 조금으로 줄여 부드럽게 제안해요."
+      why: "Let's reposition…a bit closer in은 정도를 조금으로 줄여 부드럽게 제안해요. closer in은 받침대를 몸 쪽으로 모아 팔이 덜 벌어지게 한다는 뜻이에요."
       decoy: "the foot board"
-      distractorsKo: ["팔 받침대를 낮추기에 앞서 팔을 받쳐 들게요.", "팔 받침대 높이는 옆에서 바로 조절돼요."]
+      distractorsKo: ["팔 받침대를 모으기에 앞서 팔을 받쳐 들게요.", "팔 받침대 각도는 잠금을 풀고 조절해요."]
       blank:
         answer: "board"
         options:
@@ -89430,7 +89430,7 @@
       tag: "각도 확인"
       icon: "check"
       why: "Let's check…is under는 기준과 비교해 확인하자는 틀이에요. 확인 대상은 arm angle이에요."
-      decoy: "the board height"
+      decoy: "the hip angle"
       distractorsKo: ["팔 각도를 확인하고 나서 받침대를 잠글게요.", "팔 각도는 받침대 방향에 좌우돼요."]
       blank:
         answer: "angle"
@@ -89439,16 +89439,16 @@
           - {en: "angle"}
           - {en: "stretch"}
           - {en: "sling"}
-    - en: "I'll lower the board so we don't stretch the plexus."
-      ko: "신경총이 당겨지지 않도록 받침대를 낮출게요."
-      chunks: ["I'll lower", "the board", "so we don't", "stretch the plexus", "."]
-      words: [w-lower, w-board, w-stretch, w-plexus]
+    - en: "I'll bring the board in so we don't stretch the plexus."
+      ko: "신경총이 당겨지지 않도록 받침대를 몸 쪽으로 모을게요."
+      chunks: ["I'll bring", "the board in", "so we don't", "stretch the plexus", "."]
+      words: [w-bring, w-board, w-stretch, w-plexus]
       goal: 2
-      tag: "낮춤 이유"
+      tag: "조정 이유"
       icon: "compass"
-      why: "I'll lower…so we don't…는 하겠다고 알리고 이유를 곧바로 붙여요. stretch the plexus가 피하려는 결과예요."
+      why: "I'll bring…in so we don't…는 하겠다고 알리고 이유를 곧바로 붙여요. stretch the plexus가 피하려는 결과예요."
       decoy: "the pillow"
-      distractorsKo: ["받침대를 낮추고 나서 팔 끈을 고정할게요.", "받침대를 낮추면 팔이 몸 쪽에 가까워요."]
+      distractorsKo: ["받침대를 몸 쪽으로 모으고 나서 팔 끈을 고정할게요.", "팔 받침대 높이는 매트와 같은 높이로 맞춰 둬요."]
       blank:
         answer: "plexus"
         options:
@@ -89461,11 +89461,11 @@
     words:
     - w-abduction
     - w-board
-    cue: '순회간호사 → 동료 간호사: 팔을 막 놓은 직후 팔 받침대가 조금 높아 보인다. 부담 주지 않고 각도를 같이 보자고 말한다.'
+    cue: '순회간호사 → 동료 간호사: 팔을 막 놓은 직후 팔 받침대가 조금 많이 벌어져 보인다. 부담 주지 않고 각도를 같이 보자고 말한다.'
     scale:
     - Can we look at the arm angle together?
     - The arm angle needs fixing right away.
-    - Stop — that arm board comes down now.
+    - Stop — that arm board comes in now.
     answerAt: 0
     why: 팔을 너무 벌리면 상완신경총이 당겨져요. 막 놓은 직후라 동료도 같은 곳을 보고 있을 수 있으니 '같이 볼까요?'가 부드럽고, 확인은 분명히 남아요. 실제 각도와 조정은 팀 계획과 기관 지침을 따라요.
     example: Can we look at the arm angle together?
@@ -89496,24 +89496,24 @@
     words:
     - w-abduction
     - w-board
-    - w-lower
+    - w-bring
     who: 순회간호사 → 동료 간호사 · 팔 각도 확인
     icon: me
     before:
     - ''
-    - That arm looks way too high — fix it before we do anything else.
+    - That arm looks way too wide — fix it before we do anything else.
     - ''
     options:
-    - That arm looks way too high — fix it before we do anything else.
+    - That arm looks way too wide — fix it before we do anything else.
     - Leave it as is; we'll see how the nerve does after the case.
-    - The angle looks high to me — can we lower the board together?
-    answer: The angle looks high to me — can we lower the board together?
+    - The angle looks wide to me — can we bring the board in together?
+    answer: The angle looks wide to me — can we bring the board in together?
     notes:
-      That arm looks way too high — fix it before we do anything else.: 명령조로 말해서 같이 정하는 분위기를 깨고 상대를 몰아세운다.
+      That arm looks way too wide — fix it before we do anything else.: 명령조로 말해서 같이 정하는 분위기를 깨고 상대를 몰아세운다.
       Leave it as is; we'll see how the nerve does after the case.: 수술 뒤에 지켜보자는 말이라 지금 막을 수 있는 당김을 놓친다.
-      The angle looks high to me — can we lower the board together?: 본 것을 말하고 같이 고치자고 해서, 동료의 작업을 존중하면서 바로잡는다.
-    why: 팔 각도는 팀 계획과 함께 맞추는 일이에요. 본 것을 말하고 같이 낮추자고 제안하면 동료도 편하고 예방 기회도 놓치지 않아요.
-    ko: 각도가 높아 보여요, 받침대를 같이 낮출까요?
+      The angle looks wide to me — can we bring the board in together?: 본 것을 말하고 같이 고치자고 해서, 동료의 작업을 존중하면서 바로잡는다.
+    why: 팔 각도는 팀 계획과 함께 맞추는 일이에요. 본 것을 말하고 같이 모으자고 제안하면 동료도 편하고 예방 기회도 놓치지 않아요.
+    ko: 각도가 넓어 보여요, 받침대를 같이 모을까요?
   order:
     tag: 대화 흐름
     icon: compass
@@ -89528,13 +89528,13 @@
       icon: speech
       ko: 너무 벌어지면 신경이 당겨져서 팀에 알릴게요
       note: 공유
-    - en: With the team's okay, we'll bring the board down.
+    - en: With the team's okay, we'll bring the board in.
       icon: compass
-      ko: 팀이 동의하면 받침대를 낮출게요
+      ko: 팀이 동의하면 받침대를 몸 쪽으로 모을게요
       note: 조정
-    - en: Once it's lower, I'll check the angle again.
+    - en: Once it's in, I'll check the angle again.
       icon: check
-      ko: 낮춰지면 각도를 다시 확인할게요
+      ko: 모으고 나면 각도를 다시 확인할게요
       note: 재확인
 - theme: or-position-injury
   title: 장시간 압박 조직 감시
@@ -90104,7 +90104,7 @@
   skills: [외전 각도 관리, 신경 보호, 체위 조정]
   keyPhrases:
     - "That abduction looks over ninety degrees."
-    - "Let's bring the arm board down a notch."
+    - "Let's bring the arm board in a notch."
     - "We want to avoid stretching the nerve."
   goals:
     - 팔 외전 각도를 안전 범위로 조정한다
@@ -90129,16 +90129,16 @@
           - {en: "tilt"}
           - {en: "stretch"}
           - {en: "bend"}
-    - en: "Let's bring the arm board down a notch."
-      ko: "팔 받침대를 한 칸 낮출게요."
-      chunks: ["Let's bring", "the arm board", "down a notch", "."]
+    - en: "Let's bring the arm board in a notch."
+      ko: "팔 받침대를 몸 쪽으로 한 칸 모을게요."
+      chunks: ["Let's bring", "the arm board", "in a notch", "."]
       words: [w-bring, w-board, w-notch]
       goal: 1
-      tag: "받침대 낮춤"
+      tag: "받침대 모음"
       icon: "compass"
-      why: "Let's bring…down은 함께 내리자는 제안이에요. a notch가 눈금 한 칸 정도의 작은 정도예요."
+      why: "Let's bring…in은 받침대를 함께 몸 쪽으로 모으자는 제안이에요. a notch가 눈금 한 칸 정도의 작은 정도예요."
       decoy: "the foot board"
-      distractorsKo: ["내리려고 잠금을 풀게요.", "팔 받침대는 레일에 끼워서 써요."]
+      distractorsKo: ["받침대를 몸 쪽으로 모으려고 잠금을 풀게요.", "팔 받침대는 레일에 끼워서 써요."]
       blank:
         answer: "arm"
         options:
@@ -90180,16 +90180,16 @@
           - {en: "angle"}
           - {en: "wedge"}
           - {en: "splint"}
-    - en: "I'll lower the board a bit more to protect the nerve."
-      ko: "신경을 보호하도록 받침대를 조금 더 낮출게요."
-      chunks: ["I'll lower", "the board", "a bit more", "to protect the nerve", "."]
-      words: [w-lower, w-board, w-protect, w-nerve]
+    - en: "I'll bring the board in a bit more to protect the nerve."
+      ko: "신경을 보호하도록 받침대를 조금 더 모을게요."
+      chunks: ["I'll bring", "the board in", "a bit more", "to protect the nerve", "."]
+      words: [w-bring, w-board, w-protect, w-nerve]
       goal: 2
-      tag: "추가 낮춤"
+      tag: "추가 조정"
       icon: "compass"
-      why: "I'll lower…a bit more는 이미 낮춘 것을 조금 더 낮춘다는 뜻이에요. to protect the nerve가 이유예요."
+      why: "I'll bring…in a bit more는 이미 모은 받침대를 조금 더 모은다는 뜻이에요. to protect the nerve가 이유예요."
       decoy: "to clear the rail"
-      distractorsKo: ["받침대를 조금 더 낮추고 나면 각도를 잴게요.", "받침대를 낮추면 팔이 어깨 아래로 내려와요."]
+      distractorsKo: ["받침대를 조금 더 모으고 나면 각도를 잴게요.", "받침대가 매트보다 낮으면 어깨가 뒤로 젖혀져요."]
       blank:
         answer: "board"
         options:
@@ -90201,17 +90201,17 @@
   - kind: slider
     words:
     - w-board
-    - w-lower
+    - w-bring
     - w-abduction
-    cue: '순회간호사 → 동료 간호사: 수술포를 덮기 직전에 팔 받침대가 높은 것이 보인다. 망설이지 않고 바로 낮추자고 분명히 말한다.'
+    cue: '순회간호사 → 동료 간호사: 수술포를 덮기 직전에 팔 받침대가 너무 벌어진 것이 보인다. 망설이지 않고 바로 몸 쪽으로 모으자고 분명히 말한다.'
     scale:
-    - The board might be a little high.
-    - I think the board should come down.
-    - The board's too high — let's lower it.
+    - The board might be out a little far.
+    - I think the board should come in.
+    - The board's out too far — let's bring it in.
     answerAt: 2
-    why: 덮고 나면 각도를 보기 어려워서, 보이는 지금 분명히 말하는 것이 가장 쉬워요. '일지도 몰라요'나 '내려야 할 것 같아요'는 동료가 그냥 지나칠 수 있고, '낮추자'는 바로 움직이게 해요. 실제 조정은 팀과 함께 해요.
-    example: The board's too high — let's lower it before we drape.
-    exKo: 받침대가 너무 높아요, 수술포 덮기 전에 낮춰요.
+    why: 덮고 나면 각도를 보기 어려워서, 보이는 지금 분명히 말하는 것이 가장 쉬워요. '일지도 몰라요'나 '모아야 할 것 같아요'는 동료가 그냥 지나칠 수 있고, '모으자'는 바로 움직이게 해요. 실제 조정은 팀과 함께 해요.
+    example: The board's out too far — let's bring it in before we drape.
+    exKo: 받침대가 너무 벌어졌어요, 수술포 덮기 전에 모아요.
   - kind: context
     words:
     - w-board
@@ -90221,18 +90221,18 @@
     scenes:
     - who: 순회간호사 → 동료 간호사
       icon: me
-      en: The arm board is a notch too high.
+      en: The arm board is out a notch too far.
       ok: true
     - who: 수술 기록
       icon: board
-      en: Arm board lowered; angle rechecked before draping.
+      en: Arm board brought in; angle rechecked before draping.
       ok: true
     - who: 마취 전 환자에게
       icon: me
-      en: Your arm board will be lowered to prevent brachial plexus traction.
+      en: Your arm board will be brought in to prevent brachial plexus traction.
       ok: false
-      fix: We'll rest your arm at a comfortable level so nothing pulls on it.
-    why: 동료끼리는 '상완신경총 견인'이라는 말이 정확해요. 환자에게 풀이 없이 쓰면 무슨 뜻인지 알 수 없고 겁이 나요. 환자에게는 팔이 편한 높이에 놓이고 당겨지지 않는다고 말해요.
+      fix: We'll rest your arm at a comfortable angle so nothing pulls on it.
+    why: 동료끼리는 '상완신경총 견인'이라는 말이 정확해요. 환자에게 풀이 없이 쓰면 무슨 뜻인지 알 수 없고 겁이 나요. 환자에게는 팔이 편한 각도로 놓이고 당겨지지 않는다고 말해요.
   - kind: swap
     words:
     - w-bring
@@ -90243,24 +90243,24 @@
     icon: me
     before:
     - ''
-    - It's a little high, but I'm sure it'll probably be fine for now.
+    - It's a little wide, but I'm sure it'll probably be fine for now.
     - ''
     options:
-    - It looks a bit high — can we bring the board down before we drape?
-    - It's a little high, but I'm sure it'll probably be fine for now.
+    - It looks a bit wide — can we bring the board in before we drape?
+    - It's a little wide, but I'm sure it'll probably be fine for now.
     - I'll move the board and the arm however I think is best, then tell you.
-    answer: It looks a bit high — can we bring the board down before we drape?
+    answer: It looks a bit wide — can we bring the board in before we drape?
     notes:
-      It looks a bit high — can we bring the board down before we drape?: 본 것을 말하고 덮기 전에 같이 내리자고 제안해서, 시기와 방법이 분명하다.
-      It's a little high, but I'm sure it'll probably be fine for now.: '''아마 괜찮다''고 넘겨서 덮은 뒤에는 고치기 어려워진다.'
+      It looks a bit wide — can we bring the board in before we drape?: 본 것을 말하고 덮기 전에 같이 모으자고 제안해서, 시기와 방법이 분명하다.
+      It's a little wide, but I'm sure it'll probably be fine for now.: '''아마 괜찮다''고 넘겨서 덮은 뒤에는 고치기 어려워진다.'
       I'll move the board and the arm however I think is best, then tell you.: 혼자 판단해서 옮기겠다는 말이라 팀과 함께 정하는 일을 건너뛴다.
-    why: 팔 각도는 덮기 전에 맞춰야 해요. 본 것을 말하고 같이 내리자고 하면 동료도 편하고, 덮은 뒤 놓치는 일도 없어요.
-    ko: 조금 높아 보여요, 수술포 전에 받침대를 내릴까요?
+    why: 팔 각도는 덮기 전에 맞춰야 해요. 본 것을 말하고 같이 모으자고 하면 동료도 편하고, 덮은 뒤 놓치는 일도 없어요.
+    ko: 조금 벌어져 보여요, 수술포 전에 받침대를 모을까요?
   order:
     tag: 대화 흐름
     icon: compass
     ko: 외전 제한 4문장 순서
-    why: 벌어진 정도를 보고, 이유를 알리고, 받침대를 낮춘 뒤 각도를 다시 확인하는 순서예요.
+    why: 벌어진 정도를 보고, 이유를 알리고, 받침대를 모은 뒤 각도를 다시 확인하는 순서예요.
     lines:
     - en: I'm checking how far the arm is out before we drape.
       icon: magnify
@@ -90270,13 +90270,13 @@
       icon: speech
       ko: 너무 벌어지면 신경이 당겨져서 팀에 알릴게요
       note: 공유
-    - en: With their okay, I'll lower the board a notch.
+    - en: With their okay, I'll bring the board in a notch.
       icon: compass
-      ko: 동의를 받아 받침대를 한 칸 낮출게요
+      ko: 동의를 받아 받침대를 몸 쪽으로 한 칸 모을게요
       note: 조정
-    - en: Once it's down, I'll look at the angle again.
+    - en: Once it's in, I'll look at the angle again.
       icon: check
-      ko: 내려오면 각도를 다시 볼게요
+      ko: 모으고 나면 각도를 다시 볼게요
       note: 재확인
 - theme: or-position-injury
   title: 체형별 압박 관리
