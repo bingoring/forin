@@ -1,0 +1,204 @@
+# 뉘앙스 2/3 — 상황 7~13
+- sit: 7
+  slider:
+    words: [w-irrigation, w-warm, w-bottle, w-first]
+    cue: "간호사 → 스크럽테크: 스크럽테크가 세척액 병을 들고 있다. 이미 데웠는지 흐름을 끊지 않고 가볍게 묻는다."
+    scale: ["Are the irrigation bottles warmed already?", "Please warm the irrigation bottles before use.", "Warm every bottle before it touches the field."]
+    at: 0
+    why: "상대가 이미 병을 다루는 중이면 '이미 데웠나요?'가 부담이 적고 확인도 남아요. 처음부터 지시하듯 말하면 하던 일을 끊어요. 가온 방법은 기관 정책과 제조사 사용 설명을 따라요."
+    example: "Are the irrigation bottles warmed already?"
+    exKo: "세척액 병은 이미 데워졌나요?"
+  context:
+    words: [w-irrigation, w-warm]
+    word: irrigation
+    ko: 세척액
+    scenes:
+      ok1: {who: "간호사 → 스크럽테크", icon: me, en: "Let's warm the irrigation before the surgeon asks for it."}
+      ok2: {who: "수술 기록", icon: board, en: "Irrigation fluid warmed before use."}
+      odd: {who: "보호자에게", icon: me, en: "Warmed irrigation is used to prevent intracavitary cooling.", fix: "We rinse the area with fluid that's been warmed, so it won't chill her."}
+    why: "동료와는 장비와 목적을 짧게 말해도 돼요. 보호자에게 같은 말을 풀이 없이 하면 무슨 뜻인지 남지 않아요. 보호자에게는 무엇을 왜 하는지를 쉬운 말로 전해요."
+  swap:
+    words: [w-irrigation, w-warm, w-bottle, w-ready]
+    who: "간호사 → 스크럽테크 · 세척액 가온"
+    icon: me
+    before: ["", "Irrigation bottles are fine straight from storage.", ""]
+    opts:
+      ans: ["Let's warm the irrigation bottles before the surgeon needs them.", "쓰기 전에 데워 두어 차가운 세척액이 체강을 식히는 것을 막는다."]
+      orig: ["Irrigation bottles are fine straight from storage.", "차가운 세척액이 체강에 닿아 체온을 떨어뜨릴 수 있다."]
+      other: ["I'll heat the bottles as hot as the warmer allows.", "가온 온도는 기관 정책과 제조사 사용 설명을 따르고 무조건 높게 하지 않는다."]
+    why: "세척액을 데워 두는 것은 쓰기 전에 하는 준비예요. 차가운 채로 쓰지 않고, 온도도 정책과 사용 설명대로 해요."
+    ko: "집도의가 쓰기 전에 세척액 병을 데워요"
+- sit: 8
+  slider:
+    words: [w-warm, w-early, w-child]
+    cue: "간호사 → 소아 간호사: 소아 간호사가 아이를 안심시키고 있다. 환자가 작아 열을 빨리 잃으니 시작 전부터 가온하자고 제안한다."
+    scale: ["Maybe we could warm the room a little?", "Let's start warming her early, before we begin.", "We have to start warming her this very second."]
+    at: 1
+    why: "아이는 열을 빨리 잃으니 일찍 시작하자고 때를 짚으면 좋아요. 막연히 '해 볼까요'는 시작 시점이 남지 않고, '당장'은 안심시키는 중인 상대에게 부담을 줘요."
+    example: "Let's start warming her early, before we begin."
+    exKo: "시작하기 전부터 일찍 가온을 시작합시다."
+  context:
+    words: [w-warm, w-child]
+    word: warm
+    ko: 따뜻하게 하다
+    scenes:
+      ok1: {who: "간호사 → 소아 간호사", icon: me, en: "Let's warm the room before she comes in, since she's small."}
+      ok2: {who: "수술 기록", icon: board, en: "Room and blankets warm before arrival; active warming ready."}
+      odd: {who: "아이에게", icon: me, en: "Your core will lose heat fast, so we'll warm you with forced air.", fix: "We'll tuck you in a warm blanket so you stay cozy."}
+    why: "동료와는 이유를 짧게 말해도 통해요. 아이에게 '심부'나 '강제 공기' 같은 말을 쓰면 알아듣지 못해요. 아이에게는 무슨 일이 일어나는지를 쉽고 부드러운 말로 해요."
+  swap:
+    words: [w-warm, w-early, w-child, w-use]
+    who: "간호사 → 소아 간호사 · 소아 가온"
+    icon: me
+    before: ["", "She'll warm up on her own once surgery starts.", ""]
+    opts:
+      ans: ["Let's warm the room and start active warming early.", "작은 아이는 열을 빨리 잃으니 일찍부터 장비로 데운다."]
+      orig: ["She'll warm up on her own once surgery starts.", "수술이 시작되면 열은 더 빠져서 저절로 따뜻해지지 않는다."]
+      other: ["I'll use the adult-size warmer cover for her.", "가온 담요는 제조사 사용 설명에 맞는 크기를 써야 한다."]
+    why: "아이는 몸이 작아 열을 빨리 잃어요. 일찍부터 장비로 가온하고, 장비는 아이에게 맞는 크기를 써요."
+    ko: "방을 데우고 일찍부터 능동 가온을 시작해요"
+- sit: 9
+  slider:
+    words: [w-warm, w-induction, w-early]
+    cue: "간호사 → 순회간호사: 노인 환자의 마취 유도가 곧 시작되는데 아직 가온이 시작되지 않았다. 지금 바로 시작하겠다고 말한다."
+    scale: ["Maybe we can pre-warm him if there's time?", "Let's plan on pre-warming him before induction.", "I'm starting to pre-warm him now, before induction."]
+    at: 2
+    why: "유도가 코앞이면 '시간이 되면'이나 '계획하자'는 이미 늦어요. 지금 시작한다고 분명히 말하고 바로 해야 해요. 가온은 노인 환자에게 일찍 시작하는 것이 원칙이에요."
+    example: "I'm starting to pre-warm him now, before induction."
+    exKo: "유도 전에 지금 바로 미리 가온을 시작할게요."
+  context:
+    words: [w-warm, w-induction]
+    word: pre-warm
+    ko: 미리 가온하다
+    scenes:
+      ok1: {who: "간호사 → 순회간호사", icon: me, en: "Let's pre-warm him before we start induction."}
+      ok2: {who: "마취 기록", icon: board, en: "Pre-warm started on arrival to the room."}
+      odd: {who: "마취 전 환자에게", icon: me, en: "We'll pre-warm you to blunt redistribution hypothermia.", fix: "We'll warm you with a blanket first so you stay comfortable once you're asleep."}
+    why: "동료에게는 목적이 담긴 짧은 말이 빠르고 분명해요. 환자에게 같은 말을 풀이 없이 하면 알아듣지 못해요. 환자에게는 무엇을 해 주는지를 쉬운 말로 알려요."
+  swap:
+    words: [w-warm, w-keep, w-active, w-throughout]
+    who: "간호사 → 순회간호사 · 노인 가온"
+    icon: me
+    before: ["", "I'll stop the warming once he's asleep.", ""]
+    opts:
+      ans: ["I'll keep active warming on throughout, starting before induction.", "유도 전에 시작해 수술 내내 켜 둬서 가온이 끊기지 않는다."]
+      orig: ["I'll stop the warming once he's asleep.", "마취된 뒤에도 열은 계속 빠지는데 가온을 끊는다."]
+      other: ["He's under blankets already, so no warming is needed.", "담요만으로는 능동 가온이 필요한지 판단할 수 없다."]
+    why: "노인 환자는 열을 빨리 잃어요. 가온은 일찍 시작해서 끊지 않고 이어 가요."
+    ko: "유도 전부터 시작해 내내 능동 가온을 켜 둬요"
+- sit: 10
+  slider:
+    words: [w-blood, w-warmer, w-run]
+    cue: "간호사 → 마취과 의사: 대량 수혈이 시작되는 순간이다. 가온기를 거치게 하는지 질문으로 확인한다."
+    scale: ["Are we running the blood through the warmer?", "I'm running the blood through the warmer now.", "I'm running every unit through the warmer, no exceptions."]
+    at: 0
+    why: "수혈이 시작될 때 마취과와 같은 것을 확인해 두면 빠뜨리지 않아요. 혈액제제를 쓸지와 속도는 마취과가 정하고, 간호사는 가온기를 거치게 하는 일을 제조사 사용 설명과 기관 정책대로 해요."
+    example: "Are we running the blood through the warmer?"
+    exKo: "혈액을 가온기에 거치고 있나요?"
+  context:
+    words: [w-blood, w-warmer]
+    word: blood
+    ko: 혈액
+    scenes:
+      ok1: {who: "간호사 → 마취과 의사", icon: me, en: "I'll run the blood through the warmer before it goes in."}
+      ok2: {who: "마취 기록", icon: board, en: "Blood warmed via blood warmer; units logged."}
+      odd: {who: "보호자에게", icon: me, en: "The blood is warmed to prevent transfusion-associated hypothermia.", fix: "We warm the blood first so it doesn't chill her."}
+    why: "의료진끼리는 목적을 정확히 한 줄로 말해요. 보호자에게 같은 말을 풀이 없이 하면 무슨 뜻인지 남지 않아요. 보호자에게는 왜 하는지를 쉬운 말로 전해요."
+  swap:
+    words: [w-blood, w-warmer, w-run, w-keep]
+    who: "간호사 → 마취과 의사 · 수혈 가온"
+    icon: me
+    before: ["", "I'll hang the units straight from the cooler to save time.", ""]
+    opts:
+      ans: ["I'll run each unit through the blood warmer before it goes in.", "가온기를 거쳐 차가운 혈액이 체온을 끌어내리는 것을 막는다."]
+      orig: ["I'll hang the units straight from the cooler to save time.", "시간을 아끼려고 차가운 혈액을 그대로 넣어 체온이 떨어질 수 있다."]
+      other: ["I'll order more units and hang them as they come.", "혈액제제를 요청하고 쓸지 정하는 것은 마취과와 의사의 결정이다."]
+    why: "가온기를 거치게 하는 것은 간호사의 일이에요. 혈액제제를 더 쓸지는 마취과가 정하니 간호사가 임의로 하지 않아요."
+    ko: "혈액은 가온기를 거친 뒤에 넣어요"
+- sit: 11
+  slider:
+    words: [w-temperature, w-trend, w-down, w-escalate]
+    cue: "간호사 → 순회간호사: 체온이 내려가는 추세다. 수치를 알리고 가온을 강화하는 중이라고 짧게 말한다."
+    scale: ["Her temp is a little low, just FYI.", "Her temp is trending down — I'm escalating warming.", "Her temp is crashing, drop everything now!"]
+    at: 1
+    why: "추세와 취한 조치를 함께 말하면 짧아도 상대가 무엇을 도울지 알아요. '조금 낮아요'는 추세가 빠지고, '떨어지고 있다, 다 멈춰요'는 필요 이상으로 놀라게 해요."
+    example: "Her temp is trending down — I'm escalating warming."
+    exKo: "체온이 내려가는 추세예요 — 가온을 강화하고 있어요."
+  context:
+    words: [w-trend, w-temperature, w-down]
+    word: trending
+    ko: 추세를 보이는
+    scenes:
+      ok1: {who: "간호사 → 순회간호사", icon: me, en: "Her temp is trending down — I'm adding warming."}
+      ok2: {who: "마취 기록", icon: board, en: "Temp trending down; warming measures escalated."}
+      odd: {who: "보호자에게", icon: me, en: "Her core temperature is trending downward and we are escalating thermal support.", fix: "Her temperature is dropping a little, so we're adding more warming."}
+    why: "동료와는 '추세'처럼 짧은 임상어가 빠르고 정확해요. 보호자에게 같은 말을 풀이 없이 하면 차갑고 어렵게 들려요. 보호자에게는 무슨 일이고 무엇을 하는지를 쉬운 말로 전해요."
+  swap:
+    words: [w-temperature, w-escalate, w-reassess, w-stabilize]
+    who: "간호사 → 순회간호사 · 하강 추세"
+    icon: me
+    before: ["", "I'll let it ride and recheck at the end of the case.", ""]
+    opts:
+      ans: ["Let's escalate warming and reassess soon.", "내려가는 추세에 가온을 강화하고 곧 다시 평가하는 순서다."]
+      orig: ["I'll let it ride and recheck at the end of the case.", "수술이 끝날 때까지 두면 하강이 이어져도 아무도 대응하지 않는다."]
+      other: ["I'll turn the warmer off so it can settle.", "하강 추세에 가온을 끄면 체온이 더 내려간다."]
+    why: "내려가는 추세는 두고 보지 않고 가온을 강화하며 다시 평가해요. 가온을 끄거나 수술이 끝날 때까지 미루지 않아요."
+    ko: "가온을 강화하고 곧 다시 평가해요"
+- sit: 12
+  slider:
+    words: [w-warm, w-induction, w-redistribute]
+    cue: "간호사 → 마취과 의사: 마취 유도가 곧 시작된다. 사전 가온은 간호사가 맡은 일이니, 지금 시작한다고 알린다."
+    scale: ["Would it be okay to warm her before induction?", "Can we hold a moment and pre-warm her first?", "I'm starting her pre-warming now, before induction."]
+    at: 2
+    why: "사전 가온은 가온 장비를 다루는 간호사의 일이니 시작한다고 알리면 돼요. 유도 시점을 정하거나 멈추는 것은 마취과의 판단이라 간호사가 청하는 말보다 하겠다는 말로 알려요."
+    example: "I'm starting her pre-warming now, before induction."
+    exKo: "유도 전에 지금 그녀의 사전 가온을 시작할게요."
+  context:
+    words: [w-induction, w-warm]
+    word: induction
+    ko: 마취 유도
+    scenes:
+      ok1: {who: "간호사 → 마취과 의사", icon: me, en: "I'll have her pre-warmed before induction."}
+      ok2: {who: "마취 기록", icon: board, en: "Pre-warming completed prior to induction."}
+      odd: {who: "마취 전 환자에게", icon: me, en: "Heat redistributes after induction, so we pre-warm to blunt the initial drop.", fix: "We'll warm you first, because getting sleepy can make you feel chilled."}
+    why: "마취과와는 '유도' 같은 임상어로 짧게 말해도 정확해요. 환자에게 같은 말을 풀이 없이 하면 열이 어떻게 재분포되는지 알 수 없어요. 환자에게는 몸이 어떻게 느끼는지를 쉬운 말로 전해요."
+  swap:
+    words: [w-warm, w-induction, w-redistribute, w-initial]
+    who: "간호사 → 마취과 의사 · 사전 가온"
+    icon: me
+    before: ["", "We can warm her after induction once she's asleep.", ""]
+    opts:
+      ans: ["I'll start warming her now, before induction.", "유도 전에 시작해 유도 직후의 열 재분포로 생기는 하강을 줄인다."]
+      orig: ["We can warm her after induction once she's asleep.", "유도 직후에 열이 재분포되어 떨어지는데 그 전에 준비하지 못한다."]
+      other: ["I'll warm her only if the monitor shows a drop.", "하강이 보인 뒤에는 이미 열이 빠졌으니 시작이 늦다."]
+    why: "유도 직후에는 몸속 열이 바깥쪽으로 옮겨 가요. 그래서 가온을 유도 전부터 시작해 두면 처음의 하강이 줄어요."
+    ko: "유도 전에 지금 그녀를 데우기 시작해요"
+- sit: 13
+  slider:
+    words: [w-cover, w-exposed, w-area]
+    cue: "간호사 → 순회간호사: 복부가 열려 있는 동안이다. 수술팀이 일하는 중이라 흐름을 끊지 않고 덮을 수 있는 곳을 가볍게 제안한다."
+    scale: ["Can we cover what's not needed?", "Let's cover every area we can, right now.", "Cover everything now or she'll keep losing heat."]
+    at: 0
+    why: "수술팀이 일하는 중에는 '필요 없는 곳을 덮을 수 있을까요?'가 흐름을 끊지 않아요. 열린 복부는 열이 빠지는 주된 곳이라, 수술에 필요하지 않은 곳은 덮어 둬요."
+    example: "Can we cover what's not needed?"
+    exKo: "필요 없는 곳은 덮을 수 있을까요?"
+  context:
+    words: [w-exposed, w-cover]
+    word: exposed
+    ko: 노출된
+    scenes:
+      ok1: {who: "간호사 → 순회간호사", icon: me, en: "Let's cover the exposed areas we can."}
+      ok2: {who: "수술 기록", icon: board, en: "Exposed areas covered; forced-air warmer on."}
+      odd: {who: "보호자에게", icon: me, en: "Her exposed abdominal contents drive evaporative and convective heat loss.", fix: "Her belly is open for the surgery, so we're covering and warming her to keep her from getting cold."}
+    why: "동료와는 부위를 정확히 짚어 말해도 돼요. 보호자에게 같은 말을 풀이 없이 하면 무섭게만 들려요. 보호자에게는 왜 덮고 데우는지를 쉬운 말로 전해요."
+  swap:
+    words: [w-cover, w-abdomen, w-area, w-maximize]
+    who: "간호사 → 순회간호사 · 개복 열손실"
+    icon: me
+    before: ["", "The abdomen is open, so there's nothing left to cover.", ""]
+    opts:
+      ans: ["Let's cover every area we can and keep the warmer on.", "덮을 수 있는 곳을 덮고 가온도 이어 열손실을 줄인다."]
+      orig: ["The abdomen is open, so there's nothing left to cover.", "복부 말고도 덮을 곳이 있는데 이미 끝났다고 여긴다."]
+      other: ["I'll set the warmer as high as it goes and leave it.", "설정은 제조사 사용 설명과 기관 정책을 따라야 하고 설정 뒤에도 확인한다."]
+    why: "열린 복부로는 열이 많이 빠져요. 복부 밖에서 덮을 수 있는 곳은 덮고, 가온기는 사용 설명대로 설정하고 확인해요."
+    ko: "덮을 수 있는 곳을 모두 덮고 가온기를 켜 둬요"
