@@ -1,13 +1,13 @@
 # kp-2026-12-07 — OR 묶음 12 keyPhrase·seed 교체
 
-2026-12-07 오너 결정: 요청서 `../icu-or-rest/prompts/batch12/owner-decisions.md`(d62ab36c)의 결정 1~6 권고 전부 **「권고대로」**(중재자 경유).
+2026-12-07 오너 결정: 요청서 `../icu-or-rest/prompts/batch12/owner-decisions.md`(bf02282b)의 결정 1~6 권고 전부 **「권고대로」**(중재자 경유).
 근거와 대안 원문: `../icu-or-rest/or/fix-or-position-injury-A.md` §5-1·§9·§10, `../icu-or-rest/or/fix-or-positioning-A.md` §9·§10.
 seed 기준: DECISIONS 2026-12-03(tagline이 학습자 대사와 겹치면 keyPhrase는 두고 seed를 고친다)·2026-12-04(persona만 바꾸는 상황도 tagline을 새 상대가 할 수 있는 말로, 학습자가 이어서 묻거나 확인할 내용을 상대가 먼저 말하지 않게).
 
 ## 폴더
 - `kp_common.py`: kp-2026-12-04 사본이다. 머리말과 MARK만 묶음 12로 바꿨다.
 - `_apply_canon.py`: kp-2026-12-04 사본이다. THEMES와 머리말만 묶음 12로 바꿨다. 메인 세션이 정본에 keyPhrase(`kp`)와 seed(`seed`)를 적용할 때 쓴다. 정본 persona는 한 줄 인라인 꼴(`persona: { name: …, sub: 순회간호사, … }`)이다.
-- `or/base-<주제>.yaml`, `or/in-<주제>.json`, `or/changes-<주제>.yaml`: `wip/icu-or-rest/or/`의 Sonnet 수정 결과(position-injury 59fd27ca, positioning af6c09e4)를 복사했다.
+- `or/base-<주제>.yaml`, `or/in-<주제>.json`, `or/changes-<주제>.yaml`: `wip/icu-or-rest/or/`의 Sonnet 수정 결과(position-injury a0a0aac5, positioning ee905d5e)를 복사했다.
 - 만들 것:
   - `or/kp_<주제>.py`: base를 읽어 `or/<주제>.yaml`을 쓰는 스크립트
   - `or/_verify_kp_<주제>.py`: 정본 keyPhrases를 메모리에서 바꿔 끼워 verify_one_theme를 돌리는 스크립트

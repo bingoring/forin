@@ -12,7 +12,7 @@ OR 묶음 12의 결과 검토에서 오너가 「추천대로」 답한 세 건�
 
 경로는 `server/content/tools/` 기준이다. git worktree `/Users/ywyeom/private/forin/.claude/worktrees/2-9-or-batch12-bf1f2b`에서 일한다.
 
-- 바뀐 값: `git diff ef37f053 c2fec5e6 -- server/content/tools/wip/kp-2026-12-07/or/or-position-injury.yaml server/content/nurse/topics/or.yaml`(정본 diff에서는 position-injury의 상황 1·6·10과 positioning 상황 12만 보면 된다)
+- 바뀐 값: `git diff 4a21fb34 ba9651d0 -- server/content/tools/wip/kp-2026-12-07/or/or-position-injury.yaml server/content/nurse/topics/or.yaml`(정본 diff에서는 position-injury의 상황 1·6·10과 positioning 상황 12만 보면 된다)
 - 반영 스크립트: `wip/kp-2026-12-07/or/_owner_or-position-injury.py`(docstring에 결정과 이유), `wip/kp-2026-12-07/or/seed-or-positioning-r2.yaml`
 - 결정의 근거: `wip/kp-2026-12-07/RECHECK-opus-b12.md`의 「오너 확인 항목」
 - 기준: `lesson_author_brief.md`의 v46 절, `pipeline/TASK.md`의 B 절과 실패 목록, `wip/kp-2026-12-07/BRIEF.md`

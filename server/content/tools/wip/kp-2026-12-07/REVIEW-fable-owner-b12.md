@@ -1,6 +1,6 @@
 # 묶음 12 결과 검토 오너 결정 반영 — 바뀐 값 독립 리뷰(Fable)
 
-- 대상: `git diff ef37f053 c2fec5e6`의 or-position-injury 상황 1·6·10과 낱말 예문, or-positioning 상황 12 tagline(seed r2).
+- 대상: `git diff 4a21fb34 ba9651d0`의 or-position-injury 상황 1·6·10과 낱말 예문, or-positioning 상황 12 tagline(seed r2).
 - 기준: `prompts/batch12/fable-owner.md`의 「볼 것」, `pipeline/TASK.md` B 절과 실패 목록, `BRIEF.md`의 v46 필드 기준.
 - 결함 수: CRITICAL 0 · HIGH 0 · MEDIUM 1 · LOW 4 · NIT 6. 「범위 밖」 3건은 따로 적었다.
 - 세 결정 자체는 뜻대로 반영됐다. 해부·높이 사실문에 틀린 곳은 없고, 높이로 읽히는 keyPhrase·문장·order 줄은 상황 6·10에 남지 않았다. 아래 결함은 모두 바뀐 문자열이 옆 값(청크·decoy·빈칸·뉘앙스)과 새로 어긋난 곳이다.
@@ -13,8 +13,8 @@
   - V20(`length_tell`): 0건. 「오답 하나는 정답 길이 이하」를 못 채운 문장: 0건.
   - 오답 전용 어간(`_ko_stems`, 상한 5): 제안 뒤 「모으」 4·「매트」 3·「높이」 3·「잠금」 2·「등자」 4·「압박」 2(position-injury), 「스크」 1·「가세」 1(positioning). 상한을 넘는 어간은 없다.
   - 빈칸 오답 `tray` 1회, decoy `the iv pole in` 1회·`the outer thigh` 1회(W18 상한 3 안).
-- 모양 단서 수(position-injury 오답 전체, ef37f053 → c2fec5e6): 「~려고」 11 → 11, 「~기 전에」 10 → 10, 「~기에 앞서」 4 → 4, 「~면」 42 → 41, 「~고 나서」 4 → 4, 「~고 나면」 3 → 3. 새로 늘지 않았다. 제안 값을 넣어도 같다.
-- 지금 값(c2fec5e6)의 V20·W18~W21·길이 이하 규칙도 0건이다.
+- 모양 단서 수(position-injury 오답 전체, 4a21fb34 → ba9651d0): 「~려고」 11 → 11, 「~기 전에」 10 → 10, 「~기에 앞서」 4 → 4, 「~면」 42 → 41, 「~고 나서」 4 → 4, 「~고 나면」 3 → 3. 새로 늘지 않았다. 제안 값을 넣어도 같다.
+- 지금 값(ba9651d0)의 V20·W18~W21·길이 이하 규칙도 0건이다.
 - 처음 넣어 본 제안 둘은 사본 검사에서 떨어져 뺐다: 6.4② 「팔 받침대는 매트와 같은 높이로 맞춰 둬요.」(V20, 18자 대 정답 24자), 1.0 빈칸 `covered` → `taped`(정답 `compressed`만 더 길어짐).
 
 ## 사실 판정

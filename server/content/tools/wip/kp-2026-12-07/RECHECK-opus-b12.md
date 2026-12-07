@@ -1,6 +1,6 @@
 # 묶음 12 재확인(Opus) 결과 — 메인 세션이 쓴 값과 그대로 둔 값
 
-지시문: `wip/icu-or-rest/prompts/batch12/recheck-opus.md`. 대상은 `wip/kp-2026-12-07/or/or-position-injury.yaml`, `or-positioning.yaml`(커밋 7ab3ad31 기준. 639411bd 뒤로 `or/`의 두 파일은 바뀌지 않았다).
+지시문: `wip/icu-or-rest/prompts/batch12/recheck-opus.md`. 대상은 `wip/kp-2026-12-07/or/or-position-injury.yaml`, `or-positioning.yaml`(커밋 0bd0cd4d 기준. 1c254057 뒤로 `or/`의 두 파일은 바뀌지 않았다).
 
 ## 시험한 방법
 
