@@ -11,6 +11,19 @@
       w-lower 예문은 9.4(`…to lower the pressure at the sacrum.`)로 옮기고, 뉘앙스 6·10의 w-lower 태그는 w-bring으로.
 정할 것 3: positioning 5 personality 「효율을 중시함」 그대로(이 스크립트와 무관).
 positioning tagline 12 (a)는 seed r2(`seed-or-positioning-r2.yaml`, `_apply_canon.py seed r2`)로 정본에만 적용 — lesson yaml에는 tagline이 없다.
+
+바뀐 값 독립 리뷰(Fable, REVIEW-fable-owner-b12.md — MEDIUM 1·LOW 4·NIT 6) 반영은 맨 끝 블록. 리뷰어 값을 그대로 넣었다(사본에서 위반 0·경고 0·V20 0·W18~W21 0 확인됨).
+  받아들임: M1 1.0 chunks(`at the fibular head`가 통째로 움직여 `The peroneal nerve at the fibular head can get compressed.`도 조립됨
+            → `compressed at` + `the fibular head`, decoy `the outer thigh`. 전치사로 끝나는 조각은 주제 관례(전치사를 명사구에 붙임)의
+            예외다: `at`를 동사 쪽에 붙여야만 자리 이동이 막힌다), L2 6.2 chunks(`a bit`·`closer in` 자리 바꿈 → `a bit closer in`),
+            L3 6.4 decoy `the pillow` → `the IV pole in`(동사가 bring이 되어 `I'll bring the pillow…`가 그럴듯한 문장이 됨),
+            L4 context 6 장면 1 `looks high` → `looks over ninety`(상황 6에 남은 마지막 높이 읽기 — 결정 2가 없애려던 것),
+            N1 slider 6 cue 「조금 많이」 → 「조금 넓게」, N2 swap 6 보기 `That arm is out way too far…`·slider 10 scale[0] `…a little far out.`,
+            N3 10.1 tag 「받침대 모음」 → 「한 칸 조정」, N4 w-lower tag → 「압박·피부」(예문이 9.4 압력 문장), N6 10.4 빈칸 보기 pad → tray.
+  그대로: L1(1.0 ko 「눌릴」 → 「압박될」) — 오너가 고른 (b)는 ko 「비골신경은 비골두에서 눌릴 수 있어요」까지 적힌 안이라 승인 문구를 바꾸지 않는다.
+            오답① 「등자 가장자리가 비골신경을 압박할 수 있어요」는 참이라 끌려도 해가 없다.
+          N5(positioning 12.2① 「…스크럽하러 가세요」) — 결정 3은 「seed만」이라 positioning 카드는 고치지 않는다(오답이라 해 없음).
+  범위 밖 3건(tagline 12 장면 현실감, position-injury tagline 10 `okay to start draping?`, 11.2① 「…받침대 높이를 조정할게요」)은 후속.
 """
 import io, json, os, sys
 import yaml
@@ -32,8 +45,9 @@ def sent(i, j, heads):
     return x
 
 
-def setf(x, key, old, new):
-    if x[key] == new:
+def setf(x, key, old, new, later=()):
+    """later: 뒤 블록(독립 리뷰 반영)이 다시 바꾼 최종 값 — 다시 돌릴 때 그대로 둔다."""
+    if x[key] == new or x[key] in later:
         return
     assert x[key] == old, (key, x[key])
     x[key] = new
@@ -65,10 +79,10 @@ def owhy(oi, old, new):
         o['why'] = new
 
 
-def swap_opt(n, old, new):
+def swap_opt(n, old, new, later=()):
     """swap 보기 문자열을 options·answer·before·notes 키에서 함께 바꾼다."""
     if old not in n['options']:
-        assert new in n['options'], (n['who'], new)
+        assert new in n['options'] or any(l in n['options'] for l in later), (n['who'], new)
         return
     n['options'] = [new if o == old else o for o in n['options']]
     n['before'] = [new if o == old else o for o in n['before']]
@@ -86,12 +100,17 @@ def kp_sentence(i, j, old_en, new):
     x = sent(i, j, (old_en[:20], new['en'][:20]))
     if x['en'] == old_en:
         x.update(new)
-    assert all(x[k] == v for k, v in new.items()), (i, j)
+    assert x['en'] == new['en'] and x['ko'] == new['ko'], (i, j)  # chunks·decoy·tag는 뒤 블록(독립 리뷰)이 다시 바꿀 수 있다
     return x
 
 
+# 뒤 블록(독립 리뷰 반영)이 다시 바꾸는 최종 값 — 앞 단계가 다시 돌 때 받아들인다
+CUE6_R = '순회간호사 → 동료 간호사: 팔을 막 놓은 직후 팔 받침대가 조금 넓게 벌어져 보인다. 부담 주지 않고 각도를 같이 보자고 말한다.'
+SW6_R = 'That arm is out way too far — fix it before we do anything else.'
+SC10_R = 'The board might be a little far out.'
+
 # ======== (1) keyPhrase 1.0 — 비골두
-OLD10 = 'The fibular head can compress the peroneal nerve.'
+OLD10 ='The fibular head can compress the peroneal nerve.'
 NEW10 = 'The peroneal nerve can get compressed at the fibular head.'
 KO10 = '비골신경은 비골두에서 눌릴 수 있어요.'
 x = kp_sentence(1, 0, OLD10, {
@@ -163,10 +182,12 @@ line(6, 3, "Once it's lower, I'll check the angle again.",
 # ---- 뉘앙스 6
 n = nu(6, 'slider')
 setf(n, 'cue', '순회간호사 → 동료 간호사: 팔을 막 놓은 직후 팔 받침대가 조금 높아 보인다. 부담 주지 않고 각도를 같이 보자고 말한다.',
-     '순회간호사 → 동료 간호사: 팔을 막 놓은 직후 팔 받침대가 조금 많이 벌어져 보인다. 부담 주지 않고 각도를 같이 보자고 말한다.')
+     '순회간호사 → 동료 간호사: 팔을 막 놓은 직후 팔 받침대가 조금 많이 벌어져 보인다. 부담 주지 않고 각도를 같이 보자고 말한다.',
+     later=(CUE6_R,))
 n['scale'] = [('Stop — that arm board comes in now.' if v == 'Stop — that arm board comes down now.' else v) for v in n['scale']]
 n = nu(6, 'swap')
-swap_opt(n, 'That arm looks way too high — fix it before we do anything else.', 'That arm looks way too wide — fix it before we do anything else.')
+swap_opt(n, 'That arm looks way too high — fix it before we do anything else.', 'That arm looks way too wide — fix it before we do anything else.',
+         later=(SW6_R,))
 swap_opt(n, 'The angle looks high to me — can we lower the board together?', 'The angle looks wide to me — can we bring the board in together?')
 retag(n, 'w-lower', 'w-bring')
 setf(n, 'ko', '각도가 높아 보여요, 받침대를 같이 낮출까요?', '각도가 넓어 보여요, 받침대를 같이 모을까요?')
@@ -222,7 +243,7 @@ OLDSC = ['The board might be a little high.', 'I think the board should come dow
 NEWSC = ['The board might be out a little far.', 'I think the board should come in.', "The board's out too far — let's bring it in."]
 if n['scale'] == OLDSC:
     n['scale'] = NEWSC
-assert n['scale'] == NEWSC
+assert n['scale'] in (NEWSC, [SC10_R] + NEWSC[1:])
 retag(n, 'w-lower', 'w-bring')
 setf(n, 'why', "덮고 나면 각도를 보기 어려워서, 보이는 지금 분명히 말하는 것이 가장 쉬워요. '일지도 몰라요'나 '내려야 할 것 같아요'는 동료가 그냥 지나칠 수 있고, '낮추자'는 바로 움직이게 해요. 실제 조정은 팀과 함께 해요.",
      "덮고 나면 각도를 보기 어려워서, 보이는 지금 분명히 말하는 것이 가장 쉬워요. '일지도 몰라요'나 '모아야 할 것 같아요'는 동료가 그냥 지나칠 수 있고, '모으자'는 바로 움직이게 해요. 실제 조정은 팀과 함께 해요.")
@@ -257,10 +278,48 @@ if w['example'] != x['en']:
     w['example'], w['exKo'] = x['en'], x['ko']
 CH_ENT.append({'kind': 'word', 'id': 'w-lower', 'fields': ['example', 'exKo'], 'why': '예문 6.4가 bring the board in으로 바뀌어 w-lower를 쓰는 9.4로 옮김'})
 
+# ======== 바뀐 값 독립 리뷰 반영(Fable, REVIEW-fable-owner-b12.md) — 리뷰어 값 그대로
+RV = '바뀐 값 독립 리뷰(REVIEW-fable-owner-b12.md)'
+# M1 1.0 chunks — `at the fibular head`가 통째로 주어 뒤로 옮겨 가 정답 둘
+x = sent(1, 0, (NEW10[:20],))
+setf(x, 'chunks', ['The peroneal nerve', 'can get', 'compressed', 'at the fibular head', '.'],
+     ['The peroneal nerve', 'can get', 'compressed at', 'the fibular head', '.'])
+setf(x, 'decoy', 'at the outer thigh', 'the outer thigh')
+CH_ENT.append({'kind': 'sentence', 'situation': S[1]['title'], 'index': 0, 'fields': ['chunks'],
+               'why': f'{RV} M1 — at the fibular head가 한 조각이라 The peroneal nerve at the fibular head can get compressed.도 조립됨 → compressed at + the fibular head'})
+# L2 6.2 chunks — a bit·closer in 자리 바꿈
+x = sent(6, 2, (NEW62[:20],))
+setf(x, 'chunks', ["Let's reposition", 'the arm board', 'a bit', 'closer in', '.'],
+     ["Let's", 'reposition', 'the arm board', 'a bit closer in', '.'])
+CH_ENT.append({'kind': 'sentence', 'situation': S[6]['title'], 'index': 2, 'fields': ['chunks'],
+               'why': f"{RV} L2 — a bit과 closer in을 바꾼 …closer in a bit.도 자연스러움 → a bit closer in 한 조각"})
+# L3 6.4 decoy — bring the pillow가 그럴듯한 문장이 됨
+setf(sent(6, 4, ("I'll bring the board in",)), 'decoy', 'the pillow', 'the IV pole in')
+# L4 context 6 장면 1 — 상황 6에 남은 마지막 높이 읽기
+n = nu(6, 'context')
+setf(n['scenes'][0], 'en', 'The abduction on the left arm looks high to me.', 'The abduction on the left arm looks over ninety to me.')
+# N1 slider 6 cue
+setf(nu(6, 'slider'), 'cue', '순회간호사 → 동료 간호사: 팔을 막 놓은 직후 팔 받침대가 조금 많이 벌어져 보인다. 부담 주지 않고 각도를 같이 보자고 말한다.', CUE6_R)
+# N2 swap 6 보기·slider 10 scale[0] 어순
+swap_opt(nu(6, 'swap'), 'That arm looks way too wide — fix it before we do anything else.', SW6_R)
+n = nu(10, 'slider')
+if n['scale'][0] == NEWSC[0]:
+    n['scale'][0] = SC10_R
+assert n['scale'] == [SC10_R] + NEWSC[1:] and n['answerAt'] == 2
+# N3 10.1 tag
+setf(sent(10, 1, (NEW101[:20],)), 'tag', '받침대 모음', '한 칸 조정')
+# N4 w-lower tag — 예문이 9.4 압력 문장
+setf(W['w-lower'], 'tag', '체위·자세', '압박·피부')
+# N6 10.4 빈칸 보기 pad → tray(`I'll bring the pad in a bit more to protect the nerve.`가 장면에서 통함)
+b = sent(10, 4, ("I'll bring the board in",))['blank']
+b['options'] = [{'en': 'tray'} if o['en'] == 'pad' else o for o in b['options']]
+assert [o['en'] for o in b['options']] == ['tray', 'cart', 'rail', 'board'] and b['answer'] == 'board'
+
 dump(d, P)
 raw = io.open(P, encoding='utf-8').read()
 for bad in ('The fibular head can compress', 'a bit lower', 'down a notch', "I'll lower the board", 'board height', 'comes down now',
-            'too high', 'a bit high', 'a little high', 'board down', 'lowered', '받침대를 낮', '받침대가 높', '편한 높이'):
+            'too high', 'a bit high', 'a little high', 'board down', 'lowered', '받침대를 낮', '받침대가 높', '편한 높이',
+            'looks high', '조금 많이 벌어져', 'looks way too wide', 'out a little far', '받침대 모음'):
     assert bad not in raw, bad
 
 # in-json keyPhrases(kpcheck·_apply_canon kp가 읽음)
