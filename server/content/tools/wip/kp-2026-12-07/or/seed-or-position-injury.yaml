@@ -1,0 +1,492 @@
+# or-position-injury seed 변경 목록 — 메인 세션이 정본 nurse/topics/or.yaml(theme: or-position-injury)에 적용한다.
+# situation은 0부터(정본의 이 주제 항목 순서), old는 지금 정본 값 그대로(kp_or-position-injury.py가 대조), goals는 목록 전체.
+# 항목의 title·source는 참고용(적용에는 situation·field·old·new만 씀). source: '§9-1' = fix-or-position-injury-A.md §9-1 값 ·
+#   '제안(§9-1에 없음)' = 지금 값이 옛 역할(학습자 쪽)을 묘사해 새로 제안한 값(이번에는 0건) · 그 밖은 적힌 근거.
+# 선택 A: 0~14 sub 순회간호사 → 신규 순회간호사, 17~20 sub 회복실간호사 → 신규 회복실간호사(정본에 없던 새 값). 15·16 그대로.
+# keyPhrases 4줄(같은 상황의 keyPhrases 목록에서 옛 → 새, 순서 그대로 — in-json과 같음):
+#   0: Keep the forearms supinated to protect the ulnar nerve.  →  On arm boards, keep the forearms supinated to protect the ulnar nerve.
+#   15: Some positioning-related numbness can happen and often improves.  →  I can't say yet what's causing the numbness.
+#   18: Let's send a CK and notify the team.  →  Let's notify the team and ask whether to send a CK.
+#   19: After eight hours we check every pressure point.  →  After a long case like this, we check every pressure point.
+- situation: 0
+  title: 척골신경 보호
+  field: persona.sub
+  old: 순회간호사
+  new: 신규 순회간호사
+  source: §9-1
+- situation: 0
+  title: 척골신경 보호
+  field: persona.personality
+  old: 세심하고 꼼꼼함
+  new: 성실하지만 경험이 적음
+  source: §9-1
+- situation: 0
+  title: 척골신경 보호
+  field: persona.speakingStyle
+  old: 체위를 하나씩 확인한다
+  new: 하는 일을 말하고 주의할 점을 묻는다
+  source: §9-1
+- situation: 0
+  title: 척골신경 보호
+  field: tagline
+  old: Let's tuck the arms with the forearms supinated so we take pressure off the ulnar nerves.
+  new: I'm putting the arms out on the boards now — anything I should watch for?
+  source: §9-1
+- situation: 1
+  title: 비골신경 압박 예방
+  field: persona.sub
+  old: 순회간호사
+  new: 신규 순회간호사
+  source: §9-1
+- situation: 1
+  title: 비골신경 압박 예방
+  field: persona.personality
+  old: 해부학에 밝음
+  new: 성실하지만 경험이 적음
+  source: §9-1
+- situation: 1
+  title: 비골신경 압박 예방
+  field: persona.speakingStyle
+  old: 압박점을 짚어 설명한다
+  new: 다음 단계를 알리고 볼 것을 묻는다
+  source: §9-1
+- situation: 1
+  title: 비골신경 압박 예방
+  field: tagline
+  old: In lithotomy the fibular head presses right on the peroneal nerve — let's pad and check the legs.
+  new: We're lifting the legs into lithotomy now — what should I keep an eye on?
+  source: §9-1
+- situation: 2
+  title: 압력점 점검
+  field: persona.sub
+  old: 순회간호사
+  new: 신규 순회간호사
+  source: §9-1
+- situation: 2
+  title: 압력점 점검
+  field: persona.personality
+  old: 체계적이고 철저함
+  new: 성실하지만 경험이 적음
+  source: §9-1
+- situation: 2
+  title: 압력점 점검
+  field: persona.speakingStyle
+  old: 목록대로 점검한다
+  new: 진행해도 되는지 묻는다
+  source: §9-1
+- situation: 2
+  title: 압력점 점검
+  field: tagline
+  old: Before we drape, let's do a full pressure-point check — heels, elbows, sacrum, and occiput.
+  new: They're ready to drape — can I tell them to go ahead?
+  source: §9-1
+- situation: 3
+  title: 각막 눈 보호
+  field: persona.sub
+  old: 순회간호사
+  new: 신규 순회간호사
+  source: §9-1
+- situation: 3
+  title: 각막 눈 보호
+  field: persona.personality
+  old: 섬세하고 조심스러움
+  new: 성실하지만 경험이 적음
+  source: §9-1
+- situation: 3
+  title: 각막 눈 보호
+  field: persona.speakingStyle
+  old: 조용히 확인한다
+  new: 할 일이 있는지 묻는다
+  source: §9-1
+- situation: 3
+  title: 각막 눈 보호
+  field: tagline
+  old: Eyes are taped and lubricated — we don't want any corneal abrasion during the case.
+  new: He's asleep now — do I need to do anything about his eyes?
+  source: §9-1
+- situation: 3
+  title: 각막 눈 보호
+  field: brief
+  old: 각막 손상을 막도록 눈을 보호하세요.
+  new: 각막 손상을 막도록 눈 보호 상태를 확인하세요.
+  source: §9-1
+- situation: 3
+  title: 각막 눈 보호
+  field: goals
+  old:
+  - 각막 보호 조치를 적용한다
+  - 안구 압박을 예방한다
+  new:
+  - 각막 보호 조치를 확인한다
+  - 안구 압박을 예방한다
+  source: §9-1
+- situation: 4
+  title: 안면 압박 확인
+  field: persona.sub
+  old: 순회간호사
+  new: 신규 순회간호사
+  source: §9-1
+- situation: 4
+  title: 안면 압박 확인
+  field: persona.personality
+  old: 관찰력이 좋음
+  new: 성실하지만 경험이 적음
+  source: §9-1
+- situation: 4
+  title: 안면 압박 확인
+  field: persona.speakingStyle
+  old: 하나씩 확인하며 말한다
+  new: 괜찮은지 확인을 구한다
+  source: §9-1
+- situation: 4
+  title: 안면 압박 확인
+  field: tagline
+  old: Let me check the ears and nose aren't folded or pinched under the headrest.
+  new: His head's on the headrest now — does everything look okay to you?
+  source: §9-1
+- situation: 5
+  title: 보호대 패딩 적용
+  field: persona.sub
+  old: 순회간호사
+  new: 신규 순회간호사
+  source: §9-1
+- situation: 5
+  title: 보호대 패딩 적용
+  field: persona.personality
+  old: 안전에 민감함
+  new: 성실하지만 경험이 적음
+  source: §9-1
+- situation: 5
+  title: 보호대 패딩 적용
+  field: persona.speakingStyle
+  old: 차분히 고정 상태를 확인한다
+  new: 해 놓은 것을 보여 주고 묻는다
+  source: §9-1
+- situation: 5
+  title: 보호대 패딩 적용
+  field: tagline
+  old: I'll pad under the safety strap so it holds without digging into the skin.
+  new: I'm putting the strap on now — is it okay like this?
+  source: §9-1
+- situation: 6
+  title: 상완신경총 견인 예방
+  field: persona.sub
+  old: 순회간호사
+  new: 신규 순회간호사
+  source: §9-1
+- situation: 6
+  title: 상완신경총 견인 예방
+  field: persona.personality
+  old: 정확하고 신중함
+  new: 성실하지만 경험이 적음
+  source: §9-1
+- situation: 6
+  title: 상완신경총 견인 예방
+  field: persona.speakingStyle
+  old: 각도를 짚어 조정한다
+  new: 자기가 놓은 자리를 봐 달라고 한다
+  source: §9-1
+- situation: 6
+  title: 상완신경총 견인 예방
+  field: tagline
+  old: Keep the arm abducted under ninety degrees so we don't stretch the brachial plexus.
+  new: I've set the arm on the board — how does that look to you?
+  source: §9-1
+- situation: 7
+  title: 장시간 압박 조직 감시
+  field: persona.sub
+  old: 순회간호사
+  new: 신규 순회간호사
+  source: §9-1
+- situation: 7
+  title: 장시간 압박 조직 감시
+  field: persona.personality
+  old: 지속 관찰에 성실함
+  new: 성실하지만 경험이 적음
+  source: §9-1
+- situation: 7
+  title: 장시간 압박 조직 감시
+  field: persona.speakingStyle
+  old: 시간을 짚으며 제안한다
+  new: 남은 시간 동안 할 일을 묻는다
+  source: §9-1
+- situation: 7
+  title: 장시간 압박 조직 감시
+  field: tagline
+  old: This case is running long — let's reassess the pressure points and skin integrity now.
+  new: We're still a while from closing — anything we should do in the meantime?
+  source: §9-1
+- situation: 8
+  title: 복와위 안면 부종
+  field: persona.sub
+  old: 순회간호사
+  new: 신규 순회간호사
+  source: §9-1
+- situation: 8
+  title: 복와위 안면 부종
+  field: persona.personality
+  old: 위험 인식이 높음
+  new: 성실하지만 경험이 적음
+  source: §9-1
+- situation: 8
+  title: 복와위 안면 부종
+  field: persona.speakingStyle
+  old: 주의 깊게 확인한다
+  new: 계속 볼 것을 묻는다
+  source: §9-1
+- situation: 8
+  title: 복와위 안면 부종
+  field: tagline
+  old: In prone, the face is dependent — let's confirm the eyes are clear and watch for facial edema.
+  new: He's prone now and they've started — anything I should keep watching?
+  source: §9-1
+- situation: 9
+  title: 천골·발꿈치 욕창 위험
+  field: persona.sub
+  old: 순회간호사
+  new: 신규 순회간호사
+  source: §9-1
+- situation: 9
+  title: 천골·발꿈치 욕창 위험
+  field: persona.personality
+  old: 예방에 적극적
+  new: 성실하지만 경험이 적음
+  source: §9-1
+- situation: 9
+  title: 천골·발꿈치 욕창 위험
+  field: persona.speakingStyle
+  old: 조치를 제안하며 말한다
+  new: 어디서 시작할지 묻는다
+  source: §9-1
+- situation: 9
+  title: 천골·발꿈치 욕창 위험
+  field: tagline
+  old: The sacrum and heels take the most pressure supine — let's float the heels off the bed.
+  new: He'll be flat on his back for a long one — where should I start?
+  source: §9-1
+- situation: 10
+  title: 팔 외전 각도 제한
+  field: persona.sub
+  old: 순회간호사
+  new: 신규 순회간호사
+  source: §9-1
+- situation: 10
+  title: 팔 외전 각도 제한
+  field: persona.personality
+  old: 세심하고 정확함
+  new: 성실하지만 경험이 적음
+  source: §9-1
+- situation: 10
+  title: 팔 외전 각도 제한
+  field: persona.speakingStyle
+  old: 각도를 확인하며 조정한다
+  new: 다음 단계로 가도 되는지 묻는다
+  source: §9-1
+- situation: 10
+  title: 팔 외전 각도 제한
+  field: tagline
+  old: The arm board is a little high — let's bring the abduction back under ninety to be safe.
+  new: I've set up the arm board — okay to start draping?
+  source: §9-1
+- situation: 11
+  title: 체형별 압박 관리
+  field: persona.sub
+  old: 순회간호사
+  new: 신규 순회간호사
+  source: §9-1
+- situation: 11
+  title: 체형별 압박 관리
+  field: persona.personality
+  old: 개별 사정에 능함
+  new: 성실하지만 경험이 적음
+  source: §9-1
+- situation: 11
+  title: 체형별 압박 관리
+  field: persona.speakingStyle
+  old: 환자 상태를 근거로 조정한다
+  new: 늘 하던 대로 했다며 충분한지 묻는다
+  source: §9-1
+- situation: 11
+  title: 체형별 압박 관리
+  field: tagline
+  old: This patient is quite thin, so the bony prominences need extra padding this case.
+  new: I put our usual padding on him — is that enough?
+  source: §9-1
+- situation: 12
+  title: 취약군 말초 보호
+  field: persona.sub
+  old: 순회간호사
+  new: 신규 순회간호사
+  source: §9-1
+- situation: 12
+  title: 취약군 말초 보호
+  field: persona.personality
+  old: 위험군에 주의 깊음
+  new: 성실하지만 경험이 적음
+  source: §9-1
+- situation: 12
+  title: 취약군 말초 보호
+  field: persona.speakingStyle
+  old: 위험 요인을 짚어 설명한다
+  new: 이 환자에게 다른 점이 있는지 묻는다
+  source: §9-1
+- situation: 12
+  title: 취약군 말초 보호
+  field: tagline
+  old: She's diabetic with poor circulation, so let's be extra careful with the extremities.
+  new: She's positioned now — anything different I should know about her?
+  source: §9-1
+- situation: 13
+  title: 말초 순환 감시
+  field: persona.sub
+  old: 순회간호사
+  new: 신규 순회간호사
+  source: §9-1
+- situation: 13
+  title: 말초 순환 감시
+  field: persona.personality
+  old: 관찰이 꼼꼼함
+  new: 성실하지만 경험이 적음
+  source: §9-1
+- situation: 13
+  title: 말초 순환 감시
+  field: persona.speakingStyle
+  old: 확인 결과를 담담히 알린다
+  new: 준비가 끝났는지 묻는다
+  source: §9-1
+- situation: 13
+  title: 말초 순환 감시
+  field: tagline
+  old: Let me check the pulses and skin temperature distal to the strap every so often.
+  new: The strap's on across the legs — are we all set?
+  source: §9-1
+- situation: 14
+  title: 체위 재조정 압박 완화
+  field: persona.sub
+  old: 순회간호사
+  new: 신규 순회간호사
+  source: §9-1
+- situation: 14
+  title: 체위 재조정 압박 완화
+  field: persona.personality
+  old: 예방에 적극적
+  new: 성실하지만 경험이 적음
+  source: §9-1
+- situation: 14
+  title: 체위 재조정 압박 완화
+  field: persona.speakingStyle
+  old: 제안하며 협조를 구한다
+  new: 환자를 걱정하며 할 일을 묻는다
+  source: §9-1
+- situation: 14
+  title: 체위 재조정 압박 완화
+  field: tagline
+  old: Long case — with the surgeon's okay, let's micro-reposition to relieve the pressure points.
+  new: This case is going really long — is there anything we can do for him?
+  source: §9-1
+- situation: 17
+  title: 구획증후군 조기 징후
+  field: persona.sub
+  old: 회복실간호사
+  new: 신규 회복실간호사
+  source: §9-1
+- situation: 17
+  title: 구획증후군 조기 징후
+  field: persona.personality
+  old: 위험 신호에 민감함
+  new: 경험이 적어 확신이 없음
+  source: §9-1
+- situation: 17
+  title: 구획증후군 조기 징후
+  field: persona.speakingStyle
+  old: 다급히 소견을 전한다
+  new: 본 것을 조심스럽게 묻는다
+  source: §9-1
+- situation: 17
+  title: 구획증후군 조기 징후
+  field: tagline
+  old: The calf is tense and the patient's pain is out of proportion — I'm worried about compartment syndrome.
+  new: Can you come look at his leg? Something doesn't seem right to me.
+  source: §9-1
+- situation: 18
+  title: 압박성 횡문근융해 의심
+  field: persona.sub
+  old: 회복실간호사
+  new: 신규 회복실간호사
+  source: §9-1
+- situation: 18
+  title: 압박성 횡문근융해 의심
+  field: persona.personality
+  old: 근거 중심적
+  new: 경험이 적어 확신이 없음
+  source: §9-1
+- situation: 18
+  title: 압박성 횡문근융해 의심
+  field: persona.speakingStyle
+  old: 소견과 계획을 함께 전한다
+  new: 색이 맞는지 확신 없이 묻는다
+  source: §9-1
+- situation: 18
+  title: 압박성 횡문근융해 의심
+  field: tagline
+  old: After that long case the urine looks tea-colored — I'm thinking rhabdo from prolonged pressure.
+  new: Can you look at his urine bag? I'm not sure about the color.
+  source: §9-1
+- situation: 18
+  title: 압박성 횡문근융해 의심
+  field: goals
+  old:
+  - 횡문근융해 의심 소견을 인지한다
+  - 검사와 보고를 신속히 진행한다
+  new:
+  - 횡문근융해 의심 소견을 인지한다
+  - 소견을 신속히 보고하고 검사 여부를 확인한다
+  source: §9-1·K3
+- situation: 19
+  title: 장시간 수술 손상 재평가
+  field: persona.sub
+  old: 회복실간호사
+  new: 신규 회복실간호사
+  source: §9-1
+- situation: 19
+  title: 장시간 수술 손상 재평가
+  field: persona.personality
+  old: 철저하고 체계적
+  new: 성실하지만 경험이 적음
+  source: §9-1
+- situation: 19
+  title: 장시간 수술 손상 재평가
+  field: persona.speakingStyle
+  old: 단계별로 짚어 확인한다
+  new: 순서를 묻는다
+  source: §9-1
+- situation: 19
+  title: 장시간 수술 손상 재평가
+  field: tagline
+  old: That was an eight-hour case — let's do a head-to-toe skin and neuro reassessment before handoff.
+  new: He just came out of that long case — where do we start?
+  source: §9-1
+- situation: 20
+  title: 손상 발생 기록·보고
+  field: persona.sub
+  old: 회복실간호사
+  new: 신규 회복실간호사
+  source: §9-1
+- situation: 20
+  title: 손상 발생 기록·보고
+  field: persona.personality
+  old: 원칙적이고 정직함
+  new: 정직하지만 절차에 익숙하지 않음
+  source: §9-1
+- situation: 20
+  title: 손상 발생 기록·보고
+  field: persona.speakingStyle
+  old: 사실 위주로 기록을 정리한다
+  new: 발견한 것을 알리고 할 일을 묻는다
+  source: §9-1
+- situation: 20
+  title: 손상 발생 기록·보고
+  field: tagline
+  old: There's a positioning-related injury here — I need to document it accurately and file an incident report.
+  new: I found an injury on him after the case — what do we do now?
+  source: §9-1
