@@ -1,0 +1,8 @@
+# 묶음 13 이어받기 메모 (메인 세션 compact 대비)
+
+- 브랜치 `content/2-9-or-batch13`, PR #51(초안, Refs #42), 스테이지 이슈 #42. 중재자 세션 id: local_9a67c4b2-3783-4a93-86f5-32b4c5a54a8b(보고는 SendMessage, 첫 줄 `[2-9 <상태>] … | 기다림: … | PR: …`).
+- 주제: or-esu-grounding(250, 126문장, 전부 동료) · or-hypothermia(290, 112문장, 환자 1상황 = 5).
+- 순서(결정 14): Sonnet 저작 A‖B(2026-12-07 시작) → combine_halves.py → verify_one_theme.py → Opus 검토 A‖B(tagline·persona·keyPhrase 대조, 새 tagline이 말한 처치가 오답·빈칸에 있으면 정답 둘) → Sonnet 수정 → keyPhrase·seed 결정(오너, 중재자 경유, 턴 종료) → Opus 교체(kp 폴더 `../kp-<날짜>/`) → 정본 합침(merge_dept_lessons.py or … --replace, changes 복사, gencontent, verify_lesson_content.py --dept or --baseline HEAD·origin/master --changes changes/or, go test ./..., npx jest src/theme/contentIcons.test.ts, kpcheck.py 63/63) → 독립 리뷰(Fable, 작성자와 다른 모델, waypoint:review-gate; 대상: 검토 B를 거치지 않은 값·바꾼 keyPhrase·seed가 바뀐 상황 전부·검토 B가 쓴 사실문 오답; 상황 0~10·11~20 나눔) → 리뷰어와 다르게 넣은 값은 Opus 재확인 → README 묶음 13·남은 OR 7주제·검토 요약 → AI_PROPOSED 보고.
+- 본보기: `prompts/batch12/`(reviewA·reviewB·fix·kp·fable·gen_fable.py·recheck-opus·owner-decisions), `../kp-2026-12-07/`(BRIEF·_review_input.py·_b_authored.py·RECHECK).
+- 검토 A 범위에 넣을 의심 후보는 저작 지시문 「지킬 것」의 목록과 진행 기록 2026-12-07 항목에 있다. hypothermia 20(38.5)은 마취과 알림·감별 필요 여부를 원문으로 판정(조회일·URL·확인 수준 기록).
+- 커밋에 공동작업 트레일러를 넣지 않는다. 체크포인트마다 커밋·push. STATUS·DECISIONS는 고치지 않는다.
