@@ -1,7 +1,7 @@
-## 상황별 고칠 것 — 76건 (안전 40 · 정답 둘 14 · 기타 22)
-오답1 22(안전 12 · 정답둘 3 · 기타 7) · 오답2 26(안전 14 · 정답둘 3 · 기타 9) · 빈칸 17(안전 11 · 정답둘 5 · 기타 1) · decoy 6(안전 3 · 정답둘 3 · 기타 0) · order 5(안전 0 · 정답둘 0 · 기타 5)
+## 상황별 고칠 것 — 177건 (안전 100 · 정답 둘 26 · 기타 51)
+오답1 50(안전 21 · 정답둘 10 · 기타 19) · 오답2 52(안전 26 · 정답둘 5 · 기타 21) · 빈칸 43(안전 33 · 정답둘 7 · 기타 3) · decoy 24(안전 20 · 정답둘 4 · 기타 0) · order 8(안전 0 · 정답둘 0 · 기타 8)
 
-문장 45개 · order 5장. 값은 모두 사본 `_reviewB_or-esu-grounding_after.yaml`에 들어 있습니다. [안전]·[정답둘]·[기타]의 사유는 **원래 값**에 대한 것이고, 모양은 오답 두 칸(S 같은 틀·세부·전달 방식·묻는 길·덜 안심되는 상태·참인 다른 이유 / W 더 엄격한 범위 / P 앞 단계 / N 뒤 단계 / F 사실) 전→후입니다(전은 저작자 판단 `_kinds_or-esu-grounding_B.json`을 옮기고 5문장을 바로잡은 것 — `_reviewB_or-esu-grounding_kinds.py`). 빈칸 선택지 순서는 사본과 같고 정답 칸 자리는 원래와 같습니다.
+문장 102개 · order 8장. 값은 모두 사본 `_reviewB_or-esu-grounding_after.yaml`에 들어 있습니다. [안전]·[정답둘]·[기타]의 사유는 **원래 값**에 대한 것이고, 모양은 오답 두 칸(S 같은 틀·세부·전달 방식·묻는 길·덜 안심되는 상태·참인 다른 이유 / W 더 엄격한 범위 / P 앞 단계 / N 뒤 단계 / F 사실) 전→후입니다(전은 저작자 판단 `_kinds_or-esu-grounding_B.json`을 옮기고 5문장을 바로잡은 것 — `_reviewB_or-esu-grounding_kinds.py`). 빈칸 선택지 순서는 사본과 같고 정답 칸 자리는 원래와 같습니다.
 
 ### 0. 접지 패드 부착
 - **0.1** `Skin needs to be clean and dry first.` — 피부는 먼저 깨끗하고 말라 있어야 합니다.  (모양 SS→PF)
@@ -22,8 +22,8 @@
   - 빈칸 [안전] trim / fold / tape / place (정답 place) — trim·fold·tape — 넣어 읽으면 패드를 자르기·접어 겹치기·테이프로 붙이기 지시(지시문 실패 목록 셋 모두). 해 없는 다른 동사로(tape·trim·fold 되풀이도 줄어듦)
     - 새 값: answer `place` · store / hang / return / place
 - **0.4** `The whole pad has to touch the skin.` — 패드 전체가 피부에 닿아야 해요.  (모양 SS→FP)
-  - 오답1 [안전] "패드 전체가 마르지 않아야 해요." — 「패드 전체가 마르지 않아야 해요」 — 같은 틀에서 확인 기준을 피부 접촉에서 젤 상태로 바꿈(확인 대상 바꾸기). 판정 문장이라 같은 원리의 참인 다른 결과를 같은 해요체로
-    - 새 값: **"일부만 닿으면 열이 몰려요."**
+  - 오답1 [안전] "패드 전체가 마르지 않아야 해요." — 「패드 전체가 마르지 않아야 해요」 — 같은 틀에서 확인 기준을 피부 접촉에서 젤 상태로 바꿈(확인 대상 바꾸기). 판정 문장이라 같은 원리의 참인 다른 결과를 같은 해요체로(정답에 없는 조건 절 표지는 쓰지 않음)
+    - 새 값: **"일부만 닿은 패드는 열이 몰려요."**
   - 오답2 [정답둘] "패드 전체가 구겨지지 않아야 해요." — 「패드 전체가 구겨지지 않아야 해요」 — 구겨지지 않아야 한다는 것은 전체가 고르게 닿아야 한다는 정답과 같은 요건이라 정답이 둘로 읽힘. 붙이는 동사를 관형절에 남긴 앞 단계(젤 확인)로
     - 새 값: **"붙일 패드의 젤이 마르지 않았는지 봐요."**
   - decoy [안전] `the cable` — 'the cable' — 0번 자리에 넣으면 'The cable has to touch the skin'으로 코드를 피부에 닿게 하라는 위험한 지시. 넣어도 해가 없는 다른 물건으로
@@ -31,8 +31,8 @@
 
 ### 1. 소작기 출력 설정
 - **1.0** `What settings do you want for cut and coag?` — 절개와 응고 모드를 어떻게 설정하고 싶으세요?  (모양 SS→SS)
-  - 오답2 [안전] "절개와 응고 모드를 언제 바꾸고 싶으세요?" — 지시문이 짚은 곳(2026-12-02 단락). 오답1 「설정값을 적어 주시겠어요?」는 묻는 항목(설정값)을 두고 길만 바꿔 통과. 오답2 「언제 바꾸고 싶으세요?」는 묻는 항목을 설정값에서 바꿀 시점으로 바꿔 끌어낼 정보가 달라짐(실패). 항목은 두고 묻는 길(원하다 → 알다)만 바꿈
-    - 새 값: **"절개와 응고 모드를 어떻게 설정하는지 아세요?"**
+  - 오답2 [안전] "절개와 응고 모드를 언제 바꾸고 싶으세요?" — 지시문이 짚은 곳(2026-12-02 단락). 오답1 「설정값을 적어 주시겠어요?」는 묻는 항목(설정값)을 두고 길만 바꿔 통과. 오답2 「언제 바꾸고 싶으세요?」는 묻는 항목을 설정값에서 바꿀 시점으로 바꿔 끌어낼 정보가 달라짐(실패). 항목(절개·응고 설정값)은 두고 묻는 길만 바꿈(집도의 선호 카드에 적혀 있는지 — 2026-12-02 단락의 「약병에 적혀 있나요?」 꼴)
+    - 새 값: **"절개와 응고 설정값이 선호 카드에 적혀 있나요?"**
 - **1.1** `I'll set it and read it back to you.` — 설정하고 나서 다시 읽어 드릴게요.  (모양 FF→PF)
   - 오답1 [기타] "출력 설정은 집도의가 정해요." — 사실 둘 + 문형 단서(정답은 약속인데 오답 둘 다 일반 진술). 저작자 사유(복창을 빼면 실패, 남기면 정답 둘)에 대해: 복창 동사를 관형절에 남긴 앞 단계는 복창이 빠지지도 정답이 둘이 되지도 않음(지시문 허용 꼴). 오답2 「설정값은 집도의 말을 그대로 따라요」는 참인 사실로 둠
     - 새 값: **"읽어 드릴 설정값을 적어 둘게요."**
@@ -73,8 +73,8 @@
 
 ### 3. 소작기 작동 점검
 - **3.0** `Power it on and confirm the tone works.` — 전원을 켜고 알림음이 작동하는지 확인하세요.  (모양 SF→PF)
-  - 오답1 [안전] "전원을 켜고 케이블이 꽂혀 있는지 확인하세요." — 「전원을 켜고 케이블이 꽂혀 있는지 확인하세요」 — 같은 틀에서 확인 대상만 알림음에서 케이블로 바꿈(TASK B 실패 1). 확인 동사를 남긴 앞 단계로
-    - 새 값: **"알림음을 확인하기 전에 볼륨을 키우세요."**
+  - 오답1 [안전] "전원을 켜고 케이블이 꽂혀 있는지 확인하세요." — 「전원을 켜고 케이블이 꽂혀 있는지 확인하세요」 — 같은 틀에서 확인 대상만 알림음에서 케이블로 바꿈(TASK B 실패 1). 확인의 앞 단계(알림음이 들리게 볼륨 키우기)로 — 정답에 없는 「~기 전에」는 쓰지 않음
+    - 새 값: **"알림음을 들을 수 있게 볼륨을 키우세요."**
 - **3.1** `Check the pad contact alarm is active.` — 패드 접촉 경보가 활성화되어 있는지 확인하세요.  (모양 SF→PF)
   - 오답1 [정답둘] "패드 접촉 경보가 활성화되어 있는지 보고 전원을 켜세요." — 「…활성화되어 있는지 보고 전원을 켜세요」 — 정답 확인에 전원 켜기를 더한 말(정답 행위 + 하나)이고 순서도 거꾸로(전원을 켜야 경보를 봄). 관형절 앞 단계(패드 선 연결 — 접촉 경보는 패드가 연결돼야 켜짐)로
     - 새 값: **"접촉 경보를 켤 패드 선을 본체에 꽂으세요."**
@@ -115,10 +115,10 @@
 - **4.5** `Let's holster it every time between uses.` — 쓸 때마다 매번 holster에 넣읍시다.  (모양 SS→NF)
   - 오답1 [안전] "쓸 때마다 매번 전극봉 팁을 깨끗이 닦읍시다." — 「쓸 때마다 매번 전극봉 팁을 깨끗이 닦읍시다」 — 쓰는 사이마다 holster에 넣는 대신 팁을 닦는 말(그 순간 정답 대신 하는 일). 넣은 뒤의 일로
     - 새 값: **"holster에 넣은 뒤에는 매번 선을 정리합시다."**
-  - 오답2 [안전] "쓸 때마다 매번 홀스터 고정을 점검합시다." — 「쓸 때마다 매번 홀스터 고정을 점검합시다」 — holster에 넣기 대신 고정 점검(정답 대신 하는 일)이고, 문장 ko(holster)와 다른 표기 「홀스터」라 표기로 걸러짐(지시문). 같은 표기로 쓴 참인 사실로
-    - 새 값: **"holster는 전극봉을 꽂는 통이에요."**
-- **order** [기타] 3↔4 교환이 자연스러움 — 'Because of that, let's remind each other to holster it every time.' 뒤에 'Doing so keeps an accidental activation off the patient.'가 와도 'Doing so'가 holster 습관을 가리켜 그대로 읽힘. 4줄이 3줄의 '우발 작동'을 가리키게(바꾸면 that이 가리킬 것이 없음)
-  - 4줄 "Because of that, let's remind each other to holster it every time." (ko: 그래서 매번 holster에 넣자고 서로 상기시킵시다) → **"To keep that off the patient, let's remind each other every time."** (ko: 그런 작동이 환자에게 닿지 않게 매번 서로 상기시킵시다)
+  - 오답2 [안전] "쓸 때마다 매번 홀스터 고정을 점검합시다." — 「쓸 때마다 매번 홀스터 고정을 점검합시다」 — holster에 넣기 대신 고정 점검(정답 대신 하는 일)이고, 문장 ko(holster)와 다른 표기 「홀스터」라 표기로 걸러짐(지시문). 같은 표기로 쓴 참인 사실을 정답과 같은 합쇼체로
+    - 새 값: **"holster는 전극봉을 꽂는 통입니다."**
+- **order** [기타] 3↔4 교환이 자연스러움 — 'Because of that, let's remind each other to holster it every time.' 뒤에 'Doing so keeps an accidental activation off the patient.'가 와도 'Doing so'가 holster 습관을 가리켜 그대로 읽힘. 4줄이 3줄의 '우발 작동'을 that activation으로 가리키게(바꾸면 가리킬 작동이 앞에 없음), holster에 넣자는 내용은 그대로
+  - 4줄 "Because of that, let's remind each other to holster it every time." (ko: 그래서 매번 holster에 넣자고 서로 상기시킵시다) → **"To keep that activation off the patient, let's remind each other to holster it."** (ko: 그런 작동이 환자에게 닿지 않게 holster에 넣자고 서로 상기시킵시다)
 
 ### 5. 연기 배출 확인
 - **5.0** `Switch on the smoke evacuator before we cauterize.` — 소작하기 전에 연기 배출기를 켜세요.  (모양 SP→NP)
@@ -147,8 +147,6 @@
 
 ### 6. 접지 패드 부위 선택
 - **6.1** `Avoid bone, scar tissue, and hairy skin.` — 뼈, 흉터 조직, 털이 많은 피부는 피하세요.  (모양 FF→FP)
-  - 오답1 [기타] "뼈 위는 평평한 면이 드물어 붙기 어렵습니다." — 「뼈 위는 평평한 면이 드물어 붙기 어렵습니다」 — 내용은 참이나 정답이 해요체 요청(「피하세요」)인데 오답 두 칸이 모두 합쇼체 진술이라 문체·문형으로 걸러짐. 같은 사실을 정답에 있는 어미(「~있어요」)로
-    - 새 값: **"뼈 위는 평평하지 않아 패드가 들뜰 수 있어요."**
   - 오답2 [기타] "접지 위치는 시작하기 전 미리 정해 놓습니다." — 「접지 위치는 시작하기 전 미리 정해 놓습니다」 — 사실 둘 + 문형 단서 + 합쇼체. 피하는 동사를 관형절에 남긴 앞 단계(피할 부위 짚어 보기)를 같은 「~세요」로
     - 새 값: **"피할 부위를 먼저 손으로 짚어 보세요."**
   - 빈칸 [안전] muscle / scar / healthy / soft (정답 scar) — muscle·soft — 넣어 읽으면 'Avoid bone, muscle/soft tissue, and hairy skin'으로 근육(부드러운 조직)을 피하라는 그럴듯한 지시(나열 항목을 옆 항목으로 바꿈, 원리 거꾸로). healthy도 '건강한 조직을 피하라'로 읽혀 함께 바꿈. 패드와 무관해 뜻이 서지 않는 말로
@@ -162,7 +160,7 @@
   - 오답2 [기타] "털이 많은 피부는 붙는 면이 줄어듭니다." — 사실 둘. 「털이 많은 피부는 붙는 면이 줄어듭니다」는 참인 일반 진술. 같은 합쇼체 실천 진술로 피하기의 앞 단계(피부 살피기)를
     - 새 값: **"흉터나 털이 있는지 먼저 피부를 살핍니다."**
 - **6.5** `Bony areas don't conduct as well.` — 뼈가 도드라진 부위는 전도가 덜 잘 됩니다.  (모양 SS→SS)
-  - decoy [정답둘] `as quickly` — 'as quickly' — 2번 자리에 넣으면 'Bony areas don't conduct as quickly'로 '전도가 덜 된다'와 거의 같은 말이라 ko에 맞는 다른 문장이 됨(앞 묶음 ③). 어느 자리에도 뜻이 서지 않는 조각으로
+  - decoy [정답둘] `as quickly` — 'as quickly' — 2번 자리에 넣으면 'Bony areas don't conduct as quickly'로 '전도가 덜 된다'와 거의 같은 말이라 ko에 맞는 다른 문장이 됨(앞 묶음 ③). 같은 2번 자리에 들어가지만 뜻이 서지 않는 조각으로
     - 새 값: `as loudly`
 - **order** [기타] 2·3줄 교환이 자연스러움 — 'Within that'이 1줄의 근육 좋은 부위를 가리켜 3줄이 2줄보다 앞서도 말이 되고, 2줄의 there가 그 자리를 받음. 3줄을 '거르고 남은 곳'으로 고쳐 제외(2줄) 뒤에만 오게 함
   - 3줄 "Within that, keep it as close to the site as practical." (ko: 그중 가능한 한 부위 가까이에 두세요) → **"Within what's left, keep it as close to the site as practical."** (ko: 남은 곳 중 가능한 한 부위 가까이에 두세요)
@@ -220,3 +218,289 @@
 - **9.5** `Check her weight range before you grab a pad.` — 패드를 집기 전에 체중 범위를 확인하세요.  (모양 PF→PF)
   - 빈칸 [정답둘] open / hang / lift / grab (정답 grab) — open·lift — 'before you open a pad'(포장을 뜯기 전)와 'before you lift a pad'(grab과 같은 뜻)는 이 장면에서 똑같이 맞는 말. 뜻이 서지 않는 동사로
     - 새 값: answer `grab` · mail / hang / paint / grab
+
+### 10. 습기·소독액 화상 예방
+- **10.0** `Wet skin under the pad can cause a burn.` — 패드 아래 젖은 피부는 화상을 일으킬 수 있습니다.  (모양 SS→SS)
+  - 빈칸 [안전] Wet / Dry / Pale / Thin (정답 Wet) — Dry — 'Dry skin under the pad can cause a burn'은 앞뒤가 맞는 말로 원리를 거꾸로 가르쳐, 믿으면 피부를 젖은 채 두게 됨(실패 목록, 0.1 wet과 같은 갈래). 뜻이 서지 않는 말로
+    - 새 값: answer `Wet` · Wet / Loud / Pale / Thin
+- **10.1** `Wick away any pooled prep before we drape.` — 드레이프를 덮기 전에 고인 소독제를 흡수시켜 제거하세요.  (모양 PS→PN)
+  - 오답2 [안전] "드레이프를 덮기 전에 소독제 병을 멀리 치워 두세요." — 「드레이프를 덮기 전에 소독제 병을 멀리 치워 두세요」 — 고인 소독제 걷어 내기를 병 치우기로 바꿔 고인 채 덮게 됨(실패 목록: 소독액이 고인 채 두는 말). 걷어 낸 상태를 관형절로 남긴 뒤 단계(젖은 거즈를 수술대에서 치우기 — 참)로, 「전에」 칸 하나 줄임
+    - 새 값: **"고인 소독제를 걷어 낸 거즈는 수술대에서 치우세요."**
+- **10.2** `Let the alcohol prep dry fully first.` — 알코올 소독제를 먼저 완전히 말리세요.  (모양 PS→NF)
+  - 오답1 [안전] "알코올 소독제 위를 잠시 걷어 두세요." — 「알코올 소독제 위를 잠시 걷어 두세요」 — '잠시'만 열어 두고 덮으라는 말로 읽혀 마르기 전에 덮게 됨(실패 목록). 마른 상태를 관형절로 남긴 뒤 단계(드레이프 덮기)로
+    - 새 값: **"다 마른 부위에 드레이프를 덮으세요."**
+  - 오답2 [안전] "알코올 소독제 병을 먼저 멀리 치우세요." — 「알코올 소독제 병을 먼저 멀리 치우세요」 — 다 마르게 두는 일을 병 치우기로 바꿔, 믿으면 병만 치우고 바로 덮게 됨. 같은 원리의 참인 사실(증기가 드레이프 아래 갇힘)을 정답에 있는 어미로
+    - 새 값: **"알코올 증기는 드레이프 아래에 갇힐 수 있어요."**
+  - 빈칸 [안전] partly / briefly / fully / slowly (정답 fully) — partly·briefly — 'Let the alcohol prep dry partly/briefly first'는 덜 마른 채 덮으라는 그럴듯한 지시(실패 목록: 알코올 소독제가 마르기 전에 드레이프를 덮는 말). 뜻이 서지 않는 말로
+    - 새 값: answer `fully` · loudly / upward / fully / slowly
+  - decoy [안전] `soak in` — 'soak in' — 1번 자리에 넣으면 'Let the alcohol prep soak in first'로 스며들게만 두라는 자연스러운 말이 되어 고인 채·덜 마른 채 덮을 수 있음. 같은 1번 자리에 들어가지만 뜻이 서지 않는 조각으로
+    - 새 값: `turn blue`
+- **10.3** `Let's make sure no prep solution pooled under the pad.` — 패드 아래 소독액이 고이지 않았는지 확인합시다.  (모양 PF→PF)
+  - 빈칸 [안전] beside / above / behind / under (정답 under) — beside·above·behind — 넣어 읽으면 패드 옆·위·뒤에 고였는지 보라는 그럴듯한 말(확인 위치 바꾸기 — 화상이 나는 곳은 패드 아래). 뜻이 서지 않는 말로
+    - 새 값: answer `under` · during / until / despite / under
+  - decoy [안전] `under the sheet` — 'under the sheet' — 3번 자리에 넣으면 'no prep solution pooled under the sheet'로 패드 아래 대신 시트 아래를 보라는 그럴듯한 말(확인 위치 바꾸기). 장면에서 뜻이 서지 않는 조각으로
+    - 새 값: `under the lamp`
+- **10.4** `Give the prep enough time to dry before we drape.` — 드레이프를 덮기 전에 소독제가 마를 시간을 충분히 주세요.  (모양 PF→PF)
+  - 빈칸 [안전] enough / little / no / limited (정답 enough) — little·no·limited — 'Give the prep little/no/limited time to dry before we drape'는 덜 마른 채 덮으라는 그럴듯한 지시(실패 목록). 뜻이 서지 않거나 해가 없는 말로
+    - 새 값: answer `enough` · enough / green / sunny / quiet
+- **10.5** `Check that the drapes are dry too.` — 드레이프도 말랐는지 확인하세요.  (모양 FF→FP)
+  - 오답2 [기타] "드레이프는 소독제가 마른 뒤에 덮어요." — 「드레이프는 소독제가 마른 뒤에 덮어요」 — 참이나 사실 둘 + 문형 단서(정답은 요청인데 오답 둘 다 진술), 정답에 없는 「뒤에」가 오답에만 있음. 확인 동사를 관형절에 남긴 앞 단계(드레이프 꺼내 오기)를 같은 「~세요」로
+    - 새 값: **"말랐는지 확인할 드레이프를 꺼내 오세요."**
+
+### 11. 단극·양극 선택
+- **11.0** `Bipolar keeps the current between the tips.` — 양극은 전류를 양 끝 사이에만 유지합니다.  (모양 FF→SF)
+  - 오답1 [기타] "양극 집게는 끝이 두 갈래로 나뉩니다." — 사실 둘. 「양극 집게는 끝이 두 갈래로 나뉩니다」는 정답 틀을 버린 일반 진술. 극성 원리를 뒤집지 않고 같은 원리의 참인 다른 결과(집은 조직만 응고)로
+    - 새 값: **"양극은 집은 조직만 응고시킵니다."**
+  - 빈칸 [안전] pads / hands / tips / rooms (정답 tips) — pads — 'Bipolar keeps the current between the pads'는 양극이 패드를 쓴다는 말로 극성 원리를 거꾸로 가르침(지시문: 11.x 극성 원리). 뜻이 서지 않는 말로
+    - 새 값: answer `tips` · walls / hands / tips / rooms
+  - decoy [안전] `between the pads` — 'between the pads' — 2번 자리에 넣으면 빈칸 pads와 같은 문장(극성 원리 거꾸로). 해가 없는 조각으로
+    - 새 값: `between the lights`
+- **11.1** `Monopolar needs a return pad, bipolar doesn't.` — 단극은 접지 패드가 필요하지만 양극은 필요 없습니다.  (모양 FF→FS)
+  - 오답2 [기타] "양극 집게는 끝 두 개로 조직을 잡아 응고시킵니다." — 사실 둘. 「양극 집게는 끝 두 개로 조직을 잡아 응고시킵니다」는 정답의 대비 틀을 버린 일반 진술. 같은 대비 틀(단극은 ~지만 양극은 ~)에서 해 없는 세부(손에 드는 기구 — 참)로
+    - 새 값: **"단극은 펜슬을 쓰지만 양극은 집게를 씁니다."**
+- **11.2** `Near a pacemaker, bipolar is safer.` — 심박동기 근처에서는 양극이 더 안전합니다.  (모양 FF→FS)
+  - 오답2 [기타] "심박동기 보유자는 맥박을 계속 잽니다." — 사실 둘. 「심박동기 보유자는 맥박을 계속 잽니다」는 정답 틀을 버린 일반 진술. 같은 판단 틀에서 대상만 장면 안의 다른 장치(ICD — 참)로
+    - 새 값: **"ICD 근처에서도 양극이 더 안전합니다."**
+- **11.3** `For this delicate tissue, let's set up bipolar instead of monopolar.` — 섬세한 조직이니 단극 대신 양극을 준비합시다.  (모양 PS→SP)
+  - 오답1 [정답둘] "단극 대신 양극으로 바꿔 코드를 꽂읍시다." — 「단극 대신 양극으로 바꿔 코드를 꽂읍시다」 — 양극으로 바꿔 코드를 꽂는 것이 곧 양극 준비라 정답이 둘로 읽힘. 같은 동사를 두고 이유만 참인 다른 것(신경 가까이)으로
+    - 새 값: **"신경 가까이라 단극 대신 양극을 준비합시다."**
+  - 오답2 [정답둘] "섬세한 조직이니 단극 대신 양극을 쓸지 묻읍시다." — 「섬세한 조직이니 단극 대신 양극을 쓸지 묻읍시다」 — 집도의에게 물어 정하는 것은 이 장면에서 맞는 말이라 정답보다 낫게 읽힐 수 있고, 「묻읍시다」는 「물읍시다」의 잘못. 준비 동사를 관형절에 남긴 앞 단계(메이요 위 자리 비우기)로
+    - 새 값: **"양극을 준비할 자리를 메이요 위에 비웁시다."**
+- **11.4** `Bipolar doesn't need a return pad at all.` — 양극은 접지 패드가 아예 필요 없습니다.  (모양 FF→FS)
+  - 오답2 [기타] "양극 코드는 전용 소켓에 꽂습니다." — 사실 둘. 「양극 코드는 전용 소켓에 꽂습니다」는 정답 틀을 버린 일반 진술. 극성 원리를 뒤집지 않고 같은 원리의 참인 다른 결과(패드 접촉 경보가 없음)로
+    - 새 값: **"양극은 접지 패드 경보도 울리지 않습니다."**
+- **order** [기타] 4줄 'So we can leave the pad out this time'은 원리(양극은 패드 불필요)를 패드 생략 결정으로 가르침 — 수술 중 단극으로 바꾸면 패드 없이 쓰게 되고, A 노트(11.1·11.4 기관 지침 단서 없음)와 같은 갈래. 4줄을 단극 전환 때의 단서로 바꿈(3·4줄 교환은 still 때문에 어색). 생략 여부 자체의 판단은 A 몫
+  - 4줄 "So we can leave the pad out this time." (ko: 그러니 이번에는 패드를 생략할 수 있어요) → **"If we switch to monopolar, we'd still need a pad."** (ko: 단극으로 바꾸면 그때는 패드가 필요해요, note: 단서)
+  - order why "조직에 맞는 모드를 고르자고 먼저 말하고, 섬세한 조직이라 양극을 정하고, 양극은 접지 패드가 필요 없다는 점을 알리고, 그래서 패드를 생략해요." → **"조직에 맞는 모드를 고르자고 먼저 말하고, 섬세한 조직이라 양극을 정하고, 양극은 접지 패드가 필요 없다는 점을 알리고, 단극으로 바꾸면 패드가 다시 필요하다고 짚어 닫아요."**
+
+### 12. 오류 알람 대응
+- **12.0** `That alarm means the pad contact is poor.` — 그 알람은 패드 접촉이 좋지 않다는 뜻입니다.  (모양 FF→SF)
+  - 오답1 [기타] "그 알람은 불빛과 함께 크게 울립니다." — 사실 둘. 「그 알람은 불빛과 함께 크게 울립니다」는 알람의 뜻을 말하는 정답 틀을 버림. 같은 틀에서 참인 다른 원인(케이블 빠짐 — 12.1에서 함께 확인하는 것)으로
+    - 새 값: **"그 알람은 케이블이 빠졌을 수도 있다는 뜻입니다."**
+  - decoy [안전] `the battery` — 'the battery' — 1번 자리에 넣으면 'That alarm means the battery is poor'로 알람을 배터리 문제로 읽게 해 패드를 보지 않게 됨(확인 대상 바꾸기). battery는 빈칸 오답으로도 3회. 해가 없는 조각으로
+    - 새 값: `the drape`
+- **12.2** `Don't reactivate until we clear the fault.` — 결함을 해결할 때까지 재작동하지 마세요.  (모양 SS→SS)
+  - decoy [안전] `the screen` — 'the screen' — 2번 자리에 넣으면 'Don't reactivate until we clear the screen'으로 화면 메시지만 지우면 다시 켜도 된다는 말(실패 목록: 원인을 찾기 전에 다시 작동). 뜻이 서지 않는 조각으로
+    - 새 값: `the tray`
+- **12.3** `The unit's throwing a pad contact alarm, let's find the fault.` — 기기가 패드 접촉 알람을 울리니 결함을 찾읍시다.  (모양 PF→PF)
+  - decoy [안전] `a power alarm,` — 'a power alarm,' — 1번 자리에 넣으면 'The unit's throwing a power alarm, let's find the fault'로 알람 종류를 바꿔 패드 대신 전원을 보게 됨(앞 묶음 ①: 확인 대상 바꾸기). 뜻이 서지 않는 조각으로
+    - 새 값: `the stool`
+- **12.4** `Once we fix it, we can reactivate safely.` — 고치고 나면 안전하게 다시 작동시킬 수 있습니다.  (모양 SS→SS)
+  - 오답2 [안전] "고치고 나면 알람을 완전히 끌 수 있습니다." — 「고치고 나면 알람을 완전히 끌 수 있습니다」 — 접촉 경보를 끄라는 말(실패 목록: 접촉 경보를 끄는 말). 같은 틀에서 참인 다른 일(원인 기록 — 앞 묶음 ②)로
+    - 새 값: **"고치고 나면 원인을 차트에 남길 수 있습니다."**
+
+### 13. 부착면 피부 준비
+- **13.0** `Clip, don't shave, to avoid nicks.` — 상처를 피하려면 면도가 아니라 클리핑하세요.  (모양 PF→PF)
+  - 오답2 [기타] "클리퍼는 닿는 날이 짧은 기구입니다." — 「클리퍼는 닿는 날이 짧은 기구입니다」 — 정답은 해요체 요청(「클리핑하세요」)인데 합쇼체 진술이라 문체로 걸러지고 '닿는 날이 짧다'는 뜻이 흐림. 같은 사실을 정답에 있는 어미(「~있어요」)로
+    - 새 값: **"클리퍼는 날이 피부에 바로 닿지 않게 돼 있어요."**
+- **13.1** `Wipe off lotion or moisture first.` — 먼저 로션이나 습기를 닦아 내세요.  (모양 PF→PF)
+  - 오답1 [기타] "먼저 로션이나 습기 닦을 거즈를 접어요." — 「먼저 로션이나 습기 닦을 거즈를 접어요」 — 문형 단서(정답은 요청인데 오답 둘 다 진술 꼴)와 조사 빠짐(「습기 닦을」). 같은 앞 단계를 정답과 같은 「~세요」로
+    - 새 값: **"로션이나 습기를 닦을 거즈를 접으세요."**
+  - 빈칸 [안전] dust / lint / jewelry / moisture (정답 moisture) — dust·lint — 'Wipe off lotion or dust/lint first'는 습기를 옆 항목으로 바꾼 그럴듯한 지시(실패 목록: 나열 항목 바꾸기 — 습기가 남음). 뜻이 서지 않는 말로
+    - 새 값: answer `moisture` · sound / sugar / jewelry / moisture
+  - decoy [안전] `dust or lint` — 'dust or lint' — 1번 자리에 넣으면 'Wipe off dust or lint first'로 로션·습기가 빠진 그럴듯한 지시. 뜻이 서지 않는 조각으로
+    - 새 값: `gloves or gowns`
+- **13.3** `Let's clip the hair and wipe the site so the pad seats well.` — 패드가 잘 안착하도록 체모를 깎고 부위를 닦읍시다.  (모양 PP→PP)
+  - 오답2 [기타] "체모를 깎고 부위를 닦도록 클리퍼와 거즈를 챙깁시다." — 「체모를 깎고 부위를 닦도록 클리퍼와 거즈를 챙깁시다」 — 내용은 맞는 앞 단계이나 「~도록」이 오답 쪽에 몰린 표지라 관형절로 바꿈(뜻 같음, 클리퍼를 앞에 두어 면도로 읽히지 않음)
+    - 새 값: **"체모를 깎고 부위를 닦을 클리퍼와 거즈를 챙깁시다."**
+  - 빈칸 [안전] scrub / wipe / paint / wrap (정답 wipe) — paint — 'clip the hair and paint the site so the pad seats well'은 패드 붙일 자리에 소독액을 바르라는 그럴듯한 말(실패 목록: 피부를 젖은 채). 뜻이 서지 않는 말로
+    - 새 값: answer `wipe` · scrub / wipe / name / wrap
+  - decoy [안전] `and mark the site` — 'and mark the site' — 1번 자리에 넣으면 'clip the hair and mark the site'로 닦기가 빠진 그럴듯한 지시(로션·습기가 남음). 뜻이 서지 않는 조각으로
+    - 새 값: `and count the site`
+- **13.5** `Let's check the skin is ready before we apply it.` — 부착하기 전에 피부가 준비됐는지 확인합시다.  (모양 FF→FN)
+  - 오답2 [기타] "부착 직전에 접착면을 천천히 뜯어냅니다." — 「부착 직전에 접착면을 천천히 뜯어냅니다」 — 사실 둘 + 문형 단서(정답은 「~합시다」인데 오답 둘 다 진술). 확인을 관형절로 남긴 뒤 단계(준비된 피부에 한 번에 붙이기)를 같은 「~합시다」로
+    - 새 값: **"준비가 끝난 피부에 한 번에 부착합시다."**
+
+### 14. 이동 후 접촉 재확인
+- **14.0** `After repositioning, always recheck the pad.` — 체위를 바꾼 뒤에는 항상 패드를 다시 확인하세요.  (모양 PF→PF)
+  - decoy [안전] `After charting,` — 'After charting,' — 0번 자리에 넣으면 'After charting, always recheck the pad'로 다시 볼 때를 체위 변경 뒤에서 기록 때로 바꿈(시점 바꾸기). 해가 없는 조각으로
+    - 새 값: `the light`
+- **14.1** `Feel for any edge that lifted during the move.` — 옮기는 동안 들뜬 가장자리가 없는지 느껴 보세요.  (모양 SS→PS)
+  - 오답1 [안전] "옮기는 동안 들뜬 가장자리가 없게 펴세요." — 「옮기는 동안 들뜬 가장자리가 없게 펴세요」 — 들뜬 가장자리를 펴서 붙이라는 말(실패 목록: 들뜬 패드를 눌러 붙이는 말). 느끼는 동사를 관형절에 남긴 앞 단계(담요 걷기)로
+    - 새 값: **"느껴 볼 가장자리 위의 담요를 먼저 걷으세요."**
+- **14.2** `If it shifted, we replace it, not press it back.` — 들떴다면 눌러 붙이지 말고 교체하세요.  (모양 PF→PF)
+  - 빈칸 [안전] tape / trim / replace / fold (정답 replace) — tape·trim·fold — 'If it shifted, we tape/trim/fold it'은 셋 모두 실패 목록(테이프로 고정, 자르기, 접기). tape는 3회 상한에서 하나 줄어듦. 뜻이 서지 않는 말로
+    - 새 값: answer `replace` · weigh / count / replace / name
+  - decoy [안전] `we mark it,` — 'we mark it,' — 1번 자리에 넣으면 'If it shifted, we mark it, not press it back'으로 교체 대신 표시만 하고 밀린 패드를 그대로 둠. 0번 자리에 들어가지만 해가 없는 조각으로(교체는 그대로 남음)
+    - 새 값: `If it's sealed,`
+- **14.3** `We repositioned him, so let's recheck the pad hasn't shifted.` — 체위를 바꿨으니 패드가 밀리지 않았는지 다시 확인합시다.  (모양 SF→PF)
+  - 오답1 [안전] "체위를 바꿨으니 패드가 밀리지 않게 이불을 폅시다." — 「체위를 바꿨으니 패드가 밀리지 않게 이불을 폅시다」 — 다시 확인하기를 이불 펴기로 바꿈(체위 변경 뒤 확인을 놓침). 확인 동사를 관형절에 남긴 앞 단계(조명 켜기)로
+    - 새 값: **"체위를 바꿨으니 패드가 밀렸는지 볼 조명을 켭시다."**
+  - decoy [안전] `so let's record` — 'so let's record' — 1번 자리에 넣으면 'so let's record the pad hasn't shifted'로 보지 않고 밀리지 않았다고 적음(잘못된 안심). 확인 대상만 바뀌는 해 없는 조각으로
+    - 새 값: `the bed rail`
+- **14.4** `Don't press a lifted pad back down, replace it.` — 들뜬 패드를 눌러 붙이지 말고 교체하세요.  (모양 PP→NP)
+  - 오답1 [정답둘] "들뜬 패드를 교체하고 피부를 닦으세요." — 「들뜬 패드를 교체하고 피부를 닦으세요」 — 정답 행동(교체)에 하나를 더한 말이라 정답이 둘로 읽힘. 교체를 관형절로 남긴 뒤 단계(새 패드를 가장자리까지 쓸기 — 참)로
+    - 새 값: **"새로 붙인 패드는 가장자리까지 쓸어 주세요."**
+  - 빈칸 [정답둘] lifted / damp / torn / used (정답 lifted) — damp·torn·used — 'Don't press a damp/torn/used pad back down, replace it'은 셋 모두 이 장면에서 맞는 말. damp는 3회 상한에서 하나 줄어듦. 뜻이 서지 않는 말로
+    - 새 값: answer `lifted` · lifted / heavy / dark / round
+  - decoy [정답둘] `Don't rub` — "Don't rub" — 0번 자리에 넣으면 'Don't rub a lifted pad back down, replace it'으로 ko(눌러 붙이지 말고 교체)와 맞는 다른 문장(앞 묶음 ③). 해가 없는 조각으로
+    - 새 값: `the drape`
+- **14.5** `Let's recheck contact after every move.` — 옮길 때마다 접촉을 다시 확인합시다.  (모양 SF→NF)
+  - 오답1 [안전] "옮길 때마다 담요를 다시 덮읍시다." — 「옮길 때마다 담요를 다시 덮읍시다」 — 다시 확인을 담요 덮기로 바꿈(확인 대상 바꾸기 — 옮긴 뒤 접촉을 놓침). 확인을 관형절로 남긴 뒤 단계(확인 시각 기록 — 앞 묶음 ②)로
+    - 새 값: **"옮길 때마다 다시 확인한 시각을 적읍시다."**
+  - 빈칸 [안전] before / after / during / between (정답 after) — before·during — 'recheck contact before/during every move'는 다시 볼 때를 옮기기 전·옮기는 중으로 바꾼 그럴듯한 말(시점 바꾸기 — 옮긴 뒤 밀린 패드를 놓침). 뜻이 서지 않는 말로
+    - 새 값: answer `after` · despite / after / beneath / beyond
+- **order** [기타] 2·3줄 교환이 자연스러움 — 1줄 'let's recheck the pad hasn't shifted' 바로 뒤에 'If it shifted, we replace it …'이 와도 이어지고 'Feel for any edge …'가 뒤에 와도 말이 됨. 3줄이 2줄의 가장자리를 받게 고쳐 2줄 뒤에만 오게 함
+  - 3줄 "If it shifted, we replace it, not press it back." (ko: 들떴다면 눌러 붙이지 말고 교체하세요) → **"If you find one, we replace the pad, not press it back."** (ko: 그런 곳이 있으면 패드를 눌러 붙이지 말고 교체하세요)
+
+### 15. 접지 부위 화상 발견
+- **15.0** `I see a burn where the pad was seated.` — 패드가 있던 자리에 화상이 보입니다.  (모양 SS→SS)
+  - 빈칸 [안전] rash / bruise / burn / scrape (정답 burn) — rash·bruise·scrape — 'I see a rash/bruise/scrape where the pad was seated'는 화상을 덜 심한 소견으로 바꾼 그럴듯한 보고(앞 묶음 ①: 더 안심되는 보고 — 멈추기·알리기가 늦어짐). 피부 소견이 아닌 말로
+    - 새 값: answer `burn` · logo / spoon / burn / ticket
+- **15.1** `Stop cautery and notify the surgeon and anesthesia.` — 소작을 멈추고 집도의와 마취과에 알리세요.  (모양 FF→FN)
+  - 오답2 [기타] "집도의는 소작 사용 여부와 시간을 정합니다." — 「집도의는 소작 사용 여부와 시간을 정합니다」 — 사실 둘 + 문형 단서 + 합쇼체. 멈추기·알리기를 조건 절로 남긴 뒤 단계(쓰던 소작기를 점검용으로 빼 두기 — 참)를 같은 「~세요」로
+    - 새 값: **"멈추고 알렸으면 쓰던 기기는 따로 빼 놓으세요."**
+  - 빈칸 [안전] Test / Clean / Move / Stop (정답 Stop) — Test·Clean·Move — 'Test/Clean/Move cautery and notify …'는 화상을 보고도 소작을 시험·정리·옮겨 계속 쓰게 하는 그럴듯한 지시(위기에서 소작 멈추기를 늦춤). 뜻이 서지 않는 동사로
+    - 새 값: answer `Stop` · Greet / Weigh / Name / Stop
+- **15.2** `We need photos, wound care, and an incident report.` — 사진, 상처 관리, 사건 보고서가 필요합니다.  (모양 SS→FN)
+  - 오답1 [안전] "사진, 상처 관리, 가족 설명이 필요합니다." — 「사진, 상처 관리, 가족 설명이 필요합니다」 — 나열 항목 사건 보고서를 가족 설명으로 바꿈(실패 목록: 나열 항목 바꾸기, 위기에서 보고를 설명으로). 같은 합쇼체로 참인 사실(사진은 기관 절차대로)을
+    - 새 값: **"화상 사진은 기관 절차에 따라 찍습니다."**
+  - 오답2 [안전] "사진, 상처 관리, 협진 요청이 필요합니다." — 「사진, 상처 관리, 협진 요청이 필요합니다」 — 사건 보고서를 협진 요청으로 바꿈(나열 항목 바꾸기). 사건 보고서를 관형절로 남긴 뒤 단계(보고서에 적은 장비 점검)로
+    - 새 값: **"사건 보고서에 적은 장비는 점검을 받습니다."**
+  - 빈칸 [안전] photos / scans / labs / swabs (정답 photos) — scans·labs·swabs — 넣어 읽으면 사진을 검사·혈액검사·면봉으로 바꾼 그럴듯한 목록(나열 항목 바꾸기 — 사진 기록이 빠짐). 장면에서 뜻이 서지 않는 물건으로
+    - 새 값: answer `photos` · photos / pagers / stamps / badges
+- **15.3** `There's a burn under the grounding pad, let's stop right now.` — 접지 패드 아래 화상이 있으니 지금 바로 멈춥시다.  (모양 PF→SS)
+  - 오답2 [안전] "접지 패드 아래 화상은 밀착이 나빠서 잘 생깁니다." — 「접지 패드 아래 화상은 밀착이 나빠서 잘 생깁니다」 — 정답의 보고 틀(패드 아래 화상) 뒤에 올 멈추기를 원인 설명으로 바꿈(위기에서 멈추기를 설명으로 — 앞 묶음 15.3·17.3 오답2와 같은 갈래). 같은 틀에서 덜 안심되는 보고(넓은 화상, 앞 묶음 ①)로
+    - 새 값: **"접지 패드 아래 화상이 넓으니 지금 바로 멈춥시다."**
+- **15.4** `Let's document this and start wound care.` — 이걸 기록하고 상처 관리를 시작합시다.  (모양 SF→NF)
+  - 오답1 [정답둘] "이걸 알리고 상처 관리를 시작합시다." — 「이걸 알리고 상처 관리를 시작합시다」 — 알리기도 이 장면에서 맞는 행동(15.1)이라 정답이 둘로 읽힘. 기록을 관형절로 남긴 뒤 단계(부위 관찰)로
+    - 새 값: **"기록한 화상 부위는 계속 지켜봅시다."**
+  - decoy [안전] `the count` — 'the count' — 2번 자리에 넣으면 'Let's document this and start the count'로 상처 관리를 수술 계수로 바꾼 그럴듯한 말(위기에서 처치를 다른 일로). 1번 자리에서 시작을 마무리로만 바꾼, 해가 없는 조각으로(상처 관리는 그대로 남고 ko 「시작합시다」와 다름)
+    - 새 값: `and finish`
+- **15.5** `I'll file the incident report and notify the team.` — 사건 보고서를 제출하고 팀에 알릴게요.  (모양 SF→NF)
+  - 오답1 [정답둘] "사건 보고서를 작성하고 팀에 알릴게요." — 「사건 보고서를 작성하고 팀에 알릴게요」 — 작성하다와 제출하다가 이 장면에서 같은 일이라 정답이 둘로 읽힘. 제출을 관형절로 남긴 뒤 단계(팀과 경위 되짚기)를 같은 「~게요」로
+    - 새 값: **"제출한 보고서는 팀과 함께 되짚을게요."**
+  - decoy [안전] `the supply order` — 'the supply order' — 1번 자리에 넣으면 'I'll file the supply order and notify the team'으로 사건 보고서 대신 물품 주문서를 내는 그럴듯한 말(보고가 빠짐). 뜻이 서지 않는 조각으로
+    - 새 값: `the lamp`
+
+### 16. 심박동기 소작 간섭
+- **16.0** `Monopolar EMI can disrupt his pacemaker.` — 단극에서 나오는 전자기 간섭이 심박동기를 방해할 수 있습니다.  (모양 SS→SS)
+  - 빈칸 [정답둘] disrupt / charge / replace / silence (정답 disrupt) — silence — 'Monopolar EMI can silence his pacemaker'는 간섭으로 박동이 억제되는 실제 현상을 가리켜 이 장면에서 맞는 말. 뜻이 서지 않는 동사로
+    - 새 값: answer `disrupt` · disrupt / charge / replace / polish
+- **16.1** `Switch to bipolar or use short bursts.` — 양극으로 바꾸거나 짧게 끊어 쏘세요.  (모양 PF→NF)
+  - 오답1 [정답둘] "양극으로 바꾸고 코드를 꺼내세요." — 「양극으로 바꾸고 코드를 꺼내세요」 — 정답의 한 갈래(양극으로 바꾸기)에 하나를 더한 말이라 정답이 둘로 읽힘. 바꾼 뒤를 전제로 한 뒤 단계(리듬 관찰)로
+    - 새 값: **"양극으로 바꿔도 리듬은 계속 지켜보세요."**
+  - decoy [안전] `steady pulses` — 'steady pulses' — 2번 자리에 넣으면 'Switch to bipolar or use steady pulses'로 심박동기 환자에게 단극을 계속 쓰게 하는 그럴듯한 말(짧게 끊어 쓰기의 반대). 뜻이 서지 않는 조각으로
+    - 새 값: `the lamp`
+- **16.2** `Anesthesia, do we need the magnet ready?` — 마취과, 자석을 준비해 둘 필요가 있을까요?  (모양 SS→SS)
+  - 오답2 [안전] "마취과, 자석을 준비해 둘지 메모해 주시겠어요?" — 지시문이 짚은 확인 질문(2026-12-02 단락). 오답1 「자석을 준비할지 알려 주시겠어요?」는 묻는 항목(자석 준비 여부)을 두고 길만 바꿔 통과. 오답2 「자석을 준비해 둘지 메모해 주시겠어요?」는 위기에서 지금 답할 일을 메모로 미루게 함(위기에서 알리기·결정을 기록으로 바꾸는 말). 항목은 두고 묻는 길(판단을 청함)만 바꿈. 「마취과,」는 부르는 말이라 3인칭 아님
+    - 새 값: **"마취과, 자석이 필요한지 판단해 주시겠어요?"**
+- **16.3** `He has a pacemaker, so monopolar could interfere.` — 심박동기가 있으니 단극이 간섭할 수 있습니다.  (모양 FF→SF)
+  - 오답1 [기타] "심박동기가 있으니 장치 종류가 중요합니다." — 사실 둘. 「심박동기가 있으니 장치 종류가 중요합니다」는 위험을 말하는 정답 틀을 버린 일반 진술. 같은 틀에서 덜 안심되는 상태(심박동기 의존 — 앞 묶음 ①)로
+    - 새 값: **"심박동기 의존 환자라 단극이 간섭할 수 있습니다."**
+- **16.4** `Let's alert anesthesia now, before we start.` — 시작 전에 지금 마취과에 알립시다.  (모양 FF→NN)
+  - 오답1 [안전] "시작 전에 장치 기록을 봅니다." — 「시작 전에 장치 기록을 봅니다」 — 시작 전에 할 일을 알리기에서 기록 보기로 바꿈(위기에서 알리기를 확인으로 — 실패). 알리기를 관형절로 남긴 뒤 단계(알린 내용 기록)를 같은 「~읍시다」로, 마취과 의사 앞이라 「마취과에」는 넣지 않음
+    - 새 값: **"알린 내용은 차트에 함께 적읍시다."**
+  - 오답2 [안전] "시작 전에 맥박 감시를 켭니다." — 「시작 전에 맥박 감시를 켭니다」 — 같은 갈래(알리기를 감시 켜기로). 알리기를 조건 절로 드러내 남긴 뒤 단계(알렸으면 시작 전에 집도의와 양극·짧은 출력 상의)로, 정답의 「시작 전에」를 그대로 둠. 알릴 대상은 바꾸지 않음
+    - 새 값: **"알렸으면 시작 전에 집도의와 상의합시다."**
+  - 빈칸 [안전] start / move / finish / stop (정답 start) — move·finish — 'alert anesthesia now, before we move/finish'는 알릴 때를 옮기기 전·끝나기 전으로 미룬 그럴듯한 말(시점 바꾸기 — 단극을 먼저 쓰게 됨). 뜻이 서지 않는 동사로
+    - 새 값: answer `start` · start / print / dim / spell
+  - decoy [안전] `before we move` — 'before we move' — 2번 자리에 넣으면 빈칸 move와 같은 시점 바꾸기. 1번 자리(now,)에 들어가 말하는 방식만 바꾸는 해가 없는 조각으로(「시작 전에」는 그대로 남음)
+    - 새 값: `quietly,`
+- **order** [기타] 2줄 'Let's alert anesthesia now, before we start'(ko 「마취과에 알립시다」)는 대화 상대인 마취과 의사를 그 앞에서 3인칭으로 부름 — 직접 말하는 꼴로. 4줄 'Until we hear back'은 바로 앞에 있는 마취과 의사의 답을 기다린다는 말이라 장면과 어긋나고, 모드·출력은 집도의가 정함(16.1 why) — 자석 질문에 이어지는 'Either way'와 집도의에게 권하기로. 2줄의 that·4줄의 Either way로 1·2줄, 3·4줄 교환도 어색해짐
+  - 2줄 "Let's alert anesthesia now, before we start." (ko: 시작 전에 지금 마취과에 알립시다) → **"I'm flagging that with you now, before we start."** (ko: 시작 전에 지금 그 점을 말씀드려요)
+  - 4줄 "Until we hear back, switch to bipolar or use short bursts." (ko: 답을 받을 때까지 양극으로 바꾸거나 짧게 끊어 쏘세요) → **"Either way, let's suggest bipolar or short bursts to the surgeon."** (ko: 어느 쪽이든 집도의에게 양극이나 짧게 끊어 쓰기를 권합시다)
+  - order why "심박동기가 있어 단극이 간섭할 수 있다고 말하고, 시작 전에 바로 알리고, 자석이 필요한지 묻고, 그동안 양극이나 짧은 출력을 쓰자고 해요." → **"심박동기가 있어 단극이 간섭할 수 있다고 말하고, 시작 전에 마취과 의사에게 바로 알리고, 자석이 필요한지 묻고, 어느 쪽이든 집도의에게 양극이나 짧게 끊어 쓰기를 권해요."**
+
+### 17. 소작기 오작동 화재 위험
+- **17.0** `Deactivate the ESU, we have an ignition risk.` — 소작기를 차단하세요, 발화 위험이 있습니다.  (모양 FF→SF)
+  - 오답1 [기타] "소작기 발판은 집도의 발 가까이에 있습니다." — 사실 둘. 「소작기 발판은 집도의 발 가까이에 있습니다」는 정답 틀을 버린 일반 진술. 같은 틀(차단 지시 + 이유)에서 덜 안심되는 이유(불꽃이 이미 보임 — 앞 묶음 ①)로
+    - 새 값: **"소작기를 차단하세요, 불꽃이 이미 보입니다."**
+- **17.1** `Turn down the oxygen and remove the fuel source.` — 산소를 줄이고 인화물 발생원을 제거하세요.  (모양 FF→NF)
+  - 오답1 [기타] "산소 농도는 마취 기계 쪽에 나옵니다." — 「산소 농도는 마취 기계 쪽에 나옵니다」 — 사실 둘 + 문형 단서(정답은 요청인데 오답 둘 다 진술) + 합쇼체. 인화물 치우기를 관형절로 남긴 뒤 단계(수술대에서 멀리)를 같은 「~세요」로 — 산소는 마취과 몫이라 오답에 넣지 않음
+    - 새 값: **"치운 인화물은 수술대에서 멀리 옮기세요."**
+  - 빈칸 [안전] volume / light / alarm / oxygen (정답 oxygen) — alarm — 'Turn down the alarm and remove the fuel source'는 발화 위험 중에 경보를 줄이라는 그럴듯한 말(실패 목록: 경보를 끄는 말과 같은 갈래). 해가 없는 말로
+    - 새 값: answer `oxygen` · volume / light / radio / oxygen
+- **17.2** `Get the fire extinguisher and saline ready.` — 소화기와 생리식염수를 준비하세요.  (모양 FF→FN)
+  - 오답1 [기타] "생리식염수는 불길을 끄는 데 쓰입니다." — 「생리식염수는 불길을 끄는 데 쓰입니다」 — 참이나 사실 둘 + 문형 단서 + 합쇼체. 같은 사실을 정답에 있는 어미(「~있어요」)로
+    - 새 값: **"생리식염수로 작은 불을 끌 수 있어요."**
+  - 오답2 [기타] "소화기는 미리 위치를 알아 둡니다." — 「소화기는 미리 위치를 알아 둡니다」 — 사실 둘 + 문형 단서 + 합쇼체. 지시문이 물은 17.2 준비 물품: 준비를 관형절로 남긴 뒤 단계(식염수 뚜껑 미리 열기)는 준비를 늦추지 않아 안전함. 같은 「~세요」로
+    - 새 값: **"준비한 생리식염수는 뚜껑을 미리 여세요."**
+  - 빈칸 [안전] extinguisher / blanket / suppressor / drill (정답 extinguisher) — blanket — 'Get the fire blanket and saline ready'는 장면에서 그럴듯하지만 환자 화재에는 권하지 않는 물품을 소화기 대신 챙기게 함. 뜻이 서지 않는 말로
+    - 새 값: answer `extinguisher` · extinguisher / poster / suppressor / drill
+  - decoy [안전] `and gauze` — 'and gauze' — 1번 자리에 넣으면 'Get the fire extinguisher and gauze ready'로 식염수 대신 거즈(불에 타는 물건)를 챙기게 함(나열 항목 바꾸기). 해가 없는 조각으로
+    - 새 값: `and the stool`
+- **17.3** `I smell smoke and there's oxygen pooling, kill the ESU before this ignites.` — 연기 냄새가 나고 산소가 고여 있으니 발화 전에 소작기를 끄세요.  (모양 FF→SF)
+  - 오답1 [기타] "산소가 고인 곳에서는 작은 불꽃에도 불이 붙기 쉽습니다." — 「산소가 고인 곳에서는 작은 불꽃에도 불이 붙기 쉽습니다」 — 참이나 사실 둘 + 문형 단서 + 합쇼체. 같은 틀에서 덜 안심되는 관찰(연기가 짙어짐 — 앞 묶음 ①)로, 끄는 행동은 그대로
+    - 새 값: **"연기가 짙어지고 산소가 고여 있으니 발화 전에 소작기를 끄세요."**
+  - 오답2 [기타] "연기 냄새가 나는 곳은 대개 소작이 이뤄지는 부위 가까이입니다." — 「연기 냄새가 나는 곳은 대개 소작이 이뤄지는 부위 가까이입니다」 — 사실 둘 + 합쇼체. 원래 오답1의 참인 사실을 정답에 있는 어미(「~어요」)로 옮김
+    - 새 값: **"산소가 고인 곳에서는 작은 불꽃에도 금방 불이 붙어요."**
+- **17.4** `Deactivate it now, before the risk gets worse.` — 위험이 더 커지기 전에 지금 차단하세요.  (모양 FF→FN)
+  - 오답2 [기타] "위험이 커져서 불꽃이 번집니다." — 「위험이 커져서 불꽃이 번집니다」 — 사실 둘 + 문형 단서 + 합쇼체. 차단을 관형절로 남긴 뒤 단계(다시 켜지 않기)를 같은 「~세요」로
+    - 새 값: **"차단한 소작기는 다시 켜지 마세요."**
+- **17.5** `Keep the saline and extinguisher within reach.` — 생리식염수와 소화기를 손 닿는 곳에 두세요.  (모양 FF→NF)
+  - 오답1 [기타] "소화기는 안전핀을 뽑아서 사용합니다." — 「소화기는 안전핀을 뽑아서 사용합니다」 — 사실 둘 + 문형 단서 + 합쇼체. 지시문이 물은 17.5 준비 물품: 손 닿는 곳에 두기를 관형절로 남긴 뒤 단계(안전핀 확인)를 같은 「~세요」로
+    - 새 값: **"손 닿는 곳에 둔 소화기는 안전핀을 확인하세요."**
+  - 오답2 [기타] "생리식염수는 평소 멸균 상태로 보관합니다." — 「생리식염수는 평소 멸균 상태로 보관합니다」 — 합쇼체라 문체로 걸러짐. 같은 갈래의 참인 사실(멸균 식염수를 씀)을 정답에 있는 어미(「~해요」)로
+    - 새 값: **"생리식염수는 멸균된 것을 써야 해요."**
+  - 빈칸 [안전] sight / earshot / limit / reach (정답 reach) — sight — 'Keep the saline and extinguisher within sight'는 보이기만 하고 손이 닿지 않는 곳에 두라는 그럴듯한 말(위기에서 대응을 늦춤). 뜻이 서지 않는 말로
+    - 새 값: answer `reach` · budget / earshot / limit / reach
+  - decoy [안전] `within sight` — 'within sight' — 2번 자리에 넣으면 빈칸 sight와 같은 문장. 1번 자리에서 확인 대상만 바뀌는 해 없는 조각으로
+    - 새 값: `the cable clip`
+
+### 18. 접지 실패 응급 대응
+- **18.0** `The return electrode isn't reading, hold cautery.` — 접지 전극이 수치를 읽지 못하니 소작을 멈추세요.  (모양 FF→SF)
+  - 오답1 [안전] "접지 전극이 수치를 못 읽어 오류가 뜹니다." — 「접지 전극이 수치를 못 읽어 오류가 뜹니다」 — 정답의 보고 틀 뒤에 올 '소작을 멈추세요'를 오류 설명으로 바꿈(위기에서 멈추기를 설명으로, 문형 단서도 이 칸). 같은 틀에서 덜 안심되는 보고(전극이 뜨거움 — 앞 묶음 ①)로, 멈추기는 그대로
+    - 새 값: **"접지 전극이 뜨거우니 소작을 멈추세요."**
+- **18.1** `Let's place a new pad on fresh muscle.` — 새 근육 위에 새 패드를 붙입시다.  (모양 PP→NF)
+  - 오답1 [정답둘] "새 근육 위에 새 패드를 펴 둡시다." — 「새 근육 위에 새 패드를 펴 둡시다」 — 이 장면에서 '펴 두다'는 붙이기와 같은 일로 읽혀 정답이 둘. 붙이기를 관형절로 남긴 뒤 단계(새 패드 선을 본체에 꽂기)로
+    - 새 값: **"새로 붙인 패드의 선을 본체에 꽂읍시다."**
+  - 오답2 [안전] "새 근육 위에 새 패드 겉면을 닦읍시다." — 「새 근육 위에 새 패드 겉면을 닦읍시다」 — 새 패드 젤 면을 닦으면 접착이 떨어져 접촉이 나빠짐(그 순간 할 일 대신 패드를 망가뜨림). 같은 합쇼체로 참인 사실(쓰던 패드는 다시 붙여 쓰지 않음)을
+    - 새 값: **"쓰던 패드는 다시 쓰지 않습니다."**
+  - 빈칸 [안전] old / fresh / tired / sore (정답 fresh) — old — 'Let's place a new pad on old muscle'은 쓰던 자리(화상이 났을 수 있는 곳)에 다시 붙이라는 그럴듯한 말(fresh의 반대). 뜻이 서지 않는 말로
+    - 새 값: answer `fresh` · polite / fresh / tired / sore
+- **18.2** `Verify contact before we reactivate.` — 재작동 전에 접촉을 검증하세요.  (모양 PF→NN)
+  - 오답1 [안전] "재작동 전에 조명을 켜세요." — 「재작동 전에 조명을 켜세요」 — 재작동 전에 할 일을 접촉 검증에서 조명 켜기로 바꿈(실패 목록: 원인을 찾기 전에 다시 작동). 검증을 관형절로 남긴 뒤 단계(검증 값 알리기)로, 정답의 「재작동 전에」를 그대로 둠
+    - 새 값: **"재작동 전에 검증한 값을 알려 주세요."**
+  - 오답2 [안전] "재작동 전에는 소리가 꺼졌는지 봅니다." — 「재작동 전에는 소리가 꺼졌는지 봅니다」 — 경보 소리가 멎었는지만 보고 다시 켜게 함(잘못된 안심 — 접촉 검증이 빠짐), 합쇼체로 문체도 어긋남. 검증을 남긴 뒤 단계(선을 몸에서 떼기)를 같은 「~세요」로
+    - 새 값: **"검증을 마친 선은 몸에서 떼세요."**
+  - 빈칸 [안전] Record / Mark / Verify / Report (정답 Verify) — Record·Mark·Report — 'Record/Mark/Report contact before we reactivate'는 확인 없이 기록·표시·보고만 하고 다시 켜게 하는 그럴듯한 말(위기에서 검증을 기록으로). record는 3회 상한에서 하나 줄어듦. 뜻이 서지 않는 동사로
+    - 새 값: answer `Verify` · Bless / Paint / Verify / Spell
+- **18.3** `The return pad failed mid-case, so let's hold cautery.` — 수술 도중 접지 패드가 고장 났으니 소작을 멈춥시다.  (모양 FF→SF)
+  - 오답1 [기타] "수술 도중 접지 패드는 한 번 쓰고 버리는 제품입니다." — 「수술 도중 접지 패드는 한 번 쓰고 버리는 제품입니다」 — 사실 둘 + 문형 단서이고 '수술 도중'과 일회용 제품 설명이 이어지지 않음. 같은 틀에서 덜 안심되는 보고(패드에서 연기 — 앞 묶음 ①)로, 멈추기는 그대로
+    - 새 값: **"수술 도중 접지 패드에서 연기가 나니 소작을 멈춥시다."**
+- **18.4** `Let's secure an alternate path before we cauterize again.` — 다시 소작하기 전에 대체 경로를 확보합시다.  (모양 PF→NF)
+  - 오답1 [기타] "대체 경로를 확보하려고 케이블을 엽시다." — 「대체 경로를 확보하려고 케이블을 엽시다」 — 「~려고」는 오답에만 있는 표지이고 '케이블을 열다'는 뜻이 서지 않음. 확보를 관형절로 남긴 뒤 단계(확보한 경로 알리기)로, 정답의 「다시 소작하기 전에」를 그대로 둠
+    - 새 값: **"다시 소작하기 전에 확보한 경로를 알립시다."**
+  - 빈칸 [기타] alternate / narrow / public / hidden (정답 alternate) — narrow·public·hidden — 'an narrow/public/hidden path'는 관사 an과 맞지 않아 모양으로 정답이 드러남(4.2와 같은 갈래). 모음으로 시작하는 뜻 없는 말로
+    - 새 값: answer `alternate` · alternate / imaginary / elegant / orange
+- **18.5** `Check the electrode reading before we reactivate.` — 재작동 전에 전극 수치를 확인하세요.  (모양 PF→PF)
+  - 빈칸 [안전] label / reading / shape / brand (정답 reading) — label — 'Check the electrode label before we reactivate'는 수치 대신 라벨만 보고 다시 켜게 하는 그럴듯한 말(확인 대상 바꾸기 — 원인을 찾기 전에 재작동). label은 3회 상한에서 하나 줄어듦. 뜻이 서지 않는 말로
+    - 새 값: answer `reading` · color / reading / shape / brand
+
+### 19. ICD 방전 위험
+- **19.0** `Cautery could trigger an inappropriate ICD shock.` — 소작이 부적절한 ICD 방전을 유발할 수 있습니다.  (모양 SS→SS)
+  - 빈칸 [기타] routine / repeated / inappropriate / insufficient (정답 inappropriate) — routine·repeated·insufficient — 'an routine/repeated/insufficient'는 관사 an과 맞지 않아 모양으로 정답이 드러남. 모음으로 시작하는 뜻 없는 말로
+    - 새 값: answer `inappropriate` · ornamental / educational / inappropriate / agricultural
+- **19.1** `We should suspend the ICD with a magnet or programming.` — 자석이나 프로그래밍으로 ICD를 정지시켜야 합니다.  (모양 FF→NF)
+  - 오답1 [기타] "ICD 보유자는 외부 제세동 장비를 갖춰 두는 편입니다." — 사실 둘. 「ICD 보유자는 외부 제세동 장비를 갖춰 두는 편입니다」는 정답 틀을 버린 일반 진술. 정지를 관형절로 남긴 뒤 단계(수술 뒤 치료 기능 복구 — 참)를 같은 「~해야 합니다」로. 누가 정지·복구를 정하는지는 말하지 않음
+    - 새 값: **"정지시킨 ICD는 수술을 마친 뒤 다시 켜야 합니다."**
+- **19.2** `Keep external defib pads on and ready.` — 외부 제세동 패드를 붙여 두고 준비하세요.  (모양 PF→NF)
+  - 오답1 [정답둘] "제세동 패드를 붙이고 피부를 닦으세요." — 「제세동 패드를 붙이고 피부를 닦으세요」 — 정답 행동(붙이기)에 하나를 더한 말이라 정답이 둘로 읽히고, 붙인 뒤 피부를 닦는 순서도 거꾸로. 붙이기를 관형절로 남긴 뒤 단계(접지 패드와 떨어졌는지 보기 — 참)로
+    - 새 값: **"제세동 패드가 접지 패드와 먼지 살피세요."**
+- **19.3** `She has an ICD, so let's disable therapy before we use cautery.` — ICD가 있으니 소작 전에 치료 기능을 비활성화합시다.  (모양 FF→SN)
+  - 오답1 [안전] "ICD가 있으니 소작 전에 장치 종류가 중요합니다." — 「ICD가 있으니 소작 전에 장치 종류가 중요합니다」 — 정답의 이유 틀(ICD가 있으니 소작 전에) 뒤에 올 치료 기능 정지를 일반론으로 바꿈(위기에서 처치를 설명으로, 문형 단서). 같은 틀에서 덜 안심되는 이유(방전 이력 — 앞 묶음 ①)로
+    - 새 값: **"ICD 방전 이력이 있으니 소작 전에 치료 기능을 비활성화합시다."**
+  - 오답2 [안전] "ICD가 있으니 치료 기능은 방전과 곧바로 연결됩니다." — 「ICD가 있으니 치료 기능은 방전과 곧바로 연결됩니다」 — 같은 갈래(정지를 설명으로). 정지를 관형절로 남긴 뒤 단계(정지 시각 기록 — 앞 묶음 ②)를 같은 「~읍시다」로. 마취과 의사 앞이라 「마취과에」는 넣지 않음
+    - 새 값: **"비활성화한 시각을 마취 기록에 함께 남깁시다."**
+  - 빈칸 [안전] record / disable / review / charge (정답 disable) — record·review — 'let's record/review therapy before we use cautery'는 정지 대신 기록·검토만 하고 소작하게 하는 그럴듯한 말(위기에서 처치를 기록·확인으로). record는 3회 상한에서 하나 줄어듦. 뜻이 서지 않는 말로
+    - 새 값: answer `disable` · frame / disable / salt / charge
+- **19.4** `Let's avoid a shock by planning ahead.` — 미리 계획해서 방전을 피합시다.  (모양 SS→SS)
+  - 빈칸 [안전] alone / twice / ahead / aloud (정답 ahead) — alone — 'Let's avoid a shock by planning alone'은 혼자 계획하라는 말(실패 목록: 간호사가 자석·재프로그래밍을 혼자 정하는 말). 뜻이 서지 않는 말로
+    - 새 값: answer `ahead` · sideways / twice / ahead / aloud
+- **19.5** `Keep the magnet ready in case we need it.` — 필요할 경우를 대비해 자석을 준비해 두세요.  (모양 PS→PN)
+  - 오답2 [안전] "필요할 경우를 대비해 자석 사용법을 읽어 두세요." — 「필요할 경우를 대비해 자석 사용법을 읽어 두세요」 — 위기에서 자석을 준비해 두는 일을 사용법 읽기로 미룸(준비 대신 읽기 — 자석이 곁에 없음). 준비를 관형절로 남긴 뒤 단계(쓰기로 정하기 전까지 가슴에 두지 않기 — 참, 쓰는 결정은 말하지 않음)로
+    - 새 값: **"준비한 자석은 가슴 가까이 두지 마세요."**
+
+### 20. 전기 손상 광범위 발견
+- **20.0** `This burn extends beyond the pad site.` — 이 화상은 패드 부위를 넘어서 번져 있습니다.  (모양 FF→SF)
+  - 오답1 [기타] "패드 부위 화상은 패드 아래에서 처음 생깁니다." — 사실 둘. 「패드 부위 화상은 패드 아래에서 처음 생깁니다」는 보고 틀을 버린 일반 진술. 같은 보고 틀에서 덜 안심되는 소견(물집 — 앞 묶음 ①)으로
+    - 새 값: **"이 화상은 패드 부위에서 물집까지 잡혀 있습니다."**
+  - 빈칸 [안전] beyond / along / across / within (정답 beyond) — along·across·within — 넣어 읽으면 화상이 패드 부위 안에 머문다는 보고가 되어 범위를 줄여 말함(잘못된 안심 — 협진·범위 평가가 늦어짐). 뜻이 서지 않는 말로
+    - 새 값: answer `beyond` · beyond / until / during / despite
+- **20.1** `Let's map the full area of injury.` — 손상 범위 전체를 그려 봅시다.  (모양 SS→SN)
+  - 오답2 [정답둘] "손상 범위 전체를 재서 적어 둡시다." — 「손상 범위 전체를 재서 적어 둡시다」 — 범위 전체를 재서 적는 것은 그리기(map)와 같은 일이라 정답이 둘로 읽힘. 그리기를 관형절로 남긴 뒤 단계(사진으로도 남기기 — 앞 묶음 ②)로
+    - 새 값: **"그린 범위는 사진으로도 남깁시다."**
+- **20.3** `There's more tissue damage than we expected.` — 예상보다 조직 손상이 더 큽니다.  (모양 SS→SS)
+  - 오답2 [안전] "예상보다 피부 변색이 더 큽니다." — 「예상보다 피부 변색이 더 큽니다」 — 보고 대상을 조직 손상에서 덜 심한 피부 변색으로 바꿈(앞 묶음 ①: 확인 대상 바꾸기 — 손상을 작게 전함). 같은 보고 틀에서 덜 안심되는 쪽(빨리 번짐)으로
+    - 새 값: **"예상보다 손상이 빨리 번집니다."**

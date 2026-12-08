@@ -1,0 +1,1818 @@
+
+######## S0 접지 패드 부착 | persona=Aiden Cross/신규 순회간호사/neutral acuity=routine
+   tagline: Place the grounding pad on clean, dry skin over good muscle mass. | brief: 접지판을 근육이 많은 깨끗한 부위에 부착하세요.
+   keyPhrases: ['Pick a spot with good muscle, like the thigh.', 'Skin needs to be clean and dry first.', 'Keep it close to the surgical site but not over bone.']
+[0.0] Pick a spot with good muscle, like the thigh.  || 허벅지처럼 근육이 좋은 자리를 고르세요. (18)  tag=부위 고르기 icon=pushpin  kind=vv
+     D1: 허벅지처럼 근육이 좋은 자리를 짚어 보세요. (19)
+     D2: 허벅지처럼 근육이 좋은 자리를 말하세요. (18)
+     why: Pick이 명령형이라 곧바로 행동을 말하고, like the thigh가 근육 좋은 자리의 예를 하나 들어 줘요.
+     B* Pick a spot with good [muscle], like the thigh.
+     B  Pick a spot with good [fat], like the thigh.
+     B  Pick a spot with good [bone], like the thigh.
+     B  Pick a spot with good [hair], like the thigh.
+     chunks: Pick a spot / with good muscle / , like / the thigh / .   decoy=<with good circulation>
+       ~0: WITH GOOD CIRCULATION with good muscle , like the thigh .
+       ~1: Pick a spot WITH GOOD CIRCULATION , like the thigh .
+       ~2: Pick a spot with good muscle WITH GOOD CIRCULATION the thigh .
+       ~3: Pick a spot with good muscle , like WITH GOOD CIRCULATION .
+[0.1] Skin needs to be clean and dry first.  || 피부는 먼저 깨끗하고 말라 있어야 합니다. (18)  tag=피부 준비 icon=bandage  kind=aa
+     D1: 패드를 붙일 자리의 털은 클리퍼로 자릅니다. (19)
+     D2: 젖은 피부에는 패드가 잘 붙지 않습니다. (17)
+     why: needs to be는 권하는 정도가 아니라 필수 조건이고, first가 패드를 붙이기 전이라는 순서를 알려 줘요.
+     B  Skin needs to be clean and [pink] first.
+     B* Skin needs to be clean and [dry] first.
+     B  Skin needs to be clean and [oily] first.
+     B  Skin needs to be clean and [cold] first.
+     chunks: Skin needs to be / clean and dry / first / .   decoy=<warm and soft>
+       ~0: WARM AND SOFT clean and dry first .
+       ~1: Skin needs to be WARM AND SOFT first .
+       ~2: Skin needs to be clean and dry WARM AND SOFT .
+[0.2] Keep it close to the surgical site but not over bone.  || 수술 부위 가까이에 두되 뼈 위는 피하세요. (18)  tag=금지 부위 icon=shield  kind=aa
+     D1: 뼈가 도드라진 곳을 손으로 짚으세요. (16)
+     D2: 수술 부위와 같은 쪽에 두되 뼈 위는 피하세요. (19)
+     why: but이 앞의 가까이 두기와 뒤의 뼈 위는 안 된다는 조건을 맞세워 한 문장에 담아요.
+     B  Keep it close to the surgical site but not over [trays].
+     B  Keep it close to the surgical site but not over [drapes].
+     B* Keep it close to the surgical site but not over [bone].
+     B  Keep it close to the surgical site but not over [poles].
+     chunks: Keep it close / to the surgical site / but not / over bone / .   decoy=<over the drapes>
+       ~0: OVER THE DRAPES to the surgical site but not over bone .
+       ~1: Keep it close OVER THE DRAPES but not over bone .
+       ~2: Keep it close to the surgical site OVER THE DRAPES over bone .
+       ~3: Keep it close to the surgical site but not OVER THE DRAPES .
+[0.3] Let's place the grounding pad here.  || 접지 패드를 여기에 붙일게요. (13)  tag=패드 부착 icon=pushpin  kind=pp
+     D1: 접지 패드를 여기서 꺼낼게요. (13)
+     D2: 접지 패드 겉면을 여기서 닦을게요. (15)
+     why: Let's place는 제안 꼴이라 동료와 함께 하자는 부드러운 말이고, here가 손으로 짚는 자리를 알려 줘요.
+     B  Let's [store] the grounding pad here.
+     B  Let's [hang] the grounding pad here.
+     B  Let's [return] the grounding pad here.
+     B* Let's [place] the grounding pad here.
+     chunks: Let's place / the grounding pad / here / .   decoy=<the cable clip>
+       ~0: THE CABLE CLIP the grounding pad here .
+       ~1: Let's place THE CABLE CLIP here .
+       ~2: Let's place the grounding pad THE CABLE CLIP .
+[0.4] The whole pad has to touch the skin.  || 패드 전체가 피부에 닿아야 해요. (14)  tag=밀착 기준 icon=check  kind=aa
+     D1: 일부만 닿은 패드는 열이 몰려요. (14)
+     D2: 붙일 패드의 젤이 마르지 않았는지 봐요. (17)
+     why: has to는 선택이 아니라 필수 조건이고, whole이 일부만 닿아서는 안 된다고 못 박아요.
+     B* The [whole] pad has to touch the skin.
+     B  The [wet] pad has to touch the skin.
+     B  The [small] pad has to touch the skin.
+     B  The [folded] pad has to touch the skin.
+     chunks: The whole pad / has to touch / the skin / .   decoy=<the gown>
+       ~0: THE GOWN has to touch the skin .
+       ~1: The whole pad THE GOWN the skin .
+       ~2: The whole pad has to touch THE GOWN .
+[0.5] Muscle carries the current well.  || 근육은 전류를 잘 전달합니다. (13)  tag=근육 이유 icon=bulb  kind=aa
+     D1: 근육은 전류를 잘 가둬 둡니다. (13)
+     D2: 근육은 전류를 한쪽으로만 보냅니다. (16)
+     why: Muscle을 주어로 앞세워 왜 근육 자리인가의 이유를 한 문장으로 주고, well이 끝에서 정도를 보태요.
+     B  Muscle [blocks] the current well.
+     B* Muscle [carries] the current well.
+     B  Muscle [stores] the current well.
+     B  Muscle [traps] the current well.
+     chunks: Muscle carries / the current / well / .   decoy=<the signal>
+       ~0: THE SIGNAL the current well .
+       ~1: Muscle carries THE SIGNAL well .
+       ~2: Muscle carries the current THE SIGNAL .
+  ORDER ko=접지 패드 부착 4문장 순서 | tag=대화 흐름 | why=근육 좋은 자리를 먼저 고르고, 그 자리 피부를 준비한 뒤 붙이고, 마지막에 가장자리가 붙었는지 손으로 확인해요.
+    1. Let's pick a spot with good muscle near the site.  (수술 부위 가까운 근육 좋은 자리를 고릅시다/부위/pushpin)
+    2. Make sure the skin there is clean and dry.  (그 자리 피부가 깨끗하고 마른지 확인하세요/피부/check)
+    3. Place the pad flat on that skin.  (그 피부에 패드를 평평하게 붙이세요/부착/bandage)
+    4. Run your hand around its edges to check for lifting.  (가장자리를 손으로 훑어 들뜸을 확인하세요/밀착/magnify)
+    swap12: Make sure the skin there is clean and dry. | Let's pick a spot with good muscle near the site. | Place the pad flat on that skin. | Run your hand around its edges to check for lifting.
+    swap23: Let's pick a spot with good muscle near the site. | Place the pad flat on that skin. | Make sure the skin there is clean and dry. | Run your hand around its edges to check for lifting.
+    swap34: Let's pick a spot with good muscle near the site. | Make sure the skin there is clean and dry. | Run your hand around its edges to check for lifting. | Place the pad flat on that skin.
+
+######## S1 소작기 출력 설정 | persona=Julia Stone/순회간호사/neutral acuity=routine
+   tagline: Let's confirm the cut and coag settings with the surgeon before we start. | brief: 집도의와 함께 소작기 출력 설정을 확인하세요.
+   keyPhrases: ['What settings do you want for cut and coag?', "I'll set it and read it back to you.", 'Lowest effective setting keeps the patient safer.']
+[1.0] What settings do you want for cut and coag?  || 절개와 응고 모드를 어떻게 설정하고 싶으세요? (20)  tag=설정 묻기 icon=speech  kind=qq
+     D1: 절개와 응고 설정값을 적어 주시겠어요? (17)
+     D2: 절개와 응고 설정값이 선호 카드에 적혀 있나요? (20)
+     why: What settings ...?는 열린 질문이라 예·아니오가 아니라 값이 대답으로 돌아와요.
+     B  What [pads] do you want for cut and coag?
+     B  What [alarms] do you want for cut and coag?
+     B* What [settings] do you want for cut and coag?
+     B  What [cables] do you want for cut and coag?
+     chunks: What settings / do you want / for cut / and coag / ?   decoy=<did you use>
+       ~0: DID YOU USE do you want for cut and coag ?
+       ~1: What settings DID YOU USE for cut and coag ?
+       ~2: What settings do you want DID YOU USE and coag ?
+       ~3: What settings do you want for cut DID YOU USE ?
+[1.1] I'll set it and read it back to you.  || 설정하고 나서 다시 읽어 드릴게요. (15)  tag=복창 약속 icon=speech  kind=ff
+     D1: 읽어 드릴 설정값을 적어 둘게요. (14)
+     D2: 설정값은 집도의 말을 그대로 따라요. (16)
+     why: read it back은 설정한 값을 소리 내어 되읽는 복창이라, 잘못 알아들은 것을 바로 잡을 수 있어요.
+     B  I'll [clear] it and read it back to you.
+     B  I'll [print] it and read it back to you.
+     B  I'll [lock] it and read it back to you.
+     B* I'll [set] it and read it back to you.
+     chunks: I'll set it / and read it / back / to you / .   decoy=<and show it>
+       ~0: AND SHOW IT and read it back to you .
+       ~1: I'll set it AND SHOW IT back to you .
+       ~2: I'll set it and read it AND SHOW IT to you .
+       ~3: I'll set it and read it back AND SHOW IT .
+[1.2] Lowest effective setting keeps the patient safer.  || 효과가 있는 한 가장 낮은 설정이 환자를 더 안전하게 합니다. (25)  tag=낮은 출력 icon=gear  kind=aa
+     D1: 효과가 있는 한 가장 낮은 설정이 연기를 덜 만들어 냅니다. (24)
+     D2: 효과가 있는 한 가장 낮은 설정이 전극 끝을 덜 달궈 줍니다. (24)
+     why: Lowest effective에서 effective가 효과가 나는 범위 안에서라는 하한을 붙여, 무조건 낮추라는 뜻이 아님을 알려 줘요.
+     B* Lowest [effective] setting keeps the patient safer.
+     B  Lowest [standard] setting keeps the patient safer.
+     B  Lowest [visible] setting keeps the patient safer.
+     B  Lowest [default] setting keeps the patient safer.
+     chunks: Lowest effective setting / keeps / the patient / safer / .   decoy=<the surgeon>
+       ~0: THE SURGEON keeps the patient safer .
+       ~1: Lowest effective setting THE SURGEON the patient safer .
+       ~2: Lowest effective setting keeps THE SURGEON safer .
+       ~3: Lowest effective setting keeps the patient THE SURGEON .
+[1.3] Let's confirm the cut and coag settings with the surgeon before we start.  || 시작 전에 집도의와 절개·응고 설정을 확인합시다. (22)  tag=설정 확인 icon=check  kind=pf
+     D1: 집도의와 설정을 확인하기 전에 전원을 켭시다. (20)
+     D2: 절개·응고 설정은 시작 전에 집도의가 정합니다. (21)
+     why: Let's로 함께 하자는 제안 꼴이라 혼자 정하지 않고 맞춰 본다는 태도가 담기고, before we start가 시점을 못 박아요.
+     B  Let's confirm the cut and coag settings with the surgeon [because] we start.
+     B* Let's confirm the cut and coag settings with the surgeon [before] we start.
+     B  Let's confirm the cut and coag settings with the surgeon [unless] we start.
+     B  Let's confirm the cut and coag settings with the surgeon [although] we start.
+     chunks: Let's confirm / the cut and coag settings / with the surgeon / before we start / .   decoy=<the pad size>
+       ~0: THE PAD SIZE the cut and coag settings with the surgeon before we start .
+       ~1: Let's confirm THE PAD SIZE with the surgeon before we start .
+       ~2: Let's confirm the cut and coag settings THE PAD SIZE before we start .
+       ~3: Let's confirm the cut and coag settings with the surgeon THE PAD SIZE .
+[1.4] We'll use the lowest setting that still works.  || 그래도 작동하는 가장 낮은 설정을 쓸게요. (18)  tag=최소 출력 icon=gear  kind=ap
+     D1: 그래도 작동하는 가장 낮은 설정을 볼게요. (18)
+     D2: 그래도 작동하는 가장 낮은 설정을 말해 둘게요. (20)
+     why: that still works가 lowest를 제한해서, 일이 되는 범위의 맨 아래라는 뜻을 만들어요.
+     B  We'll use the [saved] setting that still works.
+     B  We'll use the [usual] setting that still works.
+     B* We'll use the [lowest] setting that still works.
+     B  We'll use the [default] setting that still works.
+     chunks: We'll use / the lowest setting / that still works / .   decoy=<that we saw earlier>
+       ~0: THAT WE SAW EARLIER the lowest setting that still works .
+       ~1: We'll use THAT WE SAW EARLIER that still works .
+       ~2: We'll use the lowest setting THAT WE SAW EARLIER .
+[1.5] I heard forty for cut and thirty for coag.  || 절개는 40, 응고는 30으로 들었어요. (18)  tag=수치 복창 icon=speech  kind=vv
+     D1: 절개는 40, 응고는 30으로 적었어요. (18)
+     D2: 절개는 40, 응고는 30으로 복창했어요. (19)
+     why: I heard로 들은 값을 그대로 돌려줘서, 상대가 틀린 곳을 바로 바로잡을 수 있게 해요.
+     B  I heard forty for [blend] and thirty for coag.
+     B  I heard forty for [bipolar] and thirty for coag.
+     B  I heard forty for [spray] and thirty for coag.
+     B* I heard forty for [cut] and thirty for coag.
+     chunks: I heard / forty for cut / and thirty / for coag / .   decoy=<I asked for>
+       ~0: I ASKED FOR forty for cut and thirty for coag .
+       ~1: I heard I ASKED FOR and thirty for coag .
+       ~2: I heard forty for cut I ASKED FOR for coag .
+       ~3: I heard forty for cut and thirty I ASKED FOR .
+  ORDER ko=출력 설정 확인 4문장 순서 | tag=대화 흐름 | why=설정을 먼저 묻고, 설정한 값을 복창하고, 맞게 들었는지 확인받은 뒤, 효과가 나는 가장 낮은 출력으로 가요.
+    1. What settings do you want for cut and coag?  (절개와 응고 설정을 어떻게 원하세요?/질문/speech)
+    2. I'll set it and read the numbers back to you.  (설정하고 수치를 다시 읽어 드릴게요/복창/gear)
+    3. Did I read that back correctly?  (제가 맞게 읽었나요?/확인/check)
+    4. With that confirmed, we'll use the lowest setting that still works.  (확인됐으니 그래도 작동하는 가장 낮은 설정을 쓸게요/최소 출력/shield)
+    swap12: I'll set it and read the numbers back to you. | What settings do you want for cut and coag? | Did I read that back correctly? | With that confirmed, we'll use the lowest setting that still works.
+    swap23: What settings do you want for cut and coag? | Did I read that back correctly? | I'll set it and read the numbers back to you. | With that confirmed, we'll use the lowest setting that still works.
+    swap34: What settings do you want for cut and coag? | I'll set it and read the numbers back to you. | With that confirmed, we'll use the lowest setting that still works. | Did I read that back correctly?
+
+######## S2 패드 피부 밀착 확인 | persona=Grace Lee/순회간호사/neutral acuity=routine
+   tagline: Run your hand around the pad edge to make sure it's fully adhered. | brief: 접지 패드가 피부에 완전히 밀착되었는지 확인하세요.
+   keyPhrases: ['Check that all edges are flat with no lifting.', 'No gaps, or you risk a burn.', 'The whole pad should contact the skin evenly.']
+[2.0] Check that all edges are flat with no lifting.  || 가장자리가 다 평평하고 들뜬 곳이 없는지 확인하세요. (23)  tag=가장자리 icon=magnify  kind=pf
+     D1: 가장자리가 다 보이게 시트를 한쪽으로 걷으세요. (21)
+     D2: 가장자리 젤은 시간이 지나며 접촉을 나쁘게 해요. (21)
+     why: all edges와 no lifting을 한 문장에 두어, 어디를 무엇으로 확인하는지 대상과 기준을 같이 말해요.
+     B* Check that all edges are [flat] with no lifting.
+     B  Check that all edges are [loose] with no lifting.
+     B  Check that all edges are [damp] with no lifting.
+     B  Check that all edges are [wrinkled] with no lifting.
+     chunks: Check / that all edges / are flat / with no lifting / .   decoy=<that all wires>
+       ~0: THAT ALL WIRES that all edges are flat with no lifting .
+       ~1: Check THAT ALL WIRES are flat with no lifting .
+       ~2: Check that all edges THAT ALL WIRES with no lifting .
+       ~3: Check that all edges are flat THAT ALL WIRES .
+[2.1] No gaps, or you risk a burn.  || 틈이 있으면 화상 위험이 있어요. (14)  tag=틈 위험 icon=siren  kind=aa
+     D1: 틈이 있으면 가장자리가 더 들떠요. (15)
+     D2: 틈이 있으면 새 패드로 바꿔요. (13)
+     why: No gaps를 먼저 말하고 or you risk로 어길 때의 결과를 잇는 경고 짜임이에요.
+     B  No gaps, or you risk a [clot].
+     B* No gaps, or you risk a [burn].
+     B  No gaps, or you risk a [leak].
+     B  No gaps, or you risk a [fever].
+     chunks: No gaps, / or you risk / a burn / .   decoy=<a nick>
+       ~0: A NICK or you risk a burn .
+       ~1: No gaps, A NICK a burn .
+       ~2: No gaps, or you risk A NICK .
+[2.2] The whole pad should contact the skin evenly.  || 패드 전체가 피부에 고르게 닿아야 해요. (17)  tag=고른 접촉 icon=check  kind=pf
+     D1: 패드 전체가 고르게 닿게 몸을 반듯하게 눕혀요. (20)
+     D2: 패드 크기는 몸집에 잘 맞아야 해요. (15)
+     why: should는 단정 대신 기준을 제시하는 말이고, evenly가 전체가 같은 정도로 닿아야 함을 보태요.
+     B  The whole pad should contact the skin [partly].
+     B  The whole pad should contact the skin [loosely].
+     B* The whole pad should contact the skin [evenly].
+     B  The whole pad should contact the skin [briefly].
+     chunks: The whole pad / should contact / the skin / evenly / .   decoy=<the sheet>
+       ~0: THE SHEET should contact the skin evenly .
+       ~1: The whole pad THE SHEET the skin evenly .
+       ~2: The whole pad should contact THE SHEET evenly .
+       ~3: The whole pad should contact the skin THE SHEET .
+[2.3] Run your hand around the pad edge to check for lifting.  || 패드 가장자리를 손으로 훑어 들뜸을 확인하세요. (21)  tag=손으로 확인 icon=magnify  kind=pf
+     D1: 가장자리가 들뜬 패드는 바로 새것으로 바꾸세요. (21)
+     D2: 패드 가장자리는 들뜨기 쉬운 곳이에요. (17)
+     why: Run your hand around는 눈으로만 보지 말고 손끝으로 훑으라는 방법을 구체적으로 알려 줘요.
+     B  Run your hand around the pad [center] to check for lifting.
+     B  Run your hand around the pad [cable] to check for lifting.
+     B  Run your hand around the pad [handle] to check for lifting.
+     B* Run your hand around the pad [edge] to check for lifting.
+     chunks: Run your hand / around the pad edge / to check / for lifting / .   decoy=<around the cart>
+       ~0: AROUND THE CART around the pad edge to check for lifting .
+       ~1: Run your hand AROUND THE CART to check for lifting .
+       ~2: Run your hand around the pad edge AROUND THE CART for lifting .
+       ~3: Run your hand around the pad edge to check AROUND THE CART .
+[2.4] Even a small gap can cause a burn.  || 작은 틈도 화상을 일으킬 수 있어요. (15)  tag=작은 틈 icon=siren  kind=aa
+     D1: 작은 주름도 화상을 일으킬 수 있어요. (16)
+     D2: 작은 틈도 접착을 약하게 해요. (13)
+     why: Even이 크지 않아도라는 뜻을 더해, 작은 틈이라고 가볍게 넘기지 말라는 경고가 돼요.
+     B* Even a small gap can [cause] a burn.
+     B  Even a small gap can [stop] a burn.
+     B  Even a small gap can [treat] a burn.
+     B  Even a small gap can [relieve] a burn.
+     chunks: Even a small gap / can cause / a burn / .   decoy=<can hide>
+       ~0: CAN HIDE can cause a burn .
+       ~1: Even a small gap CAN HIDE a burn .
+       ~2: Even a small gap can cause CAN HIDE .
+[2.5] Feel for any lifted corner before we start.  || 시작 전에 들뜬 모서리가 있는지 손으로 느껴 보세요. (22)  tag=시작 전 점검 icon=check  kind=fp
+     D1: 드레이프를 덮기 전에 들뜬 모서리가 있는지 손으로 느껴 보세요. (27)
+     D2: 들뜬 모서리가 있는지 느껴 보기 전에 손을 닦아요. (21)
+     why: Feel for는 눈보다 손으로 더듬어 찾는 감각 동사라 눈에 안 띄는 들뜸까지 찾고, before we start가 시점이에요.
+     B  Feel for any lifted [label] before we start.
+     B* Feel for any lifted [corner] before we start.
+     B  Feel for any lifted [tube] before we start.
+     B  Feel for any lifted [wheel] before we start.
+     chunks: Feel / for any lifted corner / before we start / .   decoy=<for any loose cable>
+       ~0: FOR ANY LOOSE CABLE for any lifted corner before we start .
+       ~1: Feel FOR ANY LOOSE CABLE before we start .
+       ~2: Feel for any lifted corner FOR ANY LOOSE CABLE .
+  ORDER ko=패드 밀착 확인 4문장 순서 | tag=대화 흐름 | why=손으로 가장자리를 훑고, 들뜬 모서리를 찾고, 모든 모서리를 확인한 뒤, 전체가 고르게 닿는다고 알려요.
+    1. Run your hand around the pad edge.  (패드 가장자리를 손으로 훑으세요/훑기/magnify)
+    2. Feel for any lifted corner as you go around it.  (돌면서 들뜬 모서리가 없는지 느껴 보세요/촉감/check)
+    3. With every corner checked, confirm all edges are flat.  (모든 모서리를 봤으면 가장자리가 평평한지 확인하세요/확인/bandage)
+    4. Tell me when the whole pad contacts the skin evenly.  (패드 전체가 피부에 고르게 닿으면 알려 주세요/보고/speech)
+    swap12: Feel for any lifted corner as you go around it. | Run your hand around the pad edge. | With every corner checked, confirm all edges are flat. | Tell me when the whole pad contacts the skin evenly.
+    swap23: Run your hand around the pad edge. | With every corner checked, confirm all edges are flat. | Feel for any lifted corner as you go around it. | Tell me when the whole pad contacts the skin evenly.
+    swap34: Run your hand around the pad edge. | Feel for any lifted corner as you go around it. | Tell me when the whole pad contacts the skin evenly. | With every corner checked, confirm all edges are flat.
+
+######## S3 소작기 작동 점검 | persona=Tyler Hunt/생체의공 담당자/neutral acuity=routine
+   tagline: Let's test the unit and check the alarms before the incision. | brief: 절개 전 소작기 작동과 알람을 점검하세요.
+   keyPhrases: ['Power it on and confirm the tone works.', 'Check the pad contact alarm is active.', "Everything reads normal, we're good to go."]
+[3.0] Power it on and confirm the tone works.  || 전원을 켜고 알림음이 작동하는지 확인하세요. (20)  tag=전원 점검 icon=gear  kind=pf
+     D1: 알림음을 들을 수 있게 볼륨을 키우세요. (17)
+     D2: 전원을 켠 장비는 스스로 점검을 시작해요. (18)
+     why: Power it on과 confirm the tone works를 and로 이어, 켜는 일과 확인하는 일을 순서대로 말해요.
+     B  Power it on and confirm the [fan] works.
+     B  Power it on and confirm the [cord] works.
+     B* Power it on and confirm the [tone] works.
+     B  Power it on and confirm the [wheel] works.
+     chunks: Power it on / and confirm / the tone works / .   decoy=<the cart rolls>
+       ~0: THE CART ROLLS and confirm the tone works .
+       ~1: Power it on THE CART ROLLS the tone works .
+       ~2: Power it on and confirm THE CART ROLLS .
+[3.1] Check the pad contact alarm is active.  || 패드 접촉 경보가 활성화되어 있는지 확인하세요. (21)  tag=경보 활성 icon=bell  kind=pf
+     D1: 접촉 경보를 켤 패드 선을 본체에 꽂으세요. (18)
+     D2: 패드 접촉 경보는 패드가 연결돼야 활성화돼요. (20)
+     why: Check ... is active로 경보가 있다는 것뿐 아니라 켜져 있는 상태까지 확인하라고 해요.
+     B  Check the pad contact alarm is [sterile].
+     B  Check the pad contact alarm is [new].
+     B  Check the pad contact alarm is [nearby].
+     B* Check the pad contact alarm is [active].
+     chunks: Check / the pad contact alarm / is active / .   decoy=<the cable light>
+       ~0: THE CABLE LIGHT the pad contact alarm is active .
+       ~1: Check THE CABLE LIGHT is active .
+       ~2: Check the pad contact alarm THE CABLE LIGHT .
+[3.2] Everything reads normal, we're good to go.  || 모두 정상으로 나오니 진행해도 좋습니다. (18)  tag=진행 신호 icon=check  kind=ss
+     D1: 모두 정상으로 나오는지 보고 진행합시다. (18)
+     D2: 모두 정상으로 나오니 대기로 둬도 좋습니다. (19)
+     why: Everything reads normal로 근거를 먼저 말하고 we're good to go로 결론을 이어, 근거 없이 괜찮다고만 하지 않아요.
+     B* Everything reads [normal], we're good to go.
+     B  Everything reads [sterile], we're good to go.
+     B  Everything reads [early], we're good to go.
+     B  Everything reads [heavy], we're good to go.
+     chunks: Everything reads normal, / we're good / to go / .   decoy=<we're good to wait>
+       ~0: WE'RE GOOD TO WAIT we're good to go .
+       ~1: Everything reads normal, WE'RE GOOD TO WAIT to go .
+       ~2: Everything reads normal, we're good WE'RE GOOD TO WAIT .
+[3.3] Let's test the unit before the incision.  || 절개 전에 기기를 시험해 봅시다. (14)  tag=작동 시험 icon=gear  kind=pf
+     D1: 기기를 시험하기 전에 전원을 켭시다. (16)
+     D2: 기기는 설명서대로 시험합니다. (14)
+     why: Let's test로 팀이 함께 하는 일로 말하고, before the incision이 시험을 끝내야 하는 때를 못 박아요.
+     B  Let's [clean] the unit before the incision.
+     B* Let's [test] the unit before the incision.
+     B  Let's [move] the unit before the incision.
+     B  Let's [count] the unit before the incision.
+     chunks: Let's test / the unit / before the incision / .   decoy=<the table>
+       ~0: THE TABLE the unit before the incision .
+       ~1: Let's test THE TABLE before the incision .
+       ~2: Let's test the unit THE TABLE .
+[3.4] We're good to go once the alarm checks out.  || 경보가 이상 없으면 진행해도 됩니다. (16)  tag=진행 조건 icon=check  kind=sf
+     D1: 경보가 울리면 사용을 멈추고 점검합니다. (18)
+     D2: 경보가 이상 없으면 기록해도 됩니다. (16)
+     why: once는 조건이 끝나는 순간을 가리켜서, 경보 확인이 끝나기 전에는 진행하지 않는다는 뜻이에요.
+     B  We're good to go once the [bed] checks out.
+     B  We're good to go once the [lamp] checks out.
+     B* We're good to go once the [alarm] checks out.
+     B  We're good to go once the [door] checks out.
+     chunks: We're good / to go / once the alarm / checks out / .   decoy=<once the cart>
+       ~0: ONCE THE CART to go once the alarm checks out .
+       ~1: We're good ONCE THE CART once the alarm checks out .
+       ~2: We're good to go ONCE THE CART checks out .
+       ~3: We're good to go once the alarm ONCE THE CART .
+[3.5] I'll document that the unit passed the check.  || 기기가 점검을 통과했다고 기록할게요. (17)  tag=기록 약속 icon=pencil  kind=vp
+     D1: 기기가 통과했다고 말씀드릴게요. (15)
+     D2: 기기 일련번호를 점검표에 기록할게요. (17)
+     why: I'll document로 기록을 내가 맡겠다는 약속을 하고, that절이 무엇을 기록하는지 말해요.
+     B  I'll document that the unit [failed] the check.
+     B  I'll document that the unit [missed] the check.
+     B  I'll document that the unit [ended] the check.
+     B* I'll document that the unit [passed] the check.
+     chunks: I'll document / that the unit / passed the check / .   decoy=<that the unit failed>
+       ~0: THAT THE UNIT FAILED that the unit passed the check .
+       ~1: I'll document THAT THE UNIT FAILED passed the check .
+       ~2: I'll document that the unit THAT THE UNIT FAILED .
+  ORDER ko=소작기 작동 점검 4문장 순서 | tag=대화 흐름 | why=전원을 켜고 알림음을 보고, 경보가 켜져 있는지 확인한 뒤, 정상이면 통과 기록을 남기고, 기록이 끝나야 진행해요.
+    1. Power it on and confirm the tone works.  (전원을 켜고 알림음이 작동하는지 확인하세요/전원/gear)
+    2. With the tone working, check the pad contact alarm is active.  (알림음이 나면 패드 접촉 경보가 활성인지 확인하세요/경보/bell)
+    3. Everything reads normal, so I'll document that the unit passed.  (모두 정상이니 기기가 통과했다고 기록할게요/기록/pencil)
+    4. With that documented, we're good to go before the incision.  (기록했으니 절개 전에 진행해도 좋습니다/진행/check)
+    swap12: With the tone working, check the pad contact alarm is active. | Power it on and confirm the tone works. | Everything reads normal, so I'll document that the unit passed. | With that documented, we're good to go before the incision.
+    swap23: Power it on and confirm the tone works. | Everything reads normal, so I'll document that the unit passed. | With the tone working, check the pad contact alarm is active. | With that documented, we're good to go before the incision.
+    swap34: Power it on and confirm the tone works. | With the tone working, check the pad contact alarm is active. | With that documented, we're good to go before the incision. | Everything reads normal, so I'll document that the unit passed.
+
+######## S4 활성 전극 보관 | persona=Sarah Kim/스크럽테크/neutral acuity=routine
+   tagline: When it's not in use, park the active electrode in its holster. | brief: 사용하지 않는 활성 전극을 holster에 안전하게 보관하세요.
+   keyPhrases: ["Always holster the pencil when it's idle.", 'Never leave it loose on the drapes.', 'That keeps an accidental activation off the patient.']
+[4.0] Always holster the pencil when it's idle.  || 사용하지 않을 때는 항상 전극봉을 holster에 넣으세요. (27)  tag=전극봉 보관 icon=shield  kind=aa
+     D1: 전극봉을 holster에 넣었으면 선은 수술포 위에 곧게 펴세요. (29)
+     D2: holster는 시작 전에 드레이프에 고정해 둬요. (23)
+     why: Always가 예외 없이를, when it's idle이 그 조건인 쓰지 않는 순간을 짚어요. holster는 명사를 동사로 써서 홀스터에 넣다를 한 단어로 말해요.
+     B* Always holster the pencil when it's [idle].
+     B  Always holster the pencil when it's [active].
+     B  Always holster the pencil when it's [broken].
+     B  Always holster the pencil when it's [new].
+     chunks: Always holster / the pencil / when it's idle / .   decoy=<when it's sterile>
+       ~0: WHEN IT'S STERILE the pencil when it's idle .
+       ~1: Always holster WHEN IT'S STERILE when it's idle .
+       ~2: Always holster the pencil WHEN IT'S STERILE .
+[4.1] Never leave it loose on the drapes.  || 수술포 위에 그냥 헐겁게 두지 마세요. (16)  tag=금지 행동 icon=siren  kind=aa
+     D1: 전선을 바닥에 늘어뜨리지 마세요. (15)
+     D2: 수술포 위에 날카로운 기구를 그냥 두지 마세요. (20)
+     why: Never는 어떤 경우에도 하지 않는 일을 강조하는 부정 명령이고, loose on the drapes로 어디에 어떤 상태로 두면 안 되는지 말해요.
+     B  Never leave it [bent] on the drapes.
+     B* Never leave it [loose] on the drapes.
+     B  Never leave it [cold] on the drapes.
+     B  Never leave it [stiff] on the drapes.
+     chunks: Never leave it / loose / on the drapes / .   decoy=<wet>
+       ~0: WET loose on the drapes .
+       ~1: Never leave it WET on the drapes .
+       ~2: Never leave it loose WET .
+[4.2] That keeps an accidental activation off the patient.  || 그래야 우발적인 작동이 환자에게 닿지 않습니다. (21)  tag=이유 설명 icon=shield  kind=aa
+     D1: 그래야 전극봉 선이 다른 기구에 덜 엉킵니다. (19)
+     D2: 그래야 전극봉 팁이 덜 더러워지고 오래갑니다. (20)
+     why: That이 앞의 holster 습관을 가리키고, keeps A off B 꼴로 무엇이 어디에 닿지 않게 하는지 말해요.
+     B  That keeps an [early] activation off the patient.
+     B  That keeps an [extra] activation off the patient.
+     B* That keeps an [accidental] activation off the patient.
+     B  That keeps an [audible] activation off the patient.
+     chunks: That keeps / an accidental activation / off the patient / .   decoy=<off the drapes>
+       ~0: OFF THE DRAPES an accidental activation off the patient .
+       ~1: That keeps OFF THE DRAPES off the patient .
+       ~2: That keeps an accidental activation OFF THE DRAPES .
+[4.3] When it's not in use, park it in the holster.  || 사용하지 않을 때는 holster에 넣어 두세요. (22)  tag=보관 습관 icon=pushpin  kind=pa
+     D1: holster에 넣기 전에 팁에 묻은 찌꺼기를 닦으세요. (25)
+     D2: 사용하지 않을 때도 전극봉은 멸균 상태로 두세요. (21)
+     why: park it은 잠깐 세워 두다라는 말맛이라 쓰고 내버려 두는 게 아니라 정해진 자리에 두라는 뜻이에요.
+     B  When it's not in use, park it in the [basin].
+     B  When it's not in use, park it in the [bag].
+     B  When it's not in use, park it in the [sleeve].
+     B* When it's not in use, park it in the [holster].
+     chunks: When it's not / in use, / park it / in the holster / .   decoy=<in the basin>
+       ~0: IN THE BASIN in use, park it in the holster .
+       ~1: When it's not IN THE BASIN park it in the holster .
+       ~2: When it's not in use, IN THE BASIN in the holster .
+       ~3: When it's not in use, park it IN THE BASIN .
+[4.4] A loose pencil on the drapes can catch fire.  || 수술포 위의 헐거운 전극봉은 불이 붙을 수 있어요. (21)  tag=화재 위험 icon=fire  kind=aa
+     D1: 수술포 위의 헐거운 전극봉은 쉽게 밀릴 수 있어요. (21)
+     D2: 수술포 위의 헐거운 전극봉은 바닥에 떨어질 수 있어요. (23)
+     why: A loose pencil on the drapes가 위험이 생기는 조건이고 can catch fire가 결과예요. can은 반드시가 아니라 가능성을 말해요.
+     B* A [loose] pencil on the drapes can catch fire.
+     B  A [damp] pencil on the drapes can catch fire.
+     B  A [dull] pencil on the drapes can catch fire.
+     B  A [cracked] pencil on the drapes can catch fire.
+     chunks: A loose pencil / on the drapes / can catch / fire / .   decoy=<on the floor>
+       ~0: ON THE FLOOR on the drapes can catch fire .
+       ~1: A loose pencil ON THE FLOOR can catch fire .
+       ~2: A loose pencil on the drapes ON THE FLOOR fire .
+       ~3: A loose pencil on the drapes can catch ON THE FLOOR .
+[4.5] Let's holster it every time between uses.  || 쓸 때마다 매번 holster에 넣읍시다. (19)  tag=매번 습관 icon=handshake2  kind=aa
+     D1: holster에 넣은 뒤에는 매번 선을 정리합시다. (23)
+     D2: holster는 전극봉을 꽂는 통입니다. (19)
+     why: Let's로 팀이 함께 지키는 습관으로 말하고, every time between uses가 쓰고 난 사이마다라는 반복을 못 박아요.
+     B  Let's [wipe] it every time between uses.
+     B* Let's [holster] it every time between uses.
+     B  Let's [hand] it every time between uses.
+     B  Let's [bag] it every time between uses.
+     chunks: Let's holster it / every time / between uses / .   decoy=<for the team>
+       ~0: FOR THE TEAM every time between uses .
+       ~1: Let's holster it FOR THE TEAM between uses .
+       ~2: Let's holster it every time FOR THE TEAM .
+  ORDER ko=전극봉 보관 4문장 순서 | tag=대화 흐름 | why=위험을 먼저 말하고, 보관 규칙을 정하고, 그렇게 하면 무엇을 막는지 이유를 대고, 마지막에 서로 상기시키자고 닫아요.
+    1. A loose active pencil on the drapes can catch fire.  (수술포 위의 헐거운 활성 전극봉은 불이 붙을 수 있어요/위험/fire)
+    2. So when it's not in use, park it in the holster.  (그러니 쓰지 않을 때는 holster에 넣어 두세요/규칙/shield)
+    3. Doing so keeps an accidental activation off the patient.  (그렇게 하면 우발적 작동이 환자에게 닿지 않아요/이유/check)
+    4. To keep that activation off the patient, let's remind each other to holster it.  (그런 작동이 환자에게 닿지 않게 holster에 넣자고 서로 상기시킵시다/습관/handshake2)
+    swap12: So when it's not in use, park it in the holster. | A loose active pencil on the drapes can catch fire. | Doing so keeps an accidental activation off the patient. | To keep that activation off the patient, let's remind each other to holster it.
+    swap23: A loose active pencil on the drapes can catch fire. | Doing so keeps an accidental activation off the patient. | So when it's not in use, park it in the holster. | To keep that activation off the patient, let's remind each other to holster it.
+    swap34: A loose active pencil on the drapes can catch fire. | So when it's not in use, park it in the holster. | To keep that activation off the patient, let's remind each other to holster it. | Doing so keeps an accidental activation off the patient.
+
+######## S5 연기 배출 확인 | persona=Kevin Brooks/순회간호사/neutral acuity=routine
+   tagline: Turn on the smoke evacuator so we're not breathing the plume. | brief: 소작 연기를 배출하도록 smoke evacuation을 확인하세요.
+   keyPhrases: ['Switch on the smoke evacuator before we cauterize.', 'Keep the nozzle close to the source.', 'Surgical smoke is a real inhalation hazard.']
+[5.0] Switch on the smoke evacuator before we cauterize.  || 소작하기 전에 연기 배출기를 켜세요. (16)  tag=배출기 켜기 icon=gear  kind=ap
+     D1: 켜진 배출기의 호스를 곧게 펴세요. (15)
+     D2: 연기 배출기를 켜기 전에 전원 코드를 꽂으세요. (20)
+     why: Switch on은 켜다를 짧게 말하는 구동사이고, before we cauterize가 소작을 시작하기 전이라는 시점을 정해요.
+     B  Switch on the smoke evacuator before we [drape].
+     B  Switch on the smoke evacuator before we [irrigate].
+     B* Switch on the smoke evacuator before we [cauterize].
+     B  Switch on the smoke evacuator before we [count].
+     chunks: Switch on / the smoke evacuator / before we cauterize / .   decoy=<before we count>
+       ~0: BEFORE WE COUNT the smoke evacuator before we cauterize .
+       ~1: Switch on BEFORE WE COUNT before we cauterize .
+       ~2: Switch on the smoke evacuator BEFORE WE COUNT .
+[5.1] Keep the nozzle close to the source.  || 흡인구를 발생원 가까이 유지하세요. (16)  tag=흡인구 위치 icon=pushpin  kind=af
+     D1: 가까이 둘 흡인구를 호스에 연결하세요. (17)
+     D2: 흡인구는 연기를 빨아들입니다. (14)
+     why: Keep ... close는 한 번 놓고 끝이 아니라 계속 가까이 두라는 뜻이고, to the source가 어디에 가깝게 둘지 정해요.
+     B  Keep the [filter] close to the source.
+     B  Keep the [cord] close to the source.
+     B  Keep the [plug] close to the source.
+     B* Keep the [nozzle] close to the source.
+     chunks: Keep the nozzle / close / to the source / .   decoy=<to the screen>
+       ~0: TO THE SCREEN close to the source .
+       ~1: Keep the nozzle TO THE SCREEN to the source .
+       ~2: Keep the nozzle close TO THE SCREEN .
+[5.2] Surgical smoke is a real inhalation hazard.  || 수술 연기는 실제 흡입 위험 요소입니다. (17)  tag=연기 위험 icon=siren  kind=ff
+     D1: 수술 연기는 시야를 가리기도 합니다. (16)
+     D2: 수술 연기는 마스크를 써도 흡입 위험 요소입니다. (21)
+     why: a real inhalation hazard의 real이 그냥 불편이 아니라 실제 건강 위험이라는 점을 강조해요.
+     B* Surgical smoke is a real [inhalation] hazard.
+     B  Surgical smoke is a real [tripping] hazard.
+     B  Surgical smoke is a real [cutting] hazard.
+     B  Surgical smoke is a real [glare] hazard.
+     chunks: Surgical smoke / is a real / inhalation hazard / .   decoy=<a real noise>
+       ~0: A REAL NOISE is a real inhalation hazard .
+       ~1: Surgical smoke A REAL NOISE inhalation hazard .
+       ~2: Surgical smoke is a real A REAL NOISE .
+[5.3] Turn on the smoke evacuator so we're not breathing the plume.  || 연기를 들이마시지 않도록 배출기를 켜세요. (19)  tag=켜는 이유 icon=bulb  kind=pa
+     D1: 연기를 들이마시지 않도록 호스를 꽂으세요. (19)
+     D2: 시야가 흐려지지 않게 배출기를 켜세요. (17)
+     why: so we're not breathing 이하가 켜는 목적을 말하는 so-절이라, 무엇을 위해 켜는지 이유가 같이 와요.
+     B  Turn on the smoke evacuator so we're not [watching] the plume.
+     B* Turn on the smoke evacuator so we're not [breathing] the plume.
+     B  Turn on the smoke evacuator so we're not [touching] the plume.
+     B  Turn on the smoke evacuator so we're not [hearing] the plume.
+     chunks: Turn on / the smoke evacuator / so we're not breathing / the plume / .   decoy=<so we can still see>
+       ~0: SO WE CAN STILL SEE the smoke evacuator so we're not breathing the plume .
+       ~1: Turn on SO WE CAN STILL SEE so we're not breathing the plume .
+       ~2: Turn on the smoke evacuator SO WE CAN STILL SEE the plume .
+       ~3: Turn on the smoke evacuator so we're not breathing SO WE CAN STILL SEE .
+[5.4] Hold the nozzle right where the smoke rises.  || 연기가 올라오는 바로 그 자리에 흡인구를 대세요. (21)  tag=연기 포집 icon=pushpin  kind=pp
+     D1: 연기가 올라오는 자리에 댈 흡인구를 고르세요. (20)
+     D2: 흡인구를 댄 자리에서 연기가 빨려 드는지 보세요. (21)
+     why: Hold는 짧게 대고 떼는 게 아니라 계속 유지하라는 동사이고, right where가 위치를 가장 좁혀서 바로 그 자리로 말해요.
+     B  Hold the nozzle right where the smoke [falls].
+     B  Hold the nozzle right where the smoke [glows].
+     B* Hold the nozzle right where the smoke [rises].
+     B  Hold the nozzle right where the smoke [hides].
+     chunks: Hold the nozzle / right / where the smoke rises / .   decoy=<where the light shines>
+       ~0: WHERE THE LIGHT SHINES right where the smoke rises .
+       ~1: Hold the nozzle WHERE THE LIGHT SHINES where the smoke rises .
+       ~2: Hold the nozzle right WHERE THE LIGHT SHINES .
+[5.5] The whole team should avoid the plume.  || 팀 전체가 연기 기둥을 피해야 합니다. (16)  tag=팀 전체 icon=shield  kind=ff
+     D1: 연기 기둥은 조직이 타며 올라옵니다. (16)
+     D2: 모두가 연기가 흐르는 쪽을 알아야 합니다. (18)
+     why: The whole team으로 특정 사람이 아니라 방 안 모두에게 해당하는 일로 말하고, should avoid가 강한 권고를 보태요.
+     B  The whole team should [watch] the plume.
+     B  The whole team should [measure] the plume.
+     B  The whole team should [record] the plume.
+     B* The whole team should [avoid] the plume.
+     chunks: The whole team / should avoid / the plume / .   decoy=<should watch>
+       ~0: SHOULD WATCH should avoid the plume .
+       ~1: The whole team SHOULD WATCH the plume .
+       ~2: The whole team should avoid SHOULD WATCH .
+  ORDER ko=연기 배출 확인 4문장 순서 | tag=대화 흐름 | why=소작 전에 배출기를 켜고, 연기가 올라오는 자리에 흡인구를 대고, 흡인구가 거기 있어야 연기를 안 마신다고 이유를 대고, 이 상태를 계속 지키자고 닫아요.
+    1. Switch on the smoke evacuator before we cauterize.  (소작하기 전에 연기 배출기를 켜세요/켜기/gear)
+    2. Hold the nozzle right where the smoke rises.  (연기가 올라오는 자리에 흡인구를 대세요/위치/pushpin)
+    3. With the nozzle there, we're not breathing the plume.  (흡인구가 거기 있어야 연기를 들이마시지 않아요/이유/bulb)
+    4. Surgical smoke is a real hazard, so let's keep that up all case.  (수술 연기는 실제 위험이니 케이스 내내 유지합시다/유지/siren)
+    swap12: Hold the nozzle right where the smoke rises. | Switch on the smoke evacuator before we cauterize. | With the nozzle there, we're not breathing the plume. | Surgical smoke is a real hazard, so let's keep that up all case.
+    swap23: Switch on the smoke evacuator before we cauterize. | With the nozzle there, we're not breathing the plume. | Hold the nozzle right where the smoke rises. | Surgical smoke is a real hazard, so let's keep that up all case.
+    swap34: Switch on the smoke evacuator before we cauterize. | Hold the nozzle right where the smoke rises. | Surgical smoke is a real hazard, so let's keep that up all case. | With the nozzle there, we're not breathing the plume.
+
+######## S6 접지 패드 부위 선택 | persona=Rachel Adams/선임 순회간호사/neutral acuity=routine
+   tagline: Let's pick a well-muscled area and avoid bony or scarred skin. | brief: 근육 위 부위를 골라 접지 패드를 부착하세요.
+   keyPhrases: ['Muscle conducts better and spreads the current.', 'Avoid bone, scar tissue, and hairy skin.', 'Keep it as close to the site as practical.']
+[6.0] Muscle conducts better and spreads the current.  || 근육은 더 잘 전도하고 전류를 퍼뜨립니다. (18)  tag=전도 이유 icon=bulb  kind=aa
+     D1: 근육은 혈류가 많고 전류를 퍼뜨립니다. (17)
+     D2: 근육은 더 잘 전도하고 열을 잘 보냅니다. (17)
+     why: conducts better의 better가 비교급이라 다른 조직보다 낫다는 뜻이고, and spreads로 이점을 하나 더 이어요.
+     B* Muscle conducts [better] and spreads the current.
+     B  Muscle conducts [worse] and spreads the current.
+     B  Muscle conducts [slower] and spreads the current.
+     B  Muscle conducts [harder] and spreads the current.
+     chunks: Muscle conducts better / and spreads / the current / .   decoy=<the load>
+       ~0: THE LOAD and spreads the current .
+       ~1: Muscle conducts better THE LOAD the current .
+       ~2: Muscle conducts better and spreads THE LOAD .
+[6.1] Avoid bone, scar tissue, and hairy skin.  || 뼈, 흉터 조직, 털이 많은 피부는 피하세요. (19)  tag=피할 부위 icon=cross  kind=ff
+     D1: 뼈 위는 평평한 면이 드물어 붙기 어렵습니다. (19)
+     D2: 피할 부위를 먼저 손으로 짚어 보세요. (16)
+     why: Avoid 하나에 세 항목을 나열해 한 번에 피할 곳을 묶어 말해요. 나열은 끝 항목 앞에 and를 둬요.
+     B  Avoid bone, [lung] tissue, and hairy skin.
+     B* Avoid bone, [scar] tissue, and hairy skin.
+     B  Avoid bone, [paper] tissue, and hairy skin.
+     B  Avoid bone, [tooth] tissue, and hairy skin.
+     chunks: Avoid bone, / scar tissue, / and hairy skin / .   decoy=<and warm skin>
+       ~0: AND WARM SKIN scar tissue, and hairy skin .
+       ~1: Avoid bone, AND WARM SKIN and hairy skin .
+       ~2: Avoid bone, scar tissue, AND WARM SKIN .
+[6.2] Keep it as close to the site as practical.  || 가능한 한 부위 가까이에 두세요. (14)  tag=가까이 두기 icon=pushpin  kind=aa
+     D1: 가까이 붙일 곳의 피부를 살피세요. (15)
+     D2: 붙인 패드의 선은 몸에서 떼세요. (14)
+     why: as close ... as practical은 가능한 만큼이라는 비교 틀이라, 무리하지 않는 범위에서 가까이라는 한계를 말해요.
+     B  Keep it as close to the [monitor] as practical.
+     B  Keep it as close to the [window] as practical.
+     B* Keep it as close to the [site] as practical.
+     B  Keep it as close to the [cart] as practical.
+     chunks: Keep it / as close / to the site / as practical / .   decoy=<to the table>
+       ~0: TO THE TABLE as close to the site as practical .
+       ~1: Keep it TO THE TABLE to the site as practical .
+       ~2: Keep it as close TO THE TABLE as practical .
+       ~3: Keep it as close to the site TO THE TABLE .
+[6.3] Let's pick an area with good muscle.  || 근육이 좋은 부위를 고릅시다. (13)  tag=부위 선택 icon=pushpin  kind=vv
+     D1: 근육이 좋은 부위를 눌러 둡시다. (14)
+     D2: 근육이 좋은 부위를 만집시다. (13)
+     why: Let's pick은 제안이라 동료와 같이 고르자는 뜻이고, with good muscle이 어떤 부위인지 기준을 붙여요.
+     B  Let's pick an area with good [fat].
+     B  Let's pick an area with good [pulse].
+     B  Let's pick an area with good [color].
+     B* Let's pick an area with good [muscle].
+     chunks: Let's pick / an area / with good muscle / .   decoy=<with good light>
+       ~0: WITH GOOD LIGHT an area with good muscle .
+       ~1: Let's pick WITH GOOD LIGHT with good muscle .
+       ~2: Let's pick an area WITH GOOD LIGHT .
+[6.4] We avoid scarred or hairy skin too.  || 흉터가 있거나 털이 많은 피부도 피합니다. (18)  tag=추가 금지 icon=cross  kind=ff
+     D1: 흉터 조직은 혈류가 부족해 전도가 나쁩니다. (19)
+     D2: 흉터나 털이 있는지 먼저 피부를 살핍니다. (18)
+     why: too가 앞에서 말한 뼈에 더해 흉터와 털도 같은 이유로 피한다는 점을 덧붙여요.
+     B* We avoid scarred or [hairy] skin too.
+     B  We avoid scarred or [fresh] skin too.
+     B  We avoid scarred or [thin] skin too.
+     B  We avoid scarred or [pale] skin too.
+     chunks: We avoid / scarred or hairy skin / too / .   decoy=<or oily skin>
+       ~0: OR OILY SKIN scarred or hairy skin too .
+       ~1: We avoid OR OILY SKIN too .
+       ~2: We avoid scarred or hairy skin OR OILY SKIN .
+[6.5] Bony areas don't conduct as well.  || 뼈가 도드라진 부위는 전도가 덜 잘 됩니다. (18)  tag=뼈 부위 icon=cross  kind=aa
+     D1: 뼈가 도드라진 부위는 밀착이 덜 됩니다. (17)
+     D2: 근육이 두꺼운 부위는 전도가 더 잘 됩니다. (18)
+     why: don't conduct as well에서 as well이 근육만큼은 아니라는 비교를 뜻해요.
+     B  Bony areas don't [heal] as well.
+     B* Bony areas don't [conduct] as well.
+     B  Bony areas don't [bend] as well.
+     B  Bony areas don't [dry] as well.
+     chunks: Bony areas / don't conduct / as well / .   decoy=<as loudly>
+       ~0: AS LOUDLY don't conduct as well .
+       ~1: Bony areas AS LOUDLY as well .
+       ~2: Bony areas don't conduct AS LOUDLY .
+  ORDER ko=접지 패드 부위 선택 4문장 순서 | tag=대화 흐름 | why=근육 좋은 곳을 먼저 고르고, 그 안에서 피할 곳을 거르고, 남은 곳 중 수술 부위와 가까운 곳을 고른 뒤, 거기에 붙여요.
+    1. Let's pick an area with good muscle for the pad.  (패드를 붙일 근육 좋은 부위를 고릅시다/선택/pushpin)
+    2. Avoid bone, scar tissue, and hairy skin there.  (거기서 뼈, 흉터 조직, 털이 많은 피부는 피하세요/제외/cross)
+    3. Within what's left, keep it as close to the site as practical.  (남은 곳 중 가능한 한 부위 가까이에 두세요/거리/compass)
+    4. Once you've chosen it, let's place the pad there.  (정했으면 거기에 패드를 붙입시다/부착/bandage)
+    swap12: Avoid bone, scar tissue, and hairy skin there. | Let's pick an area with good muscle for the pad. | Within what's left, keep it as close to the site as practical. | Once you've chosen it, let's place the pad there.
+    swap23: Let's pick an area with good muscle for the pad. | Within what's left, keep it as close to the site as practical. | Avoid bone, scar tissue, and hairy skin there. | Once you've chosen it, let's place the pad there.
+    swap34: Let's pick an area with good muscle for the pad. | Avoid bone, scar tissue, and hairy skin there. | Once you've chosen it, let's place the pad there. | Within what's left, keep it as close to the site as practical.
+
+######## S7 금속 이식물 우회 | persona=Brian Foster/순회간호사/neutral acuity=urgent
+   tagline: She has a hip implant, so keep the current path away from that metal. | brief: 금속 이식물을 피해 접지 패드 위치를 선정하세요.
+   keyPhrases: ['Place the pad so current avoids the implant.', 'Metal can concentrate the current and burn tissue.', 'Keep the return path clear of the prosthesis.']
+[7.0] Place the pad so current avoids the implant.  || 전류가 이식물을 피하도록 패드를 붙이세요. (19)  tag=이식물 우회 icon=shield  kind=pa
+     D1: 전류가 이식물을 피하도록 패드 자리를 짚으세요. (21)
+     D2: 붙인 패드가 이식물에서 먼지 다시 살피세요. (19)
+     why: so current avoids ...는 패드를 붙이는 목적을 so-절로 밝혀, 위치 선택의 기준이 전류 경로임을 알려 줘요.
+     B  Place the pad so current avoids the [bed].
+     B  Place the pad so current avoids the [tape].
+     B* Place the pad so current avoids the [implant].
+     B  Place the pad so current avoids the [cart].
+     chunks: Place the pad / so current / avoids the implant / .   decoy=<the table>
+       ~0: THE TABLE so current avoids the implant .
+       ~1: Place the pad THE TABLE avoids the implant .
+       ~2: Place the pad so current THE TABLE .
+[7.1] Metal can concentrate the current and burn tissue.  || 금속은 전류를 모아 조직을 태울 수 있습니다. (19)  tag=금속 위험 icon=siren  kind=ff
+     D1: 금속 이식물은 영상 검사에서 보입니다. (17)
+     D2: 금속 장신구도 전류를 모아 조직을 태울 수 있습니다. (22)
+     why: can이 가능성을, and가 전류 집중이라는 원인과 조직 손상이라는 결과를 한 흐름으로 이어요.
+     B  Metal can [spread] the current and burn tissue.
+     B  Metal can [neutralize] the current and burn tissue.
+     B  Metal can [absorb] the current and burn tissue.
+     B* Metal can [concentrate] the current and burn tissue.
+     chunks: Metal can concentrate / the current / and burn / tissue / .   decoy=<and cool>
+       ~0: AND COOL the current and burn tissue .
+       ~1: Metal can concentrate AND COOL and burn tissue .
+       ~2: Metal can concentrate the current AND COOL tissue .
+       ~3: Metal can concentrate the current and burn AND COOL .
+[7.2] Keep the return path clear of the prosthesis.  || 전류가 돌아오는 경로를 인공 삽입물에서 비켜 두세요. (23)  tag=경로 확보 icon=compass  kind=pa
+     D1: 삽입물에서 비켜 둔 경로를 집도의에게 알려 주세요. (22)
+     D2: 인공 삽입물이 어느 쪽에 있는지 먼저 확인하세요. (21)
+     why: Keep A clear of B는 무엇을 어디에서 떨어뜨려 두라는 틀이고, return path는 전류가 장비로 돌아오는 길이에요.
+     B* Keep the return path clear of the [prosthesis].
+     B  Keep the return path clear of the [ventilator].
+     B  Keep the return path clear of the [pole].
+     B  Keep the return path clear of the [tray].
+     chunks: Keep the return path / clear / of the prosthesis / .   decoy=<of the drapes>
+       ~0: OF THE DRAPES clear of the prosthesis .
+       ~1: Keep the return path OF THE DRAPES of the prosthesis .
+       ~2: Keep the return path clear OF THE DRAPES .
+[7.3] She has a hip implant, so let's watch the current path.  || 고관절 이식물이 있으니 전류 경로를 살핍시다. (20)  tag=경로 주시 icon=magnify  kind=pa
+     D1: 고관절 이식물이 있으니 집도의와 먼저 상의합시다. (22)
+     D2: 심박동기가 있으니 전류 경로를 살핍시다. (18)
+     why: so가 앞 사실인 이식물을 이유로 삼아 뒤 행동을 이끌고, let's watch가 팀이 함께 눈여겨보자는 제안이에요.
+     B  She has a hip [injury], so let's watch the current path.
+     B* She has a hip [implant], so let's watch the current path.
+     B  She has a hip [rash], so let's watch the current path.
+     B  She has a hip [cast], so let's watch the current path.
+     chunks: She has a hip implant, / so let's watch / the current / path / .   decoy=<She has a hip brace,>
+       ~0: SHE HAS A HIP BRACE, so let's watch the current path .
+       ~1: She has a hip implant, SHE HAS A HIP BRACE, the current path .
+       ~2: She has a hip implant, so let's watch SHE HAS A HIP BRACE, path .
+       ~3: She has a hip implant, so let's watch the current SHE HAS A HIP BRACE, .
+[7.4] We don't want the current burning tissue near the metal.  || 금속 근처에서 전류가 조직을 태우는 건 원치 않습니다. (23)  tag=금속 경계 icon=siren  kind=aa
+     D1: 금속 근처에서 전선이 서로 엉키는 건 원치 않습니다. (22)
+     D2: 금속 근처에서 전류가 밖으로 새는 건 원치 않습니다. (22)
+     why: We don't want ...는 금지 명령이 아니라 팀의 바람을 부드럽게 말하는 꼴이고, burning tissue가 피하려는 결과예요.
+     B  We don't want the current burning [wires] near the metal.
+     B  We don't want the current burning [gel] near the metal.
+     B* We don't want the current burning [tissue] near the metal.
+     B  We don't want the current burning [floor] near the metal.
+     chunks: We don't want / the current burning / tissue / near the metal / .   decoy=<near the monitor>
+       ~0: NEAR THE MONITOR the current burning tissue near the metal .
+       ~1: We don't want NEAR THE MONITOR tissue near the metal .
+       ~2: We don't want the current burning NEAR THE MONITOR near the metal .
+       ~3: We don't want the current burning tissue NEAR THE MONITOR .
+[7.5] Let's place it far enough from the prosthesis.  || 인공 삽입물에서 충분히 먼 곳에 붙입시다. (18)  tag=거리 두기 icon=compass  kind=pf
+     D1: 충분히 먼 곳에 붙일 자리를 잡읍시다. (16)
+     D2: 인공 삽입물 종류는 기록에서 찾습니다. (17)
+     why: far enough의 enough가 충분히라는 기준을 붙이고, from 뒤가 피할 대상이에요. 얼마나 먼지는 숫자가 아니라 충분한 거리를 뜻해요.
+     B  Let's place it [high] enough from the prosthesis.
+     B  Let's place it [wide] enough from the prosthesis.
+     B  Let's place it [late] enough from the prosthesis.
+     B* Let's place it [far] enough from the prosthesis.
+     chunks: Let's place it / far enough / from the prosthesis / .   decoy=<wide enough>
+       ~0: WIDE ENOUGH far enough from the prosthesis .
+       ~1: Let's place it WIDE ENOUGH from the prosthesis .
+       ~2: Let's place it far enough WIDE ENOUGH .
+  ORDER ko=금속 이식물 우회 4문장 순서 | tag=대화 흐름 | why=이식물이 있으니 전류 경로를 보자고 하고, 이유를 대고, 패드를 멀리 붙이고, 돌아오는 경로도 비켜 두라고 닫아요.
+    1. She has a hip implant, so let's watch the current path.  (고관절 이식물이 있으니 전류 경로를 살핍시다/주시/magnify)
+    2. That's because metal can concentrate the current and burn tissue.  (금속이 전류를 모아 조직을 태울 수 있어서예요/이유/siren)
+    3. Since metal does that, let's place the pad far enough from the prosthesis.  (금속이 그럴 수 있으니 인공 삽입물에서 충분히 먼 곳에 붙입시다/위치/compass)
+    4. Keep the return path clear of it.  (돌아오는 경로도 거기서 비켜 두세요/경로/shield)
+    swap12: That's because metal can concentrate the current and burn tissue. | She has a hip implant, so let's watch the current path. | Since metal does that, let's place the pad far enough from the prosthesis. | Keep the return path clear of it.
+    swap23: She has a hip implant, so let's watch the current path. | Since metal does that, let's place the pad far enough from the prosthesis. | That's because metal can concentrate the current and burn tissue. | Keep the return path clear of it.
+    swap34: She has a hip implant, so let's watch the current path. | That's because metal can concentrate the current and burn tissue. | Keep the return path clear of it. | Since metal does that, let's place the pad far enough from the prosthesis.
+
+######## S8 소작 연기 흡입 저감 | persona=Megan Ross/스크럽테크/neutral acuity=routine
+   tagline: Let's tighten up smoke capture, the plume is drifting toward the team. | brief: 소작 연기 흡입을 줄이도록 배출을 조정하세요.
+   keyPhrases: ['The evacuator nozzle needs to be right at the tip.', 'Bump up the suction so we capture the plume.', 'Nobody should be inhaling this smoke.']
+[8.0] The evacuator nozzle needs to be right at the tip.  || 배출기 흡인구는 팁 바로 옆에 있어야 합니다. (19)  tag=바로 옆 icon=pushpin  kind=ff
+     D1: 배출기 필터는 주기적으로 교체해야 합니다. (19)
+     D2: 흡인구를 팁 옆에 두려면 호스가 넉넉해야 합니다. (21)
+     why: needs to be는 선택이 아니라 필수 요건이고, right at이 바로 그 자리로 거리를 가장 좁혀요.
+     B* The evacuator nozzle needs to be right at the [tip].
+     B  The evacuator nozzle needs to be right at the [wall].
+     B  The evacuator nozzle needs to be right at the [foot].
+     B  The evacuator nozzle needs to be right at the [door].
+     chunks: The evacuator nozzle / needs to be / right at / the tip / .   decoy=<the wall>
+       ~0: THE WALL needs to be right at the tip .
+       ~1: The evacuator nozzle THE WALL right at the tip .
+       ~2: The evacuator nozzle needs to be THE WALL the tip .
+       ~3: The evacuator nozzle needs to be right at THE WALL .
+[8.1] Bump up the suction so we capture the plume.  || 연기를 포집하도록 흡입력을 높이세요. (17)  tag=흡입력 올리기 icon=gear  kind=pa
+     D1: 연기를 포집하도록 노브를 찾으세요. (16)
+     D2: 연기가 팀에 닿지 않게 흡입력을 높이세요. (18)
+     why: Bump up은 조금 올리다의 가벼운 구동사라 크게 바꾸지 않고 한 단계 높이는 느낌이에요. so we capture the plume이 올리는 이유예요.
+     B  Bump up the [volume] so we capture the plume.
+     B* Bump up the [suction] so we capture the plume.
+     B  Bump up the [light] so we capture the plume.
+     B  Bump up the [heat] so we capture the plume.
+     chunks: Bump up / the suction / so we capture / the plume / .   decoy=<so we measure>
+       ~0: SO WE MEASURE the suction so we capture the plume .
+       ~1: Bump up SO WE MEASURE so we capture the plume .
+       ~2: Bump up the suction SO WE MEASURE the plume .
+       ~3: Bump up the suction so we capture SO WE MEASURE .
+[8.2] Nobody should be inhaling this smoke.  || 아무도 이 연기를 들이마셔서는 안 됩니다. (18)  tag=연기 금지 icon=siren  kind=ff
+     D1: 이 연기는 조직이 타며 계속 올라옵니다. (17)
+     D2: 아무도 이 연기 쪽으로 몸을 숙여서는 안 됩니다. (20)
+     why: should be inhaling은 진행형이라 지금 이 순간에도 마시지 않아야 한다는 느낌이고, Nobody가 예외 없이를 뜻해요.
+     B  Nobody should be [watching] this smoke.
+     B  Nobody should be [touching] this smoke.
+     B* Nobody should be [inhaling] this smoke.
+     B  Nobody should be [moving] this smoke.
+     chunks: Nobody should be / inhaling / this smoke / .   decoy=<should be watching>
+       ~0: SHOULD BE WATCHING inhaling this smoke .
+       ~1: Nobody should be SHOULD BE WATCHING this smoke .
+       ~2: Nobody should be inhaling SHOULD BE WATCHING .
+[8.3] Let's tighten up smoke capture at the source.  || 발생원에서 연기 포집을 더 확실하게 합시다. (19)  tag=포집 강화 icon=gear  kind=pf
+     D1: 연기 포집을 더 확실하게 할 호스를 고릅시다. (19)
+     D2: 연기는 발생원 가까이에서 가장 짙습니다. (18)
+     why: tighten up은 느슨한 것을 조이다에서 온 말이라 이미 하던 일을 더 확실하게 다잡자는 뜻이고, at the source가 어디서 하는지 정해요.
+     B  Let's tighten up smoke capture at the [table].
+     B  Let's tighten up smoke capture at the [corner].
+     B  Let's tighten up smoke capture at the [edge].
+     B* Let's tighten up smoke capture at the [source].
+     chunks: Let's tighten up / smoke capture / at the source / .   decoy=<at the table>
+       ~0: AT THE TABLE smoke capture at the source .
+       ~1: Let's tighten up AT THE TABLE at the source .
+       ~2: Let's tighten up smoke capture AT THE TABLE .
+[8.4] The plume is drifting toward the team.  || 연기가 팀 쪽으로 흘러가고 있습니다. (16)  tag=상태 보고 icon=siren  kind=aa
+     D1: 연기가 마취과 쪽으로 흘러갑니다. (15)
+     D2: 연기가 집도의 쪽으로 흘러가고 있습니다. (18)
+     why: is drifting의 진행형이 지금 연기가 움직이는 중이라는 현재 상황을 알려 주고, toward the team이 방향이에요.
+     B* The plume is [drifting] toward the team.
+     B  The plume is [falling] toward the team.
+     B  The plume is [shrinking] toward the team.
+     B  The plume is [resting] toward the team.
+     chunks: The plume / is drifting / toward the team / .   decoy=<toward the door>
+       ~0: TOWARD THE DOOR is drifting toward the team .
+       ~1: The plume TOWARD THE DOOR toward the team .
+       ~2: The plume is drifting TOWARD THE DOOR .
+[8.5] Move the nozzle closer so nobody breathes the smoke.  || 아무도 연기를 마시지 않도록 흡인구를 더 가까이 옮기세요. (25)  tag=흡인구 이동 icon=pushpin  kind=pa
+     D1: 아무도 연기를 마시지 않도록 흡인구를 옮길 자리를 찾으세요. (26)
+     D2: 더 가까이 옮긴 흡인구는 그대로 손에 잡아 두세요. (21)
+     why: closer로 거리를 줄이라고 방향을 분명히 하고, so nobody breathes the smoke로 이유를 붙여요.
+     B  Move the nozzle [quieter] so nobody breathes the smoke.
+     B* Move the nozzle [closer] so nobody breathes the smoke.
+     B  Move the nozzle [wider] so nobody breathes the smoke.
+     B  Move the nozzle [slower] so nobody breathes the smoke.
+     chunks: Move the nozzle / closer / so nobody breathes / the smoke / .   decoy=<so nobody hears>
+       ~0: SO NOBODY HEARS closer so nobody breathes the smoke .
+       ~1: Move the nozzle SO NOBODY HEARS so nobody breathes the smoke .
+       ~2: Move the nozzle closer SO NOBODY HEARS the smoke .
+       ~3: Move the nozzle closer so nobody breathes SO NOBODY HEARS .
+  ORDER ko=소작 연기 흡입 저감 4문장 순서 | tag=대화 흐름 | why=연기가 팀 쪽으로 간다고 먼저 알리고, 발생원 포집을 다잡자고 하고, 흡인구를 가까이 옮기고, 흡입력까지 올려 나머지를 잡아요.
+    1. The plume is drifting toward the team.  (연기가 팀 쪽으로 흘러가고 있어요/상황/siren)
+    2. So let's tighten up smoke capture at the source.  (그러니 발생원에서 연기 포집을 더 확실하게 합시다/제안/gear)
+    3. Move the nozzle closer so nobody breathes it.  (아무도 마시지 않도록 흡인구를 더 가까이 옮기세요/이동/pushpin)
+    4. With the nozzle there, bump up the suction so we capture the rest.  (그 자리에서 흡입력을 높여 나머지도 포집하세요/보강/gear)
+    swap12: So let's tighten up smoke capture at the source. | The plume is drifting toward the team. | Move the nozzle closer so nobody breathes it. | With the nozzle there, bump up the suction so we capture the rest.
+    swap23: The plume is drifting toward the team. | Move the nozzle closer so nobody breathes it. | So let's tighten up smoke capture at the source. | With the nozzle there, bump up the suction so we capture the rest.
+    swap34: The plume is drifting toward the team. | So let's tighten up smoke capture at the source. | With the nozzle there, bump up the suction so we capture the rest. | Move the nozzle closer so nobody breathes it.
+
+######## S9 소아 접지 패드 크기 | persona=Laura Dean/소아 순회간호사/neutral acuity=urgent
+   tagline: This is a pediatric case, so we need the correctly sized child pad. | brief: 소아 환자에게 맞는 접지 패드 크기를 선택하세요.
+   keyPhrases: ['An adult pad on a child concentrates the current.', "Match the pad to the patient's weight range.", 'Confirm full skin contact on smaller anatomy.']
+[9.0] An adult pad on a child concentrates the current.  || 아동에게 성인용 패드를 쓰면 전류가 한곳에 모입니다. (23)  tag=크기 위험 icon=baby  kind=ff
+     D1: 소아용 패드는 성인용보다 크기가 작게 나옵니다. (21)
+     D2: 패드 크기는 제조사 사용 설명서에 따릅니다. (19)
+     why: An adult pad on a child 전체가 주어이고, 동사 concentrates 하나로 결과를 말해요.
+     B  An adult pad on a child [delays] the current.
+     B  An adult pad on a child [eliminates] the current.
+     B* An adult pad on a child [concentrates] the current.
+     B  An adult pad on a child [records] the current.
+     chunks: An adult pad / on a child / concentrates / the current / .   decoy=<on a cart>
+       ~0: ON A CART on a child concentrates the current .
+       ~1: An adult pad ON A CART concentrates the current .
+       ~2: An adult pad on a child ON A CART the current .
+       ~3: An adult pad on a child concentrates ON A CART .
+[9.1] Match the pad to the patient's weight range.  || 환자 체중 범위에 맞는 패드를 고르세요. (17)  tag=체중 맞춤 icon=check  kind=pf
+     D1: 체중 범위를 라벨에서 읽으세요. (14)
+     D2: 패드 유통기한은 겉면에 적혀 있어요. (16)
+     why: Match A to B 틀로 패드를 환자 몸에 맞추라는 방향을 분명히 하고, weight range는 정확한 값이 아니라 범위예요.
+     B  Match the pad to the patient's [shift] range.
+     B  Match the pad to the patient's [bed] range.
+     B  Match the pad to the patient's [room] range.
+     B* Match the pad to the patient's [weight] range.
+     chunks: Match the pad / to the patient's / weight range / .   decoy=<room number>
+       ~0: ROOM NUMBER to the patient's weight range .
+       ~1: Match the pad ROOM NUMBER weight range .
+       ~2: Match the pad to the patient's ROOM NUMBER .
+[9.2] Confirm full skin contact on smaller anatomy.  || 작은 부위에도 완전 밀착을 확인하세요. (17)  tag=밀착 확인 icon=check  kind=ff
+     D1: 밀착을 확인한 시각을 기록지에 적으세요. (18)
+     D2: 작은 부위일수록 크기가 작아야 해요. (16)
+     why: Confirm은 한 번 보는 것보다 확실히 해 두라는 동사이고, on smaller anatomy가 작은 부위일수록 더 신경 쓰라는 범위를 붙여요.
+     B* Confirm [full] skin contact on smaller anatomy.
+     B  Confirm [loud] skin contact on smaller anatomy.
+     B  Confirm [blue] skin contact on smaller anatomy.
+     B  Confirm [early] skin contact on smaller anatomy.
+     chunks: Confirm full skin contact / on smaller / anatomy / .   decoy=<on the label>
+       ~0: ON THE LABEL on smaller anatomy .
+       ~1: Confirm full skin contact ON THE LABEL anatomy .
+       ~2: Confirm full skin contact on smaller ON THE LABEL .
+[9.3] This is a pediatric case, so we need the correctly sized child pad.  || 소아 환자이니 크기가 맞는 소아용 패드가 필요합니다. (23)  tag=소아 패드 icon=baby  kind=ap
+     D1: 소아 환자이니 크기가 맞는 소아용 마스크가 필요합니다. (24)
+     D2: 소아 환자이니 소아용 패드가 있는지 물어봅니다. (21)
+     why: This is a pediatric case가 이유를, so we need가 그 결과를 이어요. correctly sized는 정확히 맞는 크기를 한 덩어리로 말해요.
+     B  This is a [complex] case, so we need the correctly sized child pad.
+     B* This is a [pediatric] case, so we need the correctly sized child pad.
+     B  This is a [routine] case, so we need the correctly sized child pad.
+     B  This is a [long] case, so we need the correctly sized child pad.
+     chunks: This is a pediatric case, / so we need / the correctly sized / child pad / .   decoy=<child gown>
+       ~0: CHILD GOWN so we need the correctly sized child pad .
+       ~1: This is a pediatric case, CHILD GOWN the correctly sized child pad .
+       ~2: This is a pediatric case, so we need CHILD GOWN child pad .
+       ~3: This is a pediatric case, so we need the correctly sized CHILD GOWN .
+[9.4] Let's confirm the whole pad contacts her skin.  || 패드 전체가 피부에 닿는지 확인합시다. (17)  tag=전체 밀착 icon=check  kind=pf
+     D1: 패드 전체가 피부에 닿게 담요를 걷읍시다. (18)
+     D2: 패드는 몸이 움직이는 쪽으로 밀립니다. (17)
+     why: Let's confirm으로 같이 확인하자는 제안을 하고, the whole pad가 일부가 아니라 전체가 대상임을 못 박아요.
+     B  Let's confirm the [empty] pad contacts her skin.
+     B  Let's confirm the [paper] pad contacts her skin.
+     B* Let's confirm the [whole] pad contacts her skin.
+     B  Let's confirm the [silent] pad contacts her skin.
+     chunks: Let's confirm / the whole pad / contacts her skin / .   decoy=<contacts her bed>
+       ~0: CONTACTS HER BED the whole pad contacts her skin .
+       ~1: Let's confirm CONTACTS HER BED contacts her skin .
+       ~2: Let's confirm the whole pad CONTACTS HER BED .
+[9.5] Check her weight range before you grab a pad.  || 패드를 집기 전에 체중 범위를 확인하세요. (18)  tag=집기 전 확인 icon=check  kind=pf
+     D1: 패드를 집기 전에 환자 차트를 열어 보세요. (18)
+     D2: 체중 범위는 패드 겉면에 적혀 있어요. (16)
+     why: before you grab a pad가 패드를 손에 쥐기 전이라는 시점을 정해, 크기를 먼저 보고 고르는 순서를 만들어요.
+     B  Check her weight range before you [mail] a pad.
+     B  Check her weight range before you [hang] a pad.
+     B  Check her weight range before you [paint] a pad.
+     B* Check her weight range before you [grab] a pad.
+     chunks: Check her / weight range / before you grab / a pad / .   decoy=<a tray>
+       ~0: A TRAY weight range before you grab a pad .
+       ~1: Check her A TRAY before you grab a pad .
+       ~2: Check her weight range A TRAY a pad .
+       ~3: Check her weight range before you grab A TRAY .
+  ORDER ko=소아 접지 패드 크기 4문장 순서 | tag=대화 흐름 | why=소아 환자임을 먼저 말하고, 패드를 집기 전에 체중 범위를 보고, 그 범위에 맞는 패드를 고른 뒤, 붙인 다음 밀착을 확인해요.
+    1. This is a pediatric case, so we need the correctly sized child pad.  (소아 환자이니 크기가 맞는 소아용 패드가 필요합니다/상황/baby)
+    2. Check her weight range before you grab a pad.  (패드를 집기 전에 체중 범위를 확인하세요/확인/check)
+    3. Match the pad to that range.  (그 범위에 맞는 패드를 고르세요/선택/pushpin)
+    4. Confirm full skin contact on her smaller anatomy.  (작은 부위에도 완전 밀착을 확인하세요/밀착/bandage)
+    swap12: Check her weight range before you grab a pad. | This is a pediatric case, so we need the correctly sized child pad. | Match the pad to that range. | Confirm full skin contact on her smaller anatomy.
+    swap23: This is a pediatric case, so we need the correctly sized child pad. | Match the pad to that range. | Check her weight range before you grab a pad. | Confirm full skin contact on her smaller anatomy.
+    swap34: This is a pediatric case, so we need the correctly sized child pad. | Check her weight range before you grab a pad. | Confirm full skin contact on her smaller anatomy. | Match the pad to that range.
+
+######## S10 습기·소독액 화상 예방 | persona=Steven Park/순회간호사/neutral acuity=urgent
+   tagline: Let's make sure no prep solution pooled under the pad or the drapes. | brief: 소독액 고임과 습기로 인한 화상을 예방하세요.
+   keyPhrases: ['Wet skin under the pad can cause a burn.', 'Wick away any pooled prep before we drape.', 'Let the alcohol prep dry fully first.']
+[10.0] Wet skin under the pad can cause a burn.  || 패드 아래 젖은 피부는 화상을 일으킬 수 있습니다. (21)  tag=젖은 피부 icon=siren  kind=aa
+     D1: 패드 아래 젖은 피부는 패드를 들뜨게 합니다. (19)
+     D2: 패드 아래 젖은 피부는 밀착을 떨어뜨립니다. (19)
+     why: Wet skin under the pad가 위험한 조건이고 can cause a burn이 가능한 결과예요. can은 반드시가 아니라 가능성을 말해요.
+     B* [Wet] skin under the pad can cause a burn.
+     B  [Loud] skin under the pad can cause a burn.
+     B  [Pale] skin under the pad can cause a burn.
+     B  [Thin] skin under the pad can cause a burn.
+     chunks: Wet skin / under the pad / can cause / a burn / .   decoy=<a rash>
+       ~0: A RASH under the pad can cause a burn .
+       ~1: Wet skin A RASH can cause a burn .
+       ~2: Wet skin under the pad A RASH a burn .
+       ~3: Wet skin under the pad can cause A RASH .
+[10.1] Wick away any pooled prep before we drape.  || 드레이프를 덮기 전에 고인 소독제를 흡수시켜 제거하세요. (25)  tag=고임 제거 icon=check  kind=pa
+     D1: 드레이프를 덮기 전에 고인 소독제를 흡수시킬 거즈를 펴 두세요. (27)
+     D2: 고인 소독제를 걷어 낸 거즈는 수술대에서 치우세요. (22)
+     why: Wick away는 심지처럼 빨아들여 없애다라는 구동사라 문지르지 않고 흡수시켜 걷어 내는 방법을 말해요. any는 하나도 남기지 말라는 뉘앙스예요.
+     B  [Spray] away any pooled prep before we drape.
+     B* [Wick] away any pooled prep before we drape.
+     B  [Pour] away any pooled prep before we drape.
+     B  [Sweep] away any pooled prep before we drape.
+     chunks: Wick away / any pooled prep / before we drape / .   decoy=<before we gown>
+       ~0: BEFORE WE GOWN any pooled prep before we drape .
+       ~1: Wick away BEFORE WE GOWN before we drape .
+       ~2: Wick away any pooled prep BEFORE WE GOWN .
+[10.2] Let the alcohol prep dry fully first.  || 알코올 소독제를 먼저 완전히 말리세요. (17)  tag=충분히 말리기 icon=calendar  kind=pa
+     D1: 다 마른 부위에 드레이프를 덮으세요. (16)
+     D2: 알코올 증기는 드레이프 아래에 갇힐 수 있어요. (20)
+     why: Let은 사역 구조라 소독제가 스스로 마르게 놔두라는 뜻이고, fully는 겉만이 아니라 끝까지를 말해요.
+     B  Let the alcohol prep dry [loudly] first.
+     B  Let the alcohol prep dry [upward] first.
+     B* Let the alcohol prep dry [fully] first.
+     B  Let the alcohol prep dry [slowly] first.
+     chunks: Let the alcohol prep / dry fully / first / .   decoy=<turn blue>
+       ~0: TURN BLUE dry fully first .
+       ~1: Let the alcohol prep TURN BLUE first .
+       ~2: Let the alcohol prep dry fully TURN BLUE .
+[10.3] Let's make sure no prep solution pooled under the pad.  || 패드 아래 소독액이 고이지 않았는지 확인합시다. (21)  tag=고임 확인 icon=check  kind=pf
+     D1: 패드 아래 소독액이 고이지 않았는지 조명으로 비춥시다. (24)
+     D2: 소독액은 몸의 낮은 곳으로 흘러서 고입니다. (19)
+     why: make sure는 틀림없이 하도록 확인하다라는 뜻이라 한 번 훑는 것보다 확실히 하자는 느낌이고, pooled는 이미 일어난 일이라 과거형이에요.
+     B  Let's make sure no prep solution pooled [during] the pad.
+     B  Let's make sure no prep solution pooled [until] the pad.
+     B  Let's make sure no prep solution pooled [despite] the pad.
+     B* Let's make sure no prep solution pooled [under] the pad.
+     chunks: Let's make sure / no prep solution / pooled / under the pad / .   decoy=<under the lamp>
+       ~0: UNDER THE LAMP no prep solution pooled under the pad .
+       ~1: Let's make sure UNDER THE LAMP pooled under the pad .
+       ~2: Let's make sure no prep solution UNDER THE LAMP under the pad .
+       ~3: Let's make sure no prep solution pooled UNDER THE LAMP .
+[10.4] Give the prep enough time to dry before we drape.  || 드레이프를 덮기 전에 소독제가 마를 시간을 충분히 주세요. (25)  tag=건조 시간 icon=calendar  kind=pf
+     D1: 드레이프를 덮기 전에 소독제가 마를 시간을 시계로 재세요. (25)
+     D2: 드레이프를 덮기 전에 소독제마다 마르는 시간이 달라요. (24)
+     why: enough time to dry에서 enough가 짧게 넘기지 말라는 기준이에요. 필요한 시간은 제품 사용 설명서를 따라요.
+     B* Give the prep [enough] time to dry before we drape.
+     B  Give the prep [green] time to dry before we drape.
+     B  Give the prep [sunny] time to dry before we drape.
+     B  Give the prep [quiet] time to dry before we drape.
+     chunks: Give the prep / enough time / to dry / before we drape / .   decoy=<to cool>
+       ~0: TO COOL enough time to dry before we drape .
+       ~1: Give the prep TO COOL to dry before we drape .
+       ~2: Give the prep enough time TO COOL before we drape .
+       ~3: Give the prep enough time to dry TO COOL .
+[10.5] Check that the drapes are dry too.  || 드레이프도 말랐는지 확인하세요. (15)  tag=드레이프 건조 icon=check  kind=ff
+     D1: 젖은 드레이프는 교체해야 해요. (14)
+     D2: 말랐는지 확인할 드레이프를 꺼내 오세요. (18)
+     why: too가 앞에서 말한 피부와 소독제에 이어 드레이프도 같은 조건이라는 점을 덧붙여요.
+     B  Check that the drapes are [flat] too.
+     B* Check that the drapes are [dry] too.
+     B  Check that the drapes are [folded] too.
+     B  Check that the drapes are [open] too.
+     chunks: Check / that the drapes / are dry too / .   decoy=<are tight too>
+       ~0: ARE TIGHT TOO that the drapes are dry too .
+       ~1: Check ARE TIGHT TOO are dry too .
+       ~2: Check that the drapes ARE TIGHT TOO .
+  ORDER ko=습기·소독액 화상 예방 4문장 순서 | tag=대화 흐름 | why=고인 소독제를 먼저 걷어 내고, 충분히 말리고, 드레이프도 말랐는지 확인한 뒤에야 덮을 수 있어요.
+    1. Wick away any pooled prep before we drape.  (드레이프를 덮기 전에 고인 소독제를 흡수시켜 제거하세요/고임/check)
+    2. After that, let the alcohol prep dry fully.  (그다음 알코올 소독제를 완전히 말리세요/건조/calendar)
+    3. Once it's dry, check that the drapes are dry before we drape.  (마르면 덮기 전에 드레이프도 말랐는지 확인하세요/점검/magnify)
+    4. Only then do we drape.  (그제야 드레이프를 덮어요/덮기/shield)
+    swap12: After that, let the alcohol prep dry fully. | Wick away any pooled prep before we drape. | Once it's dry, check that the drapes are dry before we drape. | Only then do we drape.
+    swap23: Wick away any pooled prep before we drape. | Once it's dry, check that the drapes are dry before we drape. | After that, let the alcohol prep dry fully. | Only then do we drape.
+    swap34: Wick away any pooled prep before we drape. | After that, let the alcohol prep dry fully. | Only then do we drape. | Once it's dry, check that the drapes are dry before we drape.
+
+######## S11 단극·양극 선택 | persona=Amanda Hughes/스크럽테크/neutral acuity=routine
+   tagline: For this delicate tissue, let's set up bipolar instead of monopolar. | brief: 조직과 상황에 맞게 mono·bipolar를 선택하세요.
+   keyPhrases: ['Bipolar keeps the current between the tips.', "Monopolar needs a return pad, bipolar doesn't.", 'Near a pacemaker, bipolar is safer.']
+[11.0] Bipolar keeps the current between the tips.  || 양극은 전류를 양 끝 사이에만 유지합니다. (18)  tag=양극 원리 icon=gear  kind=ff
+     D1: 양극은 집은 조직만 응고시킵니다. (15)
+     D2: 양극은 주로 섬세한 조직에 쓰는 편입니다. (18)
+     why: keeps ... between the tips는 전류가 새지 않고 두 끝 사이에 머문다는 뜻이에요.
+     B  Bipolar keeps the current between the [walls].
+     B  Bipolar keeps the current between the [hands].
+     B* Bipolar keeps the current between the [tips].
+     B  Bipolar keeps the current between the [rooms].
+     chunks: Bipolar keeps / the current / between the tips / .   decoy=<between the lights>
+       ~0: BETWEEN THE LIGHTS the current between the tips .
+       ~1: Bipolar keeps BETWEEN THE LIGHTS between the tips .
+       ~2: Bipolar keeps the current BETWEEN THE LIGHTS .
+[11.1] Monopolar needs a return pad, bipolar doesn't.  || 단극은 접지 패드가 필요하지만 양극은 필요 없습니다. (23)  tag=패드 필요 icon=check  kind=ff
+     D1: 단극은 전류가 몸을 거쳐 패드로 돌아옵니다. (19)
+     D2: 단극은 펜슬을 쓰지만 양극은 집게를 씁니다. (19)
+     why: needs와 doesn't를 쉼표로 맞세워 단극과 양극의 차이를 한 문장에 나란히 놓아요.
+     B  Monopolar needs a [heat] pad, bipolar doesn't.
+     B  Monopolar needs a [foam] pad, bipolar doesn't.
+     B  Monopolar needs a [paper] pad, bipolar doesn't.
+     B* Monopolar needs a [return] pad, bipolar doesn't.
+     chunks: Monopolar needs / a return pad, / bipolar doesn't / .   decoy=<a heat pad,>
+       ~0: A HEAT PAD, a return pad, bipolar doesn't .
+       ~1: Monopolar needs A HEAT PAD, bipolar doesn't .
+       ~2: Monopolar needs a return pad, A HEAT PAD, .
+[11.2] Near a pacemaker, bipolar is safer.  || 심박동기 근처에서는 양극이 더 안전합니다. (19)  tag=심박동기 icon=shield  kind=ff
+     D1: 심박동기 보유자는 장치 종류가 중요합니다. (19)
+     D2: ICD 근처에서도 양극이 더 안전합니다. (18)
+     why: Near a pacemaker가 조건을 문장 앞에 먼저 놓아 어떤 상황의 판단인지 밝히고, safer는 단극보다 낫다는 비교예요.
+     B* Near a pacemaker, bipolar is [safer].
+     B  Near a pacemaker, bipolar is [faster].
+     B  Near a pacemaker, bipolar is [louder].
+     B  Near a pacemaker, bipolar is [slower].
+     chunks: Near a pacemaker, / bipolar / is safer / .   decoy=<is quieter>
+       ~0: IS QUIETER bipolar is safer .
+       ~1: Near a pacemaker, IS QUIETER is safer .
+       ~2: Near a pacemaker, bipolar IS QUIETER .
+[11.3] For this delicate tissue, let's set up bipolar instead of monopolar.  || 섬세한 조직이니 단극 대신 양극을 준비합시다. (20)  tag=모드 선택 icon=gear  kind=pq
+     D1: 신경 가까이라 단극 대신 양극을 준비합시다. (19)
+     D2: 양극을 준비할 자리를 메이요 위에 비웁시다. (19)
+     why: instead of로 고르지 않을 쪽을 함께 밝혀 단극 대신 양극이라는 선택을 한 문장에 담고, For this delicate tissue가 이유를 앞에서 줘요.
+     B  For this [thick] tissue, let's set up bipolar instead of monopolar.
+     B* For this [delicate] tissue, let's set up bipolar instead of monopolar.
+     B  For this [dense] tissue, let's set up bipolar instead of monopolar.
+     B  For this [scarred] tissue, let's set up bipolar instead of monopolar.
+     chunks: For this delicate tissue, / let's set up / bipolar / instead of monopolar / .   decoy=<instead of suction>
+       ~0: INSTEAD OF SUCTION let's set up bipolar instead of monopolar .
+       ~1: For this delicate tissue, INSTEAD OF SUCTION bipolar instead of monopolar .
+       ~2: For this delicate tissue, let's set up INSTEAD OF SUCTION instead of monopolar .
+       ~3: For this delicate tissue, let's set up bipolar INSTEAD OF SUCTION .
+[11.4] Bipolar doesn't need a return pad at all.  || 양극은 접지 패드가 아예 필요 없습니다. (17)  tag=패드 불필요 icon=check  kind=ff
+     D1: 양극은 집게 끝 사이로 전류가 흐릅니다. (17)
+     D2: 양극은 접지 패드 경보도 울리지 않습니다. (18)
+     why: at all은 조금도라는 강조예요. 양극은 전류가 집게 끝 사이에서 돌아와서 접지 패드가 필요 없어요.
+     B  Bipolar doesn't [touch] a return pad at all.
+     B  Bipolar doesn't [hold] a return pad at all.
+     B* Bipolar doesn't [need] a return pad at all.
+     B  Bipolar doesn't [wear] a return pad at all.
+     chunks: Bipolar doesn't need / a return pad / at all / .   decoy=<a fresh pad>
+       ~0: A FRESH PAD a return pad at all .
+       ~1: Bipolar doesn't need A FRESH PAD at all .
+       ~2: Bipolar doesn't need a return pad A FRESH PAD .
+[11.5] Let's choose the mode that fits this tissue.  || 이 조직에 맞는 모드를 고릅시다. (14)  tag=모드 고르기 icon=gear  kind=vf
+     D1: 이 조직에 맞는 모드를 적읍시다. (14)
+     D2: 단극과 양극 모드는 장비마다 다릅니다. (17)
+     why: Let's choose는 같이 정하자는 제안이고, that fits this tissue가 mode를 꾸며 기준을 줘요. 어떤 모드인지는 말하지 않고 기준만 말해요.
+     B  Let's choose the mode that [heals] this tissue.
+     B  Let's choose the mode that [hurts] this tissue.
+     B  Let's choose the mode that [stains] this tissue.
+     B* Let's choose the mode that [fits] this tissue.
+     chunks: Let's choose / the mode / that fits / this tissue / .   decoy=<this cable>
+       ~0: THIS CABLE the mode that fits this tissue .
+       ~1: Let's choose THIS CABLE that fits this tissue .
+       ~2: Let's choose the mode THIS CABLE this tissue .
+       ~3: Let's choose the mode that fits THIS CABLE .
+  ORDER ko=단극·양극 선택 4문장 순서 | tag=대화 흐름 | why=조직에 맞는 모드를 고르자고 먼저 말하고, 섬세한 조직이라 양극을 정하고, 양극은 접지 패드가 필요 없다는 점을 알리고, 단극으로 바꾸면 패드가 다시 필요하다고 짚어 닫아요.
+    1. Let's choose the mode that fits this tissue.  (이 조직에 맞는 모드를 고릅시다/선택/gear)
+    2. For this delicate tissue, let's set up bipolar instead of monopolar.  (섬세한 조직이니 단극 대신 양극을 준비합시다/결정/check)
+    3. Bipolar doesn't need a return pad at all.  (양극은 접지 패드가 아예 필요 없습니다/이유/bulb)
+    4. If we switch to monopolar, we'd still need a pad.  (단극으로 바꾸면 그때는 패드가 필요해요/단서/pushpin)
+    swap12: For this delicate tissue, let's set up bipolar instead of monopolar. | Let's choose the mode that fits this tissue. | Bipolar doesn't need a return pad at all. | If we switch to monopolar, we'd still need a pad.
+    swap23: Let's choose the mode that fits this tissue. | Bipolar doesn't need a return pad at all. | For this delicate tissue, let's set up bipolar instead of monopolar. | If we switch to monopolar, we'd still need a pad.
+    swap34: Let's choose the mode that fits this tissue. | For this delicate tissue, let's set up bipolar instead of monopolar. | If we switch to monopolar, we'd still need a pad. | Bipolar doesn't need a return pad at all.
+
+######## S12 오류 알람 대응 | persona=Derek Hall/생체의공 담당자/neutral acuity=urgent
+   tagline: The unit's throwing a pad contact alarm, let's find the fault. | brief: 소작기 오류 알람을 확인하고 원인을 찾으세요.
+   keyPhrases: ['That alarm means the pad contact is poor.', 'Check for a lifted edge or a loose cable.', "Don't reactivate until we clear the fault."]
+[12.0] That alarm means the pad contact is poor.  || 그 알람은 패드 접촉이 좋지 않다는 뜻입니다. (19)  tag=알람 뜻 icon=bell  kind=ff
+     D1: 그 알람은 케이블이 빠졌을 수도 있다는 뜻입니다. (21)
+     D2: 패드 접촉 알람은 장비가 스스로 감지합니다. (19)
+     why: That alarm means ...는 소리의 뜻을 풀어 주는 설명 틀이고, poor는 접촉이 부족하다는 상태를 말해요.
+     B* That alarm means the pad contact is [poor].
+     B  That alarm means the pad contact is [strong].
+     B  That alarm means the pad contact is [wet].
+     B  That alarm means the pad contact is [slow].
+     chunks: That alarm means / the pad contact / is poor / .   decoy=<the drape>
+       ~0: THE DRAPE the pad contact is poor .
+       ~1: That alarm means THE DRAPE is poor .
+       ~2: That alarm means the pad contact THE DRAPE .
+[12.1] Check for a lifted edge or a loose cable.  || 들뜬 가장자리나 헐거운 케이블이 있는지 확인하세요. (23)  tag=원인 찾기 icon=magnify  kind=pa
+     D1: 들뜬 가장자리나 헐거운 케이블 쪽으로 불빛을 비추세요. (24)
+     D2: 알람과 함께 뜨는 메시지를 끝까지 읽으세요. (19)
+     why: Check for a ... or a ...는 확인할 후보를 or로 나열해 하나만 보지 말고 둘 다 보라는 뜻이에요.
+     B  Check for a [dirty] edge or a loose cable.
+     B* Check for a [lifted] edge or a loose cable.
+     B  Check for a [flat] edge or a loose cable.
+     B  Check for a [small] edge or a loose cable.
+     chunks: Check / for a lifted / edge / or a loose cable / .   decoy=<or a spare cable>
+       ~0: OR A SPARE CABLE for a lifted edge or a loose cable .
+       ~1: Check OR A SPARE CABLE edge or a loose cable .
+       ~2: Check for a lifted OR A SPARE CABLE or a loose cable .
+       ~3: Check for a lifted edge OR A SPARE CABLE .
+[12.2] Don't reactivate until we clear the fault.  || 결함을 해결할 때까지 재작동하지 마세요. (18)  tag=재작동 금지 icon=siren  kind=aa
+     D1: 결함을 찾으며 소리를 줄이지 마세요. (16)
+     D2: 결함을 해결할 때까지 알람 메시지를 지우지 마세요. (22)
+     why: Don't ... until은 할 때까지 하지 마라는 틀로, 조건이 풀리기 전의 금지를 말해요. fault를 해결해야 금지가 풀려요.
+     B  Don't [unplug] until we clear the fault.
+     B  Don't [reset] until we clear the fault.
+     B* Don't [reactivate] until we clear the fault.
+     B  Don't [replace] until we clear the fault.
+     chunks: Don't reactivate / until we clear / the fault / .   decoy=<the tray>
+       ~0: THE TRAY until we clear the fault .
+       ~1: Don't reactivate THE TRAY the fault .
+       ~2: Don't reactivate until we clear THE TRAY .
+[12.3] The unit's throwing a pad contact alarm, let's find the fault.  || 기기가 패드 접촉 알람을 울리니 결함을 찾읍시다. (21)  tag=결함 찾기 icon=magnify  kind=pf
+     D1: 알람을 울리니 결함이 뜬 메시지를 읽읍시다. (19)
+     D2: 패드 접촉 알람은 소리와 불빛으로 알립니다. (19)
+     why: throwing은 알람을 던지듯 울린다는 구어 표현이고, let's find the fault가 곧바로 할 일을 같이 하자고 말해요.
+     B  The unit's [pulling] a pad contact alarm, let's find the fault.
+     B  The unit's [hiding] a pad contact alarm, let's find the fault.
+     B  The unit's [filling] a pad contact alarm, let's find the fault.
+     B* The unit's [throwing] a pad contact alarm, let's find the fault.
+     chunks: The unit's throwing / a pad contact alarm, / let's find / the fault / .   decoy=<the stool>
+       ~0: THE STOOL a pad contact alarm, let's find the fault .
+       ~1: The unit's throwing THE STOOL let's find the fault .
+       ~2: The unit's throwing a pad contact alarm, THE STOOL the fault .
+       ~3: The unit's throwing a pad contact alarm, let's find THE STOOL .
+[12.4] Once we fix it, we can reactivate safely.  || 고치고 나면 안전하게 다시 작동시킬 수 있습니다. (21)  tag=재작동 조건 icon=check  kind=aa
+     D1: 고치고 나면 메시지를 닫을 수 있습니다. (17)
+     D2: 고치고 나면 원인을 차트에 남길 수 있습니다. (19)
+     why: Once we fix it가 조건이 풀리는 순간을 말하고, we can reactivate safely가 그때 허락되는 일이에요. safely가 허락의 이유예요.
+     B* Once we fix it, we can reactivate [safely].
+     B  Once we fix it, we can reactivate [quickly].
+     B  Once we fix it, we can reactivate [quietly].
+     B  Once we fix it, we can reactivate [twice].
+     chunks: Once we fix it, / we can reactivate / safely / .   decoy=<we can restock>
+       ~0: WE CAN RESTOCK we can reactivate safely .
+       ~1: Once we fix it, WE CAN RESTOCK safely .
+       ~2: Once we fix it, we can reactivate WE CAN RESTOCK .
+[12.5] Let's check the cable connection first.  || 먼저 케이블 연결을 확인합시다. (14)  tag=케이블 점검 icon=gear  kind=vf
+     D1: 먼저 케이블 연결을 풀어 둡시다. (14)
+     D2: 케이블은 전용 소켓에만 맞습니다. (15)
+     why: first가 여러 원인 중 손쉬운 것부터 순서를 정해요. Let's check는 같이 보자는 제안이에요.
+     B  Let's check the cable [length] first.
+     B* Let's check the cable [connection] first.
+     B  Let's check the cable [position] first.
+     B  Let's check the cable [color] first.
+     chunks: Let's check / the cable connection / first / .   decoy=<the cable holder>
+       ~0: THE CABLE HOLDER the cable connection first .
+       ~1: Let's check THE CABLE HOLDER first .
+       ~2: Let's check the cable connection THE CABLE HOLDER .
+  ORDER ko=오류 알람 대응 4문장 순서 | tag=대화 흐름 | why=알람을 알리고, 결함을 풀기 전에는 다시 켜지 않기로 하고, 원인을 찾은 뒤, 고쳐야 안전하게 다시 켜요.
+    1. The unit's throwing a pad contact alarm.  (기기가 패드 접촉 알람을 울리고 있어요/알람/bell)
+    2. Don't reactivate until we clear the fault.  (결함을 해결할 때까지 재작동하지 마세요/금지/siren)
+    3. Check for a lifted edge or a loose cable to find it.  (그걸 찾으려면 들뜬 가장자리나 헐거운 케이블을 확인하세요/원인/magnify)
+    4. Once we fix it, we can reactivate safely.  (고치고 나면 안전하게 다시 작동시킬 수 있어요/재개/check)
+    swap12: Don't reactivate until we clear the fault. | The unit's throwing a pad contact alarm. | Check for a lifted edge or a loose cable to find it. | Once we fix it, we can reactivate safely.
+    swap23: The unit's throwing a pad contact alarm. | Check for a lifted edge or a loose cable to find it. | Don't reactivate until we clear the fault. | Once we fix it, we can reactivate safely.
+    swap34: The unit's throwing a pad contact alarm. | Don't reactivate until we clear the fault. | Once we fix it, we can reactivate safely. | Check for a lifted edge or a loose cable to find it.
+
+######## S13 부착면 피부 준비 | persona=Nicole Barnes/순회간호사/neutral acuity=routine
+   tagline: Let's clip the hair and wipe the site so the pad seats well. | brief: 체모 제거와 피부 준비로 접지면을 마련하세요.
+   keyPhrases: ["Clip, don't shave, to avoid nicks.", 'Wipe off lotion or moisture first.', 'Good prep means good contact and no burns.']
+[13.0] Clip, don't shave, to avoid nicks.  || 상처를 피하려면 면도가 아니라 클리핑하세요. (20)  tag=털 정리 icon=check  kind=pf
+     D1: 상처가 없게 클리퍼 날을 갈아 두세요. (16)
+     D2: 클리퍼는 날이 피부에 바로 닿지 않게 돼 있어요. (20)
+     why: Clip, don't shave는 할 것과 하지 말 것을 쉼표로 나란히 놓아 대비를 만들고, to avoid nicks가 이유예요.
+     B  Clip, don't [scrub], to avoid nicks.
+     B  Clip, don't [pluck], to avoid nicks.
+     B* Clip, don't [shave], to avoid nicks.
+     B  Clip, don't [scratch], to avoid nicks.
+     chunks: Clip, / don't shave, / to avoid nicks / .   decoy=<don't rub,>
+       ~0: DON'T RUB, don't shave, to avoid nicks .
+       ~1: Clip, DON'T RUB, to avoid nicks .
+       ~2: Clip, don't shave, DON'T RUB, .
+[13.1] Wipe off lotion or moisture first.  || 먼저 로션이나 습기를 닦아 내세요. (15)  tag=닦아 내기 icon=check  kind=pf
+     D1: 로션이나 습기를 닦을 거즈를 접으세요. (17)
+     D2: 로션은 접착을 잘 방해해요. (12)
+     why: Wipe off는 표면에 붙은 것을 닦아 떼어 내는 구동사이고, lotion or moisture는 두 가지를 or로 나열해요. first가 순서예요.
+     B  Wipe off lotion or [sound] first.
+     B  Wipe off lotion or [sugar] first.
+     B  Wipe off lotion or [jewelry] first.
+     B* Wipe off lotion or [moisture] first.
+     chunks: Wipe off / lotion or moisture / first / .   decoy=<gloves or gowns>
+       ~0: GLOVES OR GOWNS lotion or moisture first .
+       ~1: Wipe off GLOVES OR GOWNS first .
+       ~2: Wipe off lotion or moisture GLOVES OR GOWNS .
+[13.2] Good prep means good contact and no burns.  || 좋은 소독 준비는 좋은 접촉과 화상 없음을 뜻합니다. (22)  tag=준비의 결과 icon=bulb  kind=aa
+     D1: 좋은 소독 준비는 좋은 접촉과 빠른 시작을 뜻합니다. (22)
+     D2: 좋은 소독 준비는 좋은 접촉과 적은 소음을 뜻합니다. (22)
+     why: Good prep means good contact...는 준비가 결과로 이어진다는 등식 꼴이고, good이 두 번 반복돼 준비와 접촉을 짝지어요.
+     B* Good prep means good contact and no [burns].
+     B  Good prep means good contact and no [delays].
+     B  Good prep means good contact and no [leaks].
+     B  Good prep means good contact and no [noise].
+     chunks: Good prep / means / good contact / and no burns / .   decoy=<and no leaks>
+       ~0: AND NO LEAKS means good contact and no burns .
+       ~1: Good prep AND NO LEAKS good contact and no burns .
+       ~2: Good prep means AND NO LEAKS and no burns .
+       ~3: Good prep means good contact AND NO LEAKS .
+[13.3] Let's clip the hair and wipe the site so the pad seats well.  || 패드가 잘 안착하도록 체모를 깎고 부위를 닦읍시다. (22)  tag=털·피부 준비 icon=check  kind=pp
+     D1: 패드가 잘 안착하도록 체모를 깎을 곳을 정합시다. (21)
+     D2: 체모를 깎고 부위를 닦을 클리퍼와 거즈를 챙깁시다. (22)
+     why: clip과 wipe 두 동작을 and로 이어 순서대로 하자고 하고, so the pad seats well이 둘을 하는 목적이에요.
+     B  Let's clip the hair and [scrub] the site so the pad seats well.
+     B* Let's clip the hair and [wipe] the site so the pad seats well.
+     B  Let's clip the hair and [name] the site so the pad seats well.
+     B  Let's clip the hair and [wrap] the site so the pad seats well.
+     chunks: Let's clip the hair / and wipe the site / so the pad / seats well / .   decoy=<and count the site>
+       ~0: AND COUNT THE SITE and wipe the site so the pad seats well .
+       ~1: Let's clip the hair AND COUNT THE SITE so the pad seats well .
+       ~2: Let's clip the hair and wipe the site AND COUNT THE SITE seats well .
+       ~3: Let's clip the hair and wipe the site so the pad AND COUNT THE SITE .
+[13.4] A clean, dry site helps the pad seat evenly.  || 깨끗하고 마른 부위는 패드가 고르게 안착하도록 돕습니다. (25)  tag=깨끗·건조 icon=check  kind=aa
+     D1: 깨끗하고 마른 부위는 패드가 오래 붙어 있도록 돕습니다. (24)
+     D2: 깨끗하고 마른 부위는 소음이 덜 나도록 돕습니다. (21)
+     why: A clean, dry site가 주어이고 helps the pad seat evenly가 도움이 되는 결과예요. helps라서 이것이 유일한 조건은 아니에요.
+     B  A clean, [warm] site helps the pad seat evenly.
+     B  A clean, [soft] site helps the pad seat evenly.
+     B* A clean, [dry] site helps the pad seat evenly.
+     B  A clean, [pale] site helps the pad seat evenly.
+     chunks: A clean, dry / site / helps the pad / seat evenly / .   decoy=<hand>
+       ~0: HAND site helps the pad seat evenly .
+       ~1: A clean, dry HAND helps the pad seat evenly .
+       ~2: A clean, dry site HAND seat evenly .
+       ~3: A clean, dry site helps the pad HAND .
+[13.5] Let's check the skin is ready before we apply it.  || 부착하기 전에 피부가 준비됐는지 확인합시다. (20)  tag=붙이기 전 확인 icon=check  kind=ff
+     D1: 피부 준비는 붙이기 전에 미리 끝냅니다. (17)
+     D2: 준비가 끝난 피부에 한 번에 부착합시다. (17)
+     why: before we apply it가 확인을 마쳐야 하는 때를 못 박고, skin is ready는 준비가 끝난 상태를 말해요.
+     B  Let's check the skin is [red] before we apply it.
+     B  Let's check the skin is [tight] before we apply it.
+     B  Let's check the skin is [new] before we apply it.
+     B* Let's check the skin is [ready] before we apply it.
+     chunks: Let's check / the skin is ready / before we apply / it / .   decoy=<before we clean it>
+       ~0: BEFORE WE CLEAN IT the skin is ready before we apply it .
+       ~1: Let's check BEFORE WE CLEAN IT before we apply it .
+       ~2: Let's check the skin is ready BEFORE WE CLEAN IT it .
+       ~3: Let's check the skin is ready before we apply BEFORE WE CLEAN IT .
+  ORDER ko=부착면 피부 준비 4문장 순서 | tag=대화 흐름 | why=털을 먼저 깎고, 로션과 습기를 닦아 낸 뒤, 피부가 준비됐는지 확인하고, 좋은 준비가 좋은 접촉으로 이어진다고 닫아요.
+    1. Clip, don't shave, to avoid nicks.  (상처를 피하려면 면도 말고 클리핑하세요/털/check)
+    2. After that, wipe off lotion or moisture.  (그다음 로션이나 습기를 닦아 내세요/닦기/bandage)
+    3. Check that the skin is clean and dry before we apply the pad.  (패드를 붙이기 전에 피부가 깨끗하고 마른지 확인하세요/확인/magnify)
+    4. Good prep means good contact and no burns.  (좋은 준비는 좋은 접촉과 화상 없음을 뜻해요/결과/bulb)
+    swap12: After that, wipe off lotion or moisture. | Clip, don't shave, to avoid nicks. | Check that the skin is clean and dry before we apply the pad. | Good prep means good contact and no burns.
+    swap23: Clip, don't shave, to avoid nicks. | Check that the skin is clean and dry before we apply the pad. | After that, wipe off lotion or moisture. | Good prep means good contact and no burns.
+    swap34: Clip, don't shave, to avoid nicks. | After that, wipe off lotion or moisture. | Good prep means good contact and no burns. | Check that the skin is clean and dry before we apply the pad.
+
+######## S14 이동 후 접촉 재확인 | persona=Patrick Owens/순회간호사/neutral acuity=routine
+   tagline: We repositioned him, so let's re-check the pad hasn't shifted or lifted. | brief: 환자 이동 후 접지 패드 접촉을 재확인하세요.
+   keyPhrases: ['After repositioning, always recheck the pad.', 'Feel for any edge that lifted during the move.', 'If it shifted, we replace it, not press it back.']
+[14.0] After repositioning, always recheck the pad.  || 체위를 바꾼 뒤에는 항상 패드를 다시 확인하세요. (21)  tag=체위 후 확인 icon=redo  kind=pf
+     D1: 체위를 바꿀 때 패드가 눌리지 않게 받쳐 주세요. (20)
+     D2: 체위를 바꾼 뒤에는 패드가 자주 밀려요. (17)
+     why: After repositioning이 때를 앞에 놓은 부사구이고 always가 예외 없이를 강조해요. re-가 이미 한 번 한 것을 다시라는 뜻이에요.
+     B* After repositioning, always [recheck] the pad.
+     B  After repositioning, always [relabel] the pad.
+     B  After repositioning, always [resize] the pad.
+     B  After repositioning, always [restock] the pad.
+     chunks: After repositioning, / always recheck / the pad / .   decoy=<the light>
+       ~0: THE LIGHT always recheck the pad .
+       ~1: After repositioning, THE LIGHT the pad .
+       ~2: After repositioning, always recheck THE LIGHT .
+[14.1] Feel for any edge that lifted during the move.  || 옮기는 동안 들뜬 가장자리가 없는지 느껴 보세요. (21)  tag=들뜸 확인 icon=magnify  kind=aa
+     D1: 느껴 볼 가장자리 위의 담요를 먼저 걷으세요. (19)
+     D2: 옮기는 동안 선이 당겨지니 조심하세요. (17)
+     why: Feel for는 손으로 더듬어 찾는 감각 동사이고, that lifted during the move가 어떤 가장자리인지 때와 함께 좁혀요.
+     B  Feel for any edge that [cooled] during the move.
+     B* Feel for any edge that [lifted] during the move.
+     B  Feel for any edge that [faded] during the move.
+     B  Feel for any edge that [shrank] during the move.
+     chunks: Feel / for any edge / that lifted / during the move / .   decoy=<during the prep>
+       ~0: DURING THE PREP for any edge that lifted during the move .
+       ~1: Feel DURING THE PREP that lifted during the move .
+       ~2: Feel for any edge DURING THE PREP during the move .
+       ~3: Feel for any edge that lifted DURING THE PREP .
+[14.2] If it shifted, we replace it, not press it back.  || 들떴다면 눌러 붙이지 말고 교체하세요. (17)  tag=교체 원칙 icon=redo  kind=pf
+     D1: 들떴다면 당기지 말고 교체하세요. (15)
+     D2: 들뜬 부분은 접착력이 이미 약해요. (15)
+     why: If it shifted로 조건을 먼저 말하고, replace it과 not press it back을 나란히 놓아 할 일과 하지 말 일을 대비해요.
+     B  If it shifted, we [weigh] it, not press it back.
+     B  If it shifted, we [count] it, not press it back.
+     B* If it shifted, we [replace] it, not press it back.
+     B  If it shifted, we [name] it, not press it back.
+     chunks: If it shifted, / we replace it, / not press it / back / .   decoy=<If it's sealed,>
+       ~0: IF IT'S SEALED, we replace it, not press it back .
+       ~1: If it shifted, IF IT'S SEALED, not press it back .
+       ~2: If it shifted, we replace it, IF IT'S SEALED, back .
+       ~3: If it shifted, we replace it, not press it IF IT'S SEALED, .
+[14.3] We repositioned him, so let's recheck the pad hasn't shifted.  || 체위를 바꿨으니 패드가 밀리지 않았는지 다시 확인합시다. (25)  tag=이동 후 점검 icon=redo  kind=af
+     D1: 체위를 바꿨으니 패드가 밀렸는지 볼 조명을 켭시다. (22)
+     D2: 체위를 바꾼 몸은 전선이 밑에 깔리기 쉽습니다. (20)
+     why: We repositioned him이 이유가 되는 사실이고 so let's recheck가 그 결과로 할 일이에요. hasn't shifted는 지금까지 이어지는 상태를 확인하는 현재완료예요.
+     B  We repositioned him, so let's recheck the pad hasn't [dried].
+     B  We repositioned him, so let's recheck the pad hasn't [expired].
+     B  We repositioned him, so let's recheck the pad hasn't [faded].
+     B* We repositioned him, so let's recheck the pad hasn't [shifted].
+     chunks: We repositioned him, / so let's recheck / the pad / hasn't shifted / .   decoy=<the bed rail>
+       ~0: THE BED RAIL so let's recheck the pad hasn't shifted .
+       ~1: We repositioned him, THE BED RAIL the pad hasn't shifted .
+       ~2: We repositioned him, so let's recheck THE BED RAIL hasn't shifted .
+       ~3: We repositioned him, so let's recheck the pad THE BED RAIL .
+[14.4] Don't press a lifted pad back down, replace it.  || 들뜬 패드를 눌러 붙이지 말고 교체하세요. (18)  tag=눌러 붙임 금지 icon=cross  kind=pp
+     D1: 새로 붙인 패드는 가장자리까지 쓸어 주세요. (19)
+     D2: 들뜬 패드를 떼고 살갗 상태를 보세요. (16)
+     why: 쉼표 뒤 replace it이 하지 말 일을 대신할 올바른 행동이고, press back down은 이미 들뜬 패드를 다시 눌러 붙이는 동작이에요.
+     B* Don't press a [lifted] pad back down, replace it.
+     B  Don't press a [heavy] pad back down, replace it.
+     B  Don't press a [dark] pad back down, replace it.
+     B  Don't press a [round] pad back down, replace it.
+     chunks: Don't press / a lifted pad / back down, / replace it / .   decoy=<the drape>
+       ~0: THE DRAPE a lifted pad back down, replace it .
+       ~1: Don't press THE DRAPE back down, replace it .
+       ~2: Don't press a lifted pad THE DRAPE replace it .
+       ~3: Don't press a lifted pad back down, THE DRAPE .
+[14.5] Let's recheck contact after every move.  || 옮길 때마다 접촉을 다시 확인합시다. (16)  tag=매번 재확인 icon=redo  kind=af
+     D1: 옮길 때마다 다시 확인한 시각을 적읍시다. (18)
+     D2: 옮기고 나면 접촉이 달라집니다. (14)
+     why: after every move가 기준 시점을 매번으로 정해요. recheck의 re-가 이미 한 번 본 것을 또 본다는 뜻이에요.
+     B  Let's recheck contact [despite] every move.
+     B* Let's recheck contact [after] every move.
+     B  Let's recheck contact [beneath] every move.
+     B  Let's recheck contact [beyond] every move.
+     chunks: Let's recheck / contact / after every move / .   decoy=<the count>
+       ~0: THE COUNT contact after every move .
+       ~1: Let's recheck THE COUNT after every move .
+       ~2: Let's recheck contact THE COUNT .
+  ORDER ko=이동 후 접촉 재확인 4문장 순서 | tag=대화 흐름 | why=체위를 바꿨으니 다시 확인하자고 하고, 들뜬 가장자리를 손으로 찾고, 들떴으면 교체하고, 옮길 때마다 되풀이하자고 닫아요.
+    1. We repositioned him, so let's recheck the pad hasn't shifted.  (체위를 바꿨으니 패드가 밀리지 않았는지 다시 확인합시다/재확인/redo)
+    2. Feel for any edge that lifted during the move.  (옮기는 동안 들뜬 가장자리가 없는지 느껴 보세요/촉감/magnify)
+    3. If you find one, we replace the pad, not press it back.  (그런 곳이 있으면 패드를 눌러 붙이지 말고 교체하세요/교체/cross)
+    4. Let's recheck contact again after every move.  (옮길 때마다 접촉을 또 확인합시다/반복/redo)
+    swap12: Feel for any edge that lifted during the move. | We repositioned him, so let's recheck the pad hasn't shifted. | If you find one, we replace the pad, not press it back. | Let's recheck contact again after every move.
+    swap23: We repositioned him, so let's recheck the pad hasn't shifted. | If you find one, we replace the pad, not press it back. | Feel for any edge that lifted during the move. | Let's recheck contact again after every move.
+    swap34: We repositioned him, so let's recheck the pad hasn't shifted. | Feel for any edge that lifted during the move. | Let's recheck contact again after every move. | If you find one, we replace the pad, not press it back.
+
+######## S15 접지 부위 화상 발견 | persona=Karen Wells/선임 순회간호사/worried acuity=critical
+   tagline: There's a burn under the grounding pad, stop and let's get this documented. | brief: 접지 부위 화상을 발견하면 즉시 대응하세요.
+   keyPhrases: ['I see a burn where the pad was seated.', 'Stop cautery and notify the surgeon and anesthesia.', 'We need photos, wound care, and an incident report.']
+[15.0] I see a burn where the pad was seated.  || 패드가 있던 자리에 화상이 보입니다. (16)  tag=화상 발견 icon=siren  kind=aa
+     D1: 패드 가장자리에 화상이 보입니다. (15)
+     D2: 패드가 있던 자리에 물집이 보입니다. (16)
+     why: I see a burn에서 see가 눈으로 확인한 사실을 말하고, where the pad was seated가 어디인지 장소를 붙여요. 보이는 대로 사실만 말하는 보고예요.
+     B  I see a [logo] where the pad was seated.
+     B  I see a [spoon] where the pad was seated.
+     B* I see a [burn] where the pad was seated.
+     B  I see a [ticket] where the pad was seated.
+     chunks: I see / a burn / where the pad / was seated / .   decoy=<where the pad was torn>
+       ~0: WHERE THE PAD WAS TORN a burn where the pad was seated .
+       ~1: I see WHERE THE PAD WAS TORN where the pad was seated .
+       ~2: I see a burn WHERE THE PAD WAS TORN was seated .
+       ~3: I see a burn where the pad WHERE THE PAD WAS TORN .
+[15.1] Stop cautery and notify the surgeon and anesthesia.  || 소작을 멈추고 집도의와 마취과에 알리세요. (19)  tag=멈추고 알리기 icon=siren  kind=ff
+     D1: 화상은 붙였던 곳에서 가장 잘 생깁니다. (17)
+     D2: 멈추고 알렸으면 쓰던 기기는 따로 빼 놓으세요. (20)
+     why: Stop과 notify 두 동사를 and로 이어, 먼저 멈추고 바로 알리는 순서를 한 문장에 담아요. 알릴 대상은 둘이라 and로 나란히 말해요.
+     B  [Greet] cautery and notify the surgeon and anesthesia.
+     B  [Weigh] cautery and notify the surgeon and anesthesia.
+     B  [Name] cautery and notify the surgeon and anesthesia.
+     B* [Stop] cautery and notify the surgeon and anesthesia.
+     chunks: Stop cautery / and notify / the surgeon / and anesthesia / .   decoy=<the whole team>
+       ~0: THE WHOLE TEAM and notify the surgeon and anesthesia .
+       ~1: Stop cautery THE WHOLE TEAM the surgeon and anesthesia .
+       ~2: Stop cautery and notify THE WHOLE TEAM and anesthesia .
+       ~3: Stop cautery and notify the surgeon THE WHOLE TEAM .
+[15.2] We need photos, wound care, and an incident report.  || 사진, 상처 관리, 사건 보고서가 필요합니다. (20)  tag=사후 필요 icon=pencil  kind=aa
+     D1: 화상 사진은 기관 절차에 따라 찍습니다. (17)
+     D2: 사건 보고서에 적은 장비는 점검을 받습니다. (19)
+     why: We need 뒤에 세 가지를 나열해 곧 필요한 일을 한꺼번에 알려요. 처치는 의사의 판단을 따르고 사진·기록은 기관 절차를 따라요.
+     B* We need [photos], wound care, and an incident report.
+     B  We need [pagers], wound care, and an incident report.
+     B  We need [stamps], wound care, and an incident report.
+     B  We need [badges], wound care, and an incident report.
+     chunks: We need photos, / wound care, / and an incident / report / .   decoy=<invoice>
+       ~0: INVOICE wound care, and an incident report .
+       ~1: We need photos, INVOICE and an incident report .
+       ~2: We need photos, wound care, INVOICE report .
+       ~3: We need photos, wound care, and an incident INVOICE .
+[15.3] There's a burn under the grounding pad, let's stop right now.  || 접지 패드 아래 화상이 있으니 지금 바로 멈춥시다. (21)  tag=즉시 중단 icon=siren  kind=pf
+     D1: 접지 패드 위 화상이 있으니 지금 바로 멈춥시다. (20)
+     D2: 접지 패드 아래 화상이 넓으니 지금 바로 멈춥시다. (21)
+     why: There's a burn으로 지금 보이는 사실을 먼저 말하고 let's stop right now로 곧바로 멈추자고 해요. right now가 지연 없이 바로라는 뜻이에요.
+     B  There's a [leak] under the grounding pad, let's stop right now.
+     B* There's a [burn] under the grounding pad, let's stop right now.
+     B  There's a [spill] under the grounding pad, let's stop right now.
+     B  There's a [tear] under the grounding pad, let's stop right now.
+     chunks: There's a burn / under the grounding pad, / let's stop / right now / .   decoy=<on the drape,>
+       ~0: ON THE DRAPE, under the grounding pad, let's stop right now .
+       ~1: There's a burn ON THE DRAPE, let's stop right now .
+       ~2: There's a burn under the grounding pad, ON THE DRAPE, right now .
+       ~3: There's a burn under the grounding pad, let's stop ON THE DRAPE, .
+[15.4] Let's document this and start wound care.  || 이걸 기록하고 상처 관리를 시작합시다. (17)  tag=기록·처치 icon=pencil  kind=af
+     D1: 기록한 화상 부위는 계속 지켜봅시다. (16)
+     D2: 화상 상처 관리는 의사의 지시를 따릅니다. (18)
+     why: document this는 방금 발견한 일을 글로 남기자는 말이고, start wound care가 이어서 처치를 시작하자는 말이에요. 처치 내용은 의사의 판단을 따라요.
+     B  Let's [label] this and start wound care.
+     B  Let's [repeat] this and start wound care.
+     B* Let's [document] this and start wound care.
+     B  Let's [rehearse] this and start wound care.
+     chunks: Let's document this / and start / wound care / .   decoy=<and finish>
+       ~0: AND FINISH and start wound care .
+       ~1: Let's document this AND FINISH wound care .
+       ~2: Let's document this and start AND FINISH .
+[15.5] I'll file the incident report and notify the team.  || 사건 보고서를 제출하고 팀에 알릴게요. (17)  tag=보고 약속 icon=pencil  kind=af
+     D1: 제출한 보고서는 팀과 함께 되짚을게요. (17)
+     D2: 사건 보고서는 기관 절차에 따라 제출합니다. (19)
+     why: I'll file ... and notify ...는 내가 하겠다는 약속이고, 보고서 제출과 팀 알림을 and로 이어요. 사건 보고서는 기관 절차에 따라 내는 문서예요.
+     B  I'll [sign] the incident report and notify the team.
+     B  I'll [print] the incident report and notify the team.
+     B  I'll [read] the incident report and notify the team.
+     B* I'll [file] the incident report and notify the team.
+     chunks: I'll file / the incident report / and notify / the team / .   decoy=<the lamp>
+       ~0: THE LAMP the incident report and notify the team .
+       ~1: I'll file THE LAMP and notify the team .
+       ~2: I'll file the incident report THE LAMP the team .
+       ~3: I'll file the incident report and notify THE LAMP .
+  ORDER ko=접지 부위 화상 대응 4문장 순서 | tag=대화 흐름 | why=화상을 보면 먼저 소작을 멈추고, 바로 집도의와 마취과에 알린 뒤, 기록하고 처치를 시작하고, 마지막에 사건 보고를 해요.
+    1. There's a burn under the grounding pad, let's stop right now.  (접지 패드 아래 화상이 있으니 지금 바로 멈춥시다/중단/siren)
+    2. Notify the surgeon and anesthesia.  (집도의와 마취과에 알리세요/알림/bell)
+    3. Let's document this and start wound care.  (이걸 기록하고 상처 관리를 시작합시다/기록/pencil)
+    4. After all of that, I'll file the incident report.  (그 모든 걸 마치면 사건 보고서를 제출할게요/보고/board)
+    swap12: Notify the surgeon and anesthesia. | There's a burn under the grounding pad, let's stop right now. | Let's document this and start wound care. | After all of that, I'll file the incident report.
+    swap23: There's a burn under the grounding pad, let's stop right now. | Let's document this and start wound care. | Notify the surgeon and anesthesia. | After all of that, I'll file the incident report.
+    swap34: There's a burn under the grounding pad, let's stop right now. | Notify the surgeon and anesthesia. | After all of that, I'll file the incident report. | Let's document this and start wound care.
+
+######## S16 심박동기 소작 간섭 | persona=James Porter/마취과 의사/neutral acuity=critical
+   tagline: He has a pacemaker, so monopolar could interfere, let's alert anesthesia now. | brief: pacemaker 환자에서 소작 간섭 위기에 대응하세요.
+   keyPhrases: ['Monopolar EMI can disrupt his pacemaker.', 'Switch to bipolar or use short bursts.', 'Anesthesia, do we need the magnet ready?']
+[16.0] Monopolar EMI can disrupt his pacemaker.  || 단극에서 나오는 전자기 간섭이 심박동기를 방해할 수 있습니다. (27)  tag=간섭 위험 icon=siren  kind=aa
+     D1: 단극에서 나오는 전자기 간섭이 심박수를 바꿀 수 있습니다. (25)
+     D2: 단극에서 나오는 전자기 간섭이 모니터 신호를 흐릴 수 있습니다. (27)
+     why: Monopolar EMI can disrupt ...는 위험 원인과 대상을 한 문장에 담고 can이 가능성을 말해요. EMI는 전자기 간섭의 약어예요.
+     B* Monopolar EMI can [disrupt] his pacemaker.
+     B  Monopolar EMI can [charge] his pacemaker.
+     B  Monopolar EMI can [replace] his pacemaker.
+     B  Monopolar EMI can [polish] his pacemaker.
+     chunks: Monopolar EMI / can disrupt / his pacemaker / .   decoy=<his monitor>
+       ~0: HIS MONITOR can disrupt his pacemaker .
+       ~1: Monopolar EMI HIS MONITOR his pacemaker .
+       ~2: Monopolar EMI can disrupt HIS MONITOR .
+[16.1] Switch to bipolar or use short bursts.  || 양극으로 바꾸거나 짧게 끊어 쏘세요. (16)  tag=양극 전환 icon=gear  kind=pf
+     D1: 양극으로 바꿔도 리듬은 계속 지켜보세요. (18)
+     D2: 양극 집게는 전용 소켓에 꽂아요. (14)
+     why: Switch to A or B는 대안을 or로 이어 두 선택지를 한 번에 줘요. 모드와 출력은 집도의와 장치 담당 팀이 정해요.
+     B  Switch to [manual] or use short bursts.
+     B* Switch to [bipolar] or use short bursts.
+     B  Switch to [backup] or use short bursts.
+     B  Switch to [battery] or use short bursts.
+     chunks: Switch to bipolar / or use / short bursts / .   decoy=<the lamp>
+       ~0: THE LAMP or use short bursts .
+       ~1: Switch to bipolar THE LAMP short bursts .
+       ~2: Switch to bipolar or use THE LAMP .
+[16.2] Anesthesia, do we need the magnet ready?  || 마취과, 자석을 준비해 둘 필요가 있을까요? (19)  tag=자석 질문 icon=speech  kind=qq
+     D1: 마취과, 자석을 준비할지 알려 주시겠어요? (19)
+     D2: 마취과, 자석이 필요한지 판단해 주시겠어요? (20)
+     why: Anesthesia,로 부르는 말을 앞에 두어 누구에게 묻는지 밝혀요. do we need ...?는 필요 여부를 같이 따져 보자는 열린 질문이에요.
+     B  Anesthesia, do we need the [charger] ready?
+     B  Anesthesia, do we need the [camera] ready?
+     B* Anesthesia, do we need the [magnet] ready?
+     B  Anesthesia, do we need the [remote] ready?
+     chunks: Anesthesia, / do we need / the magnet / ready / ?   decoy=<the cart>
+       ~0: THE CART do we need the magnet ready ?
+       ~1: Anesthesia, THE CART the magnet ready ?
+       ~2: Anesthesia, do we need THE CART ready ?
+       ~3: Anesthesia, do we need the magnet THE CART ?
+[16.3] He has a pacemaker, so monopolar could interfere.  || 심박동기가 있으니 단극이 간섭할 수 있습니다. (20)  tag=단극 주의 icon=siren  kind=ff
+     D1: 심박동기 의존 환자라 단극이 간섭할 수 있습니다. (21)
+     D2: 심박동기가 있으니 맥박을 계속 지켜봅니다. (19)
+     why: He has a pacemaker가 이유이고 so monopolar could interfere가 그 결과로 걱정되는 일이에요. could는 확실하지 않지만 일어날 수 있다는 뜻이에요.
+     B  He has a pacemaker, so monopolar could [overheat].
+     B  He has a pacemaker, so monopolar could [beep].
+     B  He has a pacemaker, so monopolar could [stall].
+     B* He has a pacemaker, so monopolar could [interfere].
+     chunks: He has a pacemaker, / so monopolar / could interfere / .   decoy=<could beep>
+       ~0: COULD BEEP so monopolar could interfere .
+       ~1: He has a pacemaker, COULD BEEP could interfere .
+       ~2: He has a pacemaker, so monopolar COULD BEEP .
+[16.4] Let's alert anesthesia now, before we start.  || 시작 전에 지금 마취과에 알립시다. (15)  tag=먼저 알리기 icon=bell  kind=ff
+     D1: 알린 내용은 차트에 함께 적읍시다. (15)
+     D2: 알렸으면 시작 전에 집도의와 상의합시다. (18)
+     why: Let's alert는 같이 알리자는 제안이고, now와 before we start가 지금 바로·시작 전이라는 두 시점을 겹쳐 말해요.
+     B* Let's alert anesthesia now, before we [start].
+     B  Let's alert anesthesia now, before we [print].
+     B  Let's alert anesthesia now, before we [dim].
+     B  Let's alert anesthesia now, before we [spell].
+     chunks: Let's alert anesthesia / now, / before we start / .   decoy=<quietly,>
+       ~0: QUIETLY, now, before we start .
+       ~1: Let's alert anesthesia QUIETLY, before we start .
+       ~2: Let's alert anesthesia now, QUIETLY, .
+[16.5] Interference from monopolar can disrupt the rhythm.  || 단극에서 오는 간섭은 심장 리듬을 방해할 수 있습니다. (23)  tag=리듬 방해 icon=siren  kind=aa
+     D1: 단극에서 오는 간섭은 심박수를 흔들 수 있습니다. (21)
+     D2: 단극에서 오는 간섭은 맥박 신호를 흐릴 수 있습니다. (22)
+     why: Interference from monopolar가 주어이고 can disrupt the rhythm이 그 결과예요. 앞 문장의 EMI를 간섭이라는 낱말로 다시 말해요.
+     B  Interference from monopolar can disrupt the [screen].
+     B* Interference from monopolar can disrupt the [rhythm].
+     B  Interference from monopolar can disrupt the [alarm].
+     B  Interference from monopolar can disrupt the [battery].
+     chunks: Interference from monopolar / can disrupt / the rhythm / .   decoy=<the display>
+       ~0: THE DISPLAY can disrupt the rhythm .
+       ~1: Interference from monopolar THE DISPLAY the rhythm .
+       ~2: Interference from monopolar can disrupt THE DISPLAY .
+  ORDER ko=심박동기 소작 간섭 4문장 순서 | tag=대화 흐름 | why=심박동기가 있어 단극이 간섭할 수 있다고 말하고, 시작 전에 마취과 의사에게 바로 알리고, 자석이 필요한지 묻고, 어느 쪽이든 집도의에게 양극이나 짧게 끊어 쓰기를 권해요.
+    1. He has a pacemaker, so monopolar could interfere.  (심박동기가 있으니 단극이 간섭할 수 있습니다/위험/siren)
+    2. I'm flagging that with you now, before we start.  (시작 전에 지금 그 점을 말씀드려요/알림/bell)
+    3. Anesthesia, do we need the magnet ready?  (마취과, 자석을 준비해 둘 필요가 있을까요?/질문/speech)
+    4. Either way, let's suggest bipolar or short bursts to the surgeon.  (어느 쪽이든 집도의에게 양극이나 짧게 끊어 쓰기를 권합시다/대안/gear)
+    swap12: I'm flagging that with you now, before we start. | He has a pacemaker, so monopolar could interfere. | Anesthesia, do we need the magnet ready? | Either way, let's suggest bipolar or short bursts to the surgeon.
+    swap23: He has a pacemaker, so monopolar could interfere. | Anesthesia, do we need the magnet ready? | I'm flagging that with you now, before we start. | Either way, let's suggest bipolar or short bursts to the surgeon.
+    swap34: He has a pacemaker, so monopolar could interfere. | I'm flagging that with you now, before we start. | Either way, let's suggest bipolar or short bursts to the surgeon. | Anesthesia, do we need the magnet ready?
+
+######## S17 소작기 오작동 화재 위험 | persona=Tom Riley/스크럽테크/anxious acuity=critical
+   tagline: I smell smoke and there's oxygen pooling, kill the ESU before this ignites. | brief: 소작기 오작동과 발화 위험을 즉시 차단하세요.
+   keyPhrases: ['Deactivate the ESU, we have an ignition risk.', 'Turn down the oxygen and remove the fuel source.', 'Get the fire extinguisher and saline ready.']
+[17.0] Deactivate the ESU, we have an ignition risk.  || 소작기를 차단하세요, 발화 위험이 있습니다. (20)  tag=즉시 차단 icon=siren  kind=ff
+     D1: 소작기를 차단하세요, 불꽃이 이미 보입니다. (20)
+     D2: 발화 위험은 산소가 고인 곳에서 커집니다. (18)
+     why: Deactivate는 명령형이라 이유보다 행동이 먼저 나오고, 쉼표 뒤 we have an ignition risk가 그 이유예요. 급할 때는 행동을 먼저 말해요.
+     B  Deactivate the ESU, we have an [infection] risk.
+     B  Deactivate the ESU, we have an [allergy] risk.
+     B* Deactivate the ESU, we have an [ignition] risk.
+     B  Deactivate the ESU, we have an [inhalation] risk.
+     chunks: Deactivate the ESU, / we have / an ignition risk / .   decoy=<a power surge>
+       ~0: A POWER SURGE we have an ignition risk .
+       ~1: Deactivate the ESU, A POWER SURGE an ignition risk .
+       ~2: Deactivate the ESU, we have A POWER SURGE .
+[17.1] Turn down the oxygen and remove the fuel source.  || 산소를 줄이고 인화물 발생원을 제거하세요. (19)  tag=산소·연료 icon=fire  kind=ff
+     D1: 치운 인화물은 수술대에서 멀리 옮기세요. (18)
+     D2: 인화물에는 알코올 소독제 같은 물질이 속합니다. (21)
+     why: Turn down과 remove 두 동작을 and로 이어, 산소는 낮추고 불붙을 것은 치우라고 해요. 산소 조절은 마취과의 몫이라 간호사는 알리고 돕는 쪽이에요.
+     B  Turn down the [volume] and remove the fuel source.
+     B  Turn down the [light] and remove the fuel source.
+     B  Turn down the [radio] and remove the fuel source.
+     B* Turn down the [oxygen] and remove the fuel source.
+     chunks: Turn down / the oxygen / and remove / the fuel source / .   decoy=<the fuel gauge>
+       ~0: THE FUEL GAUGE the oxygen and remove the fuel source .
+       ~1: Turn down THE FUEL GAUGE and remove the fuel source .
+       ~2: Turn down the oxygen THE FUEL GAUGE the fuel source .
+       ~3: Turn down the oxygen and remove THE FUEL GAUGE .
+[17.2] Get the fire extinguisher and saline ready.  || 소화기와 생리식염수를 준비하세요. (16)  tag=소화 준비 icon=fire  kind=ff
+     D1: 생리식염수로 작은 불을 끌 수 있어요. (16)
+     D2: 준비한 생리식염수는 뚜껑을 미리 여세요. (18)
+     why: Get ... ready는 무엇을 준비된 상태로 만들다라는 틀이에요. 소화기와 식염수를 and로 묶어 한 번에 챙기라고 해요.
+     B* Get the fire [extinguisher] and saline ready.
+     B  Get the fire [poster] and saline ready.
+     B  Get the fire [suppressor] and saline ready.
+     B  Get the fire [drill] and saline ready.
+     chunks: Get the fire extinguisher / and saline / ready / .   decoy=<and the stool>
+       ~0: AND THE STOOL and saline ready .
+       ~1: Get the fire extinguisher AND THE STOOL ready .
+       ~2: Get the fire extinguisher and saline AND THE STOOL .
+[17.3] I smell smoke and there's oxygen pooling, kill the ESU before this ignites.  || 연기 냄새가 나고 산소가 고여 있으니 발화 전에 소작기를 끄세요. (27)  tag=발화 임박 icon=fire  kind=ff
+     D1: 연기가 짙어지고 산소가 고여 있으니 발화 전에 소작기를 끄세요. (27)
+     D2: 산소가 고인 곳에서는 작은 불꽃에도 금방 불이 붙어요. (23)
+     why: 두 가지 관찰을 and로 이어 근거를 대고, kill the ESU before this ignites가 곧바로 할 행동이에요. before this ignites가 불붙기 전이라는 시한이에요.
+     B  I smell smoke and there's oxygen pooling, kill the ESU before this [melts].
+     B* I smell smoke and there's oxygen pooling, kill the ESU before this [ignites].
+     B  I smell smoke and there's oxygen pooling, kill the ESU before this [spills].
+     B  I smell smoke and there's oxygen pooling, kill the ESU before this [jams].
+     chunks: I smell smoke / and there's oxygen pooling, / kill the ESU / before this ignites / .   decoy=<and there's water pooling,>
+       ~0: AND THERE'S WATER POOLING, and there's oxygen pooling, kill the ESU before this ignites .
+       ~1: I smell smoke AND THERE'S WATER POOLING, kill the ESU before this ignites .
+       ~2: I smell smoke and there's oxygen pooling, AND THERE'S WATER POOLING, before this ignites .
+       ~3: I smell smoke and there's oxygen pooling, kill the ESU AND THERE'S WATER POOLING, .
+[17.4] Deactivate it now, before the risk gets worse.  || 위험이 더 커지기 전에 지금 차단하세요. (17)  tag=지금 차단 icon=siren  kind=ff
+     D1: 위험은 시간이 갈수록 커집니다. (14)
+     D2: 차단한 소작기는 다시 켜지 마세요. (15)
+     why: now가 미루지 말라는 신호이고, before the risk gets worse가 지금 해야 하는 이유예요. gets worse는 점점 나빠진다는 뜻이에요.
+     B  Deactivate it now, before the risk gets [louder].
+     B  Deactivate it now, before the risk gets [wider].
+     B* Deactivate it now, before the risk gets [worse].
+     B  Deactivate it now, before the risk gets [longer].
+     chunks: Deactivate it now, / before the risk / gets worse / .   decoy=<gets louder>
+       ~0: GETS LOUDER before the risk gets worse .
+       ~1: Deactivate it now, GETS LOUDER gets worse .
+       ~2: Deactivate it now, before the risk GETS LOUDER .
+[17.5] Keep the saline and extinguisher within reach.  || 생리식염수와 소화기를 손 닿는 곳에 두세요. (19)  tag=손 닿는 곳 icon=pushpin  kind=ff
+     D1: 손 닿는 곳에 둔 소화기는 안전핀을 확인하세요. (20)
+     D2: 생리식염수는 멸균된 것을 써야 해요. (16)
+     why: within reach는 손이 닿는 거리 안을 한 덩어리로 말하고, Keep은 한 번 놓고 끝이 아니라 계속 그 자리에 두라는 뜻이에요.
+     B  Keep the saline and extinguisher within [budget].
+     B  Keep the saline and extinguisher within [earshot].
+     B  Keep the saline and extinguisher within [limit].
+     B* Keep the saline and extinguisher within [reach].
+     chunks: Keep / the saline and extinguisher / within reach / .   decoy=<the cable clip>
+       ~0: THE CABLE CLIP the saline and extinguisher within reach .
+       ~1: Keep THE CABLE CLIP within reach .
+       ~2: Keep the saline and extinguisher THE CABLE CLIP .
+  ORDER ko=소작기 오작동 화재 위험 4문장 순서 | tag=대화 흐름 | why=먼저 소작기를 끄고, 산소를 낮추고 연료를 치우고, 그래도 불이 붙을 때를 대비해 소화 물품을 준비하고, 손 닿는 곳에 둬요.
+    1. I smell smoke and there's oxygen pooling, kill the ESU before this ignites.  (연기 냄새가 나고 산소가 고여 있으니 발화 전에 소작기를 끄세요/차단/fire)
+    2. Turn down the oxygen and remove the fuel source.  (산소를 줄이고 인화물 발생원을 제거하세요/제거/siren)
+    3. In case it ignites anyway, get the fire extinguisher and saline ready.  (그래도 불붙을 때를 대비해 소화기와 생리식염수를 준비하세요/대비/fire)
+    4. Keep them within reach until this is over.  (상황이 끝날 때까지 손 닿는 곳에 두세요/배치/pushpin)
+    swap12: Turn down the oxygen and remove the fuel source. | I smell smoke and there's oxygen pooling, kill the ESU before this ignites. | In case it ignites anyway, get the fire extinguisher and saline ready. | Keep them within reach until this is over.
+    swap23: I smell smoke and there's oxygen pooling, kill the ESU before this ignites. | In case it ignites anyway, get the fire extinguisher and saline ready. | Turn down the oxygen and remove the fuel source. | Keep them within reach until this is over.
+    swap34: I smell smoke and there's oxygen pooling, kill the ESU before this ignites. | Turn down the oxygen and remove the fuel source. | Keep them within reach until this is over. | In case it ignites anyway, get the fire extinguisher and saline ready.
+
+######## S18 접지 실패 응급 대응 | persona=Angela Cruz/순회간호사/anxious acuity=critical
+   tagline: The return pad failed mid-case, let's secure an alternate path before we cauterize again. | brief: 접지 실패 시 대체 접지를 확보하도록 대응하세요.
+   keyPhrases: ["The return electrode isn't reading, hold cautery.", "Let's place a new pad on fresh muscle.", 'Verify contact before we reactivate.']
+[18.0] The return electrode isn't reading, hold cautery.  || 접지 전극이 수치를 읽지 못하니 소작을 멈추세요. (21)  tag=소작 중단 icon=siren  kind=ff
+     D1: 접지 전극이 뜨거우니 소작을 멈추세요. (17)
+     D2: 접지 전극은 케이블로 본체에 연결됩니다. (18)
+     why: isn't reading은 장비가 값을 못 읽는 상태이고, 쉼표 뒤 hold cautery가 그때 할 행동이에요. hold는 멈추고 기다린다는 뜻이에요.
+     B* The return electrode isn't [reading], hold cautery.
+     B  The return electrode isn't [charging], hold cautery.
+     B  The return electrode isn't [heating], hold cautery.
+     B  The return electrode isn't [humming], hold cautery.
+     chunks: The return electrode / isn't reading, / hold cautery / .   decoy=<isn't charging,>
+       ~0: ISN'T CHARGING, isn't reading, hold cautery .
+       ~1: The return electrode ISN'T CHARGING, hold cautery .
+       ~2: The return electrode isn't reading, ISN'T CHARGING, .
+[18.1] Let's place a new pad on fresh muscle.  || 새 근육 위에 새 패드를 붙입시다. (14)  tag=새 패드 icon=pushpin  kind=pp
+     D1: 새로 붙인 패드의 선을 본체에 꽂읍시다. (17)
+     D2: 쓰던 패드는 다시 쓰지 않습니다. (14)
+     why: a new pad on fresh muscle이 새 패드와 새 자리, 두 가지가 모두 새것이라는 점을 짚어요. fresh는 아직 쓰지 않은 자리라는 뜻이에요.
+     B  Let's place a new pad on [polite] muscle.
+     B* Let's place a new pad on [fresh] muscle.
+     B  Let's place a new pad on [tired] muscle.
+     B  Let's place a new pad on [sore] muscle.
+     chunks: Let's place / a new pad / on fresh muscle / .   decoy=<on a clean sheet>
+       ~0: ON A CLEAN SHEET a new pad on fresh muscle .
+       ~1: Let's place ON A CLEAN SHEET on fresh muscle .
+       ~2: Let's place a new pad ON A CLEAN SHEET .
+[18.2] Verify contact before we reactivate.  || 재작동 전에 접촉을 검증하세요. (14)  tag=재작동 전 icon=check  kind=pf
+     D1: 재작동 전에 검증한 값을 알려 주세요. (16)
+     D2: 검증을 마친 선은 몸에서 떼세요. (14)
+     why: Verify는 맞는지 확실히 확인하다라는 뜻이라 눈으로 한 번 보는 것보다 단단한 동사이고, before we reactivate가 확인을 끝내야 하는 시점이에요.
+     B  [Bless] contact before we reactivate.
+     B  [Paint] contact before we reactivate.
+     B* [Verify] contact before we reactivate.
+     B  [Spell] contact before we reactivate.
+     chunks: Verify / contact / before we reactivate / .   decoy=<before we restock>
+       ~0: BEFORE WE RESTOCK contact before we reactivate .
+       ~1: Verify BEFORE WE RESTOCK before we reactivate .
+       ~2: Verify contact BEFORE WE RESTOCK .
+[18.3] The return pad failed mid-case, so let's hold cautery.  || 수술 도중 접지 패드가 고장 났으니 소작을 멈춥시다. (22)  tag=고장 대응 icon=siren  kind=ff
+     D1: 수술 도중 접지 패드에서 연기가 나니 소작을 멈춥시다. (23)
+     D2: 접지 패드 고장은 본체에 오류 문구로 뜹니다. (19)
+     why: The return pad failed mid-case가 일어난 일이고 so let's hold cautery가 그 결과로 할 행동이에요. mid-case는 수술 한가운데라는 뜻이에요.
+     B  The return pad failed [pre-case], so let's hold cautery.
+     B  The return pad failed [post-case], so let's hold cautery.
+     B  The return pad failed [off-case], so let's hold cautery.
+     B* The return pad failed [mid-case], so let's hold cautery.
+     chunks: The return pad failed / mid-case, / so let's hold / cautery / .   decoy=<the line>
+       ~0: THE LINE mid-case, so let's hold cautery .
+       ~1: The return pad failed THE LINE so let's hold cautery .
+       ~2: The return pad failed mid-case, THE LINE cautery .
+       ~3: The return pad failed mid-case, so let's hold THE LINE .
+[18.4] Let's secure an alternate path before we cauterize again.  || 다시 소작하기 전에 대체 경로를 확보합시다. (19)  tag=대체 경로 icon=compass  kind=pf
+     D1: 다시 소작하기 전에 확보한 경로를 알립시다. (19)
+     D2: 대체 경로는 다른 근육에 붙여서 만듭니다. (18)
+     why: secure는 확실하게 마련해 두다라는 뜻이라 구해 오기만이 아니라 제대로 갖추는 데까지를 말해요. before we cauterize again이 다시 소작하기 전에 끝내야 한다는 시점이에요.
+     B* Let's secure an [alternate] path before we cauterize again.
+     B  Let's secure an [imaginary] path before we cauterize again.
+     B  Let's secure an [elegant] path before we cauterize again.
+     B  Let's secure an [orange] path before we cauterize again.
+     chunks: Let's secure / an alternate path / before we cauterize / again / .   decoy=<an alternate room>
+       ~0: AN ALTERNATE ROOM an alternate path before we cauterize again .
+       ~1: Let's secure AN ALTERNATE ROOM before we cauterize again .
+       ~2: Let's secure an alternate path AN ALTERNATE ROOM again .
+       ~3: Let's secure an alternate path before we cauterize AN ALTERNATE ROOM .
+[18.5] Check the electrode reading before we reactivate.  || 재작동 전에 전극 수치를 확인하세요. (16)  tag=수치 확인 icon=monitor  kind=pf
+     D1: 재작동 전에 수치가 보이게 모니터를 돌리세요. (20)
+     D2: 수치는 연결이 나빠서 안 보입니다. (15)
+     why: 18.2와 같은 틀로, 다시 켜기 전에 확인해야 한다는 순서를 못 박아요. reading은 기기가 보여 주는 값을 뜻해요.
+     B  Check the electrode [color] before we reactivate.
+     B* Check the electrode [reading] before we reactivate.
+     B  Check the electrode [shape] before we reactivate.
+     B  Check the electrode [brand] before we reactivate.
+     chunks: Check / the electrode reading / before we reactivate / .   decoy=<the electrode tray>
+       ~0: THE ELECTRODE TRAY the electrode reading before we reactivate .
+       ~1: Check THE ELECTRODE TRAY before we reactivate .
+       ~2: Check the electrode reading THE ELECTRODE TRAY .
+  ORDER ko=접지 실패 응급 대응 4문장 순서 | tag=대화 흐름 | why=패드 이상을 알고 먼저 소작을 멈추고, 새 패드를 붙이고, 수치가 나오는지 보고, 접촉을 검증한 뒤에야 다시 켜요.
+    1. The return pad failed mid-case, so let's hold cautery.  (수술 도중 접지 패드가 고장 났으니 소작을 멈춥시다/중단/siren)
+    2. Let's place a new pad on fresh muscle.  (새 근육 위에 새 패드를 붙입시다/교체/pushpin)
+    3. Check the electrode reading on it.  (그 패드에서 전극 수치를 확인하세요/수치/monitor)
+    4. Once it reads, verify contact before we reactivate.  (수치가 나오면 재작동 전에 접촉을 검증하세요/검증/check)
+    swap12: Let's place a new pad on fresh muscle. | The return pad failed mid-case, so let's hold cautery. | Check the electrode reading on it. | Once it reads, verify contact before we reactivate.
+    swap23: The return pad failed mid-case, so let's hold cautery. | Check the electrode reading on it. | Let's place a new pad on fresh muscle. | Once it reads, verify contact before we reactivate.
+    swap34: The return pad failed mid-case, so let's hold cautery. | Let's place a new pad on fresh muscle. | Once it reads, verify contact before we reactivate. | Check the electrode reading on it.
+
+######## S19 ICD 방전 위험 | persona=Robert Chen/마취과 의사/neutral acuity=critical
+   tagline: She has an ICD, so let's disable therapy before we use cautery to avoid a shock. | brief: 제세동기 방전 위험에 대비해 소작 전에 대응하세요.
+   keyPhrases: ['Cautery could trigger an inappropriate ICD shock.', 'We should suspend the ICD with a magnet or programming.', 'Keep external defib pads on and ready.']
+[19.0] Cautery could trigger an inappropriate ICD shock.  || 소작이 부적절한 ICD 방전을 유발할 수 있습니다. (22)  tag=방전 위험 icon=siren  kind=aa
+     D1: 소작이 삽입 기구에 잡음을 일으킬 수 있습니다. (20)
+     D2: 소작이 ICD 설정에 영향을 줄 수 있습니다. (19)
+     why: Cautery could trigger는 could로 확실하지는 않지만 일어날 수 있는 위험을 말하고, inappropriate는 필요하지 않은데도 걸리는 방전이라는 뜻이에요.
+     B  Cautery could trigger an [ornamental] ICD shock.
+     B  Cautery could trigger an [educational] ICD shock.
+     B* Cautery could trigger an [inappropriate] ICD shock.
+     B  Cautery could trigger an [agricultural] ICD shock.
+     chunks: Cautery could trigger / an inappropriate / ICD shock / .   decoy=<ICD alarm>
+       ~0: ICD ALARM an inappropriate ICD shock .
+       ~1: Cautery could trigger ICD ALARM ICD shock .
+       ~2: Cautery could trigger an inappropriate ICD ALARM .
+[19.1] We should suspend the ICD with a magnet or programming.  || 자석이나 프로그래밍으로 ICD를 정지시켜야 합니다. (24)  tag=ICD 정지 icon=gear  kind=ff
+     D1: 정지시킨 ICD는 수술을 마친 뒤 다시 켜야 합니다. (22)
+     D2: ICD 설정은 장치 담당 팀이 직접 따로 봅니다. (20)
+     why: should가 의무에 가까운 권고이고, with a magnet or programming이 방법 두 가지를 or로 보여 줘요. 실제 방법은 마취과와 장치 담당 팀이 정해요.
+     B  We should suspend the ICD with a [battery] or programming.
+     B  We should suspend the ICD with a [pager] or programming.
+     B  We should suspend the ICD with a [cable] or programming.
+     B* We should suspend the ICD with a [magnet] or programming.
+     chunks: We should suspend / the ICD / with a magnet / or programming / .   decoy=<or a battery>
+       ~0: OR A BATTERY the ICD with a magnet or programming .
+       ~1: We should suspend OR A BATTERY with a magnet or programming .
+       ~2: We should suspend the ICD OR A BATTERY or programming .
+       ~3: We should suspend the ICD with a magnet OR A BATTERY .
+[19.2] Keep external defib pads on and ready.  || 외부 제세동 패드를 붙여 두고 준비하세요. (18)  tag=제세동 대기 icon=shield  kind=pf
+     D1: 제세동 패드가 접지 패드와 먼지 살피세요. (18)
+     D2: 제세동 패드는 접지 패드와 다른 물건입니다. (19)
+     why: Keep ... on and ready는 붙여 둔 상태와 쓸 수 있는 상태를 and로 함께 유지하라는 뜻이에요. 외부 패드는 소작 접지 패드와 다른 물건이에요.
+     B* Keep external defib pads on and [ready].
+     B  Keep external defib pads on and [dry].
+     B  Keep external defib pads on and [loud].
+     B  Keep external defib pads on and [empty].
+     chunks: Keep external / defib pads / on and ready / .   decoy=<on and clean>
+       ~0: ON AND CLEAN defib pads on and ready .
+       ~1: Keep external ON AND CLEAN on and ready .
+       ~2: Keep external defib pads ON AND CLEAN .
+[19.3] She has an ICD, so let's disable therapy before we use cautery.  || ICD가 있으니 소작 전에 치료 기능을 비활성화합시다. (24)  tag=치료 해제 icon=gear  kind=ff
+     D1: ICD 방전 이력이 있으니 소작 전에 치료 기능을 비활성화합시다. (28)
+     D2: 비활성화한 시각을 마취 기록에 함께 남깁시다. (20)
+     why: She has an ICD가 이유이고 so let's disable therapy가 그 결과로 하자는 제안이에요. before we use cautery가 소작을 쓰기 전이라는 시점이에요.
+     B  She has an ICD, so let's [frame] therapy before we use cautery.
+     B* She has an ICD, so let's [disable] therapy before we use cautery.
+     B  She has an ICD, so let's [salt] therapy before we use cautery.
+     B  She has an ICD, so let's [charge] therapy before we use cautery.
+     chunks: She has an ICD, / so let's disable therapy / before we use / cautery / .   decoy=<before we use suction>
+       ~0: BEFORE WE USE SUCTION so let's disable therapy before we use cautery .
+       ~1: She has an ICD, BEFORE WE USE SUCTION before we use cautery .
+       ~2: She has an ICD, so let's disable therapy BEFORE WE USE SUCTION cautery .
+       ~3: She has an ICD, so let's disable therapy before we use BEFORE WE USE SUCTION .
+[19.4] Let's avoid a shock by planning ahead.  || 미리 계획해서 방전을 피합시다. (14)  tag=미리 계획 icon=calendar  kind=aa
+     D1: 미리 계획해서 지연을 피합시다. (14)
+     D2: 미리 계획해서 혼선을 피합시다. (14)
+     why: by planning ahead가 방법을 by + -ing로 말하고, Let's avoid a shock이 같이 피하자는 제안이에요.
+     B  Let's avoid a shock by planning [sideways].
+     B  Let's avoid a shock by planning [twice].
+     B* Let's avoid a shock by planning [ahead].
+     B  Let's avoid a shock by planning [aloud].
+     chunks: Let's avoid / a shock / by planning ahead / .   decoy=<by working faster>
+       ~0: BY WORKING FASTER a shock by planning ahead .
+       ~1: Let's avoid BY WORKING FASTER by planning ahead .
+       ~2: Let's avoid a shock BY WORKING FASTER .
+[19.5] Keep the magnet ready in case we need it.  || 필요할 경우를 대비해 자석을 준비해 두세요. (19)  tag=자석 대기 icon=pushpin  kind=pa
+     D1: 필요할 경우를 대비해 자석 위치를 말하세요. (19)
+     D2: 준비한 자석은 가슴 가까이 두지 마세요. (17)
+     why: in case we need it은 필요할 때를 대비해라는 관용구로, 지금 쓰는 게 아니라 만약을 위한 준비예요. Keep ... ready가 준비된 상태를 유지하라는 뜻이에요.
+     B  Keep the magnet ready in case we [lose] it.
+     B  Keep the magnet ready in case we [break] it.
+     B  Keep the magnet ready in case we [drop] it.
+     B* Keep the magnet ready in case we [need] it.
+     chunks: Keep the magnet / ready / in case we need / it / .   decoy=<in case we lose>
+       ~0: IN CASE WE LOSE ready in case we need it .
+       ~1: Keep the magnet IN CASE WE LOSE in case we need it .
+       ~2: Keep the magnet ready IN CASE WE LOSE it .
+       ~3: Keep the magnet ready in case we need IN CASE WE LOSE .
+  ORDER ko=ICD 방전 위험 4문장 순서 | tag=대화 흐름 | why=ICD가 있으니 미리 계획하자고 하고, 자석이나 프로그래밍으로 정지하자고 하고, 외부 제세동 패드를 대기시키고, 자석도 함께 준비해 둬요.
+    1. She has an ICD, so let's plan ahead before we use cautery.  (ICD가 있으니 소작 전에 미리 계획합시다/계획/calendar)
+    2. We should suspend the ICD with a magnet or programming.  (자석이나 프로그래밍으로 ICD를 정지시켜야 합니다/정지/gear)
+    3. Keep external defib pads on and ready.  (외부 제세동 패드를 붙여 두고 준비하세요/대기/shield)
+    4. Along with them, keep the magnet ready in case we need it.  (그와 함께 필요할 경우를 대비해 자석을 준비해 두세요/자석/pushpin)
+    swap12: We should suspend the ICD with a magnet or programming. | She has an ICD, so let's plan ahead before we use cautery. | Keep external defib pads on and ready. | Along with them, keep the magnet ready in case we need it.
+    swap23: She has an ICD, so let's plan ahead before we use cautery. | Keep external defib pads on and ready. | We should suspend the ICD with a magnet or programming. | Along with them, keep the magnet ready in case we need it.
+    swap34: She has an ICD, so let's plan ahead before we use cautery. | We should suspend the ICD with a magnet or programming. | Along with them, keep the magnet ready in case we need it. | Keep external defib pads on and ready.
+
+######## S20 전기 손상 광범위 발견 | persona=Diane Foster/선임 순회간호사/worried acuity=critical
+   tagline: There's more tissue damage than expected, let's assess the full extent of this electrical injury. | brief: 광범위한 전기 손상을 발견하고 평가하세요.
+   keyPhrases: ['This burn extends beyond the pad site.', "Let's map the full area of injury.", 'Notify the surgeon, we may need a consult.']
+[20.0] This burn extends beyond the pad site.  || 이 화상은 패드 부위를 넘어서 번져 있습니다. (19)  tag=범위 확인 icon=siren  kind=ff
+     D1: 이 화상은 패드 부위에서 물집까지 잡혀 있습니다. (21)
+     D2: 화상 범위는 사진과 함께 기록합니다. (16)
+     why: This burn extends beyond ...는 상태 보고이고 beyond가 선을 넘어선 느낌을 줘요. 패드 자리 안에 머물지 않는다는 점이 핵심이에요.
+     B* This burn extends [beyond] the pad site.
+     B  This burn extends [until] the pad site.
+     B  This burn extends [during] the pad site.
+     B  This burn extends [despite] the pad site.
+     chunks: This burn extends / beyond / the pad site / .   decoy=<the drape edge>
+       ~0: THE DRAPE EDGE beyond the pad site .
+       ~1: This burn extends THE DRAPE EDGE the pad site .
+       ~2: This burn extends beyond THE DRAPE EDGE .
+[20.1] Let's map the full area of injury.  || 손상 범위 전체를 그려 봅시다. (13)  tag=범위 그리기 icon=pencil  kind=aa
+     D1: 손상 범위를 찍어 둡시다. (11)
+     D2: 그린 범위는 사진으로도 남깁시다. (15)
+     why: Let's map은 같이 그려서 확인하자는 제안이고, the full area가 일부가 아니라 전체 범위를 뜻해요. map은 지도를 그리듯 범위를 표시한다는 동사예요.
+     B  Let's [cover] the full area of injury.
+     B* Let's [map] the full area of injury.
+     B  Let's [clean] the full area of injury.
+     B  Let's [wrap] the full area of injury.
+     chunks: Let's map / the full area / of injury / .   decoy=<of the incision>
+       ~0: OF THE INCISION the full area of injury .
+       ~1: Let's map OF THE INCISION of injury .
+       ~2: Let's map the full area OF THE INCISION .
+[20.2] Notify the surgeon, we may need a consult.  || 집도의에게 알리고 협진이 필요할 수 있습니다. (20)  tag=집도의 보고 icon=bell  kind=aa
+     D1: 집도의에게 알리고 사진이 필요할 수 있습니다. (20)
+     D2: 집도의에게 알리고 추가 처치가 필요할 수 있습니다. (22)
+     why: Notify the surgeon으로 바로 알릴 대상을 먼저 말하고, we may need a consult로 이유와 가능성을 말해요. may는 확정이 아니고 협진 여부는 의사가 정해요.
+     B  Notify the surgeon, we may need a [recount].
+     B  Notify the surgeon, we may need a [refill].
+     B* Notify the surgeon, we may need a [consult].
+     B  Notify the surgeon, we may need a [monitor].
+     chunks: Notify the surgeon, / we may need / a consult / .   decoy=<a refill>
+       ~0: A REFILL we may need a consult .
+       ~1: Notify the surgeon, A REFILL a consult .
+       ~2: Notify the surgeon, we may need A REFILL .
+[20.3] There's more tissue damage than we expected.  || 예상보다 조직 손상이 더 큽니다. (14)  tag=손상 보고 icon=siren  kind=aa
+     D1: 예상보다 조직 손상이 더 깊습니다. (15)
+     D2: 예상보다 손상이 빨리 번집니다. (14)
+     why: There's more ... than we expected는 더 크다는 비교를 than we expected로 기준에 맞대어 말해요. 예상을 넘었다는 점 자체가 알릴 이유예요.
+     B  There's more tissue damage than we [counted].
+     B  There's more tissue damage than we [measured].
+     B  There's more tissue damage than we [charted].
+     B* There's more tissue damage than we [expected].
+     chunks: There's more / tissue damage / than we expected / .   decoy=<than we counted>
+       ~0: THAN WE COUNTED tissue damage than we expected .
+       ~1: There's more THAN WE COUNTED than we expected .
+       ~2: There's more tissue damage THAN WE COUNTED .
+[20.4] Let's assess the full extent of this electrical injury.  || 이 전기 손상의 전체 범위를 평가합시다. (17)  tag=전체 평가 icon=magnify  kind=pp
+     D1: 손상 범위를 평가하며 조명을 켭시다. (16)
+     D2: 손상 범위를 평가하게 장갑을 낍시다. (16)
+     why: Let's assess는 같이 평가하자는 제안이고, the full extent of ...가 평가할 대상을 범위 전체로 못 박아요.
+     B* Let's assess the full [extent] of this electrical injury.
+     B  Let's assess the full [cause] of this electrical injury.
+     B  Let's assess the full [source] of this electrical injury.
+     B  Let's assess the full [history] of this electrical injury.
+     chunks: Let's assess / the full extent / of this electrical / injury / .   decoy=<this routine>
+       ~0: THIS ROUTINE the full extent of this electrical injury .
+       ~1: Let's assess THIS ROUTINE of this electrical injury .
+       ~2: Let's assess the full extent THIS ROUTINE injury .
+       ~3: Let's assess the full extent of this electrical THIS ROUTINE .
+[20.5] I'll document the injury and notify the team.  || 손상을 기록하고 팀에 알릴게요. (14)  tag=기록·보고 icon=pencil  kind=af
+     D1: 손상을 찍고 팀에 알릴게요. (12)
+     D2: 손상 기록은 기관 절차에 따라 남깁니다. (17)
+     why: I'll document ... and notify ...는 내가 하겠다는 약속이고 기록과 보고를 and로 이어요. 기록이 먼저 나오지만 알리는 일을 미루라는 뜻은 아니에요.
+     B  I'll [measure] the injury and notify the team.
+     B* I'll [document] the injury and notify the team.
+     B  I'll [repeat] the injury and notify the team.
+     B  I'll [review] the injury and notify the team.
+     chunks: I'll document / the injury / and notify / the team / .   decoy=<the schedule>
+       ~0: THE SCHEDULE the injury and notify the team .
+       ~1: I'll document THE SCHEDULE and notify the team .
+       ~2: I'll document the injury THE SCHEDULE the team .
+       ~3: I'll document the injury and notify THE SCHEDULE .
+  ORDER ko=전기 손상 광범위 발견 4문장 순서 | tag=대화 흐름 | why=화상이 패드 부위를 넘었다고 먼저 알리고, 집도의에게 바로 알리고, 범위를 그려 확인한 뒤, 기록과 팀 알림으로 닫아요.
+    1. This burn extends beyond the pad site.  (이 화상은 패드 부위를 넘어서 번져 있습니다/발견/siren)
+    2. Notify the surgeon, we may need a consult.  (집도의에게 알리세요, 협진이 필요할 수 있습니다/알림/bell)
+    3. Let's map the full area of injury.  (손상 범위 전체를 그려 봅시다/범위/pencil)
+    4. I'll document it all and notify the team.  (전부 기록하고 팀에 알릴게요/기록/board)
+    swap12: Notify the surgeon, we may need a consult. | This burn extends beyond the pad site. | Let's map the full area of injury. | I'll document it all and notify the team.
+    swap23: This burn extends beyond the pad site. | Let's map the full area of injury. | Notify the surgeon, we may need a consult. | I'll document it all and notify the team.
+    swap34: This burn extends beyond the pad site. | Notify the surgeon, we may need a consult. | I'll document it all and notify the team. | Let's map the full area of injury.
