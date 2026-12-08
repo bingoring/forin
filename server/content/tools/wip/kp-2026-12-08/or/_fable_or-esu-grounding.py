@@ -212,7 +212,8 @@ assert o['why'].startswith(O11B), o['why']
 dk(s(14, 4, "Don't press a lifted pad"), 0, '패드 접착면에는 젤이 발라져 있습니다.', '패드 접착면에는 젤이 발려 나와요.')  # 메인 값(「있어」 어간 상한)
 dk(s(15, 1, 'Stop cautery and notify'), 0, '화상은 붙였던 곳에서 가장 잘 생깁니다.', '화상은 붙였던 곳에서 가장 잘 생겨요.')
 dk(s(15, 5, "I'll file the incident report"), 1, '사건 보고서는 기관 절차에 따라 제출합니다.', '사건 보고서는 기관 절차에 따라 제출해요.')
-dk(s(17, 4, 'Deactivate it now'), 0, '위험은 시간이 갈수록 커집니다.', '위험은 시간이 갈수록 더 커져요.')
+if s(17, 4, 'Deactivate it now')['distractorsKo'][0] != '이런 위험은 시간이 갈수록 더 커져요.':  # 오너 결정 반영(_owner_or-esu-grounding.py)이 V20 때문에 「이런」을 더한 최종 값은 그대로
+    dk(s(17, 4, 'Deactivate it now'), 0, '위험은 시간이 갈수록 커집니다.', '위험은 시간이 갈수록 더 커져요.')
 dk(s(18, 0, 'The return electrode'), 1, '접지 전극은 케이블로 본체에 연결됩니다.', '접지 전극은 케이블로 본체에 연결돼요.')
 dk(s(18, 5, 'Check the electrode reading'), 1, '수치는 연결이 나빠서 안 보입니다.', '수치는 연결이 나빠서 안 보여요.')
 dk(s(19, 2, 'Keep external defib pads'), 1, '제세동 패드는 접지 패드와 다른 물건입니다.', '제세동 패드는 접지 패드와 다른 물건이에요.')
@@ -280,8 +281,9 @@ line(17, 2, "In case it ignites anyway, have saline ready — I'll grab the fire
      {'en': "While the oxygen comes down, have saline ready — I'll grab the fire extinguisher.",
       'ko': '산소가 내려가는 동안 식염수를 준비해 두세요 — 소화기는 제가 가져올게요'})
 o = S[17]['order']
-setv(o, 'why', '먼저 소작기를 끄게 하고, 마취과에 산소를 줄여 달라고 하며 인화물을 치우게 하고, 그래도 불이 붙을 때를 대비해 식염수를 준비시키고 소화기를 가져와, 끝날 때까지 가까이 둬요.',
-     '먼저 소작기를 끄게 하고, 마취과에 산소를 줄여 달라고 하며 인화물을 치우게 하고, 산소가 내려가는 동안 식염수를 준비시키고 소화기를 가져와, 끝날 때까지 가까이 둬요.')
+if not o['why'].startswith('먼저 소작기 사용을 멈추게 하고, '):  # 오너 결정 반영(_owner_or-esu-grounding.py)이 첫 구절을 다시 바꾼 최종 값은 그대로 둔다
+    setv(o, 'why', '먼저 소작기를 끄게 하고, 마취과에 산소를 줄여 달라고 하며 인화물을 치우게 하고, 그래도 불이 붙을 때를 대비해 식염수를 준비시키고 소화기를 가져와, 끝날 때까지 가까이 둬요.',
+         '먼저 소작기를 끄게 하고, 마취과에 산소를 줄여 달라고 하며 인화물을 치우게 하고, 산소가 내려가는 동안 식염수를 준비시키고 소화기를 가져와, 끝날 때까지 가까이 둬요.')
 
 # ======== Opus 재확인(RECHECK-opus-b13.md) LOW — 그대로 두었던 「~ㄹ + 명사」 앞 단계 꼴 다섯 칸을 표지 없는 앞 단계·곁일로
 dk(s(5, 1, 'Keep the nozzle close'), 0, '가까이 둘 흡인구를 호스에 연결하세요.', '흡인구를 호스에 연결하세요.')

@@ -107052,8 +107052,8 @@
     - "I'll ask anesthesia to turn down the oxygen — remove the fuel source."
     - "Have saline ready — I'll grab the fire extinguisher."
   goals:
-    - "소작기를 즉시 차단해 발화를 막는다"
-    - "마취과에 산소 조절을 요청하고 인화물을 치운다"
+    - "소작기 사용을 즉시 멈춰 발화를 막는다"
+    - "마취과에 산소 조절을 요청하고 인화물을 치우며 소화를 준비한다"
   acuity: critical
   persona: { name: Tom Riley, ageRange: 40s, sub: "스크럽테크", mood: anxious, personality: 위험에 기민함, speakingStyle: "놀라서 묻는다", gender: male }
   sentences:
@@ -107062,7 +107062,7 @@
       chunks: ["Deactivate the ESU,", "we have", "an ignition risk", "."]
       words: [w-deactivate, w-esu, w-ignition, w-risk]
       goal: 1
-      tag: "즉시 차단"
+      tag: "즉시 멈춤"
       icon: "siren"
       why: "Deactivate는 명령형이라 이유보다 행동이 먼저 나오고, 쉼표 뒤 we have an ignition risk가 그 이유예요. 급할 때는 행동을 먼저 말해요."
       decoy: "a power surge"
@@ -107109,7 +107109,7 @@
           - {en: "inspector"}
           - {en: "drill"}
     - en: "I smell smoke and there's oxygen pooling, kill the ESU before this ignites."
-      ko: "연기 냄새가 나고 산소가 고여 있으니 발화 전에 소작기를 끄세요."
+      ko: "연기 냄새가 나고 산소가 고여 있으니 발화 전에 소작기 사용을 멈추세요."
       chunks: ["I smell smoke", "and there's oxygen pooling,", "kill the ESU", "before this ignites", "."]
       words: [w-smell, w-smoke, w-oxygen, w-pool, w-esu, w-ignite]
       goal: 1
@@ -107117,7 +107117,7 @@
       icon: "fire"
       why: "두 가지 관찰을 and로 이어 근거를 대고, kill the ESU before this ignites가 곧바로 할 행동이에요. before this ignites가 불붙기 전이라는 시한이에요."
       decoy: "and there's water pooling,"
-      distractorsKo: ["연기가 짙어지고 산소가 고여 있으니 발화 전에 소작기를 끄세요.", "산소가 고인 곳에서는 작은 불꽃에도 금방 불이 붙어요."]
+      distractorsKo: ["연기가 짙어지고 산소가 고여 있으니 발화 전에 소작기 사용을 멈추세요.", "산소가 고여 있는 곳에서는 작은 불꽃에도 금방 불이 붙어요."]
       blank:
         answer: "ignites"
         options:
@@ -107126,15 +107126,15 @@
           - {en: "spills"}
           - {en: "jams"}
     - en: "Deactivate it now, before the risk gets worse."
-      ko: "위험이 더 커지기 전에 지금 차단하세요."
+      ko: "위험이 더 커지기 전에 지금 사용을 멈추세요."
       chunks: ["Deactivate it now,", "before the risk", "gets worse", "."]
       words: [w-deactivate, w-risk, w-worse]
       goal: 1
-      tag: "지금 차단"
+      tag: "지금 멈춤"
       icon: "siren"
       why: "now가 미루지 말라는 신호이고, before the risk gets worse가 지금 해야 하는 이유예요. gets worse는 점점 나빠진다는 뜻이에요."
       decoy: "gets louder"
-      distractorsKo: ["위험은 시간이 갈수록 더 커져요.", "차단한 소작기는 다시 켜지 마세요."]
+      distractorsKo: ["이런 위험은 시간이 갈수록 더 커져요.", "사용을 멈춘 소작기는 다시 켜지 마세요."]
       blank:
         answer: "worse"
         options:
@@ -107223,12 +107223,12 @@
     tag: 대화 흐름
     icon: compass
     ko: 소작기 오작동 화재 위험 4문장 순서
-    why: 먼저 소작기를 끄게 하고, 마취과에 산소를 줄여 달라고 하며 인화물을 치우게 하고, 산소가 내려가는 동안 식염수를 준비시키고 소화기를 가져와, 끝날 때까지 가까이 둬요.
+    why: 먼저 소작기 사용을 멈추게 하고, 마취과에 산소를 줄여 달라고 하며 인화물을 치우게 하고, 산소가 내려가는 동안 식염수를 준비시키고 소화기를 가져와, 끝날 때까지 가까이 둬요.
     lines:
     - en: I smell smoke and there's oxygen pooling, kill the ESU before this ignites.
       icon: fire
-      ko: 연기 냄새가 나고 산소가 고여 있으니 발화 전에 소작기를 끄세요
-      note: 차단
+      ko: 연기 냄새가 나고 산소가 고여 있으니 발화 전에 소작기 사용을 멈추세요
+      note: 멈춤
     - en: I'll ask anesthesia to turn down the oxygen — remove the fuel source.
       icon: siren
       ko: 마취과에 산소를 줄여 달라고 할게요 — 인화물을 치워 주세요
