@@ -1,0 +1,200 @@
+theme: or-induction-airway
+changes:
+- kind: word
+  id: w-confirm
+  fields:
+  - ko
+  why: w-check와 ko가 「확인하다」로 겹쳐 가른다
+- kind: word-remove
+  id: w-hand
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(hand); 어느 문장도 태그하지 않게 됐다
+- kind: word
+  id: w-fast
+  fields:
+  - ko
+  why: 태그된 문장 4개 중 3개(2.5·3.4·15.3)가 부사 용법이고 w-quick의 「빠른」과 ko가 겹쳤다
+- kind: word-remove
+  id: w-room
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(room); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-know
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(know); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-head
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(head); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-time
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(time); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-minute
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(minute); 어느 문장도 태그하지 않게 됐다
+- kind: word
+  id: w-raise
+  fields:
+  - ko
+  why: w-lift와 ko가 「들어 올리다」로 겹쳐 가른다 — 11.2는 머리를 더 높이는 말
+- kind: word-remove
+  id: w-see
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(see); 어느 문장도 태그하지 않게 됐다
+- kind: word
+  id: w-gentle
+  fields:
+  - en
+  - ipa
+  - ko
+  why: 문장이 gently(부사)인데 형용사 헤드워드 — 부사로
+- kind: word-remove
+  id: w-mom
+  why: 너무 쉬움 — 목록 밖 판단분(mom); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-need
+  why: 너무 쉬움 — 목록 밖 판단분(need); 어느 문장도 태그하지 않게 됐다
+- kind: word
+  id: w-immediate
+  fields:
+  - en
+  - ipa
+  - ko
+  why: 문장이 immediately(부사)인데 형용사 헤드워드 — 부사로
+- kind: word-remove
+  id: w-give
+  why: 너무 쉬움 — 목록 밖 판단분(give); 어느 문장도 태그하지 않게 됐다
+- kind: word
+  id: w-quick
+  fields:
+  - en
+  - ipa
+  - ko
+  why: 문장이 quickly(부사)인데 형용사 헤드워드 — 부사로
+- kind: word-remove
+  id: w-why
+  why: 너무 쉬움 — 목록 밖 판단분(why); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-fine
+  why: 너무 쉬움 — 목록 밖 판단분(fine); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-look
+  why: 너무 쉬움 — 목록 밖 판단분(look); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-good
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(good); 어느 문장도 태그하지 않게 됐다
+- kind: sentence
+  situation: 흡인기 준비
+  index: 4
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-hand'
+- kind: sentence
+  situation: 유도 약물 확인
+  index: 4
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-room'
+- kind: sentence
+  situation: 흡인 위험 환자 유도
+  index: 0
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-hand'
+- kind: sentence
+  situation: 흡인 위험 환자 유도
+  index: 5
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-know'
+- kind: sentence
+  situation: 삽관 재시도 준비
+  index: 0
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-head'
+- kind: sentence
+  situation: 삽관 재시도 준비
+  index: 4
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-time'
+- kind: sentence
+  situation: 삽관 재시도 준비
+  index: 5
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-time'
+- kind: sentence
+  situation: 유도 중 저혈압 대응
+  index: 2
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-minute'
+- kind: sentence
+  situation: 기도 확보 자세 보조
+  index: 0
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-head'
+- kind: sentence
+  situation: 기도 확보 자세 보조
+  index: 2
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-head'
+- kind: sentence
+  situation: 기도 확보 자세 보조
+  index: 3
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-see'
+- kind: sentence
+  situation: 소아 유도 보조
+  index: 4
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-mom'
+- kind: sentence
+  situation: 후두마스크 대안 준비
+  index: 2
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-hand, w-need'
+- kind: sentence
+  situation: 삽관 실패 저산소
+  index: 3
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-need'
+- kind: sentence
+  situation: 흡인 발생 대응
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-head'
+- kind: sentence
+  situation: 후두경련 발생
+  index: 4
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-give'
+- kind: sentence
+  situation: 산소포화도 급강하
+  index: 3
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-know, w-why'
+- kind: sentence
+  situation: 산소포화도 급강하
+  index: 4
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-look, w-fine'
+- kind: sentence
+  situation: 산소포화도 급강하
+  index: 5
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-look, w-good'
+- kind: sentence
+  situation: 외과적 기도 준비
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-head'
