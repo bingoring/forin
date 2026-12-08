@@ -1,0 +1,82 @@
+# 위기·증상 장면 오답 재저작(독립 검토 반영): 판단 기준·목록 항목 바꾸기, 위기 처치를 기록·옆 일로 바꾸기 제거
+D|19.0|경련이 왔어요 — 모두 침착하게 움직입시다.|경련이 왔어요 — 서로 역할을 나눠 움직입시다.
+D|19.1|흡인기와 산소 쓸 자리를 비워 주세요.|흡인기와 산소는 침대 머리맡에 있어요.
+D|19.3|경련이 있는 동안 팔다리가 떨려요.|경련이 있는 동안 침착하게 움직이세요.
+D|19.4|다 같이 침착하고 바로 움직입시다.|산소와 흡인기 위치를 서로 알립시다.
+D|15.1|머리 쪽에 백 마스크를 쓸 자리를 비웁시다.|기도를 지지하는 사람과 준비하는 사람을 나눕시다.
+D|15.2|수액과 승압제를 투여할 라인을 잡고 — 도움을 요청할게요.|수액과 승압제는 이미 라인에 연결돼 있어요.
+D|15.3|호흡이 힘겨워요 — 블록이 가슴 위까지 올라갔어요.|호흡이 힘겨워요 — 혈압도 너무 낮아졌어요.
+D|15.4|수액을 투여하는 동안 역할을 정해 둡시다.|수액을 투여하는 동안 서로 상황을 알립시다.
+D|16.0|이명과 근육 씰룩거림이 심해요 — LAST가 걱정돼요.|이명과 근육 씰룩거림이 있어요 — 경련이 걱정돼요.
+D|16.1|주입을 멈추고 지질 유제를 가져올 사람을 정합시다.|지금 일어난 일을 서로 크게 알립시다.
+D|16.4|지금 멈추고 지질 유제 둘 자리를 만듭시다.|지금 침착하게 순서대로 움직입시다.
+D|17.1|지금 아트로핀을 주려고 크래시 카트를 가져옵시다.|지금 아트로핀을 주고 카트가 오는 길을 터 줍시다.
+D|17.2|반응이 없으면 페이싱할 자리를 비워 두세요.|아트로핀은 이미 들어가고 있어요.
+D|17.4|반응이 없을 경우를 대비해 크래시 카트 바퀴를 풀어 두세요.|반응이 없을 경우를 대비해 크래시 카트를 열어 두세요.
+D|7.1|수액을 주기 전에 라인이 열려 있는지 봅시다.|수액을 주고 에페드린 둘 자리를 봅시다.
+D|7.2|맥박수가 더 떨어지기 전에 아트로핀을 챙길게요.|맥박수는 모니터 오른쪽 아래 숫자로 나와요.
+D|6.2|숨 쉬는 속도를 같이 세고 있어요.|지금 느낌을 잘 듣고 있어요.
+D|9.2|다리 상태를 바로 살펴보고 있어요.|다리가 어떤지 천천히 말씀해 주세요.
+D|9.4|지금 바로 다리 상태를 살펴요.|지금 바로 증상을 다시 들어 볼게요.
+D|5.1|부피바카인 0.5퍼센트 — 라벨에 적힌 게 맞나요?|부피바카인 0.5퍼센트 — 처방에 적힌 게 맞나요?
+# 빈칸 오답: 같은 분야의 틀린 말로(장면과 동떨어진 말 제거)
+B|0.0|shrimp|ball|bridge|turtle
+B|0.3|back|neck|knees|shoulders
+B|0.5|lean|step|turn|back
+B|2.0|different|warmer|heavier|sharper
+B|2.2|level|angle|position|height
+B|2.4|block|bed|table|sheet
+B|3.0|monitor|pump|cuff|bed
+B|5.0|dose|color|shape|size
+B|6.1|breath|stretch|rest|step
+B|6.2|anesthesia|pharmacy|radiology|laboratory
+B|7.3|pressure|temperature|sodium|potassium
+B|8.2|coverage|drapes|lights|pillows
+B|9.0|electric|heavy|itchy|warm
+B|9.4|anesthesia|radiology|pharmacy|laboratory
+B|10.0|void|hear|chew|blink
+B|12.0|headaches|rashes|fevers|chills
+B|12.1|headache|backache|stomachache|earache
+B|12.4|headache|cramp|itch|rash
+B|13.1|breath|stretch|sigh|yawn
+B|17.2|pacing|charting|tilting|cooling
+B|18.0|weakness|nausea|itching|headache
+B|18.4|calling|texting|charting|emailing
+B|19.0|seizing|fainting|choking|sleeping
+B|19.3|seizing|sleeping|coughing|vomiting
+B|19.4|oxygen|gloves|tape|bags
+B|20.3|safety|speed|schedule|convenience
+# decoy: 어느 청크 자리에도 안 맞는 장소 구와 장면 밖 말 제거
+C|3.2|your numbers
+C|4.2|right behind
+C|2.3|instead of warm
+C|5.1|what's labeled
+C|7.2|since the rate keeps
+C|7.3|and temperature
+C|8.0|dull aching
+C|8.3|still itches
+C|13.3|if you blink
+C|13.4|your pulse closely
+C|15.4|check her pressure
+C|16.1|the pulse oximeter
+C|17.0|and irregular
+C|17.3|bouncing
+C|19.0|and the bed rails
+C|19.3|Watch his head
+# why 정리
+Y|7.0|Her pressure and heart rate처럼 두 수치를 이름으로 나란히 말하고 are both falling으로 방향을 이어요. 간결하게 항목과 변화를 함께 알리는 보고 틀이에요.
+Y|11.3|is higher with 뒤에 원인을 붙이면 무엇 때문에 위험이 커지는지 말해져요. 동료끼리는 위험의 방향과 원인을 짧게 주고받아요.
+# order 카드 보정
+OL|4|2|I'll talk you through each of those as it happens.|speech|그 하나하나를 그때그때 말씀드릴게요|안내
+OL|6|2|I'm staying right beside you through this.|handshake2|이 상황 내내 바로 곁에 있을게요|곁에 있기
+OL|8|2|I'm staying right here with you.|handshake2|바로 여기 함께 있을게요|곁에 있기
+OL|9|2|I'm right beside you, and I'm not going anywhere.|handshake2|바로 곁에 있고 어디도 가지 않을게요|곁에 있기
+OL|18|2|I'm right here beside you, watching your legs.|handshake2|바로 곁에서 다리를 지켜보고 있어요|곁에 있기
+OL|12|1|Post-spinal headaches are uncommon but can happen.|faceWorried|척추마취 후 두통은 흔치 않지만 생길 수 있어요|설명
+OL|13|3|If I need you, I'll wake you gently from that rest.|handshake2|필요하면 그 쉬는 중에 부드럽게 깨워 드릴게요|안내
+OL|19|3|After that, I'll draw up a benzodiazepine on your order.|pill|그 뒤에 지시하시면 벤조디아제핀을 준비할게요|약 준비
+OW|19|경련을 알리고 머리와 기도를 보호하며, 바로 도움을 요청하고, 도움이 오는 동안 장비를 준비한 뒤, 지시를 따라 약을 준비하는 순서예요.
+OW|6|숨 쉬는 느낌을 먼저 확인하고, 바로 알리고 있다고 전하고, 곁에 있겠다고 말한 뒤, 달라지면 알려 달라고 이어 가는 순서예요.
+OW|8|아픈 곳을 정확히 확인하고, 알려 줘서 고맙다며 바로 알리고, 곁에 있겠다고 말한 뒤, 달라지면 알려 달라고 하는 순서예요.
+OW|9|어느 다리인지와 범위를 묻고, 바로 알리고 있다고 전하고, 곁에 있겠다고 말한 뒤, 다시 느껴지면 바로 알려 달라고 하는 순서예요.
+OW|18|움직임과 감각을 확인하고, 급하다는 이유와 함께 바로 알리고, 곁에서 지켜보겠다고 말한 뒤, 힘 빠짐이 달라지면 알려 달라고 하는 순서예요.
