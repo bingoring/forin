@@ -9,3 +9,5 @@
 - 원문 확인이 필요한 사실(검토 A가 조회일·URL·확인 수준 기록): regional 12.2 수분·안정과 척추마취 후 두통, 윤상연골 압박(induction 6·7), induction 7.3 「skip the mask」(RSI 마스크 환기), regional 11 항응고 간격(수치는 쓰지 않음), regional 14 부위 표시 주체(Universal Protocol).
 - 커밋에 공동작업 트레일러를 넣지 않는다. 체크포인트마다 커밋·push. STATUS·DECISIONS는 고치지 않는다.
 - 2026-12-08 저작 지시문 넷을 씀(이 폴더 authorA·B). Sonnet 저작 A‖B 네 개를 백그라운드로 시작. 끝나면: `python3 ROOT/combine_halves.py ROOT/wip/icu-or-rest/or <주제>` → `python3 ROOT/verify_one_theme.py or ROOT/wip/icu-or-rest/or/<주제>.yaml` → kpcheck → 사실문 둘·표지·길이 규칙 세기 → 커밋 → 검토 A‖B(Opus) 네 개.
+- 2026-12-08 저작 A(6a7c9afc·092b59dc)·B(398c70c5·b090b391) 끝, 두 주제 합침(검사 통과, 63/63 ×2). 검토 B 지시문(6198276d). Opus 검토 A‖B 네 개를 백그라운드로 시작(결과: `or/fix-<주제>-A.md`·`fix-<주제>-B.md`·`_reviewB_<주제>_after.yaml`). 끝나면: 결과 커밋 → 수정 지시문(본보기 `prompts/batch13/fix-or-*.md`) → Sonnet 수정 → owner-decisions.md(본보기 batch13) → 중재자에게 `[2-9 질문]` 보내고 턴 종료.
+- 세기 스크립트: 스크래치 `stats_b.py`(길이 규칙·빈칸 위치·표지·어미 계열). 스크래치가 지워졌으면 각 주제의 `_chk_<주제>_B.py`를 쓴다.
