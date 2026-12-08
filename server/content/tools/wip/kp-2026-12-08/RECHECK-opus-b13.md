@@ -1,7 +1,7 @@
 # 묶음 13 재확인(Opus) — 메인 세션이 쓴 값과 그대로 둔 값
 
 - 지시문: `wip/icu-or-rest/prompts/batch13/recheck-opus.md`
-- 기준 커밋: `caf2ac0e`(대상 `wip/kp-2026-12-08/or/<주제>.yaml` = `merge/<주제>.yaml`), 반영 전 값은 `9603f7a7~1`의 `merge/<주제>.yaml`
+- 기준 커밋: `6ff880ef`(대상 `wip/kp-2026-12-08/or/<주제>.yaml` = `merge/<주제>.yaml`), 반영 전 값은 `c53d1091~1`의 `merge/<주제>.yaml`
 - 셈은 레포 밖 사본에서 했다(레포 yaml은 고치지 않음).
   - 사본: `/private/tmp/claude-501/s/856081015938/scratchpad/recheck-b13/` 아래 `before-<주제>.yaml`(반영 전), `after-<주제>.yaml`(지금 값), `patched-<주제>.yaml`(아래 「고칠 것」 값을 모두 넣은 사본)
   - 스크립트: 같은 곳 `scripts/count.py`(이 worktree의 `verify_lesson_content.py`에서 `check_theme_repetition`·`_ko_stems`를 불러 씀), `scripts/patches.py`(넣은 값), `scripts/final_run.py`(최종 셈)

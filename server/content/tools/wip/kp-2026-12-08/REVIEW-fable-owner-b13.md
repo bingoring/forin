@@ -1,6 +1,6 @@
 # 묶음 13 오너 결정 반영 — 바뀐 값 독립 리뷰(Fable)
 
-- 대상: `git diff ee43b29d e7fc2b77`의 or-esu-grounding 상황 17(소작기 오작동 화재 위험)과 단어 w-smell·w-ignite·w-worse, 정본 goals 17.
+- 대상: `git diff f5ff25fc f93ffaa1`의 or-esu-grounding 상황 17(소작기 오작동 화재 위험)과 단어 w-smell·w-ignite·w-worse, 정본 goals 17.
 - 지시문: `wip/icu-or-rest/prompts/batch13/fable-owner.md`
 - 세는 법: lesson yaml을 `/private/tmp/claude-501/s/856081015938/scratchpad/fable-owner-b13/`에 복사해(`cur.yaml`) `verify_lesson_content.py`의 `length_tell`·`_ko_stems`·`check_theme_repetition`으로 세었다. 제안 값은 사본(`prop-4-1.yaml`)에 넣어 다시 세었다. 레포의 yaml은 고치지 않았다.
 - 임상 판정은 원문을 열지 않았다. 해당 줄에 「기억」이라고 적었다.

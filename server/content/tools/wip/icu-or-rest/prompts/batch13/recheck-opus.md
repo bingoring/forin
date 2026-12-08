@@ -7,7 +7,7 @@
 경로는 모두 `server/content/tools/` 기준이다.
 
 - 대상 파일(반영 뒤 결과): `wip/kp-2026-12-08/or/or-esu-grounding.yaml`, `wip/kp-2026-12-08/or/or-hypothermia.yaml`
-- 반영 전 파일(비교용): `wip/kp-2026-12-08/merge/` 아래 같은 이름의 파일은 반영 뒤 값으로 이미 바뀌어 있다. 반영 전 값은 반영 스크립트 본문의 주석과 `git show 9603f7a7~1:server/content/tools/wip/kp-2026-12-08/merge/<주제>.yaml`로 본다.
+- 반영 전 파일(비교용): `wip/kp-2026-12-08/merge/` 아래 같은 이름의 파일은 반영 뒤 값으로 이미 바뀌어 있다. 반영 전 값은 반영 스크립트 본문의 주석과 `git show c53d1091~1:server/content/tools/wip/kp-2026-12-08/merge/<주제>.yaml`로 본다.
 - 반영 스크립트: `wip/kp-2026-12-08/or/_fable_or-esu-grounding.py`, `wip/kp-2026-12-08/or/_fable_or-hypothermia.py`. 맨 위 docstring에 「메인 세션이 쓴 값」과 「그대로 둔 것」이 범위별로 적혀 있고, 본문에 항목마다 옛 값과 새 값이 있다.
 - 리뷰 결과: `wip/kp-2026-12-08/REVIEW-fable-or-esu-grounding-1.md`, `-2.md`, `REVIEW-fable-or-hypothermia-1.md`, `-2.md`. 리뷰어가 왜 고치자고 했는지와 제안 값이 여기에 있다.
 - 기준: `lesson_author_brief.md`의 v46 절, `pipeline/TASK.md`의 B 절과 실패 목록, `wip/kp-2026-12-08/BRIEF.md`

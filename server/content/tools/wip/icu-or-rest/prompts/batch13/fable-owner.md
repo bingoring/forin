@@ -13,7 +13,7 @@ or-esu-grounding 상황 17(소작기 오작동 화재 위험, 상대는 스크�
 
 경로는 `server/content/tools/` 기준이다. git worktree `/Users/ywyeom/private/forin/.claude/worktrees/2-9-or-batch13-1e3ed5`에서 일한다.
 
-- 바뀐 값: `git diff ee43b29d e7fc2b77 -- server/content/tools/wip/kp-2026-12-08/or/or-esu-grounding.yaml server/content/nurse/topics/or.yaml`(정본 diff에서는 or-esu-grounding 상황 17과 단어 w-smell·w-ignite·w-worse만 보면 된다)
+- 바뀐 값: `git diff f5ff25fc f93ffaa1 -- server/content/tools/wip/kp-2026-12-08/or/or-esu-grounding.yaml server/content/nurse/topics/or.yaml`(정본 diff에서는 or-esu-grounding 상황 17과 단어 w-smell·w-ignite·w-worse만 보면 된다)
 - 반영 스크립트: `wip/kp-2026-12-08/or/_owner_or-esu-grounding.py`(docstring에 결정과 이유), `wip/kp-2026-12-08/or/seed-or-esu-grounding-r2.yaml`
 - 결정의 근거: `wip/kp-2026-12-08/RECHECK-opus-b13.md`의 「오너 확인 항목」, `docs/waypoint/02-construction/09-lesson-four-steps.md` 맨 위 검토 요약의 정할 것 3
 - 기준: `lesson_author_brief.md`의 v46 절, `pipeline/TASK.md`의 B 절과 실패 목록, `wip/kp-2026-12-08/BRIEF.md`
