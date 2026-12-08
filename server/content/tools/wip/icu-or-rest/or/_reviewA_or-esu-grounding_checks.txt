@@ -1,0 +1,295 @@
+## A. 단어
+  CUE-KO w-bone: ko '뼈' in cue: 몸을 지탱하는 단단한 뼈대 — 패드 밑에 있으면 전류가 몰리는 곳
+  CUE-KO w-well: ko '잘' in cue: 무엇이 제대로 잘 되는 정도를 말할 때 쓰는 부사
+  CUE-KO w-evenly: ko '고르게' in cue: 한쪽으로 치우치지 않고 고르게 퍼진 모양
+  CUE-KO w-unit: ko '기기' in cue: 소작기 같은 기기 한 대를 가리키는 말
+  DECOY-WORD w-incision: decoy 'True'
+  DECOY-WORD w-cauterize: decoy 'cow'
+  CUE-KO w-right: ko '바로' in cue: 정확히 그 자리에서, 곧바로를 강조하는 말
+  dEn-WORD w-full: 'fool'
+  CUE-KO w-size: ko '크기' in cue: 물건의 크기를 나타내는 규격
+  CUE-KO w-wet: ko '젖은' in cue: 물이나 액체가 묻어 젖은 상태
+  dEn-WORD w-fully: 'fool'
+  CUE-KO w-nick: ko '베인 자국' in cue: 날이 스쳐 피부에 생긴 작은 베인 자국
+  DECOY-WORD w-cautery: decoy 'cow'
+  DECOY-WORD w-incident: decoy 'True'
+  CUE-KO w-short: ko '짧은' in cue: 길이나 시간이 짧은 것
+  CUE-KO w-worse: ko '더 나쁜' in cue: 지금보다 더 나쁜 쪽으로 가는 정도
+  CUE-KO w-therapy: ko '치료' in cue: 심장 부정맥을 멈추게 하려고 기기가 하는 치료 동작
+  CUE-KO w-extent: ko '정도' in cue: 어떤 일이 미친 정도나 넓이
+
+## B. 문장 chunks·blank
+0.0 KP Pick a spot / with good muscle / , like / the thigh / .  
+0.1 KP Skin needs to be / clean and dry / first / .  
+0.2 KP Keep it close / to the surgical site / but not / over bone / .  
+0.3    Let's place / the grounding pad / here / .  
+0.4    The whole pad / has to touch / the skin / .  
+0.5    Muscle carries / the current / well / .  
+1.0 KP What settings / do you want / for cut / and coag / ?  ['blankLEN:pads']
+1.1 KP I'll set it / and read it / back / to you / .  
+1.2 KP Lowest effective setting / keeps / the patient / safer / .  
+1.3    Let's confirm / the cut and coag settings / with the surgeon / before we start / .  
+1.4    We'll use / the lowest setting / that still works / .  
+1.5    I heard / forty for cut / and thirty / for coag / .  
+2.0 KP Check / that all edges / are flat / with no lifting / .  ['blankLEN:wrinkled']
+2.1 KP No gaps, / or you risk / a burn / .  
+2.2 KP The whole pad / should contact / the skin / evenly / .  
+2.3    Run your hand / around the pad edge / to check / for lifting / .  
+2.4    Even a small gap / can cause / a burn / .  
+2.5    Feel / for any lifted corner / before we start / .  
+3.0 KP Power it on / and confirm / the tone works / .  
+3.1 KP Check / the pad contact alarm / is active / .  
+3.2 KP Everything reads normal, / we're good / to go / .  
+3.3    Let's test / the unit / before the incision / .  
+3.4    We're good / to go / once the alarm / checks out / .  
+3.5    I'll document / that the unit / passed the check / .  
+4.0 KP Always holster / the pencil / when it's idle / .  
+4.1 KP Never leave it / loose / on the drapes / .  
+4.2 KP That keeps / an accidental activation / off the patient / .  ['blankLEN:brief', 'blankLEN:noisy']
+4.3    When it's not / in use, / park it / in the holster / .  ['blankLEN:bag']
+4.4    A loose pencil / on the drapes / can catch / fire / .  
+4.5    Let's holster it / every time / between uses / .  ['blankLEN:bag']
+5.0 KP Switch on / the smoke evacuator / before we cauterize / .  ['blankLEN:drape', 'blankLEN:count']
+5.1 KP Keep the nozzle / close / to the source / .  
+5.2 KP Surgical smoke / is a real / inhalation hazard / .  ['blankLEN:glare']
+5.3    Turn on / the smoke evacuator / so we're not breathing / the plume / .  
+5.4    Hold the nozzle / right / where the smoke rises / .  
+5.5    The whole team / should avoid / the plume / .  
+6.0 KP Muscle conducts better / and spreads / the current / .  
+6.1 KP Avoid bone, / scar tissue, / and hairy skin / .  
+6.2 KP Keep it / as close / to the site / as practical / .  
+6.3    Let's pick / an area / with good muscle / .  
+6.4    We avoid / scarred or hairy skin / too / .  
+6.5    Bony areas / don't conduct / as well / .  ['blankLEN:dry']
+7.0 KP Place the pad / so current / avoids the implant / .  ['blankLEN:bed']
+7.1 KP Metal can concentrate / the current / and burn / tissue / .  ['blankLEN:spread', 'blankLEN:absorb']
+7.2 KP Keep the return path / clear / of the prosthesis / .  ['blankLEN:pole', 'blankLEN:tray']
+7.3    She has a hip implant, / so let's watch / the current / path / .  
+7.4    We don't want / the current burning / tissue / near the metal / .  
+7.5    Let's place it / far enough / from the prosthesis / .  
+8.0 KP The evacuator nozzle / needs to be / right at / the tip / .  
+8.1 KP Bump up / the suction / so we capture / the plume / .  
+8.2 KP Nobody should be / inhaling / this smoke / .  
+8.3    Let's tighten up / smoke capture / at the source / .  
+8.4    The plume / is drifting / toward the team / .  
+8.5    Move the nozzle / closer / so nobody breathes / the smoke / .  
+9.0 KP An adult pad / on a child / concentrates / the current / .  ['blankLEN:delays', 'blankLEN:records']
+9.1 KP Match the pad / to the patient's / weight range / .  
+9.2 KP Confirm full skin contact / on smaller / anatomy / .  
+9.3    This is a pediatric case, / so we need / the correctly sized / child pad / .  ['blankLEN:long']
+9.4    Let's confirm / the whole pad / contacts her skin / .  
+9.5    Check her / weight range / before you grab / a pad / .  
+10.0 KP Wet skin / under the pad / can cause / a burn / .  
+10.1 KP Wick away / any pooled prep / before we drape / .  
+10.2 KP Let the alcohol prep / dry fully / first / .  
+10.3    Let's make sure / no prep solution / pooled / under the pad / .  
+10.4    Give the prep / enough time / to dry / before we drape / .  ['blankLEN:no']
+10.5    Check / that the drapes / are dry too / .  
+11.0 KP Bipolar keeps / the current / between the tips / .  
+11.1 KP Monopolar needs / a return pad, / bipolar doesn't / .  
+11.2 KP Near a pacemaker, / bipolar / is safer / .  
+11.3    For this delicate tissue, / let's set up / bipolar / instead of monopolar / .  
+11.4    Bipolar doesn't need / a return pad / at all / .  
+11.5    Let's choose / the mode / that fits / this tissue / .  
+12.0 KP That alarm means / the pad contact / is poor / .  
+12.1 KP Check / for a lifted / edge / or a loose cable / .  
+12.2 KP Don't reactivate / until we clear / the fault / .  ['blankLEN:unplug', 'blankLEN:reset']
+12.3    The unit's throwing / a pad contact alarm, / let's find / the fault / .  
+12.4    Once we fix it, / we can reactivate / safely / .  
+12.5    Let's check / the cable connection / first / .  ['blankLEN:length', 'blankLEN:color']
+13.0 KP Clip, / don't shave, / to avoid nicks / .  
+13.1 KP Wipe off / lotion or moisture / first / .  ['blankLEN:dust', 'blankLEN:lint']
+13.2 KP Good prep / means / good contact / and no burns / .  
+13.3    Let's clip the hair / and wipe the site / so the pad / seats well / .  
+13.4    A clean, dry / site / helps the pad / seat evenly / .  
+13.5    Let's check / the skin is ready / before we apply / it / .  
+14.0 KP After repositioning, / always recheck / the pad / .  
+14.1 KP Feel / for any edge / that lifted / during the move / .  
+14.2 KP If it shifted, / we replace it, / not press it / back / .  
+14.3    We repositioned him, / so let's recheck / the pad / hasn't shifted / .  
+14.4    Don't press / a lifted pad / back down, / replace it / .  
+14.5    Let's recheck / contact / after every move / .  
+15.0 KP I see / a burn / where the pad / was seated / .  
+15.1 KP Stop cautery / and notify / the surgeon / and anesthesia / .  
+15.2 KP We need photos, / wound care, / and an incident / report / .  
+15.3    There's a burn / under the grounding pad, / let's stop / right now / .  
+15.4    Let's document this / and start / wound care / .  
+15.5    I'll file / the incident report / and notify / the team / .  
+16.0 KP Monopolar EMI / can disrupt / his pacemaker / .  
+16.1 KP Switch to bipolar / or use / short bursts / .  
+16.2 KP Anesthesia, / do we need / the magnet / ready / ?  
+16.3    He has a pacemaker, / so monopolar / could interfere / .  ['blankLEN:beep', 'blankLEN:stall']
+16.4    Let's alert anesthesia / now, / before we start / .  
+16.5    Interference from monopolar / can disrupt / the rhythm / .  
+17.0 KP Deactivate the ESU, / we have / an ignition risk / .  
+17.1 KP Turn down / the oxygen / and remove / the fuel source / .  
+17.2 KP Get the fire extinguisher / and saline / ready / .  ['blankLEN:blanket', 'blankLEN:drill']
+17.3    I smell smoke / and there's oxygen pooling, / kill the ESU / before this ignites / .  
+17.4    Deactivate it now, / before the risk / gets worse / .  
+17.5    Keep / the saline and extinguisher / within reach / .  
+18.0 KP The return electrode / isn't reading, / hold cautery / .  
+18.1 KP Let's place / a new pad / on fresh muscle / .  
+18.2 KP Verify / contact / before we reactivate / .  
+18.3    The return pad failed / mid-case, / so let's hold / cautery / .  
+18.4    Let's secure / an alternate path / before we cauterize / again / .  
+18.5    Check / the electrode reading / before we reactivate / .  
+19.0 KP Cautery could trigger / an inappropriate / ICD shock / .  ['blankLEN:routine', 'blankLEN:repeated']
+19.1 KP We should suspend / the ICD / with a magnet / or programming / .  
+19.2 KP Keep external / defib pads / on and ready / .  
+19.3    She has an ICD, / so let's disable therapy / before we use / cautery / .  
+19.4    Let's avoid / a shock / by planning ahead / .  
+19.5    Keep the magnet / ready / in case we need / it / .  
+20.0 KP This burn extends / beyond / the pad site / .  
+20.1 KP Let's map / the full area / of injury / .  
+20.2 KP Notify the surgeon, / we may need / a consult / .  
+20.3    There's more / tissue damage / than we expected / .  
+20.4    Let's assess / the full extent / of this electrical / injury / .  
+20.5    I'll document / the injury / and notify / the team / .  
+
+## C. 뉘앙스 분포·context word·자기모순
+  slider[0] WRONG[1] 'Pick a spot with good muscle.' ~ [('0.0', 0.78, 'Pick a spot with good muscle, like the thigh.'), ('6.3', 0.77, "Let's pick an area with good muscle.")]
+  slider[3] WRONG[1] 'Please test the unit before the incision.' ~ [('3.3', 0.94, "Let's test the unit before the incision.")]
+  slider[14] WRONG[1] "Let's recheck the pad after that move." ~ [('14.5', 0.75, "Let's recheck contact after every move.")]
+  slider[15] WRONG[0] 'I see a burn where the pad was.' ~ [('15.0', 0.9, 'I see a burn where the pad was seated.')]
+  slider answerAt: {0: 6, 1: 8, 2: 7}  context bad-scene idx: {0: 7, 1: 7, 2: 7}  swap answer idx: {0: 7, 1: 7, 2: 7}
+
+## D. 단어 쓰임(상황별 개수·고아)
+  0: 20 words
+  1: 13 words
+  2: 16 words
+  3: 16 words
+  4: 12 words
+  5: 19 words
+  6: 19 words
+  7: 17 words
+  8: 17 words
+  9: 19 words
+  10: 14 words
+  11: 16 words
+  12: 18 words
+  13: 23 words
+  14: 12 words
+  15: 18 words
+  16: 15 words
+  17: 20 words
+  18: 18 words
+  19: 17 words
+  20: 19 words
+  orphan: []
+
+## E. swap before+option 이어 읽기
+  swap[0]     Just stick it anywhere that's flat.
+  swap[0] ANS Let's pick a spot with good muscle and clean skin.
+  swap[0]     The spot is my call, so you just hand me the pad.
+  swap[1]     I think the settings look about right to me.
+  swap[1]     I'll lower the settings a bit on my own to be safe.
+  swap[1] ANS I'll read the settings back the way the surgeon said them.
+  swap[2] ANS Let's feel around the pad edge for any lift.
+  swap[2]     It looks stuck, so it's probably fine.
+  swap[2]     Tape the corners down and we won't need to look again.
+  swap[3]     The unit is fine; I tested it myself yesterday.
+  swap[3] ANS Could you test the alarm on the unit before we start?
+  swap[3]     I'll open the unit up and fix the alarm myself.
+  swap[4]     I'll just tuck the pencil under the drape for you.
+  swap[4]     It's fine on the drapes if nobody is activating it.
+  swap[4] ANS Could the pencil go in the holster when it's idle?
+  swap[5] ANS Let's switch on the evacuator before we cauterize.
+  swap[5]     We can turn the evacuator on later if the smoke gets bad.
+  swap[5]     Use the mask and skip the evacuator for short bursts.
+  swap[6]     Bone, scar, or hair, it's all the same for the pad.
+  swap[6] ANS Could we avoid bone, scar, and hairy skin for the pad?
+  swap[6]     Skip the rule this time, the pad always sticks anyway.
+  swap[7]     The implant is deep inside, so the pad can go anywhere.
+  swap[7]     I'll tell the surgeon to skip cautery for this patient.
+  swap[7] ANS Let's place the pad so the current path stays clear of the implant.
+  swap[8] ANS Could you bring the nozzle closer to the tip?
+  swap[8]     The smoke will thin out by itself, so just keep going.
+  swap[8]     I'll reach over the field and move the nozzle myself.
+  swap[9]     A bigger pad is always safer, so grab the biggest one.
+  swap[9] ANS Let's match the pad to her weight range first.
+  swap[9]     I'll trim an adult pad down so it fits her.
+  swap[10]     A quick wipe is enough; it'll dry under the drape.
+  swap[10]     We'll start cautery and the heat will dry it off.
+  swap[10] ANS Let's wick away pooled prep and let it dry fully before we drape.
+  swap[11] ANS Could we set up bipolar for this delicate tissue?
+  swap[11]     Monopolar and bipolar are the same, so use whichever is closer.
+  swap[11]     I'll switch the surgeon over to bipolar myself.
+  swap[12]     I'll just silence the alarm and carry on.
+  swap[12] ANS Can you help us find the fault before we reactivate?
+  swap[12]     I'll swap in a spare unit and start right away.
+  swap[13]     Shave it down with a razor, the closer the better.
+  swap[13]     Put lotion on first so the pad slides into place.
+  swap[13] ANS Let's clip the hair and wipe the site so the pad seats well.
+  swap[14] ANS If it lifted, let's replace it, not press it back.
+  swap[14]     If it lifted, just press it back down and keep going.
+  swap[14]     The pad was fine before, so it can't have shifted.
+  swap[15]     It's probably just redness; let's keep going and watch it.
+  swap[15] ANS Let's stop cautery and let the surgeon and anesthesia know.
+  swap[15]     I'll start treating the burn myself and tell them later.
+  swap[16]     I'll put the magnet on his chest to stop any problems.
+  swap[16]     The pacemaker will be fine, so no plan is needed.
+  swap[16] ANS He has a pacemaker. How would you like to handle the cautery?
+  swap[17] ANS Please deactivate the ESU now, there's an ignition risk.
+  swap[17]     It's probably nothing; finish this cut first.
+  swap[17]     Pour saline on the drapes first, then stop cautery.
+  swap[18]     Just turn the output up so it works through the pad.
+  swap[18] ANS Let's hold cautery and verify contact before we reactivate.
+  swap[18]     I'll tell the surgeon it's fixed once I tape the pad down.
+  swap[19]     I'll put the magnet on her chest to stop the shocks.
+  swap[19]     The ICD only matters if she's awake, so no plan is needed.
+  swap[19] ANS She has an ICD. How would you like to handle therapy during cautery?
+  swap[20] ANS Let's tell the surgeon now and note how far it extends.
+  swap[20]     It's probably surface-level; I'll treat it after the case.
+  swap[20]     I'll order the consult and tell the surgeon afterward.
+
+## F. 역할 단어가 든 문장(anesthesia/surgeon/magnet/ICD/oxygen/bipolar/holster/nozzle/suction/setting)
+  1.0 KP What settings do you want for cut and coag?
+  1.2 KP Lowest effective setting keeps the patient safer.
+  1.3    Let's confirm the cut and coag settings with the surgeon before we start.
+  1.4    We'll use the lowest setting that still works.
+  order[1] What settings do you want for cut and coag?
+  order[1] With that confirmed, we'll use the lowest setting that still works.
+  4.0 KP Always holster the pencil when it's idle.
+  4.3    When it's not in use, park it in the holster.
+  4.5    Let's holster it every time between uses.
+  order[4] So when it's not in use, park it in the holster.
+  order[4] Because of that, let's remind each other to holster it every time.
+  5.1 KP Keep the nozzle close to the source.
+  5.4    Hold the nozzle right where the smoke rises.
+  order[5] Hold the nozzle right where the smoke rises.
+  8.0 KP The evacuator nozzle needs to be right at the tip.
+  8.1 KP Bump up the suction so we capture the plume.
+  8.5    Move the nozzle closer so nobody breathes the smoke.
+  order[8] Move the nozzle closer so nobody breathes it.
+  order[8] With the nozzle there, bump up the suction so we capture the rest.
+  11.0 KP Bipolar keeps the current between the tips.
+  11.1 KP Monopolar needs a return pad, bipolar doesn't.
+  11.2 KP Near a pacemaker, bipolar is safer.
+  11.3    For this delicate tissue, let's set up bipolar instead of monopolar.
+  11.4    Bipolar doesn't need a return pad at all.
+  order[11] For this delicate tissue, let's set up bipolar instead of monopolar.
+  order[11] Bipolar doesn't need a return pad at all.
+  15.1 KP Stop cautery and notify the surgeon and anesthesia.
+  order[15] Notify the surgeon and anesthesia.
+  16.1 KP Switch to bipolar or use short bursts.
+  16.2 KP Anesthesia, do we need the magnet ready?
+  16.4    Let's alert anesthesia now, before we start.
+  order[16] Let's alert anesthesia now, before we start.
+  order[16] Anesthesia, do we need the magnet ready?
+  order[16] Until we hear back, switch to bipolar or use short bursts.
+  17.1 KP Turn down the oxygen and remove the fuel source.
+  17.2 KP Get the fire extinguisher and saline ready.
+  17.3    I smell smoke and there's oxygen pooling, kill the ESU before this ignites.
+  17.5    Keep the saline and extinguisher within reach.
+  order[17] I smell smoke and there's oxygen pooling, kill the ESU before this ignites.
+  order[17] Turn down the oxygen and remove the fuel source.
+  order[17] In case it ignites anyway, get the fire extinguisher and saline ready.
+  19.0 KP Cautery could trigger an inappropriate ICD shock.
+  19.1 KP We should suspend the ICD with a magnet or programming.
+  19.3    She has an ICD, so let's disable therapy before we use cautery.
+  19.5    Keep the magnet ready in case we need it.
+  order[19] She has an ICD, so let's plan ahead before we use cautery.
+  order[19] We should suspend the ICD with a magnet or programming.
+  order[19] Along with them, keep the magnet ready in case we need it.
+  20.2 KP Notify the surgeon, we may need a consult.
+  order[20] Notify the surgeon, we may need a consult.

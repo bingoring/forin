@@ -1,0 +1,777 @@
+=== 0 접지 패드 부착
+0.0 KP Pick a spot with good muscle, like the thigh.
+     ko: 허벅지처럼 근육이 좋은 자리를 고르세요.
+     chunks: Pick a spot / with good muscle / , like / the thigh / .   words=['w-pick', 'w-spot', 'w-muscle', 'w-thigh'] goal=1
+     tag=부위 고르기 icon=pushpin decoy='with good circulation' blank='muscle' opts=['muscle', 'fat', 'bone', 'hair']
+     dKo: ['허벅지처럼 근육이 좋은 자리를 짚어 보세요.', '허벅지처럼 근육이 좋은 자리를 말하세요.']
+     why: Pick이 명령형이라 곧바로 행동을 말하고, like the thigh가 근육 좋은 자리의 예를 하나 들어 줘요.
+0.1 KP Skin needs to be clean and dry first.
+     ko: 피부는 먼저 깨끗하고 말라 있어야 합니다.
+     chunks: Skin needs to be / clean and dry / first / .   words=['w-skin', 'w-clean', 'w-dry'] goal=2
+     tag=피부 준비 icon=bandage decoy='warm and soft' blank='dry' opts=['wet', 'dry', 'oily', 'cold']
+     dKo: ['손은 먼저 깨끗하고 말라 있어야 합니다.', '가운은 먼저 깨끗하고 말라 있어야 합니다.']
+     why: needs to be는 권하는 정도가 아니라 필수 조건이고, first가 패드를 붙이기 전이라는 순서를 알려 줘요.
+0.2 KP Keep it close to the surgical site but not over bone.
+     ko: 수술 부위 가까이에 두되 뼈 위는 피하세요.
+     chunks: Keep it close / to the surgical site / but not / over bone / .   words=['w-keep', 'w-close', 'w-surgical', 'w-site', 'w-bone'] goal=1
+     tag=금지 부위 icon=shield decoy='over the drapes' blank='bone' opts=['muscle', 'drapes', 'bone', 'wires']
+     dKo: ['전선은 수술 부위 가까이에 두되 몸 아래는 피하세요.', '전선은 몸 가까이에 두되 금속은 피하세요.']
+     why: but이 앞의 가까이 두기와 뒤의 뼈 위는 안 된다는 조건을 맞세워 한 문장에 담아요.
+0.3    Let's place the grounding pad here.
+     ko: 접지 패드를 여기에 붙일게요.
+     chunks: Let's place / the grounding pad / here / .   words=['w-place', 'w-grounding', 'w-pad'] goal=2
+     tag=패드 부착 icon=pushpin decoy='the cable clip' blank='place' opts=['trim', 'fold', 'tape', 'place']
+     dKo: ['접지 패드를 여기서 꺼낼게요.', '접지 패드 겉면을 여기서 닦을게요.']
+     why: Let's place는 제안 꼴이라 동료와 함께 하자는 부드러운 말이고, here가 손으로 짚는 자리를 알려 줘요.
+0.4    The whole pad has to touch the skin.
+     ko: 패드 전체가 피부에 닿아야 해요.
+     chunks: The whole pad / has to touch / the skin / .   words=['w-whole', 'w-pad', 'w-touch', 'w-skin'] goal=2
+     tag=밀착 기준 icon=check decoy='the cable' blank='whole' opts=['whole', 'wet', 'small', 'folded']
+     dKo: ['패드 전체가 마르지 않아야 해요.', '패드 전체가 구겨지지 않아야 해요.']
+     why: has to는 선택이 아니라 필수 조건이고, whole이 일부만 닿아서는 안 된다고 못 박아요.
+0.5    Muscle carries the current well.
+     ko: 근육은 전류를 잘 전달합니다.
+     chunks: Muscle carries / the current / well / .   words=['w-muscle', 'w-carry', 'w-current', 'w-well'] goal=1
+     tag=근육 이유 icon=bulb decoy='the signal' blank='carries' opts=['blocks', 'carries', 'stores', 'traps']
+     dKo: ['근육은 전류를 잘 가둬 둡니다.', '근육은 전류를 한쪽으로만 보냅니다.']
+     why: Muscle을 주어로 앞세워 왜 근육 자리인가의 이유를 한 문장으로 주고, well이 끝에서 정도를 보태요.
+=== 1 소작기 출력 설정
+1.0 KP What settings do you want for cut and coag?
+     ko: 절개와 응고 모드를 어떻게 설정하고 싶으세요?
+     chunks: What settings / do you want / for cut / and coag / ?   words=['w-setting', 'w-cut', 'w-coag'] goal=1
+     tag=설정 묻기 icon=speech decoy='did you use' blank='settings' opts=['pads', 'alarms', 'settings', 'cables']
+     dKo: ['절개와 응고 설정값을 적어 주시겠어요?', '절개와 응고 모드를 언제 바꾸고 싶으세요?']
+     why: What settings ...?는 열린 질문이라 예·아니오가 아니라 값이 대답으로 돌아와요.
+1.1 KP I'll set it and read it back to you.
+     ko: 설정하고 나서 다시 읽어 드릴게요.
+     chunks: I'll set it / and read it / back / to you / .   words=['w-set', 'w-read', 'w-back'] goal=1
+     tag=복창 약속 icon=speech decoy='and show it' blank='set' opts=['clear', 'print', 'lock', 'set']
+     dKo: ['출력 설정은 집도의가 정해요.', '설정값은 집도의 말을 그대로 따라요.']
+     why: read it back은 설정한 값을 소리 내어 되읽는 복창이라, 잘못 알아들은 것을 바로 잡을 수 있어요.
+1.2 KP Lowest effective setting keeps the patient safer.
+     ko: 효과가 있는 한 가장 낮은 설정이 환자를 더 안전하게 합니다.
+     chunks: Lowest effective setting / keeps / the patient / safer / .   words=['w-low', 'w-effective', 'w-keep', 'w-safe'] goal=2
+     tag=낮은 출력 icon=gear decoy='the surgeon' blank='effective' opts=['effective', 'standard', 'visible', 'default']
+     dKo: ['효과가 있는 한 가장 낮은 설정이 연기를 덜 만들어 냅니다.', '효과가 있는 한 가장 낮은 설정이 전극 끝을 덜 달궈 줍니다.']
+     why: Lowest effective에서 effective가 효과가 나는 범위 안에서라는 하한을 붙여, 무조건 낮추라는 뜻이 아님을 알려 줘요.
+1.3    Let's confirm the cut and coag settings with the surgeon before we start.
+     ko: 시작 전에 집도의와 절개·응고 설정을 확인합시다.
+     chunks: Let's confirm / the cut and coag settings / with the surgeon / before we start / .   words=['w-confirm', 'w-cut', 'w-coag', 'w-setting', 'w-surgeon'] goal=1
+     tag=설정 확인 icon=check decoy='on the screen' blank='before' opts=['after', 'before', 'once', 'until']
+     dKo: ['집도의와 절개·응고 설정을 확인하려고 전원을 켭시다.', '절개·응고 설정은 시작 전에 집도의가 정합니다.']
+     why: Let's로 함께 하자는 제안 꼴이라 혼자 정하지 않고 맞춰 본다는 태도가 담기고, before we start가 시점을 못 박아요.
+1.4    We'll use the lowest setting that still works.
+     ko: 그래도 작동하는 가장 낮은 설정을 쓸게요.
+     chunks: We'll use / the lowest setting / that still works / .   words=['w-low', 'w-setting', 'w-work'] goal=2
+     tag=최소 출력 icon=gear decoy='that we saw earlier' blank='lowest' opts=['highest', 'usual', 'lowest', 'default']
+     dKo: ['효과가 약하니 연결부를 살펴볼게요.', '그래도 작동하는 가장 낮은 설정을 말해 둘게요.']
+     why: that still works가 lowest를 제한해서, 일이 되는 범위의 맨 아래라는 뜻을 만들어요.
+1.5    I heard forty for cut and thirty for coag.
+     ko: 절개는 40, 응고는 30으로 들었어요.
+     chunks: I heard / forty for cut / and thirty / for coag / .   words=['w-cut', 'w-coag'] goal=1
+     tag=수치 복창 icon=speech decoy='I asked for' blank='heard' opts=['set', 'saw', 'wrote', 'heard']
+     dKo: ['절개는 40, 응고는 30으로 적었어요.', '절개는 40, 응고는 30으로 복창했어요.']
+     why: I heard로 들은 값을 그대로 돌려줘서, 상대가 틀린 곳을 바로 바로잡을 수 있게 해요.
+=== 2 패드 피부 밀착 확인
+2.0 KP Check that all edges are flat with no lifting.
+     ko: 가장자리가 다 평평하고 들뜬 곳이 없는지 확인하세요.
+     chunks: Check / that all edges / are flat / with no lifting / .   words=['w-check', 'w-edge', 'w-flat', 'w-lift'] goal=1
+     tag=가장자리 icon=magnify decoy='that all wires' blank='flat' opts=['flat', 'loose', 'damp', 'wrinkled']
+     dKo: ['가장자리가 다 보이게 시트를 한쪽으로 걷으세요.', '가장자리 젤은 시간이 지나며 접촉을 나쁘게 해요.']
+     why: all edges와 no lifting을 한 문장에 두어, 어디를 무엇으로 확인하는지 대상과 기준을 같이 말해요.
+2.1 KP No gaps, or you risk a burn.
+     ko: 틈이 있으면 화상 위험이 있어요.
+     chunks: No gaps, / or you risk / a burn / .   words=['w-gap', 'w-risk', 'w-burn'] goal=2
+     tag=틈 위험 icon=siren decoy="or you'll see" blank='burn' opts=['delay', 'burn', 'leak', 'fault']
+     dKo: ['틈이 있으면 전류가 약해져요.', '틈이 있으면 다시 붙여야 해요.']
+     why: No gaps를 먼저 말하고 or you risk로 어길 때의 결과를 잇는 경고 짜임이에요.
+2.2 KP The whole pad should contact the skin evenly.
+     ko: 패드 전체가 피부에 고르게 닿아야 해요.
+     chunks: The whole pad / should contact / the skin / evenly / .   words=['w-whole', 'w-pad', 'w-contact', 'w-skin', 'w-evenly'] goal=2
+     tag=고른 접촉 icon=check decoy='the sheet' blank='evenly' opts=['partly', 'loosely', 'evenly', 'briefly']
+     dKo: ['패드 전체가 고르게 닿게 몸을 반듯하게 눕혀요.', '패드 크기는 몸집에 잘 맞아야 해요.']
+     why: should는 단정 대신 기준을 제시하는 말이고, evenly가 전체가 같은 정도로 닿아야 함을 보태요.
+2.3    Run your hand around the pad edge to check for lifting.
+     ko: 패드 가장자리를 손으로 훑어 들뜸을 확인하세요.
+     chunks: Run your hand / around the pad edge / to check / for lifting / .   words=['w-run', 'w-pad', 'w-edge', 'w-check', 'w-lift'] goal=1
+     tag=손으로 확인 icon=magnify decoy='over the drape' blank='edge' opts=['center', 'cable', 'handle', 'edge']
+     dKo: ['패드 가장자리를 손으로 훑도록 드레이프를 걷으세요.', '패드 가장자리는 들뜨기 쉬운 곳이에요.']
+     why: Run your hand around는 눈으로만 보지 말고 손끝으로 훑으라는 방법을 구체적으로 알려 줘요.
+2.4    Even a small gap can cause a burn.
+     ko: 작은 틈도 화상을 일으킬 수 있어요.
+     chunks: Even a small gap / can cause / a burn / .   words=['w-gap', 'w-cause', 'w-burn'] goal=2
+     tag=작은 틈 icon=siren decoy='can hide' blank='cause' opts=['cause', 'stop', 'treat', 'relieve']
+     dKo: ['작은 주름도 화상을 일으킬 수 있어요.', '작은 틈도 접착을 약하게 해요.']
+     why: Even이 크지 않아도라는 뜻을 더해, 작은 틈이라고 가볍게 넘기지 말라는 경고가 돼요.
+2.5    Feel for any lifted corner before we start.
+     ko: 시작 전에 들뜬 모서리가 있는지 손으로 느껴 보세요.
+     chunks: Feel / for any lifted corner / before we start / .   words=['w-feel', 'w-lift', 'w-corner'] goal=1
+     tag=시작 전 점검 icon=check decoy='for any loose cable' blank='corner' opts=['label', 'corner', 'tube', 'wheel']
+     dKo: ['들뜬 모서리가 있는지 눈으로 천천히 훑어보세요.', '들뜬 모서리가 있는지 느껴 보기 전에 손을 닦아요.']
+     why: Feel for는 눈보다 손으로 더듬어 찾는 감각 동사라 눈에 안 띄는 들뜸까지 찾고, before we start가 시점이에요.
+=== 3 소작기 작동 점검
+3.0 KP Power it on and confirm the tone works.
+     ko: 전원을 켜고 알림음이 작동하는지 확인하세요.
+     chunks: Power it on / and confirm / the tone works / .   words=['w-power', 'w-confirm', 'w-tone', 'w-work'] goal=1
+     tag=전원 점검 icon=gear decoy='the cart rolls' blank='tone' opts=['fan', 'cord', 'tone', 'wheel']
+     dKo: ['전원을 켜고 케이블이 꽂혀 있는지 확인하세요.', '전원을 켠 장비는 스스로 점검을 시작해요.']
+     why: Power it on과 confirm the tone works를 and로 이어, 켜는 일과 확인하는 일을 순서대로 말해요.
+3.1 KP Check the pad contact alarm is active.
+     ko: 패드 접촉 경보가 활성화되어 있는지 확인하세요.
+     chunks: Check / the pad contact alarm / is active / .   words=['w-check', 'w-pad', 'w-contact', 'w-alarm', 'w-active'] goal=1
+     tag=경보 활성 icon=bell decoy='the cable light' blank='active' opts=['loud', 'new', 'nearby', 'active']
+     dKo: ['패드 접촉 경보가 활성화되어 있는지 보고 전원을 켜세요.', '패드 접촉 경보는 패드가 연결돼야 활성화돼요.']
+     why: Check ... is active로 경보가 있다는 것뿐 아니라 켜져 있는 상태까지 확인하라고 해요.
+3.2 KP Everything reads normal, we're good to go.
+     ko: 모두 정상으로 나오니 진행해도 좋습니다.
+     chunks: Everything reads normal, / we're good / to go / .   words=['w-read', 'w-normal'] goal=2
+     tag=진행 신호 icon=check decoy="we're good to wait" blank='normal' opts=['normal', 'high', 'blank', 'odd']
+     dKo: ['모두 정상으로 나오는지 보고 진행합시다.', '모두 정상으로 나오는지 소리 내어 읽읍시다.']
+     why: Everything reads normal로 근거를 먼저 말하고 we're good to go로 결론을 이어, 근거 없이 괜찮다고만 하지 않아요.
+3.3    Let's test the unit before the incision.
+     ko: 절개 전에 기기를 시험해 봅시다.
+     chunks: Let's test / the unit / before the incision / .   words=['w-test', 'w-unit', 'w-incision'] goal=1
+     tag=작동 시험 icon=gear decoy='the table' blank='test' opts=['clean', 'test', 'move', 'count']
+     dKo: ['기기를 시험하기 전에 전원을 켭시다.', '기기는 설명서대로 시험합니다.']
+     why: Let's test로 팀이 함께 하는 일로 말하고, before the incision이 시험을 끝내야 하는 때를 못 박아요.
+3.4    We're good to go once the alarm checks out.
+     ko: 경보가 이상 없으면 진행해도 됩니다.
+     chunks: We're good / to go / once the alarm / checks out / .   words=['w-alarm', 'w-check'] goal=2
+     tag=진행 조건 icon=check decoy='once the cart' blank='alarm' opts=['bed', 'lamp', 'alarm', 'door']
+     dKo: ['경보가 울리면 사용을 멈추고 점검합니다.', '경보음 크기는 장비마다 다릅니다.']
+     why: once는 조건이 끝나는 순간을 가리켜서, 경보 확인이 끝나기 전에는 진행하지 않는다는 뜻이에요.
+3.5    I'll document that the unit passed the check.
+     ko: 기기가 점검을 통과했다고 기록할게요.
+     chunks: I'll document / that the unit / passed the check / .   words=['w-document', 'w-unit', 'w-pass', 'w-check'] goal=2
+     tag=기록 약속 icon=pencil decoy='that the unit failed' blank='passed' opts=['failed', 'missed', 'ended', 'passed']
+     dKo: ['기기가 통과했다고 말씀드릴게요.', '점검 결과를 기록하고 한 번 더 볼게요.']
+     why: I'll document로 기록을 내가 맡겠다는 약속을 하고, that절이 무엇을 기록하는지 말해요.
+=== 4 활성 전극 보관
+4.0 KP Always holster the pencil when it's idle.
+     ko: 사용하지 않을 때는 항상 전극봉을 holster에 넣으세요.
+     chunks: Always holster / the pencil / when it's idle / .   words=['w-holster', 'w-pencil', 'w-idle'] goal=1
+     tag=전극봉 보관 icon=shield decoy="when it's dirty" blank='idle' opts=['idle', 'active', 'broken', 'new']
+     dKo: ['사용하지 않을 때는 항상 holster를 드레이프에 고정하세요.', '사용하지 않을 때는 항상 전극봉 선을 단정히 감아 두세요.']
+     why: Always가 예외 없이를, when it's idle이 그 조건인 쓰지 않는 순간을 짚어요. holster는 명사를 동사로 써서 홀스터에 넣다를 한 단어로 말해요.
+4.1 KP Never leave it loose on the drapes.
+     ko: 수술포 위에 그냥 헐겁게 두지 마세요.
+     chunks: Never leave it / loose / on the drapes / .   words=['w-leave', 'w-loose', 'w-drape'] goal=2
+     tag=금지 행동 icon=siren decoy='wet' blank='loose' opts=['bent', 'loose', 'dirty', 'tangled']
+     dKo: ['전선을 바닥에 늘어뜨리지 마세요.', '수술포 위에 날카로운 기구를 그냥 두지 마세요.']
+     why: Never는 어떤 경우에도 하지 않는 일을 강조하는 부정 명령이고, loose on the drapes로 어디에 어떤 상태로 두면 안 되는지 말해요.
+4.2 KP That keeps an accidental activation off the patient.
+     ko: 그래야 우발적인 작동이 환자에게 닿지 않습니다.
+     chunks: That keeps / an accidental activation / off the patient / .   words=['w-keep', 'w-accidental', 'w-activation'] goal=2
+     tag=이유 설명 icon=shield decoy='off the drapes' blank='accidental' opts=['repeated', 'brief', 'accidental', 'noisy']
+     dKo: ['그래야 전극봉 선이 다른 기구에 덜 엉킵니다.', '그래야 전극봉 팁이 덜 더러워지고 오래갑니다.']
+     why: That이 앞의 holster 습관을 가리키고, keeps A off B 꼴로 무엇이 어디에 닿지 않게 하는지 말해요.
+4.3    When it's not in use, park it in the holster.
+     ko: 사용하지 않을 때는 holster에 넣어 두세요.
+     chunks: When it's not / in use, / park it / in the holster / .   words=['w-park', 'w-holster'] goal=1
+     tag=보관 습관 icon=pushpin decoy='in the basin' blank='holster' opts=['basin', 'bag', 'sleeve', 'holster']
+     dKo: ['사용하지 않을 때는 holster 쪽으로 선을 풀어 두세요.', '사용하지 않을 때도 전극봉은 멸균 상태로 두세요.']
+     why: park it은 잠깐 세워 두다라는 말맛이라 쓰고 내버려 두는 게 아니라 정해진 자리에 두라는 뜻이에요.
+4.4    A loose pencil on the drapes can catch fire.
+     ko: 수술포 위의 헐거운 전극봉은 불이 붙을 수 있어요.
+     chunks: A loose pencil / on the drapes / can catch / fire / .   words=['w-loose', 'w-pencil', 'w-drape', 'w-catch', 'w-fire'] goal=2
+     tag=화재 위험 icon=fire decoy='on the floor' blank='loose' opts=['loose', 'damp', 'dull', 'cracked']
+     dKo: ['수술포 위의 헐거운 전극봉은 쉽게 밀릴 수 있어요.', '수술포 위의 헐거운 전극봉은 피부를 태울 수 있어요.']
+     why: A loose pencil on the drapes가 위험이 생기는 조건이고 can catch fire가 결과예요. can은 반드시가 아니라 가능성을 말해요.
+4.5    Let's holster it every time between uses.
+     ko: 쓸 때마다 매번 holster에 넣읍시다.
+     chunks: Let's holster it / every time / between uses / .   words=['w-holster'] goal=1
+     tag=매번 습관 icon=handshake2 decoy='for the team' blank='holster' opts=['wipe', 'holster', 'hand', 'bag']
+     dKo: ['쓸 때마다 매번 전극봉 팁을 깨끗이 닦읍시다.', '쓸 때마다 매번 홀스터 고정을 점검합시다.']
+     why: Let's로 팀이 함께 지키는 습관으로 말하고, every time between uses가 쓰고 난 사이마다라는 반복을 못 박아요.
+=== 5 연기 배출 확인
+5.0 KP Switch on the smoke evacuator before we cauterize.
+     ko: 소작하기 전에 연기 배출기를 켜세요.
+     chunks: Switch on / the smoke evacuator / before we cauterize / .   words=['w-switch', 'w-smoke', 'w-evacuator', 'w-cauterize'] goal=1
+     tag=배출기 켜기 icon=gear decoy='before we count' blank='cauterize' opts=['drape', 'irrigate', 'cauterize', 'count']
+     dKo: ['소작하기 전에 배출기 호스를 보세요.', '연기 배출기를 켜기 전에 전원 코드를 꽂으세요.']
+     why: Switch on은 켜다를 짧게 말하는 구동사이고, before we cauterize가 소작을 시작하기 전이라는 시점을 정해요.
+5.1 KP Keep the nozzle close to the source.
+     ko: 흡인구를 발생원 가까이 유지하세요.
+     chunks: Keep the nozzle / close / to the source / .   words=['w-keep', 'w-nozzle', 'w-close', 'w-source'] goal=2
+     tag=흡인구 위치 icon=pushpin decoy='to the screen' blank='nozzle' opts=['filter', 'cord', 'plug', 'nozzle']
+     dKo: ['흡인구가 막히지 않게 필터를 자주 보세요.', '흡인구는 연기를 빨아들입니다.']
+     why: Keep ... close는 한 번 놓고 끝이 아니라 계속 가까이 두라는 뜻이고, to the source가 어디에 가깝게 둘지 정해요.
+5.2 KP Surgical smoke is a real inhalation hazard.
+     ko: 수술 연기는 실제 흡입 위험 요소입니다.
+     chunks: Surgical smoke / is a real / inhalation hazard / .   words=['w-surgical', 'w-smoke', 'w-inhalation', 'w-hazard'] goal=1
+     tag=연기 위험 icon=siren decoy='a real noise' blank='inhalation' opts=['inhalation', 'tripping', 'cutting', 'glare']
+     dKo: ['수술 연기는 시야를 가리기도 합니다.', '연기 배출기는 연기를 필터로 모아 줍니다.']
+     why: a real inhalation hazard의 real이 그냥 불편이 아니라 실제 건강 위험이라는 점을 강조해요.
+5.3    Turn on the smoke evacuator so we're not breathing the plume.
+     ko: 연기를 들이마시지 않도록 배출기를 켜세요.
+     chunks: Turn on / the smoke evacuator / so we're not breathing / the plume / .   words=['w-turn', 'w-smoke', 'w-evacuator', 'w-breathe', 'w-plume'] goal=1
+     tag=켜는 이유 icon=bulb decoy='so we can still see' blank='breathing' opts=['watching', 'breathing', 'touching', 'hearing']
+     dKo: ['연기를 들이마시지 않도록 호스를 꽂으세요.', '연기를 들이마시지 않도록 필터를 비우세요.']
+     why: so we're not breathing 이하가 켜는 목적을 말하는 so-절이라, 무엇을 위해 켜는지 이유가 같이 와요.
+5.4    Hold the nozzle right where the smoke rises.
+     ko: 연기가 올라오는 바로 그 자리에 흡인구를 대세요.
+     chunks: Hold the nozzle / right / where the smoke rises / .   words=['w-hold', 'w-nozzle', 'w-smoke', 'w-rise'] goal=2
+     tag=연기 포집 icon=pushpin decoy='where the light shines' blank='rises' opts=['falls', 'glows', 'rises', 'hides']
+     dKo: ['연기가 올라오는 자리에 조명을 대세요.', '연기가 올라오는 바로 그 자리에 거즈를 대세요.']
+     why: Hold는 짧게 대고 떼는 게 아니라 계속 유지하라는 동사이고, right where가 위치를 가장 좁혀서 바로 그 자리로 말해요.
+5.5    The whole team should avoid the plume.
+     ko: 팀 전체가 연기 기둥을 피해야 합니다.
+     chunks: The whole team / should avoid / the plume / .   words=['w-whole', 'w-team', 'w-avoid', 'w-plume'] goal=2
+     tag=팀 전체 icon=shield decoy='should watch' blank='avoid' opts=['watch', 'measure', 'record', 'avoid']
+     dKo: ['연기 기둥은 조직이 타며 올라옵니다.', '연기 배출기는 팀 호흡을 지켜 줍니다.']
+     why: The whole team으로 특정 사람이 아니라 방 안 모두에게 해당하는 일로 말하고, should avoid가 강한 권고를 보태요.
+=== 6 접지 패드 부위 선택
+6.0 KP Muscle conducts better and spreads the current.
+     ko: 근육은 더 잘 전도하고 전류를 퍼뜨립니다.
+     chunks: Muscle conducts better / and spreads / the current / .   words=['w-muscle', 'w-conduct', 'w-better', 'w-spread', 'w-current'] goal=1
+     tag=전도 이유 icon=bulb decoy='the load' blank='better' opts=['better', 'worse', 'slower', 'harder']
+     dKo: ['근육은 혈류가 많고 전류를 퍼뜨립니다.', '근육은 더 잘 전도하고 열을 잘 보냅니다.']
+     why: conducts better의 better가 비교급이라 다른 조직보다 낫다는 뜻이고, and spreads로 이점을 하나 더 이어요.
+6.1 KP Avoid bone, scar tissue, and hairy skin.
+     ko: 뼈, 흉터 조직, 털이 많은 피부는 피하세요.
+     chunks: Avoid bone, / scar tissue, / and hairy skin / .   words=['w-avoid', 'w-bone', 'w-scar', 'w-tissue', 'w-hairy', 'w-skin'] goal=2
+     tag=피할 부위 icon=cross decoy='and warm skin' blank='scar' opts=['muscle', 'scar', 'healthy', 'soft']
+     dKo: ['뼈 위는 평평한 면이 드물어 붙기 어렵습니다.', '접지 위치는 시작하기 전 미리 정해 놓습니다.']
+     why: Avoid 하나에 세 항목을 나열해 한 번에 피할 곳을 묶어 말해요. 나열은 끝 항목 앞에 and를 둬요.
+6.2 KP Keep it as close to the site as practical.
+     ko: 가능한 한 부위 가까이에 두세요.
+     chunks: Keep it / as close / to the site / as practical / .   words=['w-keep', 'w-close', 'w-site', 'w-practical'] goal=1
+     tag=가까이 두기 icon=pushpin decoy='to the table' blank='site' opts=['monitor', 'window', 'site', 'cart']
+     dKo: ['가능한 한 평평하게 두세요.', '가능한 한 마지막에 붙이세요.']
+     why: as close ... as practical은 가능한 만큼이라는 비교 틀이라, 무리하지 않는 범위에서 가까이라는 한계를 말해요.
+6.3    Let's pick an area with good muscle.
+     ko: 근육이 좋은 부위를 고릅시다.
+     chunks: Let's pick / an area / with good muscle / .   words=['w-pick', 'w-area', 'w-muscle'] goal=1
+     tag=부위 선택 icon=pushpin decoy='with good light' blank='muscle' opts=['fat', 'pulse', 'color', 'muscle']
+     dKo: ['근육이 좋은 부위를 눌러 둡시다.', '근육이 좋은 부위를 만집시다.']
+     why: Let's pick은 제안이라 동료와 같이 고르자는 뜻이고, with good muscle이 어떤 부위인지 기준을 붙여요.
+6.4    We avoid scarred or hairy skin too.
+     ko: 흉터가 있거나 털이 많은 피부도 피합니다.
+     chunks: We avoid / scarred or hairy skin / too / .   words=['w-avoid', 'w-scar', 'w-hairy', 'w-skin'] goal=2
+     tag=추가 금지 icon=cross decoy='or oily skin' blank='hairy' opts=['hairy', 'fresh', 'thin', 'pale']
+     dKo: ['흉터 조직은 혈류가 부족해 전도가 나쁩니다.', '털이 많은 피부는 붙는 면이 줄어듭니다.']
+     why: too가 앞에서 말한 뼈에 더해 흉터와 털도 같은 이유로 피한다는 점을 덧붙여요.
+6.5    Bony areas don't conduct as well.
+     ko: 뼈가 도드라진 부위는 전도가 덜 잘 됩니다.
+     chunks: Bony areas / don't conduct / as well / .   words=['w-bony', 'w-conduct', 'w-well'] goal=2
+     tag=뼈 부위 icon=cross decoy='as quickly' blank='conduct' opts=['heal', 'conduct', 'bend', 'dry']
+     dKo: ['뼈가 도드라진 부위는 밀착이 덜 됩니다.', '근육이 두꺼운 부위는 전도가 더 잘 됩니다.']
+     why: don't conduct as well에서 as well이 근육만큼은 아니라는 비교를 뜻해요.
+=== 7 금속 이식물 우회
+7.0 KP Place the pad so current avoids the implant.
+     ko: 전류가 이식물을 피하도록 패드를 붙이세요.
+     chunks: Place the pad / so current / avoids the implant / .   words=['w-place', 'w-pad', 'w-current', 'w-avoid', 'w-implant'] goal=1
+     tag=이식물 우회 icon=shield decoy='the table' blank='implant' opts=['bed', 'tape', 'implant', 'cart']
+     dKo: ['전류가 이식물을 피하도록 패드 자리를 짚으세요.', '전류가 이식물을 피하도록 선을 풀어 두세요.']
+     why: so current avoids ...는 패드를 붙이는 목적을 so-절로 밝혀, 위치 선택의 기준이 전류 경로임을 알려 줘요.
+7.1 KP Metal can concentrate the current and burn tissue.
+     ko: 금속은 전류를 모아 조직을 태울 수 있습니다.
+     chunks: Metal can concentrate / the current / and burn / tissue / .   words=['w-metal', 'w-concentrate', 'w-current', 'w-burn', 'w-tissue'] goal=2
+     tag=금속 위험 icon=siren decoy='and cool' blank='concentrate' opts=['spread', 'neutralize', 'absorb', 'concentrate']
+     dKo: ['금속 이식물은 영상 검사에서 보입니다.', '이식물 위치는 영상 검사로 미리 파악합니다.']
+     why: can이 가능성을, and가 전류 집중이라는 원인과 조직 손상이라는 결과를 한 흐름으로 이어요.
+7.2 KP Keep the return path clear of the prosthesis.
+     ko: 전류가 돌아오는 경로를 인공 삽입물에서 비켜 두세요.
+     chunks: Keep the return path / clear / of the prosthesis / .   words=['w-keep', 'w-return', 'w-path', 'w-clear', 'w-prosthesis'] goal=1
+     tag=경로 확보 icon=compass decoy='of the drapes' blank='prosthesis' opts=['prosthesis', 'ventilator', 'pole', 'tray']
+     dKo: ['경로를 비켜 두고 삽입물 위치를 적어 두세요.', '전류가 돌아오는 경로 위의 케이블을 풀어 두세요.']
+     why: Keep A clear of B는 무엇을 어디에서 떨어뜨려 두라는 틀이고, return path는 전류가 장비로 돌아오는 길이에요.
+7.3    She has a hip implant, so let's watch the current path.
+     ko: 고관절 이식물이 있으니 전류 경로를 살핍시다.
+     chunks: She has a hip implant, / so let's watch / the current / path / .   words=['w-hip', 'w-implant', 'w-watch', 'w-current', 'w-path'] goal=1
+     tag=경로 주시 icon=magnify decoy='She has a hip brace,' blank='implant' opts=['injury', 'implant', 'rash', 'cast']
+     dKo: ['이식물이 있으니 경로 영상을 바로 찾읍시다.', '고관절 이식물이 있으니 케이블 경로도 따라갑시다.']
+     why: so가 앞 사실인 이식물을 이유로 삼아 뒤 행동을 이끌고, let's watch가 팀이 함께 눈여겨보자는 제안이에요.
+7.4    We don't want the current burning tissue near the metal.
+     ko: 금속 근처에서 전류가 조직을 태우는 건 원치 않습니다.
+     chunks: We don't want / the current burning / tissue / near the metal / .   words=['w-current', 'w-burn', 'w-tissue', 'w-metal'] goal=2
+     tag=금속 경계 icon=siren decoy='near the monitor' blank='tissue' opts=['wires', 'gel', 'tissue', 'floor']
+     dKo: ['금속 근처에서 전선이 서로 엉키는 건 원치 않습니다.', '금속 근처에서 전류가 밖으로 새는 건 원치 않습니다.']
+     why: We don't want ...는 금지 명령이 아니라 팀의 바람을 부드럽게 말하는 꼴이고, burning tissue가 피하려는 결과예요.
+7.5    Let's place it far enough from the prosthesis.
+     ko: 인공 삽입물에서 충분히 먼 곳에 붙입시다.
+     chunks: Let's place it / far enough / from the prosthesis / .   words=['w-place', 'w-far', 'w-prosthesis'] goal=1
+     tag=거리 두기 icon=compass decoy='wide enough' blank='far' opts=['high', 'wide', 'late', 'far']
+     dKo: ['충분히 먼 곳에 붙일 자리를 잡읍시다.', '인공 삽입물 종류는 기록에서 찾습니다.']
+     why: far enough의 enough가 충분히라는 기준을 붙이고, from 뒤가 피할 대상이에요. 얼마나 먼지는 숫자가 아니라 충분한 거리를 뜻해요.
+=== 8 소작 연기 흡입 저감
+8.0 KP The evacuator nozzle needs to be right at the tip.
+     ko: 배출기 흡인구는 팁 바로 옆에 있어야 합니다.
+     chunks: The evacuator nozzle / needs to be / right at / the tip / .   words=['w-evacuator', 'w-nozzle', 'w-right', 'w-tip'] goal=1
+     tag=바로 옆 icon=pushpin decoy='the wall' blank='tip' opts=['tip', 'wall', 'foot', 'door']
+     dKo: ['배출기 필터는 주기적으로 교체해야 합니다.', '배출기 호스는 꼬이지 않게 두어야 합니다.']
+     why: needs to be는 선택이 아니라 필수 요건이고, right at이 바로 그 자리로 거리를 가장 좁혀요.
+8.1 KP Bump up the suction so we capture the plume.
+     ko: 연기를 포집하도록 흡입력을 높이세요.
+     chunks: Bump up / the suction / so we capture / the plume / .   words=['w-bump', 'w-suction', 'w-capture', 'w-plume'] goal=1
+     tag=흡입력 올리기 icon=gear decoy='so we measure' blank='suction' opts=['volume', 'suction', 'light', 'heat']
+     dKo: ['연기를 포집하도록 노브를 찾으세요.', '연기를 포집하도록 필터를 비우세요.']
+     why: Bump up은 조금 올리다의 가벼운 구동사라 크게 바꾸지 않고 한 단계 높이는 느낌이에요. so we capture the plume이 올리는 이유예요.
+8.2 KP Nobody should be inhaling this smoke.
+     ko: 아무도 이 연기를 들이마셔서는 안 됩니다.
+     chunks: Nobody should be / inhaling / this smoke / .   words=['w-nobody', 'w-inhale', 'w-smoke'] goal=2
+     tag=연기 금지 icon=siren decoy='should be watching' blank='inhaling' opts=['watching', 'touching', 'inhaling', 'moving']
+     dKo: ['이 연기는 조직이 타며 계속 올라옵니다.', '짙은 연기는 시야도 함께 가립니다.']
+     why: should be inhaling은 진행형이라 지금 이 순간에도 마시지 않아야 한다는 느낌이고, Nobody가 예외 없이를 뜻해요.
+8.3    Let's tighten up smoke capture at the source.
+     ko: 발생원에서 연기 포집을 더 확실하게 합시다.
+     chunks: Let's tighten up / smoke capture / at the source / .   words=['w-tighten', 'w-smoke', 'w-capture', 'w-source'] goal=1
+     tag=포집 강화 icon=gear decoy='at the table' blank='source' opts=['table', 'corner', 'edge', 'source']
+     dKo: ['연기 포집을 더 확실하게 할 호스를 고릅시다.', '연기는 발생원 가까이에서 가장 짙습니다.']
+     why: tighten up은 느슨한 것을 조이다에서 온 말이라 이미 하던 일을 더 확실하게 다잡자는 뜻이고, at the source가 어디서 하는지 정해요.
+8.4    The plume is drifting toward the team.
+     ko: 연기가 팀 쪽으로 흘러가고 있습니다.
+     chunks: The plume / is drifting / toward the team / .   words=['w-plume', 'w-drift', 'w-team'] goal=2
+     tag=상태 보고 icon=siren decoy='toward the door' blank='drifting' opts=['drifting', 'falling', 'shrinking', 'resting']
+     dKo: ['연기가 마취과 쪽으로 흘러갑니다.', '연기가 집도의 쪽으로 흘러가고 있습니다.']
+     why: is drifting의 진행형이 지금 연기가 움직이는 중이라는 현재 상황을 알려 주고, toward the team이 방향이에요.
+8.5    Move the nozzle closer so nobody breathes the smoke.
+     ko: 아무도 연기를 마시지 않도록 흡인구를 더 가까이 옮기세요.
+     chunks: Move the nozzle / closer / so nobody breathes / the smoke / .   words=['w-move', 'w-nozzle', 'w-nobody', 'w-breathe', 'w-smoke'] goal=2
+     tag=흡인구 이동 icon=pushpin decoy='so nobody hears' blank='closer' opts=['higher', 'closer', 'wider', 'slower']
+     dKo: ['아무도 연기를 마시지 않도록 흡인구를 옮길 자리를 찾으세요.', '아무도 연기를 마시지 않도록 흡입력을 점검하세요.']
+     why: closer로 거리를 줄이라고 방향을 분명히 하고, so nobody breathes the smoke로 이유를 붙여요.
+=== 9 소아 접지 패드 크기
+9.0 KP An adult pad on a child concentrates the current.
+     ko: 아동에게 성인용 패드를 쓰면 전류가 한곳에 모입니다.
+     chunks: An adult pad / on a child / concentrates / the current / .   words=['w-adult', 'w-pad', 'w-child', 'w-concentrate', 'w-current'] goal=1
+     tag=크기 위험 icon=baby decoy='on a cart' blank='concentrates' opts=['delays', 'eliminates', 'concentrates', 'records']
+     dKo: ['소아용 패드는 성인용보다 크기가 작게 나옵니다.', '패드 크기는 제조사 사용 설명서에 따릅니다.']
+     why: An adult pad on a child 전체가 주어이고, 동사 concentrates 하나로 결과를 말해요.
+9.1 KP Match the pad to the patient's weight range.
+     ko: 환자 체중 범위에 맞는 패드를 고르세요.
+     chunks: Match the pad / to the patient's / weight range / .   words=['w-match', 'w-pad', 'w-weight', 'w-range'] goal=1
+     tag=체중 맞춤 icon=check decoy='room number' blank='weight' opts=['height', 'age', 'room', 'weight']
+     dKo: ['체중 범위를 라벨에서 읽으세요.', '패드 유통기한은 겉면에 적혀 있어요.']
+     why: Match A to B 틀로 패드를 환자 몸에 맞추라는 방향을 분명히 하고, weight range는 정확한 값이 아니라 범위예요.
+9.2 KP Confirm full skin contact on smaller anatomy.
+     ko: 작은 부위에도 완전 밀착을 확인하세요.
+     chunks: Confirm full skin contact / on smaller / anatomy / .   words=['w-confirm', 'w-full', 'w-skin', 'w-contact', 'w-anatomy'] goal=2
+     tag=밀착 확인 icon=check decoy='on the label' blank='full' opts=['full', 'light', 'brief', 'slight']
+     dKo: ['작은 부위일수록 들뜨기 쉬워요.', '작은 부위일수록 크기가 작아야 해요.']
+     why: Confirm은 한 번 보는 것보다 확실히 해 두라는 동사이고, on smaller anatomy가 작은 부위일수록 더 신경 쓰라는 범위를 붙여요.
+9.3    This is a pediatric case, so we need the correctly sized child pad.
+     ko: 소아 환자이니 크기가 맞는 소아용 패드가 필요합니다.
+     chunks: This is a pediatric case, / so we need / the correctly sized / child pad / .   words=['w-pediatric', 'w-case', 'w-size', 'w-child', 'w-pad'] goal=1
+     tag=소아 패드 icon=baby decoy='child gown' blank='pediatric' opts=['complex', 'pediatric', 'routine', 'long']
+     dKo: ['소아 환자이니 크기가 맞는 소아용 마스크가 필요합니다.', '소아 환자이니 소아용 패드가 있는지 물어봅니다.']
+     why: This is a pediatric case가 이유를, so we need가 그 결과를 이어요. correctly sized는 정확히 맞는 크기를 한 덩어리로 말해요.
+9.4    Let's confirm the whole pad contacts her skin.
+     ko: 패드 전체가 피부에 닿는지 확인합시다.
+     chunks: Let's confirm / the whole pad / contacts her skin / .   words=['w-confirm', 'w-whole', 'w-pad', 'w-contact', 'w-skin'] goal=2
+     tag=전체 밀착 icon=check decoy='contacts her bed' blank='whole' opts=['torn', 'small', 'whole', 'bent']
+     dKo: ['패드 전체가 피부에 닿게 담요를 걷읍시다.', '패드는 몸이 움직이는 쪽으로 밀립니다.']
+     why: Let's confirm으로 같이 확인하자는 제안을 하고, the whole pad가 일부가 아니라 전체가 대상임을 못 박아요.
+9.5    Check her weight range before you grab a pad.
+     ko: 패드를 집기 전에 체중 범위를 확인하세요.
+     chunks: Check her / weight range / before you grab / a pad / .   words=['w-check', 'w-weight', 'w-range', 'w-grab', 'w-pad'] goal=1
+     tag=집기 전 확인 icon=check decoy='a tray' blank='grab' opts=['open', 'hang', 'lift', 'grab']
+     dKo: ['패드를 집기 전에 환자 차트를 열어 보세요.', '체중 범위는 패드 겉면에 적혀 있어요.']
+     why: before you grab a pad가 패드를 손에 쥐기 전이라는 시점을 정해, 크기를 먼저 보고 고르는 순서를 만들어요.
+=== 10 습기·소독액 화상 예방
+10.0 KP Wet skin under the pad can cause a burn.
+     ko: 패드 아래 젖은 피부는 화상을 일으킬 수 있습니다.
+     chunks: Wet skin / under the pad / can cause / a burn / .   words=['w-wet', 'w-skin', 'w-pad', 'w-cause', 'w-burn'] goal=1
+     tag=젖은 피부 icon=siren decoy='a rash' blank='Wet' opts=['Wet', 'Dry', 'Pale', 'Thin']
+     dKo: ['패드 아래 젖은 피부는 패드를 들뜨게 합니다.', '패드 아래 젖은 피부는 밀착을 떨어뜨립니다.']
+     why: Wet skin under the pad가 위험한 조건이고 can cause a burn이 가능한 결과예요. can은 반드시가 아니라 가능성을 말해요.
+10.1 KP Wick away any pooled prep before we drape.
+     ko: 드레이프를 덮기 전에 고인 소독제를 흡수시켜 제거하세요.
+     chunks: Wick away / any pooled prep / before we drape / .   words=['w-wick', 'w-pool', 'w-prep', 'w-drape'] goal=1
+     tag=고임 제거 icon=check decoy='before we gown' blank='Wick' opts=['Spray', 'Wick', 'Pour', 'Sweep']
+     dKo: ['드레이프를 덮기 전에 고인 소독제를 흡수시킬 거즈를 펴 두세요.', '드레이프를 덮기 전에 소독제 병을 멀리 치워 두세요.']
+     why: Wick away는 심지처럼 빨아들여 없애다라는 구동사라 문지르지 않고 흡수시켜 걷어 내는 방법을 말해요. any는 하나도 남기지 말라는 뉘앙스예요.
+10.2 KP Let the alcohol prep dry fully first.
+     ko: 알코올 소독제를 먼저 완전히 말리세요.
+     chunks: Let the alcohol prep / dry fully / first / .   words=['w-alcohol', 'w-prep', 'w-dry', 'w-fully'] goal=2
+     tag=충분히 말리기 icon=calendar decoy='soak in' blank='fully' opts=['partly', 'briefly', 'fully', 'slowly']
+     dKo: ['알코올 소독제 위를 잠시 걷어 두세요.', '알코올 소독제 병을 먼저 멀리 치우세요.']
+     why: Let은 사역 구조라 소독제가 스스로 마르게 놔두라는 뜻이고, fully는 겉만이 아니라 끝까지를 말해요.
+10.3    Let's make sure no prep solution pooled under the pad.
+     ko: 패드 아래 소독액이 고이지 않았는지 확인합시다.
+     chunks: Let's make sure / no prep solution / pooled / under the pad / .   words=['w-prep', 'w-solution', 'w-pool', 'w-pad'] goal=1
+     tag=고임 확인 icon=check decoy='under the sheet' blank='under' opts=['beside', 'above', 'behind', 'under']
+     dKo: ['패드 아래 소독액이 고이지 않았는지 조명으로 비춥시다.', '소독액은 몸의 낮은 곳으로 흘러서 고입니다.']
+     why: make sure는 틀림없이 하도록 확인하다라는 뜻이라 한 번 훑는 것보다 확실히 하자는 느낌이고, pooled는 이미 일어난 일이라 과거형이에요.
+10.4    Give the prep enough time to dry before we drape.
+     ko: 드레이프를 덮기 전에 소독제가 마를 시간을 충분히 주세요.
+     chunks: Give the prep / enough time / to dry / before we drape / .   words=['w-prep', 'w-dry', 'w-drape'] goal=2
+     tag=건조 시간 icon=calendar decoy='to cool' blank='enough' opts=['enough', 'little', 'no', 'limited']
+     dKo: ['드레이프를 덮기 전에 소독제가 마를 시간을 시계로 재세요.', '드레이프를 덮기 전에 소독제마다 마르는 시간이 달라요.']
+     why: enough time to dry에서 enough가 짧게 넘기지 말라는 기준이에요. 필요한 시간은 제품 사용 설명서를 따라요.
+10.5    Check that the drapes are dry too.
+     ko: 드레이프도 말랐는지 확인하세요.
+     chunks: Check / that the drapes / are dry too / .   words=['w-check', 'w-drape', 'w-dry'] goal=2
+     tag=드레이프 건조 icon=check decoy='are tight too' blank='dry' opts=['flat', 'dry', 'folded', 'open']
+     dKo: ['젖은 드레이프는 교체해야 해요.', '드레이프는 소독제가 마른 뒤에 덮어요.']
+     why: too가 앞에서 말한 피부와 소독제에 이어 드레이프도 같은 조건이라는 점을 덧붙여요.
+=== 11 단극·양극 선택
+11.0 KP Bipolar keeps the current between the tips.
+     ko: 양극은 전류를 양 끝 사이에만 유지합니다.
+     chunks: Bipolar keeps / the current / between the tips / .   words=['w-bipolar', 'w-keep', 'w-current', 'w-tip'] goal=2
+     tag=양극 원리 icon=gear decoy='between the pads' blank='tips' opts=['pads', 'hands', 'tips', 'rooms']
+     dKo: ['양극 집게는 끝이 두 갈래로 나뉩니다.', '양극은 주로 섬세한 조직에 쓰는 편입니다.']
+     why: keeps ... between the tips는 전류가 새지 않고 두 끝 사이에 머문다는 뜻이에요.
+11.1 KP Monopolar needs a return pad, bipolar doesn't.
+     ko: 단극은 접지 패드가 필요하지만 양극은 필요 없습니다.
+     chunks: Monopolar needs / a return pad, / bipolar doesn't / .   words=['w-monopolar', 'w-return', 'w-pad', 'w-bipolar'] goal=2
+     tag=패드 필요 icon=check decoy='a heat pad,' blank='return' opts=['heat', 'foam', 'paper', 'return']
+     dKo: ['단극은 전류가 몸을 거쳐 패드로 돌아옵니다.', '양극 집게는 끝 두 개로 조직을 잡아 응고시킵니다.']
+     why: needs와 doesn't를 쉼표로 맞세워 단극과 양극의 차이를 한 문장에 나란히 놓아요.
+11.2 KP Near a pacemaker, bipolar is safer.
+     ko: 심박동기 근처에서는 양극이 더 안전합니다.
+     chunks: Near a pacemaker, / bipolar / is safer / .   words=['w-near', 'w-pacemaker', 'w-bipolar', 'w-safe'] goal=1
+     tag=심박동기 icon=shield decoy='is quieter' blank='safer' opts=['safer', 'faster', 'louder', 'slower']
+     dKo: ['심박동기 보유자는 장치 종류가 중요합니다.', '심박동기 보유자는 맥박을 계속 잽니다.']
+     why: Near a pacemaker가 조건을 문장 앞에 먼저 놓아 어떤 상황의 판단인지 밝히고, safer는 단극보다 낫다는 비교예요.
+11.3    For this delicate tissue, let's set up bipolar instead of monopolar.
+     ko: 섬세한 조직이니 단극 대신 양극을 준비합시다.
+     chunks: For this delicate tissue, / let's set up / bipolar / instead of monopolar / .   words=['w-delicate', 'w-tissue', 'w-set', 'w-bipolar', 'w-monopolar'] goal=1
+     tag=모드 선택 icon=gear decoy='instead of suction' blank='delicate' opts=['thick', 'delicate', 'dense', 'scarred']
+     dKo: ['단극 대신 양극으로 바꿔 코드를 꽂읍시다.', '섬세한 조직이니 단극 대신 양극을 쓸지 묻읍시다.']
+     why: instead of로 고르지 않을 쪽을 함께 밝혀 단극 대신 양극이라는 선택을 한 문장에 담고, For this delicate tissue가 이유를 앞에서 줘요.
+11.4    Bipolar doesn't need a return pad at all.
+     ko: 양극은 접지 패드가 아예 필요 없습니다.
+     chunks: Bipolar doesn't need / a return pad / at all / .   words=['w-bipolar', 'w-return', 'w-pad'] goal=2
+     tag=패드 불필요 icon=check decoy='a fresh pad' blank='need' opts=['touch', 'hold', 'need', 'wear']
+     dKo: ['양극은 집게 끝 사이로 전류가 흐릅니다.', '양극 코드는 전용 소켓에 꽂습니다.']
+     why: at all은 조금도라는 강조예요. 양극은 전류가 집게 끝 사이에서 돌아와서 접지 패드가 필요 없어요.
+11.5    Let's choose the mode that fits this tissue.
+     ko: 이 조직에 맞는 모드를 고릅시다.
+     chunks: Let's choose / the mode / that fits / this tissue / .   words=['w-choose', 'w-mode', 'w-fit', 'w-tissue'] goal=1
+     tag=모드 고르기 icon=gear decoy='this cable' blank='fits' opts=['heals', 'hurts', 'stains', 'fits']
+     dKo: ['이 조직에 맞는 모드를 적읍시다.', '단극과 양극 모드는 장비마다 다릅니다.']
+     why: Let's choose는 같이 정하자는 제안이고, that fits this tissue가 mode를 꾸며 기준을 줘요. 어떤 모드인지는 말하지 않고 기준만 말해요.
+=== 12 오류 알람 대응
+12.0 KP That alarm means the pad contact is poor.
+     ko: 그 알람은 패드 접촉이 좋지 않다는 뜻입니다.
+     chunks: That alarm means / the pad contact / is poor / .   words=['w-alarm', 'w-mean', 'w-pad', 'w-contact', 'w-poor'] goal=1
+     tag=알람 뜻 icon=bell decoy='the battery' blank='poor' opts=['poor', 'strong', 'wet', 'slow']
+     dKo: ['그 알람은 불빛과 함께 크게 울립니다.', '패드 접촉 알람은 장비가 스스로 감지합니다.']
+     why: That alarm means ...는 소리의 뜻을 풀어 주는 설명 틀이고, poor는 접촉이 부족하다는 상태를 말해요.
+12.1 KP Check for a lifted edge or a loose cable.
+     ko: 들뜬 가장자리나 헐거운 케이블이 있는지 확인하세요.
+     chunks: Check / for a lifted / edge / or a loose cable / .   words=['w-check', 'w-lift', 'w-edge', 'w-loose', 'w-cable'] goal=2
+     tag=원인 찾기 icon=magnify decoy='or a spare cable' blank='lifted' opts=['dirty', 'lifted', 'flat', 'small']
+     dKo: ['들뜬 가장자리나 헐거운 케이블 쪽으로 불빛을 비추세요.', '알람과 함께 뜨는 메시지를 끝까지 읽으세요.']
+     why: Check for a ... or a ...는 확인할 후보를 or로 나열해 하나만 보지 말고 둘 다 보라는 뜻이에요.
+12.2 KP Don't reactivate until we clear the fault.
+     ko: 결함을 해결할 때까지 재작동하지 마세요.
+     chunks: Don't reactivate / until we clear / the fault / .   words=['w-reactivate', 'w-clear', 'w-fault'] goal=2
+     tag=재작동 금지 icon=siren decoy='the screen' blank='reactivate' opts=['unplug', 'reset', 'reactivate', 'replace']
+     dKo: ['결함을 찾으며 소리를 줄이지 마세요.', '결함을 해결할 때까지 알람 메시지를 지우지 마세요.']
+     why: Don't ... until은 할 때까지 하지 마라는 틀로, 조건이 풀리기 전의 금지를 말해요. fault를 해결해야 금지가 풀려요.
+12.3    The unit's throwing a pad contact alarm, let's find the fault.
+     ko: 기기가 패드 접촉 알람을 울리니 결함을 찾읍시다.
+     chunks: The unit's throwing / a pad contact alarm, / let's find / the fault / .   words=['w-unit', 'w-throw', 'w-pad', 'w-contact', 'w-alarm', 'w-fault'] goal=1
+     tag=결함 찾기 icon=magnify decoy='a power alarm,' blank='throwing' opts=['pulling', 'hiding', 'filling', 'throwing']
+     dKo: ['알람을 울리니 결함이 뜬 메시지를 읽읍시다.', '패드 접촉 알람은 소리와 불빛으로 알립니다.']
+     why: throwing은 알람을 던지듯 울린다는 구어 표현이고, let's find the fault가 곧바로 할 일을 같이 하자고 말해요.
+12.4    Once we fix it, we can reactivate safely.
+     ko: 고치고 나면 안전하게 다시 작동시킬 수 있습니다.
+     chunks: Once we fix it, / we can reactivate / safely / .   words=['w-fix', 'w-reactivate', 'w-safely'] goal=2
+     tag=재작동 조건 icon=check decoy='we can restock' blank='safely' opts=['safely', 'quickly', 'quietly', 'twice']
+     dKo: ['고치고 나면 메시지를 닫을 수 있습니다.', '고치고 나면 알람을 완전히 끌 수 있습니다.']
+     why: Once we fix it가 조건이 풀리는 순간을 말하고, we can reactivate safely가 그때 허락되는 일이에요. safely가 허락의 이유예요.
+12.5    Let's check the cable connection first.
+     ko: 먼저 케이블 연결을 확인합시다.
+     chunks: Let's check / the cable connection / first / .   words=['w-check', 'w-cable', 'w-connection'] goal=1
+     tag=케이블 점검 icon=gear decoy='the cable holder' blank='connection' opts=['length', 'connection', 'position', 'color']
+     dKo: ['먼저 케이블 연결을 풀어 둡시다.', '케이블은 전용 소켓에만 맞습니다.']
+     why: first가 여러 원인 중 손쉬운 것부터 순서를 정해요. Let's check는 같이 보자는 제안이에요.
+=== 13 부착면 피부 준비
+13.0 KP Clip, don't shave, to avoid nicks.
+     ko: 상처를 피하려면 면도가 아니라 클리핑하세요.
+     chunks: Clip, / don't shave, / to avoid nicks / .   words=['w-clip', 'w-shave', 'w-avoid', 'w-nick'] goal=1
+     tag=털 정리 icon=check decoy="don't rub," blank='shave' opts=['scrub', 'pluck', 'shave', 'scratch']
+     dKo: ['상처가 없게 클리퍼 날을 갈아 두세요.', '클리퍼는 닿는 날이 짧은 기구입니다.']
+     why: Clip, don't shave는 할 것과 하지 말 것을 쉼표로 나란히 놓아 대비를 만들고, to avoid nicks가 이유예요.
+13.1 KP Wipe off lotion or moisture first.
+     ko: 먼저 로션이나 습기를 닦아 내세요.
+     chunks: Wipe off / lotion or moisture / first / .   words=['w-wipe', 'w-lotion', 'w-moisture'] goal=1
+     tag=닦아 내기 icon=check decoy='dust or lint' blank='moisture' opts=['dust', 'lint', 'jewelry', 'moisture']
+     dKo: ['먼저 로션이나 습기 닦을 거즈를 접어요.', '로션은 접착을 잘 방해해요.']
+     why: Wipe off는 표면에 붙은 것을 닦아 떼어 내는 구동사이고, lotion or moisture는 두 가지를 or로 나열해요. first가 순서예요.
+13.2 KP Good prep means good contact and no burns.
+     ko: 좋은 소독 준비는 좋은 접촉과 화상 없음을 뜻합니다.
+     chunks: Good prep / means / good contact / and no burns / .   words=['w-prep', 'w-mean', 'w-contact', 'w-burn'] goal=2
+     tag=준비의 결과 icon=bulb decoy='and no leaks' blank='burns' opts=['burns', 'delays', 'leaks', 'noise']
+     dKo: ['좋은 소독 준비는 좋은 접촉과 빠른 시작을 뜻합니다.', '좋은 소독 준비는 좋은 접촉과 적은 소음을 뜻합니다.']
+     why: Good prep means good contact...는 준비가 결과로 이어진다는 등식 꼴이고, good이 두 번 반복돼 준비와 접촉을 짝지어요.
+13.3    Let's clip the hair and wipe the site so the pad seats well.
+     ko: 패드가 잘 안착하도록 체모를 깎고 부위를 닦읍시다.
+     chunks: Let's clip the hair / and wipe the site / so the pad / seats well / .   words=['w-clip', 'w-hair', 'w-wipe', 'w-site', 'w-pad', 'w-seat', 'w-well'] goal=1
+     tag=털·피부 준비 icon=check decoy='and mark the site' blank='wipe' opts=['scrub', 'wipe', 'paint', 'wrap']
+     dKo: ['패드가 잘 안착하도록 체모를 깎을 곳을 정합시다.', '체모를 깎고 부위를 닦도록 클리퍼와 거즈를 챙깁시다.']
+     why: clip과 wipe 두 동작을 and로 이어 순서대로 하자고 하고, so the pad seats well이 둘을 하는 목적이에요.
+13.4    A clean, dry site helps the pad seat evenly.
+     ko: 깨끗하고 마른 부위는 패드가 고르게 안착하도록 돕습니다.
+     chunks: A clean, dry / site / helps the pad / seat evenly / .   words=['w-clean', 'w-dry', 'w-site', 'w-pad', 'w-seat', 'w-evenly'] goal=2
+     tag=깨끗·건조 icon=check decoy='hand' blank='dry' opts=['warm', 'soft', 'dry', 'pale']
+     dKo: ['깨끗하고 마른 부위는 패드가 오래 붙어 있도록 돕습니다.', '깨끗하고 마른 부위는 소음이 덜 나도록 돕습니다.']
+     why: A clean, dry site가 주어이고 helps the pad seat evenly가 도움이 되는 결과예요. helps라서 이것이 유일한 조건은 아니에요.
+13.5    Let's check the skin is ready before we apply it.
+     ko: 부착하기 전에 피부가 준비됐는지 확인합시다.
+     chunks: Let's check / the skin is ready / before we apply / it / .   words=['w-check', 'w-skin', 'w-ready', 'w-apply'] goal=2
+     tag=붙이기 전 확인 icon=check decoy='before we clean it' blank='ready' opts=['red', 'tight', 'new', 'ready']
+     dKo: ['피부 준비는 붙이기 전에 미리 끝냅니다.', '부착 직전에 접착면을 천천히 뜯어냅니다.']
+     why: before we apply it가 확인을 마쳐야 하는 때를 못 박고, skin is ready는 준비가 끝난 상태를 말해요.
+=== 14 이동 후 접촉 재확인
+14.0 KP After repositioning, always recheck the pad.
+     ko: 체위를 바꾼 뒤에는 항상 패드를 다시 확인하세요.
+     chunks: After repositioning, / always recheck / the pad / .   words=['w-reposition', 'w-recheck', 'w-pad'] goal=1
+     tag=체위 후 확인 icon=redo decoy='After charting,' blank='recheck' opts=['recheck', 'relabel', 'resize', 'restock']
+     dKo: ['체위를 바꿀 때 패드가 눌리지 않게 받쳐 주세요.', '체위를 바꾼 뒤에는 패드가 자주 밀려요.']
+     why: After repositioning이 때를 앞에 놓은 부사구이고 always가 예외 없이를 강조해요. re-가 이미 한 번 한 것을 다시라는 뜻이에요.
+14.1 KP Feel for any edge that lifted during the move.
+     ko: 옮기는 동안 들뜬 가장자리가 없는지 느껴 보세요.
+     chunks: Feel / for any edge / that lifted / during the move / .   words=['w-feel', 'w-edge', 'w-lift', 'w-move'] goal=1
+     tag=들뜸 확인 icon=magnify decoy='during the prep' blank='lifted' opts=['cooled', 'lifted', 'faded', 'shrank']
+     dKo: ['옮기는 동안 들뜬 가장자리가 없게 펴세요.', '옮기는 동안 선이 당겨지니 조심하세요.']
+     why: Feel for는 손으로 더듬어 찾는 감각 동사이고, that lifted during the move가 어떤 가장자리인지 때와 함께 좁혀요.
+14.2 KP If it shifted, we replace it, not press it back.
+     ko: 들떴다면 눌러 붙이지 말고 교체하세요.
+     chunks: If it shifted, / we replace it, / not press it / back / .   words=['w-shift', 'w-replace', 'w-press', 'w-back'] goal=2
+     tag=교체 원칙 icon=redo decoy='we mark it,' blank='replace' opts=['tape', 'trim', 'replace', 'fold']
+     dKo: ['들떴다면 당기지 말고 교체하세요.', '들뜬 부분은 접착력이 이미 약해요.']
+     why: If it shifted로 조건을 먼저 말하고, replace it과 not press it back을 나란히 놓아 할 일과 하지 말 일을 대비해요.
+14.3    We repositioned him, so let's recheck the pad hasn't shifted.
+     ko: 체위를 바꿨으니 패드가 밀리지 않았는지 다시 확인합시다.
+     chunks: We repositioned him, / so let's recheck / the pad / hasn't shifted / .   words=['w-reposition', 'w-recheck', 'w-pad', 'w-shift'] goal=1
+     tag=이동 후 점검 icon=redo decoy="so let's record" blank='shifted' opts=['dried', 'expired', 'faded', 'shifted']
+     dKo: ['체위를 바꿨으니 패드가 밀리지 않게 이불을 폅시다.', '체위를 바꾼 몸은 전선이 밑에 깔리기 쉽습니다.']
+     why: We repositioned him이 이유가 되는 사실이고 so let's recheck가 그 결과로 할 일이에요. hasn't shifted는 지금까지 이어지는 상태를 확인하는 현재완료예요.
+14.4    Don't press a lifted pad back down, replace it.
+     ko: 들뜬 패드를 눌러 붙이지 말고 교체하세요.
+     chunks: Don't press / a lifted pad / back down, / replace it / .   words=['w-press', 'w-lift', 'w-pad', 'w-back', 'w-replace'] goal=2
+     tag=눌러 붙임 금지 icon=cross decoy="Don't rub" blank='lifted' opts=['lifted', 'damp', 'torn', 'used']
+     dKo: ['들뜬 패드를 교체하고 피부를 닦으세요.', '들뜬 패드를 떼고 살갗 상태를 보세요.']
+     why: 쉼표 뒤 replace it이 하지 말 일을 대신할 올바른 행동이고, press back down은 이미 들뜬 패드를 다시 눌러 붙이는 동작이에요.
+14.5    Let's recheck contact after every move.
+     ko: 옮길 때마다 접촉을 다시 확인합시다.
+     chunks: Let's recheck / contact / after every move / .   words=['w-recheck', 'w-contact', 'w-move'] goal=1
+     tag=매번 재확인 icon=redo decoy='the count' blank='after' opts=['before', 'after', 'during', 'between']
+     dKo: ['옮길 때마다 담요를 다시 덮읍시다.', '옮기고 나면 접촉이 달라집니다.']
+     why: after every move가 기준 시점을 매번으로 정해요. recheck의 re-가 이미 한 번 본 것을 또 본다는 뜻이에요.
+=== 15 접지 부위 화상 발견
+15.0 KP I see a burn where the pad was seated.
+     ko: 패드가 있던 자리에 화상이 보입니다.
+     chunks: I see / a burn / where the pad / was seated / .   words=['w-burn', 'w-pad', 'w-seat'] goal=1
+     tag=화상 발견 icon=siren decoy='where the pad was torn' blank='burn' opts=['rash', 'bruise', 'burn', 'scrape']
+     dKo: ['패드 가장자리에 화상이 보입니다.', '패드가 있던 자리에 물집이 보입니다.']
+     why: I see a burn에서 see가 눈으로 확인한 사실을 말하고, where the pad was seated가 어디인지 장소를 붙여요. 보이는 대로 사실만 말하는 보고예요.
+15.1 KP Stop cautery and notify the surgeon and anesthesia.
+     ko: 소작을 멈추고 집도의와 마취과에 알리세요.
+     chunks: Stop cautery / and notify / the surgeon / and anesthesia / .   words=['w-stop', 'w-cautery', 'w-notify', 'w-surgeon', 'w-anesthesia'] goal=1
+     tag=멈추고 알리기 icon=siren decoy='the whole team' blank='Stop' opts=['Test', 'Clean', 'Move', 'Stop']
+     dKo: ['화상은 붙였던 곳에서 가장 잘 생깁니다.', '집도의는 소작 사용 여부와 시간을 정합니다.']
+     why: Stop과 notify 두 동사를 and로 이어, 먼저 멈추고 바로 알리는 순서를 한 문장에 담아요. 알릴 대상은 둘이라 and로 나란히 말해요.
+15.2 KP We need photos, wound care, and an incident report.
+     ko: 사진, 상처 관리, 사건 보고서가 필요합니다.
+     chunks: We need photos, / wound care, / and an incident / report / .   words=['w-photo', 'w-wound', 'w-care', 'w-incident', 'w-report'] goal=2
+     tag=사후 필요 icon=pencil decoy='invoice' blank='photos' opts=['photos', 'scans', 'labs', 'swabs']
+     dKo: ['사진, 상처 관리, 가족 설명이 필요합니다.', '사진, 상처 관리, 협진 요청이 필요합니다.']
+     why: We need 뒤에 세 가지를 나열해 곧 필요한 일을 한꺼번에 알려요. 처치는 의사의 판단을 따르고 사진·기록은 기관 절차를 따라요.
+15.3    There's a burn under the grounding pad, let's stop right now.
+     ko: 접지 패드 아래 화상이 있으니 지금 바로 멈춥시다.
+     chunks: There's a burn / under the grounding pad, / let's stop / right now / .   words=['w-burn', 'w-grounding', 'w-pad', 'w-stop', 'w-right'] goal=1
+     tag=즉시 중단 icon=siren decoy='on the drape,' blank='burn' opts=['leak', 'burn', 'spill', 'tear']
+     dKo: ['접지 패드 위 화상이 있으니 지금 바로 멈춥시다.', '접지 패드 아래 화상은 밀착이 나빠서 잘 생깁니다.']
+     why: There's a burn으로 지금 보이는 사실을 먼저 말하고 let's stop right now로 곧바로 멈추자고 해요. right now가 지연 없이 바로라는 뜻이에요.
+15.4    Let's document this and start wound care.
+     ko: 이걸 기록하고 상처 관리를 시작합시다.
+     chunks: Let's document this / and start / wound care / .   words=['w-document', 'w-wound', 'w-care'] goal=2
+     tag=기록·처치 icon=pencil decoy='the count' blank='document' opts=['label', 'repeat', 'document', 'rehearse']
+     dKo: ['이걸 알리고 상처 관리를 시작합시다.', '화상 상처 관리는 의사의 지시를 따릅니다.']
+     why: document this는 방금 발견한 일을 글로 남기자는 말이고, start wound care가 이어서 처치를 시작하자는 말이에요. 처치 내용은 의사의 판단을 따라요.
+15.5    I'll file the incident report and notify the team.
+     ko: 사건 보고서를 제출하고 팀에 알릴게요.
+     chunks: I'll file / the incident report / and notify / the team / .   words=['w-file', 'w-incident', 'w-report', 'w-notify', 'w-team'] goal=2
+     tag=보고 약속 icon=pencil decoy='the supply order' blank='file' opts=['sign', 'print', 'read', 'file']
+     dKo: ['사건 보고서를 작성하고 팀에 알릴게요.', '사건 보고서는 기관 절차에 따라 제출합니다.']
+     why: I'll file ... and notify ...는 내가 하겠다는 약속이고, 보고서 제출과 팀 알림을 and로 이어요. 사건 보고서는 기관 절차에 따라 내는 문서예요.
+=== 16 심박동기 소작 간섭
+16.0 KP Monopolar EMI can disrupt his pacemaker.
+     ko: 단극에서 나오는 전자기 간섭이 심박동기를 방해할 수 있습니다.
+     chunks: Monopolar EMI / can disrupt / his pacemaker / .   words=['w-monopolar', 'w-emi', 'w-disrupt', 'w-pacemaker'] goal=1
+     tag=간섭 위험 icon=siren decoy='his monitor' blank='disrupt' opts=['disrupt', 'charge', 'replace', 'silence']
+     dKo: ['단극에서 나오는 전자기 간섭이 심박수를 바꿀 수 있습니다.', '단극에서 나오는 전자기 간섭이 모니터 신호를 흐릴 수 있습니다.']
+     why: Monopolar EMI can disrupt ...는 위험 원인과 대상을 한 문장에 담고 can이 가능성을 말해요. EMI는 전자기 간섭의 약어예요.
+16.1 KP Switch to bipolar or use short bursts.
+     ko: 양극으로 바꾸거나 짧게 끊어 쏘세요.
+     chunks: Switch to bipolar / or use / short bursts / .   words=['w-switch', 'w-bipolar', 'w-short', 'w-burst'] goal=2
+     tag=양극 전환 icon=gear decoy='steady pulses' blank='bipolar' opts=['manual', 'bipolar', 'backup', 'battery']
+     dKo: ['양극으로 바꾸고 코드를 꺼내세요.', '양극 집게는 전용 소켓에 꽂아요.']
+     why: Switch to A or B는 대안을 or로 이어 두 선택지를 한 번에 줘요. 모드와 출력은 집도의와 장치 담당 팀이 정해요.
+16.2 KP Anesthesia, do we need the magnet ready?
+     ko: 마취과, 자석을 준비해 둘 필요가 있을까요?
+     chunks: Anesthesia, / do we need / the magnet / ready / ?   words=['w-anesthesia', 'w-magnet', 'w-ready'] goal=2
+     tag=자석 질문 icon=speech decoy='the cart' blank='magnet' opts=['charger', 'camera', 'magnet', 'remote']
+     dKo: ['마취과, 자석을 준비할지 알려 주시겠어요?', '마취과, 자석을 준비해 둘지 메모해 주시겠어요?']
+     why: Anesthesia,로 부르는 말을 앞에 두어 누구에게 묻는지 밝혀요. do we need ...?는 필요 여부를 같이 따져 보자는 열린 질문이에요.
+16.3    He has a pacemaker, so monopolar could interfere.
+     ko: 심박동기가 있으니 단극이 간섭할 수 있습니다.
+     chunks: He has a pacemaker, / so monopolar / could interfere / .   words=['w-pacemaker', 'w-monopolar', 'w-interfere'] goal=1
+     tag=단극 주의 icon=siren decoy='could beep' blank='interfere' opts=['overheat', 'beep', 'stall', 'interfere']
+     dKo: ['심박동기가 있으니 장치 종류가 중요합니다.', '심박동기가 있으니 맥박을 계속 지켜봅니다.']
+     why: He has a pacemaker가 이유이고 so monopolar could interfere가 그 결과로 걱정되는 일이에요. could는 확실하지 않지만 일어날 수 있다는 뜻이에요.
+16.4    Let's alert anesthesia now, before we start.
+     ko: 시작 전에 지금 마취과에 알립시다.
+     chunks: Let's alert anesthesia / now, / before we start / .   words=['w-alert', 'w-anesthesia'] goal=2
+     tag=먼저 알리기 icon=bell decoy='before we move' blank='start' opts=['start', 'move', 'finish', 'stop']
+     dKo: ['시작 전에 장치 기록을 봅니다.', '시작 전에 맥박 감시를 켭니다.']
+     why: Let's alert는 같이 알리자는 제안이고, now와 before we start가 지금 바로·시작 전이라는 두 시점을 겹쳐 말해요.
+16.5    Interference from monopolar can disrupt the rhythm.
+     ko: 단극에서 오는 간섭은 심장 리듬을 방해할 수 있습니다.
+     chunks: Interference from monopolar / can disrupt / the rhythm / .   words=['w-interference', 'w-monopolar', 'w-disrupt', 'w-rhythm'] goal=1
+     tag=리듬 방해 icon=siren decoy='the display' blank='rhythm' opts=['screen', 'rhythm', 'alarm', 'battery']
+     dKo: ['단극에서 오는 간섭은 심박수를 흔들 수 있습니다.', '단극에서 오는 간섭은 맥박 신호를 흐릴 수 있습니다.']
+     why: Interference from monopolar가 주어이고 can disrupt the rhythm이 그 결과예요. 앞 문장의 EMI를 간섭이라는 낱말로 다시 말해요.
+=== 17 소작기 오작동 화재 위험
+17.0 KP Deactivate the ESU, we have an ignition risk.
+     ko: 소작기를 차단하세요, 발화 위험이 있습니다.
+     chunks: Deactivate the ESU, / we have / an ignition risk / .   words=['w-deactivate', 'w-esu', 'w-ignition', 'w-risk'] goal=1
+     tag=즉시 차단 icon=siren decoy='a power surge' blank='ignition' opts=['infection', 'allergy', 'ignition', 'inhalation']
+     dKo: ['소작기 발판은 집도의 발 가까이에 있습니다.', '발화 위험은 산소가 고인 곳에서 커집니다.']
+     why: Deactivate는 명령형이라 이유보다 행동이 먼저 나오고, 쉼표 뒤 we have an ignition risk가 그 이유예요. 급할 때는 행동을 먼저 말해요.
+17.1 KP Turn down the oxygen and remove the fuel source.
+     ko: 산소를 줄이고 인화물 발생원을 제거하세요.
+     chunks: Turn down / the oxygen / and remove / the fuel source / .   words=['w-turn', 'w-oxygen', 'w-remove', 'w-fuel', 'w-source'] goal=2
+     tag=산소·연료 icon=fire decoy='the fuel gauge' blank='oxygen' opts=['volume', 'light', 'alarm', 'oxygen']
+     dKo: ['산소 농도는 마취 기계 쪽에 나옵니다.', '인화물에는 알코올 소독제 같은 물질이 속합니다.']
+     why: Turn down과 remove 두 동작을 and로 이어, 산소는 낮추고 불붙을 것은 치우라고 해요. 산소 조절은 마취과의 몫이라 간호사는 알리고 돕는 쪽이에요.
+17.2 KP Get the fire extinguisher and saline ready.
+     ko: 소화기와 생리식염수를 준비하세요.
+     chunks: Get the fire extinguisher / and saline / ready / .   words=['w-fire', 'w-extinguisher', 'w-saline', 'w-ready'] goal=2
+     tag=소화 준비 icon=fire decoy='and gauze' blank='extinguisher' opts=['extinguisher', 'blanket', 'suppressor', 'drill']
+     dKo: ['생리식염수는 불길을 끄는 데 쓰입니다.', '소화기는 미리 위치를 알아 둡니다.']
+     why: Get ... ready는 무엇을 준비된 상태로 만들다라는 틀이에요. 소화기와 식염수를 and로 묶어 한 번에 챙기라고 해요.
+17.3    I smell smoke and there's oxygen pooling, kill the ESU before this ignites.
+     ko: 연기 냄새가 나고 산소가 고여 있으니 발화 전에 소작기를 끄세요.
+     chunks: I smell smoke / and there's oxygen pooling, / kill the ESU / before this ignites / .   words=['w-smell', 'w-smoke', 'w-oxygen', 'w-pool', 'w-esu', 'w-ignite'] goal=1
+     tag=발화 임박 icon=fire decoy="and there's water pooling," blank='ignites' opts=['melts', 'ignites', 'spills', 'jams']
+     dKo: ['산소가 고인 곳에서는 작은 불꽃에도 불이 붙기 쉽습니다.', '연기 냄새가 나는 곳은 대개 소작이 이뤄지는 부위 가까이입니다.']
+     why: 두 가지 관찰을 and로 이어 근거를 대고, kill the ESU before this ignites가 곧바로 할 행동이에요. before this ignites가 불붙기 전이라는 시한이에요.
+17.4    Deactivate it now, before the risk gets worse.
+     ko: 위험이 더 커지기 전에 지금 차단하세요.
+     chunks: Deactivate it now, / before the risk / gets worse / .   words=['w-deactivate', 'w-risk', 'w-worse'] goal=1
+     tag=지금 차단 icon=siren decoy='gets louder' blank='worse' opts=['louder', 'wider', 'worse', 'longer']
+     dKo: ['위험은 시간이 갈수록 커집니다.', '위험이 커져서 불꽃이 번집니다.']
+     why: now가 미루지 말라는 신호이고, before the risk gets worse가 지금 해야 하는 이유예요. gets worse는 점점 나빠진다는 뜻이에요.
+17.5    Keep the saline and extinguisher within reach.
+     ko: 생리식염수와 소화기를 손 닿는 곳에 두세요.
+     chunks: Keep / the saline and extinguisher / within reach / .   words=['w-keep', 'w-saline', 'w-extinguisher', 'w-reach'] goal=2
+     tag=손 닿는 곳 icon=pushpin decoy='within sight' blank='reach' opts=['sight', 'earshot', 'limit', 'reach']
+     dKo: ['소화기는 안전핀을 뽑아서 사용합니다.', '생리식염수는 평소 멸균 상태로 보관합니다.']
+     why: within reach는 손이 닿는 거리 안을 한 덩어리로 말하고, Keep은 한 번 놓고 끝이 아니라 계속 그 자리에 두라는 뜻이에요.
+=== 18 접지 실패 응급 대응
+18.0 KP The return electrode isn't reading, hold cautery.
+     ko: 접지 전극이 수치를 읽지 못하니 소작을 멈추세요.
+     chunks: The return electrode / isn't reading, / hold cautery / .   words=['w-return', 'w-electrode', 'w-read', 'w-hold', 'w-cautery'] goal=1
+     tag=소작 중단 icon=siren decoy="isn't charging," blank='reading' opts=['reading', 'charging', 'heating', 'humming']
+     dKo: ['접지 전극이 수치를 못 읽어 오류가 뜹니다.', '접지 전극은 케이블로 본체에 연결됩니다.']
+     why: isn't reading은 장비가 값을 못 읽는 상태이고, 쉼표 뒤 hold cautery가 그때 할 행동이에요. hold는 멈추고 기다린다는 뜻이에요.
+18.1 KP Let's place a new pad on fresh muscle.
+     ko: 새 근육 위에 새 패드를 붙입시다.
+     chunks: Let's place / a new pad / on fresh muscle / .   words=['w-place', 'w-pad', 'w-fresh', 'w-muscle'] goal=2
+     tag=새 패드 icon=pushpin decoy='on a clean sheet' blank='fresh' opts=['old', 'fresh', 'tired', 'sore']
+     dKo: ['새 근육 위에 새 패드를 펴 둡시다.', '새 근육 위에 새 패드 겉면을 닦읍시다.']
+     why: a new pad on fresh muscle이 새 패드와 새 자리, 두 가지가 모두 새것이라는 점을 짚어요. fresh는 아직 쓰지 않은 자리라는 뜻이에요.
+18.2 KP Verify contact before we reactivate.
+     ko: 재작동 전에 접촉을 검증하세요.
+     chunks: Verify / contact / before we reactivate / .   words=['w-verify', 'w-contact', 'w-reactivate'] goal=2
+     tag=재작동 전 icon=check decoy='before we restock' blank='Verify' opts=['Record', 'Mark', 'Verify', 'Report']
+     dKo: ['재작동 전에 조명을 켜세요.', '재작동 전에는 소리가 꺼졌는지 봅니다.']
+     why: Verify는 맞는지 확실히 확인하다라는 뜻이라 눈으로 한 번 보는 것보다 단단한 동사이고, before we reactivate가 확인을 끝내야 하는 시점이에요.
+18.3    The return pad failed mid-case, so let's hold cautery.
+     ko: 수술 도중 접지 패드가 고장 났으니 소작을 멈춥시다.
+     chunks: The return pad failed / mid-case, / so let's hold / cautery / .   words=['w-return', 'w-pad', 'w-fail', 'w-hold', 'w-cautery'] goal=1
+     tag=고장 대응 icon=siren decoy='the line' blank='mid-case' opts=['pre-case', 'post-case', 'off-case', 'mid-case']
+     dKo: ['수술 도중 접지 패드는 한 번 쓰고 버리는 제품입니다.', '접지 패드 고장은 본체에 오류 문구로 뜹니다.']
+     why: The return pad failed mid-case가 일어난 일이고 so let's hold cautery가 그 결과로 할 행동이에요. mid-case는 수술 한가운데라는 뜻이에요.
+18.4    Let's secure an alternate path before we cauterize again.
+     ko: 다시 소작하기 전에 대체 경로를 확보합시다.
+     chunks: Let's secure / an alternate path / before we cauterize / again / .   words=['w-secure', 'w-alternate', 'w-path', 'w-cauterize'] goal=2
+     tag=대체 경로 icon=compass decoy='an alternate room' blank='alternate' opts=['alternate', 'narrow', 'public', 'hidden']
+     dKo: ['대체 경로를 확보하려고 케이블을 엽시다.', '대체 경로는 다른 근육에 붙여서 만듭니다.']
+     why: secure는 확실하게 마련해 두다라는 뜻이라 구해 오기만이 아니라 제대로 갖추는 데까지를 말해요. before we cauterize again이 다시 소작하기 전에 끝내야 한다는 시점이에요.
+18.5    Check the electrode reading before we reactivate.
+     ko: 재작동 전에 전극 수치를 확인하세요.
+     chunks: Check / the electrode reading / before we reactivate / .   words=['w-check', 'w-electrode', 'w-read', 'w-reactivate'] goal=1
+     tag=수치 확인 icon=monitor decoy='the electrode tray' blank='reading' opts=['label', 'reading', 'shape', 'brand']
+     dKo: ['재작동 전에 수치가 보이게 모니터를 돌리세요.', '수치는 연결이 나빠서 안 보입니다.']
+     why: 18.2와 같은 틀로, 다시 켜기 전에 확인해야 한다는 순서를 못 박아요. reading은 기기가 보여 주는 값을 뜻해요.
+=== 19 ICD 방전 위험
+19.0 KP Cautery could trigger an inappropriate ICD shock.
+     ko: 소작이 부적절한 ICD 방전을 유발할 수 있습니다.
+     chunks: Cautery could trigger / an inappropriate / ICD shock / .   words=['w-cautery', 'w-trigger', 'w-inappropriate', 'w-icd', 'w-shock'] goal=1
+     tag=방전 위험 icon=siren decoy='ICD alarm' blank='inappropriate' opts=['routine', 'repeated', 'inappropriate', 'insufficient']
+     dKo: ['소작이 삽입 기구에 잡음을 일으킬 수 있습니다.', '소작이 ICD 설정에 영향을 줄 수 있습니다.']
+     why: Cautery could trigger는 could로 확실하지는 않지만 일어날 수 있는 위험을 말하고, inappropriate는 필요하지 않은데도 걸리는 방전이라는 뜻이에요.
+19.1 KP We should suspend the ICD with a magnet or programming.
+     ko: 자석이나 프로그래밍으로 ICD를 정지시켜야 합니다.
+     chunks: We should suspend / the ICD / with a magnet / or programming / .   words=['w-suspend', 'w-icd', 'w-magnet', 'w-programming'] goal=2
+     tag=ICD 정지 icon=gear decoy='or a battery' blank='magnet' opts=['battery', 'pager', 'cable', 'magnet']
+     dKo: ['ICD 보유자는 외부 제세동 장비를 갖춰 두는 편입니다.', 'ICD 설정은 장치 담당 팀이 직접 따로 봅니다.']
+     why: should가 의무에 가까운 권고이고, with a magnet or programming이 방법 두 가지를 or로 보여 줘요. 실제 방법은 마취과와 장치 담당 팀이 정해요.
+19.2 KP Keep external defib pads on and ready.
+     ko: 외부 제세동 패드를 붙여 두고 준비하세요.
+     chunks: Keep external / defib pads / on and ready / .   words=['w-keep', 'w-external', 'w-defib', 'w-pad', 'w-ready'] goal=2
+     tag=제세동 대기 icon=shield decoy='on and clean' blank='ready' opts=['ready', 'dry', 'loud', 'empty']
+     dKo: ['제세동 패드를 붙이고 피부를 닦으세요.', '제세동 패드는 접지 패드와 다른 물건입니다.']
+     why: Keep ... on and ready는 붙여 둔 상태와 쓸 수 있는 상태를 and로 함께 유지하라는 뜻이에요. 외부 패드는 소작 접지 패드와 다른 물건이에요.
+19.3    She has an ICD, so let's disable therapy before we use cautery.
+     ko: ICD가 있으니 소작 전에 치료 기능을 비활성화합시다.
+     chunks: She has an ICD, / so let's disable therapy / before we use / cautery / .   words=['w-icd', 'w-disable', 'w-therapy', 'w-cautery'] goal=1
+     tag=치료 해제 icon=gear decoy='before we use suction' blank='disable' opts=['record', 'disable', 'review', 'charge']
+     dKo: ['ICD가 있으니 소작 전에 장치 종류가 중요합니다.', 'ICD가 있으니 치료 기능은 방전과 곧바로 연결됩니다.']
+     why: She has an ICD가 이유이고 so let's disable therapy가 그 결과로 하자는 제안이에요. before we use cautery가 소작을 쓰기 전이라는 시점이에요.
+19.4    Let's avoid a shock by planning ahead.
+     ko: 미리 계획해서 방전을 피합시다.
+     chunks: Let's avoid / a shock / by planning ahead / .   words=['w-avoid', 'w-shock', 'w-plan'] goal=1
+     tag=미리 계획 icon=calendar decoy='by working faster' blank='ahead' opts=['alone', 'twice', 'ahead', 'aloud']
+     dKo: ['미리 계획해서 지연을 피합시다.', '미리 계획해서 혼선을 피합시다.']
+     why: by planning ahead가 방법을 by + -ing로 말하고, Let's avoid a shock이 같이 피하자는 제안이에요.
+19.5    Keep the magnet ready in case we need it.
+     ko: 필요할 경우를 대비해 자석을 준비해 두세요.
+     chunks: Keep the magnet / ready / in case we need / it / .   words=['w-keep', 'w-magnet', 'w-ready'] goal=2
+     tag=자석 대기 icon=pushpin decoy='in case we lose' blank='need' opts=['lose', 'break', 'drop', 'need']
+     dKo: ['필요할 경우를 대비해 자석 위치를 말하세요.', '필요할 경우를 대비해 자석 사용법을 읽어 두세요.']
+     why: in case we need it은 필요할 때를 대비해라는 관용구로, 지금 쓰는 게 아니라 만약을 위한 준비예요. Keep ... ready가 준비된 상태를 유지하라는 뜻이에요.
+=== 20 전기 손상 광범위 발견
+20.0 KP This burn extends beyond the pad site.
+     ko: 이 화상은 패드 부위를 넘어서 번져 있습니다.
+     chunks: This burn extends / beyond / the pad site / .   words=['w-burn', 'w-extend', 'w-pad', 'w-site'] goal=1
+     tag=범위 확인 icon=siren decoy='the drape edge' blank='beyond' opts=['beyond', 'along', 'across', 'within']
+     dKo: ['패드 부위 화상은 패드 아래에서 처음 생깁니다.', '화상 범위는 사진과 함께 기록합니다.']
+     why: This burn extends beyond ...는 상태 보고이고 beyond가 선을 넘어선 느낌을 줘요. 패드 자리 안에 머물지 않는다는 점이 핵심이에요.
+20.1 KP Let's map the full area of injury.
+     ko: 손상 범위 전체를 그려 봅시다.
+     chunks: Let's map / the full area / of injury / .   words=['w-map', 'w-full', 'w-area', 'w-injury'] goal=1
+     tag=범위 그리기 icon=pencil decoy='of the incision' blank='map' opts=['cover', 'map', 'clean', 'wrap']
+     dKo: ['손상 범위를 찍어 둡시다.', '손상 범위 전체를 재서 적어 둡시다.']
+     why: Let's map은 같이 그려서 확인하자는 제안이고, the full area가 일부가 아니라 전체 범위를 뜻해요. map은 지도를 그리듯 범위를 표시한다는 동사예요.
+20.2 KP Notify the surgeon, we may need a consult.
+     ko: 집도의에게 알리고 협진이 필요할 수 있습니다.
+     chunks: Notify the surgeon, / we may need / a consult / .   words=['w-notify', 'w-surgeon', 'w-consult'] goal=2
+     tag=집도의 보고 icon=bell decoy='a refill' blank='consult' opts=['recount', 'refill', 'consult', 'monitor']
+     dKo: ['집도의에게 알리고 사진이 필요할 수 있습니다.', '집도의에게 알리고 추가 처치가 필요할 수 있습니다.']
+     why: Notify the surgeon으로 바로 알릴 대상을 먼저 말하고, we may need a consult로 이유와 가능성을 말해요. may는 확정이 아니고 협진 여부는 의사가 정해요.
+20.3    There's more tissue damage than we expected.
+     ko: 예상보다 조직 손상이 더 큽니다.
+     chunks: There's more / tissue damage / than we expected / .   words=['w-tissue', 'w-damage', 'w-expect'] goal=1
+     tag=손상 보고 icon=siren decoy='than we counted' blank='expected' opts=['counted', 'measured', 'charted', 'expected']
+     dKo: ['예상보다 조직 손상이 더 깊습니다.', '예상보다 피부 변색이 더 큽니다.']
+     why: There's more ... than we expected는 더 크다는 비교를 than we expected로 기준에 맞대어 말해요. 예상을 넘었다는 점 자체가 알릴 이유예요.
+20.4    Let's assess the full extent of this electrical injury.
+     ko: 이 전기 손상의 전체 범위를 평가합시다.
+     chunks: Let's assess / the full extent / of this electrical / injury / .   words=['w-assess', 'w-full', 'w-extent', 'w-electrical', 'w-injury'] goal=1
+     tag=전체 평가 icon=magnify decoy='this routine' blank='extent' opts=['extent', 'cause', 'source', 'history']
+     dKo: ['손상 범위를 평가하며 조명을 켭시다.', '손상 범위를 평가하게 장갑을 낍시다.']
+     why: Let's assess는 같이 평가하자는 제안이고, the full extent of ...가 평가할 대상을 범위 전체로 못 박아요.
+20.5    I'll document the injury and notify the team.
+     ko: 손상을 기록하고 팀에 알릴게요.
+     chunks: I'll document / the injury / and notify / the team / .   words=['w-document', 'w-injury', 'w-notify', 'w-team'] goal=2
+     tag=기록·보고 icon=pencil decoy='the schedule' blank='document' opts=['measure', 'document', 'repeat', 'review']
+     dKo: ['손상을 찍고 팀에 알릴게요.', '손상 기록은 기관 절차에 따라 남깁니다.']
+     why: I'll document ... and notify ...는 내가 하겠다는 약속이고 기록과 보고를 and로 이어요. 기록이 먼저 나오지만 알리는 일을 미루라는 뜻은 아니에요.

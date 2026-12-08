@@ -1,0 +1,108 @@
+## 대안 문장 검증
+K1 8.1: OK  meaningful=4 min=4  | I'll bump up / the suction / so we capture / the plume / .
+K2 9.0: OK  meaningful=5 min=4  | An adult pad / that doesn't fit / a child / can concentrate / the current / .
+K3 16.1: OK  meaningful=4 min=4  | Can we switch / to bipolar / or use / short bursts / ?
+K4 17.1: OK  meaningful=5 min=4  | I'll ask anesthesia / to turn down / the oxygen / — remove / the fuel source / .
+K5 17.2: OK  meaningful=4 min=3  | Have saline ready / — / I'll grab / the fire extinguisher / .
+K6 19.1: OK  meaningful=4 min=4  | Should we suspend / ICD therapy / with a magnet / or programming / ?
+S 1.3C: ['V8(3<4)']  meaningful=3 min=4  | Let's confirm / your cut and coag settings / before we start / .
+S 1.4: ['V8(3<4)']  meaningful=3 min=4  | The lowest setting / that still works / is the safest / .
+S 5.4: OK  meaningful=4 min=4  | The nozzle / should sit / right where / the smoke rises / .
+S 10.5: OK  meaningful=4 min=4  | Check / that the linens / under her / are dry too / .
+S 11.3: OK  meaningful=4 min=4  | For this delicate tissue, / the surgeon wants / bipolar set up / instead of monopolar / .
+S 11.5: OK  meaningful=4 min=4  | Let's confirm / with the surgeon / which mode / fits this tissue / .
+S 15.4: OK  meaningful=4 min=4  | Let's document this / and ask / the surgeon / about wound care / .
+S 16.4: OK  meaningful=4 min=3  | Let's alert / the surgeon / now, / before we start / .
+S 19.3: OK  meaningful=5 min=4  | She has an ICD / — should we disable / therapy / before we use / cautery / ?
+S 19.5: OK  meaningful=4 min=4  | I'll keep / the magnet / ready / in case you need it / .
+R 0.0: ['V8(3<4)']  meaningful=3 min=4  | Pick a spot / with good muscle, / like the thigh / .
+R 1.1: OK  meaningful=4 min=4  | I'll set it / and / read it back / to you / .
+R 3.2: OK  meaningful=3 min=3  | Everything / reads normal, / we're good to go / .
+R 5.2: OK  meaningful=3 min=3  | Surgical smoke / is / a real inhalation hazard / .
+R 7.0: OK  meaningful=4 min=3  | Place the pad / so / current avoids / the implant / .
+R 7.1: OK  meaningful=4 min=3  | Metal / can concentrate / the current / and burn tissue / .
+R 8.0: ['V8(3<4)']  meaningful=3 min=4  | The evacuator nozzle / needs to be / right at the tip / .
+R 9.2: OK  meaningful=3 min=3  | Confirm / full skin contact / on smaller anatomy / .
+R 12.1: ['V8(3<4)']  meaningful=3 min=4  | Check / for a lifted edge / or a loose cable / .
+R 14.2: OK  meaningful=4 min=4  | If it shifted, / we replace it, / not / press it back / .
+R 15.2: ['V8(3<4)']  meaningful=3 min=4  | We need photos, / wound care, / and an incident report / .
+R 19.0: OK  meaningful=3 min=3  | Cautery / could trigger / an inappropriate ICD shock / .
+R 19.2: OK  meaningful=3 min=3  | Keep / external defib pads / on and ready / .
+r 7.3: OK  meaningful=4 min=4  | She has a hip implant, / so / let's watch / the current path / .
+r 13.4: OK  meaningful=4 min=4  | A clean, dry site / helps / the pad / seat evenly / .
+r 20.4: ['V8(3<4)']  meaningful=3 min=4  | Let's assess / the full extent / of this electrical injury / .
+r 3.4: OK  meaningful=4 min=4  | We're good to go / once / the alarm / checks out / .
+r 4.3: OK  meaningful=4 min=4  | When / it's not in use, / park it / in the holster / .
+r 13.5: OK  meaningful=4 min=4  | Let's check / the skin is ready / before / we apply it / .
+r 19.5keep: OK  meaningful=4 min=4  | Keep the magnet / ready / in case / we need it / .
+
+## 단어 오답 대안 길이(length_tell)
+  w-alternate      en 정답 'alternate' 대안 ['altered', 'alternator'] 길이위반 []
+  w-incident       en 정답 'incident' 대안 ['incidence', 'instant'] 길이위반 []
+  w-seat           en 정답 'seat' 대안 ['seed', 'sear'] 길이위반 []
+  w-alarm          en 정답 'alarm' 대안 ['aroma', 'arm'] 길이위반 []
+  w-setting        en 정답 'setting' 대안 ['seating', 'settling'] 길이위반 []
+  w-bump           en 정답 'bump' 대안 ['bomb', 'dump'] 길이위반 []
+  w-normal         en 정답 'normal' 대안 ['formal', 'neural'] 길이위반 []
+  w-clean          en 정답 'clean' 대안 ['glean', 'lean'] 길이위반 []
+  w-run            en 정답 'run' 대안 ['rid', 'ram'] 길이위반 []
+  w-park           en 정답 'park' 대안 ['bark', 'mark'] 길이위반 []
+  w-grab           en 정답 'grab' 대안 ['grub', 'grade'] 길이위반 []
+  w-extend         en 정답 'extend' 대안 ['extract', 'attend'] 길이위반 []
+  w-holster        en 정답 'holster' 대안 ['bolster', 'hostel'] 길이위반 []
+  w-nozzle         en 정답 'nozzle' 대안 ['nuzzle', 'muzzle'] 길이위반 []
+  w-pacemaker      en 정답 'pacemaker' 대안 ['peacemaker', 'papermaker'] 길이위반 []
+  w-prosthesis     en 정답 'prosthesis' 대안 ['prognosis', 'synthesis'] 길이위반 []
+  w-dry            en 정답 'dry' 대안 ['dim', 'shy'] 길이위반 []
+  w-extinguisher   en 정답 'extinguisher' 대안 ['exterminator', 'extractor'] 길이위반 []
+  w-case           ko 정답 '수술 건' 대안 ['일정', '장비'] 길이위반 []
+  w-pass           ko 정답 '통과하다' 대안 ['반납하다', '교체하다'] 길이위반 []
+  w-remove         ko 정답 '제거하다' 대안 ['더하다', '덮어 두다'] 길이위반 []
+  w-return         ko 정답 '귀환(되돌아오는)' 대안 ['출발(내보내는)', '분기(갈라지는)'] 길이위반 []
+  w-plume          ko 정답 '연기 기둥' 대안 ['연기 냄새', '탄 자국'] 길이위반 []
+  w-turn           ko 정답 '돌려 켜다·줄이다' 대안 ['당겨 빼다·떼다', '눌러 붙이다·막다'] 길이위반 []
+  w-switch         ko 정답 '스위치를 켜다·바꾸다' 대안 ['손잡이를 돌리다·조이다', '전원을 연결하다·꽂다'] 길이위반 []
+  w-surgeon        ko 정답 '집도의' 대안 ['마취과 의사', '내과 의사'] 길이위반 []
+  w-prep           ko 정답 '소독제' 대안 ['마취제', '보습제'] 길이위반 []
+  w-evacuator      ko 정답 '배출기' 대안 ['환기구', '가습기'] 길이위반 []
+  w-implant        ko 정답 '이식물' 대안 ['배액관', '봉합사'] 길이위반 []
+  w-ignition       ko 정답 '발화' 대안 ['냉각', '소화'] 길이위반 []
+  w-far            ko 정답 '먼' 대안 ['가까운', '바로 옆의'] 길이위반 []
+  w-clip           ko(새) '짧게 자르다' 오답 ['뿌리째 뽑다', '녹여 없애다'] 길이위반 []
+  w-practical      ko(새) '가능한(현실적인)' 오답 ['이상적인', '임시의'] 길이위반 ['이상적인', '임시의']
+  w-fresh          ko(새) '새로운(쓰지 않은)' 오답 ['오래된', '젖은'] 길이위반 ['오래된', '젖은']
+  w-breathe        ko(새) '숨 쉬다' 오답 ['삼키다', '기침하다'] 길이위반 []
+  w-area           ko(새) '곳(부위)' 오답 ['깊이', '방향'] 길이위반 []
+
+## 뉘앙스 새 보기
+  slider 0: answerAt=0 정답최장=True 오답≈문장[]
+  slider 1: answerAt=1 정답최장=False 오답≈문장[]
+  slider 3: answerAt=0 정답최장=True 오답≈문장[]
+  slider 6: answerAt=1 정답최장=True 오답≈문장[]
+  slider 8: answerAt=2 정답최장=False 오답≈문장[]
+  slider 14: answerAt=2 정답최장=True 오답≈문장[]
+  slider 15: answerAt=1 정답최장=True 오답≈문장[]
+  고친 뒤 slider answerAt 분포 {0: 5, 1: 9, 2: 7} 정답이 가장 긴 것 13 / 21
+  swap 11 정답: 단어 누락 []
+  context 11 OK: 단어 누락 []
+  context 1 BAD: 단어 누락 []
+  context 9 BAD: 단어 누락 []
+
+## 다시 자른 것(V8 보완) — 모두 OK로 확인: 1.3C·1.4·R0.0·R8.0·R12.1·R15.2 4덩어리, r20.4 ["Let's", "assess", "the full extent", "of this electrical injury", "."]
+  practical ko '가능한' · fresh ko '쓰지 않은' — length_tell 위반 0
+
+## 추가 대안(2차)
+S 11.5b OK 4 4 Let's ask / the surgeon / to choose the mode / that fits this tissue / .
+S 17.5 OK 4 4 Keep saline / within reach; / I'll keep / the extinguisher close / .
+S 1.4 OK 4 4 The lowest setting / that still works / is / the safest / .
+S 1.3C OK 4 4 Let's confirm / your cut and coag settings / before / we start / .
+R 0.0 OK 4 4 Pick a spot / with good muscle, / like / the thigh / .
+R 8.0 OK 4 4 The evacuator nozzle / needs / to be / right at the tip / .
+R 12.1 OK 4 4 Check / for a lifted edge / or / a loose cable / .
+R 15.2 OK 4 4 We need / photos, / wound care, / and an incident report / .
+r 20.4 OK 4 4 Let's / assess / the full extent / of this electrical injury / .
+  w-hold (5.4에서 빠짐) 지금 쓰인 문장 ['5.4', '18.0', '18.3']
+  w-choose (11.5에서 빠짐) 지금 쓰인 문장 ['11.5']
+  w-prep (13.2(태그 빼기)에서 빠짐) 지금 쓰인 문장 ['10.1', '10.2', '10.3', '10.4', '13.2']
+  w-set (11.3에서 빠짐) 지금 쓰인 문장 ['1.1', '11.3']
+  최종 slider answerAt {0: 5, 1: 9, 2: 7} 정답이 가장 긴 것 13 /21 (지금 11/21)

@@ -1,0 +1,102 @@
+=== 0 중심 체온 지속 감시
+  TAG: We're almost ready to start — anything you want set up before we prep?
+  top sim: [(0.36, 'S0.4', "We can't afford to lose track of even a small drop."), (0.35, 'BLANK0.4', "We can't afford to lose grip of even a small drop."), (0.33, 'BLANK0.4', "We can't afford to lose speed of even a small drop.")]
+  ∩ X.0 [] | ∩ order1 []
+  dKo(눈으로): ['그녀의 심부 체온을 감시할 탐침을 붙입시다.', '그녀의 심부 체온 수치가 기록지에 남아요.', '하강 추세 그래프를 크게 띄울게요.', '하강 추세 옆에 시각이 찍혀요.', '정상체온 유지는 두 번째 목표예요.', '정상체온을 유지하는 도구가 마련됐어요.', '체온을 확인할 체온계를 꺼내 올게요.', '지금 바로 체온 차트를 열게요.', '작은 하강도 곡선에 바로 남아요.', '작은 하강도 선으로 그려져요.', '추세 선을 팀 쪽으로도 돌릴게요.', '내려가는 추세는 선이 꺾여 그려져요.']
+=== 1 가온 담요 적용
+  TAG: She's on the table and uncovered right now — what do you want on her?
+  top sim: [(0.47, 'SWAP*', "Let's connect the hose to the blanket and place it now."), (0.45, 'SWAP', "Let's blow the warmer hose straight onto her chest."), (0.43, 'CTX(ok)', "Let's get the blanket on before we uncover her.")]
+  ∩ X.0 [] | ∩ order1 []
+  dKo(눈으로): ['온풍기 놓을 자리에 시트를 깔아 놓읍시다.', '지금 온풍기 호스 끝을 잡읍시다.', '능동 가온이 공기를 데워 줘요.', '능동 가온은 전원이 필요해요.', '적절한 온도 설정 방법을 읽을게요.', '적절한 온도 눈금을 볼게요.', '얼른 덮을 천을 가져옵시다.', '체온 손실은 노출된 피부로 커요.', '이 담요가 체온을 조금만 더 따뜻하게 지켜줄 거예요.', '이 담요에 온풍기 호스가 잘 연결됐어요.', '장치를 켜기 전에 설명서를 펼게요.', '설정은 장치 옆 다이얼로 바꿔요.']
+=== 2 가온 수액 적용
+  TAG: I've got her IV bags spiked and ready to hang.
+  top sim: [(0.46, 'BLANK2.0', "Let's sort the IV fluids before infusing."), (0.44, 'BLANK2.3', "Let's make sure every bag is opened before it goes in."), (0.43, 'BLANK2.0', "Let's label the IV fluids before infusing.")]
+  ∩ X.0 ['iv'] | ∩ order1 []
+  dKo(눈으로): ['정맥 수액을 데울 기기 전원을 연결합시다.', '정맥 수액 걸이를 정리합시다.', '차가운 수액은 냉장 선반에 보관돼요.', '차가운 수액 백은 겉이 차갑게 느껴져요.', '수액 가온기를 놓을 자리를 준비할게요.', '지금 수액 가온기 선을 풀게요.', '들어가기 전에 모든 백을 데웠는지 둘이 확인합시다.', '모든 백이 데워졌는지 확인할 온도계를 꺼냅시다.', '수액 온도계를 먼저 꺼낼게요.', '주입 전에 수액 온도계 전원을 켤게요.', '가온기는 수술 내내 같은 줄에 꽂혀 있어야 해요.', '가온기는 수술대 옆에 놓아 두었어요.']
+=== 3 실내 온도 조정
+  TAG: Room's set up — I'm heading out to bring her back now.
+  top sim: [(0.37, 'SWAP', "The room feels fine to us, so I'll leave it as is."), (0.35, 'S3.5', 'A colder room puts her at higher risk.'), (0.35, 'S3.4', "I'll set the thermostat a couple degrees higher.")]
+  ∩ X.0 [] | ∩ order1 []
+  dKo(눈으로): ['실내 온도 조절기를 찾읍시다.', '실내 문을 조금 닫읍시다.', '더 따뜻한 방은 환자의 불안을 줄여줘요.', '더 따뜻한 방은 스태프에게 덥게 느껴져요.', '수술 중에도 온도 값을 적어요.', '수술이 진행되는 동안 문이 자주 열려요.', '환자가 들어오기 전에 온도를 확인할 기기를 켭시다.', '환자가 들어오는 문은 복도 쪽이에요.', '온도조절기 설정 설명서를 찾을게요.', '온도조절기 설정은 몇 도씩 바뀌어요.', '이 방이 추운 이유는 환기 때문이에요.', '더 추운 방은 수액 백도 차게 해요.']
+=== 4 노출 최소화
+  TAG: My table's almost ready — are we close to prepping her?
+  top sim: [(0.35, 'CTX(BAD)', 'Your torso will remain covered except the prep site to limit evaporative and convective loss.'), (0.33, 'SLIDER[0]', 'Can we cover her a little more?'), (0.31, 'S4.2', "I'll add warm blankets where I can.")]
+  ∩ X.0 [] | ∩ order1 []
+  dKo(눈으로): ['부위만 빼고 가릴 수술포를 챙깁시다.', '덮은 곳의 주름을 먼저 맞춥시다.', '노출 부위는 종류마다 달라요.', '노출을 줄이는 도구는 덮개예요.', '가능한 곳에 더할 따뜻한 담요를 꺼낼게요.', '가능한 곳에는 담요 끝을 접어 둘게요.', '수술 부위만 소독하면 돼요.', '수술 부위만 다시 볼게요.', '머리와 발을 덮을 타월을 고릅시다.', '먼저 머리와 발을 살핍시다.', '아직 덮이지 않은 피부를 덮을 수건을 가져올게요.', '아직 덮이지 않은 피부는 주로 팔 쪽이에요.']
+=== 6 장시간 수술 저체온 위험
+  TAG: Heads up — the surgeon says this one could go most of the day.
+  top sim: [(0.37, 'SLIDER[0]', "Let's keep an eye on her temperature at times."), (0.37, 'BLANK6.1', "Let's use every warming machine we have."), (0.36, 'SWAP*', "I'll trend her temperature on a regular schedule.")]
+  ∩ X.0 [] | ∩ order1 []
+  dKo(눈으로): ['장시간 수술은 팀 교대가 잦아요.', '장시간 수술은 준비물이 더 많이 들어요.', '우리가 가진 모든 가온 기구를 점검합시다.', '가온 조치를 쓸 순서를 정합시다.', '15분마다 체온 기록표를 열게요.', '체온 추이는 그래프에 따로 나와요.', '시작하기도 전에 미리 가온을 시작할 준비를 해야 해요.', '미리 가온을 시작할 자리를 봐 둬야 해요.', '처음부터 저체온 위험을 팀과 나눕시다.', '처음부터 저체온을 같이 봅시다.']
+=== 7 세척액 가온
+  TAG: I'm going to need irrigation soon — can you open some bottles for me?
+  top sim: [(0.51, 'BLANK7.3', "I'll check the irrigation source before we start."), (0.5, 'SLIDER[1]', 'Please warm the irrigation bottles before use.'), (0.49, 'SLIDER[0]*', 'Are the irrigation bottles warmed already?')]
+  ∩ X.0 ['irrigation'] | ∩ order1 ['irrigation']
+  dKo(눈으로): ['세척액을 데울 병을 꺼냅시다.', '세척액 병을 닦읍시다.', '차가운 세척액은 체강을 빠르게 적셔요.', '차가운 세척액은 병에 담아 두어요.', '데운 병을 놓을 쟁반을 준비해 둘게요.', '집도의를 위해 데운 병을 닦아 둘게요.', '시작하기 전에 세척액 온도계를 꺼낼게요.', '세척액 온도는 병 라벨에 따로 적혀요.', '체강 안의 수액은 흡인기로 빼내고 양을 재 둬요.', '체강 안의 수액은 중간중간 흡인기로 빼내고 비워요.']
+=== 8 소아 저체온 취약
+  TAG: She's all settled with me — anything you need before we bring her in?
+  top sim: [(0.48, 'SLIDER[1]*', "Let's start warming her early, before we begin."), (0.39, 'SWAP', "I'll use the adult-size warmer cover for her."), (0.39, 'CTX(ok)', "Let's warm the room before she comes in, since she's small.")]
+  ∩ X.0 [] | ∩ order1 []
+  dKo(눈으로): ['아이들은 어른보다 체온을 훨씬 빠르게 재요.', '아이들은 어른보다 체온계도 작은 것을 써요.', '일찍부터 쓸 능동 가온 케이블을 풉시다.', '실내를 데우고 일찍부터 능동 가온 기구를 챙깁시다.', '체온을 감시할 모니터를 켤게요.', '체온 수치는 숫자로 나와요.', '몸이 작아서 맞는 크기가 따로 나와요.', '몸이 작아서 모니터 전극도 더 작아요.', '아이들은 일찍부터 능동 가온 패드를 붙입시다.', '아이들 이름표를 일찍부터 확인합시다.']
+=== 9 노인 열손실 대비
+  TAG: Our next patient is on his way back now — he's elderly and pretty thin.
+  top sim: [(0.42, 'BLANK9.4', "Older patients lose heat faster, so let's rest early."), (0.42, 'BLANK9.4', "Older patients lose heat faster, so let's eat early."), (0.4, 'S9.4', "Older patients lose heat faster, so let's start early.")]
+  ∩ X.0 [] | ∩ order1 []
+  dKo(눈으로): ['노인 환자는 열손실 외에 낙상도 위험해요.', '노인 환자는 체온 확인이 중요해요.', '가온할 시트를 고릅시다.', '유도 전에 서류를 모읍시다.', '유도 훨씬 전부터 쓸 가온 스위치를 찾읍시다.', '유도 훨씬 전부터 의자를 정리합시다.', '내내 켜 둘 가온 전원을 살필게요.', '내내 전선을 살필게요.', '노인 환자는 체온을 더 빨리 잃으니 일찍 이불을 챙깁시다.', '노인 환자는 체온을 더 빨리 잃어서 위험해요.', '그가 도착하는 시각은 오늘 일정표에 적혀요.', '그가 도착하기 전에 가온용 이불을 입구 옆에 놓아 둘게요.']
+=== 10 대량 수혈 저체온
+  TAG: We'll be giving a lot of blood, and fast — I've called for more units.
+  top sim: [(0.44, 'SWAP*', "I'll run each unit through the blood warmer before it goes in."), (0.44, 'CTX(ok)', "I'll run the blood through the warmer before it goes in."), (0.42, 'SLIDER[1]', "I'm running the blood through the warmer now.")]
+  ∩ X.0 ['blood'] | ∩ order1 []
+  dKo(눈으로): ['혈액 제제를 데울 가온기를 켭시다.', '혈액 제제 백을 모두 셉시다.', '급격한 수혈은 장치 속도도 따라가야 해요.', '급격한 수혈은 라인을 굵게 잡아야 해요.', '수액 가온기를 돌릴 전선을 풀어 둘게요.', '가온기 옆을 정리해 둘게요.', '혈액도 가온기를 거칠 라인을 이읍시다.', '혈액도 가온기 라인을 봅시다.', '차가운 혈액 제제는 냉장 보관 칸에 따로 있어요.', '차가운 혈액 제제는 라벨과 시각을 먼저 봐요.']
+=== 11 체온 하강 추세 보고
+  TAG: I've been tied up with the count — how's her temp looking?
+  top sim: [(0.34, 'SWAP', "I'll turn the warmer off so it can settle."), (0.34, 'S11.3', "I'll keep monitoring until it stabilizes."), (0.33, 'BLANK11.3', "I'll keep printing until it stabilizes.")]
+  ∩ X.0 [] | ∩ order1 []
+  dKo(눈으로): ['체온이 계속 내려가고 있어요 — 차트엔 35.4도예요.', '추세선은 계속 내려가고 있어요 — 35.4도예요.', '강화할 가온 기구를 꺼내고 있어요.', '가온 조치는 팀 공통이에요.', '10분 뒤 알람을 맞춥시다.', '10분 뒤에 다시 모입시다.', '감시할 그래프를 계속 띄울게요.', '계속 체온 값을 적을게요.', '체온이 계속 떨어져서 강화할 기구를 가져옵시다.', '체온은 곡선에서 계속 떨어져요.']
+=== 12 마취 열재분포 대비
+  TAG: We'll be inducing in a few minutes, once the surgeon's here.
+  top sim: [(0.47, 'SWAP', "We can warm her after induction once she's asleep."), (0.41, 'BLANK12.1', 'Pre-warming reduces that second drop.'), (0.37, 'BLANK12.1', 'Pre-warming reduces that sudden drop.')]
+  ∩ X.0 [] | ∩ order1 []
+  dKo(눈으로): ['유도 직후 시각을 다시 봐요.', '유도 직후 체온을 같이 봐요.', '미리 가온하는 천은 작게 접어 둬요.', '미리 가온은 환자도 편안해해요.', '그녀를 데울 준비를 시작합시다.', '마취되기 전에 그녀를 눕힙시다.', '마취를 유도한 직후 경보음이 자주 울려요.', '마취 유도 직후 체온을 자주 확인해요.', '그 초기 하강을 보려면 일찍부터 측정을 시작합시다.', '그 초기 하강을 줄이려면 일찍부터 쓸 가온 이불을 펴 둡시다.']
+=== 13 개복 노출 열손실
+  TAG: Sounds like they'll have the abdomen open for a while yet.
+  top sim: [(0.48, 'SWAP', "The abdomen is open, so there's nothing left to cover."), (0.46, 'S13.3', 'The open abdomen loses heat fast.'), (0.46, 'ORDER3', "Under that cover, I'll keep the forced-air warmer maximized.")]
+  ∩ X.0 ['abdomen', 'open'] | ∩ order1 ['abdomen', 'open']
+  dKo(눈으로): ['열린 복부는 조명 바로 아래 놓여요.', '열린 복부는 드레이프로 둘러싸여요.', '노출된 부위를 덮을 거즈를 챙깁시다.', '노출된 부위를 덮고 실내 문을 닫읍시다.', '온풍기를 최대로 가동할 연결선을 이어 둘게요.', '온풍기 호스를 담요 안에 끼워 둘게요.', '열린 복부는 조명이 가까워요.', '열린 복부는 침대 위쪽이에요.', '열려 있는 동안 가능한 모든 부위를 가릴 방법을 봅시다.', '가능한 모든 부위를 가릴 천을 마련합시다.']
+=== 14 목표 정상체온 유지
+  TAG: Before we start — what's our temp target for her today?
+  top sim: [(0.48, 'SLIDER[0]', 'Maybe we should try to keep her warm?'), (0.46, 'CTX(ok)', 'Our temperature target is the same for every case.'), (0.43, 'BLANK14.3', "Let's print a target above 36 degrees for every case.")]
+  ∩ X.0 ['target'] | ∩ order1 ['target']
+  dKo(눈으로): ['우리 목표 36도는 보드에 적어 둬요.', '우리 목표 36도는 환자마다 같아요.', '정상체온은 보통 마취 서류에 적어요.', '정상체온은 입실 전에도 중요해요.', '능동 가온을 유지할 전원을 점검합시다.', '그 목표를 위해 가온 스위치를 살핍시다.', '모든 수술마다 36도 위로 목표를 써 둡시다.', '36도 위로 목표를 칠판에 적읍시다.', '정상체온 유지는 입실 전부터 시작돼요.', '정상체온 유지에는 이불과 가온기를 써요.']
+=== 15 중증 저체온 응고장애
+  TAG: Her temp's down to 33 on my monitor — how's the field looking?
+  top sim: [(0.41, 'SWAP', "I'll give her something to stop the bleeding."), (0.4, 'SLIDER[2]*', "She's bleeding more and she's cold — please look now."), (0.37, 'BLANK15.3', "Her coagulation is worse now that she's tired.")]
+  ∩ X.0 [] | ∩ order1 []
+  dKo(눈으로): ['저체온증이 응고 검사 수치에도 나와요.', '저체온증이 작업 시간에 영향을 줘요.', '재가온하도록 모든 제제를 가온기 옆에 놓읍시다.', '적극적 재가온에는 장치가 여러 대 필요해요.', '출혈 위험은 팀 모두가 알게 돼요.', '출혈 위험이 올라갔어요.', '체온이 떨어져서 응고 기능이 계속 나빠져요.', '체온이 떨어져서 출혈이 더 늘었어요.', '혈액 제제를 적극적으로 데울 기기를 연결합시다.', '모든 혈액 제제는 라벨이 붙어요.']
+=== 16 저체온 부정맥 발생
+  TAG: I'm charting for a second — let me know if anything changes on your end.
+  top sim: [(0.44, 'ORDER2', "I'm calling for more hands right now."), (0.4, 'ORDER4', 'Keep the crash cart close by in case it changes.'), (0.36, 'SLIDER[0]*', 'Her rhythm changed as her temp dropped.')]
+  ∩ X.0 [] | ∩ order1 []
+  dKo(눈으로): ['이 부정맥은 파형이 불규칙하게 나와요.', '이 부정맥은 아까부터 계속됐어요.', '재가온하도록 장치를 환자 옆에 붙입시다.', '적극적 재가온에는 리듬 감시가 함께 가요.', '카트를 둘 자리를 만들어요.', '응급 카트는 복도 쪽이에요.', '낮은 체온에서는 심전도 파형이 달라질 수 있어요.', '이 부정맥은 낮은 체온과 함께 나타났어요.', '재가온하는 동안 리듬을 지켜볼 표를 띄웁시다.', '재가온하는 동안에도 리듬은 계속 변해요.']
+=== 17 shivering 산소요구 급증
+  TAG: He just came in from the OR — can you take a look at him with me?
+  top sim: [(0.4, 'BLANK17.3', "He's shivering hard, so his oxygen tank is spiking."), (0.34, 'SWAP*', "He's shivering hard — I'm warming him and watching his saturation."), (0.34, 'SLIDER[2]', "He's shivering like crazy; give him meds right now!")]
+  ∩ X.0 [] | ∩ order1 []
+  dKo(눈으로): ['떨림 때문에 산소포화도 파형이 흔들려요.', '떨림 때문에 환자가 많이 힘들어하는 것 같아요.', '적극적으로 데우도록 가운을 입힙시다.', '떨림에 쓰는 약물은 처방이 필요해요.', '산소를 늘리도록 유량계를 확인하세요.', '산소포화도는 손가락 센서로 재요.', '심하게 떨어서 산소요구가 계속 급증하고 있어요.', '심하게 떨어서 산소포화도가 흔들려요.', '산소포화도를 지켜볼 센서를 붙이고 약물도 고려할게요.', '산소포화도 센서 위치를 면밀히 확인할게요.']
+=== 18 재가온 실패 지속 저하
+  TAG: I just got back in the room — where are we with her temp?
+  top sim: [(0.36, 'BLANK18.0', 'Despite minimal warming, her temp keeps falling.'), (0.35, 'ORDER4', "Either way, I'll keep every warming measure running and recheck her temperature."), (0.35, 'BLANK18.0', 'Despite gentle warming, her temp keeps falling.')]
+  ∩ X.0 ['temp'] | ∩ order1 ['temp']
+  dKo(눈으로): ['최대한 가온해도 체온이 오히려 빨리 떨어져요.', '최대한 가온해도 체온이 낮아요.', '근본 원인 차트를 모읍시다.', '근본 원인은 아직 몰라요.', '상급 재가온 기구는 별도 카트에 넣어요.', '상급 재가온에는 시간이 오래 걸려요.', '이렇게 했는데도 체온이 오히려 빨리 떨어져요.', '이렇게 했는데도 체온이 낮아요.', '이것의 근본 원인을 아직 몰라요.', '이것의 원인은 여러 가지예요.']
+=== 19 저체온 심정지 위험
+  TAG: Her temp's reading 30 on my screen — what are you seeing down there?
+  top sim: [(0.44, 'ORDER3', "To prep, let's bring the code cart next to the bed."), (0.35, 'ORDER1', "I'm calling for help now — she's at high risk for a hypothermic arrest."), (0.35, 'BLANK19.2', 'Handle her gently — warm hearts are irritable.')]
+  ∩ X.0 [] | ∩ order1 []
+  dKo(눈으로): ['그녀는 저체온성 심정지의 초고위험군이에요.', '그녀는 저체온성 서맥도 같이 보여요.', '적극적으로 재가온하도록 패드를 붙입시다.', '코드 상황에는 응급 카트와 제세동기가 필요해요.', '부드럽게 다뤄주세요 — 차가운 피부는 약해요.', '부드럽게 다뤄주세요 — 차가운 손은 감각이 둔해요.', '차가운 심장은 박동이 느려질 수 있어요.', '차가운 심장은 약물에 반응이 느려요.', '코드 카트는 복도 끝 선반 옆이에요.', '코드 카트에는 제세동기도 들어가요.']
+=== 20 과가온 고체온 대응
+  TAG: Her temp just read 38.5 — can you take a look at her with me?
+  top sim: [(0.39, 'S20.1', "Let's reduce the active warming now."), (0.39, 'S20.0', "We've overshot — her temp is climbing too high."), (0.39, 'ORDER1', "We've overshot — her temp is climbing too high.")]
+  ∩ X.0 ['temp'] | ∩ order1 ['temp']
+  dKo(눈으로): ['너무 과했어요 — 체온이 높이 올랐고 계속 올라요.', '너무 과했어요 — 체온이 자꾸 높이 오르고 있어요.', '능동 가온을 줄일 스위치를 봅시다.', '능동 가온은 온풍으로 해요.', '과열 징후를 볼 체온 차트를 열게요.', '과열 징후는 화면에 보여요.', '체온이 지금 너무 높고 오르니 물러섭시다.', '체온이 지금 차트에서 너무 높아요.', '다시 너무 높이 오르는 징후를 볼 기록지를 준비합시다.', '다시 너무 높이 오르는 징후는 피부에도 나타나요.']
+
+max sim 0.51 | tagline 속 수치 ['33', '30', '38.5']

@@ -1,0 +1,1664 @@
+=== 0 중심 체온 지속 감시
+{
+ "kind": "slider",
+ "words": [
+  "w-monitor",
+  "w-core",
+  "w-temperature",
+  "w-continuously"
+ ],
+ "cue": "간호사 → 순회간호사: 수술 시작 전, 중심 체온 화면을 처음부터 끝까지 띄워 두자고 가볍게 제안한다.",
+ "scale": [
+  "Can we keep an eye on her temperature?",
+  "Let's keep her core temperature on continuous watch.",
+  "Nobody leaves that temperature screen unwatched."
+ ],
+ "answerAt": 1,
+ "why": "중심 체온은 한 번 재고 끝내는 값이 아니라 흐름을 봐야 해요. 막연히 '한번 봐 줘요'는 언제 볼지 남지 않고, 아무도 화면을 못 떠난다는 말은 다른 일을 막아요. 감시 방법과 위치는 기관 정책을 따라요.",
+ "example": "Let's keep her core temperature on continuous watch.",
+ "exKo": "그녀의 심부 체온을 계속 지켜봅시다."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-core",
+  "w-temperature"
+ ],
+ "word": "core temperature",
+ "ko": "심부 체온",
+ "scenes": [
+  {
+   "who": "간호사 → 순회간호사",
+   "icon": "me",
+   "en": "Let's keep her core temperature on the monitor all case.",
+   "ok": true
+  },
+  {
+   "who": "마취 전 환자에게",
+   "icon": "me",
+   "en": "Your core temperature will be tracked continuously by a probe, so we can catch any downward trend.",
+   "ok": false,
+   "fix": "We'll keep checking your temperature during surgery to make sure you stay warm."
+  },
+  {
+   "who": "마취 기록",
+   "icon": "board",
+   "en": "Core temperature probe in place; reading charted continuously.",
+   "ok": true
+  }
+ ],
+ "why": "의료진끼리는 정확한 임상어가 빠르고 분명해요. 같은 말을 환자에게 풀이 없이 하면 무엇을 하는지 남지 않고 낯설기만 해요. 환자에게는 무엇을 왜 하는지를 쉬운 말로 전해요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-monitor",
+  "w-core",
+  "w-temperature",
+  "w-continuously"
+ ],
+ "who": "간호사 → 순회간호사 · 체온 감시",
+ "icon": "me",
+ "before": [
+  "",
+  "I'll check her temperature once the case is over.",
+  ""
+ ],
+ "options": [
+  "Let's keep the core temperature on the monitor all case.",
+  "I'll check her temperature once the case is over.",
+  "I'll move the temperature probe wherever I like."
+ ],
+ "answer": "Let's keep the core temperature on the monitor all case.",
+ "notes": {
+  "Let's keep the core temperature on the monitor all case.": "수술 내내 화면에 띄워 두자고 해서 하강 추세를 늦지 않게 본다.",
+  "I'll check her temperature once the case is over.": "끝난 뒤에 재면 수술 중에 생긴 하강을 아무도 보지 못한다.",
+  "I'll move the temperature probe wherever I like.": "탐침 위치와 방법은 기관 정책과 제조사 사용 설명을 따르는 일이라 마음대로 정하지 않는다."
+ },
+ "why": "저체온은 수술 중에 서서히 쌓이니 끝난 뒤에 확인하면 늦어요. 감시는 수술 내내 이어지고, 탐침은 정해진 방식대로 써요.",
+ "ko": "수술 내내 심부 체온을 화면에 띄워 둬요"
+}
+=== 1 가온 담요 적용
+{
+ "kind": "slider",
+ "words": [
+  "w-place",
+  "w-forcedair",
+  "w-warmer"
+ ],
+ "cue": "간호사 → 순회간호사: 환자가 막 노출됐고 열이 빠지는 중이다. 담요를 지체 없이 씌워 달라고 청한다.",
+ "scale": [
+  "Could someone place the warmer when free?",
+  "Let's place the forced-air warmer soon.",
+  "Let's place the forced-air warmer now, please."
+ ],
+ "answerAt": 2,
+ "why": "노출된 동안에는 열이 계속 빠져나가요. 준비가 끝났는데 '여유 될 때', '곧'이라고 하면 시작이 미뤄지니, 이럴 때는 '지금'과 정중한 요청이 함께 가야 해요. 설정은 제조사 사용 설명과 기관 정책을 따라요.",
+ "example": "Let's place the forced-air warmer now, please.",
+ "exKo": "지금 강제 온풍식 온풍기를 놓아 주세요."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-blanket",
+  "w-keep"
+ ],
+ "word": "blanket",
+ "ko": "담요",
+ "scenes": [
+  {
+   "who": "간호사 → 순회간호사",
+   "icon": "me",
+   "en": "Let's get the blanket on before we uncover her.",
+   "ok": true
+  },
+  {
+   "who": "마취 기록",
+   "icon": "board",
+   "en": "Forced-air blanket applied; setting checked after start.",
+   "ok": true
+  },
+  {
+   "who": "마취 전 환자에게",
+   "icon": "me",
+   "en": "This blanket delivers forced-air convective warming at a regulated temperature.",
+   "ok": false,
+   "fix": "This warm blanket blows gentle warm air around you so you stay comfortable."
+  }
+ ],
+ "why": "동료에게는 장비의 방식을 정확히 말해도 돼요. 환자에게 같은 말을 풀이 없이 하면 알아듣지 못해요. 환자에게는 무엇이 어떻게 느껴지는지를 쉬운 말로 알려요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-place",
+  "w-forcedair",
+  "w-warmer",
+  "w-blanket"
+ ],
+ "who": "간호사 → 순회간호사 · 가온 담요",
+ "icon": "me",
+ "before": [
+  "",
+  "Let's blow the warmer hose straight onto her chest.",
+  ""
+ ],
+ "options": [
+  "I'll leave the warmer off until she's visibly cold.",
+  "Let's connect the hose to the blanket and place it now.",
+  "Let's blow the warmer hose straight onto her chest."
+ ],
+ "answer": "Let's connect the hose to the blanket and place it now.",
+ "notes": {
+  "I'll leave the warmer off until she's visibly cold.": "추워 보일 때까지 기다리면 이미 열이 많이 빠진 뒤다.",
+  "Let's connect the hose to the blanket and place it now.": "호스는 담요에 연결해 쓰는 것이 제조사 사용 설명의 방식이다.",
+  "Let's blow the warmer hose straight onto her chest.": "호스를 담요 없이 몸에 바로 대면 제조사 사용 설명에 어긋나고 피부 손상 위험이 있다."
+ },
+ "why": "강제공기 가온기는 호스를 전용 담요에 연결해 써요. 호스로 바로 불지 않고, 차가워질 때까지 기다리지도 않아요.",
+ "ko": "호스를 담요에 연결해서 지금 씌워요"
+}
+=== 2 가온 수액 적용
+{
+ "kind": "slider",
+ "words": [
+  "w-fluid",
+  "w-warm",
+  "w-infuse"
+ ],
+ "cue": "간호사 → 순회간호사: 수액 백이 이미 걸려 있고 동료가 바쁘다. 흐름을 끊지 않으면서 가온기를 거치게 해 달라고 가볍게 청한다.",
+ "scale": [
+  "Can we warm this bag before it goes in?",
+  "Let's warm every bag before it goes in.",
+  "Hold this bag until it's through the warmer."
+ ],
+ "answerAt": 0,
+ "why": "동료가 이미 일하는 중이면 '할 수 있을까요?' 같은 가벼운 청이 협조를 받기 쉬워요. 처음부터 '멈춰요'라고 하면 불필요하게 다급해 보여요. 가온기 사용은 제조사 사용 설명과 기관 정책을 따라요.",
+ "example": "Can we warm this bag before it goes in?",
+ "exKo": "이 백을 데운 다음에 넣을 수 있을까요?"
+}
+{
+ "kind": "context",
+ "words": [
+  "w-fluid",
+  "w-warm",
+  "w-infuse"
+ ],
+ "word": "IV fluids",
+ "ko": "정맥 수액",
+ "scenes": [
+  {
+   "who": "마취 전 환자에게",
+   "icon": "me",
+   "en": "Your IV fluids are warmed to prevent core cooling during infusion.",
+   "ok": false,
+   "fix": "The fluid going into your arm is warmed so it won't chill you."
+  },
+  {
+   "who": "간호사 → 순회간호사",
+   "icon": "me",
+   "en": "Let's run the IV fluids through the warmer first.",
+   "ok": true
+  },
+  {
+   "who": "마취 기록",
+   "icon": "board",
+   "en": "IV fluids warmed prior to infusion.",
+   "ok": true
+  }
+ ],
+ "why": "의료진끼리는 목적을 한 줄로 정확히 말해요. 환자에게 같은 말을 풀이 없이 하면 낯설고 어렵게만 들려요. 환자에게는 몸에 무슨 일이 일어나는지를 쉬운 말로 전해요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-fluid",
+  "w-warm",
+  "w-infuse",
+  "w-setup"
+ ],
+ "who": "간호사 → 순회간호사 · 수액 가온",
+ "icon": "me",
+ "before": [
+  "",
+  "The fluids are fine at room temperature, so just hang them.",
+  ""
+ ],
+ "options": [
+  "The fluids are fine at room temperature, so just hang them.",
+  "I'll set the fluid warmer to whatever setting I like.",
+  "Let's run these through the fluid warmer before they go in."
+ ],
+ "answer": "Let's run these through the fluid warmer before they go in.",
+ "notes": {
+  "The fluids are fine at room temperature, so just hang them.": "차가운 수액이 그대로 들어가면 체온이 떨어질 수 있는데 그 점을 건너뛴다.",
+  "I'll set the fluid warmer to whatever setting I like.": "설정은 제조사 사용 설명과 기관 정책을 따라야지 마음대로 정하지 않는다.",
+  "Let's run these through the fluid warmer before they go in.": "가온기를 거쳐 들어가게 해서 차가운 수액이 체온을 끌어내리는 것을 막는다."
+ },
+ "why": "수액을 가온하는 것은 간호사가 제조사 사용 설명과 기관 정책대로 하는 일이에요. 방 온도 그대로 걸지도, 임의 설정으로 쓰지도 않아요.",
+ "ko": "이 수액들은 가온기를 거쳐서 넣어요"
+}
+=== 3 실내 온도 조정
+{
+ "kind": "slider",
+ "words": [
+  "w-raise",
+  "w-temperature",
+  "w-bit"
+ ],
+ "cue": "간호사 → 순회간호사: 환자가 곧 들어온다. 서둘러야 해서 입실 전에 실내 온도를 올려 달라고 분명히 말한다.",
+ "scale": [
+  "Is it okay to nudge the temperature up?",
+  "Could we raise the room temperature a bit?",
+  "Raise the room temperature before she's wheeled in."
+ ],
+ "answerAt": 2,
+ "why": "입실이 코앞이면 올릴지 묻는 말은 때를 놓쳐요. 올려야 할 시점을 분명히 말해야 입실 전에 끝나요. 실내 온도 조절은 기관 정책에 맞춰 해요.",
+ "example": "Raise the room temperature before she's wheeled in.",
+ "exKo": "그녀가 들어오기 전에 실내 온도를 올려 주세요."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-temperature",
+  "w-raise"
+ ],
+ "word": "room temperature",
+ "ko": "실내 온도",
+ "scenes": [
+  {
+   "who": "마취 전 환자에게",
+   "icon": "me",
+   "en": "The room temperature is raised to minimize convective heat loss from your exposed skin.",
+   "ok": false,
+   "fix": "We're warming the room a little so you don't get chilled."
+  },
+  {
+   "who": "간호사 → 순회간호사",
+   "icon": "me",
+   "en": "Can we raise the room temperature before she comes in?",
+   "ok": true
+  },
+  {
+   "who": "수술 기록",
+   "icon": "board",
+   "en": "Room temperature raised before patient entry.",
+   "ok": true
+  }
+ ],
+ "why": "동료에게는 이유까지 한 줄로 말해도 알아들어요. 환자에게 같은 말을 풀이 없이 하면 무슨 뜻인지 남지 않아요. 환자에게는 왜 방이 따뜻한지를 쉬운 말로 알려요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-raise",
+  "w-temperature",
+  "w-bit"
+ ],
+ "who": "간호사 → 순회간호사 · 실내 온도",
+ "icon": "me",
+ "before": [
+  "",
+  "The room feels fine to us, so I'll leave it as is.",
+  ""
+ ],
+ "options": [
+  "I'll turn the thermostat way up and walk away.",
+  "Let's warm the room before she comes in, even if we feel fine.",
+  "The room feels fine to us, so I'll leave it as is."
+ ],
+ "answer": "Let's warm the room before she comes in, even if we feel fine.",
+ "notes": {
+  "I'll turn the thermostat way up and walk away.": "온도를 확인하지 않고 올리기만 하면 너무 올라갈 수 있다.",
+  "Let's warm the room before she comes in, even if we feel fine.": "직원이 괜찮아도 노출된 환자는 열을 잃으니 입실 전에 올린다.",
+  "The room feels fine to us, so I'll leave it as is.": "직원의 느낌을 기준으로 삼아서 노출될 환자의 열손실을 놓친다."
+ },
+ "why": "수술복을 입은 직원이 느끼는 온도와 노출될 환자가 잃는 열은 달라요. 올린 뒤에는 확인도 하고, 정책에 맞춰 조절해요.",
+ "ko": "우리가 괜찮아도 환자가 오기 전에 방을 데워요"
+}
+=== 4 노출 최소화
+{
+ "kind": "slider",
+ "words": [
+  "w-cover",
+  "w-site",
+  "w-minimize",
+  "w-exposure"
+ ],
+ "cue": "간호사 → 스크럽테크: 멸균 준비가 한창이다. 덮을 범위를 짚으면서도 수술 부위는 건드리지 않는다.",
+ "scale": [
+  "Can we cover her a little more?",
+  "Let's cover everything except the surgical site.",
+  "Nothing stays uncovered but the site itself."
+ ],
+ "answerAt": 1,
+ "why": "덮을 범위를 '수술 부위만 빼고'처럼 짚어 주면 같은 곳을 보고 일해요. 막연히 '조금 더'는 어디까지인지 남지 않아요. 수술 부위의 소독과 드레이프는 수술팀 절차를 따라요.",
+ "example": "Let's cover everything except the surgical site.",
+ "exKo": "수술 부위만 빼고 모두 덮읍시다."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-cover",
+  "w-site"
+ ],
+ "word": "covered",
+ "ko": "덮여 있는",
+ "scenes": [
+  {
+   "who": "간호사 → 스크럽테크",
+   "icon": "me",
+   "en": "Let's keep her covered except for the site.",
+   "ok": true
+  },
+  {
+   "who": "마취 전 환자에게",
+   "icon": "me",
+   "en": "Your torso will remain covered except the prep site to limit evaporative and convective loss.",
+   "ok": false,
+   "fix": "We'll keep you covered with warm blankets except where the surgeon works."
+  },
+  {
+   "who": "수술 기록",
+   "icon": "board",
+   "en": "Patient covered except surgical site; warm blankets added.",
+   "ok": true
+  }
+ ],
+ "why": "동료와는 장비와 부위를 짧게 말해도 돼요. 환자에게 같은 말을 풀이 없이 하면 어렵고 부담스럽게 들려요. 환자에게는 무엇으로 덮는지를 쉬운 말로 전해요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-cover",
+  "w-site",
+  "w-exposure"
+ ],
+ "who": "간호사 → 스크럽테크 · 노출 줄이기",
+ "icon": "me",
+ "before": [
+  "",
+  "She'll be fine uncovered until the surgeon is ready.",
+  ""
+ ],
+ "options": [
+  "She'll be fine uncovered until the surgeon is ready.",
+  "I'll drape the surgical site myself to keep her warm.",
+  "Let's keep her covered until the surgeon actually needs the site."
+ ],
+ "answer": "Let's keep her covered until the surgeon actually needs the site.",
+ "notes": {
+  "She'll be fine uncovered until the surgeon is ready.": "집도 시작 전 대기 시간에 열이 빠지는 것을 놓친다.",
+  "I'll drape the surgical site myself to keep her warm.": "수술 부위의 드레이프는 수술팀의 멸균 절차를 따르는 일이다.",
+  "Let's keep her covered until the surgeon actually needs the site.": "필요할 때까지 덮어 두어 노출 시간을 줄인다."
+ },
+ "why": "노출된 시간이 길수록 열이 많이 빠져요. 필요할 때까지 덮어 두되, 수술 부위의 멸균 처리는 수술팀 절차대로 해요.",
+ "ko": "집도의가 부위를 필요로 할 때까지 덮어 둬요"
+}
+=== 5 입실 기저 체온 확인
+{
+ "kind": "slider",
+ "words": [
+  "w-check",
+  "w-temperature",
+  "w-warm",
+  "w-blanket"
+ ],
+ "cue": "환자: \"I've been freezing in this waiting room — is my temperature okay?\" 간호사가 재 보기 전이라 결과를 단정하지 않고, 해 줄 일을 쉬운 말로 알려 준다.",
+ "scale": [
+  "Let me check your temperature, then warm you up.",
+  "Your temperature is fine, so you'll stay warm all day.",
+  "I promise you won't feel cold again today."
+ ],
+ "answerAt": 0,
+ "why": "재기 전에는 괜찮다고 말하지 말고, 지금 무엇을 할지를 쉬운 말로 알려요. 하루 종일 따뜻할 거라거나 다시는 춥지 않을 거라는 말은 간호사가 지킬 수 없는 약속이에요.",
+ "example": "Let me check your temperature, then warm you up.",
+ "exKo": "체온을 재 보고 따뜻하게 해 드릴게요."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-temperature",
+  "w-check"
+ ],
+ "word": "temperature",
+ "ko": "체온",
+ "scenes": [
+  {
+   "who": "간호사 → 수술 전 환자",
+   "icon": "me",
+   "en": "Let me check your temperature before we go in.",
+   "ok": true
+  },
+  {
+   "who": "수술 전 기록",
+   "icon": "board",
+   "en": "Temperature checked on arrival to pre-op; warm blanket given.",
+   "ok": true
+  },
+  {
+   "who": "간호사 → 수술 전 환자",
+   "icon": "me",
+   "en": "Your core temperature is below the normothermic range, so active warming is indicated.",
+   "ok": false,
+   "fix": "You're a little chilly, so we'll warm you up before surgery."
+  }
+ ],
+ "why": "환자에게 '정상체온 범위', '능동 가온'처럼 풀지 않은 임상어를 쓰면 춥다는 걱정에 답이 되지 않아요. 환자에게는 지금 몸이 어떻고 무엇을 해 주는지를 쉬운 말로 알려요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-warm",
+  "w-blanket",
+  "w-stay",
+  "w-close"
+ ],
+ "who": "간호사 → 수술 전 환자 · 추위 호소",
+ "icon": "me",
+ "before": [
+  "",
+  "Honey, don't worry, you'll be warm as toast.",
+  ""
+ ],
+ "options": [
+  "I'll bring you a warm blanket and stay close.",
+  "Your temperature is normal, so you shouldn't feel cold.",
+  "Honey, don't worry, you'll be warm as toast."
+ ],
+ "answer": "I'll bring you a warm blanket and stay close.",
+ "notes": {
+  "I'll bring you a warm blanket and stay close.": "쉬운 말로 해 줄 일을 알리고 곁에 있겠다고 해서 존중하며 안심시킨다.",
+  "Your temperature is normal, so you shouldn't feel cold.": "아직 재지 않았는데 정상이라 말하고, 환자가 춥다는 느낌을 부정한다.",
+  "Honey, don't worry, you'll be warm as toast.": "성인 환자를 아이처럼 부르고 보장할 수 없는 결과를 약속한다."
+ },
+ "why": "환자가 춥다고 하면 느낌을 받아들이고 해 줄 일을 알려요. 노인이나 성인을 아이처럼 부르거나, 재기 전에 정상이라고 말하거나, 결과를 보장하지 않아요.",
+ "ko": "따뜻한 담요를 가져다드리고 곁에 있을게요"
+}
+=== 6 장시간 수술 저체온 위험
+{
+ "kind": "slider",
+ "words": [
+  "w-trendv",
+  "w-temperature",
+  "w-every"
+ ],
+ "cue": "간호사 → 순회간호사: 긴 수술이 예상된다. 시작 전에 체온을 정해진 일정으로 재서 추세를 보자고 제안한다.",
+ "scale": [
+  "Let's keep an eye on her temperature at times.",
+  "Let's keep track of her temperature through the case.",
+  "Let's trend her temperature on a regular schedule."
+ ],
+ "answerAt": 2,
+ "why": "수술이 길어질수록 열손실이 쌓여요. '가끔'이나 '수술 중에'는 언제 재는지가 남지 않고, 정해진 일정으로 재면 추세가 보여요. 간격은 기관 정책을 따라요.",
+ "example": "Let's trend her temperature on a regular schedule.",
+ "exKo": "정해진 일정으로 체온 추이를 봅시다."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-hypothermia"
+ ],
+ "word": "hypothermia",
+ "ko": "저체온증",
+ "scenes": [
+  {
+   "who": "간호사 → 순회간호사",
+   "icon": "me",
+   "en": "Long case today, so let's stay ahead of hypothermia.",
+   "ok": true
+  },
+  {
+   "who": "마취 전 환자에게",
+   "icon": "me",
+   "en": "Given the case length, you are at increased risk for perioperative hypothermia.",
+   "ok": false,
+   "fix": "Surgery can make you lose body heat, so we'll work to keep you warm throughout."
+  },
+  {
+   "who": "수술 기록",
+   "icon": "board",
+   "en": "Patient at risk for hypothermia; warming measures in place.",
+   "ok": true
+  }
+ ],
+ "why": "의료진끼리는 정확한 진단명이 빠르고 분명해요. 환자에게 풀이 없이 쓰면 겁만 나고 무엇을 해 주는지는 남지 않아요. 환자에게는 이유와 해 줄 일을 쉬운 말로 전해요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-trendv",
+  "w-temperature",
+  "w-every"
+ ],
+ "who": "간호사 → 순회간호사 · 체온 추이",
+ "icon": "me",
+ "before": [
+  "",
+  "I'll check her temperature once at the start and see.",
+  ""
+ ],
+ "options": [
+  "I'll check her temperature once at the start and see.",
+  "I'll check her temperature when she starts shivering.",
+  "I'll trend her temperature on a regular schedule."
+ ],
+ "answer": "I'll trend her temperature on a regular schedule.",
+ "notes": {
+  "I'll check her temperature once at the start and see.": "한 번만 재면 수술이 길어질수록 변하는 값을 놓친다.",
+  "I'll check her temperature when she starts shivering.": "마취 중에는 떨림이 나타나지 않을 수 있어서 떨릴 때까지 기다리면 늦다.",
+  "I'll trend her temperature on a regular schedule.": "정해진 일정으로 재서 하강 추세를 빨리 알아챈다."
+ },
+ "why": "저체온은 정해진 일정으로 재야 추세가 보여요. 처음에 한 번만 재거나, 마취된 환자가 떨기 시작할 때를 기다리지 않아요.",
+ "ko": "정해진 일정으로 체온 추이를 봐요"
+}
+=== 7 세척액 가온
+{
+ "kind": "slider",
+ "words": [
+  "w-irrigation",
+  "w-warm",
+  "w-bottle",
+  "w-first"
+ ],
+ "cue": "간호사 → 스크럽테크: 스크럽테크가 세척액 병을 들고 있다. 이미 데웠는지 흐름을 끊지 않고 가볍게 묻는다.",
+ "scale": [
+  "Are the irrigation bottles warmed already?",
+  "Please warm the irrigation bottles before use.",
+  "Warm every bottle before it touches the field."
+ ],
+ "answerAt": 0,
+ "why": "상대가 이미 병을 다루는 중이면 '이미 데웠나요?'가 부담이 적고 확인도 남아요. 처음부터 지시하듯 말하면 하던 일을 끊어요. 가온 방법은 기관 정책과 제조사 사용 설명을 따라요.",
+ "example": "Are the irrigation bottles warmed already?",
+ "exKo": "세척액 병은 이미 데워졌나요?"
+}
+{
+ "kind": "context",
+ "words": [
+  "w-irrigation",
+  "w-warm"
+ ],
+ "word": "irrigation",
+ "ko": "세척액",
+ "scenes": [
+  {
+   "who": "간호사 → 스크럽테크",
+   "icon": "me",
+   "en": "Let's warm the irrigation before the surgeon asks for it.",
+   "ok": true
+  },
+  {
+   "who": "수술 기록",
+   "icon": "board",
+   "en": "Irrigation fluid warmed before use.",
+   "ok": true
+  },
+  {
+   "who": "보호자에게",
+   "icon": "me",
+   "en": "Warmed irrigation is used to prevent intracavitary cooling.",
+   "ok": false,
+   "fix": "We rinse the area with fluid that's been warmed, so it won't chill her."
+  }
+ ],
+ "why": "동료와는 장비와 목적을 짧게 말해도 돼요. 보호자에게 같은 말을 풀이 없이 하면 무슨 뜻인지 남지 않아요. 보호자에게는 무엇을 왜 하는지를 쉬운 말로 전해요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-irrigation",
+  "w-warm",
+  "w-bottle",
+  "w-ready"
+ ],
+ "who": "간호사 → 스크럽테크 · 세척액 가온",
+ "icon": "me",
+ "before": [
+  "",
+  "Irrigation bottles are fine straight from storage.",
+  ""
+ ],
+ "options": [
+  "Let's warm the irrigation bottles before the surgeon needs them.",
+  "I'll heat the bottles as hot as the warmer allows.",
+  "Irrigation bottles are fine straight from storage."
+ ],
+ "answer": "Let's warm the irrigation bottles before the surgeon needs them.",
+ "notes": {
+  "Let's warm the irrigation bottles before the surgeon needs them.": "쓰기 전에 데워 두어 차가운 세척액이 체강을 식히는 것을 막는다.",
+  "I'll heat the bottles as hot as the warmer allows.": "가온 온도는 기관 정책과 제조사 사용 설명을 따르고 무조건 높게 하지 않는다.",
+  "Irrigation bottles are fine straight from storage.": "차가운 세척액이 체강에 닿아 체온을 떨어뜨릴 수 있다."
+ },
+ "why": "세척액을 데워 두는 것은 쓰기 전에 하는 준비예요. 차가운 채로 쓰지 않고, 온도도 정책과 사용 설명대로 해요.",
+ "ko": "집도의가 쓰기 전에 세척액 병을 데워요"
+}
+=== 8 소아 저체온 취약
+{
+ "kind": "slider",
+ "words": [
+  "w-warm",
+  "w-early",
+  "w-child"
+ ],
+ "cue": "간호사 → 소아 간호사: 소아 간호사가 아이를 안심시키고 있다. 환자가 작아 열을 빨리 잃으니 시작 전부터 가온하자고 제안한다.",
+ "scale": [
+  "Maybe we could warm the room a little?",
+  "Let's start warming her early, before we begin.",
+  "We have to start warming her this very second."
+ ],
+ "answerAt": 1,
+ "why": "아이는 열을 빨리 잃으니 일찍 시작하자고 때를 짚으면 좋아요. 막연히 '해 볼까요'는 시작 시점이 남지 않고, '당장'은 안심시키는 중인 상대에게 부담을 줘요.",
+ "example": "Let's start warming her early, before we begin.",
+ "exKo": "시작하기 전부터 일찍 가온을 시작합시다."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-warm",
+  "w-child"
+ ],
+ "word": "warm",
+ "ko": "따뜻하게 하다",
+ "scenes": [
+  {
+   "who": "아이에게",
+   "icon": "me",
+   "en": "Your core will lose heat fast, so we'll warm you with forced air.",
+   "ok": false,
+   "fix": "We'll tuck you in a warm blanket so you stay cozy."
+  },
+  {
+   "who": "간호사 → 소아 간호사",
+   "icon": "me",
+   "en": "Let's warm the room before she comes in, since she's small.",
+   "ok": true
+  },
+  {
+   "who": "수술 기록",
+   "icon": "board",
+   "en": "Room and blankets warm before arrival; active warming ready.",
+   "ok": true
+  }
+ ],
+ "why": "동료와는 이유를 짧게 말해도 통해요. 아이에게 '심부'나 '강제 공기' 같은 말을 쓰면 알아듣지 못해요. 아이에게는 무슨 일이 일어나는지를 쉽고 부드러운 말로 해요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-warm",
+  "w-early",
+  "w-child",
+  "w-use"
+ ],
+ "who": "간호사 → 소아 간호사 · 소아 가온",
+ "icon": "me",
+ "before": [
+  "",
+  "She'll warm up on her own once surgery starts.",
+  ""
+ ],
+ "options": [
+  "She'll warm up on her own once surgery starts.",
+  "Let's warm the room and start active warming early.",
+  "I'll use the adult-size warmer cover for her."
+ ],
+ "answer": "Let's warm the room and start active warming early.",
+ "notes": {
+  "She'll warm up on her own once surgery starts.": "수술이 시작되면 열은 더 빠져서 저절로 따뜻해지지 않는다.",
+  "Let's warm the room and start active warming early.": "작은 아이는 열을 빨리 잃으니 일찍부터 장비로 데운다.",
+  "I'll use the adult-size warmer cover for her.": "가온 담요는 제조사 사용 설명에 맞는 크기를 써야 한다."
+ },
+ "why": "아이는 몸이 작아 열을 빨리 잃어요. 일찍부터 장비로 가온하고, 장비는 아이에게 맞는 크기를 써요.",
+ "ko": "방을 데우고 일찍부터 능동 가온을 시작해요"
+}
+=== 9 노인 열손실 대비
+{
+ "kind": "slider",
+ "words": [
+  "w-warm",
+  "w-induction",
+  "w-early"
+ ],
+ "cue": "간호사 → 순회간호사: 노인 환자의 마취 유도가 곧 시작되는데 아직 가온이 시작되지 않았다. 지금 바로 시작하겠다고 말한다.",
+ "scale": [
+  "Maybe we can pre-warm him if there's time?",
+  "Let's plan on pre-warming him before induction.",
+  "I'm starting to pre-warm him now, before induction."
+ ],
+ "answerAt": 2,
+ "why": "유도가 코앞이면 '시간이 되면'이나 '계획하자'는 이미 늦어요. 지금 시작한다고 분명히 말하고 바로 해야 해요. 가온은 노인 환자에게 일찍 시작하는 것이 원칙이에요.",
+ "example": "I'm starting to pre-warm him now, before induction.",
+ "exKo": "유도 전에 지금 바로 미리 가온을 시작할게요."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-warm",
+  "w-induction"
+ ],
+ "word": "pre-warm",
+ "ko": "미리 가온하다",
+ "scenes": [
+  {
+   "who": "간호사 → 순회간호사",
+   "icon": "me",
+   "en": "Let's pre-warm him before we start induction.",
+   "ok": true
+  },
+  {
+   "who": "마취 전 환자에게",
+   "icon": "me",
+   "en": "We'll pre-warm you to blunt redistribution hypothermia.",
+   "ok": false,
+   "fix": "We'll warm you with a blanket first so you stay comfortable once you're asleep."
+  },
+  {
+   "who": "마취 기록",
+   "icon": "board",
+   "en": "Pre-warm started on arrival to the room.",
+   "ok": true
+  }
+ ],
+ "why": "동료에게는 목적이 담긴 짧은 말이 빠르고 분명해요. 환자에게 같은 말을 풀이 없이 하면 알아듣지 못해요. 환자에게는 무엇을 해 주는지를 쉬운 말로 알려요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-warm",
+  "w-keep",
+  "w-active",
+  "w-throughout"
+ ],
+ "who": "간호사 → 순회간호사 · 노인 가온",
+ "icon": "me",
+ "before": [
+  "",
+  "I'll stop the warming once he's asleep.",
+  ""
+ ],
+ "options": [
+  "He's under blankets already, so no warming is needed.",
+  "I'll stop the warming once he's asleep.",
+  "I'll keep active warming on throughout, starting before induction."
+ ],
+ "answer": "I'll keep active warming on throughout, starting before induction.",
+ "notes": {
+  "He's under blankets already, so no warming is needed.": "담요만으로는 능동 가온이 필요한지 판단할 수 없다.",
+  "I'll stop the warming once he's asleep.": "마취된 뒤에도 열은 계속 빠지는데 가온을 끊는다.",
+  "I'll keep active warming on throughout, starting before induction.": "유도 전에 시작해 수술 내내 켜 둬서 가온이 끊기지 않는다."
+ },
+ "why": "노인 환자는 열을 빨리 잃어요. 가온은 일찍 시작해서 끊지 않고 이어 가요.",
+ "ko": "유도 전부터 시작해 내내 능동 가온을 켜 둬요"
+}
+=== 10 대량 수혈 저체온
+{
+ "kind": "slider",
+ "words": [
+  "w-blood",
+  "w-warmer",
+  "w-run"
+ ],
+ "cue": "간호사 → 마취과 의사: 대량 수혈이 시작되는 순간이다. 가온기를 거치게 하는지 질문으로 확인한다.",
+ "scale": [
+  "Are we running the blood through the warmer?",
+  "I'm running the blood through the warmer now.",
+  "I'm running every unit through the warmer, no exceptions."
+ ],
+ "answerAt": 0,
+ "why": "수혈이 시작될 때 마취과와 같은 것을 확인해 두면 빠뜨리지 않아요. 혈액제제를 쓸지와 속도는 마취과가 정하고, 간호사는 가온기를 거치게 하는 일을 제조사 사용 설명과 기관 정책대로 해요.",
+ "example": "Are we running the blood through the warmer?",
+ "exKo": "혈액을 가온기에 거치고 있나요?"
+}
+{
+ "kind": "context",
+ "words": [
+  "w-blood",
+  "w-warmer"
+ ],
+ "word": "blood",
+ "ko": "혈액",
+ "scenes": [
+  {
+   "who": "간호사 → 마취과 의사",
+   "icon": "me",
+   "en": "I'll run the blood through the warmer before it goes in.",
+   "ok": true
+  },
+  {
+   "who": "마취 기록",
+   "icon": "board",
+   "en": "Blood warmed via blood warmer; units logged.",
+   "ok": true
+  },
+  {
+   "who": "보호자에게",
+   "icon": "me",
+   "en": "The blood is warmed to prevent transfusion-associated hypothermia.",
+   "ok": false,
+   "fix": "We warm the blood first so it doesn't chill her."
+  }
+ ],
+ "why": "의료진끼리는 목적을 정확히 한 줄로 말해요. 보호자에게 같은 말을 풀이 없이 하면 무슨 뜻인지 남지 않아요. 보호자에게는 왜 하는지를 쉬운 말로 전해요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-blood",
+  "w-warmer",
+  "w-run",
+  "w-keep"
+ ],
+ "who": "간호사 → 마취과 의사 · 수혈 가온",
+ "icon": "me",
+ "before": [
+  "",
+  "I'll hang the units straight from the cooler to save time.",
+  ""
+ ],
+ "options": [
+  "I'll run each unit through the blood warmer before it goes in.",
+  "I'll hang the units straight from the cooler to save time.",
+  "I'll order more units and hang them as they come."
+ ],
+ "answer": "I'll run each unit through the blood warmer before it goes in.",
+ "notes": {
+  "I'll run each unit through the blood warmer before it goes in.": "가온기를 거쳐 차가운 혈액이 체온을 끌어내리는 것을 막는다.",
+  "I'll hang the units straight from the cooler to save time.": "시간을 아끼려고 차가운 혈액을 그대로 넣어 체온이 떨어질 수 있다.",
+  "I'll order more units and hang them as they come.": "혈액제제를 요청하고 쓸지 정하는 것은 마취과와 의사의 결정이다."
+ },
+ "why": "가온기를 거치게 하는 것은 간호사의 일이에요. 혈액제제를 더 쓸지는 마취과가 정하니 간호사가 임의로 하지 않아요.",
+ "ko": "혈액은 가온기를 거친 뒤에 넣어요"
+}
+=== 11 체온 하강 추세 보고
+{
+ "kind": "slider",
+ "words": [
+  "w-temperature",
+  "w-trend",
+  "w-down",
+  "w-escalate"
+ ],
+ "cue": "간호사 → 순회간호사: 체온이 내려가는 추세다. 수치를 알리고 가온을 강화하는 중이라고 짧게 말한다.",
+ "scale": [
+  "Her temp is a little low, just FYI.",
+  "Her temp is trending down — I'm escalating warming.",
+  "Her temp is crashing, drop everything now!"
+ ],
+ "answerAt": 1,
+ "why": "추세와 취한 조치를 함께 말하면 짧아도 상대가 무엇을 도울지 알아요. '조금 낮아요'는 추세가 빠지고, '떨어지고 있다, 다 멈춰요'는 필요 이상으로 놀라게 해요.",
+ "example": "Her temp is trending down — I'm escalating warming.",
+ "exKo": "체온이 내려가는 추세예요 — 가온을 강화하고 있어요."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-trend",
+  "w-temperature",
+  "w-down"
+ ],
+ "word": "trending",
+ "ko": "추세를 보이는",
+ "scenes": [
+  {
+   "who": "보호자에게",
+   "icon": "me",
+   "en": "Her core temperature is trending downward and we are escalating thermal support.",
+   "ok": false,
+   "fix": "Her temperature is dropping a little, so we're adding more warming."
+  },
+  {
+   "who": "간호사 → 순회간호사",
+   "icon": "me",
+   "en": "Her temp is trending down — I'm adding warming.",
+   "ok": true
+  },
+  {
+   "who": "마취 기록",
+   "icon": "board",
+   "en": "Temp trending down; warming measures escalated.",
+   "ok": true
+  }
+ ],
+ "why": "동료와는 '추세'처럼 짧은 임상어가 빠르고 정확해요. 보호자에게 같은 말을 풀이 없이 하면 차갑고 어렵게 들려요. 보호자에게는 무슨 일이고 무엇을 하는지를 쉬운 말로 전해요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-temperature",
+  "w-escalate",
+  "w-reassess",
+  "w-stabilize"
+ ],
+ "who": "간호사 → 순회간호사 · 하강 추세",
+ "icon": "me",
+ "before": [
+  "",
+  "I'll let it ride and recheck at the end of the case.",
+  ""
+ ],
+ "options": [
+  "I'll turn the warmer off so it can settle.",
+  "Let's escalate warming and reassess soon.",
+  "I'll let it ride and recheck at the end of the case."
+ ],
+ "answer": "Let's escalate warming and reassess soon.",
+ "notes": {
+  "I'll turn the warmer off so it can settle.": "하강 추세에 가온을 끄면 체온이 더 내려간다.",
+  "Let's escalate warming and reassess soon.": "내려가는 추세에 가온을 강화하고 곧 다시 평가하는 순서다.",
+  "I'll let it ride and recheck at the end of the case.": "수술이 끝날 때까지 두면 하강이 이어져도 아무도 대응하지 않는다."
+ },
+ "why": "내려가는 추세는 두고 보지 않고 가온을 강화하며 다시 평가해요. 가온을 끄거나 수술이 끝날 때까지 미루지 않아요.",
+ "ko": "가온을 강화하고 곧 다시 평가해요"
+}
+=== 12 마취 열재분포 대비
+{
+ "kind": "slider",
+ "words": [
+  "w-warm",
+  "w-induction",
+  "w-redistribute"
+ ],
+ "cue": "간호사 → 마취과 의사: 마취 유도가 곧 시작된다. 사전 가온은 간호사가 맡은 일이니, 지금 시작한다고 알린다.",
+ "scale": [
+  "Would it be okay to warm her before induction?",
+  "Can we hold a moment and pre-warm her first?",
+  "I'm starting her pre-warming now, before induction."
+ ],
+ "answerAt": 2,
+ "why": "사전 가온은 가온 장비를 다루는 간호사의 일이니 시작한다고 알리면 돼요. 유도 시점을 정하거나 멈추는 것은 마취과의 판단이라 간호사가 청하는 말보다 하겠다는 말로 알려요.",
+ "example": "I'm starting her pre-warming now, before induction.",
+ "exKo": "유도 전에 지금 그녀의 사전 가온을 시작할게요."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-induction",
+  "w-warm"
+ ],
+ "word": "induction",
+ "ko": "마취 유도",
+ "scenes": [
+  {
+   "who": "간호사 → 마취과 의사",
+   "icon": "me",
+   "en": "I'll have her pre-warmed before induction.",
+   "ok": true
+  },
+  {
+   "who": "마취 기록",
+   "icon": "board",
+   "en": "Pre-warming completed prior to induction.",
+   "ok": true
+  },
+  {
+   "who": "마취 전 환자에게",
+   "icon": "me",
+   "en": "Heat redistributes after induction, so we pre-warm to blunt the initial drop.",
+   "ok": false,
+   "fix": "We'll warm you first, because getting sleepy can make you feel chilled."
+  }
+ ],
+ "why": "마취과와는 '유도' 같은 임상어로 짧게 말해도 정확해요. 환자에게 같은 말을 풀이 없이 하면 열이 어떻게 재분포되는지 알 수 없어요. 환자에게는 몸이 어떻게 느끼는지를 쉬운 말로 전해요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-warm",
+  "w-induction",
+  "w-redistribute",
+  "w-initial"
+ ],
+ "who": "간호사 → 마취과 의사 · 사전 가온",
+ "icon": "me",
+ "before": [
+  "",
+  "We can warm her after induction once she's asleep.",
+  ""
+ ],
+ "options": [
+  "I'll start warming her now, before induction.",
+  "We can warm her after induction once she's asleep.",
+  "I'll warm her only if the monitor shows a drop."
+ ],
+ "answer": "I'll start warming her now, before induction.",
+ "notes": {
+  "I'll start warming her now, before induction.": "유도 전에 시작해 유도 직후의 열 재분포로 생기는 하강을 줄인다.",
+  "We can warm her after induction once she's asleep.": "유도 직후에 열이 재분포되어 떨어지는데 그 전에 준비하지 못한다.",
+  "I'll warm her only if the monitor shows a drop.": "하강이 보인 뒤에는 이미 열이 빠졌으니 시작이 늦다."
+ },
+ "why": "유도 직후에는 몸속 열이 바깥쪽으로 옮겨 가요. 그래서 가온을 유도 전부터 시작해 두면 처음의 하강이 줄어요.",
+ "ko": "유도 전에 지금 그녀를 데우기 시작해요"
+}
+=== 13 개복 노출 열손실
+{
+ "kind": "slider",
+ "words": [
+  "w-cover",
+  "w-exposed",
+  "w-area"
+ ],
+ "cue": "간호사 → 순회간호사: 복부가 열려 있는 동안이다. 수술팀이 일하는 중이라 흐름을 끊지 않고 덮을 수 있는 곳을 가볍게 제안한다.",
+ "scale": [
+  "Can we cover what's not needed?",
+  "Let's cover every area we can, right now.",
+  "Cover everything now or she'll keep losing heat."
+ ],
+ "answerAt": 0,
+ "why": "수술팀이 일하는 중에는 '필요 없는 곳을 덮을 수 있을까요?'가 흐름을 끊지 않아요. 열린 복부는 열이 빠지는 주된 곳이라, 수술에 필요하지 않은 곳은 덮어 둬요.",
+ "example": "Can we cover what's not needed?",
+ "exKo": "필요 없는 곳은 덮을 수 있을까요?"
+}
+{
+ "kind": "context",
+ "words": [
+  "w-exposed",
+  "w-cover"
+ ],
+ "word": "exposed",
+ "ko": "노출된",
+ "scenes": [
+  {
+   "who": "간호사 → 순회간호사",
+   "icon": "me",
+   "en": "Let's cover the exposed areas we can.",
+   "ok": true
+  },
+  {
+   "who": "보호자에게",
+   "icon": "me",
+   "en": "Her exposed abdominal contents drive evaporative and convective heat loss.",
+   "ok": false,
+   "fix": "Her belly is open for the surgery, so we're covering and warming her to keep her from getting cold."
+  },
+  {
+   "who": "수술 기록",
+   "icon": "board",
+   "en": "Exposed areas covered; forced-air warmer on.",
+   "ok": true
+  }
+ ],
+ "why": "동료와는 부위를 정확히 짚어 말해도 돼요. 보호자에게 같은 말을 풀이 없이 하면 무섭게만 들려요. 보호자에게는 왜 덮고 데우는지를 쉬운 말로 전해요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-cover",
+  "w-abdomen",
+  "w-area",
+  "w-maximize"
+ ],
+ "who": "간호사 → 순회간호사 · 개복 열손실",
+ "icon": "me",
+ "before": [
+  "",
+  "The abdomen is open, so there's nothing left to cover.",
+  ""
+ ],
+ "options": [
+  "I'll set the warmer as high as it goes and leave it.",
+  "The abdomen is open, so there's nothing left to cover.",
+  "Let's cover every area we can and keep the warmer on."
+ ],
+ "answer": "Let's cover every area we can and keep the warmer on.",
+ "notes": {
+  "I'll set the warmer as high as it goes and leave it.": "설정은 제조사 사용 설명과 기관 정책을 따라야 하고 설정 뒤에도 확인한다.",
+  "The abdomen is open, so there's nothing left to cover.": "복부 말고도 덮을 곳이 있는데 이미 끝났다고 여긴다.",
+  "Let's cover every area we can and keep the warmer on.": "덮을 수 있는 곳을 덮고 가온도 이어 열손실을 줄인다."
+ },
+ "why": "열린 복부로는 열이 많이 빠져요. 복부 밖에서 덮을 수 있는 곳은 덮고, 가온기는 사용 설명대로 설정하고 확인해요.",
+ "ko": "덮을 수 있는 곳을 모두 덮고 가온기를 켜 둬요"
+}
+=== 14 목표 정상체온 유지
+{
+ "kind": "slider",
+ "words": [
+  "w-target",
+  "w-keep",
+  "w-normothermia"
+ ],
+ "cue": "간호사 → 순회간호사: 수술 시작 전, 팀과 체온 목표를 공유한다. 목표를 분명히 말하되 팀을 몰아붙이지 않는다.",
+ "scale": [
+  "Maybe we should try to keep her warm?",
+  "Let's aim to keep her normothermic all case.",
+  "Any dip below target gets fixed on the spot."
+ ],
+ "answerAt": 1,
+ "why": "목표를 '정상체온을 수술 내내'처럼 분명히 말하면 팀이 같은 기준을 봐요. '따뜻하게 해 볼까요'는 기준이 남지 않고, 벗어나는 즉시 처리한다는 말은 팀을 몰아붙여요. 목표 값은 기관 정책을 따라요.",
+ "example": "Let's aim to keep her normothermic all case.",
+ "exKo": "수술 내내 정상체온을 유지하는 걸 목표로 합시다."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-target"
+ ],
+ "word": "target",
+ "ko": "목표치",
+ "scenes": [
+  {
+   "who": "마취 전 환자에게",
+   "icon": "me",
+   "en": "Your temperature target is to remain above the hypothermia threshold throughout.",
+   "ok": false,
+   "fix": "We'll work to keep you warm throughout surgery."
+  },
+  {
+   "who": "간호사 → 순회간호사",
+   "icon": "me",
+   "en": "Our temperature target is the same for every case.",
+   "ok": true
+  },
+  {
+   "who": "마취 기록",
+   "icon": "board",
+   "en": "Temperature target set; normothermia maintained.",
+   "ok": true
+  }
+ ],
+ "why": "동료와는 '목표치'를 한 줄로 말해도 통해요. 환자에게 같은 말을 풀이 없이 하면 기준이 무엇인지 알 수 없어요. 환자에게는 우리가 무엇을 하려는지를 쉬운 말로 알려요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-target",
+  "w-keep",
+  "w-normothermia",
+  "w-hit"
+ ],
+ "who": "간호사 → 순회간호사 · 체온 목표",
+ "icon": "me",
+ "before": [
+  "",
+  "A little drop is fine; we'll aim for normal later.",
+  ""
+ ],
+ "options": [
+  "A little drop is fine; we'll aim for normal later.",
+  "Let's set the target now and keep warming all case.",
+  "I'll pick a target on my own and chart it."
+ ],
+ "answer": "Let's set the target now and keep warming all case.",
+ "notes": {
+  "A little drop is fine; we'll aim for normal later.": "내려가도 괜찮다고 하면 하강을 일찍 알아채는 일이 늦어진다.",
+  "Let's set the target now and keep warming all case.": "목표를 먼저 정하고 가온을 끊지 않아 수술 내내 같은 기준을 본다.",
+  "I'll pick a target on my own and chart it.": "목표는 팀과 기관 정책에 맞춰 정하지 혼자 정하지 않는다."
+ },
+ "why": "목표는 시작 전에 팀이 함께 정해야 같은 기준을 봐요. 조금 떨어져도 된다고 두지 않고, 가온은 수술 내내 이어 가요.",
+ "ko": "지금 목표를 정하고 수술 내내 가온해요"
+}
+=== 15 중증 저체온 응고장애
+{
+ "kind": "slider",
+ "words": [
+  "w-bleed",
+  "w-coagulation",
+  "w-alert"
+ ],
+ "cue": "간호사 → 마취과 의사: 체온이 낮은 환자에게서 출혈이 번지고 있다. 마취과 의사에게 바로 알린다.",
+ "scale": [
+  "Her bleeding might be getting a bit worse.",
+  "Her bleeding seems to be getting worse.",
+  "She's bleeding more and she's cold — please look now."
+ ],
+ "answerAt": 2,
+ "why": "출혈이 번지는 것을 마취과 의사에게 알릴 때는 막연한 '조금'보다 보인 사실과 함께 와 달라는 요청이 분명해요. 원인을 단정하지 않고 본 것을 말하면 돼요. 혈액제제와 약은 마취과가 정해요.",
+ "example": "She's bleeding more and she's cold — please look now.",
+ "exKo": "출혈이 늘고 있고 체온도 낮아요 — 지금 봐 주세요."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-cold",
+  "w-coagulation"
+ ],
+ "word": "cold",
+ "ko": "차가운",
+ "scenes": [
+  {
+   "who": "간호사 → 마취과 의사",
+   "icon": "me",
+   "en": "She's cold and still oozing — I'm warming everything.",
+   "ok": true
+  },
+  {
+   "who": "마취 기록",
+   "icon": "board",
+   "en": "Patient cold with diffuse oozing; warming escalated, anesthesia notified.",
+   "ok": true
+  },
+  {
+   "who": "보호자에게",
+   "icon": "me",
+   "en": "She's cold, and hypothermic coagulopathy is causing diffuse oozing.",
+   "ok": false,
+   "fix": "She got cold, and that makes bleeding harder to stop, so we're warming her up."
+  }
+ ],
+ "why": "의료진끼리는 정확한 임상어가 빠르고 분명해요. 보호자에게 같은 말을 풀이 없이 하면 차갑고 무섭게 들려요. 보호자에게는 무슨 일이고 무엇을 하는지를 쉬운 말로 전해요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-cold",
+  "w-alert",
+  "w-coagulation",
+  "w-bleed"
+ ],
+ "who": "간호사 → 마취과 의사 · 출혈",
+ "icon": "me",
+ "before": [
+  "",
+  "She's oozing a bit, but I'm sure it will stop on its own.",
+  ""
+ ],
+ "options": [
+  "I'll give her something to stop the bleeding.",
+  "She's cold and oozing — I'm warming everything and telling you now.",
+  "She's oozing a bit, but I'm sure it will stop on its own."
+ ],
+ "answer": "She's cold and oozing — I'm warming everything and telling you now.",
+ "notes": {
+  "I'll give her something to stop the bleeding.": "지혈을 위한 약을 쓰는 것은 마취과와 의사의 결정이다.",
+  "She's cold and oozing — I'm warming everything and telling you now.": "본 것을 사실대로 알리고 간호사가 할 수 있는 가온을 이어서 한다.",
+  "She's oozing a bit, but I'm sure it will stop on its own.": "멎을 거라고 장담하고 알리지 않아 마취과의 판단이 늦어진다."
+ },
+ "why": "저체온은 응고를 방해해 출혈을 키울 수 있어요. 간호사는 본 것을 마취과에 바로 알리고 가온을 이어 가요. 약이나 혈액제제는 마취과가 정해요.",
+ "ko": "체온이 낮고 스며 나와요 — 모든 것을 데우는 중이고 지금 알려요"
+}
+=== 16 저체온 부정맥 발생
+{
+ "kind": "slider",
+ "words": [
+  "w-arrhythmia",
+  "w-rhythm",
+  "w-low",
+  "w-temperature"
+ ],
+ "cue": "간호사 → 마취과 의사: 리듬이 불규칙해졌고 체온이 낮아지는 중이다. 본 두 가지를 원인으로 단정하지 않고 함께 알린다.",
+ "scale": [
+  "Her rhythm changed as her temp dropped.",
+  "Her rhythm is irregular and she's cooling.",
+  "Her rhythm is bad — it's the cold, fix it!"
+ ],
+ "answerAt": 0,
+ "why": "리듬이 변한 것과 체온이 내려간 것을 보인 대로 함께 말하면 원인을 단정하지 않고도 마취과가 판단할 재료를 줘요. 원인을 정해서 처치를 지시하는 말은 간호사의 몫이 아니에요.",
+ "example": "Her rhythm changed as her temp dropped.",
+ "exKo": "체온이 내려가면서 리듬이 바뀌었어요."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-rhythm",
+  "w-arrhythmia"
+ ],
+ "word": "rhythm",
+ "ko": "리듬",
+ "scenes": [
+  {
+   "who": "보호자에게",
+   "icon": "me",
+   "en": "Her rhythm is showing a hypothermia-associated arrhythmia.",
+   "ok": false,
+   "fix": "Her heartbeat got a little uneven, and we're warming her up and watching it closely."
+  },
+  {
+   "who": "간호사 → 마취과 의사",
+   "icon": "me",
+   "en": "I'm watching the rhythm while we rewarm her.",
+   "ok": true
+  },
+  {
+   "who": "마취 기록",
+   "icon": "board",
+   "en": "Rhythm irregular as temp fell; anesthesia aware, rewarming started.",
+   "ok": true
+  }
+ ],
+ "why": "마취과와는 '리듬'처럼 짧은 임상어로 말해도 정확해요. 보호자에게 같은 말을 풀이 없이 하면 무슨 뜻인지 알 수 없어요. 보호자에게는 무엇을 보고 무엇을 하는지를 쉬운 말로 전해요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-arrhythmia",
+  "w-rhythm",
+  "w-rewarm",
+  "w-monitor"
+ ],
+ "who": "간호사 → 마취과 의사 · 리듬 변화",
+ "icon": "me",
+ "before": [
+  "",
+  "It's probably just artifact, so I'll keep going.",
+  ""
+ ],
+ "options": [
+  "It's probably just artifact, so I'll keep going.",
+  "I'll start the antiarrhythmic drip now.",
+  "Her rhythm changed as she got colder — I'm rewarming and watching it."
+ ],
+ "answer": "Her rhythm changed as she got colder — I'm rewarming and watching it.",
+ "notes": {
+  "It's probably just artifact, so I'll keep going.": "확인 없이 잡음이라 넘겨서 체온 저하와 겹친 리듬 변화를 놓친다.",
+  "I'll start the antiarrhythmic drip now.": "항부정맥제 투여는 처방과 마취과의 판단이 필요하다.",
+  "Her rhythm changed as she got colder — I'm rewarming and watching it.": "본 것을 알리고 가온과 감시를 함께 해서 마취과가 볼 수 있게 한다."
+ },
+ "why": "리듬 변화가 보이면 잡음이라 넘기지 말고 마취과에 알려요. 약은 처방이 필요해서 간호사가 임의로 시작하지 않아요.",
+ "ko": "더 차가워지면서 리듬이 바뀌었어요 — 재가온하며 지켜보고 있어요"
+}
+=== 17 shivering 산소요구 급증
+{
+ "kind": "slider",
+ "words": [
+  "w-shiver",
+  "w-oxygen",
+  "w-demand",
+  "w-actively"
+ ],
+ "cue": "간호사 → 회복실 간호사: 환자가 심하게 떨고 산소요구가 오르는 중이다. 가온을 하면서 처방을 요청하겠다고 말한다.",
+ "scale": [
+  "He's shivering a bit; let's keep watching him.",
+  "He's shivering hard; let's warm him and ask for orders.",
+  "He's shivering like crazy; give him meds right now!"
+ ],
+ "answerAt": 1,
+ "why": "심한 떨림은 산소요구를 올려요. 지켜보기만 하면 늦고, 약을 바로 주자는 말은 처방 없이 할 수 없는 일이에요. 가온을 하면서 처방을 요청하는 것이 간호사가 할 일이에요.",
+ "example": "He's shivering hard; let's warm him and ask for orders.",
+ "exKo": "심하게 떨어요. 데우면서 처방을 요청합시다."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-shiver"
+ ],
+ "word": "shivering",
+ "ko": "떨림",
+ "scenes": [
+  {
+   "who": "간호사 → 회복실 간호사",
+   "icon": "me",
+   "en": "He's shivering hard, so I'm warming him and watching his sats.",
+   "ok": true
+  },
+  {
+   "who": "회복 중인 환자에게",
+   "icon": "me",
+   "en": "Your shivering reflects post-anesthetic thermoregulatory dysfunction.",
+   "ok": false,
+   "fix": "You're shivering because you got cold during surgery, and we're warming you up."
+  },
+  {
+   "who": "회복실 기록",
+   "icon": "board",
+   "en": "Patient shivering; warming started, anesthesia notified.",
+   "ok": true
+  }
+ ],
+ "why": "동료와는 짧은 임상어가 빠르고 분명해요. 회복 중인 환자에게 같은 말을 풀이 없이 하면 걱정만 커져요. 환자에게는 왜 떨리고 무엇을 해 주는지를 쉬운 말로 전해요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-shiver",
+  "w-oxygen",
+  "w-demand",
+  "w-saturation"
+ ],
+ "who": "간호사 → 회복실 간호사 · 떨림",
+ "icon": "me",
+ "before": [
+  "",
+  "He's just shivering; it'll pass on its own.",
+  ""
+ ],
+ "options": [
+  "He's shivering hard — I'm warming him and watching his saturation.",
+  "I'll give him a muscle relaxant right now.",
+  "He's just shivering; it'll pass on its own."
+ ],
+ "answer": "He's shivering hard — I'm warming him and watching his saturation.",
+ "notes": {
+  "He's shivering hard — I'm warming him and watching his saturation.": "가온하며 산소포화도를 보는 것은 간호사가 바로 할 수 있다.",
+  "I'll give him a muscle relaxant right now.": "근이완제는 처방과 의사의 결정이 필요한 약이다.",
+  "He's just shivering; it'll pass on its own.": "심한 떨림은 산소요구를 키우는데 저절로 지나간다고 넘긴다."
+ },
+ "why": "심한 떨림은 산소를 더 많이 쓰게 해요. 가온하고 산소포화도를 보며 알리고, 약은 처방을 받아서 써요.",
+ "ko": "심하게 떨어요 — 데우면서 산소포화도를 보고 있어요"
+}
+=== 18 재가온 실패 지속 저하
+{
+ "kind": "slider",
+ "words": [
+  "w-despite",
+  "w-temp",
+  "w-fall",
+  "w-keep"
+ ],
+ "cue": "간호사 → 마취과 의사: 최대한 가온하는데도 체온이 계속 떨어진다. 마취과 의사에게 와서 봐 달라고 요청한다.",
+ "scale": [
+  "Her temp is drifting down a little.",
+  "Her temp keeps dropping despite warming.",
+  "Her temp keeps dropping despite everything — I need you here."
+ ],
+ "answerAt": 2,
+ "why": "가온을 할 수 있는 만큼 하는데도 떨어지면 원인과 다음 방법은 마취과가 정해요. 본 것과 함께 와 달라는 요청까지 말해야 마취과가 원인을 찾고 다음 방법을 정해요.",
+ "example": "Her temp keeps dropping despite everything — I need you here.",
+ "exKo": "할 수 있는 건 다 하는데 체온이 계속 떨어져요 — 와 주세요."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-temp",
+  "w-fall"
+ ],
+ "word": "temp",
+ "ko": "체온",
+ "scenes": [
+  {
+   "who": "간호사 → 마취과 의사",
+   "icon": "me",
+   "en": "Her temp keeps falling even with maximal warming.",
+   "ok": true
+  },
+  {
+   "who": "마취 기록",
+   "icon": "board",
+   "en": "Temp continues to fall despite warming measures.",
+   "ok": true
+  },
+  {
+   "who": "보호자에게",
+   "icon": "me",
+   "en": "Her temp is refractory to all passive and active rewarming.",
+   "ok": false,
+   "fix": "She's still getting colder even with everything we're doing, and we're looking into why."
+  }
+ ],
+ "why": "마취과와는 줄임말 '체온'처럼 짧게 말해도 정확해요. 보호자에게 같은 말을 풀이 없이 하면 알 수 없고 차갑게 들려요. 보호자에게는 지금 어떻고 무엇을 하는지를 쉬운 말로 전해요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-temp",
+  "w-fall",
+  "w-despite",
+  "w-advanced"
+ ],
+ "who": "간호사 → 마취과 의사 · 재가온 실패",
+ "icon": "me",
+ "before": [
+  "",
+  "I'll keep waiting; it should turn around soon.",
+  ""
+ ],
+ "options": [
+  "I'll keep waiting; it should turn around soon.",
+  "I'll start an advanced rewarming method myself.",
+  "Her temp keeps dropping despite warming — I need you to look at her."
+ ],
+ "answer": "Her temp keeps dropping despite warming — I need you to look at her.",
+ "notes": {
+  "I'll keep waiting; it should turn around soon.": "곧 나아질 거라고 장담하고 기다려서 마취과의 대응이 늦어진다.",
+  "I'll start an advanced rewarming method myself.": "상급 재가온 방법과 원인 감별은 마취과와 의사의 결정이다.",
+  "Her temp keeps dropping despite warming — I need you to look at her.": "한 일과 본 것을 알리고 와 달라고 요청한다."
+ },
+ "why": "가온에도 계속 떨어지면 마취과에 알려서 원인을 찾고 다음 방법을 정해요. 간호사가 상급 재가온을 임의로 시작하지도, 좋아질 거라 장담하며 기다리지도 않아요.",
+ "ko": "가온해도 체온이 계속 떨어져요 — 와서 봐 주세요"
+}
+=== 19 저체온 심정지 위험
+{
+ "kind": "slider",
+ "words": [
+  "w-cold",
+  "w-heart",
+  "w-prep",
+  "w-code"
+ ],
+ "cue": "간호사 → 마취과 의사: 환자의 체온이 아주 낮고 심박이 느려졌다. 위급함을 알리고 응급 카트를 가까이 둔다.",
+ "scale": [
+  "Heads up — she's cold and her heart rate is slow.",
+  "Come now — she's very cold and her heart rate is slow.",
+  "Emergency — she's arresting, start the code right now!"
+ ],
+ "answerAt": 1,
+ "why": "심한 저체온에서 심박이 느리면 마취과를 바로 불러야 해요. '참고로'는 급함이 안 전해지고, 정지라고 단정해 코드를 시작하라고 하는 것은 보인 사실을 넘고 지휘를 가져가는 말이에요. 간호사는 보고하고 카트를 준비해요.",
+ "example": "Come now — she's very cold and her heart rate is slow.",
+ "exKo": "지금 와 주세요 — 체온이 아주 낮고 심박이 느려요."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-cold",
+  "w-heart"
+ ],
+ "word": "cold",
+ "ko": "차가운",
+ "scenes": [
+  {
+   "who": "간호사 → 마취과 의사",
+   "icon": "me",
+   "en": "She's very cold and her heart is slow — I'm getting the cart.",
+   "ok": true
+  },
+  {
+   "who": "간호사 → 마취과 의사 (위급 순간)",
+   "icon": "me",
+   "en": "As you know, cold hearts are irritable, and cold patients can progress to arrest, so I wanted to explain why this matters.",
+   "ok": false,
+   "fix": "She's very cold and bradycardic — I need you here now."
+  },
+  {
+   "who": "마취 기록",
+   "icon": "board",
+   "en": "Patient cold and bradycardic; anesthesia at bedside, crash cart at bedside.",
+   "ok": true
+  }
+ ],
+ "why": "위급한 순간에 마취과 의사에게 이미 아는 원리를 풀어 설명하면 필요한 말이 늦어져요. 보인 것과 와 달라는 요청을 짧게 말해야 해요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-cold",
+  "w-heart",
+  "w-arrest"
+ ],
+ "who": "간호사 → 마취과 의사 · 서맥",
+ "icon": "me",
+ "before": [
+  "",
+  "She's a little cold, so I'll keep warming and see how she does.",
+  ""
+ ],
+ "options": [
+  "She's very cold and her heart rate is slow — please come now.",
+  "I'll give her atropine myself to speed up her heart rate.",
+  "She's a little cold, so I'll keep warming and see how she does."
+ ],
+ "answer": "She's very cold and her heart rate is slow — please come now.",
+ "notes": {
+  "She's very cold and her heart rate is slow — please come now.": "보인 두 가지를 짧게 알리고 바로 와 달라고 해서 마취과가 지휘를 맡는다.",
+  "I'll give her atropine myself to speed up her heart rate.": "심박을 올리는 약은 처방과 마취과의 판단이 필요하다.",
+  "She's a little cold, so I'll keep warming and see how she does.": "상황을 작게 말해서 위급함이 안 전해지고 마취과의 대응이 늦어진다."
+ },
+ "why": "심한 저체온과 서맥은 바로 마취과에 알릴 일이에요. 간호사는 본 것을 알리고 카트를 준비해요. 약과 코드 지휘는 마취과가 해요.",
+ "ko": "체온이 아주 낮고 심박이 느려요 — 지금 와 주세요"
+}
+=== 20 과가온 고체온 대응
+{
+ "kind": "slider",
+ "words": [
+  "w-reduce",
+  "w-active",
+  "w-warm",
+  "w-high"
+ ],
+ "cue": "간호사 → 순회간호사: 가온이 지나쳐 체온이 높게 오르고 있다. 가온을 줄이자고 가볍게 말하고 계속 지켜본다.",
+ "scale": [
+  "Let's turn the warming down a bit.",
+  "Turn the warming off right now.",
+  "Stop all warming and uncover her completely!"
+ ],
+ "answerAt": 0,
+ "why": "높게 오르는 체온에는 가온을 줄이고 계속 지켜보는 것이 간호사가 할 수 있는 대응이에요. 갑자기 다 끄고 모두 벗기면 체온이 반대로 떨어질 수 있어요. 마취 중에 체온이 계속 오르면 마취과에도 수치와 추세를 알려요.",
+ "example": "Let's turn the warming down a bit.",
+ "exKo": "가온을 조금 줄입시다."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-warm",
+  "w-active"
+ ],
+ "word": "warming",
+ "ko": "가온",
+ "scenes": [
+  {
+   "who": "보호자에게",
+   "icon": "me",
+   "en": "Iatrogenic hyperthermia from excessive active warming is being managed.",
+   "ok": false,
+   "fix": "We warmed her a bit too much, so we're turning the warming down and watching her closely."
+  },
+  {
+   "who": "간호사 → 순회간호사",
+   "icon": "me",
+   "en": "Let's turn the warming down; her temp keeps climbing.",
+   "ok": true
+  },
+  {
+   "who": "마취 기록",
+   "icon": "board",
+   "en": "Warming reduced after temp rose above target; anesthesia aware.",
+   "ok": true
+  }
+ ],
+ "why": "동료와는 짧은 임상어가 정확해요. 보호자에게 같은 말을 풀이 없이 하면 알아듣지 못하고 놀라요. 보호자에게는 무슨 일이고 무엇을 하는지를 쉬운 말로 전해요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-reduce",
+  "w-active",
+  "w-warm",
+  "w-sign"
+ ],
+ "who": "간호사 → 순회간호사 · 과가온",
+ "icon": "me",
+ "before": [
+  "",
+  "The temp will come down by itself, so I'll leave it.",
+  ""
+ ],
+ "options": [
+  "The temp will come down by itself, so I'll leave it.",
+  "Let's reduce the warming and keep watching her temp.",
+  "I'll uncover her completely to cool her down fast."
+ ],
+ "answer": "Let's reduce the warming and keep watching her temp.",
+ "notes": {
+  "The temp will come down by itself, so I'll leave it.": "저절로 내려간다고 보고 두어서 계속 오르는 것을 놓친다.",
+  "Let's reduce the warming and keep watching her temp.": "가온을 줄이고 계속 지켜봐서 높아지는 것을 막는다.",
+  "I'll uncover her completely to cool her down fast.": "한꺼번에 모두 벗기면 오히려 다시 열이 빠지고 환자를 노출시킨다."
+ },
+ "why": "체온이 높게 오르면 가온을 줄이고 지켜봐요. 두고 보지도, 모두 벗겨 급히 식히지도 않아요.",
+ "ko": "가온을 줄이고 체온을 계속 지켜봐요"
+}

@@ -1,0 +1,126 @@
+[0] word='core temperature' ko=심부 체온 words=['w-core', 'w-temperature']
+   0 OK  (간호사 → 순회간호사/me) Let's keep her core temperature on the monitor all case.
+   1 BAD (마취 전 환자에게/me) Your core temperature will be tracked continuously by a probe, so we can catch any downward trend.
+       fix: We'll keep checking your temperature during surgery to make sure you stay warm.
+   2 OK  (마취 기록/board) Core temperature probe in place; reading charted continuously.
+  why: 의료진끼리는 정확한 임상어가 빠르고 분명해요. 같은 말을 환자에게 풀이 없이 하면 무엇을 하는지 남지 않고 낯설기만 해요. 환자에게는 무엇을 왜 하는지를 쉬운 말로 전해요.
+[1] word='blanket' ko=담요 words=['w-blanket', 'w-keep']
+   0 OK  (간호사 → 순회간호사/me) Let's get the blanket on before we uncover her.
+   1 OK  (마취 기록/board) Forced-air blanket applied; setting checked after start.
+   2 BAD (마취 전 환자에게/me) This blanket delivers forced-air convective warming at a regulated temperature.
+       fix: This warm blanket blows gentle warm air around you so you stay comfortable.
+  why: 동료에게는 장비의 방식을 정확히 말해도 돼요. 환자에게 같은 말을 풀이 없이 하면 알아듣지 못해요. 환자에게는 무엇이 어떻게 느껴지는지를 쉬운 말로 알려요.
+[2] word='IV fluids' ko=정맥 수액 words=['w-fluid', 'w-warm', 'w-infuse']
+   0 BAD (마취 전 환자에게/me) Your IV fluids are warmed to prevent core cooling during infusion.
+       fix: The fluid going into your arm is warmed so it won't chill you.
+   1 OK  (간호사 → 순회간호사/me) Let's run the IV fluids through the warmer first.
+   2 OK  (마취 기록/board) IV fluids warmed prior to infusion.
+  why: 의료진끼리는 목적을 한 줄로 정확히 말해요. 환자에게 같은 말을 풀이 없이 하면 낯설고 어렵게만 들려요. 환자에게는 몸에 무슨 일이 일어나는지를 쉬운 말로 전해요.
+[3] word='room temperature' ko=실내 온도 words=['w-temperature', 'w-raise']
+   0 BAD (마취 전 환자에게/me) The room temperature is raised to minimize convective heat loss from your exposed skin.
+       fix: We're warming the room a little so you don't get chilled.
+   1 OK  (간호사 → 순회간호사/me) Can we raise the room temperature before she comes in?
+   2 OK  (수술 기록/board) Room temperature raised before patient entry.
+  why: 동료에게는 이유까지 한 줄로 말해도 알아들어요. 환자에게 같은 말을 풀이 없이 하면 무슨 뜻인지 남지 않아요. 환자에게는 왜 방이 따뜻한지를 쉬운 말로 알려요.
+[4] word='covered' ko=덮여 있는 words=['w-cover', 'w-site']
+   0 OK  (간호사 → 스크럽테크/me) Let's keep her covered except for the site.
+   1 BAD (마취 전 환자에게/me) Your torso will remain covered except the prep site to limit evaporative and convective loss.
+       fix: We'll keep you covered with warm blankets except where the surgeon works.
+   2 OK  (수술 기록/board) Patient covered except surgical site; warm blankets added.
+  why: 동료와는 장비와 부위를 짧게 말해도 돼요. 환자에게 같은 말을 풀이 없이 하면 어렵고 부담스럽게 들려요. 환자에게는 무엇으로 덮는지를 쉬운 말로 전해요.
+[5] word='temperature' ko=체온 words=['w-temperature', 'w-check']
+   0 OK  (간호사 → 수술 전 환자/me) Let me check your temperature before we go in.
+   1 OK  (수술 전 기록/board) Temperature checked on arrival to pre-op; warm blanket given.
+   2 BAD (간호사 → 수술 전 환자/me) Your core temperature is below the normothermic range, so active warming is indicated.
+       fix: You're a little chilly, so we'll warm you up before surgery.
+  why: 환자에게 '정상체온 범위', '능동 가온'처럼 풀지 않은 임상어를 쓰면 춥다는 걱정에 답이 되지 않아요. 환자에게는 지금 몸이 어떻고 무엇을 해 주는지를 쉬운 말로 알려요.
+[6] word='hypothermia' ko=저체온증 words=['w-hypothermia']
+   0 OK  (간호사 → 순회간호사/me) Long case today, so let's stay ahead of hypothermia.
+   1 BAD (마취 전 환자에게/me) Given the case length, you are at increased risk for perioperative hypothermia.
+       fix: Surgery can make you lose body heat, so we'll work to keep you warm throughout.
+   2 OK  (수술 기록/board) Patient at risk for hypothermia; warming measures in place.
+  why: 의료진끼리는 정확한 진단명이 빠르고 분명해요. 환자에게 풀이 없이 쓰면 겁만 나고 무엇을 해 주는지는 남지 않아요. 환자에게는 이유와 해 줄 일을 쉬운 말로 전해요.
+[7] word='irrigation' ko=세척액 words=['w-irrigation', 'w-warm']
+   0 OK  (간호사 → 스크럽테크/me) Let's warm the irrigation before the surgeon asks for it.
+   1 OK  (수술 기록/board) Irrigation fluid warmed before use.
+   2 BAD (보호자에게/me) Warmed irrigation is used to prevent intracavitary cooling.
+       fix: We rinse the area with fluid that's been warmed, so it won't chill her.
+  why: 동료와는 장비와 목적을 짧게 말해도 돼요. 보호자에게 같은 말을 풀이 없이 하면 무슨 뜻인지 남지 않아요. 보호자에게는 무엇을 왜 하는지를 쉬운 말로 전해요.
+[8] word='warm' ko=따뜻하게 하다 words=['w-warm', 'w-child']
+   0 BAD (아이에게/me) Your core will lose heat fast, so we'll warm you with forced air.
+       fix: We'll tuck you in a warm blanket so you stay cozy.
+   1 OK  (간호사 → 소아 간호사/me) Let's warm the room before she comes in, since she's small.
+   2 OK  (수술 기록/board) Room and blankets warm before arrival; active warming ready.
+  why: 동료와는 이유를 짧게 말해도 통해요. 아이에게 '심부'나 '강제 공기' 같은 말을 쓰면 알아듣지 못해요. 아이에게는 무슨 일이 일어나는지를 쉽고 부드러운 말로 해요.
+[9] word='pre-warm' ko=미리 가온하다 words=['w-warm', 'w-induction']
+   0 OK  (간호사 → 순회간호사/me) Let's pre-warm him before we start induction.
+   1 BAD (마취 전 환자에게/me) We'll pre-warm you to blunt redistribution hypothermia.
+       fix: We'll warm you with a blanket first so you stay comfortable once you're asleep.
+   2 OK  (마취 기록/board) Pre-warm started on arrival to the room.
+  why: 동료에게는 목적이 담긴 짧은 말이 빠르고 분명해요. 환자에게 같은 말을 풀이 없이 하면 알아듣지 못해요. 환자에게는 무엇을 해 주는지를 쉬운 말로 알려요.
+[10] word='blood' ko=혈액 words=['w-blood', 'w-warmer']
+   0 OK  (간호사 → 마취과 의사/me) I'll run the blood through the warmer before it goes in.
+   1 OK  (마취 기록/board) Blood warmed via blood warmer; units logged.
+   2 BAD (보호자에게/me) The blood is warmed to prevent transfusion-associated hypothermia.
+       fix: We warm the blood first so it doesn't chill her.
+  why: 의료진끼리는 목적을 정확히 한 줄로 말해요. 보호자에게 같은 말을 풀이 없이 하면 무슨 뜻인지 남지 않아요. 보호자에게는 왜 하는지를 쉬운 말로 전해요.
+[11] word='trending' ko=추세를 보이는 words=['w-trend', 'w-temperature', 'w-down']
+   0 BAD (보호자에게/me) Her core temperature is trending downward and we are escalating thermal support.
+       fix: Her temperature is dropping a little, so we're adding more warming.
+   1 OK  (간호사 → 순회간호사/me) Her temp is trending down — I'm adding warming.
+   2 OK  (마취 기록/board) Temp trending down; warming measures escalated.
+  why: 동료와는 '추세'처럼 짧은 임상어가 빠르고 정확해요. 보호자에게 같은 말을 풀이 없이 하면 차갑고 어렵게 들려요. 보호자에게는 무슨 일이고 무엇을 하는지를 쉬운 말로 전해요.
+[12] word='induction' ko=마취 유도 words=['w-induction', 'w-warm']
+   0 OK  (간호사 → 마취과 의사/me) I'll have her pre-warmed before induction.
+   1 OK  (마취 기록/board) Pre-warming completed prior to induction.
+   2 BAD (마취 전 환자에게/me) Heat redistributes after induction, so we pre-warm to blunt the initial drop.
+       fix: We'll warm you first, because getting sleepy can make you feel chilled.
+  why: 마취과와는 '유도' 같은 임상어로 짧게 말해도 정확해요. 환자에게 같은 말을 풀이 없이 하면 열이 어떻게 재분포되는지 알 수 없어요. 환자에게는 몸이 어떻게 느끼는지를 쉬운 말로 전해요.
+[13] word='exposed' ko=노출된 words=['w-exposed', 'w-cover']
+   0 OK  (간호사 → 순회간호사/me) Let's cover the exposed areas we can.
+   1 BAD (보호자에게/me) Her exposed abdominal contents drive evaporative and convective heat loss.
+       fix: Her belly is open for the surgery, so we're covering and warming her to keep her from getting cold.
+   2 OK  (수술 기록/board) Exposed areas covered; forced-air warmer on.
+  why: 동료와는 부위를 정확히 짚어 말해도 돼요. 보호자에게 같은 말을 풀이 없이 하면 무섭게만 들려요. 보호자에게는 왜 덮고 데우는지를 쉬운 말로 전해요.
+[14] word='target' ko=목표치 words=['w-target']
+   0 BAD (마취 전 환자에게/me) Your temperature target is to remain above the hypothermia threshold throughout.
+       fix: We'll work to keep you warm throughout surgery.
+   1 OK  (간호사 → 순회간호사/me) Our temperature target is the same for every case.
+   2 OK  (마취 기록/board) Temperature target set; normothermia maintained.
+  why: 동료와는 '목표치'를 한 줄로 말해도 통해요. 환자에게 같은 말을 풀이 없이 하면 기준이 무엇인지 알 수 없어요. 환자에게는 우리가 무엇을 하려는지를 쉬운 말로 알려요.
+[15] word='cold' ko=차가운 words=['w-cold', 'w-coagulation']
+   0 OK  (간호사 → 마취과 의사/me) She's cold and still oozing — I'm warming everything.
+   1 OK  (마취 기록/board) Patient cold with diffuse oozing; warming escalated, anesthesia notified.
+   2 BAD (보호자에게/me) She's cold, and hypothermic coagulopathy is causing diffuse oozing.
+       fix: She got cold, and that makes bleeding harder to stop, so we're warming her up.
+  why: 의료진끼리는 정확한 임상어가 빠르고 분명해요. 보호자에게 같은 말을 풀이 없이 하면 차갑고 무섭게 들려요. 보호자에게는 무슨 일이고 무엇을 하는지를 쉬운 말로 전해요.
+[16] word='rhythm' ko=리듬 words=['w-rhythm', 'w-arrhythmia']
+   0 BAD (보호자에게/me) Her rhythm is showing a hypothermia-associated arrhythmia.
+       fix: Her heartbeat got a little uneven, and we're warming her up and watching it closely.
+   1 OK  (간호사 → 마취과 의사/me) I'm watching the rhythm while we rewarm her.
+   2 OK  (마취 기록/board) Rhythm irregular as temp fell; anesthesia aware, rewarming started.
+  why: 마취과와는 '리듬'처럼 짧은 임상어로 말해도 정확해요. 보호자에게 같은 말을 풀이 없이 하면 무슨 뜻인지 알 수 없어요. 보호자에게는 무엇을 보고 무엇을 하는지를 쉬운 말로 전해요.
+[17] word='shivering' ko=떨림 words=['w-shiver']
+   0 OK  (간호사 → 회복실 간호사/me) He's shivering hard, so I'm warming him and watching his sats.
+   1 BAD (회복 중인 환자에게/me) Your shivering reflects post-anesthetic thermoregulatory dysfunction.
+       fix: You're shivering because you got cold during surgery, and we're warming you up.
+   2 OK  (회복실 기록/board) Patient shivering; warming started, anesthesia notified.
+  why: 동료와는 짧은 임상어가 빠르고 분명해요. 회복 중인 환자에게 같은 말을 풀이 없이 하면 걱정만 커져요. 환자에게는 왜 떨리고 무엇을 해 주는지를 쉬운 말로 전해요.
+[18] word='temp' ko=체온 words=['w-temp', 'w-fall']
+   0 OK  (간호사 → 마취과 의사/me) Her temp keeps falling even with maximal warming.
+   1 OK  (마취 기록/board) Temp continues to fall despite warming measures.
+   2 BAD (보호자에게/me) Her temp is refractory to all passive and active rewarming.
+       fix: She's still getting colder even with everything we're doing, and we're looking into why.
+  why: 마취과와는 줄임말 '체온'처럼 짧게 말해도 정확해요. 보호자에게 같은 말을 풀이 없이 하면 알 수 없고 차갑게 들려요. 보호자에게는 지금 어떻고 무엇을 하는지를 쉬운 말로 전해요.
+[19] word='cold' ko=차가운 words=['w-cold', 'w-heart']
+   0 OK  (간호사 → 마취과 의사/me) She's very cold and her heart is slow — I'm getting the cart.
+   1 BAD (간호사 → 마취과 의사 (위급 순간)/me) As you know, cold hearts are irritable, and cold patients can progress to arrest, so I wanted to explain why this matters.
+       fix: She's very cold and bradycardic — I need you here now.
+   2 OK  (마취 기록/board) Patient cold and bradycardic; anesthesia at bedside, crash cart at bedside.
+  why: 위급한 순간에 마취과 의사에게 이미 아는 원리를 풀어 설명하면 필요한 말이 늦어져요. 보인 것과 와 달라는 요청을 짧게 말해야 해요.
+[20] word='warming' ko=가온 words=['w-warm', 'w-active']
+   0 BAD (보호자에게/me) Iatrogenic hyperthermia from excessive active warming is being managed.
+       fix: We warmed her a bit too much, so we're turning the warming down and watching her closely.
+   1 OK  (간호사 → 순회간호사/me) Let's turn the warming down; her temp keeps climbing.
+   2 OK  (마취 기록/board) Warming reduced after temp rose above target; anesthesia aware.
+  why: 동료와는 짧은 임상어가 정확해요. 보호자에게 같은 말을 풀이 없이 하면 알아듣지 못하고 놀라요. 보호자에게는 무슨 일이고 무엇을 하는지를 쉬운 말로 전해요.

@@ -1,0 +1,441 @@
+=== 0 접지 패드 부착
+  [slider] words=['w-pick', 'w-spot', 'w-muscle', 'w-thigh'] answerAt=0
+    cue: 순회간호사 → 신규 순회간호사: 접지 패드 자리를 정하는 중이다. 새로 온 동료가 처음이라, 맡기듯 하지 않고 같이 고르며 가르쳐 주려 한다.
+    *[0] Want to pick a spot together?
+     [1] Pick a spot with good muscle.
+     [2] Put it on the thigh right now.
+    why: 처음 하는 동료에게는 '같이 골라 볼까요?'가 부담이 적고, 고르는 기준(근육이 좋은 자리)을 함께 말하며 배울 수 있어요. 어디에 붙일지는 수술 부위와 체위, 기관 지침을 보고 정해요.
+    ex: Want to pick a spot together? / 자리를 같이 골라 볼까요?
+  [context] word=muscle ko=근육 words=['w-muscle', 'w-thigh']
+    OK  (순회간호사 → 신규 순회간호사, me) Let's put the pad over good muscle on the thigh.
+    OK  (수술 기록, board) Return pad placed over thigh muscle; skin clean and dry.
+    BAD (마취 전 환자에게, me) The return electrode goes over a large muscle mass to lower current density.
+        fix: We'll put a soft pad on your thigh; it keeps the electric current safe during surgery.
+    why: 의료진끼리는 muscle mass 같은 정확한 말이 빠르고 분명해요. 같은 말을 환자에게 풀이 없이 하면 무슨 뜻인지 남지 않고 겁만 나요. 환자에게는 무엇을 하는지를 쉬운 말로 전해요.
+  [swap] who=순회간호사 → 신규 순회간호사 · 패드 자리 icon=me words=['w-pick', 'w-spot', 'w-muscle', 'w-skin']
+    before: ['', "Just stick it anywhere that's flat.", '']
+      Just stick it anywhere that's flat.  — 평평하기만 하면 된다는 말이라, 근육이 좋은지와 피부 상태라는 기준이 빠진다.
+    * Let's pick a spot with good muscle and clean skin.  — 고르는 기준을 같이 말해 줘서, 처음인 동료가 이유까지 배운다.
+      The spot is my call, so you just hand me the pad.  — 혼자 정하고 동료는 건네기만 하라는 말이라, 같이 확인하는 일을 건너뛴다.
+    ko: 근육이 좋고 피부가 깨끗한 자리를 같이 골라요
+    why: 새 동료에게는 기준을 같이 말하며 고르는 것이 가장 좋은 가르침이에요. 기준 없이 붙이거나 혼자 정해 버리면 배울 기회도, 같이 보는 확인도 사라져요.
+=== 1 소작기 출력 설정
+  [slider] words=['w-setting', 'w-cut', 'w-coag', 'w-surgeon', 'w-set'] answerAt=1
+    cue: 순회간호사 → 순회간호사: 집도의가 방금 출력 값을 말했고, 동료가 기기를 맞췄다. 기기에 나온 값이 집도의 말과 같은지 확인하자고 한다.
+     [0] Is it set yet?
+    *[1] Is it set the way the surgeon asked?
+     [2] Is cut set to the cut value and coag to the coag value?
+    why: 출력 값은 집도의가 정하고, 간호사는 그 값에 맞춰 기기를 두고 복창해요. '맞췄어요?'만 물으면 무엇이 기준인지 빠지고, 값 이름을 하나씩 길게 짚으면 흐름이 끊겨요. '집도의가 말한 대로'가 기준을 짚으면서 가벼워요.
+    ex: Is it set the way the surgeon asked? / 집도의가 말한 대로 맞춰져 있나요?
+  [context] word=setting ko=설정 words=['w-setting', 'w-cut']
+    BAD (수술 중 집도의에게, me) Pardon the interruption, but regarding the current setting, would you perhaps like me to explain how cut mode differs from coag mode?
+        fix: Cut setting is confirmed as you said.
+    OK  (순회간호사 → 순회간호사, me) Let's read back the cut setting to the surgeon.
+    OK  (수술 기록, board) ESU setting for cut confirmed with surgeon before start.
+    why: 수술 중 집도의에게는 짧고 정확하게 확인만 전해요. 모드의 차이를 길게 풀어 묻는 것은 흐름을 끊고 지금 필요한 확인이 아니에요.
+  [swap] who=순회간호사 → 순회간호사 · 설정 확인 icon=me words=['w-setting', 'w-cut', 'w-coag', 'w-set', 'w-read', 'w-back']
+    before: ['', 'I think the settings look about right to me.', '']
+      I think the settings look about right to me.  — '대충 맞아 보인다'는 짐작이라 집도의가 말한 값과 비교한 확인이 아니다.
+      I'll lower the settings a bit on my own to be safe.  — 출력은 집도의가 정하는 값이라 간호사가 임의로 낮추면 안 된다.
+    * I'll read the settings back the way the surgeon said them.  — 집도의가 말한 값을 그대로 복창해서 확인이 남는다.
+    ko: 집도의가 말한 대로 설정을 복창할게요
+    why: 복창은 값이 집도의의 말과 같은지 소리 내어 맞춰 보는 확인이에요. 눈대중으로 넘기거나 출력을 혼자 바꾸는 것은 역할 밖이에요. 바꾸고 싶으면 집도의에게 먼저 말해요.
+=== 2 패드 피부 밀착 확인
+  [slider] words=['w-check', 'w-edge', 'w-pad', 'w-lift'] answerAt=2
+    cue: 순회간호사 → 순회간호사: 패드를 붙인 직후다. 들뜬 곳을 놓치지 않도록, 눈으로 훑는 데서 그치지 말고 확인하는 방법까지 짚어 청한다.
+     [0] Does the pad look okay to you?
+     [1] Is the pad down all the way around?
+    *[2] Run a hand along the whole pad edge.
+    why: 패드 가장자리가 들뜨면 접촉 면적이 줄어 전류가 한곳에 몰릴 수 있어요. '괜찮아 보여요?'는 눈대중으로 끝나기 쉽고, 손으로 가장자리를 따라 훑으면 들뜬 곳을 실제로 찾아요. 어떻게 확인할지까지 짚으면 같은 곳을 봐요.
+    ex: Run a hand along the whole pad edge. / 패드 가장자리를 따라 손으로 훑어 봐요.
+  [context] word=pad ko=패드 words=['w-pad', 'w-edge']
+    OK  (순회간호사 → 순회간호사, me) Is the pad flat all the way around the edge?
+    BAD (마취 전 환자에게, me) The return electrode pad must keep edge lift to a minimum or current density rises.
+        fix: We'll stick a flat pad on your leg and check that it stays stuck down.
+    OK  (수술 기록, board) Return pad applied; edges flat, full skin contact.
+    why: 동료끼리는 edge lift 같은 말이 정확하고 빨라요. 환자에게 풀이 없이 하면 무슨 뜻인지 모르고 걱정만 커져요. 환자에게는 무엇을 붙이고 무엇을 확인하는지를 쉬운 말로 전해요.
+  [swap] who=순회간호사 → 순회간호사 · 가장자리 확인 icon=me words=['w-check', 'w-pad', 'w-edge', 'w-lift']
+    before: ['', "It looks stuck, so it's probably fine.", '']
+    * Let's feel around the pad edge for any lift.  — 손으로 가장자리를 훑는 구체적 확인이라 들뜬 곳을 실제로 찾는다.
+      It looks stuck, so it's probably fine.  — 보이는 것만으로 '아마 괜찮다'고 넘겨서 들뜬 곳을 확인하지 않는다.
+      Tape the corners down and we won't need to look again.  — 테이프로 눌러 놓고 다시 안 보겠다는 말이라 밀착 확인을 건너뛴다.
+    ko: 패드 가장자리에 들뜬 곳이 없는지 손으로 느껴 봐요
+    why: 눈으로 붙어 보이는 것과 가장자리 전체가 닿아 있는 것은 달라요. 손으로 확인하는 것이 확실하고, 들뜬 패드를 임시로 눌러 두고 넘어가는 것은 확인이 아니에요.
+=== 3 소작기 작동 점검
+  [slider] words=['w-test', 'w-unit', 'w-incision', 'w-check'] answerAt=0
+    cue: 순회간호사 → 생체의공 담당자: 소작기 알림음이 가끔 이상하게 들린다. 담당자에게 정중하게 한번 봐 달라고 청한다.
+    *[0] Could you take a look at the unit?
+     [1] Please test the unit before the incision.
+     [2] Nobody uses the unit until it's tested.
+    why: 기기를 점검하고 고치는 것은 생체의공 담당자의 일이라, 부탁하는 말투가 맞아요. 시험을 요청하는 것은 괜찮지만 '아무도 쓰지 말라'고 금지하는 것은 담당자에게 명령하는 말이 돼요. 쓸지 말지는 기관 지침과 담당자 판단을 따라요.
+    ex: Could you take a look at the unit? / 기기를 좀 봐 주시겠어요?
+  [context] word=alarm ko=경보 words=['w-alarm', 'w-pad']
+    OK  (순회간호사 → 생체의공 담당자, me) The pad contact alarm didn't sound when I tested it.
+    OK  (수술 기록, board) Pad contact alarm active; unit passed pre-use check.
+    BAD (수술 중 집도의에게, me) Sorry to interrupt, but I think the alarm might possibly be about the pad, maybe, if you have a moment.
+        fix: The pad contact alarm is on, please hold cautery.
+    why: 경보가 울린 순간에는 짧고 분명하게 말해요. 돌려 말하면 무슨 일인지, 지금 무엇을 해야 하는지 전해지지 않아요.
+  [swap] who=순회간호사 → 생체의공 담당자 · 기기 점검 요청 icon=me words=['w-test', 'w-unit', 'w-alarm', 'w-check']
+    before: ['', 'The unit is fine; I tested it myself yesterday.', '']
+      The unit is fine; I tested it myself yesterday.  — 어제 한 점검을 근거로 오늘 상태를 보장해서, 담당자의 점검 기회를 막는다.
+    * Could you test the alarm on the unit before we start?  — 시작 전에 경보를 시험해 달라고 정중히 청해서, 담당자가 점검할 수 있다.
+      I'll open the unit up and fix the alarm myself.  — 기기 수리는 담당자의 일이라 간호사가 직접 열어 고치겠다는 말은 맞지 않다.
+    ko: 시작 전에 기기 경보를 시험해 주실래요?
+    why: 점검과 수리는 생체의공 담당자가 해요. 간호사는 이상을 말하고 시험을 요청해요. 어제의 점검을 근거로 괜찮다고 하거나 직접 고치겠다는 것은 맞지 않아요.
+=== 4 활성 전극 보관
+  [slider] words=['w-holster', 'w-pencil', 'w-idle'] answerAt=1
+    cue: 순회간호사 → 스크럽테크: 활성 전극봉이 수술포 위에 놓여 있다. 멸균 필드는 스크럽테크가 다루므로, 지적하지 않고 holster에 넣어 달라고 부드럽게 부탁한다.
+     [0] Can the pencil go in the holster?
+    *[1] Pencil in the holster when it's idle.
+     [2] Holster that pencil right now.
+    why: 멸균 필드 위의 전극봉은 스크럽한 사람이 다뤄요. 순회간호사는 말로 부탁해요. '지금 당장'은 급한 위험일 때 쓰고, 평소에는 '쓰지 않을 때는 holster에'처럼 규칙을 짚는 말이 가볍고 분명해요.
+    ex: Pencil in the holster when it's idle. / 쓰지 않을 때는 전극봉을 holster에 넣어 주세요.
+  [context] word=pencil ko=전극봉 words=['w-pencil', 'w-holster']
+    BAD (마취 전 환자에게, me) A sterile electrosurgical pencil will rest in its holster whenever it isn't activated.
+        fix: The surgeon's cutting tool will be set down safely whenever it isn't being used.
+    OK  (순회간호사 → 스크럽테크, me) Could the pencil go back in the holster between uses?
+    OK  (수술 기록, board) Active pencil kept in holster when not in use.
+    why: 동료끼리는 pencil, holster가 바로 통해요. 환자에게 이 말을 풀이 없이 하면 무슨 도구인지 알 수 없어요. 환자에게는 무엇을 안전하게 둔다는 사실만 쉬운 말로 전해요.
+  [swap] who=순회간호사 → 스크럽테크 · 전극봉 보관 icon=me words=['w-pencil', 'w-holster', 'w-idle', 'w-leave']
+    before: ['', "I'll just tuck the pencil under the drape for you.", '']
+      I'll just tuck the pencil under the drape for you.  — 멸균 필드 위 전극봉을 순회간호사가 직접 만지겠다는 말이고, 수술포 밑은 보관 자리도 아니다.
+      It's fine on the drapes if nobody is activating it.  — 작동하지 않으면 수술포 위에 둬도 된다는 말이라, 우발적 작동 위험을 놓친다.
+    * Could the pencil go in the holster when it's idle?  — 멸균 필드를 다루는 스크럽테크에게 holster에 넣어 달라고 부탁한다.
+    ko: 쓰지 않을 때는 전극봉을 holster에 넣어 주실래요?
+    why: 순회간호사는 멸균 필드의 기구를 직접 만지지 않고 말로 부탁해요. 활성 전극봉은 쓰지 않을 때 holster에 두는 것이 원칙이고, 수술포 위나 밑에 두는 것은 안전하지 않아요.
+=== 5 연기 배출 확인
+  [slider] words=['w-switch', 'w-smoke', 'w-evacuator', 'w-cauterize'] answerAt=2
+    cue: 순회간호사 → 순회간호사: 곧 소작을 시작한다. 연기 배출기를 켰는지 슬쩍 확인하는 말이다. 동료도 알지만 습관처럼 한 번 더 확인한다.
+     [0] Is the evacuator on?
+     [1] Evacuator's on before we cauterize?
+    *[2] Nobody cauterizes without the evacuator on.
+    why: 연기 배출은 수술팀 모두의 건강과 관련돼요. 곧 소작을 시작하는 자리에서는 가볍게 묻는 것도 괜찮지만, '켜기 전에는 아무도 소작하지 않는다'는 원칙을 짚으면 확인이 팀의 규칙이 돼요. 실제 기준은 기관 정책을 따라요.
+    ex: Nobody cauterizes without the evacuator on. / 배출기를 켜기 전에는 아무도 소작하지 않아요.
+  [context] word=smoke ko=연기 words=['w-smoke', 'w-evacuator']
+    OK  (순회간호사 → 순회간호사, me) Switch on the evacuator so we don't breathe the smoke.
+    BAD (마취 전 환자에게, me) Surgical smoke is a hazard, so we capture the plume at the source with an evacuator.
+        fix: We have a device that pulls the smoke away so the air stays clean.
+    OK  (수술 기록, board) Smoke evacuator in use throughout; smoke captured at source.
+    why: 동료끼리는 hazard, plume 같은 말이 정확해요. 환자에게 풀이 없이 하면 위험하다는 말만 남아 겁이 나요. 환자에게는 공기를 깨끗하게 하려고 연기를 빨아들인다고 쉬운 말로 전해요.
+  [swap] who=순회간호사 → 순회간호사 · 소작 전 배출기 icon=me words=['w-switch', 'w-smoke', 'w-evacuator', 'w-cauterize']
+    before: ['', 'We can turn the evacuator on later if the smoke gets bad.', '']
+    * Let's switch on the evacuator before we cauterize.  — 소작 전에 켜자고 해서, 첫 연기부터 막는다.
+      We can turn the evacuator on later if the smoke gets bad.  — 연기가 심해지면 켜겠다는 말이라, 처음 나오는 연기를 팀이 들이마신다.
+      Use the mask and skip the evacuator for short bursts.  — 마스크만 믿고 배출기를 건너뛰자는 말이라, 연기를 발생원에서 줄이지 못한다.
+    ko: 소작하기 전에 배출기를 켜요
+    why: 수술 연기는 발생원에서 빨아들이는 것이 기본이고, 마스크는 보조예요. 연기가 보인 뒤에 켜거나 짧은 소작이라고 건너뛰면 그동안 팀이 연기를 마셔요. 기관 정책을 따라요.
+=== 6 접지 패드 부위 선택
+  [slider] words=['w-bony', 'w-scar', 'w-hairy', 'w-avoid', 'w-skin'] answerAt=0
+    cue: 선임 순회간호사 → 순회간호사: 선임이 패드 자리를 뼈가 튀어나온 쪽으로 잡았다. 후배가 선임에게 이의를 제기하는 게 아니라, 이유를 짚으며 다른 자리를 제안한다.
+    *[0] Would a different spot work better?
+     [1] This area is bony, so shall we move it?
+     [2] That's wrong. Move the pad now.
+    why: 선임에게는 '다른 자리가 더 나을까요?'처럼 묻는 말이 맞아요. 이유(뼈가 튀어나온 부위)를 함께 짚으면 더 분명하지만, '틀렸다'고 단정하는 말은 선임에게 무례하고 협조를 얻기 어려워요. 자리는 수술 부위와 체위를 보고 팀이 정해요.
+    ex: Would a different spot work better? / 다른 자리가 더 낫지 않을까요?
+  [context] word=avoid ko=피하다 words=['w-skin', 'w-avoid']
+    OK  (순회간호사 → 선임 순회간호사, me) Should we avoid the bony area and scarred skin?
+    OK  (수술 기록, board) Pad site chosen to avoid bony prominences and scar tissue.
+    BAD (마취 전 환자에게, me) To prevent current concentration we avoid bony prominences, scar tissue, and hirsute skin at the electrode site.
+        fix: We'll put the pad on a soft, flat spot, away from bone and scars.
+    why: 동료끼리는 정확한 임상어가 빨라요. 환자에게 같은 말을 풀이 없이 하면 알아듣지 못해요. 환자에게는 어디에 붙이고 어디를 피하는지를 쉬운 말로 전해요.
+  [swap] who=순회간호사 → 선임 순회간호사 · 패드 자리 icon=me words=['w-bony', 'w-avoid', 'w-scar', 'w-hairy', 'w-skin']
+    before: ['', "Bone, scar, or hair, it's all the same for the pad.", '']
+      Bone, scar, or hair, it's all the same for the pad.  — 뼈·흉터·털이 많은 피부는 전도가 나빠 같지 않다.
+    * Could we avoid bone, scar, and hairy skin for the pad?  — 피할 자리를 이름으로 짚어서 제안하는 말이라, 선임이 판단하기 쉽다.
+      Skip the rule this time, the pad always sticks anyway.  — 규칙을 이번만 건너뛰자는 말이라, 안전 확인을 줄인다.
+    ko: 패드는 뼈, 흉터, 털이 많은 피부를 피할까요?
+    why: 뼈, 흉터 조직, 털이 많은 피부는 접촉이나 전도가 나빠져 피하는 것이 기본이에요. 선임에게는 이유를 이름으로 짚어 제안하면 부드럽고 분명해요.
+=== 7 금속 이식물 우회
+  [slider] words=['w-place', 'w-pad', 'w-implant', 'w-avoid'] answerAt=1
+    cue: 순회간호사 → 순회간호사: 고관절 이식물이 있는 환자다. 패드를 붙일 자리를 정하는 중이라, 동료에게 이식물 쪽을 피하자는 방향으로 말을 꺼낸다.
+     [0] Where should we put the pad?
+    *[1] Let's keep the pad off the implant side.
+     [2] No pad anywhere near any metal, ever.
+    why: 금속은 전류를 모아 조직을 상하게 할 수 있어서, 전류가 가는 길이 이식물을 피하게 패드를 두는 것이 기본이에요. 방향을 짚는 말이 가장 쓸모 있어요. '어디에 붙일까요?'는 이 환자의 위험을 짚지 않고, '어디에도 절대'는 사실과 달라 실제 자리 선택에 도움이 안 돼요. 구체적인 자리는 기관 지침과 제조사 설명, 집도의 의견을 따라요.
+    ex: Let's keep the pad off the implant side. / 패드는 이식물 쪽을 피해서 붙여요.
+  [context] word=implant ko=이식물 words=['w-implant', 'w-metal']
+    BAD (마취 전 환자에게, me) Your metal implant can concentrate the electrosurgical current and burn tissue.
+        fix: We'll place the pad so the electricity stays away from your hip implant.
+    OK  (순회간호사 → 순회간호사, me) Let's keep the pad away from the hip implant.
+    OK  (수술 기록, board) Hip implant noted; pad site chosen to keep current path clear of it.
+    why: 동료끼리는 정확한 위험을 그대로 말해도 돼요. 환자에게 같은 말을 풀이 없이 하면 겁만 나요. 환자에게는 무엇을 해서 안전하게 하는지를 쉬운 말로 전해요.
+  [swap] who=순회간호사 → 순회간호사 · 이식물 환자 패드 icon=me words=['w-place', 'w-pad', 'w-implant', 'w-current', 'w-path', 'w-clear']
+    before: ['', 'The implant is deep inside, so the pad can go anywhere.', '']
+      The implant is deep inside, so the pad can go anywhere.  — 금속이 깊이 있어도 전류가 모일 수 있어서 자리를 아무 데나 둘 수 없다.
+      I'll tell the surgeon to skip cautery for this patient.  — 소작을 할지 말지는 집도의가 정한다. 간호사가 건너뛰라고 말하는 것은 역할 밖이다.
+    * Let's place the pad so the current path stays clear of the implant.  — 전류가 지나는 길이 이식물을 피하게 하자는 구체적인 제안이다.
+    ko: 전류가 이식물을 피하도록 패드를 붙여요
+    why: 패드는 전류가 이식물을 피하게 붙여요. 이식물이 깊다고 자리를 아무렇게나 두면 안 되고, 소작 여부를 정하는 것도 집도의예요. 간호사는 위험을 말하고 자리를 같이 고르는 쪽이에요.
+=== 8 소작 연기 흡입 저감
+  [slider] words=['w-nozzle', 'w-tip', 'w-plume', 'w-drift'] answerAt=2
+    cue: 순회간호사 → 스크럽테크: 소작 중에 연기가 팀 얼굴 쪽으로 흘러가고 있어 바로 흡인구를 가까이 대 달라고 해야 한다.
+     [0] Could the nozzle come a bit closer?
+     [1] Please hold the nozzle right at the tip.
+    *[2] Nozzle to the tip now, smoke's drifting!
+    why: 연기가 팀 쪽으로 흘러가는 순간에는 '조금 가까이 가능할까요?'처럼 에둘러 말하면 늦어요. 짧고 분명하게 지금 해 달라고 하는 말이 맞아요. 흡인구는 멸균 필드에서 스크럽한 사람이 잡아요.
+    ex: Nozzle to the tip now, smoke's drifting! / 지금 흡인구를 팁에 대 주세요, 연기가 흘러가고 있어요!
+  [context] word=nozzle ko=흡인구 words=['w-nozzle', 'w-tip']
+    OK  (순회간호사 → 스크럽테크, me) Could you move the nozzle closer to the tip?
+    BAD (스크럽테크에게, 연기가 번지는 중, me) Excuse me, when you have a moment, I wonder if the nozzle might possibly be repositioned a little nearer to the source of the plume.
+        fix: Nozzle closer to the tip, please.
+    OK  (수술 기록, board) Evacuator nozzle held at the tip throughout; smoke captured at source.
+    why: 연기가 번지는 순간에는 에둘러 길게 말하면 무엇을 해야 하는지 늦게 전해져요. 같은 뜻이라도 급한 자리에서는 짧고 분명하게 말해요.
+  [swap] who=순회간호사 → 스크럽테크 · 흡인구 위치 icon=me words=['w-nozzle', 'w-tip', 'w-plume', 'w-move']
+    before: ['', 'The smoke will thin out by itself, so just keep going.', '']
+    * Could you bring the nozzle closer to the tip?  — 스크럽테크가 흡인구를 팁 가까이 대게 해서 연기를 발생원에서 잡는다.
+      The smoke will thin out by itself, so just keep going.  — 연기가 저절로 줄기를 기다리는 말이라 그동안 팀이 연기를 마신다.
+      I'll reach over the field and move the nozzle myself.  — 비멸균인 순회간호사가 멸균 필드 너머로 손을 뻗는 것은 오염 위험이 있다.
+    ko: 흡인구를 팁 가까이에 대 주실래요?
+    why: 흡인구는 멸균 필드 안에 있어서 스크럽한 사람이 옮겨요. 순회간호사는 말로 요청해요. 연기가 줄기를 기다리거나 필드 너머로 직접 손을 뻗는 것은 맞지 않아요.
+=== 9 소아 접지 패드 크기
+  [slider] words=['w-pad', 'w-grab', 'w-adult', 'w-child'] answerAt=0
+    cue: 순회간호사 → 소아 순회간호사: 동료가 패드를 집어 드는 것이 보이지만, 어떤 패드인지 아직 모른다. 단정하지 않고 먼저 무엇을 집었는지 묻는다.
+    *[0] Which pad did you grab?
+     [1] Is that an adult pad for a child?
+     [2] Wrong pad, that's way too big!
+    why: 무슨 패드인지 확인하기 전에 틀렸다고 말하면 동료가 방어적으로 돼요. 먼저 '어떤 패드를 집었어요?'라고 물으면 동료가 직접 보고 알아채요. 성인용 패드를 아이에게 쓰면 접촉이 한곳에 몰릴 수 있어서, 소아용 크기를 제조사 체중 범위에 맞춰 골라요.
+    ex: Which pad did you grab? / 어떤 패드를 집으셨어요?
+  [context] word=pad ko=패드 words=['w-pad', 'w-child']
+    OK  (순회간호사 → 소아 순회간호사, me) Let's match the pad to her weight range.
+    OK  (수술 기록, board) Pediatric return pad applied; sized to patient weight range.
+    BAD (패드를 잘못 집은 순간, 동료에게, me) In a child, an adult return electrode pad yields a higher current density over a smaller contact area, which risks thermal injury, so please reconsider the pad.
+        fix: Wait, that's an adult pad. Let's get the child pad.
+    why: 위급한 순간에 이유를 길게 풀어 말하면 손은 그대로 그 패드를 붙이게 돼요. 무엇이 문제인지와 무엇을 할지를 짧게 먼저 말하고, 이유는 나중에 설명해요.
+  [swap] who=순회간호사 → 소아 순회간호사 · 패드 크기 icon=me words=['w-pad', 'w-match', 'w-weight', 'w-range']
+    before: ['', 'A bigger pad is always safer, so grab the biggest one.', '']
+      A bigger pad is always safer, so grab the biggest one.  — 큰 패드가 항상 안전한 것은 아니다. 작은 몸에는 크기가 맞지 않아 밀착이 어렵다.
+    * Let's match the pad to her weight range first.  — 체중 범위에 맞는 크기를 먼저 고르자고 해서 제조사 기준을 따른다.
+      I'll trim an adult pad down so it fits her.  — 패드를 잘라 쓰면 제조사 설명에 어긋나고 접촉 면적과 전류 분포가 달라진다.
+    ko: 먼저 체중 범위에 맞는 패드를 골라요
+    why: 소아용 패드는 체중 범위에 맞춰 골라요. 크기가 너무 크면 몸에 닿지 못하고, 잘라 쓰는 것은 제조사 설명에 맞지 않아요. 크기는 제조사 표시와 기관 지침을 따라요.
+=== 10 습기·소독액 화상 예방
+  [slider] words=['w-prep', 'w-dry', 'w-fully', 'w-drape'] answerAt=1
+    cue: 순회간호사 → 순회간호사: 알코올 소독제를 바른 직후라 아직 마르지 않았다. 드레이프를 덮기 전에 다 말랐는지 확인하자고 한다.
+     [0] Is the prep dry yet?
+    *[1] Is the prep fully dry before we drape?
+     [2] Nobody drapes until the prep is dry.
+    why: 알코올 소독제가 덜 마르면 소작기 불꽃에 불이 붙을 수 있고, 패드 아래 고인 소독액은 피부 손상의 원인이 돼요. '다 말랐는지, 덮기 전에'처럼 시점을 짚는 질문이 확인으로 이어져요. 마르는 시간은 소독제 제조사 설명과 기관 정책을 따라요.
+    ex: Is the prep fully dry before we drape? / 드레이프를 덮기 전에 소독제가 완전히 말랐나요?
+  [context] word=prep ko=소독제 words=['w-prep', 'w-pool']
+    BAD (마취 전 환자에게, me) Pooled alcohol prep is a flammable hazard and can cause a thermal burn under the return electrode.
+        fix: We're letting the skin cleaner dry completely before we start, to keep you safe.
+    OK  (순회간호사 → 순회간호사, me) Let's wick away any pooled prep before we drape.
+    OK  (수술 기록, board) Prep allowed to dry fully; no pooling under pad or drapes.
+    why: 동료끼리는 정확한 위험을 그대로 말해도 돼요. 환자에게 화재나 화상 같은 말을 풀이 없이 하면 겁만 나요. 환자에게는 무엇을 하는지만 쉬운 말로 전해요.
+  [swap] who=순회간호사 → 순회간호사 · 소독제 말리기 icon=me words=['w-prep', 'w-wick', 'w-pool', 'w-drape', 'w-dry', 'w-fully']
+    before: ['', "A quick wipe is enough; it'll dry under the drape.", '']
+      A quick wipe is enough; it'll dry under the drape.  — 드레이프 아래에서 마르기를 기다리면 소독제가 갇혀 화상과 발화 위험이 남는다.
+      We'll start cautery and the heat will dry it off.  — 열로 말린다는 말은 소독제 위에서 소작하겠다는 뜻이라 발화 위험이 크다.
+    * Let's wick away pooled prep and let it dry fully before we drape.  — 고인 소독제를 걷어 내고 완전히 마른 뒤 덮자고 해서 시점까지 분명하다.
+    ko: 고인 소독제를 걷어 내고 다 마른 뒤에 덮어요
+    why: 소독제는 고이지 않게 걷어 내고 다 마른 뒤에 드레이프를 덮어요. 덮은 채 마르기를 기다리거나 소작 열로 말리는 것은 갇힌 소독액과 발화 위험을 남겨요.
+=== 11 단극·양극 선택
+  [slider] words=['w-bipolar', 'w-monopolar', 'w-delicate', 'w-set'] answerAt=2
+    cue: 순회간호사 → 스크럽테크: 집도의가 양극만 쓰겠다고 방금 말했다. 그 말을 스크럽테크에게 그대로 전한다.
+     [0] Do we have the bipolar forceps ready on the field?
+     [1] Let's set up bipolar for this delicate tissue first.
+    *[2] The surgeon wants bipolar only, so no monopolar out.
+    why: 양극을 쓸지 단극을 쓸지는 집도의가 정해요. 집도의가 이미 말했다면 '집도의가 이렇게 원한다'는 사실 그대로를 전해야 스크럽테크가 기구를 맞게 준비해요. 준비가 됐는지 묻거나 혼자 제안하는 말은 이미 정해진 결정을 전하는 말이 아니에요.
+    ex: The surgeon wants bipolar only, so no monopolar out. / 집도의가 양극만 원하시니 단극은 꺼내지 마세요.
+  [context] word=bipolar ko=양극 words=['w-bipolar', 'w-monopolar']
+    OK  (순회간호사 → 스크럽테크, me) Could we set up bipolar for this tissue?
+    BAD (마취 전 환자에게, me) We're using bipolar instead of monopolar, so no return electrode is needed.
+        fix: We'll use a tool that keeps the electricity to the small area being treated.
+    OK  (수술 기록, board) Bipolar used for delicate tissue; return pad not required.
+    why: 동료끼리는 bipolar, return electrode가 바로 통해요. 환자에게 풀이 없이 말하면 무슨 뜻인지 남지 않아요. 환자에게는 전기를 어디에 쓰는지를 쉬운 말로 전해요.
+  [swap] who=순회간호사 → 스크럽테크 · 양극 준비 icon=me words=['w-bipolar', 'w-monopolar', 'w-delicate', 'w-set']
+    before: ['', 'Monopolar and bipolar are the same, so use whichever is closer.', '']
+    * Could we set up bipolar for this delicate tissue?  — 스크럽테크에게 조직에 맞는 양극을 준비하자고 제안한다.
+      Monopolar and bipolar are the same, so use whichever is closer.  — 단극은 접지 패드가 필요하고 전류 경로가 달라 둘은 같지 않다.
+      I'll switch the surgeon over to bipolar myself.  — 어떤 방식을 쓸지는 집도의가 정한다. 간호사가 대신 바꾸는 것은 역할 밖이다.
+    ko: 섬세한 조직이니 양극을 준비해 주실래요?
+    why: 단극과 양극은 전류가 가는 길이 달라서 상황에 맞게 골라야 해요. 고르는 것은 집도의이고, 간호사와 스크럽은 그에 맞춰 준비해요.
+=== 12 오류 알람 대응
+  [slider] words=['w-check', 'w-unit', 'w-alarm', 'w-pad'] answerAt=0
+    cue: 순회간호사 → 생체의공 담당자: 패드 접촉 경보가 울려 소작은 이미 멈춘 상태라 급한 위험은 없다. 담당자에게 시간이 될 때 와서 봐 달라고 청한다.
+    *[0] Could you check the unit when you can?
+     [1] The pad alarm is on, can you check it?
+     [2] Alarm's on, cautery held, need you now!
+    why: 소작이 이미 멈춰서 위급하지 않을 때는 '시간 되실 때 봐 주시겠어요?'가 담당자에게 맞는 부탁이에요. 급할 때만 '지금 와 주세요'라고 해요. 기기 점검과 수리는 담당자가 하고, 다시 쓸지는 점검 결과와 집도의 판단, 기관 정책에 따라요.
+    ex: Could you check the unit when you can? / 시간 되실 때 기기를 봐 주시겠어요?
+  [context] word=fault ko=결함 words=['w-fault', 'w-cable']
+    OK  (순회간호사 → 생체의공 담당자, me) Let's find the fault before we reactivate.
+    OK  (수술 기록, board) Fault traced to loose cable connection; corrected before restart.
+    BAD (마취 전 환자에게, me) A fault in the return electrode circuit triggered the contact alarm.
+        fix: A safety alarm went off, so we paused to fix a connection.
+    why: 동료끼리는 fault, circuit 같은 말이 정확해요. 환자에게 풀이 없이 하면 기계가 고장 났다는 말로만 들려 겁이 나요. 환자에게는 무엇을 하는지를 쉬운 말로 전해요.
+  [swap] who=순회간호사 → 생체의공 담당자 · 경보 대응 icon=me words=['w-fault', 'w-reactivate', 'w-unit', 'w-alarm']
+    before: ['', "I'll just silence the alarm and carry on.", '']
+      I'll just silence the alarm and carry on.  — 경보를 끄면 접촉이 나빠도 알 수 없어 화상 위험이 남는다.
+    * Can you help us find the fault before we reactivate?  — 결함을 찾은 뒤에 다시 쓰자고 해서 경보의 원인을 확인한다.
+      I'll swap in a spare unit and start right away.  — 기기를 바꿔 바로 시작하겠다는 말이라, 원인이 패드나 케이블이면 그대로 남는다.
+    ko: 다시 쓰기 전에 결함을 같이 찾아 주실래요?
+    why: 접촉 경보는 패드나 케이블에 문제가 있다는 신호예요. 소리만 끄거나 기기만 바꾸면 원인이 그대로 남아요. 원인을 찾고 해결한 뒤 다시 쓰는 것이 맞아요.
+=== 13 부착면 피부 준비
+  [slider] words=['w-clip', 'w-hair', 'w-wipe', 'w-shave'] answerAt=1
+    cue: 순회간호사 → 순회간호사: 패드를 붙일 자리에 털이 있다. 동료에게 털을 어떻게 처리할지 방법을 제안한다.
+     [0] Should we trim the hair first?
+    *[1] Let's clip the hair and wipe the site.
+     [2] Shave it down and we're done with it.
+    why: 패드 자리의 털은 밀착을 방해해서 처리하되, 면도날은 피부에 작은 상처를 낼 수 있어 클리퍼로 깎는 것이 일반적인 방법이에요. 방법(clip)과 다음 단계(닦기)까지 짚는 말이 가장 도움이 돼요. 실제 방법은 기관 정책을 따라요.
+    ex: Let's clip the hair and wipe the site. / 털을 깎고 부위를 닦아요.
+  [context] word=hair ko=체모 words=['w-hair', 'w-clip']
+    BAD (마취 전 환자에게, me) We'll remove hair at the return electrode site so the adhesive achieves full skin contact.
+        fix: We'll trim a little hair where the pad goes so it sticks well.
+    OK  (순회간호사 → 순회간호사, me) Let's clip the hair and wipe the site first.
+    OK  (수술 기록, board) Hair clipped at pad site; skin cleaned and dry.
+    why: 동료끼리는 정확한 임상어가 빨라요. 환자에게 풀이 없이 하면 무슨 뜻인지 남지 않아요. 환자에게는 무엇을 하고 왜 하는지만 쉬운 말로 전해요.
+  [swap] who=순회간호사 → 순회간호사 · 부착면 준비 icon=me words=['w-clip', 'w-hair', 'w-wipe', 'w-seat', 'w-shave']
+    before: ['', 'Shave it down with a razor, the closer the better.', '']
+      Shave it down with a razor, the closer the better.  — 면도날은 피부에 작은 상처를 낼 수 있어서 일반적으로 클리퍼로 깎는다.
+      Put lotion on first so the pad slides into place.  — 로션이나 습기는 패드의 밀착을 방해한다.
+    * Let's clip the hair and wipe the site so the pad seats well.  — 클리퍼로 깎고 닦아서 패드가 안착하게 하자는 방법이다.
+    ko: 털을 깎고 부위를 닦아서 패드가 잘 붙게 해요
+    why: 털은 클리퍼로 깎고 부위를 닦아 마른 피부에 패드를 붙여요. 면도날로 상처를 내거나 로션을 바르면 접촉이 나빠져요. 방법은 기관 정책을 따라요.
+=== 14 이동 후 접촉 재확인
+  [slider] words=['w-reposition', 'w-recheck', 'w-pad', 'w-move'] answerAt=2
+    cue: 순회간호사 → 순회간호사: 체위를 바꾼 직후라 팀이 바로 다음 단계로 넘어가려 한다. 패드가 밀렸을 수 있으니 넘어가기 전에 다시 확인하자고 분명히 말한다.
+     [0] Did the pad stay put after that move?
+     [1] Let's recheck the pad after that move.
+    *[2] Hold on, recheck the pad before we go on.
+    why: 체위를 바꾸면 패드가 밀리거나 들뜰 수 있어요. 팀이 이미 다음으로 넘어가려 할 때는 궁금해하는 말보다 '넘어가기 전에 확인하자'가 분명해요. 확인을 일의 순서 안에 넣어 말하는 거예요.
+    ex: Hold on, recheck the pad before we go on. / 잠깐만요, 넘어가기 전에 패드를 다시 확인해요.
+  [context] word=pad ko=패드 words=['w-pad', 'w-recheck']
+    OK  (순회간호사 → 순회간호사, me) Let's recheck the pad after we reposition him.
+    BAD (수술 중 집도의에게, me) Excuse me, in light of the recent repositioning, might it be worthwhile to consider whether the pad has possibly shifted?
+        fix: We moved him. I'm rechecking the pad before you continue.
+    OK  (수술 기록, board) Return pad rechecked after repositioning; contact intact.
+    why: 집도의에게 지금 필요한 것은 무엇을 하고 있는지와 계속해도 되는지예요. 돌려서 길게 말하면 집도의가 어떻게 해야 할지 알기 어려워요.
+  [swap] who=순회간호사 → 순회간호사 · 체위 변경 뒤 icon=me words=['w-shift', 'w-lift', 'w-press', 'w-replace', 'w-pad']
+    before: ['', 'If it lifted, just press it back down and keep going.', '']
+    * If it lifted, let's replace it, not press it back.  — 들뜬 패드는 접착력이 약해져서 교체하는 것이 맞다.
+      If it lifted, just press it back down and keep going.  — 한 번 들뜬 패드를 눌러 붙이면 접착이 약해 다시 들뜨기 쉽다.
+      The pad was fine before, so it can't have shifted.  — 이전에 괜찮았다는 것은 지금의 접촉을 보장하지 않는다.
+    ko: 들떴다면 눌러 붙이지 말고 교체해요
+    why: 체위를 바꾼 뒤에는 이전 상태가 아니라 지금의 접촉을 확인해요. 들떴다면 눌러 붙이지 말고 교체해요. 교체 방법은 제조사 설명과 기관 지침을 따라요.
+=== 15 접지 부위 화상 발견
+  [slider] words=['w-burn', 'w-pad', 'w-seat', 'w-stop', 'w-cautery'] answerAt=1
+    cue: 순회간호사 → 선임 순회간호사: 패드를 뗐더니 그 자리에 화상이 보인다. 침착하지만 사실과 함께 소작을 멈추자는 제안까지 선임에게 전한다.
+     [0] I see a burn where the pad was.
+    *[1] A burn at the pad site, let's hold cautery.
+     [2] Burn! Everyone stop, call for help now!
+    why: 화상을 발견하면 본 것을 사실대로 말하고, 소작을 멈추자는 제안까지 하는 것이 필요해요. 사실만 말하면 멈추는 행동이 빠지고, 모두 멈추고 도움을 부르라고 소리치면 상황 판단이 앞서 팀이 혼란스러워요. 이후 처치와 협진은 의사가 정하고, 간호사는 알리고 기록해요.
+    ex: A burn at the pad site, let's hold cautery. / 패드 자리에 화상이 있어요, 소작을 멈춰요.
+  [context] word=burn ko=화상 words=['w-burn', 'w-pad']
+    OK  (순회간호사 → 선임 순회간호사, me) There's a burn where the pad was; let's hold cautery.
+    OK  (수술 기록, board) Burn noted at return pad site; surgeon and anesthesia notified.
+    BAD (수술 중 집도의에게, me) I regret to report that there may be what looks like a burn, possibly from the pad, though I'm not certain.
+        fix: Burn at the pad site. Please hold cautery.
+    why: 집도의에게는 무엇을 봤고 무엇을 해야 하는지를 짧게 말해요. 완곡하게 길게 말하면 소작이 계속돼 상처가 커질 수 있어요.
+  [swap] who=순회간호사 → 선임 순회간호사 · 화상 발견 icon=me words=['w-stop', 'w-cautery', 'w-notify', 'w-surgeon', 'w-anesthesia']
+    before: ['', "It's probably just redness; let's keep going and watch it.", '']
+      It's probably just redness; let's keep going and watch it.  — 화상일 수 있는 것을 짐작으로 넘기고 소작을 계속하면 손상이 커질 수 있다.
+    * Let's stop cautery and let the surgeon and anesthesia know.  — 소작을 멈추고 의사들에게 알리자는 말이라 수술팀 누구나 할 수 있는 조치다.
+      I'll start treating the burn myself and tell them later.  — 화상 처치는 의사가 정하는 일이라 간호사가 먼저 시작하고 나중에 알리는 것은 맞지 않다.
+    ko: 소작을 멈추고 집도의와 마취과에 알려요
+    why: 화상이 의심되면 소작을 멈추고 집도의와 마취과에 알려요. 짐작으로 넘기거나 혼자 처치하고 나중에 알리는 것은 맞지 않아요. 처치와 협진은 의사가 정하고, 간호사는 기록과 보고를 해요.
+=== 16 심박동기 소작 간섭
+  [slider] words=['w-pacemaker', 'w-monopolar'] answerAt=1
+    cue: 순회간호사 → 마취과 의사: 심박동기가 있는 환자에게 단극 소작을 쓸 예정이다. 장치를 어떻게 다룰지는 마취과가 정하므로, 사실을 알려 그 판단을 청한다.
+     [0] He has a pacemaker.
+    *[1] He has a pacemaker, and monopolar is planned.
+     [2] He has a pacemaker, monopolar is planned, and I'm worried.
+    why: 심박동기 환자의 장치 관리(자석, 재프로그래밍)는 마취과와 장치 담당 팀이 정해요. 간호사는 단극을 쓸 예정이라는 정보까지 정확히 알려서 판단할 재료를 줘요. 사실만 말하면 단극 사용 계획이 빠지고, 걱정을 덧붙이는 말은 필요한 정보가 아니에요.
+    ex: He has a pacemaker, and monopolar is planned. / 심박동기가 있고, 단극을 쓸 예정입니다.
+  [context] word=pacemaker ko=심박동기 words=['w-pacemaker', 'w-monopolar']
+    BAD (마취 전 환자에게, me) Your pacemaker may undergo electromagnetic interference and oversensing from the monopolar cautery.
+        fix: Your heart device can be affected by the electricity we use, so the anesthesia team will plan for it.
+    OK  (순회간호사 → 마취과 의사, me) He has a pacemaker, and we plan monopolar cautery.
+    OK  (수술 기록, board) Pacemaker noted; anesthesia aware before start.
+    why: 의료진끼리는 정확한 임상어가 빨라요. 환자에게 풀이 없이 하면 무슨 뜻인지 알 수 없고 겁이 나요. 환자에게는 무엇이 영향을 받고 누가 준비하는지를 쉬운 말로 전해요.
+  [swap] who=순회간호사 → 마취과 의사 · 심박동기 icon=me words=['w-pacemaker', 'w-monopolar']
+    before: ['', "I'll put the magnet on his chest to stop any problems.", '']
+      I'll put the magnet on his chest to stop any problems.  — 자석 사용은 마취과와 장치 팀이 정하는 일이라 간호사가 혼자 하면 안 된다.
+      The pacemaker will be fine, so no plan is needed.  — 괜찮을 것이라는 장담이고, 계획을 세울 기회를 없앤다.
+    * He has a pacemaker. How would you like to handle the cautery?  — 장치 관리는 마취과의 판단이라 사실을 알리고 방법을 묻는다.
+    ko: 심박동기가 있어요. 소작은 어떻게 할까요?
+    why: 심박동기와 단극 소작의 관계는 마취과와 장치 담당 팀이 판단해요. 간호사는 환자에게 장치가 있다는 사실과 소작 계획을 알리고 방법을 물어요. 혼자 자석을 쓰거나 괜찮다고 장담하는 것은 맞지 않아요.
+=== 17 소작기 오작동 화재 위험
+  [slider] words=['w-deactivate', 'w-ignition', 'w-risk', 'w-smoke', 'w-smell'] answerAt=2
+    cue: 순회간호사 → 스크럽테크: 연기 냄새가 나고 산소가 고여 있어 발화 위험이 있다. 스크럽테크에게 바로 소작기를 멈추라고 말해야 하는 순간이다.
+     [0] Could you please stop using cautery for a moment?
+     [1] Please stop cautery, I smell something burning.
+    *[2] Stop cautery now! I smell smoke, fire risk!
+    why: 불이 날 수 있는 순간에는 부탁하는 말투로 시간을 쓰면 안 돼요. 짧고 분명하게 지금 멈추라고 하고 이유를 한마디로 말해요. 소작을 멈추자고 말하는 것은 수술팀 누구나 할 수 있고, 산소 조절은 마취과가, 이후 대응은 팀의 절차가 정해요.
+    ex: Stop cautery now! I smell smoke, fire risk! / 지금 소작을 멈춰요! 연기 냄새가 나요, 화재 위험이에요!
+  [context] word=fire ko=화재 words=['w-fire', 'w-risk']
+    OK  (순회간호사 → 스크럽테크, me) Deactivate the ESU; we have a fire risk.
+    BAD (위기 순간, 스크럽테크에게, me) Excuse me, I smell what may be smoke, and since oxygen can accelerate combustion, it might be wise to consider whether a fire could potentially occur.
+        fix: Stop cautery now! Fire risk!
+    OK  (수술 기록, board) Fire risk identified; ESU deactivated; anesthesia notified.
+    why: 불이 날 수 있는 순간에는 이유를 길게 풀어 말하는 사이 소작이 계속돼요. 같은 뜻이라도 위기에서는 해야 할 일을 먼저 짧게 말해요.
+  [swap] who=순회간호사 → 스크럽테크 · 발화 위험 icon=me words=['w-deactivate', 'w-ignition', 'w-risk']
+    before: ['', "It's probably nothing; finish this cut first.", '']
+    * Please deactivate the ESU now, there's an ignition risk.  — 발화 위험을 말하고 소작기를 지금 멈추라고 해서 불이 나기 전에 막는다.
+      It's probably nothing; finish this cut first.  — 짐작으로 넘기고 소작을 끝내면 발화 위험이 그대로 남는다.
+      Pour saline on the drapes first, then stop cautery.  — 식염수를 붓는 것이 먼저가 되면 소작이 계속돼 위험이 길어진다.
+    ko: 발화 위험이 있으니 지금 소작기를 멈춰 주세요
+    why: 연기 냄새와 고인 산소는 발화 위험이에요. 먼저 소작을 멈추게 하고, 그다음 팀의 절차와 마취과의 산소 조절, 소화 준비가 이어져요. 짐작으로 넘기거나 순서를 바꾸면 위험이 길어져요.
+=== 18 접지 실패 응급 대응
+  [slider] words=['w-return', 'w-pad', 'w-read', 'w-hold', 'w-cautery'] answerAt=0
+    cue: 순회간호사 → 순회간호사: 접지 패드 수치가 읽히지 않는다. 원인은 아직 모른다. 일단 소작을 멈추게만 하고 다음 확인은 이어서 정한다.
+    *[0] The pad isn't reading, so hold cautery.
+     [1] The pad isn't reading, so hold cautery and recheck contact.
+     [2] The pad isn't reading, so hold cautery, recheck contact, and replace it.
+    why: 원인을 모르는 채 교체까지 말하면 순서를 앞서가요. 수치가 읽히지 않으면 먼저 소작을 멈추게 하고, 그다음 접촉과 케이블을 확인해서 원인에 맞게 정해요. 쓰던 패드를 계속 쓸지, 교체할지, 재개할지는 점검 결과와 집도의 판단, 기관 정책을 따라요.
+    ex: The pad isn't reading, so hold cautery. / 패드 수치가 읽히지 않으니 소작을 멈춰요.
+  [context] word=pad ko=패드 words=['w-pad', 'w-return']
+    OK  (순회간호사 → 순회간호사, me) The return pad isn't reading; hold cautery.
+    OK  (수술 기록, board) Return pad failed mid-case; cautery held; new pad applied.
+    BAD (수술 중 집도의에게, me) Doctor, I wanted to let you know that the return pad may possibly not be reading properly, if that's all right.
+        fix: Pad isn't reading. Hold cautery.
+    why: 집도의에게는 문제와 해야 할 일을 짧게 말해요. 양해를 구하며 에둘러 말하면 소작이 계속돼 패드가 없는 상태로 전류가 흐를 수 있어요.
+  [swap] who=순회간호사 → 순회간호사 · 패드 고장 icon=me words=['w-verify', 'w-reactivate', 'w-hold', 'w-cautery']
+    before: ['', 'Just turn the output up so it works through the pad.', '']
+      Just turn the output up so it works through the pad.  — 출력을 올리는 것은 집도의의 결정이고, 접촉이 나쁜 패드에서는 열 손상 위험이 커진다.
+    * Let's hold cautery and verify contact before we reactivate.  — 소작을 멈추고 접촉을 확인한 뒤 다시 켜자는 순서가 안전하다.
+      I'll tell the surgeon it's fixed once I tape the pad down.  — 테이프로 눌러 놓은 것은 확인이 아니고, 해결됐다고 알리기 전에 접촉을 확인해야 한다.
+    ko: 소작을 멈추고 접촉을 확인한 뒤에 다시 켜요
+    why: 패드가 읽히지 않으면 출력을 올려서 해결하려 하지 않고 소작을 멈춰요. 접촉을 확인하고 필요하면 교체한 뒤에 다시 시작하자고 말해요. 출력과 재개는 집도의가 정해요.
+=== 19 ICD 방전 위험
+  [slider] words=['w-icd', 'w-cautery', 'w-therapy', 'w-disable'] answerAt=1
+    cue: 순회간호사 → 마취과 의사: ICD가 있는 환자에게 소작을 쓸 예정이다. 장치 치료 기능을 어떻게 할지는 마취과가 정하므로, 사실을 알리고 계획을 묻는다.
+     [0] She has an ICD and cautery is planned today.
+    *[1] She has an ICD; what's your plan for it during cautery?
+     [2] She has an ICD, so therapy must be off before cautery.
+    why: ICD 환자의 치료 기능(자석, 프로그래밍으로 정지)은 마취과와 장치 담당 팀이 정해요. 간호사는 장치가 있다는 사실과 소작 계획을 알려서 마취과가 계획을 말하게 해요. 사실만 말하면 요청이 빠지고, '꺼야 한다'고 단정하면 의사의 결정을 대신하게 돼요.
+    ex: She has an ICD; what's your plan for it during cautery? / ICD가 있는데, 소작하는 동안 어떻게 하실 계획인가요?
+  [context] word=ICD ko=삽입형 제세동기 words=['w-icd', 'w-shock']
+    BAD (마취 전 환자에게, me) Your ICD may deliver an inappropriate shock from EMI, so tachytherapies will be suspended.
+        fix: Your heart device could give an unneeded shock from the electricity, so the team will plan for it first.
+    OK  (순회간호사 → 마취과 의사, me) She has an ICD; what's your plan during cautery?
+    OK  (수술 기록, board) ICD noted; plan for therapy confirmed with anesthesia before start.
+    why: 의료진끼리는 ICD, EMI 같은 정확한 말이 빨라요. 환자에게 풀이 없이 하면 무슨 뜻인지 모르고 충격이라는 말에 겁이 나요. 환자에게는 기기에 어떤 일이 생길 수 있고 팀이 미리 준비한다는 것을 쉬운 말로 전해요.
+  [swap] who=순회간호사 → 마취과 의사 · ICD 환자 icon=me words=['w-icd', 'w-cautery', 'w-therapy', 'w-magnet']
+    before: ['', "I'll put the magnet on her chest to stop the shocks.", '']
+      I'll put the magnet on her chest to stop the shocks.  — 자석의 효과와 사용은 장치와 계획에 따라 달라서 마취과와 장치 팀이 정한다.
+      The ICD only matters if she's awake, so no plan is needed.  — 마취 중에도 ICD는 작동할 수 있어서 계획이 필요 없다는 말은 사실이 아니다.
+    * She has an ICD. How would you like to handle therapy during cautery?  — 장치 치료 기능은 마취과가 정하므로 사실을 알리고 방법을 묻는다.
+    ko: ICD가 있어요. 소작하는 동안 치료 기능은 어떻게 할까요?
+    why: ICD의 치료 기능을 어떻게 할지는 마취과와 장치 담당 팀이 정해요. 간호사는 장치가 있다는 것을 알리고 계획을 물어요. 혼자 자석을 쓰거나 계획이 필요 없다고 하는 것은 맞지 않아요.
+=== 20 전기 손상 광범위 발견
+  [slider] words=['w-burn', 'w-extend', 'w-notify', 'w-surgeon'] answerAt=2
+    cue: 순회간호사 → 선임 순회간호사: 화상이 패드 자리를 넘어 번져 있다. 침착하지만 지금 바로 집도의에게 알려야 하는 상황이라, 선임에게 분명히 말한다.
+     [0] The burn looks bigger than the pad site.
+     [1] The burn goes past the pad site; should we tell the surgeon?
+    *[2] The burn goes past the pad site; tell the surgeon now.
+    why: 화상이 패드 자리를 넘어 번졌다면 알릴지 묻는 것이 아니라 알려야 해요. 크기만 말하면 보고라는 행동이 빠지고, 알릴지 묻는 것은 시간을 쓰게 해요. 협진이 필요한지는 의사가 정하고, 간호사는 알리고 기록해요.
+    ex: The burn goes past the pad site; tell the surgeon now. / 화상이 패드 자리를 넘었어요, 지금 집도의에게 알려요.
+  [context] word=injury ko=손상 words=['w-injury', 'w-extend']
+    OK  (순회간호사 → 선임 순회간호사, me) This injury goes beyond the pad site.
+    BAD (위기 순간, 선임에게, me) I wonder whether, in your experience, this injury might possibly be somewhat larger than the pad site, though I could be mistaken.
+        fix: This injury goes past the pad site. Let's tell the surgeon.
+    OK  (수술 기록, board) Electrical injury extends beyond pad site; surgeon notified.
+    why: 위기에서는 선임에게도 무엇을 봤고 무엇을 할지 짧게 말해요. 조심스럽게 길게 돌려 말하면 알려야 할 시간이 늦어져요.
+  [swap] who=순회간호사 → 선임 순회간호사 · 손상 범위 icon=me words=['w-notify', 'w-surgeon', 'w-extend', 'w-injury']
+    before: ['', "It's probably surface-level; I'll treat it after the case.", '']
+    * Let's tell the surgeon now and note how far it extends.  — 집도의에게 알리고 번진 범위를 기록하자는 말이라 간호사의 역할 안이다.
+      It's probably surface-level; I'll treat it after the case.  — 깊이를 모른 채 짐작으로 미루면 처치가 늦어지고, 처치는 의사가 정한다.
+      I'll order the consult and tell the surgeon afterward.  — 협진을 정하는 것은 의사이고, 먼저 알리지 않고 나중에 말하는 순서도 맞지 않다.
+    ko: 집도의에게 지금 알리고 번진 범위를 기록해요
+    why: 전기 손상이 번졌다면 먼저 집도의에게 알리고 범위를 기록해요. 협진이 필요한지와 처치는 의사가 정해요. 짐작으로 미루거나 먼저 정한 뒤 알리는 것은 맞지 않아요.
