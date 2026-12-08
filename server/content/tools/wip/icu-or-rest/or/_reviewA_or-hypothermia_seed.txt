@@ -1,0 +1,259 @@
+=== 0 중심 체온 지속 감시 | room=OR 1 role=colleague acuity=routine diff=1
+  persona: {'name': 'Hannah Cole', 'ageRange': '30s', 'sub': 'Circulating RN / Female', 'mood': 'neutral', 'personality': '꼼꼼하고 감시에 충실', 'speakingStyle': '수치를 확인하며 말한다', 'gender': 'female'}
+  tagline: Let's keep a continuous core temp reading on her throughout the case.
+  brief: 수술 내내 중심 체온을 지속적으로 감시하세요.
+  goals: ['중심 체온을 지속적으로 감시한다', '체온 변화를 조기에 파악한다']
+  skills: ['core temp 감시', '지속 모니터링', '팀 소통']
+  0.0 KP Let's monitor her core temperature continuously.  || 그녀의 심부 체온을 지속적으로 감시합시다.
+  0.1 KP I'll watch for any downward trend.  || 하강 추세가 있는지 지켜볼게요.
+  0.2 KP Keeping her normothermic is the goal.  || 정상체온을 유지하는 것이 목표예요.
+  0.3    Let me check her temperature right now.  || 지금 바로 체온을 확인할게요.
+  0.4    We can't afford to lose track of even a small drop.  || 작은 하강조차 놓치면 안 돼요.
+  0.5    I'll flag it to the team if the trend keeps dropping.  || 추세가 내려가면 팀에 바로 알릴게요.
+  order1: Our goal is to keep her normothermic.
+=== 1 가온 담요 적용 | room=OR 2 role=colleague acuity=routine diff=1
+  persona: {'name': 'Eric Sanders', 'ageRange': '30s', 'sub': 'Circulating RN / Male', 'mood': 'neutral', 'personality': '실행이 빠르고 준비성이 좋음', 'speakingStyle': '간결히 행동을 알린다', 'gender': 'male'}
+  tagline: Let's get the forced-air warming blanket on before we lose any body heat.
+  brief: forced-air 가온 담요를 적용해 체온을 유지하세요.
+  goals: ['가온 담요를 적용한다', '능동 가온으로 체온을 유지한다']
+  skills: ['forced-air 가온', '체온 유지', '팀 협업']
+  1.0 KP Let's place the forced-air warmer now.  || 지금 강제 온풍식 온풍기를 놓읍시다.
+  1.1 KP Active warming keeps her temperature up.  || 능동 가온이 체온을 유지시켜 줘요.
+  1.2 KP I'll set it to the appropriate temperature.  || 적절한 온도로 설정할게요.
+  1.3    Let's cover her quickly before we lose any body heat.  || 체온을 잃기 전에 얼른 덮읍시다.
+  1.4    This blanket should keep her much warmer.  || 이 담요가 체온을 훨씬 더 따뜻하게 지켜줄 거예요.
+  1.5    I'll check the setting once it's on.  || 장치를 켠 뒤 설정을 확인할게요.
+  order1: Let's get the blanket over her before she loses heat.
+=== 2 가온 수액 적용 | room=OR 3 role=colleague acuity=routine diff=1
+  persona: {'name': 'Megan Ford', 'ageRange': '20s', 'sub': 'Circulating RN / Female', 'mood': 'neutral', 'personality': '성실하고 세심함', 'speakingStyle': '조치를 차분히 알린다', 'gender': 'female'}
+  tagline: Let's run her IV fluids through the fluid warmer to prevent heat loss.
+  brief: 수액을 가온하여 투여해 열손실을 예방하세요.
+  goals: ['수액을 가온하여 투여한다', '수액으로 인한 열손실을 예방한다']
+  skills: ['수액 가온', '열손실 예방', '팀 협업']
+  2.0 KP Let's warm the IV fluids before infusing.  || 주입하기 전에 정맥 수액을 데웁시다.
+  2.1 KP Cold fluids drop the core temperature fast.  || 차가운 수액은 심부 체온을 빠르게 떨어뜨려요.
+  2.2 KP I'll set up the fluid warmer now.  || 지금 수액 가온기를 준비할게요.
+  2.3    Let's make sure every bag is warmed before it goes in.  || 들어가기 전에 모든 백이 데워졌는지 확인합시다.
+  2.4    I'll check the fluid temperature before infusing.  || 주입 전에 수액 온도를 확인할게요.
+  2.5    We need the warmer running the whole case.  || 가온기는 수술 내내 켜져 있어야 해요.
+  order1: Cold fluids drop the core temperature fast.
+=== 3 실내 온도 조정 | room=OR 1 role=colleague acuity=routine diff=1
+  persona: {'name': 'Justin Reed', 'ageRange': '30s', 'sub': 'Circulating RN / Male', 'mood': 'neutral', 'personality': '환경 관리에 신경 씀', 'speakingStyle': '팀에 제안한다', 'gender': 'male'}
+  tagline: Can we bump the room temperature up a couple degrees before we bring the patient in?
+  brief: 수술실 온도를 조정해 환자의 열손실을 줄이세요.
+  goals: ['수술실 온도를 조정한다', '환경적 열손실을 줄인다']
+  skills: ['실온 관리', '환경 조정', '팀 협업']
+  3.0 KP Let's raise the room temperature a bit.  || 실내 온도를 조금 올립시다.
+  3.1 KP A warmer room reduces the patient's heat loss.  || 더 따뜻한 방은 환자의 열손실을 줄여줘요.
+  3.2 KP We can adjust once the case is underway.  || 수술이 진행되면 조정할 수 있어요.
+  3.3    Let's check the temperature before she comes in.  || 환자가 들어오기 전에 온도를 확인합시다.
+  3.4    I'll set the thermostat a couple degrees higher.  || 온도조절기를 몇 도 더 높게 설정할게요.
+  3.5    A colder room puts her at higher risk.  || 더 추운 방은 그녀를 더 큰 위험에 놓아요.
+  order1: A colder room puts her at higher risk.
+=== 4 노출 최소화 | room=OR 2 role=colleague acuity=routine diff=1
+  persona: {'name': 'Amanda Hughes', 'ageRange': '30s', 'sub': 'Scrub Tech / Female', 'mood': 'neutral', 'personality': '세심하고 배려심 있음', 'speakingStyle': '부드럽게 상기시킨다', 'gender': 'female'}
+  tagline: Let's keep her covered as much as we can and only expose the surgical site.
+  brief: 환자의 노출을 최소화해 체온 손실을 줄이세요.
+  goals: ['환자 노출을 최소화한다', '체온 손실을 줄인다']
+  skills: ['노출 최소화', '체온 보존', '팀 협업']
+  4.0 KP Let's keep everything but the site covered.  || 부위만 빼고 나머지는 덮어 둡시다.
+  4.1 KP Minimizing exposure conserves body heat.  || 노출을 최소화하면 체온이 보존돼요.
+  4.2 KP I'll add warm blankets where I can.  || 가능한 곳에는 따뜻한 담요를 더할게요.
+  4.3    We only need the surgical site exposed.  || 수술 부위만 노출하면 돼요.
+  4.4    Let's cover her head and feet first.  || 먼저 머리와 발을 덮읍시다.
+  4.5    I'll check how much skin is still uncovered.  || 아직 덮이지 않은 피부가 얼마나 되는지 확인할게요.
+  order1: I'll check how much skin is still uncovered.
+=== 5 입실 기저 체온 확인 | room=PRE-OP 1 role=patient acuity=routine diff=1
+  persona: {'name': 'Carol Hudson', 'ageRange': '60s', 'sub': '65y / Female', 'mood': 'worried', 'personality': '추위를 많이 타고 예민함', 'speakingStyle': '떨며 불편을 호소한다', 'gender': 'female'}
+  tagline: I've been freezing in this waiting room — is my temperature okay?
+  brief: 입실 시 기저 체온을 확인하고 환자와 소통하세요.
+  goals: ['입실 시 기저 체온을 확인한다', '환자를 따뜻하게 유지하며 안심시킨다']
+  skills: ['기저 체온 확인', '환자 소통', '체온 관리']
+  5.0 KP Let me check your temperature before we go in.  || 들어가기 전에 체온을 확인할게요.
+  5.1 KP I'll get you a warm blanket right away.  || 따뜻한 담요를 곧바로 가져다드릴게요.
+  5.2 KP We'll keep you warm and comfortable during surgery.  || 수술 내내 따뜻하고 편안하게 해드릴게요.
+  5.3    Your temperature looks normal right now.  || 지금 체온은 정상으로 보여요.
+  5.4    I'll come check on you again soon.  || 곧 다시 와서 확인할게요.
+  5.5    I'll stay close and keep you comfortable.  || 가까이 있으면서 편안하게 해드릴게요.
+  order1: Let me check your temperature first.
+=== 6 장시간 수술 저체온 위험 | room=OR 1 role=colleague acuity=urgent diff=2
+  persona: {'name': 'Nicole Barrett', 'ageRange': '30s', 'sub': 'Circulating RN / Female', 'mood': 'neutral', 'personality': '계획적이고 선제적', 'speakingStyle': '전략을 짚어 말한다', 'gender': 'female'}
+  tagline: This case is going to run long — let's stay ahead of hypothermia from the start.
+  brief: 장시간 수술에서 저체온 위험을 선제적으로 관리하세요.
+  goals: ['장시간 수술의 저체온 위험을 인지한다', '선제적으로 가온을 강화한다']
+  skills: ['장시간 저체온 관리', '선제 대응', '팀 협업']
+  6.0 KP Long cases put her at higher risk for hypothermia.  || 장시간 수술은 저체온 위험을 더 높여요.
+  6.1 KP Let's use every warming measure we have.  || 우리가 가진 모든 가온 조치를 씁시다.
+  6.2 KP I'll trend her temperature every fifteen minutes.  || 15분마다 체온 추이를 기록할게요.
+  6.3    We should start warming her before we even begin.  || 시작하기도 전에 미리 가온을 시작해야 해요.
+  6.4    Let's stay ahead of hypothermia from the start.  || 처음부터 저체온보다 앞서 갑시다.
+  order1: Long cases put her at higher risk for hypothermia.
+=== 7 세척액 가온 | room=OR 2 role=colleague acuity=urgent diff=2
+  persona: {'name': 'David Cho', 'ageRange': '30s', 'sub': 'Scrub Tech / Male', 'mood': 'neutral', 'personality': '준비성 있고 협조적', 'speakingStyle': '물품 상태를 알린다', 'gender': 'male'}
+  tagline: Let's make sure the irrigation fluid is warmed before the surgeon uses it.
+  brief: 세척액을 가온하여 사용해 체온 손실을 막으세요.
+  goals: ['세척액을 가온하여 사용한다', '세척으로 인한 열손실을 예방한다']
+  skills: ['세척액 온도 관리', '열손실 예방', '팀 협업']
+  7.0 KP Let's warm the irrigation fluid first.  || 먼저 세척액을 데웁시다.
+  7.1 KP Cold irrigation cools the body cavity fast.  || 차가운 세척액은 체강을 빠르게 식혀요.
+  7.2 KP I'll keep warmed bottles ready for the surgeon.  || 집도의를 위해 데운 병을 준비해 둘게요.
+  7.3    I'll check the irrigation temperature before we start.  || 시작하기 전에 세척액 온도를 확인할게요.
+  7.4    Cold fluid in the cavity can drop her temperature quickly.  || 체강 안의 차가운 수액은 체온을 빠르게 떨어뜨릴 수 있어요.
+  order1: Cold irrigation cools the body cavity fast.
+=== 8 소아 저체온 취약 | room=OR 3 role=colleague acuity=urgent diff=2
+  persona: {'name': 'Karen Bishop', 'ageRange': '40s', 'sub': 'Pediatric RN / Female', 'mood': 'neutral', 'personality': '소아 간호에 능숙', 'speakingStyle': '주의 깊게 상기시킨다', 'gender': 'female'}
+  tagline: She's so small — kids lose heat fast, so let's be aggressive with warming.
+  brief: 소아 환자는 저체온에 취약하므로 적극적으로 체온을 관리하세요.
+  goals: ['소아의 저체온 취약성을 인지한다', '적극적으로 체온을 관리한다']
+  skills: ['소아 체온 관리', '적극 가온', '팀 협업']
+  8.0 KP Children lose body heat much faster than adults.  || 아이들은 어른보다 체온을 훨씬 빠르게 잃어요.
+  8.1 KP Let's warm the room and use active warming early.  || 실내를 데우고 일찍부터 능동 가온을 씁시다.
+  8.2 KP I'll monitor her temperature very closely.  || 체온을 아주 면밀히 감시할게요.
+  8.3    She's small, so she'll lose heat much faster.  || 몸이 작아서 체온을 훨씬 빠르게 잃을 거예요.
+  8.4    Let's start active warming early for children.  || 아이들은 일찍부터 능동 가온을 시작합시다.
+  order1: She's small, so she'll lose heat much faster.
+=== 9 노인 열손실 대비 | room=OR 1 role=colleague acuity=urgent diff=2
+  persona: {'name': 'Frank Doyle', 'ageRange': '40s', 'sub': 'Circulating RN / Male', 'mood': 'neutral', 'personality': '노인 위험 관리에 밝음', 'speakingStyle': '위험 요인을 짚는다', 'gender': 'male'}
+  tagline: He's elderly with low muscle mass — he'll lose heat quickly, so let's prep warming now.
+  brief: 노인 환자의 열손실에 대비해 미리 가온을 준비하세요.
+  goals: ['노인의 열손실 위험을 인지한다', '선제적으로 가온을 준비한다']
+  skills: ['노인 열손실 대비', '선제 가온', '팀 협업']
+  9.0 KP Older patients are prone to rapid heat loss.  || 노인 환자는 급격한 열손실에 취약해요.
+  9.1 KP Let's pre-warm before induction.  || 유도 전에 미리 가온합시다.
+  9.2    Let's pre-warm her early, well before induction.  || 유도 훨씬 전부터 미리 가온을 시작합시다.
+  9.3 KP I'll keep active warming on throughout.  || 내내 능동 가온을 켜 둘게요.
+  9.4    Older patients lose heat faster, so let's start early.  || 노인 환자는 체온을 더 빨리 잃으니 일찍 시작합시다.
+  9.5    I'll make sure the warming is ready before he arrives.  || 그가 도착하기 전에 가온이 준비됐는지 확인할게요.
+  order1: Older patients are prone to rapid heat loss.
+=== 10 대량 수혈 저체온 | room=OR 2 role=colleague acuity=urgent diff=2
+  persona: {'name': 'Sophia Lin', 'ageRange': '30s', 'sub': 'Anesthesiologist / Female', 'mood': 'neutral', 'personality': '신중하고 협조적', 'speakingStyle': '상태를 공유하며 조율한다', 'gender': 'female'}
+  tagline: We're transfusing a lot of units — let's run them through the warmer to avoid dropping her temp.
+  brief: 대량 수혈 시 혈액을 가온해 저체온을 예방하세요.
+  goals: ['수혈 혈액을 가온한다', '대량 수혈로 인한 저체온을 예방한다']
+  skills: ['수혈 가온', '저체온 예방', '팀 협업']
+  10.0 KP Let's warm all the blood products.  || 혈액 제제를 모두 데웁시다.
+  10.1 KP Rapid cold transfusion drops core temperature.  || 급격한 저온 수혈은 심부 체온을 떨어뜨려요.
+  10.2 KP I'll keep the fluid warmer running.  || 수액 가온기를 계속 돌려 둘게요.
+  10.3    Let's run the blood through the warmer too.  || 혈액도 가온기를 거쳐 보냅시다.
+  10.4    Cold blood products can drop her temperature fast.  || 차가운 혈액 제제는 체온을 빠르게 떨어뜨릴 수 있어요.
+  order1: Rapid cold transfusion drops core temperature.
+=== 11 체온 하강 추세 보고 | room=OR 3 role=colleague acuity=urgent diff=2
+  persona: {'name': 'Grace Palmer', 'ageRange': '30s', 'sub': 'Circulating RN / Female', 'mood': 'worried', 'personality': '변화에 민감하고 적극적', 'speakingStyle': '수치를 명확히 보고한다', 'gender': 'female'}
+  tagline: Her core temp's dropped to 35.4 and still trending down — I'm flagging it to the team.
+  brief: 체온 하강 추세를 감지하고 팀에 보고하세요.
+  goals: ['체온 하강 추세를 감지한다', '팀에 보고하고 중재를 강화한다']
+  skills: ['하강 추세 감지', '팀 보고', '조기 중재']
+  11.0 KP Her temperature is trending down — now 35.4.  || 체온이 계속 내려가고 있어요 — 지금 35.4도예요.
+  11.1 KP I'm escalating our warming measures.  || 가온 조치를 강화하고 있어요.
+  11.2 KP Let's reassess in ten minutes.  || 10분 뒤에 다시 평가합시다.
+  11.3    I'll keep monitoring until it stabilizes.  || 안정될 때까지 계속 감시할게요.
+  11.4    Her temperature keeps dropping, so let's escalate now.  || 체온이 계속 떨어져서 지금 강화합시다.
+  order1: Her temperature keeps dropping, so I'm flagging it to the team.
+=== 12 마취 열재분포 대비 | room=OR 1 role=colleague acuity=routine diff=2
+  persona: {'name': 'Alan Pierce', 'ageRange': '40s', 'sub': 'Anesthesiologist / Male', 'mood': 'neutral', 'personality': '생리를 잘 아는 전문가', 'speakingStyle': '원리를 짚어 설명한다', 'gender': 'male'}
+  tagline: Right after induction her temp will drop from redistribution — let's pre-warm to blunt it.
+  brief: 마취 유도 후 열재분포에 대비해 사전 가온하세요.
+  goals: ['마취 후 열재분포를 예상한다', '사전 가온으로 체온 저하를 완화한다']
+  skills: ['redistribution 대비', '사전 가온', '팀 협업']
+  12.0 KP Heat redistributes right after induction.  || 유도 직후 열이 재분포돼요.
+  12.1 KP Pre-warming reduces that initial drop.  || 미리 가온하면 그 초기 하강이 줄어요.
+  12.2 KP Let's warm her before we go under.  || 마취되기 전에 그녀를 데웁시다.
+  12.3    Her temperature often drops right after we induce her.  || 마취를 유도한 직후 체온이 자주 떨어져요.
+  12.4    Let's pre-warm early to reduce that initial drop.  || 그 초기 하강을 줄이려면 일찍부터 미리 가온합시다.
+  order1: Heat redistributes right after induction.
+=== 13 개복 노출 열손실 | room=OR 2 role=colleague acuity=urgent diff=2
+  persona: {'name': 'Rebecca Stone', 'ageRange': '30s', 'sub': 'Circulating RN / Female', 'mood': 'neutral', 'personality': '상황 인지가 빠름', 'speakingStyle': '대책을 제안한다', 'gender': 'female'}
+  tagline: With the abdomen open this long, she's losing a lot of heat — let's cover and warm what we can.
+  brief: 개복으로 인한 열손실을 줄이도록 노출을 관리하세요.
+  goals: ['개복으로 인한 열손실을 인지한다', '노출을 관리해 체온을 보존한다']
+  skills: ['개복 열손실 관리', '노출 최소화', '팀 협업']
+  13.0 KP The open abdomen is a major source of heat loss.  || 열린 복부는 열손실의 주요 원인이에요.
+  13.1 KP Let's cover exposed areas and warm the room.  || 노출된 부위를 덮고 실내를 데웁시다.
+  13.2 KP I'll keep the forced-air warmer maximized.  || 강제 온풍식 온풍기를 최대로 가동해 둘게요.
+  13.3    The open abdomen loses heat fast.  || 열린 복부는 열을 빠르게 잃어요.
+  13.4    Let's cover every area we can while it's open.  || 열려 있는 동안 가능한 모든 부위를 덮읍시다.
+  order1: The open abdomen is a major source of heat loss.
+=== 14 목표 정상체온 유지 | room=OR 3 role=colleague acuity=routine diff=2
+  persona: {'name': 'Michelle Ward', 'ageRange': '30s', 'sub': 'Circulating RN / Female', 'mood': 'neutral', 'personality': '목표 지향적', 'speakingStyle': '기준을 명확히 말한다', 'gender': 'female'}
+  tagline: Let's keep her above 36 degrees the whole case — that's our normothermia target.
+  brief: 목표 정상체온을 설정하고 수술 내내 유지하세요.
+  goals: ['정상체온 목표를 설정한다', '수술 내내 목표 체온을 유지한다']
+  skills: ['정상체온 목표', '지속 유지', '팀 협업']
+  14.0 KP Our target is to keep her above 36 degrees.  || 우리 목표는 36도 위로 유지하는 거예요.
+  14.1 KP Normothermia lowers infection and bleeding risk.  || 정상체온은 감염과 출혈 위험을 낮춰요.
+  14.2 KP Let's maintain active warming to hit that goal.  || 그 목표를 위해 능동 가온을 유지합시다.
+  14.3    Let's set a target above 36 degrees for every case.  || 모든 수술마다 36도 위로 목표를 설정합시다.
+  14.4    Staying normothermic lowers her risk of bleeding.  || 정상체온을 유지하면 출혈 위험이 낮아져요.
+  order1: Let's set a target above 36 degrees for every case.
+=== 15 중증 저체온 응고장애 | room=OR 1 role=colleague acuity=critical diff=3
+  persona: {'name': 'Jason Webb', 'ageRange': '40s', 'sub': 'Anesthesiologist / Male', 'mood': 'worried', 'personality': '위기 인지가 빠름', 'speakingStyle': '긴박하게 상황을 공유한다', 'gender': 'male'}
+  tagline: She's at 33 degrees and starting to ooze everywhere — hypothermia's hitting her coagulation.
+  brief: 중증 저체온으로 인한 응고장애를 인지하고 재가온을 강화하세요.
+  goals: ['저체온성 응고장애를 인지한다', '적극적 재가온으로 응고 기능을 회복시킨다']
+  skills: ['저체온 응고병증 인지', '적극 재가온', '팀 협업']
+  15.0 KP Her hypothermia is impairing coagulation.  || 저체온증이 응고를 손상시키고 있어요.
+  15.1 KP Let's aggressively rewarm and warm all products.  || 적극적으로 재가온하고 모든 제제를 데웁시다.
+  15.2 KP I'll alert the team about the bleeding risk.  || 출혈 위험을 팀에 알릴게요.
+  15.3    Her coagulation is worse now that she's cold.  || 체온이 떨어져서 응고 기능이 더 나빠졌어요.
+  15.4    Let's warm all the blood products aggressively.  || 모든 혈액 제제를 적극적으로 데웁시다.
+  order1: I'll alert the team about the bleeding risk.
+=== 16 저체온 부정맥 발생 | room=OR 2 role=colleague acuity=critical diff=3
+  persona: {'name': 'Laura Bennett', 'ageRange': '40s', 'sub': 'Anesthesiologist / Female', 'mood': 'worried', 'personality': '침착하지만 긴장', 'speakingStyle': '리듬 변화를 짚는다', 'gender': 'female'}
+  tagline: Her rhythm's getting irregular as she cools — this could be hypothermia-driven, let's rewarm fast.
+  brief: 저체온으로 인한 부정맥을 인지하고 즉시 재가온하세요.
+  goals: ['저체온성 부정맥을 인지한다', '즉시 재가온하며 심전도를 감시한다']
+  skills: ['저체온 부정맥 인지', '재가온', '팀 협업']
+  16.0 KP The arrhythmia may be from her low temperature.  || 이 부정맥은 낮은 체온 때문일 수 있어요.
+  16.1 KP Let's rewarm aggressively and monitor the rhythm.  || 적극적으로 재가온하고 리듬을 감시합시다.
+  16.2 KP Keep the crash cart close by.  || 응급 카트를 가까이에 둬요.
+  16.3    Her low temperature could be causing this arrhythmia.  || 낮은 체온이 이 부정맥을 일으키고 있을 수 있어요.
+  16.4    Let's watch the rhythm closely while we rewarm her.  || 재가온하는 동안 리듬을 면밀히 지켜봅시다.
+  order1: Her low temperature could be causing this arrhythmia.
+=== 17 shivering 산소요구 급증 | room=PACU 1 role=colleague acuity=critical diff=3
+  persona: {'name': 'Kevin Doyle', 'ageRange': '30s', 'sub': 'PACU RN / Male', 'mood': 'worried', 'personality': '신속 대응형', 'speakingStyle': '다급히 조치를 알린다', 'gender': 'male'}
+  tagline: He's shivering hard now and his oxygen demand is spiking — we need to control this fast.
+  brief: shivering으로 산소요구가 급증한 환자를 즉시 중재하세요.
+  goals: ['shivering으로 인한 산소요구 급증을 인지한다', '적극 가온과 중재로 산소요구를 낮춘다']
+  skills: ['shivering 중재', '산소요구 관리', '팀 협업']
+  17.0 KP Shivering is driving his oxygen demand way up.  || 떨림 때문에 산소요구가 급격히 올라가고 있어요.
+  17.1 KP Let's actively warm him and consider medication.  || 적극적으로 데우고 약물도 고려합시다.
+  17.2 KP Increase his oxygen and watch his saturation.  || 산소를 늘리고 산소포화도를 지켜보세요.
+  17.3    He's shivering hard, so his oxygen demand is spiking.  || 심하게 떨어서 산소요구가 급증하고 있어요.
+  17.4    I'll watch his saturation closely and consider medication.  || 산소포화도를 면밀히 지켜보고 약물도 고려할게요.
+  order1: I'm calling for help — he's shivering hard and his oxygen demand is spiking.
+=== 18 재가온 실패 지속 저하 | room=OR 3 role=colleague acuity=critical diff=3
+  persona: {'name': 'Steven Price', 'ageRange': '40s', 'sub': 'Anesthesiologist / Male', 'mood': 'worried', 'personality': '문제 해결 지향적', 'speakingStyle': '원인을 따져 묻는다', 'gender': 'male'}
+  tagline: We've maxed out warming and her temp still won't come up — she keeps dropping.
+  brief: 재가온에 실패하고 체온이 지속 저하하는 상황에 대응하세요.
+  goals: ['재가온 실패를 인지한다', '원인을 탐색하고 상급 재가온을 고려한다']
+  skills: ['재가온 실패 대응', '원인 탐색', '팀 협업']
+  18.0 KP Despite maximal warming, her temp keeps falling.  || 최대한 가온해도 체온이 계속 떨어져요.
+  18.1 KP Let's look for an underlying cause.  || 근본 원인을 찾아봅시다.
+  18.2 KP We may need advanced rewarming methods.  || 상급 재가온 방법이 필요할 수 있어요.
+  18.3    Despite everything, her temperature keeps falling.  || 이렇게 했는데도 체온이 계속 떨어져요.
+  18.4    We need to find the underlying cause of this.  || 이것의 근본 원인을 찾아야 해요.
+  order1: Despite maximal warming, her temp keeps falling, so I'm calling for help.
+=== 19 저체온 심정지 위험 | room=OR 1 role=colleague acuity=critical diff=3
+  persona: {'name': 'Robert Vaughn', 'ageRange': '40s', 'sub': 'Anesthesiologist / Male', 'mood': 'worried', 'personality': '위기 지휘형', 'speakingStyle': '단호히 지시한다', 'gender': 'male'}
+  tagline: She's down to 30 degrees and bradycardic — we're on the edge of a hypothermic arrest.
+  brief: 저체온으로 인한 심정지 위험에 대비해 즉시 대응하세요.
+  goals: ['저체온성 심정지 위험을 인지한다', '적극 재가온하며 심정지에 대비한다']
+  skills: ['저체온 심정지 대비', '적극 재가온', '팀 협업']
+  19.0 KP She's at high risk for a hypothermic cardiac arrest.  || 그녀는 저체온성 심정지의 고위험군이에요.
+  19.1 KP Let's rewarm aggressively and prep for a code.  || 적극적으로 재가온하고 코드 상황에 대비합시다.
+  19.2 KP Handle her gently — cold hearts are irritable.  || 부드럽게 다뤄주세요 — 차가운 심장은 과민해요.
+  19.3    Cold hearts can go into arrest more easily.  || 차가운 심장은 더 쉽게 정지될 수 있어요.
+  19.4    Let's prep the code cart just in case.  || 혹시 모르니 코드 카트를 준비합시다.
+  order1: I'm calling for help now — she's at high risk for a hypothermic arrest.
+=== 20 과가온 고체온 대응 | room=OR 2 role=colleague acuity=urgent diff=3
+  persona: {'name': 'Julie Nash', 'ageRange': '30s', 'sub': 'Circulating RN / Female', 'mood': 'worried', 'personality': '균형을 중시', 'speakingStyle': '조정을 제안한다', 'gender': 'female'}
+  tagline: We overdid the warming — she's up to 38.5 now, so let's back off and cool her down.
+  brief: 과도한 가온으로 인한 고체온을 인지하고 조정하세요.
+  goals: ['과가온으로 인한 고체온을 인지한다', '가온을 조정해 체온을 정상화한다']
+  skills: ['과열 인지', '가온 조정', '팀 협업']
+  20.0 KP We've overshot — her temp is climbing too high.  || 너무 과했어요 — 체온이 너무 높이 오르고 있어요.
+  20.1 KP Let's reduce the active warming now.  || 지금 능동 가온을 줄입시다.
+  20.2 KP I'll monitor for any signs of overheating.  || 과열 징후가 있는지 감시할게요.
+  20.3    Her temperature is way too high now, so let's back off.  || 체온이 지금 너무 높으니 물러섭시다.
+  20.4    Let's watch for any signs she's climbing too high again.  || 다시 너무 높이 오르는 징후가 있는지 지켜봅시다.
+  order1: We've overshot — her temp is climbing too high.

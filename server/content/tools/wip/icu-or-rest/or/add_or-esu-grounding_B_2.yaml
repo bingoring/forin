@@ -1,0 +1,80 @@
+- sit: 3
+  rows:
+    - {en: "Power it on and confirm the tone works.", tag: "전원 점검", icon: gear, why: "Power it on과 confirm the tone works를 and로 이어, 켜는 일과 확인하는 일을 순서대로 말해요.", decoy: "the cart rolls", dk: ["전원을 켜기 전에 케이블이 꽂혀 있는지 확인하세요.", "전원을 켜면 자체 점검이 시작돼요."], kd: "pf", ans: "tone", wr: ["fan", "cord", "wheel"]}
+    - {en: "Check the pad contact alarm is active.", tag: "경보 활성", icon: bell, why: "Check ... is active로 경보가 있다는 것뿐 아니라 켜져 있는 상태까지 확인하라고 해요.", decoy: "the cable light", dk: ["패드 접촉 경보가 활성화되어 있는지 볼 수 있게 화면 밝기를 맞추세요.", "패드 접촉 경보는 패드가 연결돼야 활성화돼요."], kd: "pf", ans: "active", wr: ["loud", "new", "nearby"]}
+    - {en: "Everything reads normal, we're good to go.", tag: "진행 신호", icon: check, why: "Everything reads normal로 근거를 먼저 말하고 we're good to go로 결론을 이어, 근거 없이 괜찮다고만 하지 않아요.", decoy: "we're good to wait", dk: ["모두 정상으로 나오는지 한 번 더 보고 진행합시다.", "모두 정상으로 나오는지 먼저 소리 내어 읽읍시다."], kd: "ss", ans: "normal", wr: ["high", "blank", "odd"]}
+    - {en: "Let's test the unit before the incision.", tag: "작동 시험", icon: gear, why: "Let's test로 팀이 함께 하는 일로 말하고, before the incision이 시험을 끝내야 하는 때를 못 박아요.", decoy: "the table", dk: ["기기를 시험해 볼 수 있게 전원 코드를 꽂읍시다.", "기기는 사용 설명서대로 시험합니다."], kd: "pf", ans: "test", wr: ["clean", "move", "count"]}
+    - {en: "We're good to go once the alarm checks out.", tag: "진행 조건", icon: check, why: "once는 조건이 끝나는 순간을 가리켜서, 경보 확인이 끝나기 전에는 진행하지 않는다는 뜻이에요.", decoy: "once the cart", dk: ["경보가 울리면 소작기를 쓰지 말고 점검합니다.", "경보음 크기는 기기마다 다릅니다."], kd: "sf", ans: "alarm", wr: ["bed", "lamp", "door"]}
+    - {en: "I'll document that the unit passed the check.", tag: "기록 약속", icon: pencil, why: "I'll document로 기록을 내가 맡겠다는 약속을 하고, that절이 무엇을 기록하는지 말해요.", decoy: "that the unit failed", dk: ["기기가 점검을 통과했다고 말씀드릴게요.", "점검 결과를 기록하기 전에 한 번 더 볼게요."], kd: "vp", ans: "passed", wr: ["failed", "missed", "ended"]}
+  order:
+    ko: "소작기 작동 점검 4문장 순서"
+    why: "전원을 켜고 알림음을 보고, 경보가 켜져 있는지 확인한 뒤, 정상이면 통과 기록을 남기고, 기록이 끝나야 진행해요."
+  lines:
+    - ["Power it on and confirm the tone works.", gear, "전원을 켜고 알림음이 작동하는지 확인하세요", "전원"]
+    - ["With the tone working, check the pad contact alarm is active.", bell, "알림음이 나면 패드 접촉 경보가 활성인지 확인하세요", "경보"]
+    - ["Everything reads normal, so I'll document that the unit passed.", pencil, "모두 정상이니 기기가 통과했다고 기록할게요", "기록"]
+    - ["With that documented, we're good to go before the incision.", check, "기록했으니 절개 전에 진행해도 좋습니다", "진행"]
+- sit: 4
+  rows:
+    - {en: "Always holster the pencil when it's idle.", tag: "전극봉 보관", icon: shield, why: "Always가 예외 없이를, when it's idle이 그 조건인 쓰지 않는 순간을 짚어요. holster는 명사를 동사로 써서 홀스터에 넣다를 한 단어로 말해요.", decoy: "when it's dirty", dk: ["사용하지 않을 때는 항상 전극봉을 holster에 넣을 수 있게 홀더 자리를 잡으세요.", "홀더는 드레이프에 단단히 고정해 두세요."], kd: "pa", ans: "idle", wr: ["active", "broken", "new"]}
+    - {en: "Never leave it loose on the drapes.", tag: "금지 행동", icon: siren, why: "Never는 어떤 경우에도 하지 않는 일을 강조하는 부정 명령이고, loose on the drapes로 어디에 어떤 상태로 두면 안 되는지 말해요.", decoy: "wet", dk: ["전선을 바닥에 그냥 늘어뜨리지 마세요.", "수술포 위에 날카로운 기구를 그냥 두지 마세요."], kd: "aa", ans: "loose", wr: ["wet", "bent", "dirty"]}
+    - {en: "That keeps an accidental activation off the patient.", tag: "이유 설명", icon: shield, why: "That이 앞의 holster 습관을 가리키고, keeps A off B 꼴로 무엇이 어디에 닿지 않게 하는지 말해요.", decoy: "off the drapes", dk: ["그래야 전극봉 선이 수술포에 덜 엉킵니다.", "그래야 전극봉 팁이 덜 더러워집니다."], kd: "aa", ans: "accidental", wr: ["repeated", "brief", "noisy"]}
+    - {en: "When it's not in use, park it in the holster.", tag: "보관 습관", icon: pushpin, why: "park it은 잠깐 세워 두다라는 말맛이라 쓰고 내버려 두는 게 아니라 정해진 자리에 두라는 뜻이에요.", decoy: "in the basin", dk: ["사용하지 않을 때는 holster에 넣어 둘 수 있게 선을 풀어 두세요.", "사용하지 않을 때도 전극봉은 멸균 상태로 두세요."], kd: "pa", ans: "holster", wr: ["basin", "bag", "sleeve"]}
+    - {en: "A loose pencil on the drapes can catch fire.", tag: "화재 위험", icon: fire, why: "A loose pencil on the drapes가 위험이 생기는 조건이고 can catch fire가 결과예요. can은 반드시가 아니라 가능성을 말해요.", decoy: "on the floor", dk: ["수술포 위의 헐거운 전극봉은 쉽게 미끄러질 수 있어요.", "수술포 위의 헐거운 전극봉은 환자 피부를 태울 수 있어요."], kd: "aa", ans: "loose", wr: ["wet", "dull", "bent"]}
+    - {en: "Let's holster it every time between uses.", tag: "매번 습관", icon: handshake2, why: "Let's로 팀이 함께 지키는 습관으로 말하고, every time between uses가 쓰고 난 사이마다라는 반복을 못 박아요.", decoy: "for the team", dk: ["쓸 때마다 매번 전극봉 팁을 닦읍시다.", "쓸 때마다 매번 홀스터 고정을 확인합시다."], kd: "aa", ans: "holster", wr: ["wipe", "hand", "bag"]}
+  order:
+    ko: "전극봉 보관 4문장 순서"
+    why: "위험을 먼저 말하고, 보관 규칙을 정하고, 그렇게 하면 무엇을 막는지 이유를 대고, 마지막에 서로 상기시키자고 닫아요."
+  lines:
+    - ["A loose active pencil on the drapes can catch fire.", fire, "수술포 위의 헐거운 활성 전극봉은 불이 붙을 수 있어요", "위험"]
+    - ["So when it's not in use, park it in the holster.", shield, "그러니 쓰지 않을 때는 holster에 넣어 두세요", "규칙"]
+    - ["Doing so keeps an accidental activation off the patient.", check, "그렇게 하면 우발적 작동이 환자에게 닿지 않아요", "이유"]
+    - ["Because of that, let's remind each other to holster it every time.", handshake2, "그래서 매번 holster에 넣자고 서로 상기시킵시다", "습관"]
+- sit: 5
+  rows:
+    - {en: "Switch on the smoke evacuator before we cauterize.", tag: "배출기 켜기", icon: gear, why: "Switch on은 켜다를 짧게 말하는 구동사이고, before we cauterize가 소작을 시작하기 전이라는 시점을 정해요.", decoy: "before we count", dk: ["소작하기 전에 배출기 호스가 꼬이지 않았는지 보세요.", "연기 배출기를 켤 수 있게 전원 코드를 먼저 꽂으세요."], kd: "ap", ans: "cauterize", wr: ["drape", "count", "clean"]}
+    - {en: "Keep the nozzle close to the source.", tag: "흡인구 위치", icon: pushpin, why: "Keep ... close는 한 번 놓고 끝이 아니라 계속 가까이 두라는 뜻이고, to the source가 어디에 가깝게 둘지 정해요.", decoy: "to the screen", dk: ["흡인구가 막히지 않게 필터를 자주 보세요.", "흡인구를 발생원 가까이 유지할 수 있게 호스를 정리하세요."], kd: "ap", ans: "nozzle", wr: ["filter", "cord", "plug"]}
+    - {en: "Surgical smoke is a real inhalation hazard.", tag: "연기 위험", icon: siren, why: "a real inhalation hazard의 real이 그냥 불편이 아니라 실제 건강 위험이라는 점을 강조해요.", decoy: "a real noise", dk: ["수술 연기는 집도의 시야를 가리기도 합니다.", "연기 배출기는 연기를 필터로 모아 줍니다."], kd: "ff", ans: "inhalation", wr: ["tripping", "cutting", "glare"], reason: "위험 판정 문장 - 위험의 종류를 바꾸면 흡입 위험을 놓치게 함"}
+    - {en: "Turn on the smoke evacuator so we're not breathing the plume.", tag: "켜는 이유", icon: bulb, why: "so we're not breathing 이하가 켜는 목적을 말하는 so-절이라, 무엇을 위해 켜는지 이유가 같이 와요.", decoy: "so we can still see", dk: ["연기를 들이마시지 않도록 배출기 호스를 연결하세요.", "연기를 들이마시지 않도록 배출기 필터를 확인하세요."], kd: "pa", ans: "breathing", wr: ["watching", "touching", "hearing"]}
+    - {en: "Hold the nozzle right where the smoke rises.", tag: "연기 포집", icon: pushpin, why: "Hold는 짧게 대고 떼는 게 아니라 계속 유지하라는 동사이고, right where가 위치를 가장 좁혀서 바로 그 자리로 말해요.", decoy: "where the light shines", dk: ["흡인구를 대기 전에 연기가 올라오는 자리를 눈으로 찾으세요.", "연기가 올라오는 바로 그 자리가 보이게 조명을 맞추세요."], kd: "pp", ans: "rises", wr: ["falls", "glows", "hides"]}
+    - {en: "The whole team should avoid the plume.", tag: "팀 전체", icon: shield, why: "The whole team으로 특정 사람이 아니라 방 안 모두에게 해당하는 일로 말하고, should avoid가 강한 권고를 보태요.", decoy: "should watch", dk: ["연기 기둥은 소작 부위에서 올라옵니다.", "연기 배출기는 연기를 필터로 모아 줍니다."], kd: "ff", ans: "avoid", wr: ["watch", "measure", "record"], reason: "방향·판정 문장 - 피하기를 보기·재기로 바꾸면 흡입 노출을 부추김"}
+  order:
+    ko: "연기 배출 확인 4문장 순서"
+    why: "소작 전에 배출기를 켜고, 연기가 올라오는 자리에 흡인구를 대고, 그래야 연기를 안 마신다고 이유를 대고, 이 상태를 계속 지키자고 닫아요."
+  lines:
+    - ["Switch on the smoke evacuator before we cauterize.", gear, "소작하기 전에 연기 배출기를 켜세요", "켜기"]
+    - ["Hold the nozzle right where the smoke rises.", pushpin, "연기가 올라오는 자리에 흡인구를 대세요", "위치"]
+    - ["That way we're not breathing the plume.", bulb, "그래야 연기를 들이마시지 않아요", "이유"]
+    - ["Surgical smoke is a real hazard, so let's keep that up all case.", siren, "수술 연기는 실제 위험이니 케이스 내내 유지합시다", "유지"]
+- sit: 6
+  rows:
+    - {en: "Muscle conducts better and spreads the current.", tag: "전도 이유", icon: bulb, why: "conducts better의 better가 비교급이라 다른 조직보다 낫다는 뜻이고, and spreads로 이점을 하나 더 이어요.", decoy: "the load", dk: ["근육은 혈류가 많고 전류를 퍼뜨립니다.", "근육은 더 잘 전도하고 열을 잘 보냅니다."], kd: "aa", ans: "better", wr: ["worse", "slower", "harder"]}
+    - {en: "Avoid bone, scar tissue, and hairy skin.", tag: "피할 부위", icon: cross, why: "Avoid 하나에 세 항목을 나열해 한 번에 피할 곳을 묶어 말해요. 나열은 끝 항목 앞에 and를 둬요.", decoy: "and warm skin", dk: ["뼈 위는 패드가 평평하게 붙기 어렵습니다.", "패드 위치는 수술 전에 정해 둡니다."], kd: "ff", ans: "scar", wr: ["muscle", "healthy", "soft"], reason: "금지 나열 문장 - 항목을 바꾸거나 빼면 피할 곳이 빠짐"}
+    - {en: "Keep it as close to the site as practical.", tag: "가까이 두기", icon: pushpin, why: "as close ... as practical은 가능한 만큼이라는 비교 틀이라, 무리하지 않는 범위에서 가까이라는 한계를 말해요.", decoy: "to the table", dk: ["가능한 한 패드를 평평하게 두세요.", "가능한 한 패드 포장은 마지막에 뜯으세요."], kd: "aa", ans: "site", wr: ["monitor", "door", "cart"]}
+    - {en: "Let's pick an area with good muscle.", tag: "부위 선택", icon: pushpin, why: "Let's pick은 제안이라 동료와 같이 고르자는 뜻이고, with good muscle이 어떤 부위인지 기준을 붙여요.", decoy: "with good light", dk: ["근육이 좋은 부위를 고를 수 있게 환자 자세를 확인합시다.", "패드 부위는 수술마다 다를 수 있습니다."], kd: "pf", ans: "muscle", wr: ["fat", "pulse", "color"]}
+    - {en: "We avoid scarred or hairy skin too.", tag: "추가 금지", icon: cross, why: "too가 앞에서 말한 뼈에 더해 흉터와 털도 같은 이유로 피한다는 점을 덧붙여요.", decoy: "or oily skin", dk: ["흉터 조직은 혈류가 적어 전도가 나쁩니다.", "털이 많으면 패드가 붙는 면이 줄어듭니다."], kd: "ff", ans: "hairy", wr: ["fresh", "thin", "pale"], reason: "금지 나열 문장 - 피할 피부를 바꾸면 흉터·털 위 부착을 허용"}
+    - {en: "Bony areas don't conduct as well.", tag: "뼈 부위", icon: cross, why: "don't conduct as well에서 as well이 근육만큼은 아니라는 비교를 뜻해요.", decoy: "as quickly", dk: ["뼈가 도드라진 부위는 패드가 덜 밀착됩니다.", "근육이 두꺼운 부위는 전도가 더 잘 됩니다."], kd: "aa", ans: "conduct", wr: ["heal", "bend", "dry"]}
+  order:
+    ko: "접지 패드 부위 선택 4문장 순서"
+    why: "근육 좋은 곳을 먼저 고르고, 그 안에서 피할 곳을 거르고, 남은 곳 중 수술 부위와 가까운 곳을 고른 뒤, 거기에 붙여요."
+  lines:
+    - ["Let's pick an area with good muscle for the pad.", pushpin, "패드를 붙일 근육 좋은 부위를 고릅시다", "선택"]
+    - ["Avoid bone, scar tissue, and hairy skin there.", cross, "거기서 뼈, 흉터 조직, 털이 많은 피부는 피하세요", "제외"]
+    - ["Within that, keep it as close to the site as practical.", compass, "그중 가능한 한 부위 가까이에 두세요", "거리"]
+    - ["Once you've chosen it, let's place the pad there.", bandage, "정했으면 거기에 패드를 붙입시다", "부착"]
+- sit: 7
+  rows:
+    - {en: "Place the pad so current avoids the implant.", tag: "이식물 우회", icon: shield, why: "so current avoids ...는 패드를 붙이는 목적을 so-절로 밝혀, 위치 선택의 기준이 전류 경로임을 알려 줘요.", decoy: "the table", dk: ["전류가 이식물을 피하도록 패드를 붙일 자리를 손으로 짚으세요.", "전류가 이식물을 피하도록 패드 자리를 이식물 위치와 대조하세요."], kd: "pp", ans: "implant", wr: ["monitor", "bed", "cart"]}
+    - {en: "Metal can concentrate the current and burn tissue.", tag: "금속 위험", icon: siren, why: "can이 가능성을, and가 전류 집중이라는 원인과 조직 손상이라는 결과를 한 흐름으로 이어요.", decoy: "and cool", dk: ["금속 이식물은 영상 검사에서 보입니다.", "이식물 위치는 수술 전에 확인합니다."], kd: "ff", ans: "concentrate", wr: ["spread", "absorb", "store"], reason: "위험 판정 문장 - 금속의 효과를 바꾸면 이식물 주변 위험을 놓침"}
+    - {en: "Keep the return path clear of the prosthesis.", tag: "경로 확보", icon: compass, why: "Keep A clear of B는 무엇을 어디에서 떨어뜨려 두라는 틀이고, return path는 전류가 장비로 돌아오는 길이에요.", decoy: "of the drapes", dk: ["전류가 돌아오는 경로를 인공 삽입물에서 비켜 둘 수 있게 위치를 확인하세요.", "전류가 돌아오는 경로 위에 있는 케이블을 정리해 두세요."], kd: "pa", ans: "prosthesis", wr: ["ventilator", "pole", "tray"]}
+    - {en: "She has a hip implant, so let's watch the current path.", tag: "경로 주시", icon: magnify, why: "so가 앞 사실인 이식물을 이유로 삼아 뒤 행동을 이끌고, let's watch가 팀이 함께 눈여겨보자는 제안이에요.", decoy: "She has a hip brace,", dk: ["고관절 이식물이 있으니 전류 경로를 살필 수 있게 영상 자료를 봅시다.", "고관절 이식물이 있으니 패드 케이블 경로도 정리합시다."], kd: "pa", ans: "implant", wr: ["injury", "rash", "cast"]}
+    - {en: "We don't want the current burning tissue near the metal.", tag: "금속 경계", icon: siren, why: "We don't want ...는 금지 명령이 아니라 팀의 바람을 부드럽게 말하는 꼴이고, burning tissue가 피하려는 결과예요.", decoy: "near the monitor", dk: ["금속 근처에서 전선이 엉키는 건 원치 않습니다.", "금속 근처에서 전류가 새는 건 원치 않습니다."], kd: "aa", ans: "tissue", wr: ["wires", "tape", "floor"]}
+    - {en: "Let's place it far enough from the prosthesis.", tag: "거리 두기", icon: compass, why: "far enough의 enough가 충분히라는 기준을 붙이고, from 뒤가 피할 대상이에요. 얼마나 먼지는 숫자가 아니라 충분한 거리를 뜻해요.", decoy: "wide enough", dk: ["인공 삽입물에서 충분히 먼 곳에 붙일 수 있게 자리를 재 봅시다.", "인공 삽입물 종류는 수술 기록에서 찾습니다."], kd: "pf", ans: "far", wr: ["high", "wide", "late"]}
+  order:
+    ko: "금속 이식물 우회 4문장 순서"
+    why: "이식물이 있으니 전류 경로를 보자고 하고, 이유를 대고, 패드를 멀리 붙이고, 돌아오는 경로도 비켜 두라고 닫아요."
+  lines:
+    - ["She has a hip implant, so let's watch the current path.", magnify, "고관절 이식물이 있으니 전류 경로를 살핍시다", "주시"]
+    - ["That's because metal can concentrate the current and burn tissue.", siren, "금속이 전류를 모아 조직을 태울 수 있어서예요", "이유"]
+    - ["So let's place the pad far enough from the prosthesis.", compass, "그러니 인공 삽입물에서 충분히 먼 곳에 붙입시다", "위치"]
+    - ["Keep the return path clear of it.", shield, "돌아오는 경로도 거기서 비켜 두세요", "경로"]

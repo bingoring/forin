@@ -1,0 +1,126 @@
+# 문장 수정(A S1~S5, KO1~KO6 + 온풍기 통일 + why 보강). 키 "상황.문장".
+sent:
+  # S1 5.3 — en·ko 바뀜 (v46 필드 새로)
+  "5.3":
+    en: "Your temperature reads normal, but let's still get you warm."
+    ko: "재 보니 체온은 정상이지만, 그래도 따뜻하게 해 드릴게요."
+    chunks: ["Your temperature", "reads normal,", "but let's still", "get you warm", "."]
+    words: [w-temperature, w-normal, w-warm]
+    tag: "잰 값 안내"
+    icon: check
+    decoy: "Your blanket"
+    d: ["재 보니 체온은 조금 낮지만, 그래도 따뜻하게 해 드릴게요.", "재 보니 체온은 정상이지만, 그래도 다시 한 번 재 볼게요."]
+    why: "reads normal은 재 본 값이 정상이라고 알려 주는 말이에요. 잰 뒤에 하는 말이고, but let's still이 춥다는 느낌을 받아들여 그래도 데우겠다는 뜻을 이어 줘요."
+  # S2 9.2 — en·ko 바뀜
+  "9.2":
+    en: "Let's pre-warm him early, while he's still awake."
+    ko: "아직 깨어 있을 때 일찍 미리 가온합시다."
+    chunks: ["Let's pre-warm him", "early,", "while he's still awake", "."]
+    words: [w-warm, w-early]
+    tag: "깨어 있을 때"
+    icon: bulb
+    decoy: "Let's chart him"
+    d: ["아직 깨어 있을 때 일찍 말을 걸어 봅시다.", "아직 깨어 있을 때 일찍 이름표를 확인합시다."]
+    blank: {answer: early, others: [gently, loudly, quietly]}
+    why: "Let's pre-warm him은 함께 미리 데우자는 제안이에요. while he's still awake가 마취 유도 전, 깨어 있는 동안이라는 때를 정해요."
+  # S3 17.4 — en·ko 바뀜 (오답 둘은 B 값을 그대로 쓴다: 새 ko의 틀과 같다)
+  "17.4":
+    en: "I'll watch his saturation closely and ask about medication."
+    ko: "산소포화도를 면밀히 지켜보고 약물에 대해 물어볼게요."
+    chunks: ["I'll watch", "his saturation closely", "and ask", "about medication", "."]
+    words: [w-watch, w-saturation, w-closely, w-medication]
+    tag: "감시 약물 문의"
+    icon: monitor
+    d1: "산소포화도를 면밀히 지켜보고 센서 위치도 확인할게요."
+    why: "closely가 감시의 강도를 높여요. ask about medication은 약을 정하는 일은 의사에게 맡기고 간호사는 물어본다는 말투예요."
+  # S4 ko만 — 3.5 9.5 20.3
+  "3.5":
+    ko: "방이 추울수록 위험이 더 커져요."
+    d: ["방이 추울수록 더 떨게 돼요.", "방이 추울수록 수액 백도 더 식어요."]
+  "9.5":
+    ko: "환자가 도착하기 전에 가온이 준비됐는지 확인할게요."
+    d: ["환자가 도착하는 시각은 오늘 일정표에 적혀요.", "환자가 도착하기 전에 가온용 이불을 입구 옆에 놓아 둘게요."]
+  "20.3":
+    ko: "체온이 지금 너무 높으니 가온을 늦춥시다."
+    d: ["체온이 지금 너무 높으니 가온을 더 올립시다.", "체온이 지금 차트에서 너무 높아요."]
+    why: "way too high가 너무 높음을 강하게 말해요. so let's back off는 그래서 하던 가온을 한 단계 늦추자는 뜻이에요."
+  # KO1~KO6 ko만
+  "0.0":
+    ko: "심부 체온을 지속적으로 감시합시다."
+    d: ["수술마다 심부 체온을 지속적으로 감시합시다.", "심부 체온 수치가 기록지에 남아요."]
+  "1.0":
+    ko: "지금 강제 온풍식 가온기를 적용합시다."
+    tag: "가온기 적용"
+    d: ["가온기 적용 전에 피부를 살핍시다.", "강제 온풍식 가온기는 담요에 연결해 써요."]
+    why: "Let's place는 함께 적용하자는 제안이에요. forced-air warmer는 담요에 온풍을 불어 넣는 장비의 이름이에요."
+  "6.2":
+    ko: "15분마다 체온 추이를 볼게요."
+    tag: "추이 보기"
+    d: ["15분마다 체온 차트를 열게요.", "체온 추이는 그래프에 따로 나와요."]
+    why: "trend가 동사로 쓰여 값을 시간 순으로 이어 본다는 뜻이에요. every…minutes로 간격을 말해요. 간격은 기관 정책을 따라요."
+  "12.2":
+    ko: "마취되기 전에 환자를 데웁시다."
+    d: ["환자를 데울 준비를 시작합시다.", "마취되기 전에 환자를 눕힙시다."]
+  "13.2":
+    ko: "강제 온풍식 가온기를 최대로 가동해 둘게요."
+    tag: "가온기 최대"
+    d: ["가온기를 최대로 가동할 연결선을 이어 둘게요.", "상체에도 온풍 덮개를 한 장 씌워 둘게요."]
+  "19.0":
+    ko: "저체온성 심정지 위험이 높아요."
+    d: ["저체온성 심정지 위험이 매우 높아요.", "저체온성 서맥도 같이 보여요."]
+  # S5 chunks만
+  "0.5":
+    chunks: ["I'll flag it", "to the team", "if", "the trend keeps dropping", "."]
+  "6.3":
+    chunks: ["We should start", "warming her", "before", "we even begin", "."]
+  "11.3":
+    chunks: ["I'll keep monitoring", "until", "it stabilizes", "."]
+  # 온풍기 → 가온기
+  "1.4":
+    d1: "이 담요에 가온기 호스가 잘 연결됐어요."
+  "20.1":
+    d1: "능동 가온은 대개 가온기를 써요."
+  # W10 3.1 words
+  "3.1":
+    words: [w-reduce, w-heatloss]
+  # why 보강(유지하는 keyPhrase)
+  "11.2":
+    why: "Let's reassess는 함께 다시 보자는 제안이에요. in ten minutes가 다시 볼 때를 정해요. 간격은 기관 정책을 따라요."
+  "14.0":
+    why: "Our target is to…로 팀의 목표를 한 문장으로 말해요. above가 아래로 내려가지 않게 하는 하한선이에요. 36도는 섭씨 기준이에요."
+  "17.1":
+    why: "actively warm이 적극적으로 데운다는 뜻이에요. consider medication은 약을 정하는 의사의 판단에 맡기겠다는 말투이고, 약은 처방을 요청해서 써요."
+  "17.2":
+    why: "Increase와 watch를 and로 이어 두 행동을 한 번에 말해요. 산소 조절은 기관 프로토콜과 처방에 따라요."
+  "20.0":
+    why: "overshot은 목표를 지나쳤다는 뜻이에요. 대시 뒤에 지금 상태를 붙여 무슨 일인지 알려요. 체온이 오르는 원인은 과가온만이 아닐 수 있어 마취과와 함께 봐요."
+# order (B 사본 위에 A §10)
+order:
+  "1":
+    lines:
+      "1": {ko: "그 담요에 가온기 호스를 연결할게요"}
+    why: "덮고, 담요에 가온기를 연결하고, 온도를 맞춘 뒤 다시 확인하는 순서예요. 줄마다 앞 줄의 것을 가리키는 말이 이어져요."
+  "6":
+    lines:
+      "3": {ko: "효과를 보려고 15분마다 추이를 볼게요"}
+  "9":
+    lines:
+      "1": {ko: "그래서 환자가 오기 전에 가온을 준비해 둘게요"}
+      "2": {ko: "환자가 오면 유도 전에 미리 가온합시다"}
+  "13":
+    lines:
+      "2": {ko: "그렇게 덮은 채 가온기를 최대로 가동할게요"}
+    why: "원인을 말하고, 덮고, 덮은 채 가온기를 최대로 가동하고, 가동하는 동안 덮개 아래 피부를 계속 확인하는 순서예요."
+  "15":
+    lines:
+      "2": {en: "Whatever you order, I'll run it through the warmer.", ko: "지시하시는 건 모두 가온기를 거치게 할게요"}
+  "16":
+    lines:
+      "3": {en: "While we rewarm, I'll keep the crash cart close in case that rhythm changes.", ko: "재가온하는 동안 그 리듬이 바뀔 경우에 대비해 카트를 가까이 둘게요"}
+  "17":
+    lines:
+      "2": {en: "Let's increase his oxygen and watch his saturation as he warms.", ko: "데우는 동안 산소를 늘리고 포화도를 봅시다"}
+  "20":
+    lines:
+      "1": {en: "I'm letting anesthesia know right now.", ko: "지금 바로 마취과에 알리고 있어요"}
+    why: "상태를 알리고, 마취과에 알리면서 가온을 줄이고, 그 뒤 징후를 감시하는 순서예요. 줄마다 앞 줄을 가리키는 말이 이어져요."

@@ -1,0 +1,693 @@
+=== 0 중심 체온 지속 감시
+0.0 KP Let's monitor her core temperature continuously.
+     ko: 그녀의 심부 체온을 지속적으로 감시합시다.
+     chunks: Let's monitor / her core temperature / continuously / .   words=['w-monitor', 'w-core', 'w-temperature', 'w-continuously'] goal=1
+     tag=지속 감시 icon=monitor decoy='on the monitor' blank='core' opts=['skin', 'oral', 'room', 'core']
+     dKo: ['그녀의 심부 체온을 감시할 탐침을 붙입시다.', '그녀의 심부 체온 수치가 기록지에 남아요.']
+     why: Let's는 함께 하자는 제안이라 팀이 같이 맡는 일로 들려요. continuously가 한 번 재고 끝내는 일이 아님을 알려요. 감시를 누가 맡는지는 기관 정책을 따라요.
+0.1 KP I'll watch for any downward trend.
+     ko: 하강 추세가 있는지 지켜볼게요.
+     chunks: I'll watch / for any / downward trend / .   words=['w-watch', 'w-downward', 'w-trend'] goal=2
+     tag=추세 감시 icon=chartup decoy='over time' blank='downward' opts=['upward', 'inward', 'downward', 'forward']
+     dKo: ['하강 추세 그래프를 크게 띄울게요.', '하강 추세 옆에 시각이 찍혀요.']
+     why: I'll watch는 내가 맡겠다고 알리는 틀이에요. for any는 작은 변화도 놓치지 않겠다는 범위를 넓혀 줘요.
+0.2 KP Keeping her normothermic is the goal.
+     ko: 정상체온을 유지하는 것이 목표예요.
+     chunks: Keeping her / normothermic / is the goal / .   words=['w-keep', 'w-normothermic', 'w-goal'] goal=1
+     tag=목표 공유 icon=star decoy='risk' blank='goal' opts=['goal', 'risk', 'rule', 'cost']
+     dKo: ['정상체온 유지는 두 번째 목표예요.', '정상체온을 유지하는 도구가 마련됐어요.']
+     why: 동명사 주어(Keeping…)로 목표를 한 덩어리로 말해요. is the goal은 팀이 같은 방향을 보게 하는 말이에요.
+0.3    Let me check her temperature right now.
+     ko: 지금 바로 체온을 확인할게요.
+     chunks: Let me check / her temperature / right now / .   words=['w-check', 'w-temperature'] goal=1
+     tag=즉시 확인 icon=magnify decoy='by the monitor' blank='check' opts=['raise', 'check', 'weigh', 'steady']
+     dKo: ['체온을 확인할 체온계를 꺼내 올게요.', '지금 바로 체온 차트를 열게요.']
+     why: Let me는 내가 직접 하겠다고 허락을 구하듯 알리는 틀이에요. right now가 지체 없음을 강조해요.
+0.4    We can't afford to lose track of even a small drop.
+     ko: 작은 하강조차 놓치면 안 돼요.
+     chunks: We can't afford / to lose track / of even / a small drop / .   words=['w-drop'] goal=2
+     tag=놓치지 않기 icon=magnify decoy='of the whole case' blank='track' opts=['track', 'speed', 'power', 'grip']
+     dKo: ['작은 하강도 곡선에 바로 남아요.', '작은 하강도 선으로 그려져요.']
+     why: can't afford는 여유가 없다는 완곡한 강조예요. lose track은 계속 따라가던 흐름을 놓친다는 관용 표현이에요.
+0.5    I'll flag it to the team if the trend keeps dropping.
+     ko: 추세가 내려가면 팀에 바로 알릴게요.
+     chunks: I'll flag it / to the team / if the trend / keeps dropping / .   words=['w-trend'] goal=2
+     tag=팀에 알림 icon=bell decoy='at the console' blank='team' opts=['printer', 'monitor', 'cart', 'team']
+     dKo: ['추세 선을 팀 쪽으로도 돌릴게요.', '내려가는 추세는 선이 꺾여 그려져요.']
+     why: flag it은 눈에 띄게 알린다는 뜻이에요. 조건을 뒤에 붙여 언제 알리는지 분명히 해요.
+=== 1 가온 담요 적용
+1.0 KP Let's place the forced-air warmer now.
+     ko: 지금 강제 온풍식 온풍기를 놓읍시다.
+     chunks: Let's place / the forced-air warmer / now / .   words=['w-place', 'w-forcedair', 'w-warmer'] goal=1
+     tag=온풍기 놓기 icon=bulb decoy='beside the bed' blank='place' opts=['test', 'plug', 'place', 'dust']
+     dKo: ['온풍기 놓을 자리에 시트를 깔아 놓읍시다.', '지금 온풍기 호스 끝을 잡읍시다.']
+     why: Let's place는 함께 놓자는 제안이에요. forced-air warmer는 담요에 온풍을 불어 넣는 장비의 이름이에요.
+1.1 KP Active warming keeps her temperature up.
+     ko: 능동 가온이 체온을 유지시켜 줘요.
+     chunks: Active warming / keeps her temperature / up / .   words=['w-active', 'w-warm', 'w-keep', 'w-temperature'] goal=2
+     tag=능동 가온 icon=bulb decoy='over time' blank='temperature' opts=['pressure', 'temperature', 'rhythm', 'oxygen']
+     dKo: ['능동 가온이 공기를 데워 줘요.', '능동 가온은 전원이 필요해요.']
+     why: Active warming은 열을 더해 주는 방식이라는 뜻이에요. 주어를 방법으로 세워 효과를 바로 말해요.
+1.2 KP I'll set it to the appropriate temperature.
+     ko: 적절한 온도로 설정할게요.
+     chunks: I'll set it / to the appropriate / temperature / .   words=['w-set', 'w-appropriate', 'w-temperature'] goal=2
+     tag=온도 설정 icon=gear decoy='on the display' blank='appropriate' opts=['previous', 'average', 'different', 'appropriate']
+     dKo: ['적절한 온도 설정 방법을 읽을게요.', '적절한 온도 눈금을 볼게요.']
+     why: I'll set it은 내가 직접 맞추겠다는 말이에요. appropriate는 제조사 사용 설명과 기관 정책에 맞는다는 뜻이에요.
+1.3    Let's cover her quickly before we lose any body heat.
+     ko: 체온을 잃기 전에 얼른 덮읍시다.
+     chunks: Let's cover her / quickly / before we lose / any body heat / .   words=['w-cover', 'w-heat'] goal=1
+     tag=서둘러 덮기 icon=bandage decoy='at the foot' blank='body' opts=['body', 'room', 'ward', 'bed']
+     dKo: ['얼른 덮을 천을 가져옵시다.', '체온 손실은 노출된 피부로 커요.']
+     why: before 절은 열을 잃기 전이 덮을 때라는 기준을 줘요. quickly는 덮는 속도를 강조해요.
+1.4    This blanket should keep her much warmer.
+     ko: 이 담요가 체온을 훨씬 더 따뜻하게 지켜줄 거예요.
+     chunks: This blanket / should keep her / much warmer / .   words=['w-blanket', 'w-keep'] goal=1
+     tag=담요 효과 icon=bandage decoy='for a while' blank='warmer' opts=['heavier', 'warmer', 'lighter', 'cleaner']
+     dKo: ['이 담요가 체온을 조금만 더 따뜻하게 지켜줄 거예요.', '이 담요에 온풍기 호스가 잘 연결됐어요.']
+     why: should는 기대되는 효과를 부드럽게 말해요. much warmer로 담요의 쓰임을 구체화해요.
+1.5    I'll check the setting once it's on.
+     ko: 장치를 켠 뒤 설정을 확인할게요.
+     chunks: I'll check / the setting / once it's on / .   words=['w-check', 'w-set'] goal=2
+     tag=설정 확인 icon=check decoy='by hand' blank='on' opts=['off', 'full', 'on', 'loose']
+     dKo: ['장치를 켜기 전에 설명서를 펼게요.', '설정은 장치 옆 다이얼로 바꿔요.']
+     why: once it's on은 켠 시점을 기준으로 삼는 틀이에요. 켜는 것에서 끝내지 않고 설정까지 본다는 뜻이에요.
+=== 2 가온 수액 적용
+2.0 KP Let's warm the IV fluids before infusing.
+     ko: 주입하기 전에 정맥 수액을 데웁시다.
+     chunks: Let's warm / the IV fluids / before infusing / .   words=['w-warm', 'w-fluid', 'w-infuse'] goal=1
+     tag=수액 가온 icon=bulb decoy='with the pump' blank='warm' opts=['label', 'weigh', 'warm', 'sort']
+     dKo: ['정맥 수액을 데울 기기 전원을 연결합시다.', '정맥 수액 걸이를 정리합시다.']
+     why: Let's warm은 함께 데우자는 제안이에요. before infusing은 데우는 때를 주입 이전으로 못 박아요.
+2.1 KP Cold fluids drop the core temperature fast.
+     ko: 차가운 수액은 심부 체온을 빠르게 떨어뜨려요.
+     chunks: Cold fluids / drop the core / temperature fast / .   words=['w-cold', 'w-fluid', 'w-drop', 'w-core', 'w-temperature', 'w-fast'] goal=2
+     tag=위험 설명 icon=faceWorried decoy='over time' blank='fast' opts=['slowly', 'fast', 'rarely', 'gently']
+     dKo: ['차가운 수액은 냉장 선반에 보관돼요.', '차가운 수액 백은 겉이 차갑게 느껴져요.']
+     why: Cold fluids를 주어로 세워 위험의 원인을 먼저 말해요. fast가 결과의 속도를 강조해요.
+2.2 KP I'll set up the fluid warmer now.
+     ko: 지금 수액 가온기를 준비할게요.
+     chunks: I'll set up / the fluid warmer / now / .   words=['w-setup', 'w-fluid', 'w-warmer'] goal=2
+     tag=가온기 준비 icon=gear decoy='behind the cart' blank='fluid' opts=['towel', 'bottle', 'monitor', 'fluid']
+     dKo: ['수액 가온기를 놓을 자리를 준비할게요.', '지금 수액 가온기 선을 풀게요.']
+     why: set up은 쓸 수 있게 준비한다는 구동사예요. 내가 직접 하겠다고 알리는 I'll 틀이에요.
+2.3    Let's make sure every bag is warmed before it goes in.
+     ko: 들어가기 전에 모든 백이 데워졌는지 확인합시다.
+     chunks: Let's make sure / every bag / is warmed / before it goes in / .   words=['w-every', 'w-warm'] goal=1
+     tag=백 확인 icon=check decoy='and clamped' blank='warmed' opts=['warmed', 'labeled', 'opened', 'hung']
+     dKo: ['들어가기 전에 모든 백을 데웠는지 둘이 확인합시다.', '모든 백이 데워졌는지 확인할 온도계를 꺼냅시다.']
+     why: Let's make sure는 함께 확인하자는 틀이에요. every는 하나도 빠뜨리지 않는다는 범위를 정해요.
+2.4    I'll check the fluid temperature before infusing.
+     ko: 주입 전에 수액 온도를 확인할게요.
+     chunks: I'll check / the fluid temperature / before infusing / .   words=['w-check', 'w-fluid', 'w-temperature', 'w-infuse'] goal=1
+     tag=온도 확인 icon=magnify decoy='on the pump' blank='temperature' opts=['capacity', 'pressure', 'pattern', 'temperature']
+     dKo: ['수액 온도계를 먼저 꺼낼게요.', '주입 전에 수액 온도계 전원을 켤게요.']
+     why: I'll check는 내가 직접 보겠다는 말이에요. 확인할 대상을 fluid temperature로 정확히 짚어요.
+2.5    We need the warmer running the whole case.
+     ko: 가온기는 수술 내내 켜져 있어야 해요.
+     chunks: We need / the warmer running / the whole case / .   words=['w-warmer', 'w-case'] goal=2
+     tag=가온 유지 icon=gear decoy='at the head' blank='running' opts=['running', 'empty', 'closed', 'loaded']
+     dKo: ['가온기는 수술 내내 같은 줄에 꽂혀 있어야 해요.', '가온기는 수술대 옆에 놓아 두었어요.']
+     why: We need는 필요를 팀 전체의 일로 말해요. the whole case는 수술이 끝날 때까지라는 범위예요.
+=== 3 실내 온도 조정
+3.0 KP Let's raise the room temperature a bit.
+     ko: 실내 온도를 조금 올립시다.
+     chunks: Let's raise / the room temperature / a bit / .   words=['w-raise', 'w-temperature', 'w-bit'] goal=1
+     tag=실온 올리기 icon=gear decoy='by the door' blank='raise' opts=['check', 'plan', 'raise', 'map']
+     dKo: ['실내 온도 조절기를 찾읍시다.', '실내 문을 조금 닫읍시다.']
+     why: Let's raise는 함께 올리자는 제안이에요. a bit이 크게 바꾸지 않고 조금만이라는 정도를 말해요.
+3.1 KP A warmer room reduces the patient's heat loss.
+     ko: 더 따뜻한 방은 환자의 열손실을 줄여줘요.
+     chunks: A warmer room / reduces the patient's / heat loss / .   words=['w-warmer', 'w-reduce', 'w-heatloss'] goal=2
+     tag=열손실 설명 icon=fire decoy='for the staff' blank='heat' opts=['hearing', 'heat', 'sleep', 'speech']
+     dKo: ['더 따뜻한 방은 환자의 불안을 줄여줘요.', '더 따뜻한 방은 스태프에게 덥게 느껴져요.']
+     why: A warmer room을 주어로 세워 환경이 원인이라는 점을 말해요. reduces로 효과의 방향을 짧게 알려요.
+3.2 KP We can adjust once the case is underway.
+     ko: 수술이 진행되면 조정할 수 있어요.
+     chunks: We can adjust / once the case / is underway / .   words=['w-adjust', 'w-case', 'w-underway'] goal=1
+     tag=조정 가능 icon=gear decoy='step by step' blank='adjust' opts=['measure', 'adjust', 'decide', 'settle']
+     dKo: ['수술 중에도 온도 값을 적어요.', '수술이 진행되는 동안 문이 자주 열려요.']
+     why: We can adjust는 정해 두지 않고 열어 두는 말이에요. once 절이 조정할 수 있는 때를 알려요.
+3.3    Let's check the temperature before she comes in.
+     ko: 환자가 들어오기 전에 온도를 확인합시다.
+     chunks: Let's check / the temperature / before she comes in / .   words=['w-check', 'w-temperature'] goal=1
+     tag=사전 확인 icon=check decoy='on the chart' blank='check' opts=['raise', 'adjust', 'log', 'check']
+     dKo: ['환자가 들어오기 전에 온도를 확인할 기기를 켭시다.', '환자가 들어오는 문은 복도 쪽이에요.']
+     why: Let's check는 함께 확인하자는 제안이에요. before she comes in은 환자가 오기 전이 확인할 때라는 뜻이에요.
+3.4    I'll set the thermostat a couple degrees higher.
+     ko: 온도조절기를 몇 도 더 높게 설정할게요.
+     chunks: I'll set / the thermostat / a couple degrees higher / .   words=['w-set', 'w-higher'] goal=1
+     tag=조절기 설정 icon=gear decoy='behind the door' blank='thermostat' opts=['ventilator', 'switch', 'thermostat', 'lamp']
+     dKo: ['온도조절기 설정 설명서를 찾을게요.', '온도조절기 설정은 몇 도씩 바뀌어요.']
+     why: I'll set은 내가 직접 맞추겠다는 말이에요. a couple degrees는 정확한 수치를 말하지 않는 구어 표현이에요.
+3.5    A colder room puts her at higher risk.
+     ko: 더 추운 방은 그녀를 더 큰 위험에 놓아요.
+     chunks: A colder room / puts her / at higher risk / .   words=['w-cold', 'w-put', 'w-higher', 'w-risk'] goal=2
+     tag=위험 설명 icon=faceWorried decoy='by far' blank='colder' opts=['colder', 'brighter', 'louder', 'darker']
+     dKo: ['이 방이 추운 이유는 환기 때문이에요.', '더 추운 방은 수액 백도 차게 해요.']
+     why: A colder room을 주어로 세워 환경이 위험을 키운다고 말해요. puts her at는 위험한 상태에 놓인다는 관용 틀이에요.
+=== 4 노출 최소화
+4.0 KP Let's keep everything but the site covered.
+     ko: 부위만 빼고 나머지는 덮어 둡시다.
+     chunks: Let's keep / everything but the site / covered / .   words=['w-keep', 'w-site', 'w-cover'] goal=1
+     tag=노출 최소 icon=shield decoy='in the sheet' blank='covered' opts=['marked', 'cleaned', 'covered', 'counted']
+     dKo: ['부위만 빼고 가릴 수술포를 챙깁시다.', '덮은 곳의 주름을 먼저 맞춥시다.']
+     why: Let's keep…covered는 상태를 유지하자는 틀이에요. everything but the site로 예외를 한 군데로 좁혀요.
+4.1 KP Minimizing exposure conserves body heat.
+     ko: 노출을 최소화하면 체온이 보존돼요.
+     chunks: Minimizing exposure / conserves / body heat / .   words=['w-minimize', 'w-exposure', 'w-conserve', 'w-heat'] goal=1
+     tag=열 보존 icon=shield decoy='for the team' blank='exposure' opts=['exposure', 'noise', 'speech', 'light']
+     dKo: ['노출 부위는 종류마다 달라요.', '노출을 줄이는 도구는 덮개예요.']
+     why: 동명사 주어로 원칙을 말해요. conserves는 아껴 둔다는 뜻이라 열을 지키는 효과가 분명해져요.
+4.2 KP I'll add warm blankets where I can.
+     ko: 가능한 곳에는 따뜻한 담요를 더할게요.
+     chunks: I'll add / warm blankets / where I can / .   words=['w-add', 'w-warm', 'w-blanket'] goal=2
+     tag=담요 더하기 icon=bandage decoy='to the chart' blank='blankets' opts=['gloves', 'blankets', 'trays', 'signs']
+     dKo: ['가능한 곳에 더할 따뜻한 담요를 꺼낼게요.', '가능한 곳에는 담요 끝을 접어 둘게요.']
+     why: I'll add는 내가 더하겠다는 말이에요. where I can이 할 수 있는 범위까지라는 한계를 솔직히 말해요.
+4.3    We only need the surgical site exposed.
+     ko: 수술 부위만 노출하면 돼요.
+     chunks: We only need / the surgical site / exposed / .   words=['w-site'] goal=1
+     tag=최소 노출 icon=shield decoy='at once' blank='exposed' opts=['marked', 'tagged', 'photographed', 'exposed']
+     dKo: ['수술 부위만 소독하면 돼요.', '수술 부위만 다시 볼게요.']
+     why: only는 범위를 좁혀요. 노출할 곳이 수술 부위 하나뿐이라는 기준이에요.
+4.4    Let's cover her head and feet first.
+     ko: 먼저 머리와 발을 덮읍시다.
+     chunks: Let's cover / her head and feet / first / .   words=['w-cover'] goal=1
+     tag=우선 덮기 icon=bandage decoy='one by one' blank='feet' opts=['hands', 'knees', 'elbows', 'feet']
+     dKo: ['머리와 발을 덮을 타월을 고릅시다.', '먼저 머리와 발을 살핍시다.']
+     why: Let's cover는 함께 덮자는 제안이에요. first가 머리와 발부터 시작한다는 순서를 알려요.
+4.5    I'll check how much skin is still uncovered.
+     ko: 아직 덮이지 않은 피부가 얼마나 되는지 확인할게요.
+     chunks: I'll check / how much skin / is still uncovered / .   words=['w-check', 'w-uncover'] goal=2
+     tag=노출 확인 icon=magnify decoy='on her back' blank='uncovered' opts=['bruised', 'shaved', 'uncovered', 'dry']
+     dKo: ['아직 덮이지 않은 피부를 덮을 수건을 가져올게요.', '아직 덮이지 않은 피부는 주로 팔 쪽이에요.']
+     why: I'll check는 내가 직접 보겠다는 말이에요. how much…still는 아직 남은 양을 따져 보는 틀이에요.
+=== 5 입실 기저 체온 확인
+5.0 KP Let me check your temperature before we go in.
+     ko: 들어가기 전에 체온을 확인할게요.
+     chunks: Let me check / your temperature / before we / go in / .   words=['w-check', 'w-temperature', 'w-goin'] goal=1
+     tag=체온 확인 icon=stetho decoy='with me' blank='temperature' opts=['temperature', 'weight', 'height', 'bracelet']
+     dKo: ['체온을 잴 체온계를 가져올게요.', '들어가기 전에 체온계를 닦아 둘게요.']
+     why: Let me check은 내가 직접 하겠다고 허락을 구하듯 알리는 틀이에요. before we go in으로 수술실에 들어가기 전이라는 때를 말해요.
+5.1 KP I'll get you a warm blanket right away.
+     ko: 따뜻한 담요를 곧바로 가져다드릴게요.
+     chunks: I'll get you / a warm blanket / right away / .   words=['w-warm', 'w-blanket', 'w-rightaway'] goal=2
+     tag=담요 제공 icon=bandage decoy='from the cart' blank='blanket' opts=['pillow', 'blanket', 'sock', 'gown']
+     dKo: ['따뜻한 담요는 선반 안쪽에 넣어요.', '따뜻한 담요는 대기실에서 많이 써요.']
+     why: I'll get you는 환자에게 바로 가져다주겠다는 말이에요. right away가 지체 없음을 알려 불편을 덜어 줘요.
+5.2 KP We'll keep you warm and comfortable during surgery.
+     ko: 수술 내내 따뜻하고 편안하게 해드릴게요.
+     chunks: We'll keep you / warm and comfortable / during surgery / .   words=['w-keep', 'w-warm', 'w-comfortable', 'w-during', 'w-surgery'] goal=2
+     tag=안심 말 icon=shield decoy='in the unit' blank='comfortable' opts=['comfortable', 'confident', 'quiet', 'busy']
+     dKo: ['수술 전에 따뜻하고 편안하게 해드릴게요.', '수술 내내 따뜻하고 편안한지 여쭤볼게요.']
+     why: We'll은 팀이 함께 한다는 말이에요. warm and comfortable로 환자가 가장 바라는 두 가지를 짚어요.
+5.3    Your temperature looks normal right now.
+     ko: 지금 체온은 정상으로 보여요.
+     chunks: Your temperature / looks normal / right now / .   words=['w-temperature', 'w-normal'] goal=1
+     tag=상태 알림 icon=check decoy='to me' blank='normal' opts=['low', 'normal', 'high', 'cold']
+     dKo: ['지금 체온은 조금 낮아 보여요.', '지금 체온은 재는 중이에요.']
+     why: Your temperature looks…는 눈에 보이는 결과를 알려 주는 틀이에요. right now가 지금 값이라는 점을 짚어요.
+5.4    I'll come check on you again soon.
+     ko: 곧 다시 와서 확인할게요.
+     chunks: I'll come / check on you / again soon / .   words=['w-check', 'w-soon'] goal=2
+     tag=재방문 icon=check decoy='with the doctor' blank='soon' opts=['often', 'rarely', 'soon', 'politely']
+     dKo: ['곧 다시 와서 도울게요.', '곧 다시 와서 담요를 확인할게요.']
+     why: I'll come는 내가 다시 오겠다는 말이에요. again soon으로 한 번으로 끝나지 않음을 환자에게 알려요.
+5.5    I'll stay close and keep you comfortable.
+     ko: 가까이 있으면서 편안하게 해드릴게요.
+     chunks: I'll stay close / and keep you / comfortable / .   words=['w-stay', 'w-close', 'w-keep', 'w-comfortable'] goal=2
+     tag=곁에 있기 icon=handshake2 decoy='and keep notes' blank='close' opts=['quiet', 'still', 'calm', 'close']
+     dKo: ['가까이 있으면서 이야기할게요.', '가까이 있으면서 베개를 정리해드릴게요.']
+     why: stay close는 곁에 머문다는 말이에요. keep you comfortable로 환자가 홀로 있지 않다는 안정감을 줘요.
+=== 6 장시간 수술 저체온 위험
+6.0 KP Long cases put her at higher risk for hypothermia.
+     ko: 장시간 수술은 저체온 위험을 더 높여요.
+     chunks: Long cases / put her / at higher risk / for hypothermia / .   words=['w-long', 'w-case', 'w-put', 'w-higher', 'w-risk', 'w-hypothermia'] goal=1
+     tag=위험 설명 icon=faceWorried decoy='for the team' blank='Long' opts=['Long', 'Short', 'Quick', 'Small']
+     dKo: ['장시간 수술은 팀 교대가 잦아요.', '장시간 수술은 준비물이 더 많이 들어요.']
+     why: Long cases를 주어로 세워 위험의 원인을 먼저 말해요. put her at higher risk는 위험이 커지는 상태에 놓인다는 관용 틀이에요.
+6.1 KP Let's use every warming measure we have.
+     ko: 우리가 가진 모든 가온 조치를 씁시다.
+     chunks: Let's use / every warming measure / we have / .   words=['w-use', 'w-every', 'w-warm', 'w-measure'] goal=2
+     tag=총동원 icon=fire decoy='one by one' blank='measure' opts=['blanket', 'machine', 'measure', 'bag']
+     dKo: ['우리가 가진 모든 가온 기구를 점검합시다.', '가온 조치를 쓸 순서를 정합시다.']
+     why: Let's use는 함께 쓰자는 제안이에요. every…we have로 가진 것을 빠짐없이 쓰겠다는 범위를 말해요.
+6.2 KP I'll trend her temperature every fifteen minutes.
+     ko: 15분마다 체온 추이를 기록할게요.
+     chunks: I'll trend / her temperature / every fifteen minutes / .   words=['w-trendv', 'w-temperature', 'w-every'] goal=2
+     tag=추이 기록 icon=chartup decoy='from the cart' blank='temperature' opts=['mood', 'temperature', 'schedule', 'appetite']
+     dKo: ['15분마다 체온 기록표를 열게요.', '체온 추이는 그래프에 따로 나와요.']
+     why: trend가 동사로 쓰여 값을 시간 순으로 이어 본다는 뜻이에요. every…minutes로 간격을 말해요.
+6.3    We should start warming her before we even begin.
+     ko: 시작하기도 전에 미리 가온을 시작해야 해요.
+     chunks: We should start / warming her / before we / even begin / .   words=['w-warm', 'w-begin'] goal=2
+     tag=사전 가온 icon=bulb decoy='as a team' blank='warming' opts=['draping', 'prepping', 'clipping', 'warming']
+     dKo: ['시작하기도 전에 미리 가온을 시작할 준비를 해야 해요.', '미리 가온을 시작할 자리를 봐 둬야 해요.']
+     why: should는 권하는 정도의 어조예요. before we even begin의 even이 시작보다 한참 앞서라는 느낌을 더해요.
+6.4    Let's stay ahead of hypothermia from the start.
+     ko: 처음부터 저체온보다 앞서 갑시다.
+     chunks: Let's stay ahead / of hypothermia / from the start / .   words=['w-stay', 'w-hypothermia', 'w-start'] goal=1
+     tag=선제 대응 icon=run decoy='in the room' blank='hypothermia' opts=['hypothermia', 'infection', 'delay', 'pain']
+     dKo: ['처음부터 저체온 위험을 팀과 나눕시다.', '처음부터 저체온을 같이 봅시다.']
+     why: stay ahead of는 앞서 간다는 관용 표현이에요. from the start가 처음부터라는 시점을 정해요.
+=== 7 세척액 가온
+7.0 KP Let's warm the irrigation fluid first.
+     ko: 먼저 세척액을 데웁시다.
+     chunks: Let's warm / the irrigation fluid / first / .   words=['w-warm', 'w-irrigation', 'w-fluid', 'w-first'] goal=1
+     tag=세척액 가온 icon=bulb decoy='from the shelf' blank='warm' opts=['stir', 'shake', 'shelve', 'warm']
+     dKo: ['세척액을 데울 병을 꺼냅시다.', '세척액 병을 닦읍시다.']
+     why: Let's warm은 함께 데우자는 제안이에요. first가 다른 일보다 앞서 한다는 우선순위를 알려요.
+7.1 KP Cold irrigation cools the body cavity fast.
+     ko: 차가운 세척액은 체강을 빠르게 식혀요.
+     chunks: Cold irrigation / cools the body cavity / fast / .   words=['w-cold', 'w-irrigation', 'w-cool', 'w-cavity', 'w-fast'] goal=2
+     tag=위험 설명 icon=faceWorried decoy='at once' blank='cavity' opts=['tray', 'chair', 'cavity', 'floor']
+     dKo: ['차가운 세척액은 체강을 빠르게 적셔요.', '차가운 세척액은 병에 담아 두어요.']
+     why: Cold irrigation을 주어로 세워 위험의 원인을 먼저 말해요. cools가 체강이 식는 방향을 알려 줘요.
+7.2 KP I'll keep warmed bottles ready for the surgeon.
+     ko: 집도의를 위해 데운 병을 준비해 둘게요.
+     chunks: I'll keep / warmed bottles ready / for the surgeon / .   words=['w-keep', 'w-warm', 'w-bottle', 'w-ready', 'w-surgeon'] goal=1
+     tag=병 준비 icon=bulb decoy='on the cart' blank='ready' opts=['stacked', 'ready', 'numbered', 'boxed']
+     dKo: ['데운 병을 놓을 쟁반을 준비해 둘게요.', '집도의를 위해 데운 병을 닦아 둘게요.']
+     why: keep…ready는 쓸 수 있는 상태로 둔다는 틀이에요. for the surgeon이 누가 쓰는지를 알려요.
+7.3    I'll check the irrigation temperature before we start.
+     ko: 시작하기 전에 세척액 온도를 확인할게요.
+     chunks: I'll check / the irrigation temperature / before we start / .   words=['w-check', 'w-irrigation', 'w-temperature', 'w-start'] goal=1
+     tag=온도 확인 icon=magnify decoy='with the nurse' blank='temperature' opts=['temperature', 'thickness', 'expiry', 'source']
+     dKo: ['시작하기 전에 세척액 온도계를 꺼낼게요.', '세척액 온도는 병 라벨에 따로 적혀요.']
+     why: I'll check는 내가 직접 보겠다는 말이에요. 확인할 대상을 irrigation temperature로 짚고 before we start로 때를 정해요.
+7.4    Cold fluid in the cavity can drop her temperature quickly.
+     ko: 체강 안의 차가운 수액은 체온을 빠르게 떨어뜨릴 수 있어요.
+     chunks: Cold fluid / in the cavity / can drop her temperature / quickly / .   words=['w-cold', 'w-fluid', 'w-cavity', 'w-drop', 'w-temperature'] goal=2
+     tag=위험 설명 icon=faceWorried decoy='all day' blank='quickly' opts=['slowly', 'quickly', 'barely', 'gently']
+     dKo: ['체강 안의 수액은 흡인기로 빼내고 양을 재 둬요.', '체강 안의 수액은 중간중간 흡인기로 빼내고 비워요.']
+     why: in the cavity가 차가운 수액이 어디에 있는지 좁혀 줘요. can은 가능성을 말해 단정하지 않아요.
+=== 8 소아 저체온 취약
+8.0 KP Children lose body heat much faster than adults.
+     ko: 아이들은 어른보다 체온을 훨씬 빠르게 잃어요.
+     chunks: Children lose / body heat / much faster than adults / .   words=['w-child', 'w-lose', 'w-heat', 'w-fast', 'w-adult'] goal=1
+     tag=소아 위험 icon=baby decoy='in the ward' blank='body' opts=['blood', 'water', 'sleep', 'body']
+     dKo: ['아이들은 어른보다 체온을 훨씬 빠르게 재요.', '아이들은 어른보다 체온계도 작은 것을 써요.']
+     why: Children을 주어로 세워 대상의 특성을 먼저 말해요. much faster than adults가 어른과의 차이를 비교로 보여 줘요.
+8.1 KP Let's warm the room and use active warming early.
+     ko: 실내를 데우고 일찍부터 능동 가온을 씁시다.
+     chunks: Let's warm the room / and use / active warming / early / .   words=['w-warm', 'w-use', 'w-active', 'w-early'] goal=2
+     tag=일찍 가온 icon=bulb decoy='by the bed' blank='active' opts=['gentle', 'cheap', 'active', 'noisy']
+     dKo: ['일찍부터 쓸 능동 가온 케이블을 풉시다.', '실내를 데우고 일찍부터 능동 가온 기구를 챙깁시다.']
+     why: warm the room과 active warming을 and로 묶어 두 조치를 한 번에 말해요. early가 시작 시점을 앞당겨요.
+8.2 KP I'll monitor her temperature very closely.
+     ko: 체온을 아주 면밀히 감시할게요.
+     chunks: I'll monitor / her temperature / very closely / .   words=['w-monitor', 'w-temperature', 'w-closely'] goal=2
+     tag=면밀 감시 icon=monitor decoy='on the screen' blank='closely' opts=['loudly', 'closely', 'politely', 'quietly']
+     dKo: ['체온을 감시할 모니터를 켤게요.', '체온 수치는 숫자로 나와요.']
+     why: I'll monitor는 내가 맡겠다는 말이에요. very closely가 감시의 강도를 높여요.
+8.3    She's small, so she'll lose heat much faster.
+     ko: 몸이 작아서 체온을 훨씬 빠르게 잃을 거예요.
+     chunks: She's small / , so she'll lose heat / much faster / .   words=['w-small', 'w-lose', 'w-heat', 'w-fast'] goal=1
+     tag=이유 설명 icon=baby decoy='at night' blank='small' opts=['tired', 'cheerful', 'awake', 'small']
+     dKo: ['몸이 작아서 맞는 크기가 따로 나와요.', '몸이 작아서 모니터 전극도 더 작아요.']
+     why: so가 앞 말을 이유로 이어 줘요. small이 체온을 빨리 잃는 까닭을 한 단어로 설명해요.
+8.4    Let's start active warming early for children.
+     ko: 아이들은 일찍부터 능동 가온을 시작합시다.
+     chunks: Let's start / active warming / early for children / .   words=['w-start', 'w-active', 'w-warm', 'w-early', 'w-child'] goal=2
+     tag=소아 가온 icon=bulb decoy='by the head' blank='start' opts=['plan', 'order', 'start', 'draft']
+     dKo: ['아이들은 일찍부터 능동 가온 패드를 붙입시다.', '아이들 이름표를 일찍부터 확인합시다.']
+     why: Let's start는 함께 시작하자는 제안이에요. for children이 이 지침이 누구에게 해당하는지 좁혀요.
+=== 9 노인 열손실 대비
+9.0 KP Older patients are prone to rapid heat loss.
+     ko: 노인 환자는 급격한 열손실에 취약해요.
+     chunks: Older patients / are prone / to rapid heat loss / .   words=['w-old', 'w-prone', 'w-rapid', 'w-heatloss'] goal=1
+     tag=노인 위험 icon=faceWorried decoy='on the bed' blank='Older' opts=['Older', 'Healthy', 'Athletic', 'Active']
+     dKo: ['노인 환자는 열손실 외에 낙상도 위험해요.', '노인 환자는 체온 확인이 중요해요.']
+     why: Older patients가 대상을 먼저 정해요. prone to는 어떤 일이 잘 생기는 경향이 있다는 틀이에요.
+9.1 KP Let's pre-warm before induction.
+     ko: 유도 전에 미리 가온합시다.
+     chunks: Let's / pre-warm / before induction / .   words=['w-warm', 'w-induction'] goal=2
+     tag=유도 전 가온 icon=bulb decoy='in the hall' blank='induction' opts=['incision', 'induction', 'extubation', 'closure']
+     dKo: ['가온할 시트를 고릅시다.', '유도 전에 서류를 모읍시다.']
+     why: pre-warm은 미리 데운다는 한 낱말이에요. before induction이 마취 유도 전이라는 때를 못 박아요.
+9.2    Let's pre-warm her early, well before induction.
+     ko: 유도 훨씬 전부터 미리 가온을 시작합시다.
+     chunks: Let's pre-warm her / early / , well before induction / .   words=['w-warm', 'w-early', 'w-induction'] goal=2
+     tag=훨씬 전부터 icon=bulb decoy='as usual' blank='early' opts=['gently', 'slowly', 'quietly', 'early']
+     dKo: ['유도 훨씬 전부터 쓸 가온 스위치를 찾읍시다.', '유도 훨씬 전부터 의자를 정리합시다.']
+     why: well before의 well이 시간 간격을 더 벌려 줘요. early와 함께 쓰면 일찍 시작한다는 뜻이 겹쳐 강조돼요.
+9.3 KP I'll keep active warming on throughout.
+     ko: 내내 능동 가온을 켜 둘게요.
+     chunks: I'll keep / active warming on / throughout / .   words=['w-keep', 'w-active', 'w-warm', 'w-throughout'] goal=2
+     tag=가온 유지 icon=bulb decoy='in the corner' blank='active' opts=['passive', 'manual', 'active', 'silent']
+     dKo: ['내내 켜 둘 가온 전원을 살필게요.', '내내 전선을 살필게요.']
+     why: keep…on은 켠 채로 둔다는 틀이에요. throughout이 처음부터 끝까지라는 기간을 말해요.
+9.4    Older patients lose heat faster, so let's start early.
+     ko: 노인 환자는 체온을 더 빨리 잃으니 일찍 시작합시다.
+     chunks: Older patients / lose heat faster / , so let's start / early / .   words=['w-old', 'w-lose', 'w-heat', 'w-fast', 'w-start', 'w-early'] goal=1
+     tag=일찍 시작 icon=run decoy='for him' blank='start' opts=['start', 'rest', 'talk', 'eat']
+     dKo: ['노인 환자는 체온을 더 빨리 잃으니 일찍 이불을 챙깁시다.', '노인 환자는 체온을 더 빨리 잃어서 위험해요.']
+     why: so 앞에 이유를, 뒤에 제안을 두어 말해요. lose heat faster는 비교로 위험을 보여 줘요.
+9.5    I'll make sure the warming is ready before he arrives.
+     ko: 그가 도착하기 전에 가온이 준비됐는지 확인할게요.
+     chunks: I'll make sure / the warming / is ready / before he arrives / .   words=['w-warm', 'w-ready', 'w-arrive'] goal=2
+     tag=준비 확인 icon=check decoy='on the table' blank='ready' opts=['ordered', 'ready', 'labeled', 'cleaned']
+     dKo: ['그가 도착하는 시각은 오늘 일정표에 적혀요.', '그가 도착하기 전에 가온용 이불을 입구 옆에 놓아 둘게요.']
+     why: make sure는 확실히 해 두겠다는 틀이에요. before he arrives가 환자가 오기 전이 확인할 때라는 뜻이에요.
+=== 10 대량 수혈 저체온
+10.0 KP Let's warm all the blood products.
+     ko: 혈액 제제를 모두 데웁시다.
+     chunks: Let's warm / all / the blood products / .   words=['w-warm', 'w-blood', 'w-product'] goal=1
+     tag=혈액 가온 icon=bulb decoy='for the case' blank='warm' opts=['count', 'stack', 'warm', 'hang']
+     dKo: ['혈액 제제를 데울 가온기를 켭시다.', '혈액 제제 백을 모두 셉시다.']
+     why: Let's warm all은 빠짐없이 데우자는 제안이에요. blood products는 수혈하는 혈액 제제를 통틀어 말해요.
+10.1 KP Rapid cold transfusion drops core temperature.
+     ko: 급격한 저온 수혈은 심부 체온을 떨어뜨려요.
+     chunks: Rapid cold transfusion / drops / core temperature / .   words=['w-rapid', 'w-cold', 'w-transfusion', 'w-drop', 'w-core', 'w-temperature'] goal=2
+     tag=위험 설명 icon=faceWorried decoy='in time' blank='Rapid' opts=['Slow', 'Brief', 'Mild', 'Rapid']
+     dKo: ['급격한 수혈은 장치 속도도 따라가야 해요.', '급격한 수혈은 라인을 굵게 잡아야 해요.']
+     why: Rapid cold transfusion이 위험의 원인을 한 덩어리로 말해요. drops로 결과의 방향을 알려요.
+10.2 KP I'll keep the fluid warmer running.
+     ko: 수액 가온기를 계속 돌려 둘게요.
+     chunks: I'll keep / the fluid warmer / running / .   words=['w-keep', 'w-fluid', 'w-warmer', 'w-run'] goal=2
+     tag=가온기 유지 icon=gear decoy='by the door' blank='warmer' opts=['warmer', 'cooler', 'fridge', 'oven']
+     dKo: ['수액 가온기를 돌릴 전선을 풀어 둘게요.', '가온기 옆을 정리해 둘게요.']
+     why: keep…running은 계속 돌아가게 둔다는 틀이에요. 내가 맡겠다는 I'll로 말해요.
+10.3    Let's run the blood through the warmer too.
+     ko: 혈액도 가온기를 거쳐 보냅시다.
+     chunks: Let's run the blood / through the warmer / too / .   words=['w-run', 'w-blood', 'w-warmer'] goal=1
+     tag=혈액도 가온 icon=bulb decoy='right now' blank='blood' opts=['oxygen', 'blood', 'suction', 'cable']
+     dKo: ['혈액도 가온기를 거칠 라인을 이읍시다.', '혈액도 가온기 라인을 봅시다.']
+     why: Let's run은 함께 거치게 하자는 제안이에요. through the warmer too의 too가 수액에 이어 혈액도 포함시켜요.
+10.4    Cold blood products can drop her temperature fast.
+     ko: 차가운 혈액 제제는 체온을 빠르게 떨어뜨릴 수 있어요.
+     chunks: Cold blood products / can drop her temperature / fast / .   words=['w-cold', 'w-blood', 'w-product', 'w-drop', 'w-temperature', 'w-fast'] goal=2
+     tag=위험 설명 icon=faceWorried decoy='on arrival' blank='Cold' opts=['Fresh', 'Thick', 'Stale', 'Cold']
+     dKo: ['차가운 혈액 제제는 냉장 보관 칸에 따로 있어요.', '차가운 혈액 제제는 라벨과 시각을 먼저 봐요.']
+     why: Cold blood products를 주어로 세워 원인을 말해요. can이 가능성이라는 어조를 줘요.
+=== 11 체온 하강 추세 보고
+11.0 KP Her temperature is trending down — now 35.4.
+     ko: 체온이 계속 내려가고 있어요 — 지금 35.4도예요.
+     chunks: Her temperature / is trending down / — now 35.4 / .   words=['w-temperature', 'w-trend', 'w-down'] goal=1
+     tag=상태 보고 icon=chartup decoy='by the hour' blank='temperature' opts=['temperature', 'pressure', 'pulse', 'rhythm']
+     dKo: ['체온이 계속 내려가고 있어요 — 차트엔 35.4도예요.', '추세선은 계속 내려가고 있어요 — 35.4도예요.']
+     why: is trending down은 지금 진행 중인 하강을 말해요. now와 수치를 붙여 지금 값이 얼마인지 알려요.
+11.1 KP I'm escalating our warming measures.
+     ko: 가온 조치를 강화하고 있어요.
+     chunks: I'm escalating / our / warming measures / .   words=['w-escalate', 'w-warm', 'w-measure'] goal=2
+     tag=가온 강화 icon=fire decoy='for now' blank='escalating' opts=['recording', 'repeating', 'escalating', 'reviewing']
+     dKo: ['강화할 가온 기구를 꺼내고 있어요.', '가온 조치는 팀 공통이에요.']
+     why: I'm escalating은 지금 하고 있다는 진행형이에요. warming measures가 강화하는 대상이에요.
+11.2 KP Let's reassess in ten minutes.
+     ko: 10분 뒤에 다시 평가합시다.
+     chunks: Let's / reassess / in ten minutes / .   words=['w-reassess'] goal=2
+     tag=재평가 icon=check decoy='at the desk' blank='reassess' opts=['reassess', 'repeat', 'rewrap', 'rewarm']
+     dKo: ['10분 뒤 알람을 맞춥시다.', '10분 뒤에 다시 모입시다.']
+     why: Let's reassess는 함께 다시 보자는 제안이에요. in ten minutes가 다시 볼 때를 정해요.
+11.3    I'll keep monitoring until it stabilizes.
+     ko: 안정될 때까지 계속 감시할게요.
+     chunks: I'll keep monitoring / until it / stabilizes / .   words=['w-keep', 'w-monitor', 'w-stabilize'] goal=2
+     tag=감시 지속 icon=monitor decoy='on the wall' blank='monitoring' opts=['calling', 'monitoring', 'printing', 'opening']
+     dKo: ['감시할 그래프를 계속 띄울게요.', '계속 체온 값을 적을게요.']
+     why: keep monitoring은 계속 본다는 틀이에요. until 절이 멈출 때를 안정된 때로 정해요.
+11.4    Her temperature keeps dropping, so let's escalate now.
+     ko: 체온이 계속 떨어져서 지금 강화합시다.
+     chunks: Her temperature / keeps dropping / , so let's escalate now / .   words=['w-temperature', 'w-keep', 'w-drop', 'w-escalate'] goal=1
+     tag=즉시 강화 icon=fire decoy='on the cart' blank='escalate' opts=['resume', 'reorder', 'escalate', 'rest']
+     dKo: ['체온이 계속 떨어져서 강화할 기구를 가져옵시다.', '체온은 곡선에서 계속 떨어져요.']
+     why: so 앞에 상황을, 뒤에 제안을 두어 말해요. now가 지금 바로라는 속도를 강조해요.
+=== 12 마취 열재분포 대비
+12.0 KP Heat redistributes right after induction.
+     ko: 유도 직후 열이 재분포돼요.
+     chunks: Heat redistributes / right after / induction / .   words=['w-heat', 'w-redistribute', 'w-induction'] goal=1
+     tag=열 재분포 icon=fire decoy='at the bedside' blank='redistributes' opts=['returns', 'stabilizes', 'multiplies', 'redistributes']
+     dKo: ['유도 직후 시각을 다시 봐요.', '유도 직후 체온을 같이 봐요.']
+     why: Heat redistributes는 열이 몸 안에서 옮겨 간다는 말이에요. right after induction이 일어나는 때를 정해요.
+12.1 KP Pre-warming reduces that initial drop.
+     ko: 미리 가온하면 그 초기 하강이 줄어요.
+     chunks: Pre-warming / reduces / that initial drop / .   words=['w-warm', 'w-reduce', 'w-initial', 'w-drop'] goal=2
+     tag=사전 가온 효과 icon=bulb decoy='in time' blank='initial' opts=['final', 'initial', 'second', 'sudden']
+     dKo: ['미리 가온하는 천은 작게 접어 둬요.', '미리 가온은 환자도 편안해해요.']
+     why: Pre-warming이 주어로 쓰인 설명문이에요. that initial drop의 that이 앞에서 말한 하강을 가리켜요.
+12.2 KP Let's warm her before we go under.
+     ko: 마취되기 전에 그녀를 데웁시다.
+     chunks: Let's warm her / before we / go under / .   words=['w-warm', 'w-gounder'] goal=2
+     tag=마취 전 가온 icon=bulb decoy='near the head' blank='warm' opts=['move', 'wheel', 'warm', 'lift']
+     dKo: ['그녀를 데울 준비를 시작합시다.', '마취되기 전에 그녀를 눕힙시다.']
+     why: Let's warm은 함께 데우자는 제안이에요. before we go under가 마취로 들어가기 전이라는 때를 정해요.
+12.3    Her temperature often drops right after we induce her.
+     ko: 마취를 유도한 직후 체온이 자주 떨어져요.
+     chunks: Her temperature / often drops / right after / we induce her / .   words=['w-temperature', 'w-drop', 'w-induce'] goal=1
+     tag=열 하강 icon=chartup decoy='at once' blank='induce' opts=['extubate', 'reposition', 'transfer', 'induce']
+     dKo: ['마취를 유도한 직후 경보음이 자주 울려요.', '마취 유도 직후 체온을 자주 확인해요.']
+     why: often이 자주 생기는 일임을 알려요. right after we induce her가 때를 말해요.
+12.4    Let's pre-warm early to reduce that initial drop.
+     ko: 그 초기 하강을 줄이려면 일찍부터 미리 가온합시다.
+     chunks: Let's pre-warm / early / to reduce / that initial drop / .   words=['w-warm', 'w-early', 'w-reduce', 'w-initial', 'w-drop'] goal=2
+     tag=목적 설명 icon=bulb decoy='in the case' blank='reduce' opts=['reduce', 'measure', 'predict', 'time']
+     dKo: ['그 초기 하강을 보려면 일찍부터 측정을 시작합시다.', '그 초기 하강을 줄이려면 일찍부터 쓸 가온 이불을 펴 둡시다.']
+     why: to reduce는 하는 목적을 밝히는 구예요. early가 일찍 시작해야 효과가 있다는 점을 알려요.
+=== 13 개복 노출 열손실
+13.0 KP The open abdomen is a major source of heat loss.
+     ko: 열린 복부는 열손실의 주요 원인이에요.
+     chunks: The open abdomen / is / a major source / of heat loss / .   words=['w-open', 'w-abdomen', 'w-major', 'w-source', 'w-heatloss'] goal=1
+     tag=열손실 원인 icon=faceWorried decoy='in the case' blank='major' opts=['minor', 'major', 'slight', 'trivial']
+     dKo: ['열린 복부는 조명 바로 아래 놓여요.', '열린 복부는 드레이프로 둘러싸여요.']
+     why: The open abdomen이 주어로 원인을 짚어요. a major source는 큰 원인이라는 뜻의 명사구예요.
+13.1 KP Let's cover exposed areas and warm the room.
+     ko: 노출된 부위를 덮고 실내를 데웁시다.
+     chunks: Let's cover exposed areas / and warm / the room / .   words=['w-cover', 'w-exposed', 'w-area', 'w-warm'] goal=2
+     tag=덮고 데우기 icon=bandage decoy='from above' blank='cover' opts=['cover', 'mark', 'clean', 'tag']
+     dKo: ['노출된 부위를 덮을 거즈를 챙깁시다.', '노출된 부위를 덮고 실내 문을 닫읍시다.']
+     why: cover와 warm을 and로 묶어 두 조치를 한 번에 말해요. exposed가 덮을 대상을 좁혀요.
+13.2 KP I'll keep the forced-air warmer maximized.
+     ko: 강제 온풍식 온풍기를 최대로 가동해 둘게요.
+     chunks: I'll keep / the forced-air warmer / maximized / .   words=['w-keep', 'w-forcedair', 'w-warmer', 'w-maximize'] goal=2
+     tag=온풍기 최대 icon=gear decoy='on the cart' blank='warmer' opts=['cooler', 'pump', 'warmer', 'filter']
+     dKo: ['온풍기를 최대로 가동할 연결선을 이어 둘게요.', '온풍기 호스를 담요 안에 끼워 둘게요.']
+     why: keep…maximized는 최대 상태로 둔다는 틀이에요. 세부 설정은 제조사 사용 설명과 기관 정책을 따라요.
+13.3    The open abdomen loses heat fast.
+     ko: 열린 복부는 열을 빠르게 잃어요.
+     chunks: The open abdomen / loses heat / fast / .   words=['w-open', 'w-abdomen', 'w-lose', 'w-heat', 'w-fast'] goal=1
+     tag=열손실 설명 icon=faceWorried decoy='by the minute' blank='abdomen' opts=['leg', 'arm', 'hand', 'abdomen']
+     dKo: ['열린 복부는 조명이 가까워요.', '열린 복부는 침대 위쪽이에요.']
+     why: loses heat fast가 결과를 짧게 말해요. 앞 문장과 달리 원인 명사구 없이 상태를 보고해요.
+13.4    Let's cover every area we can while it's open.
+     ko: 열려 있는 동안 가능한 모든 부위를 덮읍시다.
+     chunks: Let's cover / every area / we can / while it's open / .   words=['w-cover', 'w-every', 'w-area', 'w-open'] goal=2
+     tag=가능한 한 덮기 icon=bandage decoy='at the table' blank='open' opts=['closed', 'clean', 'empty', 'open']
+     dKo: ['열려 있는 동안 가능한 모든 부위를 가릴 방법을 봅시다.', '가능한 모든 부위를 가릴 천을 마련합시다.']
+     why: every area we can이 할 수 있는 범위를 모두 쓰자는 말이에요. while it's open이 기간을 정해요.
+=== 14 목표 정상체온 유지
+14.0 KP Our target is to keep her above 36 degrees.
+     ko: 우리 목표는 36도 위로 유지하는 거예요.
+     chunks: Our target / is to keep her / above / 36 degrees / .   words=['w-target', 'w-keep', 'w-above', 'w-degree'] goal=1
+     tag=목표 체온 icon=star decoy='at least' blank='target' opts=['score', 'bill', 'target', 'ticket']
+     dKo: ['우리 목표 36도는 보드에 적어 둬요.', '우리 목표 36도는 환자마다 같아요.']
+     why: Our target is to…로 팀의 목표를 한 문장으로 말해요. above가 아래로 내려가지 않게 하는 하한선이에요.
+14.1 KP Normothermia lowers infection and bleeding risk.
+     ko: 정상체온은 감염과 출혈 위험을 낮춰요.
+     chunks: Normothermia lowers / infection / and bleeding risk / .   words=['w-normothermia', 'w-lower', 'w-infection', 'w-bleed', 'w-risk'] goal=2
+     tag=효과 설명 icon=shield decoy='for adults' blank='infection' opts=['allergy', 'infection', 'anxiety', 'stroke']
+     dKo: ['정상체온은 보통 마취 서류에 적어요.', '정상체온은 입실 전에도 중요해요.']
+     why: Normothermia가 주어라 정상체온의 이점을 말해요. infection and bleeding risk로 두 가지 위험을 묶어요.
+14.2 KP Let's maintain active warming to hit that goal.
+     ko: 그 목표를 위해 능동 가온을 유지합시다.
+     chunks: Let's maintain / active warming / to hit that goal / .   words=['w-maintain', 'w-active', 'w-warm', 'w-hit', 'w-goal'] goal=2
+     tag=가온 유지 icon=gear decoy='as planned' blank='goal' opts=['goal', 'price', 'deadline', 'reward']
+     dKo: ['능동 가온을 유지할 전원을 점검합시다.', '그 목표를 위해 가온 스위치를 살핍시다.']
+     why: Let's maintain은 함께 이어 가자는 제안이에요. to hit that goal이 목적을 밝혀요.
+14.3    Let's set a target above 36 degrees for every case.
+     ko: 모든 수술마다 36도 위로 목표를 설정합시다.
+     chunks: Let's set / a target / above 36 degrees / for every case / .   words=['w-set', 'w-target', 'w-above', 'w-degree', 'w-every', 'w-case'] goal=1
+     tag=모든 수술 icon=star decoy='in advance' blank='set' opts=['print', 'post', 'file', 'set']
+     dKo: ['모든 수술마다 36도 위로 목표를 써 둡시다.', '36도 위로 목표를 칠판에 적읍시다.']
+     why: Let's set은 함께 정하자는 제안이에요. for every case가 예외 없이 적용된다는 범위예요.
+14.4    Staying normothermic lowers her risk of bleeding.
+     ko: 정상체온을 유지하면 출혈 위험이 낮아져요.
+     chunks: Staying normothermic / lowers her risk / of bleeding / .   words=['w-normothermic', 'w-lower', 'w-risk', 'w-bleed'] goal=2
+     tag=출혈 위험 icon=shield decoy='for her' blank='bleeding' opts=['bleeding', 'dehydration', 'fatigue', 'pain']
+     dKo: ['정상체온 유지는 입실 전부터 시작돼요.', '정상체온 유지에는 이불과 가온기를 써요.']
+     why: Staying normothermic이 동명사 주어로 유지 자체를 말해요. lowers her risk로 효과를 알려요.
+=== 15 중증 저체온 응고장애
+15.0 KP Her hypothermia is impairing coagulation.
+     ko: 저체온증이 응고를 손상시키고 있어요.
+     chunks: Her hypothermia / is impairing / coagulation / .   words=['w-hypothermia', 'w-impair', 'w-coagulation'] goal=1
+     tag=원인 설명 icon=faceWorried decoy='in the field' blank='coagulation' opts=['digestion', 'coagulation', 'vision', 'hearing']
+     dKo: ['저체온증이 응고 검사 수치에도 나와요.', '저체온증이 작업 시간에 영향을 줘요.']
+     why: Her hypothermia를 주어로 세워 원인을 먼저 짚어요. is impairing이 지금 진행 중인 손상이라는 진행형이에요. 응고장애의 원인 단정은 의사 판단이 앞서요.
+15.1 KP Let's aggressively rewarm and warm all products.
+     ko: 적극적으로 재가온하고 모든 제제를 데웁시다.
+     chunks: Let's aggressively rewarm / and warm / all products / .   words=['w-aggressively', 'w-rewarm', 'w-warm', 'w-product'] goal=2
+     tag=재가온 icon=fire decoy='in parallel' blank='rewarm' opts=['recheck', 'reposition', 'rewarm', 'redraw']
+     dKo: ['재가온하도록 모든 제제를 가온기 옆에 놓읍시다.', '적극적 재가온에는 장치가 여러 대 필요해요.']
+     why: aggressively가 재가온의 강도를 높여요. 장비 적용과 조절은 제조사 사용 설명과 기관 정책을 따르고, 혈액제제는 의사의 판단을 따라요.
+15.2 KP I'll alert the team about the bleeding risk.
+     ko: 출혈 위험을 팀에 알릴게요.
+     chunks: I'll alert / the team / about the bleeding risk / .   words=['w-alert', 'w-team', 'w-bleed', 'w-risk'] goal=2
+     tag=즉시 알림 icon=bell decoy='in the room' blank='team' opts=['floor', 'desk', 'team', 'lobby']
+     dKo: ['출혈 위험은 팀 모두가 알게 돼요.', '출혈 위험이 올라갔어요.']
+     why: I'll alert는 내가 알리겠다는 말이에요. about 뒤에 무엇을 알리는지를 붙여 팀이 위험을 바로 알게 해요.
+15.3    Her coagulation is worse now that she's cold.
+     ko: 체온이 떨어져서 응고 기능이 더 나빠졌어요.
+     chunks: Her coagulation / is worse / now that she's cold / .   words=['w-coagulation', 'w-cold'] goal=1
+     tag=상태 보고 icon=faceWorried decoy='since noon' blank='cold' opts=['tired', 'cold', 'dry', 'asleep']
+     dKo: ['체온이 떨어져서 응고 기능이 계속 나빠져요.', '체온이 떨어져서 출혈이 더 늘었어요.']
+     why: now that 절이 변화의 이유를 짧게 붙여요. worse가 지금 상태가 나빠졌다는 결과를 알려요.
+15.4    Let's warm all the blood products aggressively.
+     ko: 모든 혈액 제제를 적극적으로 데웁시다.
+     chunks: Let's warm all / the blood products / aggressively / .   words=['w-warm', 'w-blood', 'w-product', 'w-aggressively'] goal=2
+     tag=혈액 가온 icon=fire decoy='by itself' blank='blood' opts=['tubing', 'glove', 'syringe', 'blood']
+     dKo: ['혈액 제제를 적극적으로 데울 기기를 연결합시다.', '모든 혈액 제제는 라벨이 붙어요.']
+     why: Let's warm all은 빠짐없이 데우자는 제안이에요. aggressively를 문장 끝에 붙여 강도를 강조해요.
+=== 16 저체온 부정맥 발생
+16.0 KP The arrhythmia may be from her low temperature.
+     ko: 이 부정맥은 낮은 체온 때문일 수 있어요.
+     chunks: The arrhythmia / may be / from her low temperature / .   words=['w-arrhythmia', 'w-low', 'w-temperature'] goal=1
+     tag=원인 가능성 icon=faceWorried decoy='in the leads' blank='arrhythmia' opts=['arrhythmia', 'vibration', 'smell', 'glare']
+     dKo: ['이 부정맥은 파형이 불규칙하게 나와요.', '이 부정맥은 아까부터 계속됐어요.']
+     why: may be from은 확정하지 않고 가능성으로 말해요. 원인 판단은 의사가 하니 학습자는 단정하지 않는 말투를 익혀요.
+16.1 KP Let's rewarm aggressively and monitor the rhythm.
+     ko: 적극적으로 재가온하고 리듬을 감시합시다.
+     chunks: Let's rewarm aggressively / and monitor / the rhythm / .   words=['w-rewarm', 'w-aggressively', 'w-monitor', 'w-rhythm'] goal=2
+     tag=재가온 감시 icon=monitor decoy='by the screen' blank='rhythm' opts=['rhythm', 'volume', 'schedule', 'posture']
+     dKo: ['재가온하도록 장치를 환자 옆에 붙입시다.', '적극적 재가온에는 리듬 감시가 함께 가요.']
+     why: rewarm aggressively와 monitor를 and로 묶어 두 조치를 한 번에 말해요. 처치 방향은 의사의 판단을 따라요.
+16.2 KP Keep the crash cart close by.
+     ko: 응급 카트를 가까이에 둬요.
+     chunks: Keep / the crash cart / close by / .   words=['w-keep', 'w-crashcart', 'w-closeby'] goal=2
+     tag=카트 준비 icon=siren decoy='beside the table' blank='crash' opts=['linen', 'supply', 'trash', 'crash']
+     dKo: ['카트를 둘 자리를 만들어요.', '응급 카트는 복도 쪽이에요.']
+     why: Keep은 지시를 짧은 명령형으로 말해요. close by는 바로 손이 닿는 가까운 곳이라는 뜻이에요.
+16.3    Her low temperature could be causing this arrhythmia.
+     ko: 낮은 체온이 이 부정맥을 일으키고 있을 수 있어요.
+     chunks: Her low temperature / could be causing / this arrhythmia / .   words=['w-low', 'w-temperature', 'w-arrhythmia'] goal=1
+     tag=원인 가능성 icon=faceWorried decoy='again' blank='causing' opts=['treating', 'hiding', 'causing', 'ending']
+     dKo: ['낮은 체온에서는 심전도 파형이 달라질 수 있어요.', '이 부정맥은 낮은 체온과 함께 나타났어요.']
+     why: could be causing은 아직 단정하지 않는 가능성의 틀이에요. 낮은 체온과 부정맥을 원인과 결과로 이어 말해요.
+16.4    Let's watch the rhythm closely while we rewarm her.
+     ko: 재가온하는 동안 리듬을 면밀히 지켜봅시다.
+     chunks: Let's watch / the rhythm / closely / while we rewarm her / .   words=['w-watch', 'w-rhythm', 'w-closely', 'w-rewarm'] goal=2
+     tag=재가온 중 감시 icon=monitor decoy='on the strip' blank='watch' opts=['print', 'watch', 'mark', 'save']
+     dKo: ['재가온하는 동안 리듬을 지켜볼 표를 띄웁시다.', '재가온하는 동안에도 리듬은 계속 변해요.']
+     why: while 절이 재가온하는 동안이라는 때를 붙여요. closely가 지켜보는 강도를 높여요.
+=== 17 shivering 산소요구 급증
+17.0 KP Shivering is driving his oxygen demand way up.
+     ko: 떨림 때문에 산소요구가 급격히 올라가고 있어요.
+     chunks: Shivering is driving / his oxygen demand / way up / .   words=['w-shiver', 'w-drive', 'w-oxygen', 'w-demand'] goal=1
+     tag=산소 요구 icon=faceWorried decoy='again' blank='Shivering' opts=['Snoring', 'Yawning', 'Shivering', 'Blinking']
+     dKo: ['떨림 때문에 산소포화도 파형이 흔들려요.', '떨림 때문에 환자가 많이 힘들어하는 것 같아요.']
+     why: Shivering이 주어로 원인을 먼저 말해요. driving…way up이 산소요구가 크게 오르는 정도를 알려요.
+17.1 KP Let's actively warm him and consider medication.
+     ko: 적극적으로 데우고 약물도 고려합시다.
+     chunks: Let's actively warm him / and consider / medication / .   words=['w-actively', 'w-warm', 'w-consider', 'w-medication'] goal=2
+     tag=가온 약물 icon=bulb decoy='with care' blank='warm' opts=['calm', 'warm', 'wake', 'dress']
+     dKo: ['적극적으로 데우도록 가운을 입힙시다.', '떨림에 쓰는 약물은 처방이 필요해요.']
+     why: actively warm이 적극적으로 데운다는 뜻이에요. consider medication은 약을 정하는 의사의 판단에 맡기겠다는 말투예요.
+17.2 KP Increase his oxygen and watch his saturation.
+     ko: 산소를 늘리고 산소포화도를 지켜보세요.
+     chunks: Increase his oxygen / and watch / his saturation / .   words=['w-increase', 'w-oxygen', 'w-watch', 'w-saturation'] goal=2
+     tag=산소 지시 icon=monitor decoy='on the mask' blank='oxygen' opts=['suction', 'volume', 'cable', 'oxygen']
+     dKo: ['산소를 늘리도록 유량계를 확인하세요.', '산소포화도는 손가락 센서로 재요.']
+     why: Increase와 watch를 and로 이어 두 행동을 한 번에 말해요. 산소 조절은 처방과 기관 정책을 따라요.
+17.3    He's shivering hard, so his oxygen demand is spiking.
+     ko: 심하게 떨어서 산소요구가 급증하고 있어요.
+     chunks: He's shivering / hard / , so his oxygen demand / is spiking / .   words=['w-shiver', 'w-oxygen', 'w-demand'] goal=1
+     tag=상태 보고 icon=faceWorried decoy='all over' blank='demand' opts=['demand', 'tank', 'mask', 'valve']
+     dKo: ['심하게 떨어서 산소요구가 계속 급증하고 있어요.', '심하게 떨어서 산소포화도가 흔들려요.']
+     why: so가 앞 말을 원인으로 이어 줘요. spiking이 가파르게 치솟는 모양을 그려요.
+17.4    I'll watch his saturation closely and consider medication.
+     ko: 산소포화도를 면밀히 지켜보고 약물도 고려할게요.
+     chunks: I'll watch / his saturation closely / and consider medication / .   words=['w-watch', 'w-saturation', 'w-closely', 'w-consider', 'w-medication'] goal=2
+     tag=감시 약물 icon=monitor decoy='at the monitor' blank='medication' opts=['samples', 'photos', 'reports', 'medication']
+     dKo: ['산소포화도를 지켜볼 센서를 붙이고 약물도 고려할게요.', '산소포화도 센서 위치를 면밀히 확인할게요.']
+     why: closely가 감시의 강도를 높여요. 약물은 처방이 있어야 하니 consider로 열어 두어요.
+=== 18 재가온 실패 지속 저하
+18.0 KP Despite maximal warming, her temp keeps falling.
+     ko: 최대한 가온해도 체온이 계속 떨어져요.
+     chunks: Despite maximal warming / , her temp / keeps falling / .   words=['w-despite', 'w-maximal', 'w-warm', 'w-temp', 'w-keep', 'w-fall'] goal=1
+     tag=상태 보고 icon=faceWorried decoy='all night' blank='maximal' opts=['minimal', 'maximal', 'partial', 'gentle']
+     dKo: ['최대한 가온해도 체온이 오히려 빨리 떨어져요.', '최대한 가온해도 체온이 낮아요.']
+     why: Despite가 앞의 노력에도 결과가 달라지지 않음을 알려요. keeps falling이 지금도 계속되는 하강이에요.
+18.1 KP Let's look for an underlying cause.
+     ko: 근본 원인을 찾아봅시다.
+     chunks: Let's look / for an underlying / cause / .   words=['w-underlying', 'w-cause'] goal=2
+     tag=원인 찾기 icon=magnify decoy='on the left' blank='cause' opts=['drape', 'supply', 'cause', 'shift']
+     dKo: ['근본 원인 차트를 모읍시다.', '근본 원인은 아직 몰라요.']
+     why: underlying은 겉으로 드러난 것 밑에 있다는 뜻이에요. 원인 감별은 의사가 하고 간호사는 정보를 모아 도와요.
+18.2 KP We may need advanced rewarming methods.
+     ko: 상급 재가온 방법이 필요할 수 있어요.
+     chunks: We may need / advanced rewarming / methods / .   words=['w-need', 'w-advanced', 'w-rewarm', 'w-method'] goal=2
+     tag=상급 재가온 icon=fire decoy='from supply' blank='advanced' opts=['advanced', 'basic', 'simple', 'routine']
+     dKo: ['상급 재가온 기구는 별도 카트에 넣어요.', '상급 재가온에는 시간이 오래 걸려요.']
+     why: We may need는 필요성을 가능성으로 말해요. advanced rewarming 방법의 선택은 의사가 정해요.
+18.3    Despite everything, her temperature keeps falling.
+     ko: 이렇게 했는데도 체온이 계속 떨어져요.
+     chunks: Despite everything / , her temperature / keeps falling / .   words=['w-despite', 'w-temperature', 'w-keep', 'w-fall'] goal=1
+     tag=상태 보고 icon=faceWorried decoy='by now' blank='temperature' opts=['saturation', 'temperature', 'pulse', 'volume']
+     dKo: ['이렇게 했는데도 체온이 오히려 빨리 떨어져요.', '이렇게 했는데도 체온이 낮아요.']
+     why: Despite everything이 지금까지 한 모든 일에도라는 뜻이에요. 앞 문장과 같은 상태를 다른 표현으로 알려요.
+18.4    We need to find the underlying cause of this.
+     ko: 이것의 근본 원인을 찾아야 해요.
+     chunks: We need / to find / the underlying cause / of this / .   words=['w-need', 'w-underlying', 'w-cause'] goal=2
+     tag=원인 찾기 icon=magnify decoy='with all' blank='find' opts=['name', 'test', 'show', 'find']
+     dKo: ['이것의 근본 원인을 아직 몰라요.', '이것의 원인은 여러 가지예요.']
+     why: We need to는 해야 할 일을 팀 전체의 일로 말해요. of this가 지금 상황을 가리켜요.
+=== 19 저체온 심정지 위험
+19.0 KP She's at high risk for a hypothermic cardiac arrest.
+     ko: 그녀는 저체온성 심정지의 고위험군이에요.
+     chunks: She's / at high risk / for a hypothermic / cardiac arrest / .   words=['w-high', 'w-risk', 'w-hypothermic', 'w-cardiac', 'w-arrest'] goal=1
+     tag=위험 알림 icon=siren decoy='for a while' blank='hypothermic' opts=['hypothermic', 'hypertensive', 'diabetic', 'allergic']
+     dKo: ['그녀는 저체온성 심정지의 초고위험군이에요.', '그녀는 저체온성 서맥도 같이 보여요.']
+     why: at high risk for가 위험이 높은 상태라는 틀이에요. 짧은 한 문장으로 팀에 상황의 무게를 알려요.
+19.1 KP Let's rewarm aggressively and prep for a code.
+     ko: 적극적으로 재가온하고 코드 상황에 대비합시다.
+     chunks: Let's rewarm aggressively / and prep / for a code / .   words=['w-rewarm', 'w-aggressively', 'w-prep', 'w-code'] goal=2
+     tag=코드 대비 icon=siren decoy='in the lab' blank='code' opts=['test', 'trip', 'code', 'tour']
+     dKo: ['적극적으로 재가온하도록 패드를 붙입시다.', '코드 상황에는 응급 카트와 제세동기가 필요해요.']
+     why: prep for a code는 코드 상황에 대비한다는 구어 표현이에요. 처치 방향은 의사의 판단을 따라요.
+19.2 KP Handle her gently — cold hearts are irritable.
+     ko: 부드럽게 다뤄주세요 — 차가운 심장은 과민해요.
+     chunks: Handle her / gently / — cold hearts are irritable / .   words=['w-handle', 'w-gentle', 'w-cold', 'w-heart', 'w-irritable'] goal=2
+     tag=조심 취급 icon=shield decoy='with both hands' blank='cold' opts=['warm', 'young', 'cold', 'strong']
+     dKo: ['부드럽게 다뤄주세요 — 차가운 피부는 약해요.', '부드럽게 다뤄주세요 — 차가운 손은 감각이 둔해요.']
+     why: Handle…gently는 부드럽게 다뤄 달라는 요청이에요. 대시 뒤가 그렇게 해야 하는 이유예요.
+19.3    Cold hearts can go into arrest more easily.
+     ko: 차가운 심장은 더 쉽게 정지될 수 있어요.
+     chunks: Cold hearts / can go into arrest / more easily / .   words=['w-cold', 'w-heart', 'w-arrest'] goal=1
+     tag=위험 설명 icon=faceWorried decoy='than before' blank='hearts' opts=['hands', 'hearts', 'feet', 'ears']
+     dKo: ['차가운 심장은 박동이 느려질 수 있어요.', '차가운 심장은 약물에 반응이 느려요.']
+     why: Cold hearts를 주어로 세워 원인을 먼저 말해요. more easily가 정도를 비교로 보여 줘요.
+19.4    Let's prep the code cart just in case.
+     ko: 혹시 모르니 코드 카트를 준비합시다.
+     chunks: Let's prep / the code cart / just in case / .   words=['w-prep', 'w-code'] goal=2
+     tag=코드 카트 icon=siren decoy='with supplies' blank='cart' opts=['cart', 'bed', 'desk', 'door']
+     dKo: ['코드 카트는 복도 끝 선반 옆이에요.', '코드 카트에는 제세동기도 들어가요.']
+     why: Let's prep은 함께 준비하자는 제안이에요. just in case가 일어나지 않을 수도 있지만 대비한다는 어조예요.
+=== 20 과가온 고체온 대응
+20.0 KP We've overshot — her temp is climbing too high.
+     ko: 너무 과했어요 — 체온이 너무 높이 오르고 있어요.
+     chunks: We've overshot / — her temp / is climbing / too high / .   words=['w-temp', 'w-climb', 'w-high'] goal=1
+     tag=과가온 보고 icon=faceWorried decoy='again' blank='overshot' opts=['undershot', 'overheard', 'overbooked', 'overshot']
+     dKo: ['너무 과했어요 — 체온이 높이 올랐고 계속 올라요.', '너무 과했어요 — 체온이 자꾸 높이 오르고 있어요.']
+     why: overshot은 목표를 지나쳤다는 뜻이에요. 대시 뒤에 지금 상태를 붙여 무슨 일인지 알려요.
+20.1 KP Let's reduce the active warming now.
+     ko: 지금 능동 가온을 줄입시다.
+     chunks: Let's reduce / the active warming / now / .   words=['w-reduce', 'w-active', 'w-warm'] goal=2
+     tag=가온 줄이기 icon=gear decoy='by switch' blank='reduce' opts=['review', 'rinse', 'reduce', 'reorder']
+     dKo: ['능동 가온을 줄일 스위치를 봅시다.', '능동 가온은 온풍으로 해요.']
+     why: Let's reduce는 함께 줄이자는 제안이에요. 가온을 더하는 장면과 반대로 이번에는 줄이는 쪽이에요.
+20.2 KP I'll monitor for any signs of overheating.
+     ko: 과열 징후가 있는지 감시할게요.
+     chunks: I'll monitor / for any signs / of overheating / .   words=['w-monitor', 'w-sign', 'w-overheat'] goal=2
+     tag=과열 감시 icon=monitor decoy='from here' blank='signs' opts=['sounds', 'smells', 'sizes', 'signs']
+     dKo: ['과열 징후를 볼 체온 차트를 열게요.', '과열 징후는 화면에 보여요.']
+     why: monitor for any signs of는 징후가 있는지 지켜본다는 틀이에요. overheating이 지켜볼 대상이에요.
+20.3    Her temperature is way too high now, so let's back off.
+     ko: 체온이 지금 너무 높으니 물러섭시다.
+     chunks: Her temperature / is way too high / now / , so let's back off / .   words=['w-temperature', 'w-high', 'w-backoff'] goal=1
+     tag=상태 보고 icon=faceWorried decoy='for sure' blank='now' opts=['later', 'now', 'soon', 'today']
+     dKo: ['체온이 지금 너무 높고 오르니 물러섭시다.', '체온이 지금 차트에서 너무 높아요.']
+     why: way too high가 너무 높음을 강하게 말해요. so let's back off로 그래서 물러서자고 이어요.
+20.4    Let's watch for any signs she's climbing too high again.
+     ko: 다시 너무 높이 오르는 징후가 있는지 지켜봅시다.
+     chunks: Let's watch / for any signs / she's climbing too high / again / .   words=['w-watch', 'w-sign', 'w-climb', 'w-high'] goal=2
+     tag=재상승 감시 icon=monitor decoy='at hand' blank='again' opts=['again', 'once', 'twice', 'soon']
+     dKo: ['다시 너무 높이 오르는 징후를 볼 기록지를 준비합시다.', '다시 너무 높이 오르는 징후는 피부에도 나타나요.']
+     why: Let's watch for는 함께 지켜보자는 제안이에요. again이 다시 일어날 수 있다는 점을 알려요.

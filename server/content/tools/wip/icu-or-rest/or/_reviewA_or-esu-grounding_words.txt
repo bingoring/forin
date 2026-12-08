@@ -1,0 +1,651 @@
+w-pick | pick | 고르다 | tag=패드 부착 | icon=compass | dEn=['pack', 'pitch'] | dKo=['붙이다', '닦다'] | chips=pick | decoy=['pack']
+    cue: 여러 후보 중에서 하나를 정할 때 — 패드를 붙일 자리를 정하는 첫 동작
+    ex: Pick a spot with good muscle, like the thigh. / 허벅지처럼 근육이 좋은 자리를 고르세요.
+w-spot | spot | 자리 | tag=패드 부착 | icon=pushpin | dEn=['spit', 'sport'] | dKo=['범위', '방향'] | chips=spot | decoy=['spit']
+    cue: 정해 둔 한 군데 — 어디에 붙일지 짚어 말할 때
+    ex: Pick a spot with good muscle, like the thigh. / 허벅지처럼 근육이 좋은 자리를 고르세요.
+w-muscle | muscle | 근육 | tag=패드 부착 | icon=board | dEn=['mussel', 'marrow'] | dKo=['힘줄', '인대'] | chips=mus+cle | decoy=['mas', 'sel']
+    cue: 수축해서 몸을 움직이게 하는 두툼한 조직 — 패드 자리로 좋은 곳
+    ex: Pick a spot with good muscle, like the thigh. / 허벅지처럼 근육이 좋은 자리를 고르세요.
+w-thigh | thigh | 허벅지 | tag=패드 부착 | icon=board | dEn=['thumb', 'thin'] | dKo=['종아리', '정강이'] | chips=thigh | decoy=['thy']
+    cue: 무릎 위에서 엉덩이까지 이어지는 다리 윗부분
+    ex: Pick a spot with good muscle, like the thigh. / 허벅지처럼 근육이 좋은 자리를 고르세요.
+w-skin | skin | 피부 | tag=피부 준비 | icon=bandage | dEn=['skim', 'skip'] | dKo=['점막', '근막'] | chips=skin | decoy=['skim']
+    cue: 몸 겉을 덮고 있는 막 — 패드가 곧바로 닿는 면
+    ex: Skin needs to be clean and dry first. / 피부는 먼저 깨끗하고 말라 있어야 합니다.
+w-clean | clean | 깨끗한 | tag=피부 준비 | icon=check | dEn=['clear', 'lean'] | dKo=['부드러운', '따뜻한'] | chips=clean | decoy=['clan']
+    cue: 때나 기름기, 오염이 없는 상태
+    ex: Skin needs to be clean and dry first. / 피부는 먼저 깨끗하고 말라 있어야 합니다.
+w-dry | dry | 마른 | tag=피부 준비 | icon=board | dEn=['dye', 'dray'] | dKo=['끈적한', '거친'] | chips=dry | decoy=['dray']
+    cue: 물기나 습기가 남아 있지 않은 상태
+    ex: Skin needs to be clean and dry first. / 피부는 먼저 깨끗하고 말라 있어야 합니다.
+w-keep | keep | 유지하다 | tag=일반 표현 | icon=shield | dEn=['kneel', 'keen'] | dKo=['멈추다', '늘리다'] | chips=keep | decoy=['kip']
+    cue: 거리나 상태가 바뀌지 않게 이어 가는 것
+    ex: Keep it close to the surgical site but not over bone. / 수술 부위 가까이에 두되 뼈 위는 피하세요.
+w-close | close | 가까운 | tag=패드 부착 | icon=compass | dEn=['cloth', 'chose'] | dKo=['넓은', '느슨한'] | chips=close | decoy=['clo']
+    cue: 거리가 짧아 바로 곁에 있는 상태 — 부위와 패드 사이를 말할 때
+    ex: Keep it close to the surgical site but not over bone. / 수술 부위 가까이에 두되 뼈 위는 피하세요.
+w-surgical | surgical | 수술의 | tag=일반 표현 | icon=scalpel | dEn=['surgeon', 'sterile'] | dKo=['응급의', '마취의'] | chips=sur+gi+cal | decoy=['ser', 'ti']
+    cue: 수술과 관련된 것을 꾸며 주는 말 — 수술 부위, 수술용 연기 등에 붙는다
+    ex: Keep it close to the surgical site but not over bone. / 수술 부위 가까이에 두되 뼈 위는 피하세요.
+w-site | site | 부위 | tag=패드 부착 | icon=pushpin | dEn=['sight', 'side'] | dKo=['근육', '피부'] | chips=site | decoy=['sit']
+    cue: 몸에서 처치나 수술을 하는 특정 자리
+    ex: Keep it close to the surgical site but not over bone. / 수술 부위 가까이에 두되 뼈 위는 피하세요.
+w-bone | bone | 뼈 | tag=패드 부착 | icon=board | dEn=['bond', 'born'] | dKo=['연골', '힘줄'] | chips=bone | decoy=['bon']
+    cue: 몸을 지탱하는 단단한 뼈대 — 패드 밑에 있으면 전류가 몰리는 곳
+    ex: Keep it close to the surgical site but not over bone. / 수술 부위 가까이에 두되 뼈 위는 피하세요.
+w-place | place | 놓다 | tag=패드 부착 | icon=pushpin | dEn=['plane', 'plate'] | dKo=['옮기다', '떼다'] | chips=place | decoy=['pla']
+    cue: 어떤 물건을 정해 둔 자리에 두는 동작 — 패드를 몸에 올릴 때
+    ex: Let's place the grounding pad here. / 접지 패드를 여기에 붙일게요.
+w-grounding | grounding | 접지 | tag=패드 부착 | icon=shield | dEn=['pounding', 'founding'] | dKo=['증폭', '차단'] | chips=ground+ing | decoy=['gown', 'ling']
+    cue: 전류가 몸을 지나 장치로 되돌아갈 길을 만들어 주는 것을 가리키는 말
+    ex: Let's place the grounding pad here. / 접지 패드를 여기에 붙일게요.
+w-pad | pad | 패드 | tag=패드 부착 | icon=bandage | dEn=['pat', 'paid'] | dKo=['전극봉', '케이블'] | chips=pad | decoy=['pud']
+    cue: 몸에 붙여서 전류가 기기로 돌아가게 하는 납작한 판
+    ex: Let's place the grounding pad here. / 접지 패드를 여기에 붙일게요.
+w-whole | whole | 전체의 | tag=일반 표현 | icon=board | dEn=['hole', 'hall'] | dKo=['일부의', '가장자리의'] | chips=whole | decoy=['hol']
+    cue: 일부가 아니라 빠짐없이 전부인 상태
+    ex: The whole pad has to touch the skin. / 패드 전체가 피부에 닿아야 해요.
+w-touch | touch | 닿다 | tag=패드 부착 | icon=check | dEn=['tough', 'torch'] | dKo=['누르다', '훑다'] | chips=touch | decoy=['tuch']
+    cue: 두 면이 맞닿는 것 — 패드와 피부 사이에서 중요한 일
+    ex: The whole pad has to touch the skin. / 패드 전체가 피부에 닿아야 해요.
+w-carry | carry | 전달하다 | tag=출력·전류 | icon=gear | dEn=['cherry', 'marry'] | dKo=['차단하다', '저장하다'] | chips=car+ry | decoy=['cor', 'ri']
+    cue: 무엇을 한 곳에서 다른 곳으로 실어 나르는 것
+    ex: Muscle carries the current well. / 근육은 전류를 잘 전달합니다.
+w-current | current | 전류 | tag=출력·전류 | icon=monitor | dEn=['currant', 'curtain'] | dKo=['전압', '저항'] | chips=cur+rent | decoy=['car', 'rant']
+    cue: 도체를 따라 흐르는 전기의 흐름 — 소작기에서 나와 몸을 지나는 것
+    ex: Muscle carries the current well. / 근육은 전류를 잘 전달합니다.
+w-well | well | 잘 | tag=일반 표현 | icon=check | dEn=['wall', 'wheel'] | dKo=['빨리', '조금'] | chips=well | decoy=['wall']
+    cue: 무엇이 제대로 잘 되는 정도를 말할 때 쓰는 부사
+    ex: Muscle carries the current well. / 근육은 전류를 잘 전달합니다.
+w-setting | setting | 설정 | tag=출력·전류 | icon=gear | dEn=['setup', 'settling'] | dKo=['시험', '점검'] | chips=set+ting | decoy=['sat', 'ing']
+    cue: 기기의 출력 같은 값을 맞춰 둔 상태 — 화면에 숫자로 나온다
+    ex: What settings do you want for cut and coag? / 절개와 응고 모드를 어떻게 설정하고 싶으세요?
+w-cut | cut | 절개(모드) | tag=출력·전류 | icon=scalpel | dEn=['cup', 'cat'] | dKo=['봉합 모드', '흡인 모드'] | chips=cut | decoy=['cat']
+    cue: 조직을 가르는 데 쓰는 소작기의 출력 방식
+    ex: What settings do you want for cut and coag? / 절개와 응고 모드를 어떻게 설정하고 싶으세요?
+w-coag | coag | 응고(모드) | tag=출력·전류 | icon=gear | dEn=['coat', 'cog'] | dKo=['절개 모드', '흡인 모드'] | chips=co+ag | decoy=['ca', 'ug']
+    cue: 조직을 굳혀 출혈을 멈추는 데 쓰는 소작기의 출력 방식
+    ex: What settings do you want for cut and coag? / 절개와 응고 모드를 어떻게 설정하고 싶으세요?
+w-set | set | 설정하다 | tag=출력·전류 | icon=gear | dEn=['sit', 'sent'] | dKo=['재다', '읽다'] | chips=set | decoy=['sat']
+    cue: 기기의 값을 원하는 수치로 맞춰 두는 것
+    ex: I'll set it and read it back to you. / 설정하고 나서 다시 읽어 드릴게요.
+w-read | read | 읽다 | tag=출력·전류 | icon=pencil | dEn=['reed', 'lead'] | dKo=['쓰다', '지우다'] | chips=read | decoy=['red']
+    cue: 화면이나 계기에 나온 수치를 소리 내어 옮기거나 눈으로 확인하는 것
+    ex: I'll set it and read it back to you. / 설정하고 나서 다시 읽어 드릴게요.
+w-back | back | 되짚어 | tag=일반 표현 | icon=compass | dEn=['black', 'pack'] | dKo=['미리', '따로'] | chips=back | decoy=['bak']
+    cue: 들은 내용을 상대에게 그대로 돌려주는 방향을 나타내는 말
+    ex: I'll set it and read it back to you. / 설정하고 나서 다시 읽어 드릴게요.
+w-low | low | 낮은 | tag=출력·전류 | icon=chartup | dEn=['law', 'load'] | dKo=['높은', '평평한'] | chips=low | decoy=['lo']
+    cue: 수치나 높이가 아래쪽에 있는 상태
+    ex: Lowest effective setting keeps the patient safer. / 효과가 있는 한 가장 낮은 설정이 환자를 더 안전하게 합니다.
+w-effective | effective | 효과적인 | tag=출력·전류 | icon=check | dEn=['affective', 'efficient'] | dKo=['안전한', '충분한'] | chips=ef+fec+tive | decoy=['af', 'tove']
+    cue: 원하는 결과를 실제로 내는 것
+    ex: Lowest effective setting keeps the patient safer. / 효과가 있는 한 가장 낮은 설정이 환자를 더 안전하게 합니다.
+w-safe | safe | 안전한 | tag=일반 표현 | icon=shield | dEn=['save', 'sage'] | dKo=['깨끗한', '확실한'] | chips=safe | decoy=['sav']
+    cue: 다치거나 해를 입을 위험이 낮은 상태
+    ex: Lowest effective setting keeps the patient safer. / 효과가 있는 한 가장 낮은 설정이 환자를 더 안전하게 합니다.
+w-confirm | confirm | 확인하다 | tag=점검·경보 | icon=check | dEn=['conform', 'concern'] | dKo=['부인하다', '수정하다'] | chips=con+firm | decoy=['com', 'farm']
+    cue: 맞는지 상대와 같이 확인해서 굳히는 것
+    ex: Let's confirm the cut and coag settings with the surgeon before we start. / 시작 전에 집도의와 절개·응고 설정을 확인합시다.
+w-surgeon | surgeon | 집도의 | tag=일반 표현 | icon=scalpel | dEn=['surgery', 'sturgeon'] | dKo=['마취과 의사', '전문의'] | chips=sur+geon | decoy=['ser', 'gun']
+    cue: 수술을 직접 집도하고 출력 값을 정하는 의사
+    ex: Let's confirm the cut and coag settings with the surgeon before we start. / 시작 전에 집도의와 절개·응고 설정을 확인합시다.
+w-work | work | 작동하다 | tag=점검·경보 | icon=gear | dEn=['walk', 'word'] | dKo=['멈추다', '고장 나다'] | chips=work | decoy=['wok']
+    cue: 기기나 방법이 제 기능을 해서 쓸모 있게 돌아가는 것
+    ex: We'll use the lowest setting that still works. / 그래도 작동하는 가장 낮은 설정을 쓸게요.
+w-edge | edge | 가장자리 | tag=패드 부착 | icon=board | dEn=['age', 'ledge'] | dKo=['중앙', '표면'] | chips=edge | decoy=['ed']
+    cue: 판이나 면의 맨 끝 테두리 — 들뜨기 쉬운 곳
+    ex: Check that all edges are flat with no lifting. / 가장자리가 다 평평하고 들뜬 곳이 없는지 확인하세요.
+w-flat | flat | 평평한 | tag=패드 부착 | icon=board | dEn=['float', 'flap'] | dKo=['구부러진', '접힌'] | chips=flat | decoy=['flap']
+    cue: 굴곡이나 주름 없이 고른 면 — 패드가 붙어 있어야 하는 모양
+    ex: Check that all edges are flat with no lifting. / 가장자리가 다 평평하고 들뜬 곳이 없는지 확인하세요.
+w-lift | lift | 들뜨다 | tag=패드 부착 | icon=compass | dEn=['left', 'lit'] | dKo=['밀리다', '접히다'] | chips=lift | decoy=['loft']
+    cue: 붙어 있던 것이 한쪽부터 떠서 떨어지려는 것
+    ex: Check that all edges are flat with no lifting. / 가장자리가 다 평평하고 들뜬 곳이 없는지 확인하세요.
+w-gap | gap | 틈 | tag=패드 부착 | icon=board | dEn=['gasp', 'gag'] | dKo=['주름', '얼룩'] | chips=gap | decoy=['gep']
+    cue: 붙어야 할 두 면 사이에 생긴 빈 공간
+    ex: No gaps, or you risk a burn. / 틈이 있으면 화상 위험이 있어요.
+w-risk | risk | 위험 | tag=화상·손상 | icon=siren | dEn=['rest', 'rink'] | dKo=['원인', '결과'] | chips=risk | decoy=['rusk']
+    cue: 잘못될 가능성이 있다는 것 — 해를 입을 수 있는 정도
+    ex: No gaps, or you risk a burn. / 틈이 있으면 화상 위험이 있어요.
+w-burn | burn | 화상 | tag=화상·손상 | icon=siren | dEn=['burp', 'bun'] | dKo=['열상', '동상'] | chips=burn | decoy=['bern']
+    cue: 열이나 전류가 살갗이나 조직을 상하게 한 손상
+    ex: No gaps, or you risk a burn. / 틈이 있으면 화상 위험이 있어요.
+w-contact | contact | 접촉 | tag=패드 부착 | icon=check | dEn=['contract', 'content'] | dKo=['간격', '압력'] | chips=con+tact | decoy=['cun', 'tack']
+    cue: 두 면이 서로 닿아 이어진 상태 — 패드가 피부에 잘 붙었는지를 말할 때
+    ex: The whole pad should contact the skin evenly. / 패드 전체가 피부에 고르게 닿아야 해요.
+w-evenly | evenly | 고르게 | tag=일반 표현 | icon=check | dEn=['eventful', 'evidently'] | dKo=['단단히', '곧바로'] | chips=e+ven+ly | decoy=['o', 'vin']
+    cue: 한쪽으로 치우치지 않고 고르게 퍼진 모양
+    ex: The whole pad should contact the skin evenly. / 패드 전체가 피부에 고르게 닿아야 해요.
+w-run | run | 훑다 | tag=점검·경보 | icon=compass | dEn=['rub', 'rut'] | dKo=['두드리다', '누르다'] | chips=run | decoy=['rin']
+    cue: 손이나 도구를 표면을 따라 쭉 미끄러뜨리는 것
+    ex: Run your hand around the pad edge to check for lifting. / 패드 가장자리를 손으로 훑어 들뜸을 확인하세요.
+w-cause | cause | 일으키다 | tag=화상·손상 | icon=siren | dEn=['pause', 'cure'] | dKo=['막다', '알리다'] | chips=cause | decoy=['pause']
+    cue: 어떤 일이 일어나게 만드는 것
+    ex: Even a small gap can cause a burn. / 작은 틈도 화상을 일으킬 수 있어요.
+w-feel | feel | 느끼다 | tag=점검·경보 | icon=magnify | dEn=['fill', 'fall'] | dKo=['맞추다', '젖다'] | chips=feel | decoy=['fil']
+    cue: 눈으로 보기 어려운 것을 손끝으로 알아보는 것
+    ex: Feel for any lifted corner before we start. / 시작 전에 들뜬 모서리가 있는지 손으로 느껴 보세요.
+w-corner | corner | 모서리 | tag=패드 부착 | icon=board | dEn=['coroner', 'cover'] | dKo=['중앙', '가장자리'] | chips=cor+ner | decoy=['car', 'nor']
+    cue: 판의 두 변이 만나는 뾰족한 끝
+    ex: Feel for any lifted corner before we start. / 시작 전에 들뜬 모서리가 있는지 손으로 느껴 보세요.
+w-check | check | 점검하다 | tag=점검·경보 | icon=check | dEn=['chuck', 'cheek'] | dKo=['교체하다', '기록하다'] | chips=check | decoy=['chek']
+    cue: 이상이 없는지 하나씩 살펴보는 것
+    ex: Check the pad contact alarm is active. / 패드 접촉 경보가 활성화되어 있는지 확인하세요.
+w-power | power | 전원을 켜다 | tag=점검·경보 | icon=gear | dEn=['pour', 'tower'] | dKo=['끄다', '충전하다'] | chips=pow+er | decoy=['pew', 'or']
+    cue: 기기의 스위치를 눌러 작동 상태로 만드는 것
+    ex: Power it on and confirm the tone works. / 전원을 켜고 알림음이 작동하는지 확인하세요.
+w-tone | tone | 알림음 | tag=점검·경보 | icon=speaker | dEn=['stone', 'tune'] | dKo=['진동', '불빛'] | chips=tone | decoy=['town']
+    cue: 기기가 켜졌거나 작동할 때 내는 소리
+    ex: Power it on and confirm the tone works. / 전원을 켜고 알림음이 작동하는지 확인하세요.
+w-alarm | alarm | 경보 | tag=점검·경보 | icon=bell | dEn=['alert', 'arm'] | dKo=['타이머', '계기'] | chips=a+larm | decoy=['e', 'learn']
+    cue: 문제가 생기면 소리와 불빛으로 알려 주는 장치
+    ex: Check the pad contact alarm is active. / 패드 접촉 경보가 활성화되어 있는지 확인하세요.
+w-active | active | 활성화된 | tag=점검·경보 | icon=siren | dEn=['actor', 'acting'] | dKo=['연결된', '대기 중인'] | chips=ac+tive | decoy=['ic', 'tave']
+    cue: 지금 쓰이거나 켜져서 작동 중인 상태
+    ex: Check the pad contact alarm is active. / 패드 접촉 경보가 활성화되어 있는지 확인하세요.
+w-normal | normal | 정상적인 | tag=점검·경보 | icon=check | dEn=['formal', 'nominal'] | dKo=['위험한', '부족한'] | chips=nor+mal | decoy=['nar', 'mel']
+    cue: 예상한 범위 안에 있어 이상이 없는 상태
+    ex: Everything reads normal, we're good to go. / 모두 정상으로 나오니 진행해도 좋습니다.
+w-test | test | 시험하다 | tag=점검·경보 | icon=gear | dEn=['taste', 'text'] | dKo=['수리하다', '세척하다'] | chips=test | decoy=['tent']
+    cue: 제대로 되는지 미리 돌려 보며 알아보는 것
+    ex: Let's test the unit before the incision. / 절개 전에 기기를 시험해 봅시다.
+w-unit | unit | 기기 | tag=점검·경보 | icon=gear | dEn=['union', 'uniform'] | dKo=['부품', '단계'] | chips=u+nit | decoy=['a', 'net']
+    cue: 소작기 같은 기기 한 대를 가리키는 말
+    ex: Let's test the unit before the incision. / 절개 전에 기기를 시험해 봅시다.
+w-incision | incision | 절개 | tag=출력·전류 | icon=scalpel | dEn=['decision', 'excision'] | dKo=['봉합', '압박'] | chips=in+ci+sion | decoy=['True', 'ce']
+    cue: 수술에서 메스나 소작기로 처음 피부를 가르는 일 또는 그 자국
+    ex: Let's test the unit before the incision. / 절개 전에 기기를 시험해 봅시다.
+w-document | document | 기록하다 | tag=보고·기록 | icon=pencil | dEn=['doctor', 'dominate'] | dKo=['보고하다', '지시하다'] | chips=doc+u+ment | decoy=['dock', 'you']
+    cue: 일어난 일이나 확인한 것을 차트에 남기는 것
+    ex: I'll document that the unit passed the check. / 기기가 점검을 통과했다고 기록할게요.
+w-pass | pass | 통과하다 | tag=점검·경보 | icon=check | dEn=['past', 'pause'] | dKo=['이상 없다', '교체하다'] | chips=pass | decoy=['pas']
+    cue: 점검이나 시험에서 기준을 넘어 합격하는 것
+    ex: I'll document that the unit passed the check. / 기기가 점검을 통과했다고 기록할게요.
+w-holster | holster | 홀스터 | tag=전극 관리 | icon=shield | dEn=['holder', 'hostel'] | dKo=['소독 용기', '흡인 용기'] | chips=hol+ster | decoy=['hul', 'ter']
+    cue: 쓰지 않는 전극봉을 꽂아 두는 멸균 필드 위의 거치대
+    ex: Always holster the pencil when it's idle. / 사용하지 않을 때는 항상 전극봉을 holster에 넣으세요.
+w-pencil | pencil | 전극봉 | tag=전극 관리 | icon=gear | dEn=['pension', 'pedal'] | dKo=['수술용 칼', '겸자'] | chips=pen+cil | decoy=['pan', 'sil']
+    cue: 소작기에 연결된 연필처럼 생긴 손잡이형 활성 전극
+    ex: Always holster the pencil when it's idle. / 사용하지 않을 때는 항상 전극봉을 holster에 넣으세요.
+w-idle | idle | 사용하지 않는 | tag=전극 관리 | icon=board | dEn=['ideal', 'idol'] | dKo=['사용 중인', '고장 난'] | chips=i+dle | decoy=['e', 'dal']
+    cue: 쓰이지 않고 가만히 놓여 있는 상태
+    ex: Always holster the pencil when it's idle. / 사용하지 않을 때는 항상 전극봉을 holster에 넣으세요.
+w-leave | leave | 두다 | tag=전극 관리 | icon=board | dEn=['live', 'leaf'] | dKo=['치우다', '버리다'] | chips=leave | decoy=['lave']
+    cue: 정리하지 않고 그 자리에 그대로 두는 것
+    ex: Never leave it loose on the drapes. / 수술포 위에 그냥 헐겁게 두지 마세요.
+w-loose | loose | 헐거운 | tag=전극 관리 | icon=board | dEn=['lose', 'loop'] | dKo=['단단한', '젖은'] | chips=loose | decoy=['lose']
+    cue: 고정되지 않고 헐렁하게 놓여 움직이는 상태
+    ex: Never leave it loose on the drapes. / 수술포 위에 그냥 헐겁게 두지 마세요.
+w-drape | drape | 수술포 | tag=전극 관리 | icon=shield | dEn=['drop', 'grape'] | dKo=['붕대', '거즈'] | chips=drape | decoy=['drap']
+    cue: 멸균 필드를 만들려고 환자 위에 덮는 천이나 시트
+    ex: Never leave it loose on the drapes. / 수술포 위에 그냥 헐겁게 두지 마세요.
+w-accidental | accidental | 우발적인 | tag=전극 관리 | icon=siren | dEn=['incidental', 'occidental'] | dKo=['의도적인', '반복적인'] | chips=ac+ci+den+tal | decoy=['ec', 'si']
+    cue: 의도하지 않았는데 저절로 생긴 일을 가리키는 말
+    ex: That keeps an accidental activation off the patient. / 그래야 우발적인 작동이 환자에게 닿지 않습니다.
+w-activation | activation | 작동 | tag=전극 관리 | icon=gear | dEn=['activity', 'application'] | dKo=['차단', '정지'] | chips=ac+ti+va+tion | decoy=['ic', 'vo']
+    cue: 스위치나 페달로 전류가 나가게 하는 일
+    ex: That keeps an accidental activation off the patient. / 그래야 우발적인 작동이 환자에게 닿지 않습니다.
+w-park | park | 넣어 두다 | tag=전극 관리 | icon=compass | dEn=['pack', 'mark'] | dKo=['던져 두다', '감아 두다'] | chips=park | decoy=['perk']
+    cue: 쓰지 않을 때 정해진 자리에 세워 두듯 넣어 두는 것
+    ex: When it's not in use, park it in the holster. / 사용하지 않을 때는 holster에 넣어 두세요.
+w-catch | catch | 불이 붙다 | tag=화상·손상 | icon=siren | dEn=['match', 'cache'] | dKo=['꺼지다', '번지다'] | chips=catch | decoy=['cash']
+    cue: 불씨가 옮겨 붙어 타기 시작하는 것
+    ex: A loose pencil on the drapes can catch fire. / 수술포 위의 헐거운 전극봉은 불이 붙을 수 있어요.
+w-fire | fire | 화재 | tag=화상·손상 | icon=siren | dEn=['fine', 'fare'] | dKo=['폭발', '연기'] | chips=fire | decoy=['fur']
+    cue: 불이 나서 번지는 사고 — 수술실에서는 산소와 전기가 만나면 위험
+    ex: A loose pencil on the drapes can catch fire. / 수술포 위의 헐거운 전극봉은 불이 붙을 수 있어요.
+w-switch | switch | 스위치를 켜다·바꾸다 | tag=연기 배출 | icon=gear | dEn=['stitch', 'swatch'] | dKo=['스위치를 끄다·잠그다', '전원을 연결하다·꽂다'] | chips=switch | decoy=['stitch']
+    cue: 스위치로 켜거나 방식을 다른 쪽으로 바꾸는 것
+    ex: Switch on the smoke evacuator before we cauterize. / 소작하기 전에 연기 배출기를 켜세요.
+w-smoke | smoke | 연기 | tag=연기 배출 | icon=siren | dEn=['smock', 'spoke'] | dKo=['수증기', '먼지'] | chips=smoke | decoy=['smock']
+    cue: 조직이 타면서 피어오르는 눈에 보이는 기체
+    ex: Switch on the smoke evacuator before we cauterize. / 소작하기 전에 연기 배출기를 켜세요.
+w-evacuator | evacuator | 배출기 | tag=연기 배출 | icon=gear | dEn=['elevator', 'evaluator'] | dKo=['환기구', '흡인기'] | chips=e+vac+ua+tor | decoy=['o', 'vec']
+    cue: 연기를 빨아들여 걸러 내는 기기
+    ex: Switch on the smoke evacuator before we cauterize. / 소작하기 전에 연기 배출기를 켜세요.
+w-cauterize | cauterize | 소작하다 | tag=출력·전류 | icon=scalpel | dEn=['catheterize', 'calibrate'] | dKo=['봉합하다', '절제하다'] | chips=cau+ter+ize | decoy=['cow', 'tar']
+    cue: 열이나 전류로 조직을 지져 출혈을 막는 것
+    ex: Switch on the smoke evacuator before we cauterize. / 소작하기 전에 연기 배출기를 켜세요.
+w-nozzle | nozzle | 흡인구 | tag=연기 배출 | icon=gear | dEn=['nuzzle', 'nozzel'] | dKo=['팁', '필터'] | chips=noz+zle | decoy=['nos', 'zel']
+    cue: 연기를 빨아들이는 호스 끝의 입구
+    ex: Keep the nozzle close to the source. / 흡인구를 발생원 가까이 유지하세요.
+w-source | source | 발생원 | tag=연기 배출 | icon=pushpin | dEn=['sauce', 'course'] | dKo=['끝', '경로'] | chips=source | decoy=['sorse']
+    cue: 연기나 열이 처음 나오는 자리
+    ex: Keep the nozzle close to the source. / 흡인구를 발생원 가까이 유지하세요.
+w-inhalation | inhalation | 흡입 | tag=연기 배출 | icon=monitor | dEn=['exhalation', 'inflation'] | dKo=['배출', '환기'] | chips=in+ha+la+tion | decoy=['un', 'hi']
+    cue: 숨을 들이마셔 공기나 입자가 기도로 들어가는 것
+    ex: Surgical smoke is a real inhalation hazard. / 수술 연기는 실제 흡입 위험 요소입니다.
+w-hazard | hazard | 위험 요소 | tag=연기 배출 | icon=siren | dEn=['haphazard', 'hazelnut'] | dKo=['사고', '증상'] | chips=haz+ard | decoy=['his', 'art']
+    cue: 건강이나 안전에 해를 끼칠 수 있는 요소
+    ex: Surgical smoke is a real inhalation hazard. / 수술 연기는 실제 흡입 위험 요소입니다.
+w-turn | turn | 돌려 켜다·줄이다 | tag=연기 배출 | icon=gear | dEn=['term', 'torn'] | dKo=['돌려 잠그다·막다', '돌려 열다·늘리다'] | chips=turn | decoy=['tern']
+    cue: 손잡이나 스위치를 돌려서 켜거나 조절하는 것
+    ex: Turn on the smoke evacuator so we're not breathing the plume. / 연기를 들이마시지 않도록 배출기를 켜세요.
+w-breathe | breathe | 숨쉬다 | tag=연기 배출 | icon=monitor | dEn=['bathe', 'breeze'] | dKo=['삼키다', '기침하다'] | chips=breathe | decoy=['breeze']
+    cue: 공기를 들이마시고 내쉬는 것
+    ex: Turn on the smoke evacuator so we're not breathing the plume. / 연기를 들이마시지 않도록 배출기를 켜세요.
+w-plume | plume | 연기 기둥 | tag=연기 배출 | icon=siren | dEn=['plug', 'flume'] | dKo=['연기 냄새', '증기 구름'] | chips=plume | decoy=['plum']
+    cue: 연기나 증기가 위로 길게 피어오르는 줄기
+    ex: Turn on the smoke evacuator so we're not breathing the plume. / 연기를 들이마시지 않도록 배출기를 켜세요.
+w-hold | hold | 대다·보류하다 | tag=연기 배출 | icon=shield | dEn=['hole', 'hood'] | dKo=['놓다·치우다', '던지다·버리다'] | chips=hold | decoy=['held']
+    cue: 손으로 쥔 채 그 자리에 가만히 대고 있는 것
+    ex: Hold the nozzle right where the smoke rises. / 연기가 올라오는 바로 그 자리에 흡인구를 대세요.
+w-rise | rise | 올라오다 | tag=연기 배출 | icon=board | dEn=['rice', 'rinse'] | dKo=['가라앉다', '퍼지다'] | chips=rise | decoy=['rice']
+    cue: 아래에서 위로 떠오르는 것
+    ex: Hold the nozzle right where the smoke rises. / 연기가 올라오는 바로 그 자리에 흡인구를 대세요.
+w-team | team | 팀 | tag=일반 표현 | icon=speaker | dEn=['steam', 'tear'] | dKo=['환자', '보호자'] | chips=team | decoy=['steam']
+    cue: 수술실에서 함께 일하는 사람들의 무리
+    ex: The whole team should avoid the plume. / 팀 전체가 연기 기둥을 피해야 합니다.
+w-avoid | avoid | 피하다 | tag=일반 표현 | icon=shield | dEn=['void', 'android'] | dKo=['찾다', '겨누다'] | chips=a+void | decoy=['e', 'vid']
+    cue: 닿거나 부딪히지 않게 일부러 피하는 것
+    ex: The whole team should avoid the plume. / 팀 전체가 연기 기둥을 피해야 합니다.
+w-conduct | conduct | 전도하다 | tag=출력·전류 | icon=monitor | dEn=['conducive', 'condemn'] | dKo=['차단하다', '저장하다'] | chips=con+duct | decoy=['cun', 'dock']
+    cue: 전기나 열을 물질이 자기 몸을 통해 흘려 보내는 것
+    ex: Muscle conducts better and spreads the current. / 근육은 더 잘 전도하고 전류를 퍼뜨립니다.
+w-better | better | 더 잘 | tag=일반 표현 | icon=check | dEn=['bitter', 'butter'] | dKo=['더 빨리', '더 오래'] | chips=bet+ter | decoy=['bit', 'tor']
+    cue: 비교해서 한쪽이 더 나은 정도를 말하는 부사
+    ex: Muscle conducts better and spreads the current. / 근육은 더 잘 전도하고 전류를 퍼뜨립니다.
+w-spread | spread | 퍼뜨리다 | tag=출력·전류 | icon=compass | dEn=['spend', 'spare'] | dKo=['모으다', '가두다'] | chips=spread | decoy=['spreed']
+    cue: 한곳에 모여 있던 것이 넓은 면으로 퍼지는 것
+    ex: Muscle conducts better and spreads the current. / 근육은 더 잘 전도하고 전류를 퍼뜨립니다.
+w-scar | scar | 흉터 | tag=패드 부착 | icon=bandage | dEn=['scan', 'scalp'] | dKo=['멍', '물집'] | chips=scar | decoy=['scare']
+    cue: 상처가 아물고 남은 흔적 조직 — 전류가 잘 안 흐르는 곳
+    ex: Avoid bone, scar tissue, and hairy skin. / 뼈, 흉터 조직, 털이 많은 피부는 피하세요.
+w-tissue | tissue | 조직 | tag=화상·손상 | icon=bandage | dEn=['issue', 'tusk'] | dKo=['혈관', '장기'] | chips=tis+sue | decoy=['tes', 'soo']
+    cue: 몸을 이루는 세포들의 묶음 — 소작기가 가르거나 지지는 대상
+    ex: Avoid bone, scar tissue, and hairy skin. / 뼈, 흉터 조직, 털이 많은 피부는 피하세요.
+w-hairy | hairy | 털이 많은 | tag=피부 준비 | icon=board | dEn=['hardy', 'hazy'] | dKo=['매끈한', '건조한'] | chips=hair+y | decoy=['heir', 'ie']
+    cue: 털이 많이 나 있는 상태
+    ex: Avoid bone, scar tissue, and hairy skin. / 뼈, 흉터 조직, 털이 많은 피부는 피하세요.
+w-practical | practical | 실용적인 | tag=일반 표현 | icon=check | dEn=['particular', 'tactical'] | dKo=['이상적인', '임시의'] | chips=prac+ti+cal | decoy=['prec', 'to']
+    cue: 이론이 아니라 실제로 하기 쉬운 쪽
+    ex: Keep it as close to the site as practical. / 가능한 한 부위 가까이에 두세요.
+w-area | area | 구역 | tag=패드 부착 | icon=pushpin | dEn=['era', 'array'] | dKo=['깊이', '방향'] | chips=a+rea | decoy=['i', 'ria']
+    cue: 몸에서 일정한 범위를 차지하는 곳
+    ex: Let's pick an area with good muscle. / 근육이 좋은 부위를 고릅시다.
+w-bony | bony | 뼈가 도드라진 | tag=패드 부착 | icon=board | dEn=['bonus', 'bowl'] | dKo=['근육이 두드러진', '살이 부어오른'] | chips=bon+y | decoy=['ban', 'ie']
+    cue: 뼈가 피부 가까이 튀어나와 단단하게 만져지는 모양
+    ex: Bony areas don't conduct as well. / 뼈가 도드라진 부위는 전도가 덜 잘 됩니다.
+w-implant | implant | 이식물 | tag=이식물·장치 | icon=board | dEn=['implement', 'impact'] | dKo=['이식편', '봉합사'] | chips=im+plant | decoy=['em', 'plan']
+    cue: 수술로 몸속에 넣어 둔 인공 물체
+    ex: Place the pad so current avoids the implant. / 전류가 이식물을 피하도록 패드를 붙이세요.
+w-metal | metal | 금속 | tag=이식물·장치 | icon=board | dEn=['medal', 'mental'] | dKo=['플라스틱', '실리콘'] | chips=met+al | decoy=['mit', 'el']
+    cue: 전기를 아주 잘 통하게 하는 단단한 재료
+    ex: Metal can concentrate the current and burn tissue. / 금속은 전류를 모아 조직을 태울 수 있습니다.
+w-concentrate | concentrate | 집중시키다 | tag=출력·전류 | icon=monitor | dEn=['concentric', 'contaminate'] | dKo=['분산하다', '약해지다'] | chips=con+cen+trate | decoy=['cun', 'sin']
+    cue: 넓게 퍼져 있어야 할 것이 한 점으로 몰리는 것
+    ex: Metal can concentrate the current and burn tissue. / 금속은 전류를 모아 조직을 태울 수 있습니다.
+w-return | return | 귀환(되돌아오는) | tag=패드 부착 | icon=compass | dEn=['retain', 'retire'] | dKo=['출발(내보내는)', '우회(돌아가는)'] | chips=re+turn | decoy=['ra', 'torn']
+    cue: 나간 것이 떠난 곳으로 되돌아오는 방향
+    ex: Keep the return path clear of the prosthesis. / 전류가 돌아오는 경로를 인공 삽입물에서 비켜 두세요.
+w-path | path | 경로 | tag=이식물·장치 | icon=compass | dEn=['bath', 'patch'] | dKo=['출구', '회로판'] | chips=path | decoy=['bath']
+    cue: 전류나 사람이 지나가는 길
+    ex: Keep the return path clear of the prosthesis. / 전류가 돌아오는 경로를 인공 삽입물에서 비켜 두세요.
+w-clear | clear | 벗어난 | tag=이식물·장치 | icon=check | dEn=['clean', 'clerk'] | dKo=['막힌', '가까운'] | chips=clear | decoy=['clean']
+    cue: 길을 막는 것 없이 비켜 있는 상태
+    ex: Keep the return path clear of the prosthesis. / 전류가 돌아오는 경로를 인공 삽입물에서 비켜 두세요.
+w-prosthesis | prosthesis | 인공 삽입물 | tag=이식물·장치 | icon=board | dEn=['prognosis', 'prothesis'] | dKo=['보조기', '압박대'] | chips=pros+the+sis | decoy=['prus', 'thy']
+    cue: 잃거나 손상된 몸의 일부를 대신하는 인공 장치
+    ex: Keep the return path clear of the prosthesis. / 전류가 돌아오는 경로를 인공 삽입물에서 비켜 두세요.
+w-hip | hip | 고관절 | tag=이식물·장치 | icon=board | dEn=['hop', 'lip'] | dKo=['무릎', '어깨'] | chips=hip | decoy=['hep']
+    cue: 허벅지뼈가 골반과 만나는 큰 관절
+    ex: She has a hip implant, so let's watch the current path. / 고관절 이식물이 있으니 전류 경로를 살핍시다.
+w-watch | watch | 살피다 | tag=일반 표현 | icon=magnify | dEn=['wash', 'watt'] | dKo=['기록하다', '확인받다'] | chips=watch | decoy=['wash']
+    cue: 눈을 떼지 않고 지켜보며 살피는 것
+    ex: She has a hip implant, so let's watch the current path. / 고관절 이식물이 있으니 전류 경로를 살핍시다.
+w-far | far | 먼 | tag=이식물·장치 | icon=compass | dEn=['fur', 'fair'] | dKo=['가까이', '바로 옆에'] | chips=far | decoy=['fur']
+    cue: 거리가 멀리 떨어져 있는 정도
+    ex: Let's place it far enough from the prosthesis. / 인공 삽입물에서 충분히 먼 곳에 붙입시다.
+w-right | right | 바로 | tag=연기 배출 | icon=compass | dEn=['write', 'ride'] | dKo=['대충', '나중에'] | chips=right | decoy=['rite']
+    cue: 정확히 그 자리에서, 곧바로를 강조하는 말
+    ex: The evacuator nozzle needs to be right at the tip. / 배출기 흡인구는 팁 바로 옆에 있어야 합니다.
+w-tip | tip | 끝부분 | tag=연기 배출 | icon=scalpel | dEn=['top', 'tap'] | dKo=['손잡이', '케이블'] | chips=tip | decoy=['tap']
+    cue: 전극봉 맨 끝의 가느다란 부분 — 연기가 시작되는 곳
+    ex: The evacuator nozzle needs to be right at the tip. / 배출기 흡인구는 팁 바로 옆에 있어야 합니다.
+w-bump | bump | 높이다 | tag=연기 배출 | icon=chartup | dEn=['bomb', 'pump'] | dKo=['낮추다', '고정하다'] | chips=bump | decoy=['bomp']
+    cue: 수치를 한 단계 높이는 것을 가볍게 말할 때
+    ex: Bump up the suction so we capture the plume. / 연기를 포집하도록 흡입력을 높이세요.
+w-suction | suction | 흡입력 | tag=연기 배출 | icon=gear | dEn=['section', 'auction'] | dKo=['배출력', '압박력'] | chips=suc+tion | decoy=['sec', 'shun']
+    cue: 기체나 액체를 빨아들이는 힘
+    ex: Bump up the suction so we capture the plume. / 연기를 포집하도록 흡입력을 높이세요.
+w-capture | capture | 포집하다 | tag=연기 배출 | icon=shield | dEn=['capsule', 'culture'] | dKo=['놓치다', '흘리다'] | chips=cap+ture | decoy=['cop', 'tour']
+    cue: 퍼지기 전에 붙잡아 거두어들이는 것
+    ex: Bump up the suction so we capture the plume. / 연기를 포집하도록 흡입력을 높이세요.
+w-nobody | nobody | 아무도 ~않다 | tag=일반 표현 | icon=speaker | dEn=['somebody', 'nowhere'] | dKo=['누구나', '모두가'] | chips=no+bod+y | decoy=['now', 'bud']
+    cue: 단 한 사람도 해당하지 않는다는 말
+    ex: Nobody should be inhaling this smoke. / 아무도 이 연기를 들이마셔서는 안 됩니다.
+w-inhale | inhale | 흡입하다 | tag=연기 배출 | icon=monitor | dEn=['exhale', 'inhabit'] | dKo=['내쉬다', '삼키다'] | chips=in+hale | decoy=['un', 'heal']
+    cue: 숨과 함께 공기나 연기를 들이마시는 것
+    ex: Nobody should be inhaling this smoke. / 아무도 이 연기를 들이마셔서는 안 됩니다.
+w-tighten | tighten | 강화하다 | tag=연기 배출 | icon=gear | dEn=['tighter', 'lighten'] | dKo=['풀다', '느슨하게 하다'] | chips=tight+en | decoy=['light', 'in']
+    cue: 느슨한 것을 더 빈틈없이 조이는 것
+    ex: Let's tighten up smoke capture at the source. / 발생원에서 연기 포집을 더 확실하게 합시다.
+w-drift | drift | 흘러가다 | tag=연기 배출 | icon=board | dEn=['draft', 'drive'] | dKo=['고이다', '멈추다'] | chips=drift | decoy=['draft']
+    cue: 붙잡는 것 없이 어느 쪽으로 천천히 밀려가는 것
+    ex: The plume is drifting toward the team. / 연기가 팀 쪽으로 흘러가고 있습니다.
+w-move | move | 옮기다 | tag=패드 부착 | icon=compass | dEn=['mood', 'mow'] | dKo=['고정하다', '닦다'] | chips=move | decoy=['mode']
+    cue: 있던 자리에서 다른 자리로 옮기는 것
+    ex: Move the nozzle closer so nobody breathes the smoke. / 아무도 연기를 마시지 않도록 흡인구를 더 가까이 옮기세요.
+w-adult | adult | 성인 | tag=소아·크기 | icon=me | dEn=['adopt', 'adapt'] | dKo=['신생아', '청소년'] | chips=a+dult | decoy=['e', 'dolt']
+    cue: 소아가 아닌 다 자란 사람
+    ex: An adult pad on a child concentrates the current. / 아동에게 성인용 패드를 쓰면 전류가 한곳에 모입니다.
+w-child | child | 아동 | tag=소아·크기 | icon=baby | dEn=['chill', 'chide'] | dKo=['노인', '산모'] | chips=child | decoy=['chill']
+    cue: 아직 다 자라지 않은 어린아이
+    ex: An adult pad on a child concentrates the current. / 아동에게 성인용 패드를 쓰면 전류가 한곳에 모입니다.
+w-match | match | 맞추다 | tag=소아·크기 | icon=check | dEn=['watch', 'mash'] | dKo=['나누다', '비교하다'] | chips=match | decoy=['watch']
+    cue: 두 가지가 서로 맞게 짝을 짓는 것
+    ex: Match the pad to the patient's weight range. / 환자 체중 범위에 맞는 패드를 고르세요.
+w-weight | weight | 체중 | tag=소아·크기 | icon=chartup | dEn=['wait', 'height'] | dKo=['키', '나이'] | chips=weight | decoy=['wait']
+    cue: 저울로 잰 몸의 무게 — 소아용 패드를 고르는 기준
+    ex: Match the pad to the patient's weight range. / 환자 체중 범위에 맞는 패드를 고르세요.
+w-range | range | 범위 | tag=소아·크기 | icon=chartup | dEn=['rage', 'arrange'] | dKo=['평균', '단위'] | chips=range | decoy=['rage']
+    cue: 아래 값부터 위 값까지 걸친 구간
+    ex: Match the pad to the patient's weight range. / 환자 체중 범위에 맞는 패드를 고르세요.
+w-full | full | 완전한 | tag=소아·크기 | icon=check | dEn=['fool', 'fall'] | dKo=['절반의', '약간의'] | chips=full | decoy=['fall']
+    cue: 일부가 비지 않고 가득 찬 상태
+    ex: Confirm full skin contact on smaller anatomy. / 작은 부위에도 완전 밀착을 확인하세요.
+w-anatomy | anatomy | 신체 부위 | tag=소아·크기 | icon=board | dEn=['autonomy', 'anatomist'] | dKo=['생리', '증상'] | chips=a+nat+o+my | decoy=['e', 'net']
+    cue: 몸의 각 부분의 생김새와 구조
+    ex: Confirm full skin contact on smaller anatomy. / 작은 부위에도 완전 밀착을 확인하세요.
+w-pediatric | pediatric | 소아의 | tag=소아·크기 | icon=baby | dEn=['pediatrician', 'geriatric'] | dKo=['성인의', '신생아의'] | chips=pe+di+at+ric | decoy=['pa', 'dye']
+    cue: 어린이를 대상으로 한다는 뜻을 붙이는 말
+    ex: This is a pediatric case, so we need the correctly sized child pad. / 소아 환자이니 크기가 맞는 소아용 패드가 필요합니다.
+w-case | case | 수술 건 | tag=일반 표현 | icon=board | dEn=['cast', 'cash'] | dKo=['환자', '장비'] | chips=case | decoy=['cast']
+    cue: 수술실에서 한 건의 수술을 가리키는 말
+    ex: This is a pediatric case, so we need the correctly sized child pad. / 소아 환자이니 크기가 맞는 소아용 패드가 필요합니다.
+w-size | size | 크기 | tag=소아·크기 | icon=chartup | dEn=['seize', 'sigh'] | dKo=['색상', '모양'] | chips=size | decoy=['seize']
+    cue: 물건의 크기를 나타내는 규격
+    ex: This is a pediatric case, so we need the correctly sized child pad. / 소아 환자이니 크기가 맞는 소아용 패드가 필요합니다.
+w-grab | grab | 집다 | tag=일반 표현 | icon=shield | dEn=['grub', 'grip'] | dKo=['내려놓다', '닦다'] | chips=grab | decoy=['grub']
+    cue: 손으로 재빨리 집어 드는 것
+    ex: Check her weight range before you grab a pad. / 패드를 집기 전에 체중 범위를 확인하세요.
+w-wet | wet | 젖은 | tag=피부 준비 | icon=board | dEn=['web', 'wit'] | dKo=['뜨거운', '미끄러운'] | chips=wet | decoy=['wit']
+    cue: 물이나 액체가 묻어 젖은 상태
+    ex: Wet skin under the pad can cause a burn. / 패드 아래 젖은 피부는 화상을 일으킬 수 있습니다.
+w-wick | wick | 흡수시켜 제거하다 | tag=피부 준비 | icon=bandage | dEn=['wink', 'kick'] | dKo=['뿌려서 적시다', '부어서 채우다'] | chips=wick | decoy=['wink']
+    cue: 고인 액체를 거즈나 천이 빨아들여 없애는 것
+    ex: Wick away any pooled prep before we drape. / 드레이프를 덮기 전에 고인 소독제를 흡수시켜 제거하세요.
+w-pool | pool | 고이다 | tag=피부 준비 | icon=board | dEn=['poll', 'pull'] | dKo=['흐르다', '마르다'] | chips=pool | decoy=['pull']
+    cue: 액체가 낮은 곳에 모여 웅덩이처럼 고이는 것
+    ex: Wick away any pooled prep before we drape. / 드레이프를 덮기 전에 고인 소독제를 흡수시켜 제거하세요.
+w-prep | prep | 소독제 | tag=피부 준비 | icon=bandage | dEn=['prop', 'prey'] | dKo=['마취제', '세정제'] | chips=prep | decoy=['prop']
+    cue: 수술 전에 피부에 바르는 소독 용액
+    ex: Wick away any pooled prep before we drape. / 드레이프를 덮기 전에 고인 소독제를 흡수시켜 제거하세요.
+w-alcohol | alcohol | 알코올 | tag=피부 준비 | icon=lab | dEn=['alkali', 'alcove'] | dKo=['식염수', '과산화수소'] | chips=al+co+hol | decoy=['el', 'ca']
+    cue: 피부 소독제에 흔히 들어 있고 불이 붙기 쉬운 액체
+    ex: Let the alcohol prep dry fully first. / 알코올 소독제를 먼저 완전히 말리세요.
+w-fully | fully | 완전히 | tag=피부 준비 | icon=check | dEn=['fool', 'fuel'] | dKo=['대략', '잠깐'] | chips=full+y | decoy=['fall', 'ie']
+    cue: 빠짐없이 끝까지 다 된 정도
+    ex: Let the alcohol prep dry fully first. / 알코올 소독제를 먼저 완전히 말리세요.
+w-solution | solution | 용액 | tag=피부 준비 | icon=lab | dEn=['salvation', 'evolution'] | dKo=['농축액', '혼합물'] | chips=so+lu+tion | decoy=['sa', 'loo']
+    cue: 물질을 액체에 녹인 것 — 피부 소독에 쓰는 형태
+    ex: Let's make sure no prep solution pooled under the pad. / 패드 아래 소독액이 고이지 않았는지 확인합시다.
+w-bipolar | bipolar | 양극 | tag=이식물·장치 | icon=gear | dEn=['bicolor', 'unipolar'] | dKo=['삼극', '고주파'] | chips=bi+po+lar | decoy=['by', 'pol']
+    cue: 전류가 한 겸자 양 끝 사이로만 흐르는 방식
+    ex: Bipolar keeps the current between the tips. / 양극은 전류를 양 끝 사이에만 유지합니다.
+w-monopolar | monopolar | 단극 | tag=이식물·장치 | icon=gear | dEn=['monotonous', 'multipolar'] | dKo=['양극', '저주파'] | chips=mon+o+po+lar | decoy=['men', 'a']
+    cue: 전류가 활성 전극에서 몸을 지나 패드로 돌아가는 방식
+    ex: Monopolar needs a return pad, bipolar doesn't. / 단극은 접지 패드가 필요하지만 양극은 필요 없습니다.
+w-near | near | 가까이 | tag=이식물·장치 | icon=compass | dEn=['never', 'neat'] | dKo=['멀리', '아래에'] | chips=near | decoy=['neer']
+    cue: 거리가 가까워 바로 곁인 정도
+    ex: Near a pacemaker, bipolar is safer. / 심박동기 근처에서는 양극이 더 안전합니다.
+w-pacemaker | pacemaker | 심박동기 | tag=이식물·장치 | icon=stetho | dEn=['peacemaker', 'pastemaker'] | dKo=['제세동기', '심전도기'] | chips=pace+mak+er | decoy=['pass', 'mock']
+    cue: 심장 박동을 일정하게 유지하도록 가슴에 넣어 둔 작은 기기
+    ex: Near a pacemaker, bipolar is safer. / 심박동기 근처에서는 양극이 더 안전합니다.
+w-delicate | delicate | 섬세한 | tag=일반 표현 | icon=bandage | dEn=['delegate', 'dedicate'] | dKo=['단단한', '두꺼운'] | chips=del+i+cate | decoy=['dal', 'ee']
+    cue: 쉽게 상할 만큼 섬세하고 약한 상태
+    ex: For this delicate tissue, let's set up bipolar instead of monopolar. / 섬세한 조직이니 단극 대신 양극을 준비합시다.
+w-choose | choose | 선택하다 | tag=일반 표현 | icon=check | dEn=['choke', 'cheese'] | dKo=['바꾸다', '합치다'] | chips=choose | decoy=['chose']
+    cue: 여러 가지 중에서 하나를 골라 정하는 것
+    ex: Let's choose the mode that fits this tissue. / 이 조직에 맞는 모드를 고릅시다.
+w-mode | mode | 모드 | tag=출력·전류 | icon=gear | dEn=['mold', 'mood'] | dKo=['출력', '속도'] | chips=mode | decoy=['mold']
+    cue: 기기의 작동 방식 하나 — 절개나 응고처럼 고르는 갈래
+    ex: Let's choose the mode that fits this tissue. / 이 조직에 맞는 모드를 고릅시다.
+w-fit | fit | 맞다 | tag=일반 표현 | icon=check | dEn=['fix', 'fat'] | dKo=['늘리다', '꺾다'] | chips=fit | decoy=['fat']
+    cue: 크기나 성질이 잘 맞아서 어울리는 것
+    ex: Let's choose the mode that fits this tissue. / 이 조직에 맞는 모드를 고릅시다.
+w-mean | mean | 의미하다 | tag=점검·경보 | icon=speech | dEn=['men', 'mind'] | dKo=['울리다', '지시하다'] | chips=mean | decoy=['mien']
+    cue: 어떤 신호나 말이 가리키는 뜻을 풀어 말하는 것
+    ex: That alarm means the pad contact is poor. / 그 알람은 패드 접촉이 좋지 않다는 뜻입니다.
+w-poor | poor | 좋지 않은 | tag=점검·경보 | icon=siren | dEn=['pour', 'power'] | dKo=['강한', '빠른'] | chips=poor | decoy=['pour']
+    cue: 기대한 만큼 충분하지 않은 수준
+    ex: That alarm means the pad contact is poor. / 그 알람은 패드 접촉이 좋지 않다는 뜻입니다.
+w-cable | cable | 케이블 | tag=점검·경보 | icon=gear | dEn=['table', 'cabin'] | dKo=['호스', '튜브'] | chips=ca+ble | decoy=['ka', 'bel']
+    cue: 기기와 패드를 이어 주는 전선 다발
+    ex: Check for a lifted edge or a loose cable. / 들뜬 가장자리나 헐거운 케이블이 있는지 확인하세요.
+w-reactivate | reactivate | 재작동시키다 | tag=점검·경보 | icon=gear | dEn=['reactive', 'recreate'] | dKo=['재설정하다', '재충전하다'] | chips=re+ac+ti+vate | decoy=['ra', 'ic']
+    cue: 멈췄던 전류를 다시 나가게 하는 것
+    ex: Don't reactivate until we clear the fault. / 결함을 해결할 때까지 재작동하지 마세요.
+w-fault | fault | 결함 | tag=점검·경보 | icon=siren | dEn=['vault', 'fall'] | dKo=['오차', '소음'] | chips=fault | decoy=['vault']
+    cue: 기기나 연결에서 찾아내야 할 고장 자리
+    ex: Don't reactivate until we clear the fault. / 결함을 해결할 때까지 재작동하지 마세요.
+w-throw | throw | 울리다 | tag=점검·경보 | icon=bell | dEn=['thaw', 'grow'] | dKo=['끄다', '받다'] | chips=throw | decoy=['thaw']
+    cue: 기기가 경보나 오류 신호를 내보내는 것을 말할 때
+    ex: The unit's throwing a pad contact alarm, let's find the fault. / 기기가 패드 접촉 알람을 울리니 결함을 찾읍시다.
+w-fix | fix | 고치다 | tag=점검·경보 | icon=gear | dEn=['fit', 'mix'] | dKo=['망가뜨리다', '늘리다'] | chips=fix | decoy=['fax']
+    cue: 고장 난 것을 제대로 돌아가게 손보는 것
+    ex: Once we fix it, we can reactivate safely. / 고치고 나면 안전하게 다시 작동시킬 수 있습니다.
+w-safely | safely | 안전하게 | tag=점검·경보 | icon=shield | dEn=['safety', 'surely'] | dKo=['빠르게', '조용히'] | chips=safe+ly | decoy=['save', 'ley']
+    cue: 위험 없이 탈 없이 하는 방식
+    ex: Once we fix it, we can reactivate safely. / 고치고 나면 안전하게 다시 작동시킬 수 있습니다.
+w-connection | connection | 연결 | tag=점검·경보 | icon=gear | dEn=['collection', 'correction'] | dKo=['분리', '교체'] | chips=con+nec+tion | decoy=['cun', 'nic']
+    cue: 케이블이 기기나 패드에 이어진 자리
+    ex: Let's check the cable connection first. / 먼저 케이블 연결을 확인합시다.
+w-clip | clip | 깎다 | tag=피부 준비 | icon=gear | dEn=['clap', 'slip'] | dKo=['뽑다', '바르다'] | chips=clip | decoy=['clap']
+    cue: 전기 클리퍼로 털을 짧게 잘라 내는 것
+    ex: Clip, don't shave, to avoid nicks. / 상처를 피하려면 면도가 아니라 클리핑하세요.
+w-shave | shave | 면도하다 | tag=피부 준비 | icon=gear | dEn=['shaven', 'shape'] | dKo=['자르다', '닦다'] | chips=shave | decoy=['shape']
+    cue: 면도날로 피부 가까이 털을 깎아 내는 것
+    ex: Clip, don't shave, to avoid nicks. / 상처를 피하려면 면도가 아니라 클리핑하세요.
+w-nick | nick | 베인 자국 | tag=피부 준비 | icon=bandage | dEn=['neck', 'nip'] | dKo=['멍', '물집'] | chips=nick | decoy=['neck']
+    cue: 날이 스쳐 피부에 생긴 작은 베인 자국
+    ex: Clip, don't shave, to avoid nicks. / 상처를 피하려면 면도가 아니라 클리핑하세요.
+w-wipe | wipe | 닦다 | tag=피부 준비 | icon=bandage | dEn=['wine', 'white'] | dKo=['바르다', '말리다'] | chips=wipe | decoy=['wine']
+    cue: 천이나 거즈로 문질러 묻은 것을 닦아 내는 것
+    ex: Wipe off lotion or moisture first. / 먼저 로션이나 습기를 닦아 내세요.
+w-lotion | lotion | 로션 | tag=피부 준비 | icon=lab | dEn=['location', 'motion'] | dKo=['연고', '소독제'] | chips=lo+tion | decoy=['la', 'shun']
+    cue: 피부에 바르는 묽은 보습제 — 패드가 붙는 것을 방해하는 것
+    ex: Wipe off lotion or moisture first. / 먼저 로션이나 습기를 닦아 내세요.
+w-moisture | moisture | 습기 | tag=피부 준비 | icon=board | dEn=['moisten', 'mixture'] | dKo=['온기', '냄새'] | chips=mois+ture | decoy=['mass', 'tour']
+    cue: 표면에 배어 있는 눈에 잘 안 띄는 물기
+    ex: Wipe off lotion or moisture first. / 먼저 로션이나 습기를 닦아 내세요.
+w-hair | hair | 체모 | tag=피부 준비 | icon=board | dEn=['heir', 'hare'] | dKo=['땀', '각질'] | chips=hair | decoy=['heir']
+    cue: 피부에 나 있는 털
+    ex: Let's clip the hair and wipe the site so the pad seats well. / 패드가 잘 안착하도록 체모를 깎고 부위를 닦읍시다.
+w-seat | seat | 안착하다 | tag=패드 부착 | icon=check | dEn=['seed', 'sit'] | dKo=['떨어지다', '구겨지다'] | chips=seat | decoy=['seed']
+    cue: 패드나 물건이 빈틈없이 제자리에 앉듯 붙는 것
+    ex: Let's clip the hair and wipe the site so the pad seats well. / 패드가 잘 안착하도록 체모를 깎고 부위를 닦읍시다.
+w-ready | ready | 준비된 | tag=일반 표현 | icon=check | dEn=['reedy', 'rowdy'] | dKo=['미완성의', '불안한'] | chips=read+y | decoy=['reed', 'ie']
+    cue: 바로 쓸 수 있게 갖추어진 상태
+    ex: Let's check the skin is ready before we apply it. / 부착하기 전에 피부가 준비됐는지 확인합시다.
+w-apply | apply | 부착하다 | tag=패드 부착 | icon=bandage | dEn=['apple', 'reply'] | dKo=['떼다', '말리다'] | chips=ap+ply | decoy=['up', 'plea']
+    cue: 패드나 약을 몸의 정해진 곳에 붙이거나 바르는 것
+    ex: Let's check the skin is ready before we apply it. / 부착하기 전에 피부가 준비됐는지 확인합시다.
+w-reposition | reposition | 다시 자세를 잡다 | tag=체위 변경 | icon=compass | dEn=['reproduce', 'proposition'] | dKo=['고정하다', '마취하다'] | chips=re+po+si+tion | decoy=['ra', 'pu']
+    cue: 수술 중에 환자의 자세를 다시 바꿔 놓는 것
+    ex: After repositioning, always recheck the pad. / 체위를 바꾼 뒤에는 항상 패드를 다시 확인하세요.
+w-recheck | recheck | 다시 확인하다 | tag=체위 변경 | icon=check | dEn=['reset', 'refresh'] | dKo=['처음 보다', '대신 하다'] | chips=re+check | decoy=['ra', 'chuck']
+    cue: 이미 본 것을 한 번 더 살펴보는 것
+    ex: After repositioning, always recheck the pad. / 체위를 바꾼 뒤에는 항상 패드를 다시 확인하세요.
+w-shift | shift | 밀리다 | tag=체위 변경 | icon=compass | dEn=['shaft', 'sift'] | dKo=['붙다', '접히다'] | chips=shift | decoy=['shaft']
+    cue: 붙어 있던 것이 제자리에서 옆으로 밀려나는 것
+    ex: If it shifted, we replace it, not press it back. / 들떴다면 눌러 붙이지 말고 교체하세요.
+w-replace | replace | 교체하다 | tag=체위 변경 | icon=gear | dEn=['repair', 'relay'] | dKo=['수리하다', '재사용하다'] | chips=re+place | decoy=['ra', 'plate']
+    cue: 쓰던 것을 빼고 새것으로 바꾸어 넣는 것
+    ex: If it shifted, we replace it, not press it back. / 들떴다면 눌러 붙이지 말고 교체하세요.
+w-press | press | 누르다 | tag=체위 변경 | icon=bandage | dEn=['dress', 'price'] | dKo=['당기다', '떼다'] | chips=press | decoy=['dress']
+    cue: 손으로 면을 눌러 붙이는 것
+    ex: If it shifted, we replace it, not press it back. / 들떴다면 눌러 붙이지 말고 교체하세요.
+w-stop | stop | 멈추다 | tag=화상·손상 | icon=siren | dEn=['step', 'shop'] | dKo=['늦추다', '줄이다'] | chips=stop | decoy=['step']
+    cue: 하던 동작을 그치는 것 — 이상이 보이면 바로 해야 하는 일
+    ex: Stop cautery and notify the surgeon and anesthesia. / 소작을 멈추고 집도의와 마취과에 알리세요.
+w-cautery | cautery | 소작 | tag=출력·전류 | icon=scalpel | dEn=['cavity', 'century'] | dKo=['봉합', '절제'] | chips=cau+ter+y | decoy=['cow', 'tar']
+    cue: 열이나 전류로 조직을 지지거나 베는 방법, 또는 그 기기
+    ex: Stop cautery and notify the surgeon and anesthesia. / 소작을 멈추고 집도의와 마취과에 알리세요.
+w-notify | notify | 통보하다 | tag=보고·기록 | icon=speech | dEn=['modify', 'nullify'] | dKo=['묻다', '지시하다'] | chips=no+ti+fy | decoy=['na', 'tea']
+    cue: 다른 사람에게 일이 생겼음을 정식으로 알리는 것
+    ex: Stop cautery and notify the surgeon and anesthesia. / 소작을 멈추고 집도의와 마취과에 알리세요.
+w-anesthesia | anesthesia | 마취(과) | tag=보고·기록 | icon=stetho | dEn=['analgesia', 'aphasia'] | dKo=['수술', '응급'] | chips=an+es+the+sia | decoy=['in', 'ness']
+    cue: 수술 중 통증과 의식을 조절하는 의료 분야와 그 팀
+    ex: Stop cautery and notify the surgeon and anesthesia. / 소작을 멈추고 집도의와 마취과에 알리세요.
+w-photo | photo | 사진 | tag=보고·기록 | icon=board | dEn=['phone', 'photon'] | dKo=['동영상', '처방전'] | chips=pho+to | decoy=['fa', 'toe']
+    cue: 상태를 증거로 남기려고 카메라로 찍은 그림
+    ex: We need photos, wound care, and an incident report. / 사진, 상처 관리, 사건 보고서가 필요합니다.
+w-wound | wound | 상처 | tag=화상·손상 | icon=bandage | dEn=['wand', 'round'] | dKo=['흉터', '염증'] | chips=wound | decoy=['wand']
+    cue: 살갗이나 조직이 다치거나 찢어진 곳
+    ex: We need photos, wound care, and an incident report. / 사진, 상처 관리, 사건 보고서가 필요합니다.
+w-care | care | 관리 | tag=화상·손상 | icon=shield | dEn=['core', 'scare'] | dKo=['검사', '진단'] | chips=care | decoy=['core']
+    cue: 다친 자리를 돌보는 일련의 처치
+    ex: We need photos, wound care, and an incident report. / 사진, 상처 관리, 사건 보고서가 필요합니다.
+w-incident | incident | 사건 | tag=보고·기록 | icon=board | dEn=['accident', 'instant'] | dKo=['증상', '처방'] | chips=in+ci+dent | decoy=['True', 'cod']
+    cue: 계획에 없던 사고나 안전 문제가 생긴 일
+    ex: We need photos, wound care, and an incident report. / 사진, 상처 관리, 사건 보고서가 필요합니다.
+w-report | report | 보고서 | tag=보고·기록 | icon=pencil | dEn=['resort', 'support'] | dKo=['처방전', '동의서'] | chips=re+port | decoy=['ra', 'part']
+    cue: 일어난 일을 정리해 윗선에 올리는 문서
+    ex: We need photos, wound care, and an incident report. / 사진, 상처 관리, 사건 보고서가 필요합니다.
+w-file | file | 제출하다 | tag=보고·기록 | icon=pencil | dEn=['fine', 'film'] | dKo=['취소하다', '복사하다'] | chips=file | decoy=['fill']
+    cue: 서류를 정해진 곳에 정식으로 접수하는 것
+    ex: I'll file the incident report and notify the team. / 사건 보고서를 제출하고 팀에 알릴게요.
+w-emi | EMI | 전자기 간섭 | tag=이식물·장치 | icon=siren | dEn=['EKG', 'EMG'] | dKo=['정전기', '전자파 차폐'] | chips=EMI | decoy=['EMS']
+    cue: 전기 기기에서 나와 가까운 다른 기기의 신호를 흔드는 보이지 않는 전자파
+    ex: Monopolar EMI can disrupt his pacemaker. / 단극에서 나오는 전자기 간섭이 심박동기를 방해할 수 있습니다.
+w-disrupt | disrupt | 방해하다 | tag=이식물·장치 | icon=siren | dEn=['disrobe', 'corrupt'] | dKo=['보호하다', '복구하다'] | chips=dis+rupt | decoy=['des', 'rapt']
+    cue: 잘 돌아가던 것의 흐름을 끊어 어지럽히는 것
+    ex: Monopolar EMI can disrupt his pacemaker. / 단극에서 나오는 전자기 간섭이 심박동기를 방해할 수 있습니다.
+w-short | short | 짧은 | tag=이식물·장치 | icon=calendar | dEn=['shirt', 'sort'] | dKo=['깊은', '느린'] | chips=short | decoy=['shirt']
+    cue: 길이나 시간이 짧은 것
+    ex: Switch to bipolar or use short bursts. / 양극으로 바꾸거나 짧게 끊어 쏘세요.
+w-burst | burst | 짧게 끊어 쏘기 | tag=이식물·장치 | icon=gear | dEn=['burn', 'bust'] | dKo=['지속 출력', '약한 출력'] | chips=burst | decoy=['bust']
+    cue: 잠깐 한 번에 몰아서 나가는 짧은 출력
+    ex: Switch to bipolar or use short bursts. / 양극으로 바꾸거나 짧게 끊어 쏘세요.
+w-magnet | magnet | 자석 | tag=이식물·장치 | icon=gear | dEn=['magnify', 'magnate'] | dKo=['자기장', '센서'] | chips=mag+net | decoy=['mug', 'nit']
+    cue: 쇠붙이를 끌어당기며 심박동기를 임시로 조절하는 데 쓰기도 하는 물체
+    ex: Anesthesia, do we need the magnet ready? / 마취과, 자석을 준비해 둘 필요가 있을까요?
+w-interfere | interfere | 간섭하다 | tag=이식물·장치 | icon=siren | dEn=['interview', 'interact'] | dKo=['연결하다', '지원하다'] | chips=in+ter+fere | decoy=['un', 'tar']
+    cue: 다른 기기의 정상 작동에 끼어들어 방해하는 것
+    ex: He has a pacemaker, so monopolar could interfere. / 심박동기가 있으니 단극이 간섭할 수 있습니다.
+w-alert | alert | 미리 알려 두다 | tag=보고·기록 | icon=bell | dEn=['alter', 'alarm'] | dKo=['확인받다', '설득하다'] | chips=a+lert | decoy=['e', 'learn']
+    cue: 위험이 있다는 것을 미리 상대에게 알려 주의를 모으는 것
+    ex: Let's alert anesthesia now, before we start. / 시작 전에 지금 마취과에 알립시다.
+w-interference | interference | 간섭 | tag=이식물·장치 | icon=siren | dEn=['interview', 'inference'] | dKo=['중복', '지연'] | chips=in+ter+fer+ence | decoy=['un', 'tar']
+    cue: 다른 기기의 신호를 흐트러뜨리는 방해 현상
+    ex: Interference from monopolar can disrupt the rhythm. / 단극에서 오는 간섭은 심장 리듬을 방해할 수 있습니다.
+w-rhythm | rhythm | 심장 리듬 | tag=이식물·장치 | icon=stetho | dEn=['rhyme', 'rhythmic'] | dKo=['맥박수', '혈압'] | chips=rhy+thm | decoy=['rye', 'thum']
+    cue: 심장이 일정한 간격으로 뛰는 박동의 규칙
+    ex: Interference from monopolar can disrupt the rhythm. / 단극에서 오는 간섭은 심장 리듬을 방해할 수 있습니다.
+w-deactivate | deactivate | 차단하다 | tag=화상·손상 | icon=lock | dEn=['deactivation', 'decorate'] | dKo=['점검하다', '예열하다'] | chips=de+ac+ti+vate | decoy=['di', 'ic']
+    cue: 전류가 더 나가지 않게 기기를 꺼서 멈추는 것
+    ex: Deactivate the ESU, we have an ignition risk. / 소작기를 차단하세요, 발화 위험이 있습니다.
+w-esu | ESU | 전기소작기 | tag=출력·전류 | icon=gear | dEn=['EEG', 'ECU'] | dKo=['제세동기', '흡인기'] | chips=ESU | decoy=['EUS']
+    cue: 전류로 조직을 가르고 지지는 수술용 기기를 줄여 부르는 말
+    ex: Deactivate the ESU, we have an ignition risk. / 소작기를 차단하세요, 발화 위험이 있습니다.
+w-ignition | ignition | 발화 | tag=화상·손상 | icon=siren | dEn=['ignorance', 'injection'] | dKo=['연소', '소화'] | chips=ig+ni+tion | decoy=['og', 'nee']
+    cue: 불씨가 생겨 불이 붙기 시작하는 순간
+    ex: Deactivate the ESU, we have an ignition risk. / 소작기를 차단하세요, 발화 위험이 있습니다.
+w-oxygen | oxygen | 산소 | tag=화상·손상 | icon=monitor | dEn=['hydrogen', 'oxide'] | dKo=['질소', '이산화탄소'] | chips=ox+y+gen | decoy=['ax', 'jen']
+    cue: 숨 쉴 때 필요하고 불이 더 잘 타게 만드는 기체
+    ex: Turn down the oxygen and remove the fuel source. / 산소를 줄이고 인화물 발생원을 제거하세요.
+w-remove | remove | 제거하다 | tag=화상·손상 | icon=gear | dEn=['remote', 'removal'] | dKo=['더하다', '옮겨 놓다'] | chips=re+move | decoy=['ra', 'mood']
+    cue: 있던 자리에서 치워 없애는 것
+    ex: Turn down the oxygen and remove the fuel source. / 산소를 줄이고 인화물 발생원을 제거하세요.
+w-fuel | fuel | 인화물 | tag=화상·손상 | icon=board | dEn=['fur', 'foul'] | dKo=['점화원', '산화제'] | chips=fuel | decoy=['foul']
+    cue: 불이 붙어 타는 데 쓰이는 물질
+    ex: Turn down the oxygen and remove the fuel source. / 산소를 줄이고 인화물 발생원을 제거하세요.
+w-extinguisher | extinguisher | 소화기 | tag=화상·손상 | icon=shield | dEn=['distinguisher', 'extractor'] | dKo=['방독면', '스프링클러'] | chips=ex+tin+guish+er | decoy=['ix', 'ton']
+    cue: 붙은 불을 끄는 데 쓰는 휴대용 통
+    ex: Get the fire extinguisher and saline ready. / 소화기와 생리식염수를 준비하세요.
+w-saline | saline | 생리식염수 | tag=화상·손상 | icon=lab | dEn=['saliva', 'salient'] | dKo=['증류수', '포도당액'] | chips=sa+line | decoy=['so', 'lane']
+    cue: 소금물 농도로 맞춘 멸균 용액
+    ex: Get the fire extinguisher and saline ready. / 소화기와 생리식염수를 준비하세요.
+w-smell | smell | 냄새 맡다 | tag=화상·손상 | icon=magnify | dEn=['spell', 'small'] | dKo=['맛보다', '듣다'] | chips=smell | decoy=['spell']
+    cue: 코로 냄새를 알아채는 것
+    ex: I smell smoke and there's oxygen pooling, kill the ESU before this ignites. / 연기 냄새가 나고 산소가 고여 있으니 발화 전에 소작기를 끄세요.
+w-ignite | ignite | 발화하다 | tag=화상·손상 | icon=siren | dEn=['ignore', 'invite'] | dKo=['꺼지다', '식다'] | chips=ig+nite | decoy=['og', 'night']
+    cue: 불이 붙어 타오르기 시작하는 것
+    ex: I smell smoke and there's oxygen pooling, kill the ESU before this ignites. / 연기 냄새가 나고 산소가 고여 있으니 발화 전에 소작기를 끄세요.
+w-worse | worse | 더 나쁜 | tag=일반 표현 | icon=siren | dEn=['worth', 'worry'] | dKo=['더 좋은', '더 낮은'] | chips=worse | decoy=['worth']
+    cue: 지금보다 더 나쁜 쪽으로 가는 정도
+    ex: Deactivate it now, before the risk gets worse. / 위험이 더 커지기 전에 지금 차단하세요.
+w-reach | reach | 손 닿는 곳 | tag=화상·손상 | icon=compass | dEn=['rich', 'teach'] | dKo=['시야', '곁방'] | chips=reach | decoy=['rich']
+    cue: 손을 뻗으면 바로 닿는 거리
+    ex: Keep the saline and extinguisher within reach. / 생리식염수와 소화기를 손 닿는 곳에 두세요.
+w-electrode | electrode | 전극 | tag=패드 부착 | icon=gear | dEn=['electron', 'electric'] | dKo=['전선', '배터리'] | chips=e+lec+trode | decoy=['i', 'trade']
+    cue: 전류가 몸으로 들어가거나 나오는 접촉 부분
+    ex: The return electrode isn't reading, hold cautery. / 접지 전극이 수치를 읽지 못하니 소작을 멈추세요.
+w-fresh | fresh | 신선한 | tag=패드 부착 | icon=check | dEn=['flesh', 'flash'] | dKo=['오래된', '젖은'] | chips=fresh | decoy=['flesh']
+    cue: 아직 쓰지 않은 새것 그대로의 상태
+    ex: Let's place a new pad on fresh muscle. / 새 근육 위에 새 패드를 붙입시다.
+w-verify | verify | 검증하다 | tag=점검·경보 | icon=check | dEn=['versify', 'vary'] | dKo=['무시하다', '가정하다'] | chips=ver+i+fy | decoy=['var', 'ee']
+    cue: 맞는지 근거를 들어 사실을 따져 확인하는 것
+    ex: Verify contact before we reactivate. / 재작동 전에 접촉을 검증하세요.
+w-fail | fail | 고장 나다 | tag=점검·경보 | icon=siren | dEn=['fall', 'fell'] | dKo=['성공하다', '대기하다'] | chips=fail | decoy=['fall']
+    cue: 기기가 제대로 작동하지 못하고 멈추는 것
+    ex: The return pad failed mid-case, so let's hold cautery. / 수술 도중 접지 패드가 고장 났으니 소작을 멈춥시다.
+w-secure | secure | 확보하다 | tag=점검·경보 | icon=lock | dEn=['secret', 'severe'] | dKo=['해제하다', '포기하다'] | chips=se+cure | decoy=['so', 'cube']
+    cue: 흔들리지 않게 단단히 확보해 두는 것
+    ex: Let's secure an alternate path before we cauterize again. / 다시 소작하기 전에 대체 경로를 확보합시다.
+w-alternate | alternate | 대체의 | tag=점검·경보 | icon=compass | dEn=['alternative', 'alternator'] | dKo=['동일한', '기본의'] | chips=al+ter+nate | decoy=['el', 'tern']
+    cue: 원래 것 대신 쓸 수 있는 다른 쪽
+    ex: Let's secure an alternate path before we cauterize again. / 다시 소작하기 전에 대체 경로를 확보합시다.
+w-trigger | trigger | 유발하다 | tag=이식물·장치 | icon=siren | dEn=['tiger', 'trimmer'] | dKo=['예방하다', '멈추다'] | chips=trig+ger | decoy=['trag', 'gar']
+    cue: 어떤 일이 시작되게 방아쇠처럼 건드리는 것
+    ex: Cautery could trigger an inappropriate ICD shock. / 소작이 부적절한 ICD 방전을 유발할 수 있습니다.
+w-inappropriate | inappropriate | 부적절한 | tag=이식물·장치 | icon=siren | dEn=['appropriate', 'inaccurate'] | dKo=['정상적인', '충분한'] | chips=in+ap+propri+ate | decoy=['un', 'op']
+    cue: 그 상황에는 맞지 않아 어울리지 않는 것
+    ex: Cautery could trigger an inappropriate ICD shock. / 소작이 부적절한 ICD 방전을 유발할 수 있습니다.
+w-icd | ICD | 삽입형 제세동기 | tag=이식물·장치 | icon=stetho | dEn=['ICU', 'IV'] | dKo=['심박동기', '제세동 패드'] | chips=ICD | decoy=['ICE']
+    cue: 치명적인 부정맥이 오면 스스로 전기 충격을 주도록 가슴에 넣은 기기
+    ex: Cautery could trigger an inappropriate ICD shock. / 소작이 부적절한 ICD 방전을 유발할 수 있습니다.
+w-shock | shock | 전기 충격 | tag=이식물·장치 | icon=siren | dEn=['shack', 'sock'] | dKo=['소리', '진동'] | chips=shock | decoy=['shack']
+    cue: 심장에 갑자기 주는 강한 전기 자극
+    ex: Cautery could trigger an inappropriate ICD shock. / 소작이 부적절한 ICD 방전을 유발할 수 있습니다.
+w-suspend | suspend | 정지시키다 | tag=이식물·장치 | icon=lock | dEn=['suspect', 'suspense'] | dKo=['시작하다', '가속하다'] | chips=sus+pend | decoy=['sos', 'penn']
+    cue: 하던 기능을 잠시 멈춰 두는 것
+    ex: We should suspend the ICD with a magnet or programming. / 자석이나 프로그래밍으로 ICD를 정지시켜야 합니다.
+w-programming | programming | 프로그래밍 | tag=이식물·장치 | icon=gear | dEn=['procurement', 'progression'] | dKo=['점검', '충전'] | chips=pro+gram+ming | decoy=['pru', 'grim']
+    cue: 기기 안의 설정을 전용 장치로 다시 입력해 바꾸는 일
+    ex: We should suspend the ICD with a magnet or programming. / 자석이나 프로그래밍으로 ICD를 정지시켜야 합니다.
+w-external | external | 외부의 | tag=이식물·장치 | icon=board | dEn=['internal', 'extreme'] | dKo=['내부의', '부분의'] | chips=ex+ter+nal | decoy=['ix', 'tar']
+    cue: 몸 밖에 있는 것을 가리키는 말
+    ex: Keep external defib pads on and ready. / 외부 제세동 패드를 붙여 두고 준비하세요.
+w-defib | defib | 제세동기 | tag=이식물·장치 | icon=stetho | dEn=['defrost', 'deflate'] | dKo=['심전도기', '흡인기'] | chips=de+fib | decoy=['di', 'fab']
+    cue: 멈추거나 이상한 심장에 전기 충격을 주는 기기를 줄여 부르는 말
+    ex: Keep external defib pads on and ready. / 외부 제세동 패드를 붙여 두고 준비하세요.
+w-disable | disable | 비활성화하다 | tag=이식물·장치 | icon=lock | dEn=['enable', 'discard'] | dKo=['작동시키다', '점검하다'] | chips=dis+a+ble | decoy=['des', 'i']
+    cue: 기기의 기능을 꺼서 작동하지 못하게 해 두는 것
+    ex: She has an ICD, so let's disable therapy before we use cautery. / ICD가 있으니 소작 전에 치료 기능을 비활성화합시다.
+w-therapy | therapy | 치료 | tag=이식물·장치 | icon=stetho | dEn=['theory', 'therapist'] | dKo=['진단', '증상'] | chips=ther+a+py | decoy=['thor', 'pie']
+    cue: 심장 부정맥을 멈추게 하려고 기기가 하는 치료 동작
+    ex: She has an ICD, so let's disable therapy before we use cautery. / ICD가 있으니 소작 전에 치료 기능을 비활성화합시다.
+w-plan | plan | 계획하다 | tag=일반 표현 | icon=board | dEn=['plant', 'plank'] | dKo=['잊다', '미루다'] | chips=plan | decoy=['plane']
+    cue: 미리 어떻게 할지 정해 두는 것
+    ex: Let's avoid a shock by planning ahead. / 미리 계획해서 방전을 피합시다.
+w-extend | extend | 뻗다 | tag=화상·손상 | icon=compass | dEn=['expand', 'attend'] | dKo=['줄다', '머물다'] | chips=ex+tend | decoy=['ix', 'tent']
+    cue: 처음 범위를 넘어 더 멀리 뻗어 가는 것
+    ex: This burn extends beyond the pad site. / 이 화상은 패드 부위를 넘어서 번져 있습니다.
+w-map | map | 범위를 그리다 | tag=화상·손상 | icon=compass | dEn=['mop', 'mat'] | dKo=['지우다', '가리다'] | chips=map | decoy=['mop']
+    cue: 손상이 번진 가장자리를 따라 범위를 그려 확인하는 것
+    ex: Let's map the full area of injury. / 손상 범위 전체를 그려 봅시다.
+w-injury | injury | 손상 | tag=화상·손상 | icon=bandage | dEn=['inquiry', 'industry'] | dKo=['질환', '감염'] | chips=in+ju+ry | decoy=['un', 'jur']
+    cue: 다치거나 상해를 입어 몸이 상한 상태
+    ex: Let's map the full area of injury. / 손상 범위 전체를 그려 봅시다.
+w-consult | consult | 자문(협진) | tag=보고·기록 | icon=speech | dEn=['counsel', 'console'] | dKo=['퇴원(귀가)', '전원(이송)'] | chips=con+sult | decoy=['cun', 'salt']
+    cue: 다른 과 전문의에게 의견과 도움을 청하는 것
+    ex: Notify the surgeon, we may need a consult. / 집도의에게 알리고 협진이 필요할 수 있습니다.
+w-damage | damage | 훼손 | tag=화상·손상 | icon=siren | dEn=['image', 'dam'] | dKo=['치유', '염증'] | chips=dam+age | decoy=['dim', 'edge']
+    cue: 조직이 상해서 못 쓰게 되거나 모자라게 된 정도
+    ex: There's more tissue damage than we expected. / 예상보다 조직 손상이 더 큽니다.
+w-expect | expect | 예상하다 | tag=일반 표현 | icon=bulb | dEn=['expert', 'except'] | dKo=['놀라다', '의심하다'] | chips=ex+pect | decoy=['ix', 'peck']
+    cue: 앞으로 그렇게 되리라고 미리 생각해 두는 것
+    ex: There's more tissue damage than we expected. / 예상보다 조직 손상이 더 큽니다.
+w-assess | assess | 평가하다 | tag=화상·손상 | icon=magnify | dEn=['assist', 'access'] | dKo=['치료하다', '설명하다'] | chips=as+sess | decoy=['is', 'cess']
+    cue: 상태를 살펴 정도나 수준을 판단하는 것
+    ex: Let's assess the full extent of this electrical injury. / 이 전기 손상의 전체 범위를 평가합시다.
+w-extent | extent | 정도 | tag=화상·손상 | icon=chartup | dEn=['extend', 'intent'] | dKo=['원인', '깊이'] | chips=ex+tent | decoy=['ix', 'tint']
+    cue: 어떤 일이 미친 정도나 넓이
+    ex: Let's assess the full extent of this electrical injury. / 이 전기 손상의 전체 범위를 평가합시다.
+w-electrical | electrical | 전기의 | tag=화상·손상 | icon=monitor | dEn=['electorate', 'electronic'] | dKo=['열적인', '화학적인'] | chips=e+lec+tri+cal | decoy=['i', 'trick']
+    cue: 전기와 관련된 것을 꾸며 주는 말
+    ex: Let's assess the full extent of this electrical injury. / 이 전기 손상의 전체 범위를 평가합시다.

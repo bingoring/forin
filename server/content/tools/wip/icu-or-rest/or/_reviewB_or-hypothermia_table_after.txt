@@ -1,0 +1,1620 @@
+
+######## S0 중심 체온 지속 감시 | role=colleague persona=Hannah Cole/Circulating RN / Female/neutral acuity=routine
+   tagline: Let's keep a continuous core temp reading on her throughout the case. | brief: 수술 내내 중심 체온을 지속적으로 감시하세요.
+   keyPhrases: ["Let's monitor her core temperature continuously.", "I'll watch for any downward trend.", 'Keeping her normothermic is the goal.']
+[0.0] Let's monitor her core temperature continuously.  || 그녀의 심부 체온을 지속적으로 감시합시다. (19)  tag=지속 감시 icon=monitor
+     D1: 모든 수술에서 심부 체온을 지속적으로 감시합시다. (22)
+     D2: 그녀의 심부 체온 수치가 기록지에 남아요. (18)
+     why: Let's는 함께 하자는 제안이라 팀이 같이 맡는 일로 들려요. continuously가 한 번 재고 끝내는 일이 아님을 알려요. 감시를 누가 맡는지는 기관 정책을 따라요.
+     B  Let's monitor her [baseline] temperature continuously.
+     B  Let's monitor her [target] temperature continuously.
+     B  Let's monitor her [discharge] temperature continuously.
+     B* Let's monitor her [core] temperature continuously.
+     chunks: Let's monitor / her core temperature / continuously / .   decoy=<on the monitor>
+       ~0: ON THE MONITOR her core temperature continuously .
+       ~1: Let's monitor ON THE MONITOR continuously .
+       ~2: Let's monitor her core temperature ON THE MONITOR .
+[0.1] I'll watch for any downward trend.  || 하강 추세가 있는지 지켜볼게요. (14)  tag=추세 감시 icon=chartup
+     D1: 하강 추세 그래프를 크게 띄울게요. (15)
+     D2: 하강 추세 옆에 시각이 찍혀요. (13)
+     why: I'll watch는 내가 맡겠다고 알리는 틀이에요. for any는 작은 변화도 놓치지 않겠다는 범위를 넓혀 줘요.
+     B  I'll watch for any [weekly] trend.
+     B  I'll watch for any [inward] trend.
+     B* I'll watch for any [downward] trend.
+     B  I'll watch for any [forward] trend.
+     chunks: I'll watch / for any / downward trend / .   decoy=<over time>
+       ~0: OVER TIME for any downward trend .
+       ~1: I'll watch OVER TIME downward trend .
+       ~2: I'll watch for any OVER TIME .
+[0.2] Keeping her normothermic is the goal.  || 정상체온을 유지하는 것이 목표예요. (16)  tag=목표 공유 icon=star
+     D1: 정상체온 유지는 두 번째 목표예요. (15)
+     D2: 정상체온을 유지하는 도구가 마련됐어요. (18)
+     why: 동명사 주어(Keeping…)로 목표를 한 덩어리로 말해요. is the goal은 팀이 같은 방향을 보게 하는 말이에요.
+     B* Keeping her normothermic is the [goal].
+     B  Keeping her normothermic is the [risk].
+     B  Keeping her normothermic is the [problem].
+     B  Keeping her normothermic is the [cost].
+     chunks: Keeping her / normothermic / is the goal / .   decoy=<risk>
+       ~0: RISK normothermic is the goal .
+       ~1: Keeping her RISK is the goal .
+       ~2: Keeping her normothermic RISK .
+[0.3] Let me check her temperature right now.  || 지금 바로 체온을 확인할게요. (13)  tag=즉시 확인 icon=magnify
+     D1: 체온을 확인할 체온계를 꺼내 올게요. (16)
+     D2: 지금 바로 체온 차트를 열게요. (13)
+     why: Let me는 내가 직접 하겠다고 허락을 구하듯 알리는 틀이에요. right now가 지체 없음을 강조해요.
+     B  Let me [raise] her temperature right now.
+     B* Let me [check] her temperature right now.
+     B  Let me [weigh] her temperature right now.
+     B  Let me [steady] her temperature right now.
+     chunks: Let me check / her temperature / right now / .   decoy=<by the monitor>
+       ~0: BY THE MONITOR her temperature right now .
+       ~1: Let me check BY THE MONITOR right now .
+       ~2: Let me check her temperature BY THE MONITOR .
+[0.4] We can't afford to lose track of even a small drop.  || 작은 하강조차 놓치면 안 돼요. (13)  tag=놓치지 않기 icon=magnify
+     D1: 작은 하강조차 보고가 늦으면 안 돼요. (16)
+     D2: 작은 하강도 선으로 그려져요. (13)
+     why: can't afford는 여유가 없다는 완곡한 강조예요. lose track은 계속 따라가던 흐름을 놓친다는 관용 표현이에요.
+     B* We can't afford to lose [track] of even a small drop.
+     B  We can't afford to lose [speed] of even a small drop.
+     B  We can't afford to lose [power] of even a small drop.
+     B  We can't afford to lose [grip] of even a small drop.
+     chunks: We can't afford / to lose track / of even / a small drop / .   decoy=<of the whole case>
+       ~0: OF THE WHOLE CASE to lose track of even a small drop .
+       ~1: We can't afford OF THE WHOLE CASE of even a small drop .
+       ~2: We can't afford to lose track OF THE WHOLE CASE a small drop .
+       ~3: We can't afford to lose track of even OF THE WHOLE CASE .
+[0.5] I'll flag it to the team if the trend keeps dropping.  || 추세가 내려가면 팀에 바로 알릴게요. (16)  tag=팀에 알림 icon=bell
+     D1: 추세 선을 팀 쪽으로도 돌릴게요. (14)
+     D2: 내려가는 추세는 선이 꺾여 그려져요. (16)
+     why: flag it은 눈에 띄게 알린다는 뜻이에요. 조건을 뒤에 붙여 언제 알리는지 분명히 해요.
+     B  I'll flag it to the [printer] if the trend keeps dropping.
+     B  I'll flag it to the [monitor] if the trend keeps dropping.
+     B  I'll flag it to the [cart] if the trend keeps dropping.
+     B* I'll flag it to the [team] if the trend keeps dropping.
+     chunks: I'll flag it / to the team / if the trend / keeps dropping / .   decoy=<politely>
+       ~0: POLITELY to the team if the trend keeps dropping .
+       ~1: I'll flag it POLITELY if the trend keeps dropping .
+       ~2: I'll flag it to the team POLITELY keeps dropping .
+       ~3: I'll flag it to the team if the trend POLITELY .
+  ORDER ko=체온 감시 흐름 4문장 순서 | tag=대화 흐름 | why=목표를 먼저 말하고, 그 방법을 정하고, 지금 값을 확인한 뒤, 내려가면 알리는 순서예요. 줄마다 앞 줄을 가리키는 말(it)이 이어져요.
+    1. Our goal is to keep her normothermic.  (목표는 정상체온 유지예요/목표/star)
+    2. To get there, let's monitor her core temperature continuously.  (그러려면 심부 체온을 지속 감시합시다/방법/monitor)
+    3. Let me check where it stands right now.  (지금 어디쯤인지 확인할게요/확인/magnify)
+    4. If it keeps trending down, I'll flag it to the team.  (계속 내려가면 팀에 알릴게요/보고/bell)
+    swap12: To get there, let's monitor her core temperature continuously. | Our goal is to keep her normothermic. | Let me check where it stands right now. | If it keeps trending down, I'll flag it to the team.
+    swap23: Our goal is to keep her normothermic. | Let me check where it stands right now. | To get there, let's monitor her core temperature continuously. | If it keeps trending down, I'll flag it to the team.
+    swap34: Our goal is to keep her normothermic. | To get there, let's monitor her core temperature continuously. | If it keeps trending down, I'll flag it to the team. | Let me check where it stands right now.
+
+######## S1 가온 담요 적용 | role=colleague persona=Eric Sanders/Circulating RN / Male/neutral acuity=routine
+   tagline: Let's get the forced-air warming blanket on before we lose any body heat. | brief: forced-air 가온 담요를 적용해 체온을 유지하세요.
+   keyPhrases: ["Let's place the forced-air warmer now.", 'Active warming keeps her temperature up.', "I'll set it to the appropriate temperature."]
+[1.0] Let's place the forced-air warmer now.  || 지금 강제 온풍식 온풍기를 놓읍시다. (16)  tag=온풍기 놓기 icon=bulb
+     D1: 온풍기를 놓기 전에 피부를 살핍시다. (16)
+     D2: 강제 온풍식 온풍기는 담요에 연결해 써요. (18)
+     why: Let's place는 함께 놓자는 제안이에요. forced-air warmer는 담요에 온풍을 불어 넣는 장비의 이름이에요.
+     B  Let's [test] the forced-air warmer now.
+     B  Let's [plug] the forced-air warmer now.
+     B* Let's [place] the forced-air warmer now.
+     B  Let's [dust] the forced-air warmer now.
+     chunks: Let's place / the forced-air warmer / now / .   decoy=<beside the bed>
+       ~0: BESIDE THE BED the forced-air warmer now .
+       ~1: Let's place BESIDE THE BED now .
+       ~2: Let's place the forced-air warmer BESIDE THE BED .
+[1.1] Active warming keeps her temperature up.  || 능동 가온이 체온을 유지시켜 줘요. (15)  tag=능동 가온 icon=bulb
+     D1: 능동 가온이 공기를 데워 줘요. (13)
+     D2: 능동 가온 장치는 전기로 돌아가요. (15)
+     why: Active warming은 열을 더해 주는 방식이라는 뜻이에요. 주어를 방법으로 세워 효과를 바로 말해요.
+     B  Active warming keeps her [pressure] up.
+     B* Active warming keeps her [temperature] up.
+     B  Active warming keeps her [rhythm] up.
+     B  Active warming keeps her [oxygen] up.
+     chunks: Active warming / keeps her temperature / up / .   decoy=<over time>
+       ~0: OVER TIME keeps her temperature up .
+       ~1: Active warming OVER TIME up .
+       ~2: Active warming keeps her temperature OVER TIME .
+[1.2] I'll set it to the appropriate temperature.  || 적절한 온도로 설정할게요. (12)  tag=온도 설정 icon=gear
+     D1: 적절한 온도 설정 방법을 읽을게요. (15)
+     D2: 적절한 온도 눈금을 볼게요. (12)
+     why: I'll set it은 내가 직접 맞추겠다는 말이에요. appropriate는 제조사 사용 설명과 기관 정책에 맞는다는 뜻이에요.
+     B  I'll set it to the [previous] temperature.
+     B  I'll set it to the [average] temperature.
+     B  I'll set it to the [different] temperature.
+     B* I'll set it to the [appropriate] temperature.
+     chunks: I'll set it / to the appropriate / temperature / .   decoy=<on the display>
+       ~0: ON THE DISPLAY to the appropriate temperature .
+       ~1: I'll set it ON THE DISPLAY temperature .
+       ~2: I'll set it to the appropriate ON THE DISPLAY .
+[1.3] Let's cover her quickly before we lose any body heat.  || 체온을 잃기 전에 얼른 덮읍시다. (14)  tag=서둘러 덮기 icon=bandage
+     D1: 얼른 담요를 가져옵시다. (11)
+     D2: 체온 손실은 노출된 피부로 커요. (14)
+     why: before 절은 열을 잃기 전이 덮을 때라는 기준을 줘요. quickly는 덮는 속도를 강조해요.
+     B* Let's cover her quickly before we lose any [body] heat.
+     B  Let's cover her quickly before we lose any [room] heat.
+     B  Let's cover her quickly before we lose any [ward] heat.
+     B  Let's cover her quickly before we lose any [bed] heat.
+     chunks: Let's cover her / quickly / before we lose / any body heat / .   decoy=<with the warm one>
+       ~0: WITH THE WARM ONE quickly before we lose any body heat .
+       ~1: Let's cover her WITH THE WARM ONE before we lose any body heat .
+       ~2: Let's cover her quickly WITH THE WARM ONE any body heat .
+       ~3: Let's cover her quickly before we lose WITH THE WARM ONE .
+[1.4] This blanket should keep her much warmer.  || 이 담요가 체온을 훨씬 더 따뜻하게 지켜줄 거예요. (21)  tag=담요 효과 icon=bandage
+     D1: 이 담요가 체온을 조금만 더 따뜻하게 지켜줄 거예요. (22)
+     D2: 이 담요에 온풍기 호스가 잘 연결됐어요. (17)
+     why: should는 기대되는 효과를 부드럽게 말해요. much warmer로 담요의 쓰임을 구체화해요.
+     B  This blanket should keep her much [heavier].
+     B* This blanket should keep her much [warmer].
+     B  This blanket should keep her much [lighter].
+     B  This blanket should keep her much [cleaner].
+     chunks: This blanket / should keep her / much warmer / .   decoy=<for a while>
+       ~0: FOR A WHILE should keep her much warmer .
+       ~1: This blanket FOR A WHILE much warmer .
+       ~2: This blanket should keep her FOR A WHILE .
+[1.5] I'll check the setting once it's on.  || 장치를 켠 뒤 설정을 확인할게요. (14)  tag=설정 확인 icon=check
+     D1: 장치를 켜기 전에 설명서를 펼게요. (15)
+     D2: 설정은 장치 옆 다이얼로 바꿔요. (14)
+     why: once it's on은 켠 시점을 기준으로 삼는 틀이에요. 켜는 것에서 끝내지 않고 설정까지 본다는 뜻이에요.
+     B  I'll check the setting once it's [off].
+     B  I'll check the setting once it's [full].
+     B* I'll check the setting once it's [on].
+     B  I'll check the setting once it's [loose].
+     chunks: I'll check / the setting / once it's on / .   decoy=<by hand>
+       ~0: BY HAND the setting once it's on .
+       ~1: I'll check BY HAND once it's on .
+       ~2: I'll check the setting BY HAND .
+  ORDER ko=온풍 담요 4문장 순서 | tag=대화 흐름 | why=덮고, 담요에 온풍기를 연결하고, 온도를 맞춘 뒤 다시 확인하는 순서예요. 줄마다 앞 줄의 것을 가리키는 말이 이어져요.
+    1. Let's get the blanket over her before she loses heat.  (열을 잃기 전에 담요를 덮읍시다/덮기/bandage)
+    2. I'll attach the warmer hose to it.  (그 담요에 온풍기 호스를 연결할게요/연결/bulb)
+    3. Once it's connected, I'll set the temperature.  (연결되면 온도를 설정할게요/설정/gear)
+    4. When it's running, I'll check that setting again.  (작동하면 그 설정을 다시 확인할게요/재확인/check)
+    swap12: I'll attach the warmer hose to it. | Let's get the blanket over her before she loses heat. | Once it's connected, I'll set the temperature. | When it's running, I'll check that setting again.
+    swap23: Let's get the blanket over her before she loses heat. | Once it's connected, I'll set the temperature. | I'll attach the warmer hose to it. | When it's running, I'll check that setting again.
+    swap34: Let's get the blanket over her before she loses heat. | I'll attach the warmer hose to it. | When it's running, I'll check that setting again. | Once it's connected, I'll set the temperature.
+
+######## S2 가온 수액 적용 | role=colleague persona=Megan Ford/Circulating RN / Female/neutral acuity=routine
+   tagline: Let's run her IV fluids through the fluid warmer to prevent heat loss. | brief: 수액을 가온하여 투여해 열손실을 예방하세요.
+   keyPhrases: ["Let's warm the IV fluids before infusing.", 'Cold fluids drop the core temperature fast.', "I'll set up the fluid warmer now."]
+[2.0] Let's warm the IV fluids before infusing.  || 주입하기 전에 정맥 수액을 데웁시다. (16)  tag=수액 가온 icon=bulb
+     D1: 정맥 수액 가온기를 꺼내 옵시다. (14)
+     D2: 정맥 수액 걸이를 정리합시다. (13)
+     why: Let's warm은 함께 데우자는 제안이에요. before infusing은 데우는 때를 주입 이전으로 못 박아요.
+     B  Let's [label] the IV fluids before infusing.
+     B  Let's [weigh] the IV fluids before infusing.
+     B* Let's [warm] the IV fluids before infusing.
+     B  Let's [sort] the IV fluids before infusing.
+     chunks: Let's warm / the IV fluids / before infusing / .   decoy=<with the pump>
+       ~0: WITH THE PUMP the IV fluids before infusing .
+       ~1: Let's warm WITH THE PUMP before infusing .
+       ~2: Let's warm the IV fluids WITH THE PUMP .
+[2.1] Cold fluids drop the core temperature fast.  || 차가운 수액은 심부 체온을 빠르게 떨어뜨려요. (20)  tag=위험 설명 icon=faceWorried
+     D1: 차가운 수액은 냉장 선반에 보관돼요. (16)
+     D2: 차가운 수액은 환자에게 떨림을 일으켜요. (18)
+     why: Cold fluids를 주어로 세워 위험의 원인을 먼저 말해요. fast가 결과의 속도를 강조해요.
+     B  Cold fluids drop the core temperature [slowly].
+     B* Cold fluids drop the core temperature [fast].
+     B  Cold fluids drop the core temperature [rarely].
+     B  Cold fluids drop the core temperature [gently].
+     chunks: Cold fluids / drop the core / temperature fast / .   decoy=<over time>
+       ~0: OVER TIME drop the core temperature fast .
+       ~1: Cold fluids OVER TIME temperature fast .
+       ~2: Cold fluids drop the core OVER TIME .
+[2.2] I'll set up the fluid warmer now.  || 지금 수액 가온기를 준비할게요. (14)  tag=가온기 준비 icon=gear
+     D1: 수액 가온기를 두 대 준비할게요. (14)
+     D2: 지금 수액 가온기 선을 풀게요. (13)
+     why: set up은 쓸 수 있게 준비한다는 구동사예요. 내가 직접 하겠다고 알리는 I'll 틀이에요.
+     B  I'll set up the [towel] warmer now.
+     B  I'll set up the [bottle] warmer now.
+     B  I'll set up the [monitor] warmer now.
+     B* I'll set up the [fluid] warmer now.
+     chunks: I'll set up / the fluid warmer / now / .   decoy=<behind the cart>
+       ~0: BEHIND THE CART the fluid warmer now .
+       ~1: I'll set up BEHIND THE CART now .
+       ~2: I'll set up the fluid warmer BEHIND THE CART .
+[2.3] Let's make sure every bag is warmed before it goes in.  || 들어가기 전에 모든 백이 데워졌는지 확인합시다. (21)  tag=백 확인 icon=check
+     D1: 모든 백이 데워졌는지 확인하면 걸어 둡시다. (19)
+     D2: 들어가기 전에 모든 백을 보온함에 넣읍시다. (19)
+     why: Let's make sure는 함께 확인하자는 틀이에요. every는 하나도 빠뜨리지 않는다는 범위를 정해요.
+     B* Let's make sure every bag is [warmed] before it goes in.
+     B  Let's make sure every bag is [priced] before it goes in.
+     B  Let's make sure every bag is [opened] before it goes in.
+     B  Let's make sure every bag is [folded] before it goes in.
+     chunks: Let's make sure / every bag / is warmed / before it goes in / .   decoy=<and clamped>
+       ~0: AND CLAMPED every bag is warmed before it goes in .
+       ~1: Let's make sure AND CLAMPED is warmed before it goes in .
+       ~2: Let's make sure every bag AND CLAMPED before it goes in .
+       ~3: Let's make sure every bag is warmed AND CLAMPED .
+[2.4] I'll check the fluid temperature before infusing.  || 주입 전에 수액 온도를 확인할게요. (15)  tag=온도 확인 icon=magnify
+     D1: 수액 온도를 확인하면 주입할게요. (15)
+     D2: 주입 전에 수액 온도계 전원을 켤게요. (16)
+     why: I'll check는 내가 직접 보겠다는 말이에요. 확인할 대상을 fluid temperature로 정확히 짚어요.
+     B  I'll check the fluid [capacity] before infusing.
+     B  I'll check the fluid [price] before infusing.
+     B  I'll check the fluid [pattern] before infusing.
+     B* I'll check the fluid [temperature] before infusing.
+     chunks: I'll check / the fluid temperature / before infusing / .   decoy=<for the chart>
+       ~0: FOR THE CHART the fluid temperature before infusing .
+       ~1: I'll check FOR THE CHART before infusing .
+       ~2: I'll check the fluid temperature FOR THE CHART .
+[2.5] We need the warmer running the whole case.  || 가온기는 수술 내내 켜져 있어야 해요. (16)  tag=가온 유지 icon=gear
+     D1: 가온기는 수술 내내 같은 줄에 꽂혀 있어야 해요. (20)
+     D2: 가온기는 수술대 옆에 놓아 두었어요. (16)
+     why: We need는 필요를 팀 전체의 일로 말해요. the whole case는 수술이 끝날 때까지라는 범위예요.
+     B* We need the warmer [running] the whole case.
+     B  We need the warmer [empty] the whole case.
+     B  We need the warmer [closed] the whole case.
+     B  We need the warmer [loaded] the whole case.
+     chunks: We need / the warmer running / the whole case / .   decoy=<at the head>
+       ~0: AT THE HEAD the warmer running the whole case .
+       ~1: We need AT THE HEAD the whole case .
+       ~2: We need the warmer running AT THE HEAD .
+  ORDER ko=수액 가온 4문장 순서 | tag=대화 흐름 | why=위험을 말하고, 가온기를 준비하고, 모든 백이 그것을 거치게 한 뒤, 그 백들이 따뜻하도록 수술 내내 켜 두는 순서예요.
+    1. Cold fluids drop the core temperature fast.  (차가운 수액은 심부 체온을 떨어뜨려요/위험/faceWorried)
+    2. So I'll set up the fluid warmer now.  (그래서 수액 가온기를 준비할게요/준비/gear)
+    3. Let's make sure every bag goes through it first.  (모든 백이 먼저 그것을 거치게 합시다/확인/check)
+    4. For those bags to stay warm, we need it running the whole case.  (그 백들이 따뜻하려면 수술 내내 켜져 있어야 해요/유지/monitor)
+    swap12: So I'll set up the fluid warmer now. | Cold fluids drop the core temperature fast. | Let's make sure every bag goes through it first. | For those bags to stay warm, we need it running the whole case.
+    swap23: Cold fluids drop the core temperature fast. | Let's make sure every bag goes through it first. | So I'll set up the fluid warmer now. | For those bags to stay warm, we need it running the whole case.
+    swap34: Cold fluids drop the core temperature fast. | So I'll set up the fluid warmer now. | For those bags to stay warm, we need it running the whole case. | Let's make sure every bag goes through it first.
+
+######## S3 실내 온도 조정 | role=colleague persona=Justin Reed/Circulating RN / Male/neutral acuity=routine
+   tagline: Can we bump the room temperature up a couple degrees before we bring the patient in? | brief: 수술실 온도를 조정해 환자의 열손실을 줄이세요.
+   keyPhrases: ["Let's raise the room temperature a bit.", "A warmer room reduces the patient's heat loss.", 'We can adjust once the case is underway.']
+[3.0] Let's raise the room temperature a bit.  || 실내 온도를 조금 올립시다. (12)  tag=실온 올리기 icon=gear
+     D1: 실내 온도 조절기를 찾읍시다. (13)
+     D2: 실내 문을 조금 닫읍시다. (11)
+     why: Let's raise는 함께 올리자는 제안이에요. a bit이 크게 바꾸지 않고 조금만이라는 정도를 말해요.
+     B  Let's [check] the room temperature a bit.
+     B  Let's [plan] the room temperature a bit.
+     B* Let's [raise] the room temperature a bit.
+     B  Let's [map] the room temperature a bit.
+     chunks: Let's raise / the room temperature / a bit / .   decoy=<by the door>
+       ~0: BY THE DOOR the room temperature a bit .
+       ~1: Let's raise BY THE DOOR a bit .
+       ~2: Let's raise the room temperature BY THE DOOR .
+[3.1] A warmer room reduces the patient's heat loss.  || 더 따뜻한 방은 환자의 열손실을 줄여줘요. (18)  tag=열손실 설명 icon=fire
+     D1: 더 따뜻한 방은 환자의 불안을 줄여줘요. (17)
+     D2: 더 따뜻한 방은 스태프에게 덥게 느껴져요. (18)
+     why: A warmer room을 주어로 세워 환경이 원인이라는 점을 말해요. reduces로 효과의 방향을 짧게 알려요.
+     B  A warmer room reduces the patient's [hearing] loss.
+     B* A warmer room reduces the patient's [heat] loss.
+     B  A warmer room reduces the patient's [sleep] loss.
+     B  A warmer room reduces the patient's [speech] loss.
+     chunks: A warmer room / reduces the patient's / heat loss / .   decoy=<for the staff>
+       ~0: FOR THE STAFF reduces the patient's heat loss .
+       ~1: A warmer room FOR THE STAFF heat loss .
+       ~2: A warmer room reduces the patient's FOR THE STAFF .
+[3.2] We can adjust once the case is underway.  || 수술이 진행되면 조정할 수 있어요. (15)  tag=조정 가능 icon=gear
+     D1: 수술이 진행되면 다시 잴 수 있어요. (15)
+     D2: 수술이 진행되는 동안 문이 자주 열려요. (17)
+     why: We can adjust는 정해 두지 않고 열어 두는 말이에요. once 절이 조정할 수 있는 때를 알려요.
+     B  We can [measure] once the case is underway.
+     B* We can [adjust] once the case is underway.
+     B  We can [decide] once the case is underway.
+     B  We can [settle] once the case is underway.
+     chunks: We can adjust / once the case / is underway / .   decoy=<step by step>
+       ~0: STEP BY STEP once the case is underway .
+       ~1: We can adjust STEP BY STEP is underway .
+       ~2: We can adjust once the case STEP BY STEP .
+[3.3] Let's check the temperature before she comes in.  || 환자가 들어오기 전에 온도를 확인합시다. (18)  tag=사전 확인 icon=check
+     D1: 환자가 들어오기 전에 모든 방의 온도를 확인합시다. (22)
+     D2: 환자가 들어오는 문은 복도 쪽이에요. (16)
+     why: Let's check는 함께 확인하자는 제안이에요. before she comes in은 환자가 오기 전이 확인할 때라는 뜻이에요.
+     B  Let's [print] the temperature before she comes in.
+     B  Let's [mute] the temperature before she comes in.
+     B  Let's [log] the temperature before she comes in.
+     B* Let's [check] the temperature before she comes in.
+     chunks: Let's check / the temperature / before she comes in / .   decoy=<on the chart>
+       ~0: ON THE CHART the temperature before she comes in .
+       ~1: Let's check ON THE CHART before she comes in .
+       ~2: Let's check the temperature ON THE CHART .
+[3.4] I'll set the thermostat a couple degrees higher.  || 온도조절기를 몇 도 더 높게 설정할게요. (17)  tag=조절기 설정 icon=gear
+     D1: 온도조절기 설정 설명서를 찾을게요. (16)
+     D2: 온도조절기 설정은 몇 도씩 바뀌어요. (16)
+     why: I'll set은 내가 직접 맞추겠다는 말이에요. a couple degrees는 정확한 수치를 말하지 않는 구어 표현이에요.
+     B  I'll set the [ventilator] a couple degrees higher.
+     B  I'll set the [switch] a couple degrees higher.
+     B* I'll set the [thermostat] a couple degrees higher.
+     B  I'll set the [lamp] a couple degrees higher.
+     chunks: I'll set / the thermostat / a couple degrees higher / .   decoy=<behind the door>
+       ~0: BEHIND THE DOOR the thermostat a couple degrees higher .
+       ~1: I'll set BEHIND THE DOOR a couple degrees higher .
+       ~2: I'll set the thermostat BEHIND THE DOOR .
+[3.5] A colder room puts her at higher risk.  || 더 추운 방은 그녀를 더 큰 위험에 놓아요. (17)  tag=위험 설명 icon=faceWorried
+     D1: 더 추운 방은 그녀를 더 떨게 만들어요. (16)
+     D2: 더 추운 방은 수액 백까지 식혀요. (14)
+     why: A colder room을 주어로 세워 환경이 위험을 키운다고 말해요. puts her at는 위험한 상태에 놓인다는 관용 틀이에요.
+     B* A [colder] room puts her at higher risk.
+     B  A [brighter] room puts her at higher risk.
+     B  A [louder] room puts her at higher risk.
+     B  A [darker] room puts her at higher risk.
+     chunks: A colder room / puts her / at higher risk / .   decoy=<by far>
+       ~0: BY FAR puts her at higher risk .
+       ~1: A colder room BY FAR at higher risk .
+       ~2: A colder room puts her BY FAR .
+  ORDER ko=실내 온도 4문장 순서 | tag=대화 흐름 | why=위험을 말하고, 올리자고 제안하고, 조절기를 맞추고, 수술 중에 조정하는 순서예요.
+    1. A colder room puts her at higher risk.  (더 추운 방은 위험이 더 커요/위험/faceWorried)
+    2. So let's raise the room temperature a bit.  (그러니 실내 온도를 조금 올립시다/제안/gear)
+    3. To do that, I'll set the thermostat a couple degrees higher.  (그러려고 온도조절기를 몇 도 높일게요/설정/gear)
+    4. Once she's in, we can adjust it as the case goes on.  (환자가 들어오면 수술 중에 조정할 수 있어요/조정/check)
+    swap12: So let's raise the room temperature a bit. | A colder room puts her at higher risk. | To do that, I'll set the thermostat a couple degrees higher. | Once she's in, we can adjust it as the case goes on.
+    swap23: A colder room puts her at higher risk. | To do that, I'll set the thermostat a couple degrees higher. | So let's raise the room temperature a bit. | Once she's in, we can adjust it as the case goes on.
+    swap34: A colder room puts her at higher risk. | So let's raise the room temperature a bit. | Once she's in, we can adjust it as the case goes on. | To do that, I'll set the thermostat a couple degrees higher.
+
+######## S4 노출 최소화 | role=colleague persona=Amanda Hughes/Scrub Tech / Female/neutral acuity=routine
+   tagline: Let's keep her covered as much as we can and only expose the surgical site. | brief: 환자의 노출을 최소화해 체온 손실을 줄이세요.
+   keyPhrases: ["Let's keep everything but the site covered.", 'Minimizing exposure conserves body heat.', "I'll add warm blankets where I can."]
+[4.0] Let's keep everything but the site covered.  || 부위만 빼고 나머지는 덮어 둡시다. (15)  tag=노출 최소 icon=shield
+     D1: 담요와 수술포를 챙깁시다. (12)
+     D2: 덮은 곳의 주름을 먼저 맞춥시다. (14)
+     why: Let's keep…covered는 상태를 유지하자는 틀이에요. everything but the site로 예외를 한 군데로 좁혀요.
+     B  Let's keep everything but the site [marked].
+     B  Let's keep everything but the site [cleaned].
+     B* Let's keep everything but the site [covered].
+     B  Let's keep everything but the site [counted].
+     chunks: Let's keep / everything but the site / covered / .   decoy=<labeled>
+       ~0: LABELED everything but the site covered .
+       ~1: Let's keep LABELED covered .
+       ~2: Let's keep everything but the site LABELED .
+[4.1] Minimizing exposure conserves body heat.  || 노출을 최소화하면 체온이 보존돼요. (16)  tag=열 보존 icon=shield
+     D1: 노출을 최소화하면 존엄성이 지켜져요. (17)
+     D2: 노출을 줄이는 도구는 덮개예요. (14)
+     why: 동명사 주어로 원칙을 말해요. conserves는 아껴 둔다는 뜻이라 열을 지키는 효과가 분명해져요.
+     B* Minimizing [exposure] conserves body heat.
+     B  Minimizing [noise] conserves body heat.
+     B  Minimizing [speech] conserves body heat.
+     B  Minimizing [light] conserves body heat.
+     chunks: Minimizing exposure / conserves / body heat / .   decoy=<for the team>
+       ~0: FOR THE TEAM conserves body heat .
+       ~1: Minimizing exposure FOR THE TEAM body heat .
+       ~2: Minimizing exposure conserves FOR THE TEAM .
+[4.2] I'll add warm blankets where I can.  || 가능한 곳에는 따뜻한 담요를 더할게요. (17)  tag=담요 더하기 icon=bandage
+     D1: 따뜻한 담요를 몇 장 꺼내 올게요. (14)
+     D2: 가능한 곳에는 담요 끝을 접어 둘게요. (16)
+     why: I'll add는 내가 더하겠다는 말이에요. where I can이 할 수 있는 범위까지라는 한계를 솔직히 말해요.
+     B  I'll add warm [gloves] where I can.
+     B* I'll add warm [blankets] where I can.
+     B  I'll add warm [trays] where I can.
+     B  I'll add warm [signs] where I can.
+     chunks: I'll add / warm blankets / where I can / .   decoy=<to the chart>
+       ~0: TO THE CHART warm blankets where I can .
+       ~1: I'll add TO THE CHART where I can .
+       ~2: I'll add warm blankets TO THE CHART .
+[4.3] We only need the surgical site exposed.  || 수술 부위만 노출하면 돼요. (12)  tag=최소 노출 icon=shield
+     D1: 수술 부위만 소독하면 돼요. (12)
+     D2: 수술 부위만 다시 볼게요. (11)
+     why: only는 범위를 좁혀요. 노출할 곳이 수술 부위 하나뿐이라는 기준이에요.
+     B  We only need the surgical site [marked].
+     B  We only need the surgical site [tagged].
+     B  We only need the surgical site [photographed].
+     B* We only need the surgical site [exposed].
+     chunks: We only need / the surgical site / exposed / .   decoy=<at once>
+       ~0: AT ONCE the surgical site exposed .
+       ~1: We only need AT ONCE exposed .
+       ~2: We only need the surgical site AT ONCE .
+[4.4] Let's cover her head and feet first.  || 먼저 머리와 발을 덮읍시다. (12)  tag=우선 덮기 icon=bandage
+     D1: 먼저 팔과 다리를 덮읍시다. (12)
+     D2: 먼저 머리와 발을 살핍시다. (12)
+     why: Let's cover는 함께 덮자는 제안이에요. first가 머리와 발부터 시작한다는 순서를 알려요.
+     B  Let's cover her head and [hips] first.
+     B  Let's cover her head and [knees] first.
+     B  Let's cover her head and [elbows] first.
+     B* Let's cover her head and [feet] first.
+     chunks: Let's cover / her head and feet / first / .   decoy=<one by one>
+       ~0: ONE BY ONE her head and feet first .
+       ~1: Let's cover ONE BY ONE first .
+       ~2: Let's cover her head and feet ONE BY ONE .
+[4.5] I'll check how much skin is still uncovered.  || 아직 덮이지 않은 피부가 얼마나 되는지 확인할게요. (22)  tag=노출 확인 icon=magnify
+     D1: 아직 덮이지 않은 피부를 덮을 수건을 가져올게요. (21)
+     D2: 아직 덮이지 않은 피부는 주로 팔 쪽이에요. (18)
+     why: I'll check는 내가 직접 보겠다는 말이에요. how much…still는 아직 남은 양을 따져 보는 틀이에요.
+     B  I'll check how much skin is still [bruised].
+     B  I'll check how much skin is still [shaved].
+     B* I'll check how much skin is still [uncovered].
+     B  I'll check how much skin is still [tanned].
+     chunks: I'll check / how much skin / is still uncovered / .   decoy=<on her back>
+       ~0: ON HER BACK how much skin is still uncovered .
+       ~1: I'll check ON HER BACK is still uncovered .
+       ~2: I'll check how much skin ON HER BACK .
+  ORDER ko=노출 줄이기 4문장 순서 | tag=대화 흐름 | why=노출 기준을 먼저 말하고, 그 기준으로 남은 노출을 보고, 나머지를 담요로 덮은 뒤 그 피부를 다시 확인하는 순서예요.
+    1. We only need the surgical site exposed.  (수술 부위만 노출하면 돼요/기준/shield)
+    2. Keeping that in mind, I'll check how much skin is still uncovered.  (그걸 기준으로 덮이지 않은 피부가 얼마인지 볼게요/확인/magnify)
+    3. After that check, I'll add warm blankets over the rest of her.  (그 확인이 끝나면 나머지는 따뜻한 담요로 덮을게요/담요/bandage)
+    4. Once the blankets are on, I'll look at that skin again.  (담요를 덮고 나면 그 피부를 다시 볼게요/재확인/check)
+    swap12: Keeping that in mind, I'll check how much skin is still uncovered. | We only need the surgical site exposed. | After that check, I'll add warm blankets over the rest of her. | Once the blankets are on, I'll look at that skin again.
+    swap23: We only need the surgical site exposed. | After that check, I'll add warm blankets over the rest of her. | Keeping that in mind, I'll check how much skin is still uncovered. | Once the blankets are on, I'll look at that skin again.
+    swap34: We only need the surgical site exposed. | Keeping that in mind, I'll check how much skin is still uncovered. | Once the blankets are on, I'll look at that skin again. | After that check, I'll add warm blankets over the rest of her.
+
+######## S5 입실 기저 체온 확인 | role=patient persona=Carol Hudson/65y / Female/worried acuity=routine
+   tagline: I've been freezing in this waiting room — is my temperature okay? | brief: 입실 시 기저 체온을 확인하고 환자와 소통하세요.
+   keyPhrases: ['Let me check your temperature before we go in.', "I'll get you a warm blanket right away.", "We'll keep you warm and comfortable during surgery."]
+[5.0] Let me check your temperature before we go in.  || 들어가기 전에 체온을 확인할게요. (15)  tag=체온 확인 icon=stetho
+     D1: 체온계를 금방 가져올게요. (12)
+     D2: 들어가기 전에 체온계를 닦아 둘게요. (16)
+     why: Let me check은 내가 직접 하겠다고 허락을 구하듯 알리는 틀이에요. before we go in으로 수술실에 들어가기 전이라는 때를 말해요.
+     B* Let me check your [temperature] before we go in.
+     B  Let me check your [weight] before we go in.
+     B  Let me check your [height] before we go in.
+     B  Let me check your [bracelet] before we go in.
+     chunks: Let me check / your temperature / before we / go in / .   decoy=<with me>
+       ~0: WITH ME your temperature before we go in .
+       ~1: Let me check WITH ME before we go in .
+       ~2: Let me check your temperature WITH ME go in .
+       ~3: Let me check your temperature before we WITH ME .
+[5.1] I'll get you a warm blanket right away.  || 따뜻한 담요를 곧바로 가져다드릴게요. (17)  tag=담요 제공 icon=bandage
+     D1: 따뜻한 양말을 곧바로 가져다드릴게요. (17)
+     D2: 따뜻한 담요는 대기실에서 많이 써요. (16)
+     why: I'll get you는 환자에게 바로 가져다주겠다는 말이에요. right away가 지체 없음을 알려 불편을 덜어 줘요.
+     B  I'll get you a warm [pillow] right away.
+     B* I'll get you a warm [blanket] right away.
+     B  I'll get you a warm [sock] right away.
+     B  I'll get you a warm [ticket] right away.
+     chunks: I'll get you / a warm blanket / right away / .   decoy=<from the cart>
+       ~0: FROM THE CART a warm blanket right away .
+       ~1: I'll get you FROM THE CART right away .
+       ~2: I'll get you a warm blanket FROM THE CART .
+[5.2] We'll keep you warm and comfortable during surgery.  || 수술 내내 따뜻하고 편안하게 해드릴게요. (18)  tag=안심 말 icon=shield
+     D1: 수술 전에 따뜻하고 편안하게 해드릴게요. (18)
+     D2: 수술 내내 저희가 곁에서 지켜볼게요. (16)
+     why: We'll은 팀이 함께 한다는 말이에요. warm and comfortable로 환자가 가장 바라는 두 가지를 짚어요.
+     B* We'll keep you warm and [comfortable] during surgery.
+     B  We'll keep you warm and [confident] during surgery.
+     B  We'll keep you warm and [quiet] during surgery.
+     B  We'll keep you warm and [busy] during surgery.
+     chunks: We'll keep you / warm and comfortable / during surgery / .   decoy=<in the unit>
+       ~0: IN THE UNIT warm and comfortable during surgery .
+       ~1: We'll keep you IN THE UNIT during surgery .
+       ~2: We'll keep you warm and comfortable IN THE UNIT .
+[5.3] Your temperature looks normal right now.  || 지금 체온은 정상으로 보여요. (13)  tag=상태 알림 icon=check
+     D1: 지금 체온은 조금 낮아 보여요. (13)
+     D2: 지금 체온은 재는 중이에요. (12)
+     why: Your temperature looks…는 눈에 보이는 결과를 알려 주는 틀이에요. right now가 지금 값이라는 점을 짚어요.
+     B  Your temperature looks [low] right now.
+     B* Your temperature looks [normal] right now.
+     B  Your temperature looks [high] right now.
+     B  Your temperature looks [cold] right now.
+     chunks: Your temperature / looks normal / right now / .   decoy=<Your blanket>
+       ~0: YOUR BLANKET looks normal right now .
+       ~1: Your temperature YOUR BLANKET right now .
+       ~2: Your temperature looks normal YOUR BLANKET .
+[5.4] I'll come check on you again soon.  || 곧 다시 와서 확인할게요. (11)  tag=재방문 icon=check
+     D1: 곧 다시 와서 도울게요. (10)
+     D2: 곧 다시 와서 담요를 확인할게요. (14)
+     why: I'll come는 내가 다시 오겠다는 말이에요. again soon으로 한 번으로 끝나지 않음을 환자에게 알려요.
+     B  I'll come check on you again [often].
+     B  I'll come check on you again [rarely].
+     B* I'll come check on you again [soon].
+     B  I'll come check on you again [politely].
+     chunks: I'll come / check on you / again soon / .   decoy=<with the doctor>
+       ~0: WITH THE DOCTOR check on you again soon .
+       ~1: I'll come WITH THE DOCTOR again soon .
+       ~2: I'll come check on you WITH THE DOCTOR .
+[5.5] I'll stay close and keep you comfortable.  || 가까이 있으면서 편안하게 해드릴게요. (17)  tag=곁에 있기 icon=handshake2
+     D1: 가까이 있으면서 이야기할게요. (14)
+     D2: 가까이 있으면서 베개를 정리해드릴게요. (18)
+     why: stay close는 곁에 머문다는 말이에요. keep you comfortable로 환자가 홀로 있지 않다는 안정감을 줘요.
+     B  I'll stay [quiet] and keep you comfortable.
+     B  I'll stay [still] and keep you comfortable.
+     B  I'll stay [calm] and keep you comfortable.
+     B* I'll stay [close] and keep you comfortable.
+     chunks: I'll stay close / and keep you / comfortable / .   decoy=<and keep notes>
+       ~0: AND KEEP NOTES and keep you comfortable .
+       ~1: I'll stay close AND KEEP NOTES comfortable .
+       ~2: I'll stay close and keep you AND KEEP NOTES .
+  ORDER ko=입실 전 환자 4문장 순서 | tag=대화 흐름 | why=체온을 먼저 재고, 담요를 가져오고, 수술 중 계획을 설명한 뒤 다시 오겠다고 알리는 순서예요.
+    1. Let me check your temperature first.  (먼저 체온을 확인할게요/체온/stetho)
+    2. Whatever it says, I'll get you a warm blanket right away.  (수치와 상관없이 따뜻한 담요를 곧 가져다드릴게요/담요/bandage)
+    3. With that on, we'll keep you warm and comfortable during surgery.  (그걸 덮으면 수술 내내 따뜻하게 해드릴게요/설명/shield)
+    4. I'll come check on you again soon.  (곧 다시 와서 확인할게요/재확인/check)
+    swap12: Whatever it says, I'll get you a warm blanket right away. | Let me check your temperature first. | With that on, we'll keep you warm and comfortable during surgery. | I'll come check on you again soon.
+    swap23: Let me check your temperature first. | With that on, we'll keep you warm and comfortable during surgery. | Whatever it says, I'll get you a warm blanket right away. | I'll come check on you again soon.
+    swap34: Let me check your temperature first. | Whatever it says, I'll get you a warm blanket right away. | I'll come check on you again soon. | With that on, we'll keep you warm and comfortable during surgery.
+
+######## S6 장시간 수술 저체온 위험 | role=colleague persona=Nicole Barrett/Circulating RN / Female/neutral acuity=urgent
+   tagline: This case is going to run long — let's stay ahead of hypothermia from the start. | brief: 장시간 수술에서 저체온 위험을 선제적으로 관리하세요.
+   keyPhrases: ['Long cases put her at higher risk for hypothermia.', "Let's use every warming measure we have.", "I'll trend her temperature every fifteen minutes."]
+[6.0] Long cases put her at higher risk for hypothermia.  || 장시간 수술은 저체온 위험을 더 높여요. (17)  tag=위험 설명 icon=faceWorried
+     D1: 장시간 수술은 욕창 위험을 더 높여요. (16)
+     D2: 장시간 수술은 준비물이 더 많이 들어요. (17)
+     why: Long cases를 주어로 세워 위험의 원인을 먼저 말해요. put her at higher risk는 위험이 커지는 상태에 놓인다는 관용 틀이에요.
+     B* [Long] cases put her at higher risk for hypothermia.
+     B  [Short] cases put her at higher risk for hypothermia.
+     B  [Quick] cases put her at higher risk for hypothermia.
+     B  [Small] cases put her at higher risk for hypothermia.
+     chunks: Long cases / put her / at higher risk / for hypothermia / .   decoy=<for the team>
+       ~0: FOR THE TEAM put her at higher risk for hypothermia .
+       ~1: Long cases FOR THE TEAM at higher risk for hypothermia .
+       ~2: Long cases put her FOR THE TEAM for hypothermia .
+       ~3: Long cases put her at higher risk FOR THE TEAM .
+[6.1] Let's use every warming measure we have.  || 우리가 가진 모든 가온 조치를 씁시다. (16)  tag=총동원 icon=fire
+     D1: 우리가 가진 모든 가온 기구를 점검합시다. (18)
+     D2: 가온 조치마다 쓰는 법이 달라요. (14)
+     why: Let's use는 함께 쓰자는 제안이에요. every…we have로 가진 것을 빠짐없이 쓰겠다는 범위를 말해요.
+     B  Let's use every warming [lesson] we have.
+     B  Let's use every warming [poster] we have.
+     B* Let's use every warming [measure] we have.
+     B  Let's use every warming [bag] we have.
+     chunks: Let's use / every warming measure / we have / .   decoy=<Let's label>
+       ~0: LET'S LABEL every warming measure we have .
+       ~1: Let's use LET'S LABEL we have .
+       ~2: Let's use every warming measure LET'S LABEL .
+[6.2] I'll trend her temperature every fifteen minutes.  || 15분마다 체온 추이를 기록할게요. (16)  tag=추이 기록 icon=chartup
+     D1: 15분마다 체온 기록표를 열게요. (15)
+     D2: 체온 추이는 그래프에 따로 나와요. (15)
+     why: trend가 동사로 쓰여 값을 시간 순으로 이어 본다는 뜻이에요. every…minutes로 간격을 말해요.
+     B  I'll trend her [mood] every fifteen minutes.
+     B* I'll trend her [temperature] every fifteen minutes.
+     B  I'll trend her [schedule] every fifteen minutes.
+     B  I'll trend her [appetite] every fifteen minutes.
+     chunks: I'll trend / her temperature / every fifteen minutes / .   decoy=<from the cart>
+       ~0: FROM THE CART her temperature every fifteen minutes .
+       ~1: I'll trend FROM THE CART every fifteen minutes .
+       ~2: I'll trend her temperature FROM THE CART .
+[6.3] We should start warming her before we even begin.  || 시작하기도 전에 미리 가온을 시작해야 해요. (19)  tag=사전 가온 icon=bulb
+     D1: 시작하기도 전에 미리 가온을 시작할 준비를 해야 해요. (23)
+     D2: 시작하기도 전에 미리 수액을 데워 둬야 해요. (19)
+     why: should는 권하는 정도의 어조예요. before we even begin의 even이 시작보다 한참 앞서라는 느낌을 더해요.
+     B  We should start [draping] her before we even begin.
+     B  We should start [prepping] her before we even begin.
+     B  We should start [clipping] her before we even begin.
+     B* We should start [warming] her before we even begin.
+     chunks: We should start / warming her / before we / even begin / .   decoy=<as a team>
+       ~0: AS A TEAM warming her before we even begin .
+       ~1: We should start AS A TEAM before we even begin .
+       ~2: We should start warming her AS A TEAM even begin .
+       ~3: We should start warming her before we AS A TEAM .
+[6.4] Let's stay ahead of hypothermia from the start.  || 처음부터 저체온보다 앞서 갑시다. (15)  tag=선제 대응 icon=run
+     D1: 처음부터 저체온 위험을 팀과 나눕시다. (17)
+     D2: 처음부터 저체온을 같이 봅시다. (14)
+     why: stay ahead of는 앞서 간다는 관용 표현이에요. from the start가 처음부터라는 시점을 정해요.
+     B* Let's stay ahead of [hypothermia] from the start.
+     B  Let's stay ahead of [infection] from the start.
+     B  Let's stay ahead of [delay] from the start.
+     B  Let's stay ahead of [pain] from the start.
+     chunks: Let's stay ahead / of hypothermia / from the start / .   decoy=<in the room>
+       ~0: IN THE ROOM of hypothermia from the start .
+       ~1: Let's stay ahead IN THE ROOM from the start .
+       ~2: Let's stay ahead of hypothermia IN THE ROOM .
+  ORDER ko=장시간 수술 4문장 순서 | tag=대화 흐름 | why=위험을 말하고, 시작 전 가온을 제안하고, 모든 조치를 이어 가며 체온 추이로 확인하는 순서예요.
+    1. Long cases put her at higher risk for hypothermia.  (장시간 수술은 저체온 위험이 커요/위험/faceWorried)
+    2. So we should start warming her before we even begin.  (그러니 시작 전에 가온을 시작해야 해요/사전 가온/bulb)
+    3. After that, let's keep every warming measure we have going.  (그 뒤로도 모든 가온 조치를 이어 갑시다/유지/fire)
+    4. To see if it's working, I'll trend her temperature every fifteen minutes.  (효과를 보려고 15분마다 추이를 기록할게요/확인/chartup)
+    swap12: So we should start warming her before we even begin. | Long cases put her at higher risk for hypothermia. | After that, let's keep every warming measure we have going. | To see if it's working, I'll trend her temperature every fifteen minutes.
+    swap23: Long cases put her at higher risk for hypothermia. | After that, let's keep every warming measure we have going. | So we should start warming her before we even begin. | To see if it's working, I'll trend her temperature every fifteen minutes.
+    swap34: Long cases put her at higher risk for hypothermia. | So we should start warming her before we even begin. | To see if it's working, I'll trend her temperature every fifteen minutes. | After that, let's keep every warming measure we have going.
+
+######## S7 세척액 가온 | role=colleague persona=David Cho/Scrub Tech / Male/neutral acuity=urgent
+   tagline: Let's make sure the irrigation fluid is warmed before the surgeon uses it. | brief: 세척액을 가온하여 사용해 체온 손실을 막으세요.
+   keyPhrases: ["Let's warm the irrigation fluid first.", 'Cold irrigation cools the body cavity fast.', "I'll keep warmed bottles ready for the surgeon."]
+[7.0] Let's warm the irrigation fluid first.  || 먼저 세척액을 데웁시다. (11)  tag=세척액 가온 icon=bulb
+     D1: 세척액 병을 꺼내 옵시다. (11)
+     D2: 세척액 병을 닦읍시다. (10)
+     why: Let's warm은 함께 데우자는 제안이에요. first가 다른 일보다 앞서 한다는 우선순위를 알려요.
+     B  Let's [stir] the irrigation fluid first.
+     B  Let's [shake] the irrigation fluid first.
+     B  Let's [shelve] the irrigation fluid first.
+     B* Let's [warm] the irrigation fluid first.
+     chunks: Let's warm / the irrigation fluid / first / .   decoy=<from the shelf>
+       ~0: FROM THE SHELF the irrigation fluid first .
+       ~1: Let's warm FROM THE SHELF first .
+       ~2: Let's warm the irrigation fluid FROM THE SHELF .
+[7.1] Cold irrigation cools the body cavity fast.  || 차가운 세척액은 체강을 빠르게 식혀요. (17)  tag=위험 설명 icon=faceWorried
+     D1: 차가운 세척액은 체강을 빠르게 적셔요. (17)
+     D2: 차가운 세척액은 병에 담아 두어요. (15)
+     why: Cold irrigation을 주어로 세워 위험의 원인을 먼저 말해요. cools가 체강이 식는 방향을 알려 줘요.
+     B  Cold irrigation cools the body [tray] fast.
+     B  Cold irrigation cools the body [chair] fast.
+     B* Cold irrigation cools the body [cavity] fast.
+     B  Cold irrigation cools the body [floor] fast.
+     chunks: Cold irrigation / cools the body cavity / fast / .   decoy=<Room air>
+       ~0: ROOM AIR cools the body cavity fast .
+       ~1: Cold irrigation ROOM AIR fast .
+       ~2: Cold irrigation cools the body cavity ROOM AIR .
+[7.2] I'll keep warmed bottles ready for the surgeon.  || 집도의를 위해 데운 병을 준비해 둘게요. (17)  tag=병 준비 icon=bulb
+     D1: 다음 수술을 위해 데운 병을 준비해 둘게요. (18)
+     D2: 집도의를 위해 데운 병을 닦아 둘게요. (16)
+     why: keep…ready는 쓸 수 있는 상태로 둔다는 틀이에요. for the surgeon이 누가 쓰는지를 알려요.
+     B  I'll keep warmed bottles [stacked] for the surgeon.
+     B* I'll keep warmed bottles [ready] for the surgeon.
+     B  I'll keep warmed bottles [numbered] for the surgeon.
+     B  I'll keep warmed bottles [boxed] for the surgeon.
+     chunks: I'll keep / warmed bottles ready / for the surgeon / .   decoy=<on the cart>
+       ~0: ON THE CART warmed bottles ready for the surgeon .
+       ~1: I'll keep ON THE CART for the surgeon .
+       ~2: I'll keep warmed bottles ready ON THE CART .
+[7.3] I'll check the irrigation temperature before we start.  || 시작하기 전에 세척액 온도를 확인할게요. (18)  tag=온도 확인 icon=magnify
+     D1: 시작하기 전에 세척액 온도계를 꺼낼게요. (18)
+     D2: 세척액은 보온 캐비닛에서 데워요. (15)
+     why: I'll check는 내가 직접 보겠다는 말이에요. 확인할 대상을 irrigation temperature로 짚고 before we start로 때를 정해요.
+     B* I'll check the irrigation [temperature] before we start.
+     B  I'll check the irrigation [thickness] before we start.
+     B  I'll check the irrigation [flavor] before we start.
+     B  I'll check the irrigation [source] before we start.
+     chunks: I'll check / the irrigation temperature / before we start / .   decoy=<with the nurse>
+       ~0: WITH THE NURSE the irrigation temperature before we start .
+       ~1: I'll check WITH THE NURSE before we start .
+       ~2: I'll check the irrigation temperature WITH THE NURSE .
+[7.4] Cold fluid in the cavity can drop her temperature quickly.  || 체강 안의 차가운 수액은 체온을 빠르게 떨어뜨릴 수 있어요. (25)  tag=위험 설명 icon=faceWorried
+     D1: 체강 안의 수액은 흡인기로 빼내고 양을 재 둬요. (20)
+     D2: 체강 안의 세척액은 출혈량 계산을 헷갈리게 할 수 있어요. (24)
+     why: in the cavity가 차가운 수액이 어디에 있는지 좁혀 줘요. can은 가능성을 말해 단정하지 않아요.
+     B  Cold fluid in the cavity can drop her temperature [slowly].
+     B* Cold fluid in the cavity can drop her temperature [quickly].
+     B  Cold fluid in the cavity can drop her temperature [barely].
+     B  Cold fluid in the cavity can drop her temperature [gently].
+     chunks: Cold fluid / in the cavity / can drop her temperature / quickly / .   decoy=<all day>
+       ~0: ALL DAY in the cavity can drop her temperature quickly .
+       ~1: Cold fluid ALL DAY can drop her temperature quickly .
+       ~2: Cold fluid in the cavity ALL DAY quickly .
+       ~3: Cold fluid in the cavity can drop her temperature ALL DAY .
+  ORDER ko=세척액 가온 4문장 순서 | tag=대화 흐름 | why=위험을 말하고, 데우기로 하고, 병을 준비해 둔 뒤 건네기 전에 온도를 확인하는 순서예요. 줄마다 앞 줄을 가리키는 말이 이어져요.
+    1. Cold irrigation cools the body cavity fast.  (차가운 세척액은 체강을 빠르게 식혀요/위험/faceWorried)
+    2. So let's warm the irrigation fluid first.  (그러니 먼저 세척액을 데웁시다/가온/bulb)
+    3. I'll keep the warmed bottles ready for the surgeon.  (데운 병을 집도의를 위해 준비해 둘게요/준비/bulb)
+    4. Before they go to the surgeon, I'll check how warm they are.  (건네기 전에 얼마나 따뜻한지 확인할게요/확인/magnify)
+    swap12: So let's warm the irrigation fluid first. | Cold irrigation cools the body cavity fast. | I'll keep the warmed bottles ready for the surgeon. | Before they go to the surgeon, I'll check how warm they are.
+    swap23: Cold irrigation cools the body cavity fast. | I'll keep the warmed bottles ready for the surgeon. | So let's warm the irrigation fluid first. | Before they go to the surgeon, I'll check how warm they are.
+    swap34: Cold irrigation cools the body cavity fast. | So let's warm the irrigation fluid first. | Before they go to the surgeon, I'll check how warm they are. | I'll keep the warmed bottles ready for the surgeon.
+
+######## S8 소아 저체온 취약 | role=colleague persona=Karen Bishop/Pediatric RN / Female/neutral acuity=urgent
+   tagline: She's so small — kids lose heat fast, so let's be aggressive with warming. | brief: 소아 환자는 저체온에 취약하므로 적극적으로 체온을 관리하세요.
+   keyPhrases: ['Children lose body heat much faster than adults.', "Let's warm the room and use active warming early.", "I'll monitor her temperature very closely."]
+[8.0] Children lose body heat much faster than adults.  || 아이들은 어른보다 체온을 훨씬 빠르게 잃어요. (20)  tag=소아 위험 icon=baby
+     D1: 아이들은 어른보다 체온을 훨씬 빠르게 재요. (19)
+     D2: 아이들은 어른보다 체온계도 작은 것을 써요. (19)
+     why: Children을 주어로 세워 대상의 특성을 먼저 말해요. much faster than adults가 어른과의 차이를 비교로 보여 줘요.
+     B  Children lose [blood] heat much faster than adults.
+     B  Children lose [water] heat much faster than adults.
+     B  Children lose [sleep] heat much faster than adults.
+     B* Children lose [body] heat much faster than adults.
+     chunks: Children lose / body heat / much faster than adults / .   decoy=<in the ward>
+       ~0: IN THE WARD body heat much faster than adults .
+       ~1: Children lose IN THE WARD much faster than adults .
+       ~2: Children lose body heat IN THE WARD .
+[8.1] Let's warm the room and use active warming early.  || 실내를 데우고 일찍부터 능동 가온을 씁시다. (19)  tag=일찍 가온 icon=bulb
+     D1: 능동 가온 기기 케이블을 미리 풀어 둡시다. (18)
+     D2: 수술대를 데우고 일찍부터 능동 가온을 씁시다. (20)
+     why: warm the room과 active warming을 and로 묶어 두 조치를 한 번에 말해요. early가 시작 시점을 앞당겨요.
+     B  Let's warm the room and use [gentle] warming early.
+     B  Let's warm the room and use [cheap] warming early.
+     B* Let's warm the room and use [active] warming early.
+     B  Let's warm the room and use [noisy] warming early.
+     chunks: Let's warm the room / and use / active warming / early / .   decoy=<by the bed>
+       ~0: BY THE BED and use active warming early .
+       ~1: Let's warm the room BY THE BED active warming early .
+       ~2: Let's warm the room and use BY THE BED early .
+       ~3: Let's warm the room and use active warming BY THE BED .
+[8.2] I'll monitor her temperature very closely.  || 체온을 아주 면밀히 감시할게요. (14)  tag=면밀 감시 icon=monitor
+     D1: 소아용 체온 탐침을 붙일게요. (13)
+     D2: 체온 수치는 숫자로 나와요. (12)
+     why: I'll monitor는 내가 맡겠다는 말이에요. very closely가 감시의 강도를 높여요.
+     B  I'll monitor her temperature very [loudly].
+     B* I'll monitor her temperature very [closely].
+     B  I'll monitor her temperature very [politely].
+     B  I'll monitor her temperature very [quietly].
+     chunks: I'll monitor / her temperature / very closely / .   decoy=<on the screen>
+       ~0: ON THE SCREEN her temperature very closely .
+       ~1: I'll monitor ON THE SCREEN very closely .
+       ~2: I'll monitor her temperature ON THE SCREEN .
+[8.3] She's small, so she'll lose heat much faster.  || 몸이 작아서 체온을 훨씬 빠르게 잃을 거예요. (19)  tag=이유 설명 icon=baby
+     D1: 몸이 작아서 수분을 훨씬 빠르게 잃을 거예요. (19)
+     D2: 몸이 작아서 모니터 전극도 더 작아요. (16)
+     why: so가 앞 말을 이유로 이어 줘요. small이 체온을 빨리 잃는 까닭을 한 단어로 설명해요.
+     B  She's [tired], so she'll lose heat much faster.
+     B  She's [cheerful], so she'll lose heat much faster.
+     B  She's [awake], so she'll lose heat much faster.
+     B* She's [small], so she'll lose heat much faster.
+     chunks: She's small / , so she'll lose heat / much faster / .   decoy=<at night>
+       ~0: AT NIGHT , so she'll lose heat much faster .
+       ~1: She's small AT NIGHT much faster .
+       ~2: She's small , so she'll lose heat AT NIGHT .
+[8.4] Let's start active warming early for children.  || 아이들은 일찍부터 능동 가온을 시작합시다. (19)  tag=소아 가온 icon=bulb
+     D1: 어른도 일찍부터 능동 가온을 시작합시다. (18)
+     D2: 아이들 이름표를 일찍부터 확인합시다. (17)
+     why: Let's start는 함께 시작하자는 제안이에요. for children이 이 지침이 누구에게 해당하는지 좁혀요.
+     B  Let's [plan] active warming early for children.
+     B  Let's [order] active warming early for children.
+     B* Let's [start] active warming early for children.
+     B  Let's [draft] active warming early for children.
+     chunks: Let's start / active warming / early for children / .   decoy=<by the head>
+       ~0: BY THE HEAD active warming early for children .
+       ~1: Let's start BY THE HEAD early for children .
+       ~2: Let's start active warming BY THE HEAD .
+  ORDER ko=소아 가온 4문장 순서 | tag=대화 흐름 | why=이유를 먼저 말하고, 일찍 가온하자고 하고, 감시를 맡겠다고 하고, 떨어지면 알리는 순서예요.
+    1. She's small, so she'll lose heat much faster.  (몸이 작아서 체온을 더 빨리 잃을 거예요/이유/baby)
+    2. So let's warm the room and use active warming early.  (그러니 실내를 데우고 일찍부터 능동 가온을 씁시다/가온/bulb)
+    3. Once it's running, I'll monitor her temperature very closely.  (작동하면 체온을 면밀히 감시할게요/감시/monitor)
+    4. If it starts to drop, I'll flag it and we'll add more warming.  (떨어지면 알리고 가온을 더할게요/보고/bell)
+    swap12: So let's warm the room and use active warming early. | She's small, so she'll lose heat much faster. | Once it's running, I'll monitor her temperature very closely. | If it starts to drop, I'll flag it and we'll add more warming.
+    swap23: She's small, so she'll lose heat much faster. | Once it's running, I'll monitor her temperature very closely. | So let's warm the room and use active warming early. | If it starts to drop, I'll flag it and we'll add more warming.
+    swap34: She's small, so she'll lose heat much faster. | So let's warm the room and use active warming early. | If it starts to drop, I'll flag it and we'll add more warming. | Once it's running, I'll monitor her temperature very closely.
+
+######## S9 노인 열손실 대비 | role=colleague persona=Frank Doyle/Circulating RN / Male/neutral acuity=urgent
+   tagline: He's elderly with low muscle mass — he'll lose heat quickly, so let's prep warming now. | brief: 노인 환자의 열손실에 대비해 미리 가온을 준비하세요.
+   keyPhrases: ['Older patients are prone to rapid heat loss.', "Let's pre-warm before induction.", "I'll keep active warming on throughout."]
+[9.0] Older patients are prone to rapid heat loss.  || 노인 환자는 급격한 열손실에 취약해요. (17)  tag=노인 위험 icon=faceWorried
+     D1: 노인 환자는 피부 손상에 취약해요. (15)
+     D2: 노인 환자는 마취 회복이 더 느려요. (15)
+     why: Older patients가 대상을 먼저 정해요. prone to는 어떤 일이 잘 생기는 경향이 있다는 틀이에요.
+     B* [Older] patients are prone to rapid heat loss.
+     B  [Healthy] patients are prone to rapid heat loss.
+     B  [Athletic] patients are prone to rapid heat loss.
+     B  [Active] patients are prone to rapid heat loss.
+     chunks: Older patients / are prone / to rapid heat loss / .   decoy=<on the bed>
+       ~0: ON THE BED are prone to rapid heat loss .
+       ~1: Older patients ON THE BED to rapid heat loss .
+       ~2: Older patients are prone ON THE BED .
+[9.1] Let's pre-warm before induction.  || 유도 전에 미리 가온합시다. (12)  tag=유도 전 가온 icon=bulb
+     D1: 유도 직후 혈압이 떨어져요. (12)
+     D2: 유도 전에 서류를 모읍시다. (12)
+     why: pre-warm은 미리 데운다는 한 낱말이에요. before induction이 마취 유도 전이라는 때를 못 박아요.
+     B  Let's pre-warm before [breakfast].
+     B* Let's pre-warm before [induction].
+     B  Let's pre-warm before [payday].
+     B  Let's pre-warm before [discharge].
+     chunks: Let's / pre-warm / before induction / .   decoy=<in the hall>
+       ~0: IN THE HALL pre-warm before induction .
+       ~1: Let's IN THE HALL before induction .
+       ~2: Let's pre-warm IN THE HALL .
+[9.2] Let's pre-warm her early, well before induction.  || 유도 훨씬 전부터 미리 가온을 시작합시다. (18)  tag=훨씬 전부터 icon=bulb
+     D1: 유도 훨씬 전부터 쓸 가온 스위치를 찾읍시다. (19)
+     D2: 유도 훨씬 전부터 의자를 정리합시다. (16)
+     why: well before의 well이 시간 간격을 더 벌려 줘요. early와 함께 쓰면 일찍 시작한다는 뜻이 겹쳐 강조돼요.
+     B  Let's pre-warm her [gently], well before induction.
+     B  Let's pre-warm her [slowly], well before induction.
+     B  Let's pre-warm her [quietly], well before induction.
+     B* Let's pre-warm her [early], well before induction.
+     chunks: Let's pre-warm her / early / , well before induction / .   decoy=<Let's chart her>
+       ~0: LET'S CHART HER early , well before induction .
+       ~1: Let's pre-warm her LET'S CHART HER , well before induction .
+       ~2: Let's pre-warm her early LET'S CHART HER .
+[9.3] I'll keep active warming on throughout.  || 내내 능동 가온을 켜 둘게요. (12)  tag=가온 유지 icon=bulb
+     D1: 수술 뒤에도 능동 가온을 켜 둘게요. (15)
+     D2: 내내 전선을 살필게요. (10)
+     why: keep…on은 켠 채로 둔다는 틀이에요. throughout이 처음부터 끝까지라는 기간을 말해요.
+     B  I'll keep [passive] warming on throughout.
+     B  I'll keep [manual] warming on throughout.
+     B* I'll keep [active] warming on throughout.
+     B  I'll keep [silent] warming on throughout.
+     chunks: I'll keep / active warming on / throughout / .   decoy=<in the corner>
+       ~0: IN THE CORNER active warming on throughout .
+       ~1: I'll keep IN THE CORNER throughout .
+       ~2: I'll keep active warming on IN THE CORNER .
+[9.4] Older patients lose heat faster, so let's start early.  || 노인 환자는 체온을 더 빨리 잃으니 일찍 시작합시다. (22)  tag=일찍 시작 icon=run
+     D1: 노인 환자는 체온을 더 빨리 잃으니 일찍 이불을 챙깁시다. (24)
+     D2: 노인 환자는 체온을 더 빨리 잃어서 위험해요. (19)
+     why: so 앞에 이유를, 뒤에 제안을 두어 말해요. lose heat faster는 비교로 위험을 보여 줘요.
+     B* Older patients lose heat faster, so let's [start] early.
+     B  Older patients lose heat faster, so let's [rest] early.
+     B  Older patients lose heat faster, so let's [talk] early.
+     B  Older patients lose heat faster, so let's [eat] early.
+     chunks: Older patients / lose heat faster / , so let's start / early / .   decoy=<for him>
+       ~0: FOR HIM lose heat faster , so let's start early .
+       ~1: Older patients FOR HIM , so let's start early .
+       ~2: Older patients lose heat faster FOR HIM early .
+       ~3: Older patients lose heat faster , so let's start FOR HIM .
+[9.5] I'll make sure the warming is ready before he arrives.  || 그가 도착하기 전에 가온이 준비됐는지 확인할게요. (22)  tag=준비 확인 icon=check
+     D1: 그가 도착하는 시각은 오늘 일정표에 적혀요. (19)
+     D2: 그가 도착하기 전에 가온용 이불을 입구 옆에 놓아 둘게요. (24)
+     why: make sure는 확실히 해 두겠다는 틀이에요. before he arrives가 환자가 오기 전이 확인할 때라는 뜻이에요.
+     B  I'll make sure the warming is [ordered] before he arrives.
+     B* I'll make sure the warming is [ready] before he arrives.
+     B  I'll make sure the warming is [labeled] before he arrives.
+     B  I'll make sure the warming is [cleaned] before he arrives.
+     chunks: I'll make sure / the warming / is ready / before he arrives / .   decoy=<on the table>
+       ~0: ON THE TABLE the warming is ready before he arrives .
+       ~1: I'll make sure ON THE TABLE is ready before he arrives .
+       ~2: I'll make sure the warming ON THE TABLE before he arrives .
+       ~3: I'll make sure the warming is ready ON THE TABLE .
+  ORDER ko=노인 환자 4문장 순서 | tag=대화 흐름 | why=위험을 말하고, 도착 전에 준비를 확인하고, 유도 전에 가온하고, 유도 뒤에도 켜 두는 순서예요.
+    1. Older patients are prone to rapid heat loss.  (노인 환자는 열손실이 빨라요/위험/faceWorried)
+    2. So I'll make sure the warming is ready before he arrives.  (그래서 그가 오기 전에 가온을 준비해 둘게요/준비/check)
+    3. Once he's here, let's pre-warm before induction.  (그가 오면 유도 전에 미리 가온합시다/사전 가온/bulb)
+    4. After induction, I'll keep active warming on throughout.  (유도 뒤에도 능동 가온을 내내 켜 둘게요/유지/bulb)
+    swap12: So I'll make sure the warming is ready before he arrives. | Older patients are prone to rapid heat loss. | Once he's here, let's pre-warm before induction. | After induction, I'll keep active warming on throughout.
+    swap23: Older patients are prone to rapid heat loss. | Once he's here, let's pre-warm before induction. | So I'll make sure the warming is ready before he arrives. | After induction, I'll keep active warming on throughout.
+    swap34: Older patients are prone to rapid heat loss. | So I'll make sure the warming is ready before he arrives. | After induction, I'll keep active warming on throughout. | Once he's here, let's pre-warm before induction.
+
+######## S10 대량 수혈 저체온 | role=colleague persona=Sophia Lin/Anesthesiologist / Female/neutral acuity=urgent
+   tagline: We're transfusing a lot of units — let's run them through the warmer to avoid dropping her temp. | brief: 대량 수혈 시 혈액을 가온해 저체온을 예방하세요.
+   keyPhrases: ["Let's warm all the blood products.", 'Rapid cold transfusion drops core temperature.', "I'll keep the fluid warmer running."]
+[10.0] Let's warm all the blood products.  || 혈액 제제를 모두 데웁시다. (12)  tag=혈액 가온 icon=bulb
+     D1: 혈액 제제 번호를 모두 대조합시다. (15)
+     D2: 혈액 제제 백을 모두 셉시다. (12)
+     why: Let's warm all은 빠짐없이 데우자는 제안이에요. blood products는 수혈하는 혈액 제제를 통틀어 말해요.
+     B  Let's [count] all the blood products.
+     B  Let's [stack] all the blood products.
+     B* Let's [warm] all the blood products.
+     B  Let's [hang] all the blood products.
+     chunks: Let's warm / all / the blood products / .   decoy=<for the case>
+       ~0: FOR THE CASE all the blood products .
+       ~1: Let's warm FOR THE CASE the blood products .
+       ~2: Let's warm all FOR THE CASE .
+[10.1] Rapid cold transfusion drops core temperature.  || 급격한 저온 수혈은 심부 체온을 떨어뜨려요. (19)  tag=위험 설명 icon=faceWorried
+     D1: 급격한 저온 수혈은 칼슘 수치를 떨어뜨려요. (19)
+     D2: 급격한 수혈은 굵은 라인으로 들어가요. (17)
+     why: Rapid cold transfusion이 위험의 원인을 한 덩어리로 말해요. drops로 결과의 방향을 알려요.
+     B  [Slow] cold transfusion drops core temperature.
+     B  [Brief] cold transfusion drops core temperature.
+     B  [Mild] cold transfusion drops core temperature.
+     B* [Rapid] cold transfusion drops core temperature.
+     chunks: Rapid cold transfusion / drops / core temperature / .   decoy=<in time>
+       ~0: IN TIME drops core temperature .
+       ~1: Rapid cold transfusion IN TIME core temperature .
+       ~2: Rapid cold transfusion drops IN TIME .
+[10.2] I'll keep the fluid warmer running.  || 수액 가온기를 계속 돌려 둘게요. (14)  tag=가온기 유지 icon=gear
+     D1: 수액 가온기를 두 대 돌려 둘게요. (14)
+     D2: 가온기 옆을 정리해 둘게요. (12)
+     why: keep…running은 계속 돌아가게 둔다는 틀이에요. 내가 맡겠다는 I'll로 말해요.
+     B* I'll keep the fluid [warmer] running.
+     B  I'll keep the fluid [label] running.
+     B  I'll keep the fluid [pager] running.
+     B  I'll keep the fluid [oven] running.
+     chunks: I'll keep / the fluid warmer / running / .   decoy=<fully stocked>
+       ~0: FULLY STOCKED the fluid warmer running .
+       ~1: I'll keep FULLY STOCKED running .
+       ~2: I'll keep the fluid warmer FULLY STOCKED .
+[10.3] Let's run the blood through the warmer too.  || 혈액도 가온기를 거쳐 보냅시다. (14)  tag=혈액도 가온 icon=bulb
+     D1: 혈액 백도 라벨을 확인합시다. (13)
+     D2: 혈액도 가온기 라인을 봅시다. (13)
+     why: Let's run은 함께 거치게 하자는 제안이에요. through the warmer too의 too가 수액에 이어 혈액도 포함시켜요.
+     B  Let's run the [oxygen] through the warmer too.
+     B* Let's run the [blood] through the warmer too.
+     B  Let's run the [suction] through the warmer too.
+     B  Let's run the [cable] through the warmer too.
+     chunks: Let's run the blood / through the warmer / too / .   decoy=<right now>
+       ~0: RIGHT NOW through the warmer too .
+       ~1: Let's run the blood RIGHT NOW too .
+       ~2: Let's run the blood through the warmer RIGHT NOW .
+[10.4] Cold blood products can drop her temperature fast.  || 차가운 혈액 제제는 체온을 빠르게 떨어뜨릴 수 있어요. (23)  tag=위험 설명 icon=faceWorried
+     D1: 차가운 혈액 제제는 냉장 보관 칸에 따로 있어요. (20)
+     D2: 차가운 혈액 제제는 심장 리듬을 빠르게 흐트러뜨릴 수 있어요. (26)
+     why: Cold blood products를 주어로 세워 원인을 말해요. can이 가능성이라는 어조를 줘요.
+     B  [Warmed] blood products can drop her temperature fast.
+     B  [Thick] blood products can drop her temperature fast.
+     B  [Stale] blood products can drop her temperature fast.
+     B* [Cold] blood products can drop her temperature fast.
+     chunks: Cold blood products / can drop her temperature / fast / .   decoy=<on arrival>
+       ~0: ON ARRIVAL can drop her temperature fast .
+       ~1: Cold blood products ON ARRIVAL fast .
+       ~2: Cold blood products can drop her temperature ON ARRIVAL .
+  ORDER ko=대량 수혈 4문장 순서 | tag=대화 흐름 | why=위험을 말하고, 수액 가온기를 켜 두고, 혈액도 거치게 하고, 모두 데워진 채 들어간다고 정리하는 순서예요.
+    1. Rapid cold transfusion drops core temperature.  (급격한 저온 수혈은 심부 체온을 떨어뜨려요/위험/faceWorried)
+    2. So I'll keep the fluid warmer running.  (그래서 수액 가온기를 계속 돌려 둘게요/가온기/gear)
+    3. Let's run the blood through it too.  (혈액도 그것을 거쳐 보냅시다/혈액/bulb)
+    4. That way, all the blood products will be warm before they go in.  (그러면 모든 혈액 제제가 데워진 채 들어가요/정리/check)
+    swap12: So I'll keep the fluid warmer running. | Rapid cold transfusion drops core temperature. | Let's run the blood through it too. | That way, all the blood products will be warm before they go in.
+    swap23: Rapid cold transfusion drops core temperature. | Let's run the blood through it too. | So I'll keep the fluid warmer running. | That way, all the blood products will be warm before they go in.
+    swap34: Rapid cold transfusion drops core temperature. | So I'll keep the fluid warmer running. | That way, all the blood products will be warm before they go in. | Let's run the blood through it too.
+
+######## S11 체온 하강 추세 보고 | role=colleague persona=Grace Palmer/Circulating RN / Female/worried acuity=urgent
+   tagline: Her core temp's dropped to 35.4 and still trending down — I'm flagging it to the team. | brief: 체온 하강 추세를 감지하고 팀에 보고하세요.
+   keyPhrases: ['Her temperature is trending down — now 35.4.', "I'm escalating our warming measures.", "Let's reassess in ten minutes."]
+[11.0] Her temperature is trending down — now 35.4.  || 체온이 계속 내려가고 있어요 — 지금 35.4도예요. (23)  tag=상태 보고 icon=chartup
+     D1: 체온이 한 시간째 내려가고 있어요 — 지금 35.4도예요. (25)
+     D2: 체온이 계속 내려가요 — 아까는 35.4도였어요. (22)
+     why: is trending down은 지금 진행 중인 하강을 말해요. now와 수치를 붙여 지금 값이 얼마인지 알려요.
+     B* Her [temperature] is trending down — now 35.4.
+     B  Her [paperwork] is trending down — now 35.4.
+     B  Her [mood] is trending down — now 35.4.
+     B  Her [schedule] is trending down — now 35.4.
+     chunks: Her temperature / is trending down / — now 35.4 / .   decoy=<by the hour>
+       ~0: BY THE HOUR is trending down — now 35.4 .
+       ~1: Her temperature BY THE HOUR — now 35.4 .
+       ~2: Her temperature is trending down BY THE HOUR .
+[11.1] I'm escalating our warming measures.  || 가온 조치를 강화하고 있어요. (13)  tag=가온 강화 icon=fire
+     D1: 가온 기구를 가져오고 있어요. (13)
+     D2: 가온 조치는 팀 공통이에요. (12)
+     why: I'm escalating은 지금 하고 있다는 진행형이에요. warming measures가 강화하는 대상이에요.
+     B  I'm [spelling] our warming measures.
+     B  I'm [pricing] our warming measures.
+     B* I'm [escalating] our warming measures.
+     B  I'm [folding] our warming measures.
+     chunks: I'm escalating / our / warming measures / .   decoy=<for now>
+       ~0: FOR NOW our warming measures .
+       ~1: I'm escalating FOR NOW warming measures .
+       ~2: I'm escalating our FOR NOW .
+[11.2] Let's reassess in ten minutes.  || 10분 뒤에 다시 평가합시다. (13)  tag=재평가 icon=check
+     D1: 10분 뒤 알람을 맞춥시다. (12)
+     D2: 10분 뒤에 다시 모입시다. (12)
+     why: Let's reassess는 함께 다시 보자는 제안이에요. in ten minutes가 다시 볼 때를 정해요.
+     B* Let's [reassess] in ten minutes.
+     B  Let's [relabel] in ten minutes.
+     B  Let's [restock] in ten minutes.
+     B  Let's [recount] in ten minutes.
+     chunks: Let's / reassess / in ten minutes / .   decoy=<at the desk>
+       ~0: AT THE DESK reassess in ten minutes .
+       ~1: Let's AT THE DESK in ten minutes .
+       ~2: Let's reassess AT THE DESK .
+[11.3] I'll keep monitoring until it stabilizes.  || 안정될 때까지 계속 감시할게요. (14)  tag=감시 지속 icon=monitor
+     D1: 회복실에서도 계속 감시할게요. (14)
+     D2: 계속 체온 값을 적을게요. (11)
+     why: keep monitoring은 계속 본다는 틀이에요. until 절이 멈출 때를 안정된 때로 정해요.
+     B  I'll keep [calling] until it stabilizes.
+     B* I'll keep [monitoring] until it stabilizes.
+     B  I'll keep [printing] until it stabilizes.
+     B  I'll keep [opening] until it stabilizes.
+     chunks: I'll keep monitoring / until it / stabilizes / .   decoy=<on the wall>
+       ~0: ON THE WALL until it stabilizes .
+       ~1: I'll keep monitoring ON THE WALL stabilizes .
+       ~2: I'll keep monitoring until it ON THE WALL .
+[11.4] Her temperature keeps dropping, so let's escalate now.  || 체온이 계속 떨어져서 지금 강화합시다. (17)  tag=즉시 강화 icon=fire
+     D1: 체온이 계속 떨어져서 이불을 더 가져옵시다. (19)
+     D2: 체온은 곡선에서 계속 떨어져요. (14)
+     why: so 앞에 상황을, 뒤에 제안을 두어 말해요. now가 지금 바로라는 속도를 강조해요.
+     B  Her temperature keeps dropping, so let's [resume] now.
+     B  Her temperature keeps dropping, so let's [reorder] now.
+     B* Her temperature keeps dropping, so let's [escalate] now.
+     B  Her temperature keeps dropping, so let's [rest] now.
+     chunks: Her temperature / keeps dropping / , so let's escalate now / .   decoy=<on the cart>
+       ~0: ON THE CART keeps dropping , so let's escalate now .
+       ~1: Her temperature ON THE CART , so let's escalate now .
+       ~2: Her temperature keeps dropping ON THE CART .
+  ORDER ko=하강 추세 4문장 순서 | tag=대화 흐름 | why=추세를 알리고, 가온을 강화하고, 다시 평가하고, 안정될 때까지 감시하는 순서예요.
+    1. Her temperature keeps dropping, so I'm flagging it to the team.  (체온이 계속 떨어져서 팀에 알려요/보고/bell)
+    2. Along with that, I'm escalating our warming measures.  (그와 함께 가온 조치를 강화하고 있어요/강화/fire)
+    3. Let's reassess in ten minutes to see if it worked.  (효과가 있는지 10분 뒤에 다시 평가합시다/재평가/check)
+    4. Either way, I'll keep monitoring it until it stabilizes.  (어느 쪽이든 안정될 때까지 계속 감시할게요/감시/monitor)
+    swap12: Along with that, I'm escalating our warming measures. | Her temperature keeps dropping, so I'm flagging it to the team. | Let's reassess in ten minutes to see if it worked. | Either way, I'll keep monitoring it until it stabilizes.
+    swap23: Her temperature keeps dropping, so I'm flagging it to the team. | Let's reassess in ten minutes to see if it worked. | Along with that, I'm escalating our warming measures. | Either way, I'll keep monitoring it until it stabilizes.
+    swap34: Her temperature keeps dropping, so I'm flagging it to the team. | Along with that, I'm escalating our warming measures. | Either way, I'll keep monitoring it until it stabilizes. | Let's reassess in ten minutes to see if it worked.
+
+######## S12 마취 열재분포 대비 | role=colleague persona=Alan Pierce/Anesthesiologist / Male/neutral acuity=routine
+   tagline: Right after induction her temp will drop from redistribution — let's pre-warm to blunt it. | brief: 마취 유도 후 열재분포에 대비해 사전 가온하세요.
+   keyPhrases: ['Heat redistributes right after induction.', 'Pre-warming reduces that initial drop.', "Let's warm her before we go under."]
+[12.0] Heat redistributes right after induction.  || 유도 직후 열이 재분포돼요. (12)  tag=열 재분포 icon=fire
+     D1: 유도 직후 근육이 이완돼요. (12)
+     D2: 유도 직후 체온을 같이 봐요. (12)
+     why: Heat redistributes는 열이 몸 안에서 옮겨 간다는 말이에요. right after induction이 일어나는 때를 정해요.
+     B  Heat [returns] right after induction.
+     B  Heat [stabilizes] right after induction.
+     B  Heat [multiplies] right after induction.
+     B* Heat [redistributes] right after induction.
+     chunks: Heat redistributes / right after / induction / .   decoy=<at the bedside>
+       ~0: AT THE BEDSIDE right after induction .
+       ~1: Heat redistributes AT THE BEDSIDE induction .
+       ~2: Heat redistributes right after AT THE BEDSIDE .
+[12.1] Pre-warming reduces that initial drop.  || 미리 가온하면 그 초기 하강이 줄어요. (16)  tag=사전 가온 효과 icon=bulb
+     D1: 미리 가온하면 회복실 떨림이 줄어요. (16)
+     D2: 미리 가온하면 환자도 더 편안해져요. (16)
+     why: Pre-warming이 주어로 쓰인 설명문이에요. that initial drop의 that이 앞에서 말한 하강을 가리켜요.
+     B  Pre-warming reduces that [final] drop.
+     B* Pre-warming reduces that [initial] drop.
+     B  Pre-warming reduces that [second] drop.
+     B  Pre-warming reduces that [late] drop.
+     chunks: Pre-warming / reduces / that initial drop / .   decoy=<in time>
+       ~0: IN TIME reduces that initial drop .
+       ~1: Pre-warming IN TIME that initial drop .
+       ~2: Pre-warming reduces IN TIME .
+[12.2] Let's warm her before we go under.  || 마취되기 전에 그녀를 데웁시다. (14)  tag=마취 전 가온 icon=bulb
+     D1: 그녀를 데울 준비를 시작합시다. (14)
+     D2: 마취되기 전에 그녀를 눕힙시다. (14)
+     why: Let's warm은 함께 데우자는 제안이에요. before we go under가 마취로 들어가기 전이라는 때를 정해요.
+     B  Let's [move] her before we go under.
+     B  Let's [wheel] her before we go under.
+     B* Let's [warm] her before we go under.
+     B  Let's [lift] her before we go under.
+     chunks: Let's warm her / before we / go under / .   decoy=<near the head>
+       ~0: NEAR THE HEAD before we go under .
+       ~1: Let's warm her NEAR THE HEAD go under .
+       ~2: Let's warm her before we NEAR THE HEAD .
+[12.3] Her temperature often drops right after we induce her.  || 마취를 유도한 직후 체온이 자주 떨어져요. (18)  tag=열 하강 icon=chartup
+     D1: 마취를 유도한 직후 혈압이 자주 떨어져요. (18)
+     D2: 마취를 유도한 직후 체온을 자주 재요. (16)
+     why: often이 자주 생기는 일임을 알려요. right after we induce her가 때를 말해요.
+     B  Her temperature often drops right after we [extubate] her.
+     B  Her temperature often drops right after we [bill] her.
+     B  Her temperature often drops right after we [paint] her.
+     B* Her temperature often drops right after we [induce] her.
+     chunks: Her temperature / often drops / right after / we induce her / .   decoy=<at once>
+       ~0: AT ONCE often drops right after we induce her .
+       ~1: Her temperature AT ONCE right after we induce her .
+       ~2: Her temperature often drops AT ONCE we induce her .
+       ~3: Her temperature often drops right after AT ONCE .
+[12.4] Let's pre-warm early to reduce that initial drop.  || 그 초기 하강을 줄이려면 일찍부터 미리 가온합시다. (22)  tag=목적 설명 icon=bulb
+     D1: 그 초기 하강을 보려면 일찍부터 측정을 시작합시다. (22)
+     D2: 그 초기 하강을 줄이려면 일찍부터 쓸 가온 이불을 펴 둡시다. (25)
+     why: to reduce는 하는 목적을 밝히는 구예요. early가 일찍 시작해야 효과가 있다는 점을 알려요.
+     B* Let's pre-warm early to [reduce] that initial drop.
+     B  Let's pre-warm early to [measure] that initial drop.
+     B  Let's pre-warm early to [predict] that initial drop.
+     B  Let's pre-warm early to [time] that initial drop.
+     chunks: Let's pre-warm / early / to reduce / that initial drop / .   decoy=<in the case>
+       ~0: IN THE CASE early to reduce that initial drop .
+       ~1: Let's pre-warm IN THE CASE to reduce that initial drop .
+       ~2: Let's pre-warm early IN THE CASE that initial drop .
+       ~3: Let's pre-warm early to reduce IN THE CASE .
+  ORDER ko=열 재분포 4문장 순서 | tag=대화 흐름 | why=원인을 말하고, 효과를 말하고, 마취 전 가온을 제안하고, 마취 뒤 다시 확인하는 순서예요. 줄마다 앞 줄을 가리키는 말이 이어져요.
+    1. Heat redistributes right after induction.  (유도 직후 열이 재분포돼요/원인/fire)
+    2. Pre-warming reduces that initial drop.  (미리 가온하면 그 초기 하강이 줄어요/효과/bulb)
+    3. Since it helps, let's warm her before we go under.  (도움이 되니 마취되기 전에 데웁시다/가온/bulb)
+    4. Once she's under, I'll check her temperature again.  (마취되면 체온을 다시 확인할게요/재확인/check)
+    swap12: Pre-warming reduces that initial drop. | Heat redistributes right after induction. | Since it helps, let's warm her before we go under. | Once she's under, I'll check her temperature again.
+    swap23: Heat redistributes right after induction. | Since it helps, let's warm her before we go under. | Pre-warming reduces that initial drop. | Once she's under, I'll check her temperature again.
+    swap34: Heat redistributes right after induction. | Pre-warming reduces that initial drop. | Once she's under, I'll check her temperature again. | Since it helps, let's warm her before we go under.
+
+######## S13 개복 노출 열손실 | role=colleague persona=Rebecca Stone/Circulating RN / Female/neutral acuity=urgent
+   tagline: With the abdomen open this long, she's losing a lot of heat — let's cover and warm what we can. | brief: 개복으로 인한 열손실을 줄이도록 노출을 관리하세요.
+   keyPhrases: ['The open abdomen is a major source of heat loss.', "Let's cover exposed areas and warm the room.", "I'll keep the forced-air warmer maximized."]
+[13.0] The open abdomen is a major source of heat loss.  || 열린 복부는 열손실의 주요 원인이에요. (17)  tag=열손실 원인 icon=faceWorried
+     D1: 열린 복부는 수분 손실의 주요 원인이에요. (18)
+     D2: 열린 복부는 드레이프로 둘러싸여요. (16)
+     why: The open abdomen이 주어로 원인을 짚어요. a major source는 큰 원인이라는 뜻의 명사구예요.
+     B  The open abdomen is a [minor] source of heat loss.
+     B* The open abdomen is a [major] source of heat loss.
+     B  The open abdomen is a [slight] source of heat loss.
+     B  The open abdomen is a [trivial] source of heat loss.
+     chunks: The open abdomen / is / a major source / of heat loss / .   decoy=<in the case>
+       ~0: IN THE CASE is a major source of heat loss .
+       ~1: The open abdomen IN THE CASE a major source of heat loss .
+       ~2: The open abdomen is IN THE CASE of heat loss .
+       ~3: The open abdomen is a major source IN THE CASE .
+[13.1] Let's cover exposed areas and warm the room.  || 노출된 부위를 덮고 실내를 데웁시다. (16)  tag=덮고 데우기 icon=bandage
+     D1: 따뜻한 이불을 두 장 챙깁시다. (13)
+     D2: 노출된 부위를 덮고 실내 문을 닫읍시다. (17)
+     why: cover와 warm을 and로 묶어 두 조치를 한 번에 말해요. exposed가 덮을 대상을 좁혀요.
+     B* Let's [cover] exposed areas and warm the room.
+     B  Let's [mark] exposed areas and warm the room.
+     B  Let's [clean] exposed areas and warm the room.
+     B  Let's [tag] exposed areas and warm the room.
+     chunks: Let's cover exposed areas / and warm / the room / .   decoy=<from above>
+       ~0: FROM ABOVE and warm the room .
+       ~1: Let's cover exposed areas FROM ABOVE the room .
+       ~2: Let's cover exposed areas and warm FROM ABOVE .
+[13.2] I'll keep the forced-air warmer maximized.  || 강제 온풍식 온풍기를 최대로 가동해 둘게요. (19)  tag=온풍기 최대 icon=gear
+     D1: 온풍기를 최대로 가동할 연결선을 이어 둘게요. (20)
+     D2: 상체에도 온풍 덮개를 한 장 씌워 둘게요. (17)
+     why: keep…maximized는 최대 상태로 둔다는 틀이에요. 세부 설정은 제조사 사용 설명과 기관 정책을 따라요.
+     B  I'll keep the forced-air [timer] maximized.
+     B  I'll keep the forced-air [pump] maximized.
+     B* I'll keep the forced-air [warmer] maximized.
+     B  I'll keep the forced-air [filter] maximized.
+     chunks: I'll keep / the forced-air warmer / maximized / .   decoy=<well labeled>
+       ~0: WELL LABELED the forced-air warmer maximized .
+       ~1: I'll keep WELL LABELED maximized .
+       ~2: I'll keep the forced-air warmer WELL LABELED .
+[13.3] The open abdomen loses heat fast.  || 열린 복부는 열을 빠르게 잃어요. (14)  tag=열손실 설명 icon=faceWorried
+     D1: 열린 복부는 장이 빠르게 말라요. (14)
+     D2: 열린 복부는 침대 위쪽이에요. (13)
+     why: loses heat fast가 결과를 짧게 말해요. 앞 문장과 달리 원인 명사구 없이 상태를 보고해요.
+     B  The open [leg] loses heat fast.
+     B  The open [arm] loses heat fast.
+     B  The open [hand] loses heat fast.
+     B* The open [abdomen] loses heat fast.
+     chunks: The open abdomen / loses heat / fast / .   decoy=<The light handle>
+       ~0: THE LIGHT HANDLE loses heat fast .
+       ~1: The open abdomen THE LIGHT HANDLE fast .
+       ~2: The open abdomen loses heat THE LIGHT HANDLE .
+[13.4] Let's cover every area we can while it's open.  || 열려 있는 동안 가능한 모든 부위를 덮읍시다. (19)  tag=가능한 한 덮기 icon=bandage
+     D1: 열려 있는 동안에는 수분도 많이 잃어요. (17)
+     D2: 가능한 모든 부위를 가릴 천을 마련합시다. (18)
+     why: every area we can이 할 수 있는 범위를 모두 쓰자는 말이에요. while it's open이 기간을 정해요.
+     B  Let's cover every area we can while it's [closed].
+     B  Let's cover every area we can while it's [clean].
+     B  Let's cover every area we can while it's [empty].
+     B* Let's cover every area we can while it's [open].
+     chunks: Let's cover / every area / we can / while it's open / .   decoy=<at the table>
+       ~0: AT THE TABLE every area we can while it's open .
+       ~1: Let's cover AT THE TABLE we can while it's open .
+       ~2: Let's cover every area AT THE TABLE while it's open .
+       ~3: Let's cover every area we can AT THE TABLE .
+  ORDER ko=개복 열손실 4문장 순서 | tag=대화 흐름 | why=원인을 말하고, 덮고, 덮은 채 온풍기를 최대로 가동하고, 가동하는 동안 덮개 아래 피부를 계속 확인하는 순서예요.
+    1. The open abdomen is a major source of heat loss.  (열린 복부는 열손실의 큰 원인이에요/원인/faceWorried)
+    2. Let's cover every area we can while it's open.  (열려 있는 동안 가능한 모든 부위를 덮읍시다/덮기/bandage)
+    3. With that covered, I'll keep the forced-air warmer maximized.  (그렇게 덮은 채 온풍기를 최대로 가동할게요/온풍/gear)
+    4. While it runs, we'll keep checking her skin under that cover.  (그게 도는 동안 덮개 아래 피부를 계속 확인할게요/확인/check)
+    swap12: Let's cover every area we can while it's open. | The open abdomen is a major source of heat loss. | With that covered, I'll keep the forced-air warmer maximized. | While it runs, we'll keep checking her skin under that cover.
+    swap23: The open abdomen is a major source of heat loss. | With that covered, I'll keep the forced-air warmer maximized. | Let's cover every area we can while it's open. | While it runs, we'll keep checking her skin under that cover.
+    swap34: The open abdomen is a major source of heat loss. | Let's cover every area we can while it's open. | While it runs, we'll keep checking her skin under that cover. | With that covered, I'll keep the forced-air warmer maximized.
+
+######## S14 목표 정상체온 유지 | role=colleague persona=Michelle Ward/Circulating RN / Female/neutral acuity=routine
+   tagline: Let's keep her above 36 degrees the whole case — that's our normothermia target. | brief: 목표 정상체온을 설정하고 수술 내내 유지하세요.
+   keyPhrases: ['Our target is to keep her above 36 degrees.', 'Normothermia lowers infection and bleeding risk.', "Let's maintain active warming to hit that goal."]
+[14.0] Our target is to keep her above 36 degrees.  || 우리 목표는 36도 위로 유지하는 거예요. (18)  tag=목표 체온 icon=star
+     D1: 우리 목표 36도는 보드에 적어 둬요. (16)
+     D2: 우리 목표 36도는 환자마다 같아요. (16)
+     why: Our target is to…로 팀의 목표를 한 문장으로 말해요. above가 아래로 내려가지 않게 하는 하한선이에요.
+     B  Our [score] is to keep her above 36 degrees.
+     B  Our [bill] is to keep her above 36 degrees.
+     B* Our [target] is to keep her above 36 degrees.
+     B  Our [ticket] is to keep her above 36 degrees.
+     chunks: Our target / is to keep her / above / 36 degrees / .   decoy=<on the board>
+       ~0: ON THE BOARD is to keep her above 36 degrees .
+       ~1: Our target ON THE BOARD above 36 degrees .
+       ~2: Our target is to keep her ON THE BOARD 36 degrees .
+       ~3: Our target is to keep her above ON THE BOARD .
+[14.1] Normothermia lowers infection and bleeding risk.  || 정상체온은 감염과 출혈 위험을 낮춰요. (17)  tag=효과 설명 icon=shield
+     D1: 정상체온은 보통 마취 서류에 적어요. (16)
+     D2: 정상체온은 회복실 머무는 시간을 줄여요. (18)
+     why: Normothermia가 주어라 정상체온의 이점을 말해요. infection and bleeding risk로 두 가지 위험을 묶어요.
+     B  Normothermia lowers [allergy] and bleeding risk.
+     B* Normothermia lowers [infection] and bleeding risk.
+     B  Normothermia lowers [anxiety] and bleeding risk.
+     B  Normothermia lowers [stroke] and bleeding risk.
+     chunks: Normothermia lowers / infection / and bleeding risk / .   decoy=<for adults>
+       ~0: FOR ADULTS infection and bleeding risk .
+       ~1: Normothermia lowers FOR ADULTS and bleeding risk .
+       ~2: Normothermia lowers infection FOR ADULTS .
+[14.2] Let's maintain active warming to hit that goal.  || 그 목표를 위해 능동 가온을 유지합시다. (17)  tag=가온 유지 icon=gear
+     D1: 그 목표를 위해 가온기 필터를 점검합시다. (18)
+     D2: 그 목표를 위해 가온 스위치를 살핍시다. (17)
+     why: Let's maintain은 함께 이어 가자는 제안이에요. to hit that goal이 목적을 밝혀요.
+     B* Let's maintain active warming to hit that [goal].
+     B  Let's maintain active warming to hit that [price].
+     B  Let's maintain active warming to hit that [deadline].
+     B  Let's maintain active warming to hit that [reward].
+     chunks: Let's maintain / active warming / to hit that goal / .   decoy=<as planned>
+       ~0: AS PLANNED active warming to hit that goal .
+       ~1: Let's maintain AS PLANNED to hit that goal .
+       ~2: Let's maintain active warming AS PLANNED .
+[14.3] Let's set a target above 36 degrees for every case.  || 모든 수술마다 36도 위로 목표를 설정합시다. (20)  tag=모든 수술 icon=star
+     D1: 모든 수술마다 36도 위로 목표를 써 둡시다. (19)
+     D2: 36도 위로 목표를 칠판에 적읍시다. (16)
+     why: Let's set은 함께 정하자는 제안이에요. for every case가 예외 없이 적용된다는 범위예요.
+     B  Let's [print] a target above 36 degrees for every case.
+     B  Let's [post] a target above 36 degrees for every case.
+     B  Let's [file] a target above 36 degrees for every case.
+     B* Let's [set] a target above 36 degrees for every case.
+     chunks: Let's set / a target / above 36 degrees / for every case / .   decoy=<in advance>
+       ~0: IN ADVANCE a target above 36 degrees for every case .
+       ~1: Let's set IN ADVANCE above 36 degrees for every case .
+       ~2: Let's set a target IN ADVANCE for every case .
+       ~3: Let's set a target above 36 degrees IN ADVANCE .
+[14.4] Staying normothermic lowers her risk of bleeding.  || 정상체온을 유지하면 출혈 위험이 낮아져요. (19)  tag=출혈 위험 icon=shield
+     D1: 정상체온 유지는 입실 전부터 시작돼요. (17)
+     D2: 정상체온을 유지하면 심장 합병증 위험이 낮아져요. (22)
+     why: Staying normothermic이 동명사 주어로 유지 자체를 말해요. lowers her risk로 효과를 알려요.
+     B* Staying normothermic lowers her risk of [bleeding].
+     B  Staying normothermic lowers her risk of [dehydration].
+     B  Staying normothermic lowers her risk of [fatigue].
+     B  Staying normothermic lowers her risk of [pain].
+     chunks: Staying normothermic / lowers her risk / of bleeding / .   decoy=<for her>
+       ~0: FOR HER lowers her risk of bleeding .
+       ~1: Staying normothermic FOR HER of bleeding .
+       ~2: Staying normothermic lowers her risk FOR HER .
+  ORDER ko=목표 체온 4문장 순서 | tag=대화 흐름 | why=이유를 먼저 말하고, 그래서 목표를 정하고, 그 목표를 위해 가온을 유지하고, 켜져 있는 동안 체온으로 확인하는 순서예요.
+    1. Normothermia lowers infection and bleeding risk.  (정상체온은 감염과 출혈 위험을 낮춰요/이유/shield)
+    2. So let's set a target above 36 degrees for every case.  (그러니 모든 수술에 36도 위 목표를 정합시다/목표/star)
+    3. To hit that goal, let's maintain active warming.  (그 목표를 위해 능동 가온을 유지합시다/가온/gear)
+    4. While it's on, I'll watch her temperature so she stays above 36.  (켜져 있는 동안 36도 위에 머무는지 체온을 볼게요/확인/monitor)
+    swap12: So let's set a target above 36 degrees for every case. | Normothermia lowers infection and bleeding risk. | To hit that goal, let's maintain active warming. | While it's on, I'll watch her temperature so she stays above 36.
+    swap23: Normothermia lowers infection and bleeding risk. | To hit that goal, let's maintain active warming. | So let's set a target above 36 degrees for every case. | While it's on, I'll watch her temperature so she stays above 36.
+    swap34: Normothermia lowers infection and bleeding risk. | So let's set a target above 36 degrees for every case. | While it's on, I'll watch her temperature so she stays above 36. | To hit that goal, let's maintain active warming.
+
+######## S15 중증 저체온 응고장애 | role=colleague persona=Jason Webb/Anesthesiologist / Male/worried acuity=critical
+   tagline: She's at 33 degrees and starting to ooze everywhere — hypothermia's hitting her coagulation. | brief: 중증 저체온으로 인한 응고장애를 인지하고 재가온을 강화하세요.
+   keyPhrases: ['Her hypothermia is impairing coagulation.', "Let's aggressively rewarm and warm all products.", "I'll alert the team about the bleeding risk."]
+[15.0] Her hypothermia is impairing coagulation.  || 저체온증이 응고를 손상시키고 있어요. (17)  tag=원인 설명 icon=faceWorried
+     D1: 저체온증이 약물 대사를 늦추고 있어요. (17)
+     D2: 저체온증이 작업 시간에 영향을 줘요. (16)
+     why: Her hypothermia를 주어로 세워 원인을 먼저 짚어요. is impairing이 지금 진행 중인 손상이라는 진행형이에요. 응고장애의 원인 단정은 의사 판단이 앞서요.
+     B  Her hypothermia is impairing [digestion].
+     B* Her hypothermia is impairing [coagulation].
+     B  Her hypothermia is impairing [vision].
+     B  Her hypothermia is impairing [hearing].
+     chunks: Her hypothermia / is impairing / coagulation / .   decoy=<in the field>
+       ~0: IN THE FIELD is impairing coagulation .
+       ~1: Her hypothermia IN THE FIELD coagulation .
+       ~2: Her hypothermia is impairing IN THE FIELD .
+[15.1] Let's aggressively rewarm and warm all products.  || 적극적으로 재가온하고 모든 제제를 데웁시다. (20)  tag=재가온 icon=fire
+     D1: 적극적으로 재가온하는 동안 출혈량을 자주 봅시다. (22)
+     D2: 적극적 재가온에는 장치가 여러 대 필요해요. (19)
+     why: aggressively가 재가온의 강도를 높여요. 장비 적용과 조절은 제조사 사용 설명과 기관 정책을 따르고, 혈액제제는 의사의 판단을 따라요.
+     B  Let's aggressively [rename] and warm all products.
+     B  Let's aggressively [repaint] and warm all products.
+     B* Let's aggressively [rewarm] and warm all products.
+     B  Let's aggressively [retype] and warm all products.
+     chunks: Let's aggressively rewarm / and warm / all products / .   decoy=<in parallel>
+       ~0: IN PARALLEL and warm all products .
+       ~1: Let's aggressively rewarm IN PARALLEL all products .
+       ~2: Let's aggressively rewarm and warm IN PARALLEL .
+[15.2] I'll alert the team about the bleeding risk.  || 출혈 위험을 팀에 알릴게요. (12)  tag=즉시 알림 icon=bell
+     D1: 출혈 위험을 알린 뒤 기록할게요. (14)
+     D2: 출혈 위험이 올라갔어요. (11)
+     why: I'll alert는 내가 알리겠다는 말이에요. about 뒤에 무엇을 알리는지를 붙여 팀이 위험을 바로 알게 해요.
+     B  I'll alert the [ceiling] about the bleeding risk.
+     B  I'll alert the [printer] about the bleeding risk.
+     B* I'll alert the [team] about the bleeding risk.
+     B  I'll alert the [lobby] about the bleeding risk.
+     chunks: I'll alert / the team / about the bleeding risk / .   decoy=<in the room>
+       ~0: IN THE ROOM the team about the bleeding risk .
+       ~1: I'll alert IN THE ROOM about the bleeding risk .
+       ~2: I'll alert the team IN THE ROOM .
+[15.3] Her coagulation is worse now that she's cold.  || 체온이 떨어져서 응고 기능이 더 나빠졌어요. (19)  tag=상태 보고 icon=faceWorried
+     D1: 체온이 떨어져서 맥박도 느려졌어요. (16)
+     D2: 체온이 떨어져서 출혈이 더 늘었어요. (16)
+     why: now that 절이 변화의 이유를 짧게 붙여요. worse가 지금 상태가 나빠졌다는 결과를 알려요.
+     B  Her coagulation is worse now that she's [tired].
+     B* Her coagulation is worse now that she's [cold].
+     B  Her coagulation is worse now that she's [dry].
+     B  Her coagulation is worse now that she's [asleep].
+     chunks: Her coagulation / is worse / now that she's cold / .   decoy=<since noon>
+       ~0: SINCE NOON is worse now that she's cold .
+       ~1: Her coagulation SINCE NOON now that she's cold .
+       ~2: Her coagulation is worse SINCE NOON .
+[15.4] Let's warm all the blood products aggressively.  || 모든 혈액 제제를 적극적으로 데웁시다. (17)  tag=혈액 가온 icon=fire
+     D1: 모든 혈액 제제를 데우면서 양을 기록합시다. (19)
+     D2: 모든 혈액 제제는 라벨이 붙어요. (14)
+     why: Let's warm all은 빠짐없이 데우자는 제안이에요. aggressively를 문장 끝에 붙여 강도를 강조해요.
+     B  Let's warm all the [tubing] products aggressively.
+     B  Let's warm all the [glove] products aggressively.
+     B  Let's warm all the [syringe] products aggressively.
+     B* Let's warm all the [blood] products aggressively.
+     chunks: Let's warm all / the blood products / aggressively / .   decoy=<by itself>
+       ~0: BY ITSELF the blood products aggressively .
+       ~1: Let's warm all BY ITSELF aggressively .
+       ~2: Let's warm all the blood products BY ITSELF .
+  ORDER ko=저체온 출혈 4문장 순서 | tag=대화 흐름 | why=위험을 먼저 팀에 알리고, 알리면서 재가온을 시작하고, 지시된 제제는 가온기를 거치게 하고, 들어가는 동안 체온을 다시 확인해 기록하는 순서예요.
+    1. I'll alert the team about the bleeding risk.  (출혈 위험을 팀에 알릴게요/알림/bell)
+    2. As I make that call, let's rewarm her aggressively.  (그렇게 알리면서 적극적으로 재가온합시다/재가온/fire)
+    3. Any products you order, I'll run through the warmer.  (지시하시는 제제는 모두 가온기를 거칠게요/제제/bulb)
+    4. As those go in, I'll recheck her temperature and chart it.  (그것들이 들어가는 동안 체온을 다시 확인하고 기록할게요/재확인/check)
+    swap12: As I make that call, let's rewarm her aggressively. | I'll alert the team about the bleeding risk. | Any products you order, I'll run through the warmer. | As those go in, I'll recheck her temperature and chart it.
+    swap23: I'll alert the team about the bleeding risk. | Any products you order, I'll run through the warmer. | As I make that call, let's rewarm her aggressively. | As those go in, I'll recheck her temperature and chart it.
+    swap34: I'll alert the team about the bleeding risk. | As I make that call, let's rewarm her aggressively. | As those go in, I'll recheck her temperature and chart it. | Any products you order, I'll run through the warmer.
+
+######## S16 저체온 부정맥 발생 | role=colleague persona=Laura Bennett/Anesthesiologist / Female/worried acuity=critical
+   tagline: Her rhythm's getting irregular as she cools — this could be hypothermia-driven, let's rewarm fast. | brief: 저체온으로 인한 부정맥을 인지하고 즉시 재가온하세요.
+   keyPhrases: ['The arrhythmia may be from her low temperature.', "Let's rewarm aggressively and monitor the rhythm.", 'Keep the crash cart close by.']
+[16.0] The arrhythmia may be from her low temperature.  || 이 부정맥은 낮은 체온 때문일 수 있어요. (17)  tag=원인 가능성 icon=faceWorried
+     D1: 이 부정맥은 파형이 불규칙하게 나와요. (17)
+     D2: 이 부정맥은 아까부터 계속됐어요. (15)
+     why: may be from은 확정하지 않고 가능성으로 말해요. 원인 판단은 의사가 하니 학습자는 단정하지 않는 말투를 익혀요.
+     B* The [arrhythmia] may be from her low temperature.
+     B  The [vibration] may be from her low temperature.
+     B  The [smell] may be from her low temperature.
+     B  The [glare] may be from her low temperature.
+     chunks: The arrhythmia / may be / from her low temperature / .   decoy=<The drape clip>
+       ~0: THE DRAPE CLIP may be from her low temperature .
+       ~1: The arrhythmia THE DRAPE CLIP from her low temperature .
+       ~2: The arrhythmia may be THE DRAPE CLIP .
+[16.1] Let's rewarm aggressively and monitor the rhythm.  || 적극적으로 재가온하고 리듬을 감시합시다. (19)  tag=재가온 감시 icon=monitor
+     D1: 적극적으로 재가온하면서 리듬 변화를 적어 둡시다. (22)
+     D2: 재가온 중에는 혈압도 흔들릴 수 있어요. (17)
+     why: rewarm aggressively와 monitor를 and로 묶어 두 조치를 한 번에 말해요. 처치 방향은 의사의 판단을 따라요.
+     B* Let's rewarm aggressively and monitor the [rhythm].
+     B  Let's rewarm aggressively and monitor the [budget].
+     B  Let's rewarm aggressively and monitor the [schedule].
+     B  Let's rewarm aggressively and monitor the [posture].
+     chunks: Let's rewarm aggressively / and monitor / the rhythm / .   decoy=<by the screen>
+       ~0: BY THE SCREEN and monitor the rhythm .
+       ~1: Let's rewarm aggressively BY THE SCREEN the rhythm .
+       ~2: Let's rewarm aggressively and monitor BY THE SCREEN .
+[16.2] Keep the crash cart close by.  || 응급 카트를 가까이에 둬요. (12)  tag=카트 준비 icon=siren
+     D1: 카트를 옮겨 오면 말해 줘요. (12)
+     D2: 응급 카트는 복도 쪽이에요. (12)
+     why: Keep은 지시를 짧은 명령형으로 말해요. close by는 바로 손이 닿는 가까운 곳이라는 뜻이에요.
+     B  Keep the [mail] cart close by.
+     B  Keep the [food] cart close by.
+     B  Keep the [trash] cart close by.
+     B* Keep the [crash] cart close by.
+     chunks: Keep / the crash cart / close by / .   decoy=<Label>
+       ~0: LABEL the crash cart close by .
+       ~1: Keep LABEL close by .
+       ~2: Keep the crash cart LABEL .
+[16.3] Her low temperature could be causing this arrhythmia.  || 낮은 체온이 이 부정맥을 일으키고 있을 수 있어요. (21)  tag=원인 가능성 icon=faceWorried
+     D1: 낮은 체온에서는 심전도 파형이 달라질 수 있어요. (21)
+     D2: 이 부정맥은 낮은 체온과 함께 나타났어요. (18)
+     why: could be causing은 아직 단정하지 않는 가능성의 틀이에요. 낮은 체온과 부정맥을 원인과 결과로 이어 말해요.
+     B  Her low temperature could be [treating] this arrhythmia.
+     B  Her low temperature could be [hiding] this arrhythmia.
+     B* Her low temperature could be [causing] this arrhythmia.
+     B  Her low temperature could be [ending] this arrhythmia.
+     chunks: Her low temperature / could be causing / this arrhythmia / .   decoy=<again>
+       ~0: AGAIN could be causing this arrhythmia .
+       ~1: Her low temperature AGAIN this arrhythmia .
+       ~2: Her low temperature could be causing AGAIN .
+[16.4] Let's watch the rhythm closely while we rewarm her.  || 재가온하는 동안 리듬을 면밀히 지켜봅시다. (19)  tag=재가온 중 감시 icon=monitor
+     D1: 재가온하는 동안 리듬과 혈압을 함께 지켜봅시다. (21)
+     D2: 재가온하는 동안에도 리듬은 계속 변해요. (18)
+     why: while 절이 재가온하는 동안이라는 때를 붙여요. closely가 지켜보는 강도를 높여요.
+     B  Let's [print] the rhythm closely while we rewarm her.
+     B* Let's [watch] the rhythm closely while we rewarm her.
+     B  Let's [mark] the rhythm closely while we rewarm her.
+     B  Let's [save] the rhythm closely while we rewarm her.
+     chunks: Let's watch / the rhythm / closely / while we rewarm her / .   decoy=<on the strip>
+       ~0: ON THE STRIP the rhythm closely while we rewarm her .
+       ~1: Let's watch ON THE STRIP closely while we rewarm her .
+       ~2: Let's watch the rhythm ON THE STRIP while we rewarm her .
+       ~3: Let's watch the rhythm closely ON THE STRIP .
+  ORDER ko=저체온 부정맥 4문장 순서 | tag=대화 흐름 | why=원인 가능성을 말하고, 그래서 도움을 부르고, 도움이 오는 동안 재가온하며 리듬을 보고, 그 리듬이 바뀔 때에 대비해 카트를 가까이 두는 순서예요.
+    1. Her low temperature could be causing this arrhythmia.  (낮은 체온이 이 부정맥의 원인일 수 있어요/원인/faceWorried)
+    2. Because of that, I'm calling for more hands right now.  (그래서 지금 바로 도움을 요청하고 있어요/도움/bell)
+    3. With help on the way, let's rewarm her aggressively and monitor that rhythm.  (도움이 오는 동안 적극적으로 재가온하고 그 리듬을 감시합시다/재가온/fire)
+    4. While we rewarm, keep the crash cart close in case that rhythm changes.  (재가온하는 동안 그 리듬이 바뀔 경우에 대비해 카트를 가까이 두세요/카트/siren)
+    swap12: Because of that, I'm calling for more hands right now. | Her low temperature could be causing this arrhythmia. | With help on the way, let's rewarm her aggressively and monitor that rhythm. | While we rewarm, keep the crash cart close in case that rhythm changes.
+    swap23: Her low temperature could be causing this arrhythmia. | With help on the way, let's rewarm her aggressively and monitor that rhythm. | Because of that, I'm calling for more hands right now. | While we rewarm, keep the crash cart close in case that rhythm changes.
+    swap34: Her low temperature could be causing this arrhythmia. | Because of that, I'm calling for more hands right now. | While we rewarm, keep the crash cart close in case that rhythm changes. | With help on the way, let's rewarm her aggressively and monitor that rhythm.
+
+######## S17 shivering 산소요구 급증 | role=colleague persona=Kevin Doyle/PACU RN / Male/worried acuity=critical
+   tagline: He's shivering hard now and his oxygen demand is spiking — we need to control this fast. | brief: shivering으로 산소요구가 급증한 환자를 즉시 중재하세요.
+   keyPhrases: ['Shivering is driving his oxygen demand way up.', "Let's actively warm him and consider medication.", 'Increase his oxygen and watch his saturation.']
+[17.0] Shivering is driving his oxygen demand way up.  || 떨림 때문에 산소요구가 급격히 올라가고 있어요. (21)  tag=산소 요구 icon=faceWorried
+     D1: 떨림 때문에 산소포화도 파형이 흔들려요. (18)
+     D2: 떨림 때문에 환자가 많이 힘들어하는 것 같아요. (20)
+     why: Shivering이 주어로 원인을 먼저 말해요. driving…way up이 산소요구가 크게 오르는 정도를 알려요.
+     B  [Snoring] is driving his oxygen demand way up.
+     B  [Yawning] is driving his oxygen demand way up.
+     B* [Shivering] is driving his oxygen demand way up.
+     B  [Blinking] is driving his oxygen demand way up.
+     chunks: Shivering is driving / his oxygen demand / way up / .   decoy=<again>
+       ~0: AGAIN his oxygen demand way up .
+       ~1: Shivering is driving AGAIN way up .
+       ~2: Shivering is driving his oxygen demand AGAIN .
+[17.1] Let's actively warm him and consider medication.  || 적극적으로 데우고 약물도 고려합시다. (17)  tag=가온 약물 icon=bulb
+     D1: 적극적으로 데우고 떨림 정도를 살핍시다. (18)
+     D2: 떨림에 쓰는 약물은 의사가 정해요. (15)
+     why: actively warm이 적극적으로 데운다는 뜻이에요. consider medication은 약을 정하는 의사의 판단에 맡기겠다는 말투예요.
+     B  Let's actively [weigh] him and consider medication.
+     B* Let's actively [warm] him and consider medication.
+     B  Let's actively [shave] him and consider medication.
+     B  Let's actively [tag] him and consider medication.
+     chunks: Let's actively warm him / and consider / medication / .   decoy=<with care>
+       ~0: WITH CARE and consider medication .
+       ~1: Let's actively warm him WITH CARE medication .
+       ~2: Let's actively warm him and consider WITH CARE .
+[17.2] Increase his oxygen and watch his saturation.  || 산소를 늘리고 산소포화도를 지켜보세요. (18)  tag=산소 지시 icon=monitor
+     D1: 산소를 늘리면 산소포화도를 알려 주세요. (18)
+     D2: 산소포화도는 손가락 센서로 재요. (15)
+     why: Increase와 watch를 and로 이어 두 행동을 한 번에 말해요. 산소 조절은 처방과 기관 정책을 따라요.
+     B  Increase his [pillow] and watch his saturation.
+     B  Increase his [badge] and watch his saturation.
+     B  Increase his [cable] and watch his saturation.
+     B* Increase his [oxygen] and watch his saturation.
+     chunks: Increase his oxygen / and watch / his saturation / .   decoy=<on the mask>
+       ~0: ON THE MASK and watch his saturation .
+       ~1: Increase his oxygen ON THE MASK his saturation .
+       ~2: Increase his oxygen and watch ON THE MASK .
+[17.3] He's shivering hard, so his oxygen demand is spiking.  || 심하게 떨어서 산소요구가 급증하고 있어요. (19)  tag=상태 보고 icon=faceWorried
+     D1: 심하게 떨어서 맥박이 빨라지고 있어요. (17)
+     D2: 심하게 떨어서 산소포화도가 흔들려요. (17)
+     why: so가 앞 말을 원인으로 이어 줘요. spiking이 가파르게 치솟는 모양을 그려요.
+     B* He's shivering hard, so his oxygen [demand] is spiking.
+     B  He's shivering hard, so his oxygen [tank] is spiking.
+     B  He's shivering hard, so his oxygen [mask] is spiking.
+     B  He's shivering hard, so his oxygen [valve] is spiking.
+     chunks: He's shivering / hard / , so his oxygen demand / is spiking / .   decoy=<all over>
+       ~0: ALL OVER hard , so his oxygen demand is spiking .
+       ~1: He's shivering ALL OVER , so his oxygen demand is spiking .
+       ~2: He's shivering hard ALL OVER is spiking .
+       ~3: He's shivering hard , so his oxygen demand ALL OVER .
+[17.4] I'll watch his saturation closely and consider medication.  || 산소포화도를 면밀히 지켜보고 약물도 고려할게요. (22)  tag=감시 약물 icon=monitor
+     D1: 산소포화도를 면밀히 지켜보고 체온도 다시 잴게요. (22)
+     D2: 산소포화도 센서 위치를 면밀히 확인할게요. (19)
+     why: closely가 감시의 강도를 높여요. 약물은 처방이 있어야 하니 consider로 열어 두어요.
+     B  I'll watch his saturation closely and consider [samples].
+     B  I'll watch his saturation closely and consider [photos].
+     B  I'll watch his saturation closely and consider [reports].
+     B* I'll watch his saturation closely and consider [medication].
+     chunks: I'll watch / his saturation closely / and consider medication / .   decoy=<at the monitor>
+       ~0: AT THE MONITOR his saturation closely and consider medication .
+       ~1: I'll watch AT THE MONITOR and consider medication .
+       ~2: I'll watch his saturation closely AT THE MONITOR .
+  ORDER ko=떨림 4문장 순서 | tag=대화 흐름 | why=도움을 부르고, 데우고, 산소와 포화도를 보고, 지시가 나오면 다시 평가하는 순서예요. 줄마다 앞 줄을 가리키는 말이 이어져요.
+    1. I'm calling for help — he's shivering hard and his oxygen demand is spiking.  (도움을 부르고 있어요 — 심하게 떨고 산소요구가 치솟아요/도움/bell)
+    2. With help coming, let's actively warm him now.  (도움이 오는 동안 지금 적극적으로 데웁시다/가온/bulb)
+    3. Increase his oxygen and watch his saturation as he warms.  (데우는 동안 산소를 늘리고 포화도를 보세요/산소/monitor)
+    4. Once the orders are in, I'll reassess his shivering and chart it.  (지시가 나오면 떨림을 다시 평가하고 기록할게요/재평가/check)
+    swap12: With help coming, let's actively warm him now. | I'm calling for help — he's shivering hard and his oxygen demand is spiking. | Increase his oxygen and watch his saturation as he warms. | Once the orders are in, I'll reassess his shivering and chart it.
+    swap23: I'm calling for help — he's shivering hard and his oxygen demand is spiking. | Increase his oxygen and watch his saturation as he warms. | With help coming, let's actively warm him now. | Once the orders are in, I'll reassess his shivering and chart it.
+    swap34: I'm calling for help — he's shivering hard and his oxygen demand is spiking. | With help coming, let's actively warm him now. | Once the orders are in, I'll reassess his shivering and chart it. | Increase his oxygen and watch his saturation as he warms.
+
+######## S18 재가온 실패 지속 저하 | role=colleague persona=Steven Price/Anesthesiologist / Male/worried acuity=critical
+   tagline: We've maxed out warming and her temp still won't come up — she keeps dropping. | brief: 재가온에 실패하고 체온이 지속 저하하는 상황에 대응하세요.
+   keyPhrases: ['Despite maximal warming, her temp keeps falling.', "Let's look for an underlying cause.", 'We may need advanced rewarming methods.']
+[18.0] Despite maximal warming, her temp keeps falling.  || 최대한 가온해도 체온이 계속 떨어져요. (17)  tag=상태 보고 icon=faceWorried
+     D1: 최대한 가온해도 체온이 오히려 빨리 떨어져요. (20)
+     D2: 최대한 가온해도 맥박까지 느려져요. (16)
+     why: Despite가 앞의 노력에도 결과가 달라지지 않음을 알려요. keeps falling이 지금도 계속되는 하강이에요.
+     B  Despite [minimal] warming, her temp keeps falling.
+     B* Despite [maximal] warming, her temp keeps falling.
+     B  Despite [partial] warming, her temp keeps falling.
+     B  Despite [gentle] warming, her temp keeps falling.
+     chunks: Despite maximal warming / , her temp / keeps falling / .   decoy=<all night>
+       ~0: ALL NIGHT , her temp keeps falling .
+       ~1: Despite maximal warming ALL NIGHT keeps falling .
+       ~2: Despite maximal warming , her temp ALL NIGHT .
+[18.1] Let's look for an underlying cause.  || 근본 원인을 찾아봅시다. (11)  tag=원인 찾기 icon=magnify
+     D1: 근본 원인을 같이 적어 봅시다. (13)
+     D2: 근본 원인은 아직 몰라요. (11)
+     why: underlying은 겉으로 드러난 것 밑에 있다는 뜻이에요. 원인 감별은 의사가 하고 간호사는 정보를 모아 도와요.
+     B  Let's look for an underlying [drape].
+     B  Let's look for an underlying [supply].
+     B* Let's look for an underlying [cause].
+     B  Let's look for an underlying [shift].
+     chunks: Let's look / for an underlying / cause / .   decoy=<on the left>
+       ~0: ON THE LEFT for an underlying cause .
+       ~1: Let's look ON THE LEFT cause .
+       ~2: Let's look for an underlying ON THE LEFT .
+[18.2] We may need advanced rewarming methods.  || 상급 재가온 방법이 필요할 수 있어요. (16)  tag=상급 재가온 icon=fire
+     D1: 상급 재가온 기구는 별도 카트에 넣어요. (17)
+     D2: 상급 재가온에는 시간이 오래 걸려요. (16)
+     why: We may need는 필요성을 가능성으로 말해요. advanced rewarming 방법의 선택은 의사가 정해요.
+     B* We may need [advanced] rewarming methods.
+     B  We may need [basic] rewarming methods.
+     B  We may need [simple] rewarming methods.
+     B  We may need [routine] rewarming methods.
+     chunks: We may need / advanced rewarming / methods / .   decoy=<from supply>
+       ~0: FROM SUPPLY advanced rewarming methods .
+       ~1: We may need FROM SUPPLY methods .
+       ~2: We may need advanced rewarming FROM SUPPLY .
+[18.3] Despite everything, her temperature keeps falling.  || 이렇게 했는데도 체온이 계속 떨어져요. (17)  tag=상태 보고 icon=faceWorried
+     D1: 이렇게 했는데도 체온이 오히려 빨리 떨어져요. (20)
+     D2: 이렇게 했는데도 혈압까지 떨어져요. (16)
+     why: Despite everything이 지금까지 한 모든 일에도라는 뜻이에요. 앞 문장과 같은 상태를 다른 표현으로 알려요.
+     B  Despite everything, her [paperwork] keeps falling.
+     B* Despite everything, her [temperature] keeps falling.
+     B  Despite everything, her [ranking] keeps falling.
+     B  Despite everything, her [handwriting] keeps falling.
+     chunks: Despite everything / , her temperature / keeps falling / .   decoy=<by now>
+       ~0: BY NOW , her temperature keeps falling .
+       ~1: Despite everything BY NOW keeps falling .
+       ~2: Despite everything , her temperature BY NOW .
+[18.4] We need to find the underlying cause of this.  || 이것의 근본 원인을 찾아야 해요. (14)  tag=원인 찾기 icon=magnify
+     D1: 이것의 근본 원인을 아직 몰라요. (14)
+     D2: 이것의 원인은 여러 가지예요. (13)
+     why: We need to는 해야 할 일을 팀 전체의 일로 말해요. of this가 지금 상황을 가리켜요.
+     B  We need to [fold] the underlying cause of this.
+     B  We need to [paint] the underlying cause of this.
+     B  We need to [show] the underlying cause of this.
+     B* We need to [find] the underlying cause of this.
+     chunks: We need / to find / the underlying cause / of this / .   decoy=<with all>
+       ~0: WITH ALL to find the underlying cause of this .
+       ~1: We need WITH ALL the underlying cause of this .
+       ~2: We need to find WITH ALL of this .
+       ~3: We need to find the underlying cause WITH ALL .
+  ORDER ko=재가온 실패 4문장 순서 | tag=대화 흐름 | why=도움을 부르고, 원인을 찾아야 한다고 말하고, 상급 방법의 가능성을 말하고, 가온을 이어 가며 체온을 확인하는 순서예요.
+    1. Despite maximal warming, her temp keeps falling, so I'm calling for help.  (최대한 가온해도 떨어져서 도움을 요청해요/도움/bell)
+    2. We need to find the underlying cause of this.  (이것의 근본 원인을 찾아야 해요/원인/magnify)
+    3. Whatever we find, we may need advanced rewarming methods.  (무엇이 나오든 상급 재가온이 필요할 수 있어요/상급/fire)
+    4. Either way, I'll keep every warming measure running and recheck her temperature.  (어느 쪽이든 가온을 이어 가며 체온을 다시 볼게요/유지/check)
+    swap12: We need to find the underlying cause of this. | Despite maximal warming, her temp keeps falling, so I'm calling for help. | Whatever we find, we may need advanced rewarming methods. | Either way, I'll keep every warming measure running and recheck her temperature.
+    swap23: Despite maximal warming, her temp keeps falling, so I'm calling for help. | Whatever we find, we may need advanced rewarming methods. | We need to find the underlying cause of this. | Either way, I'll keep every warming measure running and recheck her temperature.
+    swap34: Despite maximal warming, her temp keeps falling, so I'm calling for help. | We need to find the underlying cause of this. | Either way, I'll keep every warming measure running and recheck her temperature. | Whatever we find, we may need advanced rewarming methods.
+
+######## S19 저체온 심정지 위험 | role=colleague persona=Robert Vaughn/Anesthesiologist / Male/worried acuity=critical
+   tagline: She's down to 30 degrees and bradycardic — we're on the edge of a hypothermic arrest. | brief: 저체온으로 인한 심정지 위험에 대비해 즉시 대응하세요.
+   keyPhrases: ["She's at high risk for a hypothermic cardiac arrest.", "Let's rewarm aggressively and prep for a code.", 'Handle her gently — cold hearts are irritable.']
+[19.0] She's at high risk for a hypothermic cardiac arrest.  || 그녀는 저체온성 심정지의 고위험군이에요. (19)  tag=위험 알림 icon=siren
+     D1: 그녀는 저체온성 심정지의 초고위험군이에요. (20)
+     D2: 그녀는 저체온성 서맥도 같이 보여요. (16)
+     why: at high risk for가 위험이 높은 상태라는 틀이에요. 짧은 한 문장으로 팀에 상황의 무게를 알려요.
+     B* She's at high risk for a [hypothermic] cardiac arrest.
+     B  She's at high risk for a [hypertensive] cardiac arrest.
+     B  She's at high risk for a [diabetic] cardiac arrest.
+     B  She's at high risk for a [septic] cardiac arrest.
+     chunks: She's / at high risk / for a hypothermic / cardiac arrest / .   decoy=<for a while>
+       ~0: FOR A WHILE at high risk for a hypothermic cardiac arrest .
+       ~1: She's FOR A WHILE for a hypothermic cardiac arrest .
+       ~2: She's at high risk FOR A WHILE cardiac arrest .
+       ~3: She's at high risk for a hypothermic FOR A WHILE .
+[19.1] Let's rewarm aggressively and prep for a code.  || 적극적으로 재가온하고 코드 상황에 대비합시다. (21)  tag=코드 대비 icon=siren
+     D1: 재가온하고 코드에 대비했으면 시각을 적읍시다. (21)
+     D2: 코드 상황에는 응급 카트와 제세동기가 필요해요. (21)
+     why: prep for a code는 코드 상황에 대비한다는 구어 표현이에요. 처치 방향은 의사의 판단을 따라요.
+     B  Let's rewarm aggressively and prep for a [party].
+     B  Let's rewarm aggressively and prep for a [photo].
+     B* Let's rewarm aggressively and prep for a [code].
+     B  Let's rewarm aggressively and prep for a [tour].
+     chunks: Let's rewarm aggressively / and prep / for a code / .   decoy=<in the lab>
+       ~0: IN THE LAB and prep for a code .
+       ~1: Let's rewarm aggressively IN THE LAB for a code .
+       ~2: Let's rewarm aggressively and prep IN THE LAB .
+[19.2] Handle her gently — cold hearts are irritable.  || 부드럽게 다뤄주세요 — 차가운 심장은 과민해요. (21)  tag=조심 취급 icon=shield
+     D1: 부드럽게 다뤄주세요 — 차가운 피부는 약해요. (20)
+     D2: 부드럽게 다뤄주세요 — 차가운 손은 감각이 둔해요. (22)
+     why: Handle…gently는 부드럽게 다뤄 달라는 요청이에요. 대시 뒤가 그렇게 해야 하는 이유예요.
+     B  Handle her gently — [warm] hearts are irritable.
+     B  Handle her gently — [young] hearts are irritable.
+     B* Handle her gently — [cold] hearts are irritable.
+     B  Handle her gently — [strong] hearts are irritable.
+     chunks: Handle her / gently / — cold hearts are irritable / .   decoy=<with both hands>
+       ~0: WITH BOTH HANDS gently — cold hearts are irritable .
+       ~1: Handle her WITH BOTH HANDS — cold hearts are irritable .
+       ~2: Handle her gently WITH BOTH HANDS .
+[19.3] Cold hearts can go into arrest more easily.  || 차가운 심장은 더 쉽게 정지될 수 있어요. (17)  tag=위험 설명 icon=faceWorried
+     D1: 차가운 심장은 박동이 느려질 수 있어요. (17)
+     D2: 차가운 심장은 약물에 반응이 느려요. (16)
+     why: Cold hearts를 주어로 세워 원인을 먼저 말해요. more easily가 정도를 비교로 보여 줘요.
+     B  Cold [hands] can go into arrest more easily.
+     B* Cold [hearts] can go into arrest more easily.
+     B  Cold [feet] can go into arrest more easily.
+     B  Cold [ears] can go into arrest more easily.
+     chunks: Cold hearts / can go into arrest / more easily / .   decoy=<than before>
+       ~0: THAN BEFORE can go into arrest more easily .
+       ~1: Cold hearts THAN BEFORE more easily .
+       ~2: Cold hearts can go into arrest THAN BEFORE .
+[19.4] Let's prep the code cart just in case.  || 혹시 모르니 코드 카트를 준비합시다. (16)  tag=코드 카트 icon=siren
+     D1: 코드 카트를 준비하면 위치를 알려 주세요. (18)
+     D2: 코드 카트에는 제세동기도 들어가요. (16)
+     why: Let's prep은 함께 준비하자는 제안이에요. just in case가 일어나지 않을 수도 있지만 대비한다는 어조예요.
+     B* Let's prep the code [cart] just in case.
+     B  Let's prep the code [bed] just in case.
+     B  Let's prep the code [desk] just in case.
+     B  Let's prep the code [door] just in case.
+     chunks: Let's prep / the code cart / just in case / .   decoy=<with supplies>
+       ~0: WITH SUPPLIES the code cart just in case .
+       ~1: Let's prep WITH SUPPLIES just in case .
+       ~2: Let's prep the code cart WITH SUPPLIES .
+  ORDER ko=저체온 심정지 위험 4문장 순서 | tag=대화 흐름 | why=도움을 부르고, 재가온과 코드 대비를 하고, 카트를 침상 옆에 두고, 다루는 동안 조심하는 순서예요.
+    1. I'm calling for help now — she's at high risk for a hypothermic arrest.  (지금 도움을 부르고 있어요 — 저체온성 심정지 위험이 높아요/도움/bell)
+    2. Given that risk, let's rewarm aggressively and prep for a code.  (그 위험을 생각해 적극적으로 재가온하고 코드에 대비합시다/대비/siren)
+    3. To prep, let's bring the code cart next to the bed.  (대비하려고 코드 카트를 침상 옆에 둡시다/카트/siren)
+    4. As we do all that, handle her gently — cold hearts are irritable.  (그동안 부드럽게 다뤄주세요 — 차가운 심장은 과민해요/조심/shield)
+    swap12: Given that risk, let's rewarm aggressively and prep for a code. | I'm calling for help now — she's at high risk for a hypothermic arrest. | To prep, let's bring the code cart next to the bed. | As we do all that, handle her gently — cold hearts are irritable.
+    swap23: I'm calling for help now — she's at high risk for a hypothermic arrest. | To prep, let's bring the code cart next to the bed. | Given that risk, let's rewarm aggressively and prep for a code. | As we do all that, handle her gently — cold hearts are irritable.
+    swap34: I'm calling for help now — she's at high risk for a hypothermic arrest. | Given that risk, let's rewarm aggressively and prep for a code. | As we do all that, handle her gently — cold hearts are irritable. | To prep, let's bring the code cart next to the bed.
+
+######## S20 과가온 고체온 대응 | role=colleague persona=Julie Nash/Circulating RN / Female/worried acuity=urgent
+   tagline: We overdid the warming — she's up to 38.5 now, so let's back off and cool her down. | brief: 과도한 가온으로 인한 고체온을 인지하고 조정하세요.
+   keyPhrases: ["We've overshot — her temp is climbing too high.", "Let's reduce the active warming now.", "I'll monitor for any signs of overheating."]
+[20.0] We've overshot — her temp is climbing too high.  || 너무 과했어요 — 체온이 너무 높이 오르고 있어요. (21)  tag=과가온 보고 icon=faceWorried
+     D1: 너무 과했어요 — 체온이 빠르게 오르고 있어요. (20)
+     D2: 너무 과했어요 — 체온이 한 시간째 오르고 있어요. (21)
+     why: overshot은 목표를 지나쳤다는 뜻이에요. 대시 뒤에 지금 상태를 붙여 무슨 일인지 알려요.
+     B  We've [undershot] — her temp is climbing too high.
+     B  We've [overheard] — her temp is climbing too high.
+     B  We've [overbooked] — her temp is climbing too high.
+     B* We've [overshot] — her temp is climbing too high.
+     chunks: We've overshot / — her temp / is climbing / too high / .   decoy=<again>
+       ~0: AGAIN — her temp is climbing too high .
+       ~1: We've overshot AGAIN is climbing too high .
+       ~2: We've overshot — her temp AGAIN too high .
+       ~3: We've overshot — her temp is climbing AGAIN .
+[20.1] Let's reduce the active warming now.  || 지금 능동 가온을 줄입시다. (12)  tag=가온 줄이기 icon=gear
+     D1: 가온을 줄인 뒤 다시 잽시다. (12)
+     D2: 능동 가온은 대개 온풍기를 써요. (14)
+     why: Let's reduce는 함께 줄이자는 제안이에요. 가온을 더하는 장면과 반대로 이번에는 줄이는 쪽이에요.
+     B  Let's [repaint] the active warming now.
+     B  Let's [rinse] the active warming now.
+     B* Let's [reduce] the active warming now.
+     B  Let's [rehearse] the active warming now.
+     chunks: Let's reduce / the active warming / now / .   decoy=<the room lights>
+       ~0: THE ROOM LIGHTS the active warming now .
+       ~1: Let's reduce THE ROOM LIGHTS now .
+       ~2: Let's reduce the active warming THE ROOM LIGHTS .
+[20.2] I'll monitor for any signs of overheating.  || 과열 징후가 있는지 감시할게요. (14)  tag=과열 감시 icon=monitor
+     D1: 과열 징후가 보이면 바로 알릴게요. (15)
+     D2: 과열 징후는 화면에 보여요. (12)
+     why: monitor for any signs of는 징후가 있는지 지켜본다는 틀이에요. overheating이 지켜볼 대상이에요.
+     B  I'll monitor for any [sounds] of overheating.
+     B  I'll monitor for any [smells] of overheating.
+     B  I'll monitor for any [sizes] of overheating.
+     B* I'll monitor for any [signs] of overheating.
+     chunks: I'll monitor / for any signs / of overheating / .   decoy=<from here>
+       ~0: FROM HERE for any signs of overheating .
+       ~1: I'll monitor FROM HERE of overheating .
+       ~2: I'll monitor for any signs FROM HERE .
+[20.3] Her temperature is way too high now, so let's back off.  || 체온이 지금 너무 높으니 물러섭시다. (16)  tag=상태 보고 icon=faceWorried
+     D1: 체온이 아까부터 너무 높으니 물러섭시다. (18)
+     D2: 체온이 지금 차트에서 너무 높아요. (15)
+     why: way too high가 너무 높음을 강하게 말해요. so let's back off로 그래서 물러서자고 이어요.
+     B  Her temperature is way too high [later], so let's back off.
+     B* Her temperature is way too high [now], so let's back off.
+     B  Her temperature is way too high [soon], so let's back off.
+     B  Her temperature is way too high [today], so let's back off.
+     chunks: Her temperature / is way too high / now / , so let's back off / .   decoy=<for sure>
+       ~0: FOR SURE is way too high now , so let's back off .
+       ~1: Her temperature FOR SURE now , so let's back off .
+       ~2: Her temperature is way too high FOR SURE , so let's back off .
+       ~3: Her temperature is way too high now FOR SURE .
+[20.4] Let's watch for any signs she's climbing too high again.  || 다시 너무 높이 오르는 징후가 있는지 지켜봅시다. (21)  tag=재상승 감시 icon=monitor
+     D1: 다시 너무 높이 오르는 징후가 보이면 알려 주세요. (21)
+     D2: 다시 너무 높이 오르는 징후는 피부에도 나타나요. (21)
+     why: Let's watch for는 함께 지켜보자는 제안이에요. again이 다시 일어날 수 있다는 점을 알려요.
+     B* Let's watch for any signs she's climbing too high [again].
+     B  Let's watch for any signs she's climbing too high [once].
+     B  Let's watch for any signs she's climbing too high [twice].
+     B  Let's watch for any signs she's climbing too high [soon].
+     chunks: Let's watch / for any signs / she's climbing too high / again / .   decoy=<at hand>
+       ~0: AT HAND for any signs she's climbing too high again .
+       ~1: Let's watch AT HAND she's climbing too high again .
+       ~2: Let's watch for any signs AT HAND again .
+       ~3: Let's watch for any signs she's climbing too high AT HAND .
+  ORDER ko=과가온 4문장 순서 | tag=대화 흐름 | why=상태를 알리고, 팀에 알리면서 가온을 줄이고, 그 뒤 징후를 감시하는 순서예요. 줄마다 앞 줄을 가리키는 말이 이어져요.
+    1. We've overshot — her temp is climbing too high.  (너무 과했어요 — 체온이 너무 높이 올라요/보고/faceWorried)
+    2. I'm flagging it to the team right now.  (지금 바로 팀에 알리고 있어요/알림/bell)
+    3. As I tell them, let's reduce the active warming now.  (그렇게 알리면서 지금 능동 가온을 줄입시다/줄이기/gear)
+    4. After that, I'll monitor for any signs of overheating and chart it.  (그 뒤 과열 징후를 감시하고 기록할게요/감시/monitor)
+    swap12: I'm flagging it to the team right now. | We've overshot — her temp is climbing too high. | As I tell them, let's reduce the active warming now. | After that, I'll monitor for any signs of overheating and chart it.
+    swap23: We've overshot — her temp is climbing too high. | As I tell them, let's reduce the active warming now. | I'm flagging it to the team right now. | After that, I'll monitor for any signs of overheating and chart it.
+    swap34: We've overshot — her temp is climbing too high. | I'm flagging it to the team right now. | After that, I'll monitor for any signs of overheating and chart it. | As I tell them, let's reduce the active warming now.

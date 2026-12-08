@@ -1,0 +1,210 @@
+theme: or-hypothermia
+changes:
+- kind: word-remove
+  id: w-now
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-room
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-patient
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-body
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-minute
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-come
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-up
+  why: 너무 쉬움 — 기초 부사
+- kind: word-remove
+  id: w-have
+  why: 너무 쉬움 — 기초 동사
+- kind: word
+  id: w-temperature
+  fields:
+  - ko
+  why: 문장이 room·fluid temperature까지 쓰여 체온만으로는 맞지 않고, temp(체온 약칭)와 뜻이 같아 가른다
+- kind: word
+  id: w-begin
+  fields:
+  - ko
+  why: start(시작)와 뜻이 같아 듣고 뜻 고르기에서 정답이 둘이 되므로 가른다
+- kind: word
+  id: w-actively
+  fields:
+  - ko
+  why: aggressively(적극적으로)와 뜻이 같아 가른다
+- kind: word
+  id: w-area
+  fields:
+  - ko
+  why: site(부위)와 뜻이 같아 가른다
+- kind: word
+  id: w-source
+  fields:
+  - ko
+  why: cause(원인)와 뜻이 같아 가른다
+- kind: word
+  id: w-setup
+  fields:
+  - ko
+  why: prep(준비하다)과 뜻이 같아 가른다
+- kind: word
+  id: w-prep
+  fields:
+  - ko
+  why: setup(준비하다)과 뜻이 같아 가른다
+- kind: word
+  id: w-maintain
+  fields:
+  - ko
+  why: keep(유지하다)과 뜻이 같아 가른다
+- kind: sentence
+  situation: 중심 체온 지속 감시
+  index: 3
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-now'
+- kind: sentence
+  situation: 가온 담요 적용
+  index: 0
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-now'
+- kind: sentence
+  situation: 가온 담요 적용
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-up'
+- kind: sentence
+  situation: 가온 담요 적용
+  index: 3
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-body'
+- kind: sentence
+  situation: 가온 수액 적용
+  index: 2
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-now'
+- kind: sentence
+  situation: 실내 온도 조정
+  index: 0
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-room'
+- kind: sentence
+  situation: 실내 온도 조정
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-room, w-patient'
+- kind: sentence
+  situation: 실내 온도 조정
+  index: 5
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-room'
+- kind: sentence
+  situation: 노출 최소화
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-body'
+- kind: sentence
+  situation: 입실 기저 체온 확인
+  index: 3
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-now'
+- kind: sentence
+  situation: 입실 기저 체온 확인
+  index: 4
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-come'
+- kind: sentence
+  situation: 장시간 수술 저체온 위험
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-have'
+- kind: sentence
+  situation: 장시간 수술 저체온 위험
+  index: 2
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-minute'
+- kind: sentence
+  situation: 세척액 가온
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-body'
+- kind: sentence
+  situation: 소아 저체온 취약
+  index: 0
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-body'
+- kind: sentence
+  situation: 소아 저체온 취약
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-room'
+- kind: sentence
+  situation: 노인 열손실 대비
+  index: 0
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-patient'
+- kind: sentence
+  situation: 노인 열손실 대비
+  index: 4
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-patient'
+- kind: sentence
+  situation: 체온 하강 추세 보고
+  index: 2
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-minute'
+- kind: sentence
+  situation: 체온 하강 추세 보고
+  index: 4
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-now'
+- kind: sentence
+  situation: 개복 노출 열손실
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-room'
+- kind: sentence
+  situation: shivering 산소요구 급증
+  index: 0
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-up'
+- kind: sentence
+  situation: 과가온 고체온 대응
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-now'
+- kind: sentence
+  situation: 과가온 고체온 대응
+  index: 3
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-now'

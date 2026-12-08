@@ -1,0 +1,27 @@
+  note slider 3 example != scale[answerAt]: Could we raise the room temperature a bit before she comes i | Could we raise the room temperature a bit?
+  slider 3 'Could we raise the room temperature a bit?' top 0.86 ('3.0', "Let's raise the room temperature a bit.")
+  slider 3 "Let's crank the heat way up for her." top 0.57 ('3.3', "Let's check the temperature before she comes in.")
+  slider 3 'Turn the thermostat all the way up and leave it.' top 0.72 ('swap', "I'll turn the thermostat way up and walk away.")
+  slider 10 'Should we maybe warm the blood at some point?' top 0.48 ('10.0', "Let's warm all the blood products.")
+  slider 10 "I'm running the blood through the warmer now." top 0.84 ('10.3', "Let's run the blood through the warmer too.")
+  slider 10 "Nobody hangs a unit unless I've warmed it myself." top 0.42 ('ctx', "I'll run the blood through the warmer before it goes in.")
+  slider 2 'This bag has to go through the warmer first.' top 0.65 ('ctx', "Let's run the IV fluids through the warmer first.")
+  slider 13 'We need to cover her up right now.' top 0.45 ('ctx', "Let's cover the exposed areas we can.")
+  slider 12 'Can we pre-warm her before induction?' top 0.76 ('ctx', "I'll have her pre-warmed before induction.")
+  slider 20 'Who left the warming on this high? Turn it down.' top 0.48 ('20.1', "Let's reduce the active warming now.")
+  ALT 5.3 vs wrong: 0.65 ('swap', "Your temperature is normal, so you shouldn't feel cold.")
+  ALT 9.2 vs wrong: 0.54 ('slider', "Let's plan on pre-warming him before induction.")
+  ALT 17.4 vs wrong: 0.42 ('swap', "I'll give him a muscle relaxant right now.")
+  ALT 5.2 vs wrong: 0.34 ('slider', "I promise you won't feel cold again today.")
+  ALT 12.2 vs wrong: 0.55 ('swap', "I'll warm her only if the monitor shows a drop.")
+  ALT 15.0 vs wrong: 0.46 ('ctxBAD', "She's cold, and hypothermic coagulopathy is causing diffuse oozing.")
+  ALT 19.2 vs wrong: 0.48 ('swap', "I'll give her atropine myself to speed up her heart rate.")
+  cue w-surgery v45 [] stem False en False
+  cue w-normothermic v45 [] stem False en False
+FAIL 0
+
+## 2차 수정 확인
+  S1 V5 True V8 4 >= 4 V9 [] words []
+  S1 vs wrong5 [(0.59, "Your temperature is normal, so you shouldn't feel cold."), (0.31, "Honey, don't worry, you'll be warm as toast."), (0.58, "Your temperature is fine, so you'll stay warm all day."), (0.2, "I promise you won't feel cold again today.")]
+  slider example==answer 전부: True
+FAIL2 0

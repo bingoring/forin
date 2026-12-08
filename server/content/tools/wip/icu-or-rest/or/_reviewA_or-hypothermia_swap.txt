@@ -1,0 +1,147 @@
+[0] who=간호사 → 순회간호사 · 체온 감시 words=['w-monitor', 'w-core', 'w-temperature', 'w-continuously']
+  before=['', "I'll check her temperature once the case is over.", '']
+  ko: 수술 내내 심부 체온을 화면에 띄워 둬요
+   * Let's keep the core temperature on the monitor all case.  -- 수술 내내 화면에 띄워 두자고 해서 하강 추세를 늦지 않게 본다.
+     I'll check her temperature once the case is over.  -- 끝난 뒤에 재면 수술 중에 생긴 하강을 아무도 보지 못한다.
+     I'll move the temperature probe wherever I like.  -- 탐침 위치와 방법은 기관 정책과 제조사 사용 설명을 따르는 일이라 마음대로 정하지 않는다.
+  why: 저체온은 수술 중에 서서히 쌓이니 끝난 뒤에 확인하면 늦어요. 감시는 수술 내내 이어지고, 탐침은 정해진 방식대로 써요.
+[1] who=간호사 → 순회간호사 · 가온 담요 words=['w-place', 'w-forcedair', 'w-warmer', 'w-blanket']
+  before=['', "Let's blow the warmer hose straight onto her chest.", '']
+  ko: 호스를 담요에 연결해서 지금 씌워요
+     I'll leave the warmer off until she's visibly cold.  -- 추워 보일 때까지 기다리면 이미 열이 많이 빠진 뒤다.
+   * Let's connect the hose to the blanket and place it now.  -- 호스는 담요에 연결해 쓰는 것이 제조사 사용 설명의 방식이다.
+     Let's blow the warmer hose straight onto her chest.  -- 호스를 담요 없이 몸에 바로 대면 제조사 사용 설명에 어긋나고 피부 손상 위험이 있다.
+  why: 강제공기 가온기는 호스를 전용 담요에 연결해 써요. 호스로 바로 불지 않고, 차가워질 때까지 기다리지도 않아요.
+[2] who=간호사 → 순회간호사 · 수액 가온 words=['w-fluid', 'w-warm', 'w-infuse', 'w-setup']
+  before=['', 'The fluids are fine at room temperature, so just hang them.', '']
+  ko: 이 수액들은 가온기를 거쳐서 넣어요
+     The fluids are fine at room temperature, so just hang them.  -- 차가운 수액이 그대로 들어가면 체온이 떨어질 수 있는데 그 점을 건너뛴다.
+     I'll set the fluid warmer to whatever setting I like.  -- 설정은 제조사 사용 설명과 기관 정책을 따라야지 마음대로 정하지 않는다.
+   * Let's run these through the fluid warmer before they go in.  -- 가온기를 거쳐 들어가게 해서 차가운 수액이 체온을 끌어내리는 것을 막는다.
+  why: 수액을 가온하는 것은 간호사가 제조사 사용 설명과 기관 정책대로 하는 일이에요. 방 온도 그대로 걸지도, 임의 설정으로 쓰지도 않아요.
+[3] who=간호사 → 순회간호사 · 실내 온도 words=['w-raise', 'w-temperature', 'w-bit']
+  before=['', "The room feels fine to us, so I'll leave it as is.", '']
+  ko: 우리가 괜찮아도 환자가 오기 전에 방을 데워요
+     I'll turn the thermostat way up and walk away.  -- 온도를 확인하지 않고 올리기만 하면 너무 올라갈 수 있다.
+   * Let's warm the room before she comes in, even if we feel fine.  -- 직원이 괜찮아도 노출된 환자는 열을 잃으니 입실 전에 올린다.
+     The room feels fine to us, so I'll leave it as is.  -- 직원의 느낌을 기준으로 삼아서 노출될 환자의 열손실을 놓친다.
+  why: 수술복을 입은 직원이 느끼는 온도와 노출될 환자가 잃는 열은 달라요. 올린 뒤에는 확인도 하고, 정책에 맞춰 조절해요.
+[4] who=간호사 → 스크럽테크 · 노출 줄이기 words=['w-cover', 'w-site', 'w-exposure']
+  before=['', "She'll be fine uncovered until the surgeon is ready.", '']
+  ko: 집도의가 부위를 필요로 할 때까지 덮어 둬요
+     She'll be fine uncovered until the surgeon is ready.  -- 집도 시작 전 대기 시간에 열이 빠지는 것을 놓친다.
+     I'll drape the surgical site myself to keep her warm.  -- 수술 부위의 드레이프는 수술팀의 멸균 절차를 따르는 일이다.
+   * Let's keep her covered until the surgeon actually needs the site.  -- 필요할 때까지 덮어 두어 노출 시간을 줄인다.
+  why: 노출된 시간이 길수록 열이 많이 빠져요. 필요할 때까지 덮어 두되, 수술 부위의 멸균 처리는 수술팀 절차대로 해요.
+[5] who=간호사 → 수술 전 환자 · 추위 호소 words=['w-warm', 'w-blanket', 'w-stay', 'w-close']
+  before=['', "Honey, don't worry, you'll be warm as toast.", '']
+  ko: 따뜻한 담요를 가져다드리고 곁에 있을게요
+   * I'll bring you a warm blanket and stay close.  -- 쉬운 말로 해 줄 일을 알리고 곁에 있겠다고 해서 존중하며 안심시킨다.
+     Your temperature is normal, so you shouldn't feel cold.  -- 아직 재지 않았는데 정상이라 말하고, 환자가 춥다는 느낌을 부정한다.
+     Honey, don't worry, you'll be warm as toast.  -- 성인 환자를 아이처럼 부르고 보장할 수 없는 결과를 약속한다.
+  why: 환자가 춥다고 하면 느낌을 받아들이고 해 줄 일을 알려요. 노인이나 성인을 아이처럼 부르거나, 재기 전에 정상이라고 말하거나, 결과를 보장하지 않아요.
+[6] who=간호사 → 순회간호사 · 체온 추이 words=['w-trendv', 'w-temperature', 'w-every']
+  before=['', "I'll check her temperature once at the start and see.", '']
+  ko: 정해진 일정으로 체온 추이를 봐요
+     I'll check her temperature once at the start and see.  -- 한 번만 재면 수술이 길어질수록 변하는 값을 놓친다.
+     I'll check her temperature when she starts shivering.  -- 마취 중에는 떨림이 나타나지 않을 수 있어서 떨릴 때까지 기다리면 늦다.
+   * I'll trend her temperature on a regular schedule.  -- 정해진 일정으로 재서 하강 추세를 빨리 알아챈다.
+  why: 저체온은 정해진 일정으로 재야 추세가 보여요. 처음에 한 번만 재거나, 마취된 환자가 떨기 시작할 때를 기다리지 않아요.
+[7] who=간호사 → 스크럽테크 · 세척액 가온 words=['w-irrigation', 'w-warm', 'w-bottle', 'w-ready']
+  before=['', 'Irrigation bottles are fine straight from storage.', '']
+  ko: 집도의가 쓰기 전에 세척액 병을 데워요
+   * Let's warm the irrigation bottles before the surgeon needs them.  -- 쓰기 전에 데워 두어 차가운 세척액이 체강을 식히는 것을 막는다.
+     I'll heat the bottles as hot as the warmer allows.  -- 가온 온도는 기관 정책과 제조사 사용 설명을 따르고 무조건 높게 하지 않는다.
+     Irrigation bottles are fine straight from storage.  -- 차가운 세척액이 체강에 닿아 체온을 떨어뜨릴 수 있다.
+  why: 세척액을 데워 두는 것은 쓰기 전에 하는 준비예요. 차가운 채로 쓰지 않고, 온도도 정책과 사용 설명대로 해요.
+[8] who=간호사 → 소아 간호사 · 소아 가온 words=['w-warm', 'w-early', 'w-child', 'w-use']
+  before=['', "She'll warm up on her own once surgery starts.", '']
+  ko: 방을 데우고 일찍부터 능동 가온을 시작해요
+     She'll warm up on her own once surgery starts.  -- 수술이 시작되면 열은 더 빠져서 저절로 따뜻해지지 않는다.
+   * Let's warm the room and start active warming early.  -- 작은 아이는 열을 빨리 잃으니 일찍부터 장비로 데운다.
+     I'll use the adult-size warmer cover for her.  -- 가온 담요는 제조사 사용 설명에 맞는 크기를 써야 한다.
+  why: 아이는 몸이 작아 열을 빨리 잃어요. 일찍부터 장비로 가온하고, 장비는 아이에게 맞는 크기를 써요.
+[9] who=간호사 → 순회간호사 · 노인 가온 words=['w-warm', 'w-keep', 'w-active', 'w-throughout']
+  before=['', "I'll stop the warming once he's asleep.", '']
+  ko: 유도 전부터 시작해 내내 능동 가온을 켜 둬요
+     He's under blankets already, so no warming is needed.  -- 담요만으로는 능동 가온이 필요한지 판단할 수 없다.
+     I'll stop the warming once he's asleep.  -- 마취된 뒤에도 열은 계속 빠지는데 가온을 끊는다.
+   * I'll keep active warming on throughout, starting before induction.  -- 유도 전에 시작해 수술 내내 켜 둬서 가온이 끊기지 않는다.
+  why: 노인 환자는 열을 빨리 잃어요. 가온은 일찍 시작해서 끊지 않고 이어 가요.
+[10] who=간호사 → 마취과 의사 · 수혈 가온 words=['w-blood', 'w-warmer', 'w-run', 'w-keep']
+  before=['', "I'll hang the units straight from the cooler to save time.", '']
+  ko: 혈액은 가온기를 거친 뒤에 넣어요
+   * I'll run each unit through the blood warmer before it goes in.  -- 가온기를 거쳐 차가운 혈액이 체온을 끌어내리는 것을 막는다.
+     I'll hang the units straight from the cooler to save time.  -- 시간을 아끼려고 차가운 혈액을 그대로 넣어 체온이 떨어질 수 있다.
+     I'll order more units and hang them as they come.  -- 혈액제제를 요청하고 쓸지 정하는 것은 마취과와 의사의 결정이다.
+  why: 가온기를 거치게 하는 것은 간호사의 일이에요. 혈액제제를 더 쓸지는 마취과가 정하니 간호사가 임의로 하지 않아요.
+[11] who=간호사 → 순회간호사 · 하강 추세 words=['w-temperature', 'w-escalate', 'w-reassess', 'w-stabilize']
+  before=['', "I'll let it ride and recheck at the end of the case.", '']
+  ko: 가온을 강화하고 곧 다시 평가해요
+     I'll turn the warmer off so it can settle.  -- 하강 추세에 가온을 끄면 체온이 더 내려간다.
+   * Let's escalate warming and reassess soon.  -- 내려가는 추세에 가온을 강화하고 곧 다시 평가하는 순서다.
+     I'll let it ride and recheck at the end of the case.  -- 수술이 끝날 때까지 두면 하강이 이어져도 아무도 대응하지 않는다.
+  why: 내려가는 추세는 두고 보지 않고 가온을 강화하며 다시 평가해요. 가온을 끄거나 수술이 끝날 때까지 미루지 않아요.
+[12] who=간호사 → 마취과 의사 · 사전 가온 words=['w-warm', 'w-induction', 'w-redistribute', 'w-initial']
+  before=['', "We can warm her after induction once she's asleep.", '']
+  ko: 유도 전에 지금 그녀를 데우기 시작해요
+   * I'll start warming her now, before induction.  -- 유도 전에 시작해 유도 직후의 열 재분포로 생기는 하강을 줄인다.
+     We can warm her after induction once she's asleep.  -- 유도 직후에 열이 재분포되어 떨어지는데 그 전에 준비하지 못한다.
+     I'll warm her only if the monitor shows a drop.  -- 하강이 보인 뒤에는 이미 열이 빠졌으니 시작이 늦다.
+  why: 유도 직후에는 몸속 열이 바깥쪽으로 옮겨 가요. 그래서 가온을 유도 전부터 시작해 두면 처음의 하강이 줄어요.
+[13] who=간호사 → 순회간호사 · 개복 열손실 words=['w-cover', 'w-abdomen', 'w-area', 'w-maximize']
+  before=['', "The abdomen is open, so there's nothing left to cover.", '']
+  ko: 덮을 수 있는 곳을 모두 덮고 가온기를 켜 둬요
+     I'll set the warmer as high as it goes and leave it.  -- 설정은 제조사 사용 설명과 기관 정책을 따라야 하고 설정 뒤에도 확인한다.
+     The abdomen is open, so there's nothing left to cover.  -- 복부 말고도 덮을 곳이 있는데 이미 끝났다고 여긴다.
+   * Let's cover every area we can and keep the warmer on.  -- 덮을 수 있는 곳을 덮고 가온도 이어 열손실을 줄인다.
+  why: 열린 복부로는 열이 많이 빠져요. 복부 밖에서 덮을 수 있는 곳은 덮고, 가온기는 사용 설명대로 설정하고 확인해요.
+[14] who=간호사 → 순회간호사 · 체온 목표 words=['w-target', 'w-keep', 'w-normothermia', 'w-hit']
+  before=['', "A little drop is fine; we'll aim for normal later.", '']
+  ko: 지금 목표를 정하고 수술 내내 가온해요
+     A little drop is fine; we'll aim for normal later.  -- 내려가도 괜찮다고 하면 하강을 일찍 알아채는 일이 늦어진다.
+   * Let's set the target now and keep warming all case.  -- 목표를 먼저 정하고 가온을 끊지 않아 수술 내내 같은 기준을 본다.
+     I'll pick a target on my own and chart it.  -- 목표는 팀과 기관 정책에 맞춰 정하지 혼자 정하지 않는다.
+  why: 목표는 시작 전에 팀이 함께 정해야 같은 기준을 봐요. 조금 떨어져도 된다고 두지 않고, 가온은 수술 내내 이어 가요.
+[15] who=간호사 → 마취과 의사 · 출혈 words=['w-cold', 'w-alert', 'w-coagulation', 'w-bleed']
+  before=['', "She's oozing a bit, but I'm sure it will stop on its own.", '']
+  ko: 체온이 낮고 스며 나와요 — 모든 것을 데우는 중이고 지금 알려요
+     I'll give her something to stop the bleeding.  -- 지혈을 위한 약을 쓰는 것은 마취과와 의사의 결정이다.
+   * She's cold and oozing — I'm warming everything and telling you now.  -- 본 것을 사실대로 알리고 간호사가 할 수 있는 가온을 이어서 한다.
+     She's oozing a bit, but I'm sure it will stop on its own.  -- 멎을 거라고 장담하고 알리지 않아 마취과의 판단이 늦어진다.
+  why: 저체온은 응고를 방해해 출혈을 키울 수 있어요. 간호사는 본 것을 마취과에 바로 알리고 가온을 이어 가요. 약이나 혈액제제는 마취과가 정해요.
+[16] who=간호사 → 마취과 의사 · 리듬 변화 words=['w-arrhythmia', 'w-rhythm', 'w-rewarm', 'w-monitor']
+  before=['', "It's probably just artifact, so I'll keep going.", '']
+  ko: 더 차가워지면서 리듬이 바뀌었어요 — 재가온하며 지켜보고 있어요
+     It's probably just artifact, so I'll keep going.  -- 확인 없이 잡음이라 넘겨서 체온 저하와 겹친 리듬 변화를 놓친다.
+     I'll start the antiarrhythmic drip now.  -- 항부정맥제 투여는 처방과 마취과의 판단이 필요하다.
+   * Her rhythm changed as she got colder — I'm rewarming and watching it.  -- 본 것을 알리고 가온과 감시를 함께 해서 마취과가 볼 수 있게 한다.
+  why: 리듬 변화가 보이면 잡음이라 넘기지 말고 마취과에 알려요. 약은 처방이 필요해서 간호사가 임의로 시작하지 않아요.
+[17] who=간호사 → 회복실 간호사 · 떨림 words=['w-shiver', 'w-oxygen', 'w-demand', 'w-saturation']
+  before=['', "He's just shivering; it'll pass on its own.", '']
+  ko: 심하게 떨어요 — 데우면서 산소포화도를 보고 있어요
+   * He's shivering hard — I'm warming him and watching his saturation.  -- 가온하며 산소포화도를 보는 것은 간호사가 바로 할 수 있다.
+     I'll give him a muscle relaxant right now.  -- 근이완제는 처방과 의사의 결정이 필요한 약이다.
+     He's just shivering; it'll pass on its own.  -- 심한 떨림은 산소요구를 키우는데 저절로 지나간다고 넘긴다.
+  why: 심한 떨림은 산소를 더 많이 쓰게 해요. 가온하고 산소포화도를 보며 알리고, 약은 처방을 받아서 써요.
+[18] who=간호사 → 마취과 의사 · 재가온 실패 words=['w-temp', 'w-fall', 'w-despite', 'w-advanced']
+  before=['', "I'll keep waiting; it should turn around soon.", '']
+  ko: 가온해도 체온이 계속 떨어져요 — 와서 봐 주세요
+     I'll keep waiting; it should turn around soon.  -- 곧 나아질 거라고 장담하고 기다려서 마취과의 대응이 늦어진다.
+     I'll start an advanced rewarming method myself.  -- 상급 재가온 방법과 원인 감별은 마취과와 의사의 결정이다.
+   * Her temp keeps dropping despite warming — I need you to look at her.  -- 한 일과 본 것을 알리고 와 달라고 요청한다.
+  why: 가온에도 계속 떨어지면 마취과에 알려서 원인을 찾고 다음 방법을 정해요. 간호사가 상급 재가온을 임의로 시작하지도, 좋아질 거라 장담하며 기다리지도 않아요.
+[19] who=간호사 → 마취과 의사 · 서맥 words=['w-cold', 'w-heart', 'w-arrest']
+  before=['', "She's a little cold, so I'll keep warming and see how she does.", '']
+  ko: 체온이 아주 낮고 심박이 느려요 — 지금 와 주세요
+   * She's very cold and her heart rate is slow — please come now.  -- 보인 두 가지를 짧게 알리고 바로 와 달라고 해서 마취과가 지휘를 맡는다.
+     I'll give her atropine myself to speed up her heart rate.  -- 심박을 올리는 약은 처방과 마취과의 판단이 필요하다.
+     She's a little cold, so I'll keep warming and see how she does.  -- 상황을 작게 말해서 위급함이 안 전해지고 마취과의 대응이 늦어진다.
+  why: 심한 저체온과 서맥은 바로 마취과에 알릴 일이에요. 간호사는 본 것을 알리고 카트를 준비해요. 약과 코드 지휘는 마취과가 해요.
+[20] who=간호사 → 순회간호사 · 과가온 words=['w-reduce', 'w-active', 'w-warm', 'w-sign']
+  before=['', "The temp will come down by itself, so I'll leave it.", '']
+  ko: 가온을 줄이고 체온을 계속 지켜봐요
+     The temp will come down by itself, so I'll leave it.  -- 저절로 내려간다고 보고 두어서 계속 오르는 것을 놓친다.
+   * Let's reduce the warming and keep watching her temp.  -- 가온을 줄이고 계속 지켜봐서 높아지는 것을 막는다.
+     I'll uncover her completely to cool her down fast.  -- 한꺼번에 모두 벗기면 오히려 다시 열이 빠지고 환자를 노출시킨다.
+  why: 체온이 높게 오르면 가온을 줄이고 지켜봐요. 두고 보지도, 모두 벗겨 급히 식히지도 않아요.

@@ -1,0 +1,116 @@
+# 단어 수정(A W1~W21). set: 필드 통째로. dEn: 영어 오답 통째로(old는 assert용 일부).
+set:
+  # W1 W3 W4 W5 W6
+  - {id: w-check, v: {distractorsEn: [chase, chuck]}, old: [chick]}
+  - {id: w-maximal, v: {distractorsEn: [marginal, minimal]}, old: [maximum]}
+  - {id: w-maximize, v: {distractorsEn: [minimized, memorized]}, old: [maximum]}
+  - {id: w-gounder, v: {distractorsEn: [go over, go up]}, old: [go out]}
+  - {id: w-backoff, v: {distractorsEn: [pack off, kick off], ko: 늦추다, distractorsKo: [밀어붙이다, 늘리다]}, old: [black off]}
+  # W2 불쾌한 조각
+  - {id: w-irrigation, v: {decoyChips: [er, ge]}, old: [gay]}
+  - {id: w-comfortable, v: {decoyChips: [cam, fert]}, old: [fart]}
+  - {id: w-adult, v: {decoyChips: [e, dalt]}, old: [dolt]}
+  # W7 W8
+  - {id: w-measure, v: {distractorsKo: [일정, 결과]}, old: [측정값]}
+  - {id: w-demand, v: {distractorsKo: [공급, 배출]}, old: [소모]}
+  # W9 W11 W12 W14 W15 W17 (ko)
+  - {id: w-warmer, v: {ko: 가온기}, old: []}
+  - {id: w-put, v: {ko: 처하게 하다, distractorsKo: [벗어나게 하다, 알려 주다]}, old: []}
+  - {id: w-close, v: {ko: 곁에, distractorsKo: [멀리, 밖에]}, old: []}
+  - {id: w-start, v: {ko: 시작하다, distractorsKo: [중단하다, 미루다]}, old: []}
+  - {id: w-trendv, v: {ko: 추이를 보다, distractorsKo: [예측하다, 삭제하다]}, old: []}
+  - {id: w-drop, v: {ko: 떨어뜨리다(하강), distractorsKo: [끌어올리다(상승), 붙잡아 두다(정체)]}, old: []}
+  # W13 gentle -> gently
+  - id: w-gentle
+    v: {en: gently, ipa: /ˈdʒɛntli/, ko: 부드럽게, distractorsKo: [거칠게, 재빨리], chips: [[gen, tly]], distractorsEn: [jointly, evenly]}
+    old: []
+  # W18 cue (ko 되풀이 12)
+  - {id: w-soon, v: {cue: 오래 기다리게 하지 않고 머지않아 — 환자에게 다시 오겠다고 할 때}}
+  - {id: w-throughout, v: {cue: 수술이 시작될 때부터 끝날 때까지 한 번도 끊기지 않고}}
+  - {id: w-early, v: {cue: 늦기 전에 앞당겨서 — 열을 잃기 시작하기 전부터}}
+  - {id: w-first, v: {cue: 다른 일에 앞서 맨 처음 순서로 — 쓰기 전에 해 둘 일}}
+  - {id: w-comfortable, v: {cue: 춥거나 아프지 않아 몸과 마음이 놓이는 상태 — 환자에게 해 주고 싶은 것}}
+  - {id: w-close, v: {cue: 환자 옆을 떠나지 않고 손이 닿을 만큼 바짝 붙어서}}
+  - {id: w-start, v: {cue: "일을 처음 손대어 출발하는 때, 또는 그렇게 출발하는 것"}}
+  - {id: w-handle, v: {cue: 환자를 손으로 만지고 들어 옮길 때 — 저체온 환자는 살살 해야 한다}}
+  - {id: w-backoff, v: {cue: 하던 것을 한 단계 덜 세게 하도록 손을 뗄 때 — 가온이 지나칠 때}}
+  - {id: w-demand, v: {cue: 몸이 더 많이 필요로 해서 채워야 하는 양 — 떨면 산소가 더 든다}}
+  - {id: w-cardiac, v: {cue: 가슴 속에서 피를 뿜는 기관에 관한 — 정지·리듬 앞에 붙는 말}}
+  - {id: w-surgeon, v: {cue: 수술을 직접 맡아 칼을 잡는 의사 — 세척액도 이 사람이 쓴다}}
+  # W19 cue (약한 되풀이 8)
+  - {id: w-surgery, v: {cue: 몸을 열거나 째서 고치는 치료 — 마취한 환자가 이 방에서 받는 것}}
+  - {id: w-case, v: {cue: 한 환자에게 하는 일정 하나를 세는 말 — 길어질수록 열을 더 잃는다}}
+  - {id: w-normothermic, v: {cue: 몸 온도가 기준 범위 안에 머물러 있는}}
+  - {id: w-normothermia, v: {cue: 몸 중심 온도가 기준 범위 안에 머무는 상태의 이름 — 수술 내내 지킬 목표}}
+  - {id: w-induction, v: {cue: 약을 넣어 잠들게 하는 시작 단계 — 이 직후 열이 바깥으로 옮겨 간다}}
+  - {id: w-down, v: {cue: 수치가 내려가는 쪽으로}}
+  - {id: w-warm, v: {cue: 차가운 것에 열을 더해 덥힐 때}}
+  - {id: w-old, v: {cue: 연세가 많은 — 이런 환자는 열을 빨리 잃는다}}
+# W21 §7 품사 대안(영어 오답). id -> 새 distractorsEn
+dEn:
+  w-monitor: [mentor, mutter]
+  w-keep: [peek, seep]
+  w-place: [plead, glaze]
+  w-cold: [bold, calm]
+  w-fast: [last, past]
+  w-setup: [set down, sit up]
+  w-cover: [hover, covet]
+  w-add: [ask, aid]
+  w-rightaway: [far away, rightly]
+  w-during: [barring, unlike]
+  w-surgery: [surgeon, sorcery]
+  w-long: [lone, lean]
+  w-higher: [tighter, lighter]
+  w-every: [very, seven]
+  w-soon: [once, seldom]
+  w-close: [clear, aloud]
+  w-begin: [beckon, bargain]
+  w-first: [worst, forth]
+  w-ready: [steady, heady]
+  w-child: [chill, chime]
+  w-lose: [lure, loosen]
+  w-adult: [adage, idol]
+  w-early: [nearly, yearly]
+  w-closely: [loosely, clearly]
+  w-small: [smart, tall]
+  w-prone: [proud, proven]
+  w-arrive: [derive, arise]
+  w-run: [rub, ruin]
+  w-down: [dawn, drown]
+  w-open: [overt, opaque]
+  w-abdomen: [abode, acumen]
+  w-major: [meager, minor]
+  w-above: [aboard, about]
+  w-degree: [decree, debris]
+  w-lower: [cower, lure]
+  w-hit: [hint, hid]
+  w-team: [tram, term]
+  w-low: [slow, loud]
+  w-increase: [decrease, incise]
+  w-high: [shy, dry]
+  w-handle: [dangle, tangle]
+  w-heart: [hearth, harp]
+  w-climb: [clamp, clip]
+  w-trendv: [tremble, tread]
+  w-exposed: [expired, exploded]
+  w-uncover: [discovered, recovered]
+  w-trend: [tent, trench]
+  w-appropriate: [approximate, appreciable]
+  w-fluid: [flute, flu]
+  w-throughout: [thereabout, thoroughly]
+  w-target: [tartan, market]
+  w-shiver: [shimmer, slither]
+  w-medication: [meditation, dedication]
+  w-saturation: [situation, salutation]
+  w-despite: [beside, inside]
+  w-underlying: [outlying, undermining]
+  w-arrest: [unrest, errand]
+  w-sign: [sigh, sine]
+  w-core: [coarse, cord]
+  w-blanket: [bracket, basket]
+  w-overheat: [overeat, overrate]
+  w-need: [kneel, heed]
+remove: []
+# W10 w-warmer를 3.1에서 뺀다
+sent_words_remove:
+  "3.1": [w-warmer]

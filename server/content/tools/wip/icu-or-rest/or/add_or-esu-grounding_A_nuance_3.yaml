@@ -1,0 +1,204 @@
+# 뉘앙스 3/3 — 상황 14~20
+- sit: 14
+  slider:
+    words: [w-reposition, w-recheck, w-pad, w-move]
+    cue: "순회간호사 → 순회간호사: 체위를 바꾼 직후라 팀이 바로 다음 단계로 넘어가려 한다. 패드가 밀렸을 수 있으니 넘어가기 전에 다시 확인하자고 분명히 말한다."
+    scale: ["Did the pad stay put after that move?", "Let's recheck the pad after that move.", "Hold on, recheck the pad before we go on."]
+    at: 2
+    why: "체위를 바꾸면 패드가 밀리거나 들뜰 수 있어요. 팀이 이미 다음으로 넘어가려 할 때는 궁금해하는 말보다 '넘어가기 전에 확인하자'가 분명해요. 확인을 일의 순서 안에 넣어 말하는 거예요."
+    example: "Hold on, recheck the pad before we go on."
+    exKo: "잠깐만요, 넘어가기 전에 패드를 다시 확인해요."
+  context:
+    words: [w-pad, w-recheck]
+    word: pad
+    ko: 패드
+    scenes:
+      ok1: {who: "순회간호사 → 순회간호사", icon: me, en: "Let's recheck the pad after we reposition him."}
+      ok2: {who: "수술 기록", icon: board, en: "Return pad rechecked after repositioning; contact intact."}
+      odd: {who: "수술 중 집도의에게", icon: me, en: "Excuse me, in light of the recent repositioning, might it be worthwhile to consider whether the pad has possibly shifted?", fix: "We moved him. I'm rechecking the pad before you continue."}
+    why: "집도의에게 지금 필요한 것은 무엇을 하고 있는지와 계속해도 되는지예요. 돌려서 길게 말하면 집도의가 어떻게 해야 할지 알기 어려워요."
+  swap:
+    words: [w-shift, w-lift, w-press, w-replace, w-pad]
+    who: "순회간호사 → 순회간호사 · 체위 변경 뒤"
+    icon: me
+    before: ["", "If it lifted, just press it back down and keep going.", ""]
+    opts:
+      ans: ["If it lifted, let's replace it, not press it back.", "들뜬 패드는 접착력이 약해져서 교체하는 것이 맞다."]
+      orig: ["If it lifted, just press it back down and keep going.", "한 번 들뜬 패드를 눌러 붙이면 접착이 약해 다시 들뜨기 쉽다."]
+      other: ["The pad was fine before, so it can't have shifted.", "이전에 괜찮았다는 것은 지금의 접촉을 보장하지 않는다."]
+    why: "체위를 바꾼 뒤에는 이전 상태가 아니라 지금의 접촉을 확인해요. 들떴다면 눌러 붙이지 말고 교체해요. 교체 방법은 제조사 설명과 기관 지침을 따라요."
+    ko: "들떴다면 눌러 붙이지 말고 교체해요"
+- sit: 15
+  slider:
+    words: [w-burn, w-pad, w-seat, w-stop, w-cautery]
+    cue: "순회간호사 → 선임 순회간호사: 패드를 뗐더니 그 자리에 화상이 보인다. 침착하지만 사실과 함께 소작을 멈추자는 제안까지 선임에게 전한다."
+    scale: ["I see a burn where the pad was.", "A burn at the pad site, let's hold cautery.", "Burn! Everyone stop, call for help now!"]
+    at: 1
+    why: "화상을 발견하면 본 것을 사실대로 말하고, 소작을 멈추자는 제안까지 하는 것이 필요해요. 사실만 말하면 멈추는 행동이 빠지고, 모두 멈추고 도움을 부르라고 소리치면 상황 판단이 앞서 팀이 혼란스러워요. 이후 처치와 협진은 의사가 정하고, 간호사는 알리고 기록해요."
+    example: "A burn at the pad site, let's hold cautery."
+    exKo: "패드 자리에 화상이 있어요, 소작을 멈춰요."
+  context:
+    words: [w-burn, w-pad]
+    word: burn
+    ko: 화상
+    scenes:
+      ok1: {who: "순회간호사 → 선임 순회간호사", icon: me, en: "There's a burn where the pad was; let's hold cautery."}
+      ok2: {who: "수술 기록", icon: board, en: "Burn noted at return pad site; surgeon and anesthesia notified."}
+      odd: {who: "수술 중 집도의에게", icon: me, en: "I regret to report that there may be what looks like a burn, possibly from the pad, though I'm not certain.", fix: "Burn at the pad site. Please hold cautery."}
+    why: "집도의에게는 무엇을 봤고 무엇을 해야 하는지를 짧게 말해요. 완곡하게 길게 말하면 소작이 계속돼 상처가 커질 수 있어요."
+  swap:
+    words: [w-stop, w-cautery, w-notify, w-surgeon, w-anesthesia]
+    who: "순회간호사 → 선임 순회간호사 · 화상 발견"
+    icon: me
+    before: ["", "It's probably just redness; let's keep going and watch it.", ""]
+    opts:
+      ans: ["Let's stop cautery and let the surgeon and anesthesia know.", "소작을 멈추고 의사들에게 알리자는 말이라 수술팀 누구나 할 수 있는 조치다."]
+      orig: ["It's probably just redness; let's keep going and watch it.", "화상일 수 있는 것을 짐작으로 넘기고 소작을 계속하면 손상이 커질 수 있다."]
+      other: ["I'll start treating the burn myself and tell them later.", "화상 처치는 의사가 정하는 일이라 간호사가 먼저 시작하고 나중에 알리는 것은 맞지 않다."]
+    why: "화상이 의심되면 소작을 멈추고 집도의와 마취과에 알려요. 짐작으로 넘기거나 혼자 처치하고 나중에 알리는 것은 맞지 않아요. 처치와 협진은 의사가 정하고, 간호사는 기록과 보고를 해요."
+    ko: "소작을 멈추고 집도의와 마취과에 알려요"
+- sit: 16
+  slider:
+    words: [w-pacemaker, w-monopolar]
+    cue: "순회간호사 → 마취과 의사: 심박동기가 있는 환자에게 단극 소작을 쓸 예정이다. 장치를 어떻게 다룰지는 마취과가 정하므로, 사실을 알려 그 판단을 청한다."
+    scale: ["He has a pacemaker.", "He has a pacemaker, and monopolar is planned.", "He has a pacemaker, monopolar is planned, and I'm worried."]
+    at: 1
+    why: "심박동기 환자의 장치 관리(자석, 재프로그래밍)는 마취과와 장치 담당 팀이 정해요. 간호사는 단극을 쓸 예정이라는 정보까지 정확히 알려서 판단할 재료를 줘요. 사실만 말하면 단극 사용 계획이 빠지고, 걱정을 덧붙이는 말은 필요한 정보가 아니에요."
+    example: "He has a pacemaker, and monopolar is planned."
+    exKo: "심박동기가 있고, 단극을 쓸 예정입니다."
+  context:
+    words: [w-pacemaker, w-monopolar]
+    word: pacemaker
+    ko: 심박동기
+    scenes:
+      ok1: {who: "순회간호사 → 마취과 의사", icon: me, en: "He has a pacemaker, and we plan monopolar cautery."}
+      ok2: {who: "수술 기록", icon: board, en: "Pacemaker noted; anesthesia aware before start."}
+      odd: {who: "마취 전 환자에게", icon: me, en: "Your pacemaker may undergo electromagnetic interference and oversensing from the monopolar cautery.", fix: "Your heart device can be affected by the electricity we use, so the anesthesia team will plan for it."}
+    why: "의료진끼리는 정확한 임상어가 빨라요. 환자에게 풀이 없이 하면 무슨 뜻인지 알 수 없고 겁이 나요. 환자에게는 무엇이 영향을 받고 누가 준비하는지를 쉬운 말로 전해요."
+  swap:
+    words: [w-pacemaker, w-monopolar]
+    who: "순회간호사 → 마취과 의사 · 심박동기"
+    icon: me
+    before: ["", "I'll put the magnet on his chest to stop any problems.", ""]
+    opts:
+      ans: ["He has a pacemaker. How would you like to handle the cautery?", "장치 관리는 마취과의 판단이라 사실을 알리고 방법을 묻는다."]
+      orig: ["I'll put the magnet on his chest to stop any problems.", "자석 사용은 마취과와 장치 팀이 정하는 일이라 간호사가 혼자 하면 안 된다."]
+      other: ["The pacemaker will be fine, so no plan is needed.", "괜찮을 것이라는 장담이고, 계획을 세울 기회를 없앤다."]
+    why: "심박동기와 단극 소작의 관계는 마취과와 장치 담당 팀이 판단해요. 간호사는 환자에게 장치가 있다는 사실과 소작 계획을 알리고 방법을 물어요. 혼자 자석을 쓰거나 괜찮다고 장담하는 것은 맞지 않아요."
+    ko: "심박동기가 있어요. 소작은 어떻게 할까요?"
+- sit: 17
+  slider:
+    words: [w-deactivate, w-ignition, w-risk, w-smoke, w-smell]
+    cue: "순회간호사 → 스크럽테크: 연기 냄새가 나고 산소가 고여 있어 발화 위험이 있다. 스크럽테크에게 바로 소작기를 멈추라고 말해야 하는 순간이다."
+    scale: ["Could you please stop using cautery for a moment?", "Please stop cautery, I smell something burning.", "Stop cautery now! I smell smoke, fire risk!"]
+    at: 2
+    why: "불이 날 수 있는 순간에는 부탁하는 말투로 시간을 쓰면 안 돼요. 짧고 분명하게 지금 멈추라고 하고 이유를 한마디로 말해요. 소작을 멈추자고 말하는 것은 수술팀 누구나 할 수 있고, 산소 조절은 마취과가, 이후 대응은 팀의 절차가 정해요."
+    example: "Stop cautery now! I smell smoke, fire risk!"
+    exKo: "지금 소작을 멈춰요! 연기 냄새가 나요, 화재 위험이에요!"
+  context:
+    words: [w-fire, w-risk]
+    word: fire
+    ko: 화재
+    scenes:
+      ok1: {who: "순회간호사 → 스크럽테크", icon: me, en: "Deactivate the ESU; we have a fire risk."}
+      ok2: {who: "수술 기록", icon: board, en: "Fire risk identified; ESU deactivated; anesthesia notified."}
+      odd: {who: "위기 순간, 스크럽테크에게", icon: me, en: "Excuse me, I smell what may be smoke, and since oxygen can accelerate combustion, it might be wise to consider whether a fire could potentially occur.", fix: "Stop cautery now! Fire risk!"}
+    why: "불이 날 수 있는 순간에는 이유를 길게 풀어 말하는 사이 소작이 계속돼요. 같은 뜻이라도 위기에서는 해야 할 일을 먼저 짧게 말해요."
+  swap:
+    words: [w-deactivate, w-ignition, w-risk]
+    who: "순회간호사 → 스크럽테크 · 발화 위험"
+    icon: me
+    before: ["", "It's probably nothing; finish this cut first.", ""]
+    opts:
+      ans: ["Please deactivate the ESU now, there's an ignition risk.", "발화 위험을 말하고 소작기를 지금 멈추라고 해서 불이 나기 전에 막는다."]
+      orig: ["It's probably nothing; finish this cut first.", "짐작으로 넘기고 소작을 끝내면 발화 위험이 그대로 남는다."]
+      other: ["Pour saline on the drapes first, then stop cautery.", "식염수를 붓는 것이 먼저가 되면 소작이 계속돼 위험이 길어진다."]
+    why: "연기 냄새와 고인 산소는 발화 위험이에요. 먼저 소작을 멈추게 하고, 그다음 팀의 절차와 마취과의 산소 조절, 소화 준비가 이어져요. 짐작으로 넘기거나 순서를 바꾸면 위험이 길어져요."
+    ko: "발화 위험이 있으니 지금 소작기를 멈춰 주세요"
+- sit: 18
+  slider:
+    words: [w-return, w-pad, w-read, w-hold, w-cautery]
+    cue: "순회간호사 → 순회간호사: 접지 패드 수치가 읽히지 않는다. 원인은 아직 모른다. 일단 소작을 멈추게만 하고 다음 확인은 이어서 정한다."
+    scale: ["The pad isn't reading, so hold cautery.", "The pad isn't reading, so hold cautery and recheck contact.", "The pad isn't reading, so hold cautery, recheck contact, and replace it."]
+    at: 0
+    why: "원인을 모르는 채 교체까지 말하면 순서를 앞서가요. 수치가 읽히지 않으면 먼저 소작을 멈추게 하고, 그다음 접촉과 케이블을 확인해서 원인에 맞게 정해요. 쓰던 패드를 계속 쓸지, 교체할지, 재개할지는 점검 결과와 집도의 판단, 기관 정책을 따라요."
+    example: "The pad isn't reading, so hold cautery."
+    exKo: "패드 수치가 읽히지 않으니 소작을 멈춰요."
+  context:
+    words: [w-pad, w-return]
+    word: pad
+    ko: 패드
+    scenes:
+      ok1: {who: "순회간호사 → 순회간호사", icon: me, en: "The return pad isn't reading; hold cautery."}
+      ok2: {who: "수술 기록", icon: board, en: "Return pad failed mid-case; cautery held; new pad applied."}
+      odd: {who: "수술 중 집도의에게", icon: me, en: "Doctor, I wanted to let you know that the return pad may possibly not be reading properly, if that's all right.", fix: "Pad isn't reading. Hold cautery."}
+    why: "집도의에게는 문제와 해야 할 일을 짧게 말해요. 양해를 구하며 에둘러 말하면 소작이 계속돼 패드가 없는 상태로 전류가 흐를 수 있어요."
+  swap:
+    words: [w-verify, w-reactivate, w-hold, w-cautery]
+    who: "순회간호사 → 순회간호사 · 패드 고장"
+    icon: me
+    before: ["", "Just turn the output up so it works through the pad.", ""]
+    opts:
+      ans: ["Let's hold cautery and verify contact before we reactivate.", "소작을 멈추고 접촉을 확인한 뒤 다시 켜자는 순서가 안전하다."]
+      orig: ["Just turn the output up so it works through the pad.", "출력을 올리는 것은 집도의의 결정이고, 접촉이 나쁜 패드에서는 열 손상 위험이 커진다."]
+      other: ["I'll tell the surgeon it's fixed once I tape the pad down.", "테이프로 눌러 놓은 것은 확인이 아니고, 해결됐다고 알리기 전에 접촉을 확인해야 한다."]
+    why: "패드가 읽히지 않으면 출력을 올려서 해결하려 하지 않고 소작을 멈춰요. 접촉을 확인하고 필요하면 교체한 뒤에 다시 시작하자고 말해요. 출력과 재개는 집도의가 정해요."
+    ko: "소작을 멈추고 접촉을 확인한 뒤에 다시 켜요"
+- sit: 19
+  slider:
+    words: [w-icd, w-cautery, w-therapy, w-disable]
+    cue: "순회간호사 → 마취과 의사: ICD가 있는 환자에게 소작을 쓸 예정이다. 장치 치료 기능을 어떻게 할지는 마취과가 정하므로, 사실을 알리고 계획을 묻는다."
+    scale: ["She has an ICD and cautery is planned today.", "She has an ICD; what's your plan for it during cautery?", "She has an ICD, so therapy must be off before cautery."]
+    at: 1
+    why: "ICD 환자의 치료 기능(자석, 프로그래밍으로 정지)은 마취과와 장치 담당 팀이 정해요. 간호사는 장치가 있다는 사실과 소작 계획을 알려서 마취과가 계획을 말하게 해요. 사실만 말하면 요청이 빠지고, '꺼야 한다'고 단정하면 의사의 결정을 대신하게 돼요."
+    example: "She has an ICD; what's your plan for it during cautery?"
+    exKo: "ICD가 있는데, 소작하는 동안 어떻게 하실 계획인가요?"
+  context:
+    words: [w-icd, w-shock]
+    word: ICD
+    ko: 삽입형 제세동기
+    scenes:
+      ok1: {who: "순회간호사 → 마취과 의사", icon: me, en: "She has an ICD; what's your plan during cautery?"}
+      ok2: {who: "수술 기록", icon: board, en: "ICD noted; plan for therapy confirmed with anesthesia before start."}
+      odd: {who: "마취 전 환자에게", icon: me, en: "Your ICD may deliver an inappropriate shock from EMI, so tachytherapies will be suspended.", fix: "Your heart device could give an unneeded shock from the electricity, so the team will plan for it first."}
+    why: "의료진끼리는 ICD, EMI 같은 정확한 말이 빨라요. 환자에게 풀이 없이 하면 무슨 뜻인지 모르고 충격이라는 말에 겁이 나요. 환자에게는 기기에 어떤 일이 생길 수 있고 팀이 미리 준비한다는 것을 쉬운 말로 전해요."
+  swap:
+    words: [w-icd, w-cautery, w-therapy, w-magnet]
+    who: "순회간호사 → 마취과 의사 · ICD 환자"
+    icon: me
+    before: ["", "I'll put the magnet on her chest to stop the shocks.", ""]
+    opts:
+      ans: ["She has an ICD. How would you like to handle therapy during cautery?", "장치 치료 기능은 마취과가 정하므로 사실을 알리고 방법을 묻는다."]
+      orig: ["I'll put the magnet on her chest to stop the shocks.", "자석의 효과와 사용은 장치와 계획에 따라 달라서 마취과와 장치 팀이 정한다."]
+      other: ["The ICD only matters if she's awake, so no plan is needed.", "마취 중에도 ICD는 작동할 수 있어서 계획이 필요 없다는 말은 사실이 아니다."]
+    why: "ICD의 치료 기능을 어떻게 할지는 마취과와 장치 담당 팀이 정해요. 간호사는 장치가 있다는 것을 알리고 계획을 물어요. 혼자 자석을 쓰거나 계획이 필요 없다고 하는 것은 맞지 않아요."
+    ko: "ICD가 있어요. 소작하는 동안 치료 기능은 어떻게 할까요?"
+- sit: 20
+  slider:
+    words: [w-burn, w-extend, w-notify, w-surgeon]
+    cue: "순회간호사 → 선임 순회간호사: 화상이 패드 자리를 넘어 번져 있다. 침착하지만 지금 바로 집도의에게 알려야 하는 상황이라, 선임에게 분명히 말한다."
+    scale: ["The burn looks bigger than the pad site.", "The burn goes past the pad site; should we tell the surgeon?", "The burn goes past the pad site; tell the surgeon now."]
+    at: 2
+    why: "화상이 패드 자리를 넘어 번졌다면 알릴지 묻는 것이 아니라 알려야 해요. 크기만 말하면 보고라는 행동이 빠지고, 알릴지 묻는 것은 시간을 쓰게 해요. 협진이 필요한지는 의사가 정하고, 간호사는 알리고 기록해요."
+    example: "The burn goes past the pad site; tell the surgeon now."
+    exKo: "화상이 패드 자리를 넘었어요, 지금 집도의에게 알려요."
+  context:
+    words: [w-injury, w-extend]
+    word: injury
+    ko: 손상
+    scenes:
+      ok1: {who: "순회간호사 → 선임 순회간호사", icon: me, en: "This injury goes beyond the pad site."}
+      ok2: {who: "수술 기록", icon: board, en: "Electrical injury extends beyond pad site; surgeon notified."}
+      odd: {who: "위기 순간, 선임에게", icon: me, en: "I wonder whether, in your experience, this injury might possibly be somewhat larger than the pad site, though I could be mistaken.", fix: "This injury goes past the pad site. Let's tell the surgeon."}
+    why: "위기에서는 선임에게도 무엇을 봤고 무엇을 할지 짧게 말해요. 조심스럽게 길게 돌려 말하면 알려야 할 시간이 늦어져요."
+  swap:
+    words: [w-notify, w-surgeon, w-extend, w-injury]
+    who: "순회간호사 → 선임 순회간호사 · 손상 범위"
+    icon: me
+    before: ["", "It's probably surface-level; I'll treat it after the case.", ""]
+    opts:
+      ans: ["Let's tell the surgeon now and note how far it extends.", "집도의에게 알리고 번진 범위를 기록하자는 말이라 간호사의 역할 안이다."]
+      orig: ["It's probably surface-level; I'll treat it after the case.", "깊이를 모른 채 짐작으로 미루면 처치가 늦어지고, 처치는 의사가 정한다."]
+      other: ["I'll order the consult and tell the surgeon afterward.", "협진을 정하는 것은 의사이고, 먼저 알리지 않고 나중에 말하는 순서도 맞지 않다."]
+    why: "전기 손상이 번졌다면 먼저 집도의에게 알리고 범위를 기록해요. 협진이 필요한지와 처치는 의사가 정해요. 짐작으로 미루거나 먼저 정한 뒤 알리는 것은 맞지 않아요."
+    ko: "집도의에게 지금 알리고 번진 범위를 기록해요"

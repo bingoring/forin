@@ -1,0 +1,323 @@
+# or-hypothermia seed 변경 목록 — 메인 세션이 정본 nurse/topics/or.yaml(theme: or-hypothermia)에 적용한다.
+# situation은 0부터(정본의 이 주제 항목 순서), old는 지금 정본 값 그대로(kp_or-hypothermia.py가 대조), goals는 목록 전체.
+# 항목의 title·source는 참고용(적용에는 situation·field·old·new만 씀). source: '§9-1' = fix-or-hypothermia-A.md §9-1 값(BRIEF 선택 B) ·
+#   '제안(§9-1에 없음)' = 지금 값이 새 tagline·말투와 어긋나 새로 제안한 값(돌려줄 말에 따로 적음).
+# persona.sub·name·ageRange·gender와 상황 제목·role은 21상황 모두 그대로. 5(환자)는 아무것도 바꾸지 않음.
+# keyPhrases 3줄(같은 상황의 keyPhrases 목록에서 옛 → 새, 순서 그대로 — in-json과 같음):
+#   5: We'll keep you warm and comfortable during surgery.  →  We'll work to keep you warm and comfortable during surgery.
+#   15: Her hypothermia is impairing coagulation.  →  Her hypothermia may be impairing coagulation.
+#   19: Handle her gently — cold hearts are irritable.  →  I'll handle her gently — cold hearts are irritable.
+- situation: 0
+  title: 중심 체온 지속 감시
+  field: persona.personality
+  old: 꼼꼼하고 감시에 충실
+  new: 협조적
+  source: §9-1
+- situation: 0
+  title: 중심 체온 지속 감시
+  field: persona.speakingStyle
+  old: 수치를 확인하며 말한다
+  new: 다음 할 일을 묻는다
+  source: §9-1
+- situation: 0
+  title: 중심 체온 지속 감시
+  field: tagline
+  old: Let's keep a continuous core temp reading on her throughout the case.
+  new: We're almost ready to start — anything you want set up before we prep?
+  source: §9-1
+- situation: 1
+  title: 가온 담요 적용
+  field: persona.speakingStyle
+  old: 간결히 행동을 알린다
+  new: 도울 일을 묻는다
+  source: §9-1
+- situation: 1
+  title: 가온 담요 적용
+  field: tagline
+  old: Let's get the forced-air warming blanket on before we lose any body heat.
+  new: She's on the table and uncovered right now — what do you want on her?
+  source: §9-1
+- situation: 2
+  title: 가온 수액 적용
+  field: persona.speakingStyle
+  old: 조치를 차분히 알린다
+  new: 준비 상황을 알린다
+  source: §9-1
+- situation: 2
+  title: 가온 수액 적용
+  field: persona.personality
+  old: 성실하고 세심함
+  new: 성실하고 손이 빠름
+  source: 제안(§9-1에 없음)
+- situation: 2
+  title: 가온 수액 적용
+  field: tagline
+  old: Let's run her IV fluids through the fluid warmer to prevent heat loss.
+  new: I've got her IV bags spiked and ready to hang.
+  source: §9-1
+- situation: 3
+  title: 실내 온도 조정
+  field: persona.personality
+  old: 환경 관리에 신경 씀
+  new: 일정을 챙김
+  source: §9-1
+- situation: 3
+  title: 실내 온도 조정
+  field: persona.speakingStyle
+  old: 팀에 제안한다
+  new: 진행 상황을 알린다
+  source: §9-1
+- situation: 3
+  title: 실내 온도 조정
+  field: tagline
+  old: Can we bump the room temperature up a couple degrees before we bring the patient in?
+  new: Room's set up — I'm heading out to bring her back now.
+  source: §9-1
+- situation: 4
+  title: 노출 최소화
+  field: persona.speakingStyle
+  old: 부드럽게 상기시킨다
+  new: 준비 상황을 묻는다
+  source: §9-1
+- situation: 4
+  title: 노출 최소화
+  field: tagline
+  old: Let's keep her covered as much as we can and only expose the surgical site.
+  new: My table's almost ready — are we close to prepping her?
+  source: §9-1
+- situation: 6
+  title: 장시간 수술 저체온 위험
+  field: persona.personality
+  old: 계획적이고 선제적
+  new: 소식을 빨리 전함
+  source: §9-1
+- situation: 6
+  title: 장시간 수술 저체온 위험
+  field: persona.speakingStyle
+  old: 전략을 짚어 말한다
+  new: 일정을 알린다
+  source: §9-1
+- situation: 6
+  title: 장시간 수술 저체온 위험
+  field: tagline
+  old: This case is going to run long — let's stay ahead of hypothermia from the start.
+  new: Heads up — the surgeon says this one could go most of the day.
+  source: §9-1
+- situation: 7
+  title: 세척액 가온
+  field: persona.speakingStyle
+  old: 물품 상태를 알린다
+  new: 필요한 물품을 요청한다
+  source: §9-1
+- situation: 7
+  title: 세척액 가온
+  field: tagline
+  old: Let's make sure the irrigation fluid is warmed before the surgeon uses it.
+  new: I'm going to need irrigation soon — can you open some bottles for me?
+  source: §9-1
+- situation: 8
+  title: 소아 저체온 취약
+  field: persona.speakingStyle
+  old: 주의 깊게 상기시킨다
+  new: 아이를 달래며 묻는다
+  source: §9-1
+- situation: 8
+  title: 소아 저체온 취약
+  field: tagline
+  old: She's so small — kids lose heat fast, so let's be aggressive with warming.
+  new: She's all settled with me — anything you need before we bring her in?
+  source: §9-1
+- situation: 9
+  title: 노인 열손실 대비
+  field: persona.personality
+  old: 노인 위험 관리에 밝음
+  new: 협조적
+  source: §9-1
+- situation: 9
+  title: 노인 열손실 대비
+  field: persona.speakingStyle
+  old: 위험 요인을 짚는다
+  new: 환자 소식을 전한다
+  source: §9-1
+- situation: 9
+  title: 노인 열손실 대비
+  field: tagline
+  old: He's elderly with low muscle mass — he'll lose heat quickly, so let's prep warming now.
+  new: Our next patient is on his way back now — he's elderly and pretty thin.
+  source: §9-1
+- situation: 10
+  title: 대량 수혈 저체온
+  field: tagline
+  old: We're transfusing a lot of units — let's run them through the warmer to avoid dropping her temp.
+  new: We'll be giving a lot of blood, and fast — I've called for more units.
+  source: §9-1
+- situation: 11
+  title: 체온 하강 추세 보고
+  field: persona.personality
+  old: 변화에 민감하고 적극적
+  new: 다른 일에 바쁨
+  source: §9-1
+- situation: 11
+  title: 체온 하강 추세 보고
+  field: persona.speakingStyle
+  old: 수치를 명확히 보고한다
+  new: 바쁜 중에 묻는다
+  source: §9-1
+- situation: 11
+  title: 체온 하강 추세 보고
+  field: persona.mood
+  old: worried
+  new: neutral
+  source: §9-1
+- situation: 11
+  title: 체온 하강 추세 보고
+  field: tagline
+  old: Her core temp's dropped to 35.4 and still trending down — I'm flagging it to the team.
+  new: I've been tied up with the count — how's her temp looking?
+  source: §9-1
+- situation: 12
+  title: 마취 열재분포 대비
+  field: persona.personality
+  old: 생리를 잘 아는 전문가
+  new: 일정을 서두름
+  source: §9-1
+- situation: 12
+  title: 마취 열재분포 대비
+  field: persona.speakingStyle
+  old: 원리를 짚어 설명한다
+  new: 진행 일정을 알린다
+  source: §9-1
+- situation: 12
+  title: 마취 열재분포 대비
+  field: tagline
+  old: Right after induction her temp will drop from redistribution — let's pre-warm to blunt it.
+  new: We'll be inducing in a few minutes, once the surgeon's here.
+  source: §9-1
+- situation: 13
+  title: 개복 노출 열손실
+  field: persona.speakingStyle
+  old: 대책을 제안한다
+  new: 진행 상황을 전한다
+  source: §9-1
+- situation: 13
+  title: 개복 노출 열손실
+  field: tagline
+  old: With the abdomen open this long, she's losing a lot of heat — let's cover and warm what we can.
+  new: Sounds like they'll have the abdomen open for a while yet.
+  source: §9-1
+- situation: 14
+  title: 목표 정상체온 유지
+  field: persona.personality
+  old: 목표 지향적
+  new: 꼼꼼히 확인함
+  source: §9-1
+- situation: 14
+  title: 목표 정상체온 유지
+  field: persona.speakingStyle
+  old: 기준을 명확히 말한다
+  new: 확인을 청한다
+  source: §9-1
+- situation: 14
+  title: 목표 정상체온 유지
+  field: tagline
+  old: Let's keep her above 36 degrees the whole case — that's our normothermia target.
+  new: Before we start — what's our temp target for her today?
+  source: §9-1
+- situation: 15
+  title: 중증 저체온 응고장애
+  field: tagline
+  old: She's at 33 degrees and starting to ooze everywhere — hypothermia's hitting her coagulation.
+  new: Her temp's down to 33 on my monitor — how's the field looking?
+  source: §9-1
+- situation: 16
+  title: 저체온 부정맥 발생
+  field: persona.speakingStyle
+  old: 리듬 변화를 짚는다
+  new: 다른 일에 집중하다 확인을 부탁한다
+  source: §9-1
+- situation: 16
+  title: 저체온 부정맥 발생
+  field: persona.mood
+  old: worried
+  new: neutral
+  source: 제안(§9-1에 없음)
+- situation: 16
+  title: 저체온 부정맥 발생
+  field: persona.personality
+  old: 침착하지만 긴장
+  new: 침착함
+  source: 제안(§9-1에 없음)
+- situation: 16
+  title: 저체온 부정맥 발생
+  field: tagline
+  old: Her rhythm's getting irregular as she cools — this could be hypothermia-driven, let's rewarm fast.
+  new: I'm charting for a second — let me know if anything changes on your end.
+  source: §9-1
+- situation: 17
+  title: shivering 산소요구 급증
+  field: persona.speakingStyle
+  old: 다급히 조치를 알린다
+  new: 도움을 청한다
+  source: §9-1
+- situation: 17
+  title: shivering 산소요구 급증
+  field: tagline
+  old: He's shivering hard now and his oxygen demand is spiking — we need to control this fast.
+  new: He just came in from the OR — can you take a look at him with me?
+  source: §9-1
+- situation: 18
+  title: 재가온 실패 지속 저하
+  field: tagline
+  old: We've maxed out warming and her temp still won't come up — she keeps dropping.
+  new: I just got back in the room — where are we with her temp?
+  source: §9-1
+- situation: 18
+  title: 재가온 실패 지속 저하
+  field: goals
+  old:
+  - 재가온 실패를 인지한다
+  - 원인을 탐색하고 상급 재가온을 고려한다
+  new:
+  - 재가온 실패를 인지한다
+  - 마취과에 알려 원인 탐색과 상급 재가온을 함께 정한다
+  source: §9-1
+- situation: 19
+  title: 저체온 심정지 위험
+  field: tagline
+  old: She's down to 30 degrees and bradycardic — we're on the edge of a hypothermic arrest.
+  new: Her temp's reading 30 on my screen — what are you seeing down there?
+  source: §9-1
+- situation: 20
+  title: 과가온 고체온 대응
+  field: persona.speakingStyle
+  old: 조정을 제안한다
+  new: 확인을 부탁한다
+  source: §9-1
+- situation: 20
+  title: 과가온 고체온 대응
+  field: persona.mood
+  old: worried
+  new: neutral
+  source: §9-1
+- situation: 20
+  title: 과가온 고체온 대응
+  field: tagline
+  old: We overdid the warming — she's up to 38.5 now, so let's back off and cool her down.
+  new: Her temp just read 38.5 — can you take a look at her with me?
+  source: §9-1
+- situation: 20
+  title: 과가온 고체온 대응
+  field: brief
+  old: 과도한 가온으로 인한 고체온을 인지하고 조정하세요.
+  new: 가온 중 체온이 높이 오르는 것을 인지하고, 마취과에 알리며 가온을 조정하세요.
+  source: §9-1
+- situation: 20
+  title: 과가온 고체온 대응
+  field: goals
+  old:
+  - 과가온으로 인한 고체온을 인지한다
+  - 가온을 조정해 체온을 정상화한다
+  new:
+  - 가온 중 체온 상승을 인지하고 마취과에 알린다
+  - 가온을 조정해 체온을 정상화한다
+  source: §9-1

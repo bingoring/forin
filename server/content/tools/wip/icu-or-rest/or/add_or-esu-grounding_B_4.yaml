@@ -1,0 +1,96 @@
+- sit: 15
+  rows:
+    - {en: "I see a burn where the pad was seated.", tag: "화상 발견", icon: siren, why: "I see a burn에서 see가 눈으로 확인한 사실을 말하고, where the pad was seated가 어디인지 장소를 붙여요. 보이는 대로 사실만 말하는 보고예요.", decoy: "where the pad was torn", dk: ["패드 가장자리에 화상이 보입니다.", "패드가 있던 자리에 물집이 보입니다."], kd: "aa", ans: "burn", wr: ["rash", "bruise", "scrape"]}
+    - {en: "Stop cautery and notify the surgeon and anesthesia.", tag: "멈추고 알리기", icon: siren, why: "Stop과 notify 두 동사를 and로 이어, 먼저 멈추고 바로 알리는 순서를 한 문장에 담아요. 알릴 대상은 둘이라 and로 나란히 말해요.", decoy: "the whole team", dk: ["화상은 패드 자리에서 가장 먼저 확인합니다.", "집도의는 수술 중 소작 사용을 정합니다."], kd: "ff", ans: "Stop", wr: ["Test", "Clean", "Move"], reason: "위기 지시 문장 - 멈추기·알리기를 준비·확인으로 바꾸면 처치가 늦어지고 정답 동사를 남기면 정답 둘"}
+    - {en: "We need photos, wound care, and an incident report.", tag: "사후 필요", icon: pencil, why: "We need 뒤에 세 가지를 나열해 곧 필요한 일을 한꺼번에 알려요. 처치는 의사의 판단을 따르고 사진·기록은 기관 절차를 따라요.", decoy: "invoice", dk: ["사진, 상처 관리, 환자 설명이 필요합니다.", "사진, 상처 관리, 협진 요청이 필요합니다."], kd: "aa", ans: "photos", wr: ["scans", "labs", "swabs"]}
+    - {en: "There's a burn under the grounding pad, let's stop right now.", tag: "즉시 중단", icon: siren, why: "There's a burn으로 지금 보이는 사실을 먼저 말하고 let's stop right now로 곧바로 멈추자고 해요. right now가 지연 없이 바로라는 뜻이에요.", decoy: "on the drape,", dk: ["접지 패드 아래 화상이 있으니 멈추려고 소작기 발판을 살핍시다.", "접지 패드 아래 화상은 접촉이 나쁠 때 생길 수 있습니다."], kd: "pf", ans: "burn", wr: ["leak", "spill", "tear"]}
+    - {en: "Let's document this and start wound care.", tag: "기록·처치", icon: pencil, why: "document this는 방금 발견한 일을 글로 남기자는 말이고, start wound care가 이어서 처치를 시작하자는 말이에요. 처치 내용은 의사의 판단을 따라요.", decoy: "the count", dk: ["이걸 사진으로 남기고 상처 관리를 시작합시다.", "화상 상처 관리는 의사의 지시를 따릅니다."], kd: "af", ans: "document", wr: ["label", "measure", "review"]}
+    - {en: "I'll file the incident report and notify the team.", tag: "보고 약속", icon: pencil, why: "I'll file ... and notify ...는 내가 하겠다는 약속이고, 보고서 제출과 팀 알림을 and로 이어요. 사건 보고서는 기관 절차에 따라 내는 문서예요.", decoy: "the supply order", dk: ["사건 보고서를 작성하고 팀에 알릴게요.", "사건 보고서는 기관 절차에 따라 제출합니다."], kd: "af", ans: "file", wr: ["sign", "print", "read"]}
+  order:
+    ko: "접지 부위 화상 대응 4문장 순서"
+    why: "화상을 보면 먼저 소작을 멈추고, 바로 집도의와 마취과에 알린 뒤, 기록하고 처치를 시작하고, 마지막에 사건 보고를 해요."
+  lines:
+    - ["There's a burn under the grounding pad, let's stop right now.", siren, "접지 패드 아래 화상이 있으니 지금 바로 멈춥시다", "중단"]
+    - ["Notify the surgeon and anesthesia.", bell, "집도의와 마취과에 알리세요", "알림"]
+    - ["Let's document this and start wound care.", pencil, "이걸 기록하고 상처 관리를 시작합시다", "기록"]
+    - ["After all of that, I'll file the incident report.", board, "그 모든 걸 마치면 사건 보고서를 제출할게요", "보고"]
+- sit: 16
+  rows:
+    - {en: "Monopolar EMI can disrupt his pacemaker.", tag: "간섭 위험", icon: siren, why: "Monopolar EMI can disrupt ...는 위험 원인과 대상을 한 문장에 담고 can이 가능성을 말해요. EMI는 전자기 간섭의 약어예요.", decoy: "his monitor", dk: ["단극에서 나오는 전자기 간섭이 심전도 화면을 어지럽힐 수 있습니다.", "단극에서 나오는 전자기 간섭이 모니터 신호를 흐릴 수 있습니다."], kd: "aa", ans: "disrupt", wr: ["charge", "replace", "silence"]}
+    - {en: "Switch to bipolar or use short bursts.", tag: "양극 전환", icon: gear, why: "Switch to A or B는 대안을 or로 이어 두 선택지를 한 번에 줘요. 모드와 출력은 집도의와 장치 담당 팀이 정해요.", decoy: "steady pulses", dk: ["양극으로 바꿀 수 있게 집게 코드를 꺼내 두세요.", "양극 집게는 소작기 전용 소켓에 꽂아요."], kd: "pf", ans: "bipolar", wr: ["manual", "backup", "battery"]}
+    - {en: "Anesthesia, do we need the magnet ready?", tag: "자석 질문", icon: speech, why: "Anesthesia,로 부르는 말을 앞에 두어 누구에게 묻는지 밝혀요. do we need ...?는 필요 여부를 같이 따져 보자는 열린 질문이에요.", decoy: "the cart", dk: ["마취과, 자석을 준비해 둘지 알려 주시겠어요?", "마취과, 자석을 준비해 둘 필요가 있는지 메모해 주시겠어요?"], kd: "qq", ans: "magnet", wr: ["charger", "camera", "remote"]}
+    - {en: "He has a pacemaker, so monopolar could interfere.", tag: "단극 주의", icon: siren, why: "He has a pacemaker가 이유이고 so monopolar could interfere가 그 결과로 걱정되는 일이에요. could는 확실하지 않지만 일어날 수 있다는 뜻이에요.", decoy: "could beep", dk: ["심박동기가 있으니 수술 전에 장치 종류를 확인합니다.", "심박동기가 있으니 심전도를 계속 지켜봅니다."], kd: "ff", ans: "interfere", wr: ["overheat", "beep", "stall"], reason: "위험 판정 문장 - 위험의 원인을 바꾸면 단극 위험을 놓침"}
+    - {en: "Let's alert anesthesia now, before we start.", tag: "먼저 알리기", icon: bell, why: "Let's alert는 같이 알리자는 제안이고, now와 before we start가 지금 바로·시작 전이라는 두 시점을 겹쳐 말해요.", decoy: "before we move", dk: ["시작 전에 심박동기 종류를 확인하는 편이 좋습니다.", "시작 전에 환자 심전도를 확인하는 편이 좋습니다."], kd: "ff", ans: "start", wr: ["move", "finish", "stop"], reason: "위기 지시 문장 - 알리기를 준비·확인으로 바꾸면 처치가 늦어지고 정답 동사를 남기면 정답 둘, 상대가 마취과 의사라 3인칭 오답도 쓸 수 없음"}
+    - {en: "Interference from monopolar can disrupt the rhythm.", tag: "리듬 방해", icon: siren, why: "Interference from monopolar가 주어이고 can disrupt the rhythm이 그 결과예요. 앞 문장의 EMI를 간섭이라는 낱말로 다시 말해요.", decoy: "the display", dk: ["단극에서 오는 간섭은 심전도 화면을 어지럽힐 수 있습니다.", "단극에서 오는 간섭은 심박수 표시를 흔들 수 있습니다."], kd: "aa", ans: "rhythm", wr: ["screen", "alarm", "battery"]}
+  order:
+    ko: "심박동기 소작 간섭 4문장 순서"
+    why: "심박동기가 있어 단극이 간섭할 수 있다고 말하고, 시작 전에 바로 알리고, 자석이 필요한지 묻고, 그동안 양극이나 짧은 출력을 쓰자고 해요."
+  lines:
+    - ["He has a pacemaker, so monopolar could interfere.", siren, "심박동기가 있으니 단극이 간섭할 수 있습니다", "위험"]
+    - ["Let's alert anesthesia now, before we start.", bell, "시작 전에 지금 마취과에 알립시다", "알림"]
+    - ["Anesthesia, do we need the magnet ready?", speech, "마취과, 자석을 준비해 둘 필요가 있을까요?", "질문"]
+    - ["Until we hear back, switch to bipolar or use short bursts.", gear, "답을 받을 때까지 양극으로 바꾸거나 짧게 끊어 쏘세요", "대안"]
+- sit: 17
+  rows:
+    - {en: "Deactivate the ESU, we have an ignition risk.", tag: "즉시 차단", icon: siren, why: "Deactivate는 명령형이라 이유보다 행동이 먼저 나오고, 쉼표 뒤 we have an ignition risk가 그 이유예요. 급할 때는 행동을 먼저 말해요.", decoy: "a power surge", dk: ["소작기 발판은 집도의 발 가까이에 있습니다.", "발화 위험은 산소가 고인 곳에서 커집니다."], kd: "ff", ans: "ignition", wr: ["infection", "allergy", "inhalation"], reason: "위기 지시 문장 - 차단을 준비·확인으로 바꾸면 처치가 늦어지고 정답 동사를 남기면 정답 둘"}
+    - {en: "Turn down the oxygen and remove the fuel source.", tag: "산소·연료", icon: fire, why: "Turn down과 remove 두 동작을 and로 이어, 산소는 낮추고 불붙을 것은 치우라고 해요. 산소 조절은 마취과의 몫이라 간호사는 알리고 돕는 쪽이에요.", decoy: "the fuel gauge", dk: ["산소 농도는 마취 기계 화면에서 볼 수 있습니다.", "인화물에는 알코올 소독제 같은 물질이 있습니다."], kd: "ff", ans: "oxygen", wr: ["volume", "light", "alarm"], reason: "위기 지시 문장 - 줄이기와 제거를 준비·확인으로 바꾸면 처치가 늦어지고 정답 동사를 남기면 정답 둘"}
+    - {en: "Get the fire extinguisher and saline ready.", tag: "소화 준비", icon: fire, why: "Get ... ready는 무엇을 준비된 상태로 만들다라는 틀이에요. 소화기와 식염수를 and로 묶어 한 번에 챙기라고 해요.", decoy: "and gauze", dk: ["생리식염수는 불길을 끄는 데 쓰입니다.", "소화기는 미리 위치를 알아 둡니다."], kd: "ff", ans: "extinguisher", wr: ["blanket", "escape", "drill"], reason: "준비 지시 문장 - 준비할 물품을 바꾸면 불을 못 끔"}
+    - {en: "I smell smoke and there's oxygen pooling, kill the ESU before this ignites.", tag: "발화 임박", icon: fire, why: "두 가지 관찰을 and로 이어 근거를 대고, kill the ESU before this ignites가 곧바로 할 행동이에요. before this ignites가 불붙기 전이라는 시한이에요.", decoy: "and there's water pooling,", dk: ["산소가 고이면 작은 불꽃에도 불이 붙기 쉽습니다.", "연기 냄새는 소작 부위에서 올라옵니다."], kd: "ff", ans: "ignites", wr: ["melts", "spills", "jams"], reason: "위기 지시 문장 - 끄기를 준비·확인으로 바꾸면 처치가 늦어지고 정답 동사를 남기면 정답 둘"}
+    - {en: "Deactivate it now, before the risk gets worse.", tag: "지금 차단", icon: siren, why: "now가 미루지 말라는 신호이고, before the risk gets worse가 지금 해야 하는 이유예요. gets worse는 점점 나빠진다는 뜻이에요.", decoy: "gets louder", dk: ["위험은 소작을 계속할수록 커집니다.", "위험이 커지면 불꽃이 번질 수 있습니다."], kd: "ff", ans: "worse", wr: ["louder", "wider", "longer"], reason: "위기 지시 문장 - 차단을 준비·확인으로 바꾸면 처치가 늦어지고 정답 동사를 남기면 정답 둘"}
+    - {en: "Keep the saline and extinguisher within reach.", tag: "손 닿는 곳", icon: pushpin, why: "within reach는 손이 닿는 거리 안을 한 덩어리로 말하고, Keep은 한 번 놓고 끝이 아니라 계속 그 자리에 두라는 뜻이에요.", decoy: "within sight", dk: ["생리식염수와 소화기를 손 닿는 곳에 둘 수 있게 카트를 가까이 당기세요.", "소화기는 사용법을 미리 알아 둡니다."], kd: "pf", ans: "reach", wr: ["sight", "earshot", "limit"]}
+  order:
+    ko: "소작기 오작동 화재 위험 4문장 순서"
+    why: "먼저 소작기를 끄고, 산소를 낮추고 연료를 치우고, 그래도 불이 붙을 때를 대비해 소화 물품을 준비하고, 손 닿는 곳에 둬요."
+  lines:
+    - ["I smell smoke and there's oxygen pooling, kill the ESU before this ignites.", fire, "연기 냄새가 나고 산소가 고여 있으니 발화 전에 소작기를 끄세요", "차단"]
+    - ["Turn down the oxygen and remove the fuel source.", siren, "산소를 줄이고 인화물 발생원을 제거하세요", "제거"]
+    - ["In case it ignites anyway, get the fire extinguisher and saline ready.", fire, "그래도 불붙을 때를 대비해 소화기와 생리식염수를 준비하세요", "대비"]
+    - ["Keep them within reach until this is over.", pushpin, "상황이 끝날 때까지 손 닿는 곳에 두세요", "배치"]
+- sit: 18
+  rows:
+    - {en: "The return electrode isn't reading, hold cautery.", tag: "소작 중단", icon: siren, why: "isn't reading은 장비가 값을 못 읽는 상태이고, 쉼표 뒤 hold cautery가 그때 할 행동이에요. hold는 멈추고 기다린다는 뜻이에요.", decoy: "isn't charging,", dk: ["접지 전극이 수치를 읽지 못하니 소작을 멈출 수 있게 발판 위치를 확인하세요.", "접지 전극이 수치를 읽지 못하면 화면에 오류가 표시됩니다."], kd: "pf", ans: "reading", wr: ["charging", "heating", "humming"]}
+    - {en: "Let's place a new pad on fresh muscle.", tag: "새 패드", icon: pushpin, why: "a new pad on fresh muscle이 새 패드와 새 자리, 두 가지가 모두 새것이라는 점을 짚어요. fresh는 아직 쓰지 않은 자리라는 뜻이에요.", decoy: "on a clean sheet", dk: ["새 패드를 붙일 근육 자리를 같이 찾아봅시다.", "새 패드는 포장을 뜯자마자 붙입니다."], kd: "pf", ans: "fresh", wr: ["old", "tired", "sore"]}
+    - {en: "Verify contact before we reactivate.", tag: "재작동 전", icon: check, why: "Verify는 맞는지 확실히 확인하다라는 뜻이라 눈으로 한 번 보는 것보다 단단한 동사이고, before we reactivate가 확인을 끝내야 하는 시점이에요.", decoy: "before we restock", dk: ["재작동 전에 접촉을 검증할 수 있게 패드 가장자리를 비추세요.", "재작동 전에는 경보 표시가 꺼졌는지 봅니다."], kd: "pf", ans: "Verify", wr: ["Record", "Mark", "Report"]}
+    - {en: "The return pad failed mid-case, so let's hold cautery.", tag: "고장 대응", icon: siren, why: "The return pad failed mid-case가 일어난 일이고 so let's hold cautery가 그 결과로 할 행동이에요. mid-case는 수술 한가운데라는 뜻이에요.", decoy: "the line", dk: ["수술 도중 접지 패드는 한 번 쓰고 버리는 제품입니다.", "접지 패드 고장은 기기 화면에 오류로 표시됩니다."], kd: "ff", ans: "mid-case", wr: ["pre-case", "post-case", "off-case"], reason: "위기 지시 문장 - 멈추기를 준비·확인으로 바꾸면 처치가 늦어지고 정답 동사를 남기면 정답 둘"}
+    - {en: "Let's secure an alternate path before we cauterize again.", tag: "대체 경로", icon: compass, why: "secure는 확실하게 마련해 두다라는 뜻이라 구해 오기만이 아니라 제대로 갖추는 데까지를 말해요. before we cauterize again이 다시 소작하기 전에 끝내야 한다는 시점이에요.", decoy: "an alternate room", dk: ["대체 경로를 확보할 수 있게 새 패드 포장을 뜯읍시다.", "대체 경로는 새 패드를 붙여서 만듭니다."], kd: "pf", ans: "alternate", wr: ["narrow", "public", "hidden"]}
+    - {en: "Check the electrode reading before we reactivate.", tag: "수치 확인", icon: monitor, why: "18.2와 같은 틀로, 다시 켜기 전에 확인해야 한다는 순서를 못 박아요. reading은 기기가 보여 주는 값을 뜻해요.", decoy: "the electrode tray", dk: ["재작동 전에 전극 수치를 확인할 수 있게 화면을 가까이 돌려 주세요.", "전극 수치는 접촉이 나쁘면 표시되지 않습니다."], kd: "pf", ans: "reading", wr: ["label", "shape", "brand"]}
+  order:
+    ko: "접지 실패 응급 대응 4문장 순서"
+    why: "패드 이상을 알고 먼저 소작을 멈추고, 새 패드를 붙이고, 수치가 나오는지 보고, 접촉을 검증한 뒤에야 다시 켜요."
+  lines:
+    - ["The return pad failed mid-case, so let's hold cautery.", siren, "수술 도중 접지 패드가 고장 났으니 소작을 멈춥시다", "중단"]
+    - ["Let's place a new pad on fresh muscle.", pushpin, "새 근육 위에 새 패드를 붙입시다", "교체"]
+    - ["Check the electrode reading on it.", monitor, "그 패드에서 전극 수치를 확인하세요", "수치"]
+    - ["Once it reads, verify contact before we reactivate.", check, "수치가 나오면 재작동 전에 접촉을 검증하세요", "검증"]
+- sit: 19
+  rows:
+    - {en: "Cautery could trigger an inappropriate ICD shock.", tag: "방전 위험", icon: siren, why: "Cautery could trigger는 could로 확실하지는 않지만 일어날 수 있는 위험을 말하고, inappropriate는 필요하지 않은데도 걸리는 방전이라는 뜻이에요.", decoy: "ICD alarm", dk: ["소작이 심전도에 잡음을 일으킬 수 있습니다.", "소작이 ICD 설정에 영향을 줄 수 있습니다."], kd: "aa", ans: "inappropriate", wr: ["routine", "repeated", "delayed"]}
+    - {en: "We should suspend the ICD with a magnet or programming.", tag: "ICD 정지", icon: gear, why: "should가 의무에 가까운 권고이고, with a magnet or programming이 방법 두 가지를 or로 보여 줘요. 실제 방법은 마취과와 장치 담당 팀이 정해요.", decoy: "or a battery", dk: ["ICD 환자는 외부 제세동 패드를 붙여 둡니다.", "ICD 설정은 장치 담당 팀이 확인합니다."], kd: "ff", ans: "magnet", wr: ["battery", "monitor", "cable"], reason: "처치 판정 문장 - 정지 방법을 바꾸거나 미루면 부적절한 방전 위험"}
+    - {en: "Keep external defib pads on and ready.", tag: "제세동 대기", icon: shield, why: "Keep ... on and ready는 붙여 둔 상태와 쓸 수 있는 상태를 and로 함께 유지하라는 뜻이에요. 외부 패드는 소작 접지 패드와 다른 물건이에요.", decoy: "on and clean", dk: ["외부 제세동 패드를 붙여 둘 수 있게 가슴 피부를 닦으세요.", "제세동 패드는 소작 접지 패드와 다른 물건입니다."], kd: "pf", ans: "ready", wr: ["dry", "loud", "thin"]}
+    - {en: "She has an ICD, so let's disable therapy before we use cautery.", tag: "치료 해제", icon: gear, why: "She has an ICD가 이유이고 so let's disable therapy가 그 결과로 하자는 제안이에요. before we use cautery가 소작을 쓰기 전이라는 시점이에요.", decoy: "before we use suction", dk: ["ICD가 있으니 소작 전에 장치 종류를 확인합니다.", "ICD 치료 기능은 방전과 연결됩니다."], kd: "ff", ans: "disable", wr: ["record", "review", "charge"], reason: "처치 판정 문장 - 비활성화를 확인·기록으로 바꾸면 부적절한 방전 위험"}
+    - {en: "Let's avoid a shock by planning ahead.", tag: "미리 계획", icon: calendar, why: "by planning ahead가 방법을 by + -ing로 말하고, Let's avoid a shock이 같이 피하자는 제안이에요.", decoy: "by working faster", dk: ["미리 계획해서 지연을 피합시다.", "미리 계획해서 혼선을 피합시다."], kd: "aa", ans: "ahead", wr: ["alone", "twice", "aloud"]}
+    - {en: "Keep the magnet ready in case we need it.", tag: "자석 대기", icon: pushpin, why: "in case we need it은 필요할 때를 대비해라는 관용구로, 지금 쓰는 게 아니라 만약을 위한 준비예요. Keep ... ready가 준비된 상태를 유지하라는 뜻이에요.", decoy: "in case we lose", dk: ["필요할 경우를 대비해 자석을 준비해 둘 수 있게 보관 위치를 말해 주세요.", "필요할 경우를 대비해 자석 위치를 알려 주세요."], kd: "pa", ans: "need", wr: ["lose", "break", "drop"]}
+  order:
+    ko: "ICD 방전 위험 4문장 순서"
+    why: "ICD가 있으니 미리 계획하자고 하고, 자석이나 프로그래밍으로 정지하자고 하고, 외부 제세동 패드를 대기시키고, 자석도 함께 준비해 둬요."
+  lines:
+    - ["She has an ICD, so let's plan ahead before we use cautery.", calendar, "ICD가 있으니 소작 전에 미리 계획합시다", "계획"]
+    - ["We should suspend the ICD with a magnet or programming.", gear, "자석이나 프로그래밍으로 ICD를 정지시켜야 합니다", "정지"]
+    - ["Keep external defib pads on and ready.", shield, "외부 제세동 패드를 붙여 두고 준비하세요", "대기"]
+    - ["Along with them, keep the magnet ready in case we need it.", pushpin, "그와 함께 필요할 경우를 대비해 자석을 준비해 두세요", "자석"]
+- sit: 20
+  rows:
+    - {en: "This burn extends beyond the pad site.", tag: "범위 확인", icon: siren, why: "This burn extends beyond ...는 상태 보고이고 beyond가 선을 넘어선 느낌을 줘요. 패드 자리 안에 머물지 않는다는 점이 핵심이에요.", decoy: "the drape edge", dk: ["패드 부위 화상은 패드 아래에서 처음 생깁니다.", "화상 범위는 사진과 함께 기록합니다."], kd: "ff", ans: "beyond", wr: ["along", "across", "within"], reason: "상태 판정 문장 - 범위를 바꾸면 번진 손상을 놓치게 하거나 안심시킴"}
+    - {en: "Let's map the full area of injury.", tag: "범위 그리기", icon: pencil, why: "Let's map은 같이 그려서 확인하자는 제안이고, the full area가 일부가 아니라 전체 범위를 뜻해요. map은 지도를 그리듯 범위를 표시한다는 동사예요.", decoy: "of the incision", dk: ["손상 범위 전체를 사진으로 남깁시다.", "손상 범위 전체를 재서 적어 둡시다."], kd: "aa", ans: "map", wr: ["cover", "clean", "wrap"]}
+    - {en: "Notify the surgeon, we may need a consult.", tag: "집도의 보고", icon: bell, why: "Notify the surgeon으로 바로 알릴 대상을 먼저 말하고, we may need a consult로 이유와 가능성을 말해요. may는 확정이 아니고 협진 여부는 의사가 정해요.", decoy: "a refill", dk: ["집도의에게 알리고 사진이 필요할 수 있습니다.", "집도의에게 알리고 추가 처치가 필요할 수 있습니다."], kd: "aa", ans: "consult", wr: ["recount", "refill", "monitor"]}
+    - {en: "There's more tissue damage than we expected.", tag: "손상 보고", icon: siren, why: "There's more ... than we expected는 더 크다는 비교를 than we expected로 기준에 맞대어 말해요. 예상을 넘었다는 점 자체가 알릴 이유예요.", decoy: "than we counted", dk: ["예상보다 조직 손상이 더 깊습니다.", "예상보다 피부 변색이 더 큽니다."], kd: "aa", ans: "expected", wr: ["counted", "measured", "charted"]}
+    - {en: "Let's assess the full extent of this electrical injury.", tag: "전체 평가", icon: magnify, why: "Let's assess는 같이 평가하자는 제안이고, the full extent of ...가 평가할 대상을 범위 전체로 못 박아요.", decoy: "this routine", dk: ["이 전기 손상의 전체 범위를 평가할 수 있게 조명을 비춥시다.", "이 전기 손상의 전체 범위를 평가하기 전에 장갑을 갈아 낍시다."], kd: "pp", ans: "extent", wr: ["cause", "source", "history"]}
+    - {en: "I'll document the injury and notify the team.", tag: "기록·보고", icon: pencil, why: "I'll document ... and notify ...는 내가 하겠다는 약속이고 기록과 보고를 and로 이어요. 기록이 먼저 나오지만 알리는 일을 미루라는 뜻은 아니에요.", decoy: "the schedule", dk: ["손상을 사진으로 남기고 팀에 알릴게요.", "손상 기록은 기관 절차에 따라 남깁니다."], kd: "af", ans: "document", wr: ["measure", "repeat", "review"]}
+  order:
+    ko: "전기 손상 광범위 발견 4문장 순서"
+    why: "화상이 패드 부위를 넘었다고 먼저 알리고, 집도의에게 바로 알리고, 범위를 그려 확인한 뒤, 기록과 팀 알림으로 닫아요."
+  lines:
+    - ["This burn extends beyond the pad site.", siren, "이 화상은 패드 부위를 넘어서 번져 있습니다", "발견"]
+    - ["Notify the surgeon, we may need a consult.", bell, "집도의에게 알리세요, 협진이 필요할 수 있습니다", "알림"]
+    - ["Let's map the full area of injury.", pencil, "손상 범위 전체를 그려 봅시다", "범위"]
+    - ["I'll document it all and notify the team.", board, "전부 기록하고 팀에 알릴게요", "기록"]

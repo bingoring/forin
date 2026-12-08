@@ -1,0 +1,325 @@
+# or-esu-grounding seed 변경 목록 — 메인 세션이 정본 nurse/topics/or.yaml(theme: or-esu-grounding)에 적용한다.
+# situation은 0부터(정본의 이 주제 항목 순서), old는 지금 정본 값 그대로(kp_or-esu-grounding.py가 대조), goals는 목록 전체.
+# 항목의 title·source는 참고용(적용에는 situation·field·old·new만 씀). source: '§9-1' = fix-or-esu-grounding-A.md §9-1 값 ·
+#   '§9-1 선택 C' = 상황 1 선택 C(상대를 집도의로) · '§9-1(약)' = 표가 (약)으로 적은 값 ·
+#   '제안(§9-1에 없음)' = 지금 값이 새 tagline·말투와 어긋나(학습자 쪽을 묘사) 새로 제안한 값(돌려줄 말에 따로 적음).
+# persona.name·ageRange·gender·mood와 상황 제목·role은 21상황 모두 그대로. persona.sub는 상황 1만 바꾼다.
+# keyPhrases 6줄(같은 상황의 keyPhrases 목록에서 옛 → 새, 순서 그대로 — in-json과 같음):
+#   8: Bump up the suction so we capture the plume.  →  I'll bump up the suction so we capture the plume.
+#   9: An adult pad on a child concentrates the current.  →  An adult pad that doesn't fit a child can concentrate the current.
+#   16: Switch to bipolar or use short bursts.  →  Can we switch to bipolar or use short bursts?
+#   17: Turn down the oxygen and remove the fuel source.  →  I'll ask anesthesia to turn down the oxygen — remove the fuel source.
+#   17: Get the fire extinguisher and saline ready.  →  Have saline ready — I'll grab the fire extinguisher.
+#   19: We should suspend the ICD with a magnet or programming.  →  Should we suspend ICD therapy with a magnet or programming?
+- situation: 0
+  title: 접지 패드 부착
+  field: tagline
+  old: Place the grounding pad on clean, dry skin over good muscle mass.
+  new: I've got the grounding pad — where should I put it?
+  source: §9-1
+- situation: 1
+  title: 소작기 출력 설정
+  field: persona.sub
+  old: 순회간호사
+  new: 집도의
+  source: §9-1 선택 C
+- situation: 1
+  title: 소작기 출력 설정
+  field: persona.personality
+  old: 확인을 철저히 함
+  new: 바쁨
+  source: §9-1 선택 C
+- situation: 1
+  title: 소작기 출력 설정
+  field: persona.speakingStyle
+  old: 설정을 복창한다
+  new: 값을 짧게 말한다
+  source: §9-1 선택 C
+- situation: 1
+  title: 소작기 출력 설정
+  field: tagline
+  old: Let's confirm the cut and coag settings with the surgeon before we start.
+  new: I'm ready to start — is the cautery set up?
+  source: §9-1
+- situation: 2
+  title: 패드 피부 밀착 확인
+  field: persona.speakingStyle
+  old: 점검 항목을 짚는다
+  new: 확인 방법을 묻는다
+  source: §9-1
+- situation: 2
+  title: 패드 피부 밀착 확인
+  field: tagline
+  old: Run your hand around the pad edge to make sure it's fully adhered.
+  new: Pad's on — what should we check before we start?
+  source: §9-1
+- situation: 3
+  title: 소작기 작동 점검
+  field: persona.speakingStyle
+  old: 점검 결과를 알린다
+  new: 요청을 받아 함께 확인한다
+  source: §9-1
+- situation: 3
+  title: 소작기 작동 점검
+  field: tagline
+  old: Let's test the unit and check the alarms before the incision.
+  new: You called about the ESU tone sounding off?
+  source: §9-1
+- situation: 4
+  title: 활성 전극 보관
+  field: persona.personality
+  old: 안전 습관이 몸에 뱀
+  new: 손이 빠름
+  source: §9-1
+- situation: 4
+  title: 활성 전극 보관
+  field: persona.speakingStyle
+  old: 습관을 상기시킨다
+  new: 일을 서둘러 처리한다
+  source: §9-1
+- situation: 4
+  title: 활성 전극 보관
+  field: tagline
+  old: When it's not in use, park the active electrode in its holster.
+  new: He's done with the pencil for now — I'll just set it down on the drapes.
+  source: §9-1
+- situation: 5
+  title: 연기 배출 확인
+  field: persona.personality
+  old: 직원 안전을 챙김
+  new: 진행에 집중함
+  source: 제안(§9-1에 없음)
+- situation: 5
+  title: 연기 배출 확인
+  field: persona.speakingStyle
+  old: 장비 사용을 권한다
+  new: 진행을 알린다
+  source: §9-1
+- situation: 5
+  title: 연기 배출 확인
+  field: tagline
+  old: Turn on the smoke evacuator so we're not breathing the plume.
+  new: The surgeon's about to start cauterizing — anything left before we go?
+  source: §9-1
+- situation: 6
+  title: 접지 패드 부위 선택
+  field: persona.speakingStyle
+  old: 근거와 함께 지목한다
+  new: 빠르게 정한다
+  source: §9-1
+- situation: 6
+  title: 접지 패드 부위 선택
+  field: tagline
+  old: Let's pick a well-muscled area and avoid bony or scarred skin.
+  new: Let's put the pad right over his hip bone — it's closest to the site.
+  source: §9-1
+- situation: 7
+  title: 금속 이식물 우회
+  field: persona.personality
+  old: 위험 요소를 미리 챙김
+  new: 협조적
+  source: 제안(§9-1에 없음)
+- situation: 7
+  title: 금속 이식물 우회
+  field: persona.speakingStyle
+  old: 해부 위치를 설명한다
+  new: 위치를 묻는다
+  source: §9-1
+- situation: 7
+  title: 금속 이식물 우회
+  field: tagline
+  old: She has a hip implant, so keep the current path away from that metal.
+  new: I've got the pad ready — where do you want it on her?
+  source: §9-1
+- situation: 8
+  title: 소작 연기 흡입 저감
+  field: persona.personality
+  old: 환경에 민감함
+  new: 수술 보조에 집중함
+  source: §9-1
+- situation: 8
+  title: 소작 연기 흡입 저감
+  field: persona.speakingStyle
+  old: 조정을 제안한다
+  new: 짧게 답한다
+  source: §9-1
+- situation: 8
+  title: 소작 연기 흡입 저감
+  field: tagline
+  old: Let's tighten up smoke capture, the plume is drifting toward the team.
+  new: The surgeon's going to be on the cautery for a while with this one.
+  source: §9-1
+- situation: 9
+  title: 소아 접지 패드 크기
+  field: persona.speakingStyle
+  old: 크기를 강조한다
+  new: 필요한 것을 묻는다
+  source: §9-1
+- situation: 9
+  title: 소아 접지 패드 크기
+  field: tagline
+  old: This is a pediatric case, so we need the correctly sized child pad.
+  new: I'm about to get a grounding pad for her — anything I should know?
+  source: §9-1
+- situation: 10
+  title: 습기·소독액 화상 예방
+  field: persona.speakingStyle
+  old: 위험을 짚어 말한다
+  new: 다음 순서를 묻는다
+  source: §9-1
+- situation: 10
+  title: 습기·소독액 화상 예방
+  field: tagline
+  old: Let's make sure no prep solution pooled under the pad or the drapes.
+  new: Prep's on — what's next before we drape?
+  source: §9-1
+- situation: 11
+  title: 단극·양극 선택
+  field: persona.personality
+  old: 기술적 이해가 깊음
+  new: 평소 방식대로 함
+  source: 제안(§9-1에 없음)
+- situation: 11
+  title: 단극·양극 선택
+  field: persona.speakingStyle
+  old: 차이를 설명한다
+  new: 준비 상황을 알린다
+  source: §9-1
+- situation: 11
+  title: 단극·양극 선택
+  field: tagline
+  old: For this delicate tissue, let's set up bipolar instead of monopolar.
+  new: I've got the monopolar pencil set up like usual — anything else?
+  source: §9-1
+- situation: 11
+  title: 단극·양극 선택
+  field: brief
+  old: 조직과 상황에 맞게 mono·bipolar를 선택하세요.
+  new: 집도의가 정한 mono·bipolar 모드를 확인하고 준비하세요.
+  source: §9-1
+- situation: 11
+  title: 단극·양극 선택
+  field: goals
+  old:
+  - 조직과 위험도에 맞는 모드를 선택한다
+  - 각 모드의 접지 요건을 이해한다
+  new:
+  - 집도의가 고른 모드를 확인하고 준비한다
+  - 각 모드의 접지 요건을 이해한다
+  source: §9-1
+- situation: 12
+  title: 오류 알람 대응
+  field: tagline
+  old: The unit's throwing a pad contact alarm, let's find the fault.
+  new: Got your page about a pad alarm — what's the unit doing?
+  source: §9-1
+- situation: 13
+  title: 부착면 피부 준비
+  field: persona.speakingStyle
+  old: 순서대로 안내한다
+  new: 방법을 묻는다
+  source: §9-1
+- situation: 13
+  title: 부착면 피부 준비
+  field: tagline
+  old: Let's clip the hair and wipe the site so the pad seats well.
+  new: There's a lot of hair where the pad goes — how do you want to handle it?
+  source: §9-1
+- situation: 14
+  title: 이동 후 접촉 재확인
+  field: persona.personality
+  old: 빠짐없이 확인함
+  new: 진행을 서두름
+  source: 제안(§9-1에 없음)
+- situation: 14
+  title: 이동 후 접촉 재확인
+  field: persona.speakingStyle
+  old: 체크리스트처럼 말한다
+  new: 진행을 묻는다
+  source: §9-1
+- situation: 14
+  title: 이동 후 접촉 재확인
+  field: tagline
+  old: We repositioned him, so let's re-check the pad hasn't shifted or lifted.
+  new: He's turned and secured — what do you want to do next?
+  source: §9-1
+- situation: 15
+  title: 접지 부위 화상 발견
+  field: persona.speakingStyle
+  old: 상황을 명확히 보고한다
+  new: 확인을 부탁한다
+  source: §9-1
+- situation: 15
+  title: 접지 부위 화상 발견
+  field: tagline
+  old: There's a burn under the grounding pad, stop and let's get this documented.
+  new: I pulled the old pad off so we can put a new one on — can you take a look?
+  source: §9-1
+- situation: 15
+  title: 접지 부위 화상 발견
+  field: goals
+  old:
+  - 화상을 확인하고 소작을 중단한다
+  - 상처를 관리하고 사건을 보고한다
+  new:
+  - 화상을 확인하고 소작을 중단한다
+  - 상처 처치를 요청하고 사건을 보고한다
+  source: §9-1(약)
+- situation: 16
+  title: 심박동기 소작 간섭
+  field: tagline
+  old: He has a pacemaker, so monopolar could interfere, let's alert anesthesia now.
+  new: Induction went smoothly — anything you need before they start?
+  source: §9-1
+- situation: 17
+  title: 소작기 오작동 화재 위험
+  field: persona.speakingStyle
+  old: 짧고 강하게 외친다
+  new: 놀라서 묻는다
+  source: §9-1
+- situation: 17
+  title: 소작기 오작동 화재 위험
+  field: tagline
+  old: I smell smoke and there's oxygen pooling, kill the ESU before this ignites.
+  new: Something smells off over here — is that the pencil?
+  source: §9-1
+- situation: 17
+  title: 소작기 오작동 화재 위험
+  field: goals
+  old:
+  - 소작기를 즉시 차단해 발화를 막는다
+  - 산소와 인화물을 통제한다
+  new:
+  - 소작기를 즉시 차단해 발화를 막는다
+  - 마취과에 산소 조절을 요청하고 인화물을 치운다
+  source: §9-1(약)
+- situation: 18
+  title: 접지 실패 응급 대응
+  field: persona.speakingStyle
+  old: 대안을 빠르게 제시한다
+  new: 급하게 해결하려 한다
+  source: §9-1
+- situation: 18
+  title: 접지 실패 응급 대응
+  field: tagline
+  old: The return pad failed mid-case, let's secure an alternate path before we cauterize again.
+  new: The surgeon says the cautery isn't working — should I turn the power up?
+  source: §9-1
+- situation: 19
+  title: ICD 방전 위험
+  field: tagline
+  old: She has an ICD, so let's disable therapy before we use cautery to avoid a shock.
+  new: She's under and stable — what do you need from me before the surgeon starts?
+  source: §9-1
+- situation: 20
+  title: 전기 손상 광범위 발견
+  field: persona.speakingStyle
+  old: 소견을 체계적으로 전달한다
+  new: 차분히 부탁한다
+  source: §9-1
+- situation: 20
+  title: 전기 손상 광범위 발견
+  field: tagline
+  old: There's more tissue damage than expected, let's assess the full extent of this electrical injury.
+  new: The pad's off — can you check her skin there before we move her?
+  source: §9-1

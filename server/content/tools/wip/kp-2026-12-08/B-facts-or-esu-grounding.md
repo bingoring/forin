@@ -1,0 +1,51 @@
+# or-esu-grounding — 검토 B가 새로 쓴 사실문 오답(최종에 그대로 남은 것)
+
+- 0.1 [접지 패드 부착] `Skin needs to be clean and dry first.` / ko 피부는 먼저 깨끗하고 말라 있어야 합니다.
+  - 패드를 붙일 자리의 털은 클리퍼로 자릅니다.
+  - 젖은 피부에는 패드가 잘 붙지 않습니다.
+- 0.2 [접지 패드 부착] `Keep it close to the surgical site but not over bone.` / ko 수술 부위 가까이에 두되 뼈 위는 피하세요.
+  - 뼈가 도드라진 곳을 손으로 짚으세요.
+- 0.4 [접지 패드 부착] `The whole pad has to touch the skin.` / ko 패드 전체가 피부에 닿아야 해요.
+  - 일부만 닿은 패드는 열이 몰려요.
+  - 붙일 패드의 젤이 마르지 않았는지 봐요.
+- 1.0 [소작기 출력 설정] `What settings do you want for cut and coag?` / ko 절개와 응고 모드를 어떻게 설정하고 싶으세요?
+  - 절개와 응고 설정값이 선호 카드에 적혀 있나요?
+- 1.1 [소작기 출력 설정] `I'll set it and read it back to you.` / ko 설정하고 나서 다시 읽어 드릴게요.
+  - 읽어 드릴 설정값을 적어 둘게요.
+- 3.0 [소작기 작동 점검] `Power it on and confirm the tone works.` / ko 전원을 켜고 알림음이 작동하는지 확인하세요.
+  - 알림음을 들을 수 있게 볼륨을 키우세요.
+- 3.1 [소작기 작동 점검] `Check the pad contact alarm is active.` / ko 패드 접촉 경보가 활성화되어 있는지 확인하세요.
+  - 접촉 경보를 켤 패드 선을 본체에 꽂으세요.
+- 6.1 [접지 패드 부위 선택] `Avoid bone, scar tissue, and hairy skin.` / ko 뼈, 흉터 조직, 털이 많은 피부는 피하세요.
+  - 피할 부위를 먼저 손으로 짚어 보세요.
+- 6.2 [접지 패드 부위 선택] `Keep it as close to the site as practical.` / ko 가능한 한 부위 가까이에 두세요.
+  - 가까이 붙일 곳의 피부를 살피세요.
+- 7.2 [금속 이식물 우회] `Keep the return path clear of the prosthesis.` / ko 전류가 돌아오는 경로를 인공 삽입물에서 비켜 두세요.
+  - 인공 삽입물이 어느 쪽에 있는지 먼저 확인하세요.
+- 10.2 [습기·소독액 화상 예방] `Let the alcohol prep dry fully first.` / ko 알코올 소독제를 먼저 완전히 말리세요.
+  - 알코올 증기는 드레이프 아래에 갇힐 수 있어요.
+- 11.0 [단극·양극 선택] `Bipolar keeps the current between the tips.` / ko 양극은 전류를 양 끝 사이에만 유지합니다.
+  - 양극은 집은 조직만 응고시킵니다.
+- 13.0 [부착면 피부 준비] `Clip, don't shave, to avoid nicks.` / ko 상처를 피하려면 면도가 아니라 클리핑하세요.
+  - 클리퍼는 날이 피부에 바로 닿지 않게 돼 있어요.
+- 14.1 [이동 후 접촉 재확인] `Feel for any edge that lifted during the move.` / ko 옮기는 동안 들뜬 가장자리가 없는지 느껴 보세요.
+  - 느껴 볼 가장자리 위의 담요를 먼저 걷으세요.
+- 15.1 [접지 부위 화상 발견] `Stop cautery and notify the surgeon and anesthesia.` / ko 소작을 멈추고 집도의와 마취과에 알리세요.
+  - 멈추고 알렸으면 쓰던 기기는 따로 빼 놓으세요.
+- 15.2 [접지 부위 화상 발견] `We need photos, wound care, and an incident report.` / ko 사진, 상처 관리, 사건 보고서가 필요합니다.
+  - 화상 사진은 기관 절차에 따라 찍습니다.
+  - 사건 보고서에 적은 장비는 점검을 받습니다.
+- 15.5 [접지 부위 화상 발견] `I'll file the incident report and notify the team.` / ko 사건 보고서를 제출하고 팀에 알릴게요.
+  - 제출한 보고서는 팀과 함께 되짚을게요.
+- 16.4 [심박동기 소작 간섭] `Let's alert the surgeon now, before we start.` / ko 시작 전에 지금 집도의에게 알립시다.
+  - 알린 내용은 차트에 함께 적읍시다.
+- 17.3 [소작기 오작동 화재 위험] `I smell smoke and there's oxygen pooling, kill the ESU before this ignites.` / ko 연기 냄새가 나고 산소가 고여 있으니 발화 전에 소작기를 끄세요.
+  - 산소가 고인 곳에서는 작은 불꽃에도 금방 불이 붙어요.
+- 17.4 [소작기 오작동 화재 위험] `Deactivate it now, before the risk gets worse.` / ko 위험이 더 커지기 전에 지금 차단하세요.
+  - 차단한 소작기는 다시 켜지 마세요.
+- 18.1 [접지 실패 응급 대응] `Let's place a new pad on fresh muscle.` / ko 아직 쓰지 않은 근육 부위에 새 패드를 붙입시다.
+  - 새로 붙인 패드의 선을 본체에 꽂읍시다.
+- 18.2 [접지 실패 응급 대응] `Verify contact before we reactivate.` / ko 재작동 전에 접촉을 검증하세요.
+  - 검증을 마친 선은 몸에서 떼세요.
+- 20.1 [전기 손상 광범위 발견] `Let's map the full area of injury.` / ko 손상 범위 전체를 그려 봅시다.
+  - 그린 범위는 사진으로도 남깁시다.

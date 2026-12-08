@@ -1,0 +1,34 @@
+# or-hypothermia — 검토 B가 새로 쓴 사실문 오답(최종에 그대로 남은 것)
+
+- 1.3 [가온 담요 적용] `Let's cover her quickly before we lose any body heat.` / ko 체온을 잃기 전에 얼른 덮읍시다.
+  - 얼른 담요를 가져옵시다.
+- 2.0 [가온 수액 적용] `Let's warm the IV fluids before infusing.` / ko 주입하기 전에 정맥 수액을 데웁시다.
+  - 정맥 수액 가온기를 꺼내 옵시다.
+- 4.0 [노출 최소화] `Let's keep everything but the site covered.` / ko 부위만 빼고 나머지는 덮어 둡시다.
+  - 담요와 수술포를 챙깁시다.
+- 5.0 [입실 기저 체온 확인] `Let me check your temperature before we go in.` / ko 들어가기 전에 체온을 확인할게요.
+  - 체온계를 금방 가져올게요.
+- 6.1 [장시간 수술 저체온 위험] `Let's use every warming measure we have.` / ko 우리가 가진 모든 가온 조치를 씁시다.
+  - 가온 조치마다 쓰는 법이 달라요.
+- 7.3 [세척액 가온] `I'll check the irrigation temperature before we start.` / ko 시작하기 전에 세척액 온도를 확인할게요.
+  - 세척액은 보온 캐비닛에서 데워요.
+- 8.1 [소아 저체온 취약] `Let's warm the room and use active warming early.` / ko 실내를 데우고 일찍부터 능동 가온을 씁시다.
+  - 능동 가온 기기 케이블을 미리 풀어 둡시다.
+- 8.2 [소아 저체온 취약] `I'll monitor her temperature very closely.` / ko 체온을 아주 면밀히 감시할게요.
+  - 소아용 체온 탐침을 붙일게요.
+- 9.0 [노인 열손실 대비] `Older patients are prone to rapid heat loss.` / ko 노인 환자는 급격한 열손실에 취약해요.
+  - 노인 환자는 마취 회복이 더 느려요.
+- 9.1 [노인 열손실 대비] `Let's pre-warm before induction.` / ko 유도 전에 미리 가온합시다.
+  - 유도 직후 혈압이 떨어져요.
+- 10.3 [대량 수혈 저체온] `Let's run the blood through the warmer too.` / ko 혈액도 가온기를 거쳐 보냅시다.
+  - 혈액 백도 라벨을 확인합시다.
+- 13.1 [개복 노출 열손실] `Let's cover exposed areas and warm the room.` / ko 노출된 부위를 덮고 실내를 데웁시다.
+  - 따뜻한 이불을 두 장 챙깁시다.
+- 16.1 [저체온 부정맥 발생] `Let's rewarm aggressively and monitor the rhythm.` / ko 적극적으로 재가온하고 리듬을 감시합시다.
+  - 재가온 중에는 혈압도 흔들릴 수 있어요.
+- 16.2 [저체온 부정맥 발생] `Keep the crash cart close by.` / ko 응급 카트를 가까이에 둬요.
+  - 카트를 옮겨 오면 말해 줘요.
+- 17.1 [shivering 산소요구 급증] `Let's actively warm him and consider medication.` / ko 적극적으로 데우고 약물도 고려합시다.
+  - 떨림에 쓰는 약물은 의사가 정해요.
+- 19.4 [저체온 심정지 위험] `Let's prep the code cart just in case.` / ko 혹시 모르니 코드 카트를 준비합시다.
+  - 코드 카트를 준비하면 위치를 알려 주세요.
