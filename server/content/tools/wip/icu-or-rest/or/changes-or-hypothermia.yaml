@@ -74,8 +74,9 @@ changes:
   situation: 가온 담요 적용
   index: 0
   fields:
+  - ko
   - words
-  why: '쉬운 단어 태그 빼기: w-now'
+  why: '쉬운 단어 태그 빼기: w-now / KO2 온풍기·놓다 -> 가온기·적용'
 - kind: sentence
   situation: 가온 담요 적용
   index: 1
@@ -105,13 +106,14 @@ changes:
   index: 1
   fields:
   - words
-  why: '쉬운 단어 태그 빼기: w-room, w-patient'
+  why: '쉬운 단어 태그 빼기: w-room, w-patient / W10 비교급 형용사 A warmer room에 가온기 태그가 붙었다'
 - kind: sentence
   situation: 실내 온도 조정
   index: 5
   fields:
+  - ko
   - words
-  why: '쉬운 단어 태그 빼기: w-room'
+  why: '쉬운 단어 태그 빼기: w-room / S4 번역투·그녀'
 - kind: sentence
   situation: 노출 최소화
   index: 1
@@ -122,8 +124,11 @@ changes:
   situation: 입실 기저 체온 확인
   index: 3
   fields:
+  - en
+  - ko
+  - chunks
   - words
-  why: '쉬운 단어 태그 빼기: w-now'
+  why: '쉬운 단어 태그 빼기: w-now / S1 재기 전에 눈대중으로 정상이라 하지 않게(reads)'
 - kind: sentence
   situation: 입실 기저 체온 확인
   index: 4
@@ -140,8 +145,9 @@ changes:
   situation: 장시간 수술 저체온 위험
   index: 2
   fields:
+  - ko
   - words
-  why: '쉬운 단어 태그 빼기: w-minute'
+  why: '쉬운 단어 태그 빼기: w-minute / KO3 trend는 기록이 아니라 흐름을 보는 말'
 - kind: sentence
   situation: 세척액 가온
   index: 1
@@ -206,5 +212,124 @@ changes:
   situation: 과가온 고체온 대응
   index: 3
   fields:
+  - ko
   - words
-  why: '쉬운 단어 태그 빼기: w-now'
+  why: '쉬운 단어 태그 빼기: w-now / S4 가온을 줄이는 말인데 몸을 빼는 말로 읽힘'
+- kind: sentence
+  situation: 노인 열손실 대비
+  index: 2
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: S2 남자 환자 상황인데 her·9.1과 거의 같은 말
+- kind: sentence
+  situation: shivering 산소요구 급증
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: S3 떨림 약을 간호사가 고려하겠다는 꼴 — 처방을 묻는 말로
+- kind: sentence
+  situation: 노인 열손실 대비
+  index: 5
+  fields:
+  - ko
+  why: S4 그가
+- kind: sentence
+  situation: 중심 체온 지속 감시
+  index: 0
+  fields:
+  - ko
+  why: KO1 그녀
+- kind: sentence
+  situation: 마취 열재분포 대비
+  index: 2
+  fields:
+  - ko
+  why: KO4 그녀
+- kind: sentence
+  situation: 개복 노출 열손실
+  index: 2
+  fields:
+  - ko
+  why: KO5 온풍기 -> 가온기
+- kind: sentence
+  situation: 저체온 심정지 위험
+  index: 0
+  fields:
+  - ko
+  why: KO6 그녀·고위험군
+- kind: sentence
+  situation: 중심 체온 지속 감시
+  index: 5
+  fields:
+  - chunks
+  why: S5 구 경계에서 다시 자름
+- kind: sentence
+  situation: 장시간 수술 저체온 위험
+  index: 3
+  fields:
+  - chunks
+  why: S5 구 경계에서 다시 자름
+- kind: sentence
+  situation: 체온 하강 추세 보고
+  index: 3
+  fields:
+  - chunks
+  why: S5 구 경계에서 다시 자름
+- kind: word
+  id: w-warmer
+  fields:
+  - ko
+  why: 태그된 7문장 가운데 4문장이 수액·혈액 가온기라 온풍기는 틀린 ko(A W9)
+- kind: word
+  id: w-drop
+  fields:
+  - ko
+  why: 명사·자동사 쓰임이 절반이라 하강을 병기(A W17)
+- kind: word
+  id: w-put
+  fields:
+  - ko
+  why: 두 쓰임 모두 puts her at higher risk — 처하게 하다, place와 같은 ko를 가름(A W11)
+- kind: word
+  id: w-trendv
+  fields:
+  - ko
+  why: 흐름을 보는 말이지 기록이 아님(A W15)
+- kind: word
+  id: w-normal
+  fields:
+  - example
+  why: 예문으로 쓰던 문장이 바뀜
+- kind: word
+  id: w-close
+  fields:
+  - ko
+  why: closeby와 같은 핵심어를 가르고 부사 쓰임에 맞춤(A W12)
+- kind: word
+  id: w-start
+  fields:
+  - ko
+  why: 4쓰임 중 3쓰임이 동사(A W14)
+- kind: word
+  id: w-induction
+  fields:
+  - example
+  why: 예문으로 쓰던 문장이 바뀜
+- kind: word
+  id: w-gentle
+  fields:
+  - en
+  - ko
+  - ipa
+  why: 유일한 쓰임이 gently(부사) — 문장이 부사를 쓰면 헤드워드도 부사(A W13)
+- kind: word
+  id: w-backoff
+  fields:
+  - ko
+  why: 가온을 한 단계 줄이는 말인데 몸을 빼는 말로 읽힘(A W16)

@@ -1,0 +1,93 @@
+# 뉘앙스 수정(A N1~N10, C1~C3, SK1~SK5). set 경로는 점으로 나눈다(리스트는 숫자).
+ops:
+  # N1 slider 3
+  - s: 3
+    k: slider
+    set:
+      cue: "간호사 → 순회간호사: 환자가 들어오기 전, 실내 온도를 조금 올리자고 동료에게 가볍게 청한다."
+      scale: ["Could we raise the room temperature a bit?", "Let's crank the heat way up for her.", "Turn the thermostat all the way up and leave it."]
+      answerAt: 0
+      example: "Could we raise the room temperature a bit?"
+      exKo: "실내 온도를 조금 올릴 수 있을까요?"
+      why: "환자가 들어오기 전에 조금 올리자고 가볍게 청하면 동료가 바로 도와요. 확 올리자거나 끝까지 올리고 두자는 말은 너무 더워질 수 있고 확인을 빼먹어요. 실내 온도 조절은 기관 정책에 맞춰 해요."
+  # N2 slider 10
+  - s: 10
+    k: slider
+    set:
+      cue: "간호사 → 마취과 의사: 대량 수혈이 시작되는 순간이다. 가온기를 거치게 하는 일은 간호사가 맡으니, 하고 있다고 알린다."
+      scale: ["Should we maybe warm the blood at some point?", "I'm running the blood through the warmer now.", "Nobody hangs a unit unless I've warmed it myself."]
+      answerAt: 1
+      example: "I'm running the blood through the warmer now."
+      exKo: "지금 혈액을 가온기에 거치고 있어요."
+      why: "수혈이 시작될 때 간호사가 맡은 가온을 하고 있다고 짧게 알리면 마취과는 다른 일에 집중할 수 있어요. 언젠가 데우자는 말은 막연해 차가운 혈액이 그대로 들어갈 수 있고, 내가 데우지 않으면 아무도 걸지 말라는 말은 마취과의 수혈 지시까지 막아요. 혈액제제를 쓸지와 속도는 마취과가 정해요."
+  # N3 slider 2
+  - s: 2
+    k: slider
+    set:
+      scale.1: "This bag has to go through the warmer first."
+      why: "동료가 이미 일하는 중이면 '할 수 있을까요?' 같은 가벼운 청이 협조를 받기 쉬워요. 이 백은 꼭 먼저 거쳐야 한다고 못박으면 바쁜 동료에게 지시처럼 들리고, 처음부터 '멈춰요'라고 하면 불필요하게 다급해 보여요. 가온기 사용은 제조사 사용 설명과 기관 정책을 따라요."
+  # N4 slider 13
+  - s: 13
+    k: slider
+    set:
+      scale.1: "We need to cover her up right now."
+      why: "수술팀이 일하는 중에는 '필요 없는 곳을 덮을 수 있을까요?'가 흐름을 끊지 않아요. 열린 복부는 열이 빠지는 주된 곳이라, 수술에 필요하지 않은 곳은 덮어 둬요. 지금 당장 덮어야 한다고 몰아붙이면 수술팀의 흐름을 끊어요."
+  # N5 slider 20 (가온을 끄는 말은 오답이 아니다)
+  - s: 20
+    k: slider
+    set:
+      scale.1: "Who left the warming on this high? Turn it down."
+      why: "높게 오르는 체온에는 가온을 줄이거나 끄고 계속 지켜보는 것이 간호사가 할 수 있는 대응이에요. 누가 그랬냐고 따지면 팀이 위축되고, 모두 벗기면 노출된 채 체온이 반대로 떨어질 수 있어요. 마취 중에 체온이 계속 오르면 마취과에도 수치와 추세를 알려요."
+  # N6 slider 19 cue
+  - s: 19
+    k: slider
+    set:
+      cue: "간호사 → 마취과 의사: 환자의 체온이 아주 낮고 심박이 느려졌다. 위급함을 알리고 바로 와 달라고 한다."
+  # N9 slider exKo
+  - {s: 0, k: slider, set: {exKo: "심부 체온을 계속 지켜봅시다."}}
+  - {s: 1, k: slider, set: {exKo: "지금 강제 온풍식 가온기를 적용해 주세요."}}
+  - {s: 12, k: slider, set: {exKo: "유도 전에 지금 사전 가온을 시작할게요."}}
+  # N7 swap 3
+  - s: 3
+    k: swap
+    rename_answer:
+      old: "Let's warm the room before she comes in, even if we feel fine."
+      new: "Let's raise the room temperature a bit before she comes in."
+    set:
+      ko: "환자가 들어오기 전에 실내 온도를 조금 올려요"
+  # N8 swap 20 why
+  - s: 20
+    k: swap
+    set:
+      why: "체온이 높게 오르면 가온을 줄이고 지켜보며, 마취 중이면 마취과에도 바로 알려요. 두고 보지도, 모두 벗겨 급히 식히지도 않아요."
+  # SK1~SK5 swap ko
+  - {s: 6, k: swap, set: {ko: "정해진 일정으로 체온 추이를 볼게요"}}
+  - {s: 9, k: swap, set: {ko: "유도 전부터 시작해 내내 능동 가온을 켜 둘게요"}}
+  - {s: 10, k: swap, set: {ko: "혈액은 한 단위씩 가온기를 거쳐 넣을게요"}}
+  - {s: 12, k: swap, set: {ko: "유도 전에 지금 가온을 시작할게요"}}
+  - {s: 15, k: swap, set: {ko: "체온이 낮고 피가 스며 나와요 — 다 데우는 중이고 지금 알려 드려요"}}
+  # C1 context 19
+  - s: 19
+    k: context
+    set:
+      scenes.1.who: "보호자에게"
+      scenes.1.en: "She's hypothermic and bradycardic, and her cold heart is irritable and prone to arrest."
+      scenes.1.fix: "She got very cold and her heartbeat slowed down, so the team is right with her, warming her up."
+      why: "마취과 의사에게는 임상어로 짧게 말해야 정확해요. 보호자에게 같은 말을 풀이 없이 하면 알아듣지 못하고 놀라요. 보호자에게는 무슨 일이 있고 팀이 무엇을 하는지를 쉬운 말로 전해요."
+  # C2 context 20
+  - s: 20
+    k: context
+    set:
+      scenes.0.fix: "Her temperature went up a little high, so we're turning the warming down and watching her closely."
+  # C3 context 12
+  - s: 12
+    k: context
+    set:
+      scenes.2.fix: "We'll warm you first, because the medicine that puts you to sleep can make your body lose heat."
+# N10: all case -> the whole case (다섯 곳). 위치: (s, kind, 경로 또는 'answer')
+allcase:
+  - {s: 0, k: context, path: scenes.0.en}
+  - {s: 0, k: swap, path: answer}
+  - {s: 14, k: slider, path: scale.1}
+  - {s: 14, k: slider, path: example}
+  - {s: 14, k: swap, path: answer}
