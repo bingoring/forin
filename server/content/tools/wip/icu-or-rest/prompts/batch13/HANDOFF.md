@@ -9,3 +9,7 @@
 - (지난 상태) 저작 A‖B 네 개(Sonnet, 백그라운드) 실행 중. 검토 A 지시문 둘(`reviewA-*.md`)은 써 둠(changes 건수만 저작 뒤 채우면 됨). 검토 B 지시문은 저작 B 결과(세기·개별 문제)를 보고 `batch12/reviewB-or-positioning.md` 본보기로 쓸 것 — 첫 일은 저작 B가 돌려준 모양 단서·사실문 둘·길이 규칙 위반을 줄이는 것.
 - 저작이 끝나면: `python3 ROOT/combine_halves.py ROOT/wip/icu-or-rest/or <주제>` → `python3 ROOT/verify_one_theme.py or ROOT/wip/icu-or-rest/or/<주제>.yaml` → 커밋 → 검토 A‖B(Opus) 네 개.
 - 2026-12-07 저작 A‖B·합침 끝(두 주제 검사 통과·63/63, 사실문 둘 hypothermia 29·esu 31), 검토 B 지시문 둘(f9300333·42cf8f1c), Opus 검토 A‖B 네 개 실행 중. 결과 파일: `or/fix-<주제>-A.md`·`or/fix-<주제>-B.md`·`or/_reviewB_<주제>_after.yaml`. 다음: Sonnet 수정(본보기 `prompts/batch12/fix-*.md`) → 오너 결정 요청서(`prompts/batch12/owner-decisions.md` 본보기)
+- 2026-12-08 사용량 한도로 멈춘 검토 네 건을 같은 에이전트로 재개(85286c5c). 검토 A 둘 끝(esu db58b554, hypothermia ae4b146c). 결정 요청서 `owner-decisions.md`(결정 1~6) → 중재자 질문. 검토 B 둘 실행 중.
+- 수정 지시문에 넣을 것: (1) YAML에 on/off/yes/no를 따옴표로 쓰고 끝나면 목록 필드의 불리언·문자열 `True`/`False`를 다시 찾기(esu W1 두 곳). (2) hypothermia 20은 검토 A N5가 이김 — 가온을 끄거나 치우는 말이 원문의 바른 행동이므로, 검토 B 사본의 20.x 오답·빈칸·order에 「가온 끄기」가 오답으로 남았으면 정답 둘로 보고 고친다. (3) 검토 A가 「B에게 넘길 것」으로 적은 문장 목록.
+- 교체 단계(kp 지시문)에 넣을 것: 새 tagline을 **수정 뒤의** 오답·빈칸·decoy와 다시 대조(검토 A는 검토 B 전 값과 대조함).
+
