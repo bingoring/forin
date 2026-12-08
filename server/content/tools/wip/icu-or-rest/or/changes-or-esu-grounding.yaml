@@ -64,12 +64,14 @@ changes:
   id: w-hold
   fields:
   - ko
-  why: 문장에 hold the nozzle(대다)과 hold cautery(보류)가 있다
+  - example
+  why: 문장에 hold the nozzle(대다)과 hold cautery(보류)가 있다 / 5.4 "Hold the nozzle"이 문장에서 빠져 「대다」 뜻을 쓰는 문장이 없어짐 — 보류하다로 줄임(검토 A S4 후속); 예문 문장이 바뀌거나 옮겨 예문을 맞춤(검토 A)
 - kind: word
   id: w-alert
   fields:
   - ko
-  why: notify(알리다)와 뜻이 같아 정답이 둘이 되므로 가른다
+  - example
+  why: notify(알리다)와 뜻이 같아 정답이 둘이 되므로 가른다 / 예문 문장이 바뀌거나 옮겨 예문을 맞춤(검토 A)
 - kind: word
   id: w-notify
   fields:
@@ -84,12 +86,12 @@ changes:
   id: w-damage
   fields:
   - ko
-  why: injury(손상)와 뜻이 같아 정답이 둘이 되므로 가른다
+  why: injury(손상)와 뜻이 같아 정답이 둘이 되므로 가른다 / 훼손은 조직·몸에 어색 — 손상 정도(injury의 손상과 갈림)(검토 A W22)
 - kind: word
   id: w-area
   fields:
   - ko
-  why: site(부위)와 뜻이 같아 정답이 둘이 되므로 가른다
+  why: site(부위)와 뜻이 같아 정답이 둘이 되므로 가른다 / 구역은 몸에 어색 — 곳(site의 부위와는 겹치지 않게)(검토 A W22)
 - kind: word
   id: w-extent
   fields:
@@ -127,14 +129,20 @@ changes:
   situation: 소작기 출력 설정
   index: 3
   fields:
+  - en
+  - ko
+  - chunks
   - words
-  why: '쉬운 단어 태그 빼기: w-start'
+  why: '쉬운 단어 태그 빼기: w-start / 상대가 집도의라 그 앞에서 집도의를 3인칭으로 부르지 않게(검토 A S2, 오너 결정 선택 C)'
 - kind: sentence
   situation: 소작기 출력 설정
   index: 4
   fields:
+  - en
+  - ko
+  - chunks
   - words
-  why: '쉬운 단어 태그 빼기: w-use'
+  why: '쉬운 단어 태그 빼기: w-use / 출력 값은 집도의가 정함 — 간호사가 가장 낮은 값을 쓰겠다고 약속하지 않고 원칙 진술로(검토 A S3)'
 - kind: sentence
   situation: 소작기 출력 설정
   index: 5
@@ -163,8 +171,9 @@ changes:
   situation: 소작기 작동 점검
   index: 4
   fields:
+  - chunks
   - words
-  why: '쉬운 단어 태그 빼기: w-good, w-go'
+  why: '쉬운 단어 태그 빼기: w-good, w-go / 관용구 good to go가 끊기지 않게 청크(검토 A S12)'
 - kind: sentence
   situation: 활성 전극 보관
   index: 2
@@ -175,14 +184,17 @@ changes:
   situation: 활성 전극 보관
   index: 3
   fields:
+  - ko
+  - chunks
   - words
-  why: '쉬운 단어 태그 빼기: w-use'
+  why: '쉬운 단어 태그 빼기: w-use / 홀스터 표기 통일(KO5), 청크(S12)'
 - kind: sentence
   situation: 활성 전극 보관
   index: 5
   fields:
+  - ko
   - words
-  why: '쉬운 단어 태그 빼기: w-time, w-use'
+  why: '쉬운 단어 태그 빼기: w-time, w-use / 홀스터 표기 통일(검토 A KO5)'
 - kind: sentence
   situation: 금속 이식물 우회
   index: 4
@@ -259,8 +271,9 @@ changes:
   situation: 부착면 피부 준비
   index: 2
   fields:
+  - ko
   - words
-  why: '쉬운 단어 태그 빼기: w-good'
+  why: '쉬운 단어 태그 빼기: w-good / 이 상황의 prep은 소독이 아니라 클리핑·닦기 — ko, w-prep 태그 빼기(검토 A KO3·W27)'
 - kind: sentence
   situation: 접지 부위 화상 발견
   index: 0
@@ -277,8 +290,11 @@ changes:
   situation: 접지 부위 화상 발견
   index: 4
   fields:
+  - en
+  - ko
+  - chunks
   - words
-  why: '쉬운 단어 태그 빼기: w-start'
+  why: '쉬운 단어 태그 빼기: w-start / 상처 처치는 의사 오더 — 집도의에게 묻는 말로(검토 A S8)'
 - kind: sentence
   situation: 심박동기 소작 간섭
   index: 1
@@ -295,29 +311,205 @@ changes:
   situation: 심박동기 소작 간섭
   index: 4
   fields:
+  - en
+  - ko
+  - chunks
   - words
-  why: '쉬운 단어 태그 빼기: w-start'
+  why: '쉬운 단어 태그 빼기: w-start / 상대가 마취과 의사라 그 앞에서 anesthesia를 3인칭으로 부르지 않게(검토 A S9)'
 - kind: sentence
   situation: 접지 실패 응급 대응
   index: 1
   fields:
+  - ko
   - words
-  why: '쉬운 단어 태그 빼기: w-new'
+  why: '쉬운 단어 태그 빼기: w-new / 「새 근육」은 뜻이 안 통함 — 아직 쓰지 않은 근육 부위(검토 A KO2)'
 - kind: sentence
   situation: ICD 방전 위험
   index: 3
   fields:
+  - en
+  - ko
+  - chunks
   - words
-  why: '쉬운 단어 태그 빼기: w-use'
+  why: '쉬운 단어 태그 빼기: w-use / 치료 기능 정지는 마취과·장치 팀이 정함 — 단정하지 않고 묻는 말로(검토 A S10)'
 - kind: sentence
   situation: ICD 방전 위험
   index: 5
   fields:
+  - en
+  - ko
+  - chunks
   - words
-  why: '쉬운 단어 태그 빼기: w-need'
+  why: '쉬운 단어 태그 빼기: w-need / 마취과 의사에게 준비를 시키지 않고 자석은 간호사가 챙긴다고(검토 A S11)'
 - kind: sentence
   situation: 전기 손상 광범위 발견
   index: 2
   fields:
+  - ko
   - words
-  why: '쉬운 단어 태그 빼기: w-need'
+  why: '쉬운 단어 태그 빼기: w-need / 문장이 깨진 ko를 고침(검토 A KO4)'
+- kind: word
+  id: w-confirm
+  fields:
+  - example
+  why: 예문 문장이 바뀌거나 옮겨 예문을 맞춤(검토 A)
+- kind: word
+  id: w-surgeon
+  fields:
+  - example
+  why: 예문 문장이 바뀌거나 옮겨 예문을 맞춤(검토 A)
+- kind: word
+  id: w-work
+  fields:
+  - example
+  why: 예문 문장이 바뀌거나 옮겨 예문을 맞춤(검토 A)
+- kind: word
+  id: w-breathe
+  fields:
+  - ko
+  why: 띄어쓰기(검토 A W24)
+- kind: word
+  id: w-rise
+  fields:
+  - example
+  why: 예문 문장이 바뀌거나 옮겨 예문을 맞춤(검토 A)
+- kind: word
+  id: w-practical
+  fields:
+  - ko
+  why: 6.2 "as close to the site as practical" = 가능한 한(검토 A W20)
+- kind: word
+  id: w-delicate
+  fields:
+  - example
+  why: 예문 문장이 바뀌거나 옮겨 예문을 맞춤(검토 A)
+- kind: word
+  id: w-choose
+  fields:
+  - example
+  why: 예문 문장이 바뀌거나 옮겨 예문을 맞춤(검토 A)
+- kind: word
+  id: w-mode
+  fields:
+  - example
+  why: 예문 문장이 바뀌거나 옮겨 예문을 맞춤(검토 A)
+- kind: word
+  id: w-fit
+  fields:
+  - example
+  why: 예문 문장이 바뀌거나 옮겨 예문을 맞춤(검토 A)
+- kind: word
+  id: w-clip
+  fields:
+  - ko
+  why: 「깎다」는 면도로 읽혀 13.0 "Clip, don't shave"와 어긋남 — 짧게 자르다(검토 A W19)
+- kind: word
+  id: w-reach
+  fields:
+  - example
+  why: 예문 문장이 바뀌거나 옮겨 예문을 맞춤(검토 A)
+- kind: word
+  id: w-fresh
+  fields:
+  - ko
+  why: 18.1 "fresh muscle"은 아직 패드를 붙이지 않은 근육 부위 — 쓰지 않은(검토 A W21)
+- kind: word
+  id: w-disable
+  fields:
+  - example
+  why: 예문 문장이 바뀌거나 옮겨 예문을 맞춤(검토 A)
+- kind: word
+  id: w-therapy
+  fields:
+  - example
+  why: 예문 문장이 바뀌거나 옮겨 예문을 맞춤(검토 A)
+- kind: sentence
+  situation: 접지 패드 부착
+  index: 3
+  fields:
+  - ko
+  why: Let's place를 「제가 하겠다」로 옮기지 않게 ko를 고침(검토 A S1)
+- kind: sentence
+  situation: 활성 전극 보관
+  index: 0
+  fields:
+  - ko
+  why: 홀스터 표기 통일(검토 A KO5)
+- kind: sentence
+  situation: 연기 배출 확인
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 상대가 비멸균 순회간호사라 멸균 흡인구를 잡으라고 시키지 않게(검토 A S4)
+- kind: sentence
+  situation: 금속 이식물 우회
+  index: 3
+  fields:
+  - chunks
+  why: 명사구 the current path가 끊기지 않게 청크(검토 A S12)
+- kind: sentence
+  situation: 단극·양극 선택
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 모드는 집도의가 정함 — 집도의의 결정을 전하는 말로(검토 A S5)
+- kind: sentence
+  situation: 단극·양극 선택
+  index: 5
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 모드를 학습자가 고르지 않고 집도의에게 골라 달라고(검토 A S6)
+- kind: sentence
+  situation: 부착면 피부 준비
+  index: 3
+  fields:
+  - ko
+  why: 「깎고」가 면도로 읽혀 짧게 자르고(검토 A S7)
+- kind: sentence
+  situation: 부착면 피부 준비
+  index: 4
+  fields:
+  - chunks
+  why: 명사구 A clean, dry site가 끊기지 않게 청크(검토 A S12)
+- kind: sentence
+  situation: 부착면 피부 준비
+  index: 5
+  fields:
+  - chunks
+  why: 청크(검토 A S12)
+- kind: sentence
+  situation: 이동 후 접촉 재확인
+  index: 2
+  fields:
+  - ko
+  why: en은 shifted(밀림) — 들뜸이 아니라 밀렸다면(검토 A KO1)
+- kind: sentence
+  situation: 소작기 오작동 화재 위험
+  index: 0
+  fields:
+  - ko
+  why: 「차단」은 전원을 끊는 말로 읽힘 — 사용을 멈추세요(검토 A KO6)
+- kind: sentence
+  situation: 소작기 오작동 화재 위험
+  index: 5
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 스크럽테크는 필드 밖 소화기를 둘 수 없음 — 소화기는 내가 둔다(검토 A S13)
+- kind: sentence
+  situation: 전기 손상 광범위 발견
+  index: 4
+  fields:
+  - chunks
+  why: 명사구 of this electrical injury가 끊기지 않게 청크(검토 A S12)

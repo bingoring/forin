@@ -1,0 +1,37 @@
+# or-esu-grounding 수정 데이터 5 — 검토 B가 남긴 약점 둘(지시문 「검토 B가 남긴 약점」).
+# (1) 분야 밖 빈칸 낱말 20문장 — 같은 분야·같은 품사로 다시 고른 낱말. 키 = "상황.문장", 값 = {옛 낱말: 새 낱말}.
+#     정답 칸 자리는 그대로(제자리 바꿈). 17.2(poster)는 다음 단계(K5)라 B 값 그대로 둔다.
+blank_repick:
+  "6.1":  {paper: joint}
+  "9.2":  {loud: thin, blue: warm}
+  "9.4":  {paper: spare, silent: smooth}
+  "9.5":  {mail: stack, paint: order}
+  "10.4": {green: wide, sunny: clean}
+  "11.0": {walls: handles, rooms: cables}
+  "13.1": {sugar: metal}
+  "14.4": {heavy: square, round: plastic}
+  "15.0": {logo: wire, spoon: gel, ticket: tab}
+  "15.1": {Greet: Wrap, Weigh: Fold, Name: Sort}
+  "15.2": {stamps: bands}
+  "16.0": {polish: update}
+  "18.1": {polite: cold}
+  "18.2": {Bless: Rinse, Paint: Tilt, Spell: Pack}
+  "18.4": {imaginary: ordinary, elegant: empty, orange: idle}
+  "19.0": {ornamental: intermittent, educational: audible, agricultural: oval}
+# (16.4 print·dim·spell, 17.5 budget, 19.3 frame·salt는 데이터 2의 새 문장 값에 이미 반영)
+# (2) 오답에 몰린 「뒤 단계 관형절」꼴(N) — 예방 0~14의 칸을 다른 허용 꼴로. 키 = "상황.문장", 값 = {오답 번호(0·1): 새 오답}.
+distractor_cells:
+  "2.3":  {0: "들뜸을 확인할 가장자리 주변을 정리하세요."}          # N → P(앞 단계, 확인하다를 관형절에 남김)
+  "5.0":  {0: "연기 배출기에는 필터가 달렸어요."}                         # N → F(참인 사실, 다른 오답은 P라 사실 둘 아님)
+  "6.2":  {1: "접지 패드는 한 번 쓰고 버립니다."}                            # N → F
+  "7.0":  {1: "이식물은 수술 부위 근처에 있을 수 있습니다."}                 # N → F
+  "7.2":  {0: "돌아오는 전류는 패드를 통해 기계로 들어갑니다."}               # N → F
+  "8.5":  {1: "수술 연기에는 눈에 보이지 않는 입자도 들어 있습니다."}         # N → F
+  "9.2":  {0: "밀착을 확인할 작은 부위에 조명을 맞추세요."}                    # N → P
+  "10.1": {1: "드레이프 아래의 소독제는 잘 마르지 않습니다."}           # N → F
+  "10.2": {0: "말릴 소독제 옆의 거즈를 치우세요."}                         # N → P
+  "14.4": {0: "패드 접착면에는 젤이 발라져 있습니다."}                       # N → F
+  "14.5": {0: "다시 확인할 자리 가까이로 조명을 옮깁시다."}                         # N → P
+  "4.0":  {0: "홀스터에 넣을 전극봉의 선을 모두 풀어 두세요."}                      # P(데이터 2에서 옮김 — 「~려면」「부터」 표지를 피함)
+  "4.5":  {0: "홀스터에 넣을 선을 매번 정리합시다."}                  # N → P
+  "13.5": {1: "붙일 쪽 피부에 미리 표시를 해 둡시다."}                     # N → P

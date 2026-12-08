@@ -1,0 +1,148 @@
+# or-esu-grounding 수정 데이터 2 — 문장 en·ko·chunks·words를 바꾸는 항목(검토 A S1~S14·KO1~KO6)과 그 v46 필드.
+# 키 = "상황.문장"(0부터). 필드는 그 문장에 덮어쓴다(B 사본 값 위). 값은 모두 따옴표로 감쌌다(on·off·yes·no 불리언 방지).
+# B 사본과 다르게 넣은 필드는 이 파일의 값이 이긴다. 오답은 새 ko의 틀(말끝 포함)에 맞춘 것이다.
+sentences:
+  "0.3":   # A S1 (약) — ko만. "Let's place"를 「제가 하겠다」로 옮기지 않는다
+    ko: "접지 패드를 여기에 붙여요."
+    distractorsKo: ["접지 패드를 여기서 꺼내요.", "접지 패드 겉면을 여기서 닦아요."]
+  "1.1":   # 3인칭 정리 — 상대가 집도의이므로 「집도의 말」을 뺌
+    distractorsKo: ["읽어 드릴 설정값을 적어 둘게요.", "설정값은 선호 카드를 따라요."]
+  "1.2":
+    decoy: "the tray"
+  "1.3":   # A S2 (선택 C — 오너 결정: 상대=집도의). 집도의 앞에서 집도의를 3인칭으로 부르지 않는다
+    en: "Let's confirm your cut and coag settings before we start."
+    ko: "시작 전에 선생님 절개·응고 설정을 같이 확인하시죠."
+    chunks: ["Let's confirm", "your cut and coag settings", "before", "we start", "."]
+    words: ["w-confirm", "w-cut", "w-coag", "w-setting"]
+    why: "Let's로 함께 하자는 제안 꼴이라 혼자 정하지 않고 맞춰 본다는 태도가 담기고, your cut and coag settings가 상대가 정한 값을 직접 짚어요. before we start가 시점을 못 박아요."
+    decoy: "the pad size"
+    distractorsKo: ["전원을 켜기 전에 선생님 절개·응고 설정을 같이 확인하시죠.", "시작 전에 선생님 절개·응고 설정 숫자를 같이 확인하시죠."]
+    blank: {answer: "before", options: [{en: "because"}, {en: "before"}, {en: "unless"}, {en: "although"}]}
+  "1.4":   # A S3 [범위] — 값은 집도의가 정한다. 간호사가 「가장 낮은 값을 쓰겠다」고 약속하지 않는다
+    en: "The lowest setting that still works is the safest."
+    ko: "효과가 나는 가장 낮은 설정이 가장 안전합니다."
+    chunks: ["The lowest setting", "that still works", "is", "the safest", "."]
+    words: ["w-low", "w-setting", "w-work"]
+    why: "The lowest setting that still works에서 that still works가 lowest를 제한해, 일이 되는 범위의 맨 아래라는 뜻을 만들어요. is the safest가 그것이 가장 안전하다는 일반 원칙을 말해요. 실제로 어떤 값을 쓸지는 집도의가 정해요."
+    decoy: "that we saw earlier"
+    distractorsKo: ["효과가 나는 가장 낮은 설정이 연기가 가장 적습니다.", "효과가 나는 가장 낮은 설정이 열이 가장 적게 납니다."]
+    blank: {answer: "lowest", options: [{en: "saved"}, {en: "usual"}, {en: "lowest"}, {en: "default"}]}
+  "3.4":   # A S12 (약) — chunks만
+    chunks: ["We're good to go", "once", "the alarm", "checks out", "."]
+    decoy: "the cart"
+  "4.0":   # A KO5 (약) — holster → 홀스터(ko만)
+    ko: "사용하지 않을 때는 항상 전극봉을 홀스터에 넣으세요."
+    distractorsKo: ["홀스터에 넣을 전극봉의 선을 모두 풀어 두세요.", "홀스터는 시작 전에 드레이프에 고정해 둬요."]
+  "4.3":   # A KO5 + S12 (약) — 홀스터, chunks
+    ko: "사용하지 않을 때는 홀스터에 넣어 두세요."
+    chunks: ["When", "it's not in use,", "park it", "in the holster", "."]
+    distractorsKo: ["홀스터에 넣기 전에 팁에 묻은 찌꺼기를 닦으세요.", "사용하지 않을 때도 전극봉은 멸균 상태로 두세요."]
+  "4.5":   # A KO5 (약) — 홀스터. 오답1의 뒤 단계 관형절 꼴(「넣은 뒤에는…」)은 아래 데이터 5에서 다룸
+    ko: "쓸 때마다 매번 홀스터에 넣읍시다."
+    distractorsKo: ["홀스터에 넣을 선을 매번 정리합시다.", "홀스터는 전극봉을 꽂는 통입니다."]
+  "5.4":   # A S4 [범위] — 상대가 비멸균 순회간호사라 멸균 흡인구를 잡으라고 시키지 않는다
+    en: "The nozzle should sit right where the smoke rises."
+    ko: "흡인구는 연기가 올라오는 바로 그 자리에 있어야 해요."
+    chunks: ["The nozzle", "should sit", "right where", "the smoke rises", "."]
+    words: ["w-nozzle", "w-smoke", "w-rise"]
+    why: "should sit은 있어야 한다는 기준을 말하고, right where가 위치를 가장 좁혀서 바로 그 자리로 말해요. the smoke rises는 where 뒤에 오는 절이라 연기가 올라오는 자리를 가리켜요."
+    decoy: "the light shines"
+    distractorsKo: ["흡인구는 연기가 올라오기 전부터 그 자리에 있어야 해요.", "흡인구 호스는 연기가 올라오는 바로 그 자리까지 닿아야 해요."]
+    blank: {answer: "rises", options: [{en: "falls"}, {en: "glows"}, {en: "rises"}, {en: "hides"}]}
+  "7.3":   # A S12 (중) — chunks만
+    chunks: ["She has a hip implant,", "so", "let's watch", "the current path", "."]
+  "11.3":  # A S5 [범위] — 모드는 집도의가 정한다. 집도의의 결정을 전하는 말로
+    en: "For this delicate tissue, the surgeon wants bipolar set up instead of monopolar."
+    ko: "섬세한 조직이라 집도의가 단극 대신 양극을 준비해 달래요."
+    chunks: ["For this delicate tissue,", "the surgeon wants", "bipolar set up", "instead of monopolar", "."]
+    words: ["w-delicate", "w-tissue", "w-surgeon", "w-set", "w-bipolar", "w-monopolar"]
+    why: "For this delicate tissue가 이유를 앞에서 주고, the surgeon wants가 모드를 정하는 사람이 집도의라는 점을 밝혀요. instead of로 고르지 않을 쪽을 함께 말해, 단극 대신 양극이라는 결정을 한 문장에 담아요."
+    decoy: "instead of suction"
+    distractorsKo: ["신경 가까이라 집도의가 단극 대신 양극을 준비해 달래요.", "섬세한 조직이라 집도의가 단극 대신 양극을 미리 시험해 달래요."]
+    blank: {answer: "delicate", options: [{en: "thick"}, {en: "delicate"}, {en: "dense"}, {en: "scarred"}]}
+  "11.5":  # A S6 [범위] — 모드를 학습자가 고르지 않고 집도의에게 골라 달라고 한다
+    en: "Let's ask the surgeon to choose the mode that fits this tissue."
+    ko: "이 조직에 맞는 모드를 집도의에게 골라 달라고 합시다."
+    chunks: ["Let's ask", "the surgeon", "to choose the mode", "that fits this tissue", "."]
+    words: ["w-surgeon", "w-choose", "w-mode", "w-fit", "w-tissue"]
+    why: "Let's ask the surgeon to ...는 모드를 정하는 일을 집도의에게 맡기고 팀이 함께 부탁하자는 제안이에요. that fits this tissue가 mode를 꾸며 기준을 줘요. 어떤 모드인지는 말하지 않고 기준만 말해요."
+    decoy: "this cable"
+    distractorsKo: ["이 조직에 맞는 모드를 집도의에게 적어 달라고 합시다.", "단극과 양극 모드는 장비마다 이름이 다릅니다."]
+    blank: {answer: "fits", options: [{en: "heals"}, {en: "hurts"}, {en: "stains"}, {en: "fits"}]}
+  "13.2":  # A KO3 + W27 — ko만(피부 준비). w-prep(소독제)는 이 문장에서 뺀다
+    ko: "피부 준비를 잘하면 접촉이 좋아지고 화상이 없습니다."
+    words: ["w-mean", "w-contact", "w-burn"]
+    distractorsKo: ["피부 준비를 잘하면 접촉이 좋아지고 시작이 빠릅니다.", "피부 준비를 잘하면 접촉이 좋아지고 소음이 적습니다."]
+  "13.3":  # A S7 (약) — 「깎고」는 면도로 읽힌다
+    ko: "패드가 잘 안착하도록 체모를 짧게 자르고 부위를 닦읍시다."
+    distractorsKo: ["패드가 잘 안착하도록 체모를 자를 곳을 정합시다.", "체모를 자르고 부위를 닦을 클리퍼와 거즈를 챙깁시다."]
+  "13.4":  # A S12 (중) — chunks만. decoy는 바뀐 덩어리 자리에 맞춘다
+    chunks: ["A clean, dry site", "helps", "the pad", "seat evenly", "."]
+    decoy: "the hand"
+  "13.5":  # A S12 (약) — chunks만
+    chunks: ["Let's check", "the skin is ready", "before", "we apply it", "."]
+    decoy: "we clean it"
+  "14.2":  # A KO1 (중) — en은 shifted(밀림). ko만
+    ko: "밀렸다면 눌러 붙이지 말고 교체하세요."
+    distractorsKo: ["밀렸다면 당기지 말고 교체하세요.", "들뜬 부분은 접착력이 이미 약해요."]
+  "15.4":  # A S8 (약)[범위] — 상처 처치는 의사 오더, 간호사는 집도의에게 묻는다
+    en: "Let's document this and ask the surgeon about wound care."
+    ko: "이걸 기록하고 상처 처치는 집도의에게 물어봅시다."
+    chunks: ["Let's document this", "and ask", "the surgeon", "about wound care", "."]
+    words: ["w-document", "w-surgeon", "w-wound", "w-care"]
+    why: "document this는 방금 발견한 일을 글로 남기자는 말이고, ask the surgeon about wound care가 처치는 집도의에게 물어서 정하자는 말이에요. 처치 내용은 의사의 판단을 따라요."
+    decoy: "about the table"
+    distractorsKo: ["이걸 기록하고 상처 사진은 집도의에게 물어봅시다.", "이걸 기록하고 상처 처치 물품은 집도의에게 물어봅시다."]
+    blank: {answer: "document", options: [{en: "label"}, {en: "repeat"}, {en: "document"}, {en: "rehearse"}]}
+  "16.4":  # A S9 ★[범위] — 상대가 마취과 의사라 그 앞에서 「anesthesia」를 3인칭으로 부르지 않는다
+    en: "Let's alert the surgeon now, before we start."
+    ko: "시작 전에 지금 집도의에게 알립시다."
+    chunks: ["Let's alert", "the surgeon", "now,", "before we start", "."]
+    words: ["w-alert", "w-surgeon"]
+    why: "Let's alert는 같이 알리자는 제안이고, the surgeon이 알릴 대상이에요. now와 before we start가 지금 바로·시작 전이라는 두 시점을 겹쳐 말해요."
+    decoy: "quietly,"
+    distractorsKo: ["알린 내용은 차트에 함께 적읍시다.", "단극은 시작하자마자 간섭할 수 있습니다."]
+    blank: {answer: "start", options: [{en: "start"}, {en: "spark"}, {en: "hum"}, {en: "glow"}]}
+  "17.0":  # A KO6 (약) — 「차단」은 전원을 끊는 말로 읽힌다. ko만
+    ko: "소작기 사용을 멈추세요, 발화 위험이 있습니다."
+    distractorsKo: ["소작기 사용을 멈추세요, 불꽃이 이미 보입니다.", "발화 위험은 산소가 고인 곳에서 커집니다."]
+  "17.5":  # A S13 (약)[범위] — 상대가 스크럽테크라 필드 밖 소화기를 테크가 둘 수 없다
+    en: "Keep saline within reach; I'll keep the extinguisher close."
+    ko: "식염수는 손 닿는 곳에 두세요. 소화기는 제가 가까이 둘게요."
+    chunks: ["Keep saline", "within reach;", "I'll keep", "the extinguisher close", "."]
+    words: ["w-keep", "w-saline", "w-reach", "w-extinguisher", "w-close"]
+    why: "Keep은 지시이고 within reach는 손이 닿는 거리 안을 한 덩어리로 말해요. 세미콜론 뒤 I'll keep ...은 소화기는 내가 맡는다는 역할 나누기예요."
+    decoy: "the cable clip close"
+    distractorsKo: ["식염수는 손 닿는 곳에 두세요. 소화기는 제가 한 개 더 둘게요.", "식염수는 손 닿는 곳에 두세요. 소화기에는 압력 게이지가 달렸어요."]
+    blank: {answer: "reach", options: [{en: "tray"}, {en: "earshot"}, {en: "limit"}, {en: "reach"}]}
+  "18.1":  # A KO2 (중) — 「새 근육」은 뜻이 안 통한다. ko를 고치고 오답 둘은 새 ko 길이에 맞춤(오답2 사실문 길이만 늘림)
+    ko: "아직 쓰지 않은 근육 부위에 새 패드를 붙입시다."
+    distractorsKo: ["새로 붙인 패드의 선을 본체에 꽂읍시다.", "쓰던 패드는 접착력이 약해져 다시 쓰지 않습니다."]
+  "19.3":  # A S10 (중)[범위] — 치료 기능 정지를 단정하지 않고 묻는다
+    en: "She has an ICD — should we disable therapy before we use cautery?"
+    ko: "ICD가 있는데, 소작 전에 치료 기능을 꺼야 할까요?"
+    chunks: ["She has an ICD", "— should we disable", "therapy", "before we use", "cautery", "?"]
+    words: ["w-icd", "w-disable", "w-therapy", "w-cautery"]
+    why: "She has an ICD가 이유이고 — should we disable therapy ...?는 하자고 정하지 않고 묻는 말이에요. before we use cautery가 소작을 쓰기 전이라는 시점이에요. 치료 기능을 끌지는 마취과와 장치 팀이 정해요."
+    decoy: "suction"
+    distractorsKo: ["ICD가 있는데, 소작 전에 치료 기능 정지가 차트에 적혀 있나요?", "ICD는 소작 전기를 심장 신호로 잘못 읽곤 해요."]
+    blank: {answer: "disable", options: [{en: "rinse"}, {en: "disable"}, {en: "fold"}, {en: "charge"}]}
+  "19.5":  # A S11 (약~중) — 마취과 의사에게 준비를 시키지 않고, 자석은 간호사가 챙긴다고 약속
+    en: "I'll keep the magnet ready in case you need it."
+    ko: "필요하실 때를 대비해 자석을 준비해 둘게요."
+    chunks: ["I'll keep", "the magnet", "ready", "in case you need it", "."]
+    words: ["w-keep", "w-magnet", "w-ready"]
+    why: "in case you need it은 필요할 때를 대비해라는 관용구로, 지금 쓰는 게 아니라 만약을 위한 준비예요. I'll keep ... ready는 내가 준비된 상태로 둔다는 약속이에요."
+    decoy: "in case you lose it"
+    distractorsKo: ["필요하실 때를 대비해 자석 위치를 말씀드릴게요.", "자석은 ICD의 감지 기능을 잠시 멈춥니다."]
+    blank: {answer: "need", options: [{en: "lose"}, {en: "break"}, {en: "drop"}, {en: "need"}]}
+  "20.2":  # A KO4 (중) — 문장이 깨진 ko. ko만
+    ko: "집도의에게 알리세요, 협진이 필요할 수 있습니다."
+    distractorsKo: ["집도의에게 알리세요, 사진이 필요할 수 있습니다.", "집도의에게 알리세요, 추가 처치가 필요할 수 있습니다."]
+  "20.4":  # A S12 (중) — chunks만
+    chunks: ["Let's", "assess", "the full extent", "of this electrical injury", "."]
+    decoy: "of this routine injury"
+# 단어 예문을 새 문장으로 옮겨야 하는 곳(문장에서 태그가 빠진 단어) — 단어 id → "상황.문장"
+word_example_move:
+  "w-surgeon": "20.2"   # 1.3에서 w-surgeon 빠짐(S2)
+  "w-hold": "18.3"      # 5.4에서 w-hold 빠짐(S4)

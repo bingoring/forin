@@ -1,0 +1,57 @@
+# or-esu-grounding 수정 데이터 3 — 단어(검토 A W1~W27). 키 = 단어 id, 값 = {필드: 새 값}. 모든 문자열은 따옴표로 감쌌다(on 같은 말이 불리언이 되지 않게).
+# 한 줄 사유는 words_why에. §7-1 품사 표(84단어)는 fix_or-esu-grounding_data_3b.yaml(gen3 스크립트가 A 목록에서 뽑음).
+words:
+  w-incision:   {decoyChips: ["en", "ce"]}                                  # W1 ★ 불리언 True
+  w-incident:   {decoyChips: ["en", "cod"], distractorsEn: ["incidence", "instant"]}   # W1 ★, W5 ★ accident→incidence
+  w-case:       {distractorsKo: ["일정", "장비"]}                           # W2 ★ 환자→일정
+  w-pass:       {distractorsKo: ["반납하다", "교체하다"]}                    # W3 ★ 이상 없다→반납하다
+  w-alternate:  {distractorsEn: ["altered", "alternator"]}                  # W4 ★ alternative→altered
+  w-seat:       {distractorsEn: ["seed", "sear"]}                           # W6 ★ sit→sear
+  w-alarm:      {distractorsEn: ["aroma", "arm"]}                           # W7 ★ alert→aroma
+  w-setting:    {distractorsEn: ["seating", "settling"]}                    # W8 setup→seating
+  w-bump:       {distractorsEn: ["bomb", "dump"]}                           # W9 pump→dump
+  w-normal:     {distractorsEn: ["formal", "neural"]}                       # W10 nominal→neural
+  w-remove:     {distractorsKo: ["더하다", "덮어 두다"]}                     # W11 옮겨 놓다→덮어 두다
+  w-return:     {distractorsKo: ["출발(내보내는)", "분기(갈라지는)"]}        # W12 우회(돌아가는)→분기(갈라지는)
+  w-plume:      {distractorsKo: ["연기 냄새", "탄 자국"]}                    # W13 증기 구름→탄 자국
+  w-turn:       {distractorsKo: ["당겨 빼다·떼다", "눌러 붙이다·막다"]}      # W14 정답의 다른 뜻(turn off·up)
+  w-switch:     {distractorsKo: ["손잡이를 돌리다·조이다", "전원을 연결하다·꽂다"]}   # W14 switch off도 switch
+  w-holster:    {distractorsEn: ["bolster", "hostel"]}                      # W15 holder→bolster
+  w-clean:      {distractorsEn: ["glean", "lean"]}                          # W16
+  w-run:        {distractorsEn: ["rid", "ram"]}                             # W16
+  w-park:       {distractorsEn: ["bark", "mark"]}                           # W16
+  w-grab:       {distractorsEn: ["grub", "grade"]}                          # W16
+  w-extend:     {distractorsEn: ["extract", "attend"]}                      # W16
+  w-surgeon:    {distractorsKo: ["마취과 의사", "내과 의사"]}                # W17 전문의→내과 의사
+  w-prep:       {distractorsKo: ["마취제", "보습제"]}                        # W17 세정제→보습제
+  w-evacuator:  {distractorsKo: ["환기구", "가습기"]}                        # W17 흡인기→가습기
+  w-implant:    {distractorsKo: ["배액관", "봉합사"]}                        # W17 이식편→배액관
+  w-ignition:   {distractorsKo: ["냉각", "소화"]}                            # W17 연소→냉각
+  w-nozzle:     {distractorsEn: ["nuzzle", "muzzle"]}                       # W18 nozzel→muzzle
+  w-pacemaker:  {distractorsEn: ["peacemaker", "papermaker"]}               # W18 pastemaker→papermaker
+  w-prosthesis: {distractorsEn: ["prognosis", "synthesis"]}                 # W18 prothesis→synthesis
+  w-dry:        {distractorsEn: ["dim", "shy"]}                             # W18 dye·dray
+  w-extinguisher: {distractorsEn: ["exterminator", "extractor"]}            # W18 distinguisher→exterminator
+  w-clip:       {ko: "짧게 자르다", distractorsKo: ["뿌리째 뽑다", "녹여 없애다"]}   # W19 「깎다」는 면도로 읽힘
+  w-practical:  {ko: "가능한"}                                              # W20 6.2 as close as practical
+  w-fresh:      {ko: "쓰지 않은"}                                           # W21 fresh muscle = 패드를 붙인 적 없는 근육 부위
+  w-damage:     {ko: "손상 정도"}                                           # W22 훼손 → 조직·몸에 어색
+  w-area:       {ko: "곳"}                                                  # W22 구역 → 곳 (A 제안 「곳(부위)」의 부위는 site와 겹쳐 뺌)
+  w-far:        {distractorsKo: ["가까운", "바로 옆의"]}                     # W23 품사(정답 먼은 관형형)
+  w-breathe:    {ko: "숨 쉬다"}                                             # W24 띄어쓰기
+  w-hold:       {ko: "보류하다", cue: "하던 일을 하지 않고 잠시 미뤄 두는 것", distractorsKo: ["서두르다", "재개하다"]}   # S4 후속 — 「대다」 뜻을 쓰는 문장이 없어짐
+  w-nick:       {cue: "날이 스쳐 피부에 생긴 작은 상처"}                     # W25 (중) ko를 되풀이한 cue
+  w-bone:       {cue: "몸을 지탱하는 단단한 조직 — 패드 밑에 있으면 전류가 몰리는 곳"}
+  w-well:       {cue: "무엇이 제대로, 충분히 되는 정도를 말할 때 쓰는 부사"}
+  w-evenly:     {cue: "한쪽으로 치우치지 않고 어디나 똑같이 퍼진 모양"}
+  w-unit:       {cue: "소작기 같은 장비 한 대를 가리키는 말"}
+  w-right:      {cue: "정확히 그 자리에, 틈 없이 붙어 있음을 강조하는 말"}
+  w-size:       {cue: "물건이 얼마나 큰지를 나타내는 규격"}
+  w-wet:        {cue: "물이나 액체가 묻어 마르지 않은 상태"}
+  w-short:      {cue: "길이나 시간이 길지 않은 것"}
+  w-worse:      {cue: "지금보다 상태가 더 안 좋아지는 쪽"}
+  w-therapy:    {cue: "심장 부정맥을 멈추게 하려고 기기가 하는 전기 처치 동작"}
+  w-extent:     {cue: "어떤 일이 미친 크기나 넓이"}
+  w-secure:     {cue: "흔들리지 않게 단단히 마련해 두는 것"}
+  w-cauterize:  {decoyChips: ["caw", "tar"]}                                # W26 cow(낮잡는 말)
+  w-cautery:    {decoyChips: ["caw", "tar"]}
