@@ -3122,7 +3122,7 @@ situations:
     why: Let's는 함께 하자는 제안이라 팀이 같이 맡는 일로 들려요. continuously가 한 번 재고 끝내는 일이 아님을 알려요. 감시를 누가 맡는지는 기관 정책을 따라요.
     decoy: on the monitor
     distractorsKo:
-    - 수술마다 심부 체온을 지속적으로 감시합시다.
+    - 심부 체온 탐침을 먼저 연결합시다.
     - 심부 체온 수치가 기록지에 남아요.
     blank:
       answer: core
@@ -3154,9 +3154,9 @@ situations:
       answer: downward
       options:
       - en: weekly
-      - en: inward
+      - en: stable
       - en: downward
-      - en: forward
+      - en: flat
   - en: Keeping her normothermic is the goal.
     ko: 정상체온을 유지하는 것이 목표예요.
     chunks:
@@ -3172,7 +3172,7 @@ situations:
     tag: 목표 공유
     icon: star
     why: 동명사 주어(Keeping…)로 목표를 한 덩어리로 말해요. is the goal은 팀이 같은 방향을 보게 하는 말이에요.
-    decoy: the risk
+    decoy: the hard part
     distractorsKo:
     - 정상체온 유지는 두 번째 목표예요.
     - 정상체온을 유지하는 도구가 마련됐어요.
@@ -3247,7 +3247,7 @@ situations:
     tag: 팀에 알림
     icon: bell
     why: flag it은 눈에 띄게 알린다는 뜻이에요. 조건을 뒤에 붙여 언제 알리는지 분명히 해요.
-    decoy: politely
+    decoy: the reading keeps jumping
     distractorsKo:
     - 추세 선을 팀 쪽으로도 돌릴게요.
     - 내려가는 추세는 선이 꺾여 그려져요.
@@ -3436,7 +3436,7 @@ situations:
     tag: 서둘러 덮기
     icon: bandage
     why: before 절은 열을 잃기 전이 덮을 때라는 기준을 줘요. quickly는 덮는 속도를 강조해요.
-    decoy: with the warm one
+    decoy: any paperwork
     distractorsKo:
     - 얼른 담요를 가져옵시다.
     - 체온 손실은 노출된 피부로 커요.
@@ -3554,7 +3554,7 @@ situations:
       I'll leave the warmer off until she's visibly cold.: 추워 보일 때까지 기다리면 이미 열이 많이 빠진 뒤다.
       Let's connect the hose to the blanket and place it now.: 호스는 담요에 연결해 쓰는 것이 제조사 사용 설명의 방식이다.
       Let's blow the warmer hose straight onto her chest.: 호스를 담요 없이 몸에 바로 대면 제조사 사용 설명에 어긋나고 피부 손상 위험이 있다.
-    why: 강제공기 가온기는 호스를 전용 담요에 연결해 써요. 호스로 바로 불지 않고, 차가워질 때까지 기다리지도 않아요.
+    why: 강제 온풍식 가온기는 호스를 전용 담요에 연결해 써요. 호스로 바로 불지 않고, 차가워질 때까지 기다리지도 않아요.
     ko: 호스를 담요에 연결해서 지금 씌워요
   order:
     tag: 대화 흐름
@@ -3562,7 +3562,7 @@ situations:
     ko: 온풍 담요 4문장 순서
     why: 덮고, 담요에 가온기를 연결하고, 온도를 맞춘 뒤 다시 확인하는 순서예요. 줄마다 앞 줄의 것을 가리키는 말이 이어져요.
     lines:
-    - en: Let's get the blanket over her before she loses heat.
+    - en: Let's get the blanket over her before she loses more heat.
       icon: bandage
       ko: 열을 잃기 전에 담요를 덮읍시다
       note: 덮기
@@ -3625,7 +3625,7 @@ situations:
     tag: 위험 설명
     icon: faceWorried
     why: Cold fluids를 주어로 세워 위험의 원인을 먼저 말해요. fast가 결과의 속도를 강조해요.
-    decoy: over time
+    decoy: the room temperature
     distractorsKo:
     - 차가운 수액은 냉장 선반에 보관돼요.
     - 차가운 수액은 환자에게 떨림을 일으켜요.
@@ -3706,7 +3706,7 @@ situations:
     why: I'll check는 내가 직접 보겠다는 말이에요. 확인할 대상을 fluid temperature로 정확히 짚어요.
     decoy: for the chart
     distractorsKo:
-    - 수액 온도를 확인하면 주입할게요.
+    - 수액 온도는 가온기 화면에 나와요.
     - 주입 전에 수액 온도계 전원을 켤게요.
     blank:
       answer: temperature
@@ -3871,10 +3871,10 @@ situations:
     blank:
       answer: heat
       options:
-      - en: hearing
+      - en: fluid
       - en: heat
       - en: sleep
-      - en: speech
+      - en: weight
   - en: We can adjust once the case is underway.
     ko: 수술이 진행되면 조정할 수 있어요.
     chunks:
@@ -4337,7 +4337,7 @@ situations:
     tag: 담요 제공
     icon: bandage
     why: I'll get you는 환자에게 바로 가져다주겠다는 말이에요. right away가 지체 없음을 알려 불편을 덜어 줘요.
-    decoy: from the cart
+    decoy: a warm towel
     distractorsKo:
     - 따뜻한 양말을 곧바로 가져다드릴게요.
     - 따뜻한 담요는 대기실에서 많이 써요.
@@ -4368,7 +4368,7 @@ situations:
     why: We'll work to는 결과를 장담하지 않고, 팀이 그렇게 되도록 애쓰겠다는 말이에요. warm and comfortable로 환자가 가장 바라는 두 가지를 짚어요.
     decoy: in the unit
     distractorsKo:
-    - 수술 동안 보호자분도 편안하시도록 힘쓸게요.
+    - 수술 동안 보호자분이 편안하시도록 힘쓸게요.
     - 수술실은 대기실보다 조금 서늘해요.
     blank:
       answer: comfortable
@@ -4376,7 +4376,7 @@ situations:
       - en: comfortable
       - en: confident
       - en: quiet
-      - en: busy
+      - en: awake
   - en: Your temperature reads normal, but let's still get you warm.
     ko: 재 보니 체온은 정상이지만, 그래도 따뜻하게 해 드릴게요.
     chunks:
@@ -4395,14 +4395,14 @@ situations:
     why: reads normal은 재 본 값이 정상이라고 알려 주는 말이에요. 잰 뒤에 하는 말이고, but let's still이 춥다는 느낌을 받아들여 그래도 데우겠다는 뜻을 이어 줘요.
     decoy: Your blanket
     distractorsKo:
-    - 재 보니 체온은 조금 낮지만, 그래도 따뜻하게 해 드릴게요.
+    - 재 보니 체온은 정상이지만, 그래도 의사 선생님께 알려 둘게요.
     - 재 보니 체온은 정상이지만, 그래도 다시 한 번 재 볼게요.
     blank:
       answer: normal
       options:
       - en: low
       - en: normal
-      - en: high
+      - en: borderline
       - en: cold
   - en: I'll come check on you again soon.
     ko: 곧 다시 와서 확인할게요.
@@ -4532,11 +4532,11 @@ situations:
       note: 담요
     - en: With that on, we'll work to keep you warm and comfortable during surgery.
       icon: shield
-      ko: 그걸 덮고, 수술 동안 따뜻하게 해 드리려고 힘쓸게요
+      ko: 그걸 덮으신 채로, 수술 동안에도 따뜻하시도록 힘쓸게요
       note: 설명
-    - en: I'll come check on you again soon.
+    - en: Before then, I'll come check on you again.
       icon: check
-      ko: 곧 다시 와서 확인할게요
+      ko: 그 전에 다시 와서 확인할게요
       note: 재확인
 - title: 장시간 수술 저체온 위험
   sentences:
@@ -4614,7 +4614,7 @@ situations:
     why: trend가 동사로 쓰여 값을 시간 순으로 이어 본다는 뜻이에요. every…minutes로 간격을 말해요. 간격은 기관 정책을 따라요.
     decoy: from the cart
     distractorsKo:
-    - 15분마다 체온 차트를 열게요.
+    - 15분마다 알림을 맞출게요.
     - 체온 추이는 그래프에 따로 나와요.
     blank:
       answer: temperature
@@ -4902,15 +4902,15 @@ situations:
     - w-warm
     - w-bottle
     - w-first
-    cue: '간호사 → 스크럽테크: 스크럽테크가 세척액 병을 더 열어 달라고 한다. 필드에 먼저 올라간 병도 데운 것인지 흐름을 끊지 않고 가볍게 묻는다.'
+    cue: '간호사 → 스크럽테크: 스크럽테크가 세척액 병을 열어 달라고 한다. 데운 병으로 가져오겠다고 흐름을 끊지 않게 가볍게 알린다.'
     scale:
-    - Are the irrigation bottles warmed already?
-    - Please warm the irrigation bottles before use.
-    - Warm every bottle before it touches the field.
+    - Let me get you warmed bottles first.
+    - Hold on, I have to get warmed ones.
+    - Nothing gets opened until I say so.
     answerAt: 0
-    why: 상대가 이미 병을 다루는 중이면 '이미 데웠나요?'가 부담이 적고 확인도 남아요. 처음부터 지시하듯 말하면 하던 일을 끊어요. 가온 방법은 기관 정책과 제조사 사용 설명을 따라요.
-    example: Are the irrigation bottles warmed already?
-    exKo: 세척액 병은 이미 데워졌나요?
+    why: 셋 다 데운 병을 쓰겠다는 뜻은 같고 말의 세기만 달라요. 부탁받은 병을 데운 것으로 가져오겠다고 가볍게 알리면 상대의 흐름이 끊기지 않아요. 퉁명스럽게 기다리라고 하거나 내 허락 없이는 못 연다고 하면 협조가 깨져요. 가온 방법은 기관 정책과 제조사 사용 설명을 따라요.
+    example: Let me get you warmed bottles first.
+    exKo: 먼저 데운 병으로 가져다드릴게요.
   - kind: context
     words:
     - w-irrigation
@@ -5273,7 +5273,7 @@ situations:
       answer: early
       options:
       - en: hourly
-      - en: loudly
+      - en: twice
       - en: quietly
       - en: early
   - en: I'll keep active warming on throughout.
@@ -5352,7 +5352,7 @@ situations:
     decoy: on the table
     distractorsKo:
     - 환자가 도착하는 시각은 오늘 일정표에 적혀요.
-    - 환자가 도착하기 전에 가온용 이불을 입구 옆에 놓아 둘게요.
+    - 환자가 도착하기 전에 이송 침대 자리를 비워 둘게요.
     blank:
       answer: ready
       options:
@@ -5540,7 +5540,7 @@ situations:
     tag: 혈액도 가온
     icon: bulb
     why: Let's run은 함께 거치게 하자는 제안이에요. through the warmer too의 too가 수액에 이어 혈액도 포함시켜요.
-    decoy: right now
+    decoy: Let's run the saline
     distractorsKo:
     - 혈액 백도 라벨을 확인합시다.
     - 혈액도 가온기 라인을 봅시다.
@@ -5754,7 +5754,7 @@ situations:
     tag: 감시 지속
     icon: monitor
     why: keep monitoring은 계속 본다는 틀이에요. until 절이 멈출 때를 안정된 때로 정해요.
-    decoy: on the wall
+    decoy: the case ends
     distractorsKo:
     - 회복실에서도 계속 감시할게요.
     - 계속 체온 값을 적을게요.
@@ -6309,7 +6309,7 @@ situations:
     - en: With that covered, I'll keep the forced-air warmer maximized.
       icon: gear
       ko: 그렇게 덮은 채 가온기를 최대로 가동할게요
-      note: 온풍
+      note: 가온
     - en: While it runs, we'll keep checking her skin under that cover.
       icon: check
       ko: 그게 도는 동안 덮개 아래 피부를 계속 확인할게요
@@ -6361,7 +6361,7 @@ situations:
     tag: 효과 설명
     icon: shield
     why: Normothermia가 주어라 정상체온의 이점을 말해요. infection and bleeding risk로 두 가지 위험을 묶어요.
-    decoy: infection for adults
+    decoy: the room temperature
     distractorsKo:
     - 정상체온은 보통 마취 서류에 적어요.
     - 정상체온은 회복실 머무는 시간을 줄여요.
@@ -6619,11 +6619,11 @@ situations:
       - en: printer
       - en: team
       - en: lobby
-  - en: Her coagulation is worse now that she's cold.
-    ko: 체온이 떨어져서 응고 기능이 더 나빠졌어요.
+  - en: Her coagulation seems worse now that she's cold.
+    ko: 체온이 떨어져서 응고 기능이 더 나빠진 것 같아요.
     chunks:
     - Her coagulation
-    - is worse
+    - seems worse
     - now that she's cold
     - .
     words:
@@ -6632,11 +6632,11 @@ situations:
     goal: 1
     tag: 상태 보고
     icon: faceWorried
-    why: now that 절이 변화의 이유를 짧게 붙여요. worse가 지금 상태가 나빠졌다는 결과를 알려요.
+    why: now that 절이 변화의 이유를 짧게 붙여요. seems worse로 단정하지 않고 나빠진 것 같다고 알려요.
     decoy: since noon
     distractorsKo:
-    - 체온이 떨어져서 맥박도 느려졌어요.
-    - 체온이 떨어져서 출혈이 더 늘었어요.
+    - 체온이 떨어져서 맥박도 느려진 것 같아요.
+    - 체온이 떨어져서 출혈이 더 는 것 같아요.
     blank:
       answer: cold
       options:
@@ -6683,7 +6683,7 @@ situations:
     - Her bleeding seems to be getting worse.
     - She's bleeding more and she's cold — please look now.
     answerAt: 2
-    why: 출혈이 번지는 것을 마취과 의사에게 알릴 때는 막연한 '조금'보다 보인 사실과 함께 와 달라는 요청이 분명해요. 원인을 단정하지 않고 본 것을 말하면 돼요. 혈액제제와 약은 마취과가 정해요.
+    why: 출혈이 번지는 것을 마취과 의사에게 알릴 때는 막연한 '조금'보다 보인 사실과 함께 봐 달라는 요청이 분명해요. 원인을 단정하지 않고 본 것을 말하면 돼요. 혈액제제와 약은 마취과가 정해요.
     example: She's bleeding more and she's cold — please look now.
     exKo: 출혈이 늘고 있고 체온도 낮아요 — 지금 봐 주세요.
   - kind: context
@@ -6736,17 +6736,17 @@ situations:
     ko: 저체온 출혈 4문장 순서
     why: 위험을 먼저 팀에 알리고, 알리면서 재가온을 시작하고, 지시된 제제는 가온기를 거치게 하고, 들어가는 동안 체온을 다시 확인해 기록하는 순서예요.
     lines:
-    - en: I'll alert the team about the bleeding risk.
+    - en: She's oozing more, so I'll alert the team about the bleeding risk.
       icon: bell
-      ko: 출혈 위험을 팀에 알릴게요
+      ko: 피가 더 스며 나와서 출혈 위험을 팀에 알릴게요
       note: 알림
     - en: As I make that call, let's rewarm her aggressively.
       icon: fire
       ko: 그렇게 알리면서 적극적으로 재가온합시다
       note: 재가온
-    - en: Whatever you order, I'll run it through the warmer.
+    - en: Any products you order, I'll run through the warmer.
       icon: bulb
-      ko: 지시하시는 건 모두 가온기를 거치게 할게요
+      ko: 지시하시는 제제는 모두 가온기를 거치게 할게요
       note: 제제
     - en: As those go in, I'll recheck her temperature and chart it.
       icon: check
@@ -6897,7 +6897,7 @@ situations:
     cue: '간호사 → 마취과 의사: 리듬이 불규칙해졌고 체온이 낮아지는 중이다. 본 두 가지를 원인으로 단정하지 않고 함께 알린다.'
     scale:
     - Her rhythm changed as her temp dropped.
-    - Her rhythm is irregular and she's cooling.
+    - Her rhythm is irregular — I think it's the cold.
     - Her rhythm is bad — it's the cold, fix it!
     answerAt: 0
     why: 리듬이 변한 것과 체온이 내려간 것을 보인 대로 함께 말하면 원인을 단정하지 않고도 마취과가 판단할 재료를 줘요. 원인을 정해서 처치를 지시하는 말은 간호사의 몫이 아니에요.
@@ -6953,9 +6953,9 @@ situations:
     ko: 저체온 부정맥 4문장 순서
     why: 원인 가능성을 말하고, 그래서 도움을 부르고, 도움이 오는 동안 재가온하며 리듬을 보고, 그 리듬이 바뀔 때에 대비해 카트를 가까이 두는 순서예요.
     lines:
-    - en: Her low temperature could be causing this arrhythmia.
+    - en: Her rhythm just changed — her low temperature could be causing this arrhythmia.
       icon: faceWorried
-      ko: 낮은 체온이 이 부정맥의 원인일 수 있어요
+      ko: 리듬이 방금 바뀌었어요 — 낮은 체온이 이 부정맥의 원인일 수 있어요
       note: 원인
     - en: Because of that, I'm calling for more hands right now.
       icon: bell
@@ -7098,14 +7098,14 @@ situations:
     why: closely가 감시의 강도를 높여요. ask about medication은 약을 정하는 일은 의사에게 맡기고 간호사는 물어본다는 말투예요.
     decoy: at the monitor
     distractorsKo:
-    - 산소포화도를 면밀히 지켜보고 체온도 다시 잴게요.
-    - 산소포화도를 면밀히 지켜보고 센서 위치도 확인할게요.
+    - 산소포화도를 면밀히 지켜보고 체온을 다시 잴게요.
+    - 산소포화도를 면밀히 지켜보고 센서 위치를 확인할게요.
     blank:
       answer: medication
       options:
-      - en: samples
-      - en: photos
-      - en: reports
+      - en: visitors
+      - en: transport
+      - en: discharge
       - en: medication
   nuance:
   - kind: slider
@@ -7170,7 +7170,7 @@ situations:
     tag: 대화 흐름
     icon: compass
     ko: 떨림 4문장 순서
-    why: 도움을 부르고, 데우고, 산소와 포화도를 보고, 지시가 나오면 다시 평가하는 순서예요. 줄마다 앞 줄을 가리키는 말이 이어져요.
+    why: 도움을 부르고, 데우고, 산소와 포화도를 보고, 처방을 요청하며 다시 평가하는 순서예요. 줄마다 앞 줄을 가리키는 말이 이어져요.
     lines:
     - en: I'm calling for help — he's shivering hard and his oxygen demand is spiking.
       icon: bell
@@ -7184,9 +7184,9 @@ situations:
       icon: monitor
       ko: 데우는 동안 산소를 늘리고 포화도를 봅시다
       note: 산소
-    - en: Once the orders are in, I'll reassess his shivering and chart it.
+    - en: With all of that going, I'll ask for orders and reassess his shivering.
       icon: check
-      ko: 지시가 나오면 떨림을 다시 평가하고 기록할게요
+      ko: 그렇게 하면서 처방을 요청하고 떨림을 다시 평가할게요
       note: 재평가
 - title: 재가온 실패 지속 저하
   sentences:
@@ -7332,15 +7332,15 @@ situations:
     - w-temp
     - w-fall
     - w-keep
-    cue: '간호사 → 마취과 의사: 최대한 가온하는데도 체온이 계속 떨어진다. 방금 돌아온 마취과 의사에게 침상 곁으로 와서 봐 달라고 요청한다.'
+    cue: '간호사 → 마취과 의사: 최대한 가온하는데도 체온이 계속 떨어진다. 방금 돌아온 마취과 의사가 체온을 묻는다. 본 것을 알리고 다음 방법을 정해 달라고 분명히 요청한다.'
     scale:
     - Her temp is drifting down a little.
     - Her temp keeps dropping despite warming.
-    - Her temp keeps dropping despite everything — I need you here.
+    - Her temp keeps dropping despite everything — I need your call on next steps.
     answerAt: 2
-    why: 가온을 할 수 있는 만큼 하는데도 떨어지면 원인과 다음 방법은 마취과가 정해요. 본 것과 함께 와 달라는 요청까지 말해야 마취과가 원인을 찾고 다음 방법을 정해요.
-    example: Her temp keeps dropping despite everything — I need you here.
-    exKo: 할 수 있는 건 다 하는데 체온이 계속 떨어져요 — 와 주세요.
+    why: 가온을 할 수 있는 만큼 하는데도 떨어지면 원인과 다음 방법은 마취과가 정해요. 본 것과 함께 다음 방법을 정해 달라는 요청까지 말해야 마취과가 바로 판단할 수 있어요.
+    example: Her temp keeps dropping despite everything — I need your call on next steps.
+    exKo: 할 수 있는 건 다 하는데 체온이 계속 떨어져요 — 다음 방법을 정해 주세요.
   - kind: context
     words:
     - w-temp
@@ -7382,18 +7382,18 @@ situations:
     notes:
       I'll keep waiting; it should turn around soon.: 곧 나아질 거라고 장담하고 기다려서 마취과의 대응이 늦어진다.
       I'll start an advanced rewarming method myself.: 상급 재가온 방법과 원인 감별은 마취과와 의사의 결정이다.
-      Her temp keeps dropping despite warming — I need you to look at her.: 한 일과 본 것을 알리고 와 달라고 요청한다.
+      Her temp keeps dropping despite warming — I need you to look at her.: 한 일과 본 것을 알리고 직접 봐 달라고 요청한다.
     why: 가온에도 계속 떨어지면 마취과에 알려서 원인을 찾고 다음 방법을 정해요. 간호사가 상급 재가온을 임의로 시작하지도, 좋아질 거라 장담하며 기다리지도 않아요.
-    ko: 가온해도 체온이 계속 떨어져요 — 와서 봐 주세요
+    ko: 가온해도 체온이 계속 떨어져요 — 직접 봐 주세요
   order:
     tag: 대화 흐름
     icon: compass
     ko: 재가온 실패 4문장 순서
-    why: 도움을 부르고, 원인을 찾아야 한다고 말하고, 상급 방법의 가능성을 말하고, 가온을 이어 가며 체온을 확인하는 순서예요.
+    why: 도움을 청하고, 원인을 찾아야 한다고 말하고, 상급 방법의 가능성을 말하고, 가온을 이어 가며 체온을 확인하는 순서예요.
     lines:
-    - en: Despite maximal warming, her temp keeps falling, so I'm calling for help.
+    - en: Despite maximal warming, her temp keeps falling, so I need your help.
       icon: bell
-      ko: 최대한 가온해도 떨어져서 도움을 요청해요
+      ko: 최대한 가온해도 떨어져서 도움이 필요해요
       note: 도움
     - en: We need to find the underlying cause of this.
       icon: magnify
@@ -7427,9 +7427,9 @@ situations:
     tag: 위험 알림
     icon: siren
     why: at high risk for가 위험이 높은 상태라는 틀이에요. 짧은 한 문장으로 팀에 상황의 무게를 알려요.
-    decoy: a minor rash
+    decoy: a pressure injury
     distractorsKo:
-    - 저체온성 부정맥 위험이 높아요.
+    - 저산소성 심정지 위험이 높아요.
     - 저체온성 서맥도 같이 보여요.
     blank:
       answer: hypothermic
@@ -7551,15 +7551,15 @@ situations:
     - w-heart
     - w-prep
     - w-code
-    cue: '간호사 → 마취과 의사: 환자의 체온이 아주 낮고 심박이 느려졌다. 머리 쪽에서 모니터를 보던 마취과 의사에게 위급함을 알리고 바로 환자 곁으로 와 달라고 한다.'
+    cue: '간호사 → 마취과 의사: 머리 쪽에서 30도를 본 마취과 의사가 환자 쪽에서 무엇이 보이는지 묻는다. 본 것을 알리고 위급하다는 것을 분명히 전한다.'
     scale:
     - Heads up — she's cold and her heart rate is slow.
-    - Come now — she's very cold and her heart rate is slow.
+    - She's very cold and her heart rate is slow — this can't wait.
     - Emergency — she's arresting, start the code right now!
     answerAt: 1
-    why: 심한 저체온에서 심박이 느리면 마취과를 바로 불러야 해요. '참고로'는 급함이 안 전해지고, 정지라고 단정해 코드를 시작하라고 하는 것은 보인 사실을 넘고 지휘를 가져가는 말이에요. 간호사는 보고하고 카트를 준비해요.
-    example: Come now — she's very cold and her heart rate is slow.
-    exKo: 지금 와 주세요 — 체온이 아주 낮고 심박이 느려요.
+    why: 심한 저체온에서 심박이 느리면 본 것과 위급함을 바로 분명히 전해야 해요. '참고로'는 급함이 안 전해지고, 정지라고 단정해 코드를 시작하라고 하는 것은 보인 사실을 넘고 지휘를 가져가는 말이에요. 간호사는 보고하고 카트를 준비해요.
+    example: She's very cold and her heart rate is slow — this can't wait.
+    exKo: 체온이 아주 낮고 심박이 느려요 — 지체할 수 없어요.
   - kind: context
     words:
     - w-cold
@@ -7593,25 +7593,25 @@ situations:
     - She's a little cold, so I'll keep warming and see how she does.
     - ''
     options:
-    - She's very cold and her heart rate is slow — please come now.
+    - She's very cold and her heart rate is slow — tell me what you need.
     - I'll give her atropine myself to speed up her heart rate.
     - She's a little cold, so I'll keep warming and see how she does.
-    answer: She's very cold and her heart rate is slow — please come now.
+    answer: She's very cold and her heart rate is slow — tell me what you need.
     notes:
-      She's very cold and her heart rate is slow — please come now.: 보인 두 가지를 짧게 알리고 바로 와 달라고 해서 마취과가 지휘를 맡는다.
+      She's very cold and her heart rate is slow — tell me what you need.: 보인 두 가지를 짧게 알리고 지시를 청해서 마취과가 지휘를 맡는다.
       I'll give her atropine myself to speed up her heart rate.: 심박을 올리는 약은 처방과 마취과의 판단이 필요하다.
       She's a little cold, so I'll keep warming and see how she does.: 상황을 작게 말해서 위급함이 안 전해지고 마취과의 대응이 늦어진다.
     why: 심한 저체온과 서맥은 바로 마취과에 알릴 일이에요. 간호사는 본 것을 알리고 카트를 준비해요. 약과 코드 지휘는 마취과가 해요.
-    ko: 체온이 아주 낮고 심박이 느려요 — 지금 와 주세요
+    ko: 체온이 아주 낮고 심박이 느려요 — 필요한 것을 말씀해 주세요
   order:
     tag: 대화 흐름
     icon: compass
     ko: 저체온 심정지 위험 4문장 순서
     why: 도움을 부르고, 재가온과 코드 대비를 하고, 카트를 침상 옆에 두고, 다루는 동안 조심하는 순서예요.
     lines:
-    - en: I'm calling for help now — she's at high risk for a hypothermic arrest.
+    - en: Her pulse is slow, so I'm calling for help — she's at high risk for arrest.
       icon: bell
-      ko: 지금 도움을 부르고 있어요 — 저체온성 심정지 위험이 높아요
+      ko: 맥박이 느려서 도움을 부르고 있어요 — 심정지 위험이 높아요
       note: 도움
     - en: Given that risk, let's rewarm aggressively and prep for a code.
       icon: siren
@@ -7671,7 +7671,7 @@ situations:
     why: Let's reduce는 함께 줄이자는 제안이에요. 가온을 더하는 장면과 반대로 이번에는 줄이는 쪽이에요.
     decoy: the room lights
     distractorsKo:
-    - 가온을 줄인 뒤 다시 잽시다.
+    - 체온은 서서히 내려가요.
     - 능동 가온은 대개 가온기를 써요.
     blank:
       answer: reduce
@@ -7724,15 +7724,15 @@ situations:
     why: way too high가 너무 높음을 강하게 말해요. so let's back off는 그래서 하던 가온을 한 단계 늦추자는 뜻이에요.
     decoy: for sure
     distractorsKo:
-    - 체온이 아까부터 너무 높으니 가온을 늦춥시다.
+    - 체온이 지금 빠르게 오르니 가온을 늦춥시다.
     - 체온이 지금 차트에서 너무 높아요.
     blank:
-      answer: now
+      answer: high
       options:
-      - en: later
-      - en: now
-      - en: soon
-      - en: today
+      - en: steady
+      - en: high
+      - en: normal
+      - en: stable
   - en: Let's watch for any signs she's climbing too high again.
     ko: 다시 너무 높이 오르는 징후가 있는지 지켜봅시다.
     chunks:
@@ -7768,13 +7768,13 @@ situations:
     - w-active
     - w-warm
     - w-high
-    cue: '간호사 → 순회간호사: 가온이 지나쳐 체온이 높게 오르고 있다. 가온을 줄이자고 가볍게 말하고 계속 지켜본다.'
+    cue: '간호사 → 순회간호사: 가온 중 체온이 높게 오르고 있다. 가온을 줄이자고 가볍게 말하고 계속 지켜본다.'
     scale:
     - Let's turn the warming down a bit.
     - Who left the warming on this high? Turn it down.
-    - Stop all warming and uncover her completely!
+    - Rip all the covers off and pack her in ice right now!
     answerAt: 0
-    why: 높게 오르는 체온에는 가온을 줄이거나 끄고 계속 지켜보는 것이 간호사가 할 수 있는 대응이에요. 누가 그랬냐고 따지면 팀이 위축되고, 모두 벗기면 노출된 채 체온이 반대로 떨어질 수 있어요. 마취 중에 체온이 계속 오르면 마취과에도 수치와 추세를 알려요.
+    why: 높게 오르는 체온에는 가온을 줄이거나 끄고 계속 지켜보는 것이 간호사가 할 수 있는 대응이에요. 누가 그랬냐고 따지면 팀이 위축돼요. 얼음으로 급히 식히는 것은 마취과가 정할 일이고, 모두 벗기면 환자가 노출돼요. 마취 중에는 마취과에도 수치와 추세를 바로 알려요.
     example: Let's turn the warming down a bit.
     exKo: 가온을 조금 줄입시다.
   - kind: context
@@ -7831,9 +7831,9 @@ situations:
       icon: faceWorried
       ko: 너무 과했어요 — 체온이 너무 높이 올라요
       note: 보고
-    - en: I'm letting anesthesia know right now.
+    - en: I'm letting anesthesia know about that right now.
       icon: bell
-      ko: 지금 바로 마취과에 알리고 있어요
+      ko: 그걸 지금 바로 마취과에 알리고 있어요
       note: 알림
     - en: As I tell them, let's reduce the active warming now.
       icon: gear
