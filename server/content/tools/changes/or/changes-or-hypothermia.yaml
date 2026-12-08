@@ -1,0 +1,494 @@
+theme: or-hypothermia
+changes:
+- kind: word-remove
+  id: w-now
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-room
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-patient
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-body
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-minute
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-come
+  why: 너무 쉬움(공통 목록)
+- kind: word-remove
+  id: w-up
+  why: 너무 쉬움 — 기초 부사
+- kind: word-remove
+  id: w-have
+  why: 너무 쉬움 — 기초 동사
+- kind: word
+  id: w-temperature
+  fields:
+  - ko
+  why: 문장이 room·fluid temperature까지 쓰여 체온만으로는 맞지 않고, temp(체온 약칭)와 뜻이 같아 가른다
+- kind: word
+  id: w-begin
+  fields:
+  - ko
+  why: start(시작)와 뜻이 같아 듣고 뜻 고르기에서 정답이 둘이 되므로 가른다
+- kind: word
+  id: w-actively
+  fields:
+  - ko
+  why: aggressively(적극적으로)와 뜻이 같아 가른다
+- kind: word
+  id: w-area
+  fields:
+  - ko
+  why: site(부위)와 뜻이 같아 가른다
+- kind: word
+  id: w-source
+  fields:
+  - ko
+  why: cause(원인)와 뜻이 같아 가른다
+- kind: word
+  id: w-setup
+  fields:
+  - ko
+  why: prep(준비하다)과 뜻이 같아 가른다
+- kind: word
+  id: w-prep
+  fields:
+  - ko
+  why: setup(준비하다)과 뜻이 같아 가른다
+- kind: word
+  id: w-maintain
+  fields:
+  - ko
+  why: keep(유지하다)과 뜻이 같아 가른다
+- kind: sentence
+  situation: 중심 체온 지속 감시
+  index: 3
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-now'
+- kind: sentence
+  situation: 가온 담요 적용
+  index: 0
+  fields:
+  - ko
+  - words
+  why: '쉬운 단어 태그 빼기: w-now / KO2 온풍기·놓다 -> 가온기·적용'
+- kind: sentence
+  situation: 가온 담요 적용
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-up'
+- kind: sentence
+  situation: 가온 담요 적용
+  index: 3
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-body'
+- kind: sentence
+  situation: 가온 수액 적용
+  index: 2
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-now'
+- kind: sentence
+  situation: 실내 온도 조정
+  index: 0
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-room'
+- kind: sentence
+  situation: 실내 온도 조정
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-room, w-patient / W10 비교급 형용사 A warmer room에 가온기 태그가 붙었다'
+- kind: sentence
+  situation: 실내 온도 조정
+  index: 5
+  fields:
+  - ko
+  - words
+  why: '쉬운 단어 태그 빼기: w-room / S4 번역투·그녀'
+- kind: sentence
+  situation: 노출 최소화
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-body'
+- kind: sentence
+  situation: 입실 기저 체온 확인
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: '쉬운 단어 태그 빼기: w-now / S1 재기 전에 눈대중으로 정상이라 하지 않게(reads)'
+- kind: sentence
+  situation: 입실 기저 체온 확인
+  index: 4
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-come'
+- kind: sentence
+  situation: 장시간 수술 저체온 위험
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-have'
+- kind: sentence
+  situation: 장시간 수술 저체온 위험
+  index: 2
+  fields:
+  - ko
+  - words
+  why: '쉬운 단어 태그 빼기: w-minute / KO3 trend는 기록이 아니라 흐름을 보는 말'
+- kind: sentence
+  situation: 세척액 가온
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-body'
+- kind: sentence
+  situation: 소아 저체온 취약
+  index: 0
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-body'
+- kind: sentence
+  situation: 소아 저체온 취약
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-room'
+- kind: sentence
+  situation: 노인 열손실 대비
+  index: 0
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-patient'
+- kind: sentence
+  situation: 노인 열손실 대비
+  index: 4
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-patient'
+- kind: sentence
+  situation: 체온 하강 추세 보고
+  index: 2
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-minute'
+- kind: sentence
+  situation: 체온 하강 추세 보고
+  index: 4
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-now'
+- kind: sentence
+  situation: 개복 노출 열손실
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-room'
+- kind: sentence
+  situation: shivering 산소요구 급증
+  index: 0
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-up'
+- kind: sentence
+  situation: 과가온 고체온 대응
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-now'
+- kind: sentence
+  situation: 과가온 고체온 대응
+  index: 3
+  fields:
+  - ko
+  - words
+  why: '쉬운 단어 태그 빼기: w-now / S4 가온을 줄이는 말인데 몸을 빼는 말로 읽힘'
+- kind: sentence
+  situation: 노인 열손실 대비
+  index: 2
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: S2 남자 환자 상황인데 her·9.1과 거의 같은 말
+- kind: sentence
+  situation: shivering 산소요구 급증
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: S3 떨림 약을 간호사가 고려하겠다는 꼴 — 처방을 묻는 말로
+- kind: sentence
+  situation: 노인 열손실 대비
+  index: 5
+  fields:
+  - ko
+  why: S4 그가
+- kind: sentence
+  situation: 중심 체온 지속 감시
+  index: 0
+  fields:
+  - ko
+  why: KO1 그녀
+- kind: sentence
+  situation: 마취 열재분포 대비
+  index: 2
+  fields:
+  - ko
+  why: KO4 그녀
+- kind: sentence
+  situation: 개복 노출 열손실
+  index: 2
+  fields:
+  - ko
+  why: KO5 온풍기 -> 가온기
+- kind: sentence
+  situation: 저체온 심정지 위험
+  index: 0
+  fields:
+  - ko
+  why: KO6 그녀·고위험군
+- kind: sentence
+  situation: 중심 체온 지속 감시
+  index: 5
+  fields:
+  - chunks
+  why: S5 구 경계에서 다시 자름
+- kind: sentence
+  situation: 장시간 수술 저체온 위험
+  index: 3
+  fields:
+  - chunks
+  why: S5 구 경계에서 다시 자름
+- kind: sentence
+  situation: 체온 하강 추세 보고
+  index: 3
+  fields:
+  - chunks
+  why: S5 구 경계에서 다시 자름
+- kind: word
+  id: w-warmer
+  fields:
+  - ko
+  why: 태그된 7문장 가운데 4문장이 수액·혈액 가온기라 온풍기는 틀린 ko(A W9)
+- kind: word
+  id: w-drop
+  fields:
+  - ko
+  why: 명사·자동사 쓰임이 절반이라 하강을 병기(A W17)
+- kind: word
+  id: w-put
+  fields:
+  - ko
+  why: 두 쓰임 모두 puts her at higher risk — 처하게 하다, place와 같은 ko를 가름(A W11)
+- kind: word
+  id: w-trendv
+  fields:
+  - ko
+  why: 흐름을 보는 말이지 기록이 아님(A W15)
+- kind: word
+  id: w-normal
+  fields:
+  - example
+  why: 예문으로 쓰던 문장이 바뀜
+- kind: word
+  id: w-close
+  fields:
+  - ko
+  why: closeby와 같은 핵심어를 가르고 부사 쓰임에 맞춤(A W12)
+- kind: word
+  id: w-start
+  fields:
+  - ko
+  why: 4쓰임 중 3쓰임이 동사(A W14)
+- kind: word
+  id: w-induction
+  fields:
+  - example
+  why: 예문으로 쓰던 문장이 바뀜
+- kind: word
+  id: w-gentle
+  fields:
+  - en
+  - ko
+  - ipa
+  why: 유일한 쓰임이 gently(부사) — 문장이 부사를 쓰면 헤드워드도 부사(A W13)
+- kind: word
+  id: w-backoff
+  fields:
+  - ko
+  why: 가온을 한 단계 줄이는 말인데 몸을 빼는 말로 읽힘(A W16)
+- kind: sentence
+  situation: 입실 기저 체온 확인
+  index: 2
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 'keyPhrase 교체(2026-12-08 사용자 결정, 묶음 13): We''ll keep you warm and comfortable during surgery → We''ll work to keep you warm and comfortable during surgery.(결과를 장담하지 않는 약속으로 — 검토 A K1); words 그대로'
+- kind: word
+  id: w-comfortable
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-08 사용자 결정, 묶음 13): 예문을 바꾼 문장으로'
+- kind: word
+  id: w-during
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-08 사용자 결정, 묶음 13): 예문을 바꾼 문장으로'
+- kind: word
+  id: w-surgery
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-08 사용자 결정, 묶음 13): 예문을 바꾼 문장으로'
+- kind: sentence
+  situation: 중증 저체온 응고장애
+  index: 0
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 'keyPhrase 교체(2026-12-08 사용자 결정, 묶음 13): Her hypothermia is impairing coagulation → Her hypothermia may be impairing coagulation.(원인 단정을 가능성으로 낮춤 — 출혈 원인 판단은 의사; 검토 A K3); words 그대로'
+- kind: word
+  id: w-impair
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-08 사용자 결정, 묶음 13): 예문을 바꾼 문장으로'
+- kind: word
+  id: w-coagulation
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-08 사용자 결정, 묶음 13): 예문을 바꾼 문장으로'
+- kind: sentence
+  situation: 저체온 심정지 위험
+  index: 2
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 'keyPhrase 교체(2026-12-08 사용자 결정, 묶음 13): Handle her gently — cold hearts are irritable → I''ll handle her gently — cold hearts are irritable.(상대를 시키는 말을 학습자의 행동 알림으로 — 검토 A K4); words 그대로'
+- kind: word
+  id: w-handle
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-08 사용자 결정, 묶음 13): 예문을 바꾼 문장으로'
+- kind: word
+  id: w-gentle
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-08 사용자 결정, 묶음 13): 예문을 바꾼 문장으로'
+- kind: word
+  id: w-heart
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-08 사용자 결정, 묶음 13): 예문을 바꾼 문장으로'
+- kind: word
+  id: w-irritable
+  fields:
+  - example
+  why: 'keyPhrase 교체(2026-12-08 사용자 결정, 묶음 13): 예문을 바꾼 문장으로'
+- kind: sentence
+  situation: 가온 수액 적용
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-08 사용자 결정, 묶음 13): keyPhrase chunks가 구 경계를 끊음(Cold fluids / drop the core / temperature fast) → Cold fluids / drop / the core temperature / fast — 문장은 그대로'
+- kind: sentence
+  situation: 목표 정상체온 유지
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-08 사용자 결정, 묶음 13): keyPhrase chunks가 구 경계를 끊음(Our target / is to keep her / above / 36 degrees) → Our target / is / to keep her / above 36 degrees — 문장은 그대로'
+- kind: sentence
+  situation: 마취 열재분포 대비
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-08 사용자 결정, 묶음 13): keyPhrase chunks가 구 경계를 끊음(Heat redistributes / right after / induction) → Heat / redistributes / right after induction — 문장은 그대로'
+- kind: sentence
+  situation: 목표 정상체온 유지
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-08 사용자 결정, 묶음 13): keyPhrase chunks가 구 경계를 끊음(Normothermia lowers / infection / and bleeding risk) → Normothermia / lowers / infection and bleeding risk — 문장은 그대로'
+- kind: sentence
+  situation: 중심 체온 지속 감시
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-08 사용자 결정, 묶음 13): keyPhrase chunks가 구 경계를 끊음(I''ll watch / for any / downward trend) → I''ll watch / for / any downward trend — 문장은 그대로'
+- kind: sentence
+  situation: 가온 담요 적용
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-08 사용자 결정, 묶음 13): keyPhrase chunks가 구 경계를 끊음(I''ll set it / to the appropriate / temperature) → I''ll set it / to / the appropriate temperature — 문장은 그대로'
+- kind: sentence
+  situation: 실내 온도 조정
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-08 사용자 결정, 묶음 13): keyPhrase chunks가 구 경계를 끊음(A warmer room / reduces the patient''s / heat loss) → A warmer room / reduces / the patient''s heat loss — 문장은 그대로'
+- kind: sentence
+  situation: 입실 기저 체온 확인
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-08 사용자 결정, 묶음 13): keyPhrase chunks가 구 경계를 끊음(Let me check / your temperature / before we / go in) → Let me check / your temperature / before / we go in — 문장은 그대로'
+- kind: sentence
+  situation: 체온 하강 추세 보고
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-08 사용자 결정, 묶음 13): keyPhrase chunks가 구 경계를 끊음(I''m escalating / our / warming measures) → I''m / escalating / our warming measures — 문장은 그대로'
+- kind: sentence
+  situation: 마취 열재분포 대비
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-08 사용자 결정, 묶음 13): keyPhrase chunks가 구 경계를 끊음(Let''s warm her / before we / go under) → Let''s warm her / before / we go under — 문장은 그대로'
+- kind: sentence
+  situation: 재가온 실패 지속 저하
+  index: 1
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-08 사용자 결정, 묶음 13): keyPhrase chunks가 구 경계를 끊음(Let''s look / for an underlying / cause) → Let''s look / for / an underlying cause — 문장은 그대로'
+- kind: sentence
+  situation: 재가온 실패 지속 저하
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-08 사용자 결정, 묶음 13): keyPhrase chunks가 구 경계를 끊음(We may need / advanced rewarming / methods) → We / may need / advanced rewarming methods — 문장은 그대로'
+- kind: sentence
+  situation: 저체온 심정지 위험
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-08 사용자 결정, 묶음 13): keyPhrase chunks가 구 경계를 끊음(She''s / at high risk / for a hypothermic / cardiac arrest) → She''s / at high risk / for / a hypothermic cardiac arrest — 문장은 그대로'
+- kind: sentence
+  situation: 대량 수혈 저체온
+  index: 0
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-08 사용자 결정, 묶음 13): keyPhrase chunks가 구 경계를 끊음(Let''s warm / all / the blood products) → Let''s / warm / all the blood products — 문장은 그대로'
+- kind: sentence
+  situation: 중심 체온 지속 감시
+  index: 2
+  fields:
+  - chunks
+  why: 'keyPhrase 교체(2026-12-08 사용자 결정, 묶음 13): keyPhrase chunks가 구 경계를 끊음(Keeping her / normothermic / is the goal) → Keeping her normothermic / is / the goal — 문장은 그대로'
