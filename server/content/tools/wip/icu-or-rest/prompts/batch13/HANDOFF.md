@@ -15,3 +15,5 @@
 
 - 2026-12-08 오너 답 「권고대로」(5d5e5f8e). 검토 B 둘 커밋(22cfbae1·bf522ca1), 수정 지시문 둘(2a7e7723·20f6996e), 교체 폴더 `../../kp-2026-12-08/`(fe8c3c87), 교체 지시문 `kp-<주제>.md` 둘(37d4234c), Fable 생성 스크립트 뼈대 `gen_fable.py`(3508b731, 주제별 값·FOCUS는 교체 결과를 본 뒤 채움). hypothermia Sonnet 수정 끝·메인 판정 2칸(aee6e84e) → `kp-2026-12-08/or/`에 base·in·changes 복사 → Opus 교체(hypothermia) 실행 중. esu Sonnet 수정 실행 중 — 끝나면 같은 검증(verify_one_theme·kpcheck·불리언·keyPhrase en/chunks 변경 0·새 v46 값 판정) → 커밋 → 복사 → Opus 교체(esu).
 - Fable FOCUS에 넣을 hypothermia 값: 5.3·9.2·17.4 새 v46 필드, 5.3 빈칸 보기 high(넣으면 고열인데 데우자는 말), 20.3 빈칸 보기 today(넣어도 말이 됨), 메인 값 20.3 오답①(「아까부터」)·9.2 빈칸 hourly.
+- 2026-12-08 esu Sonnet 수정 끝·메인 판정 3칸(56b87e31) → `kp-2026-12-08/or/`에 복사 → Opus 교체(esu) 실행 중. 두 교체 담당이 끝나면: 새 K 문장 blank·decoy·distractorsKo 직접 판정 → `_review_input.py`·`_b_authored.py`로 리뷰 입력(정본 바꾸기 전) → `_apply_canon.py kp`·`seed` → merge/ → 합침·검사 → gen_fable.py 채워 Fable 넷.
+- Fable FOCUS에 넣을 esu 값: 검토 A로 바뀐 10문장(1.3·1.4·5.4·11.3·11.5·15.4·16.4·17.5·19.3·19.5)과 ko만 바뀐 문장의 v46 필드, 9.2 빈칸 warm·오답②, 관형절을 사실문·앞 단계로 바꾼 20칸(때 절 오답 4→12), 메인 값 1.3 오답②·13.2 gloves·20.2 reprint, 19.3과 새 K6 19.1 겹침.
