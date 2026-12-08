@@ -10,16 +10,16 @@ stage: 09-lesson-four-steps
 
 - **정할 것:**
   1. OR 묶음 13(or-esu-grounding·or-hypothermia)을 담은 PR #51의 머지 여부. 머지 뒤 콘텐츠 배포 묶음은 OR 1~13이 된다(운영 배포는 쌓아서 한 번에). 남은 OR은 7주제다.
-  2. **§9-1에 없던 seed 제안 값:** 교체 단계(Opus)에서 새 tagline과 상대의 말투를 맞추려고 넣었다.
+  2. **§9-1에 없던 seed 제안 값:** 교체 단계(Opus)에서 새 tagline과 상대의 말투를 맞추려고 넣었다. 결과 검토에서 오너가 추천대로 그대로 두기로 정했다.
      - hypothermia 2 personality `성실하고 손이 빠름`, 16 mood `neutral`·personality `침착함`
      - esu personality 5 `진행에 집중함`, 7 `협조적`, 11 `평소 방식대로 함`, 14 `진행을 서두름`
      - **추천:** 그대로 둔다. 독립 리뷰 넷이 seed를 모두 「그대로 써도 됨」으로 판정했다. 다른 선택: 옛 값으로 되돌린다.
-  3. **esu 상황 17(소작기 오작동 화재 위험)의 말과 goal:** 독립 리뷰가 오너 확인으로 넘겼다.
+  3. **esu 상황 17(소작기 오작동 화재 위험)의 말과 goal:** 결과 검토에서 오너가 추천대로 (a)로 정했다(2026-12-08, 아래 「승인 결과」). 이 PR에 반영했고(e7fc2b77), 바뀐 값만 작성자와 다른 모델(Fable)로 다시 리뷰해 반영했다(2d31039d). 아래는 결과 검토 때 올린 질문이다.
      - 17.3 ko 「…발화 전에 소작기를 끄세요」, 17.4 ko 「…지금 차단하세요」, order 17 줄 1 ko, goals 17[0] 「소작기를 즉시 차단해 발화를 막는다」가 상대인 스크럽테크에게 발생기를 끄라는 말로 읽힌다. 발생기 전원은 멸균 영역 밖의 순회간호사(학습자) 몫이다. 같은 상황의 keyPhrase 17.0 ko는 이미 「소작기 사용을 멈추세요」다. 17.3·17.4 en(`kill the ESU`·`Deactivate it now`)은 keyPhrase가 아니다.
      - 식염수·소화기 문장 17.2·17.5가 goal 2 「마취과에 산소 조절을 요청하고 인화물을 치운다」(2026-12-08 결정으로 바꾼 문구) 아래에 있어 goal 문구와 맞지 않는다.
      - 선택지는 (a) ko 셋을 「소작기 사용을 멈추세요」 쪽으로 맞추고 goals 17[0]을 「소작기 사용을 즉시 멈춰 발화를 막는다」로, goals 17[1]에 「소화 준비」를 더한다, (b) 그대로 둔다, (c) 상대를 집도의로 바꾼다(sub를 두기로 한 결정과 부딪힌다)이다. (a)는 keyPhrase를 건드리지 않지만, ko를 바꾼 두 문장의 changes 항목과 예문 ko(exKo) 연쇄, 같은 모양의 오답, seed goals 두 줄이 함께 바뀐다.
      - **추천:** (a)로 정하고 이 PR에서 반영한 뒤, 바뀐 값만 독립 리뷰(Fable)를 거쳐 머지한다(묶음 12 결과 검토와 같은 흐름). 다른 선택: 이번에는 그대로 머지하고 다음 묶음 PR에서 반영한다.
-  4. **이미 정한 것을 리뷰어가 다시 짚은 것:** 2026-12-08 결정에서 정한 값이라 그대로 두기를 추천한다. 다른 선택은 해당 keyPhrase나 seed를 다시 여는 것이다.
+  4. **이미 정한 것을 리뷰어가 다시 짚은 것:** 2026-12-08 결정에서 정한 값이라 그대로 두기를 추천한다. 다른 선택은 해당 keyPhrase나 seed를 다시 여는 것이다. 결과 검토에서 오너가 추천대로 그대로 두기로 정했다.
      - 말하는 방향: hypothermia 12.0·12.1(마취과 의사에게 생리 설명), 16.2 `Keep the crash cart close by.`(마취과 의사에게 명령문), order 19 줄 4(위기를 지휘하는 의사에게 「차가운 심장은 과민하다」고 설명), esu 12.0~12.2(생체의공 담당자에게 설명·지시), 19.2 `Keep external defib pads on and ready.`(마취과 의사에게 명령문). keyPhrase는 결정에서 유지 또는 유지(약)로 정했고, hypothermia order 19 줄 4는 결정 4로 바꾼 keyPhrase 19.2를 그대로 담은 줄이다.
      - hypothermia goals 20[0] 「가온 중 체온 상승을 인지하고 마취과에 알린다」(결정 5의 문구): 마취과에 알리는 말은 order 20 줄 2 `I'm letting anesthesia know about that right now.`에서만 가르치고, 문장 낱장(20.0~20.4)에는 없다.
      - esu tagline 20 `The pad's off — can you check her skin there before we move her?`(승인 seed)와 20.3 `There's more tissue damage than we expected.`: 20.3이 앞선 예상을 전제한다. 20.3은 20.0의 발견(`This burn extends beyond the pad site.`) 뒤에 오는 말로 읽힌다.
@@ -27,13 +27,14 @@ stage: 09-lesson-four-steps
   - keyPhrase en 9문장 교체(esu 6 — 8.1·9.0·16.1·17.1·17.2·19.1 / hypothermia 3 — 5.2·15.0·19.2), hypothermia 12.2는 ko만 고침, chunks 28문장 다시 자르기(esu 13·hypothermia 15)
   - 정본 seed 101항목(esu 50 — 상황 1 sub `집도의`, tagline 21 등 / hypothermia 51 — 선택 B, 20에 마취과 알리기)
   - 정본 합침, Fable 독립 리뷰 넷(주제마다 상황 0~10·11~20)과 Opus 재확인 반영. **독립 리뷰 뒤 바꾼 seed는 없다.**
-- 테스트(독립 리뷰·재확인 반영 뒤, 436eb189): `verify_lesson_content.py --dept or --baseline origin/master --changes changes/or`(HEAD 기준도) → 위반 0(경고 21은 이전 주제 MH·timeout, 새 두 주제 경고 0), `go test ./...` → 30개 패키지 통과, `npx jest src/theme/contentIcons.test.ts` → 9 passed, `kpcheck.py` → 63/63 ×2, `verify_one_theme.py` 두 주제 경고 0. gencontent 산출물(gen-or.yaml)에서 바뀐 것은 두 주제의 시나리오뿐이다.
+- 테스트(오너 결정 반영과 바뀐 값 독립 리뷰 반영 뒤, 2d31039d): `verify_lesson_content.py --dept or --baseline origin/master --changes changes/or`(HEAD 기준도) → 위반 0(경고 21은 이전 주제 MH·timeout, 새 두 주제 경고 0), `go test ./...` → 30개 패키지 통과, `npx jest src/theme/contentIcons.test.ts` → 9 passed, `kpcheck.py` → 63/63 ×2, `verify_one_theme.py` 두 주제 경고 0. gencontent 산출물(gen-or.yaml)에서 바뀐 것은 두 주제의 시나리오뿐이다.
 - **독립 리뷰:** 검토 A 62·50건, 검토 B 177·149건을 반영했다. 결과 검토 전에, 검토 B를 거치지 않은 값과 **바꾼 keyPhrase, seed가 바뀐 상황의 값 전부**(중재자 지시), 검토 B가 쓴 사실문 오답을 작성자와 다른 모델(Fable)로 다시 리뷰했다(아래 「독립 리뷰」). 두 주제 모두 상황 0~10과 11~20을 두 리뷰어로 나눴다. CRITICAL은 없었다.
   - hypothermia 11~20에서 나온 HIGH 1건을 고쳤다. slider 19와 swap 19가 이미 곁에서 묻고 있는 마취과 의사에게 「와 달라」고 하는 말을 정답으로 두고 있었다. 「체온이 아주 낮고 심박이 느려요 — 필요한 것을 말씀해 주세요」처럼 상황을 알리고 지시를 받는 말로 바꿨다.
   - MEDIUM은 네 리뷰에서 36건이 나왔고 모두 반영했다. 새 tagline 뒤에서 정답 둘이 된 빈칸·오답(hypothermia 5.3 `high`, esu 3.5 `failed`), 정답에 하나를 더한 오답(hypothermia 0.0①, esu 5.4①·15.3①), 장면의 역할과 어긋난 slider(hypothermia 7·18·20, esu 3), 순서가 둘로 읽히거나 앞뒤가 부딪히던 order(hypothermia 15·16·17·20, esu 11), 정답이 해요체인데 사실문 오답만 합쇼체인 칸(esu 7칸)이 중심이었다. esu의 「~ㄹ + 명사」 앞 단계 꼴(MEDIUM 한 건)은 리뷰어가 값을 준 4칸을 먼저 고치고, 리뷰어가 대안을 확인하지 못한 5칸은 재확인에서 고쳤다.
   - 리뷰어 값을 그대로 넣으면 「오답 하나는 정답 길이 이하」를 어기거나 오답 전용 「~면」·어간 상한을 넘기는 칸은 메인 세션이 값을 썼다. 이 값과 그대로 둔 값(15항목)은 리뷰어와 다른 모델(Opus)로 재확인했다. 판정은 CRITICAL·HIGH 0이었고, 고칠 것 MEDIUM 1·LOW 3(8칸)을 모두 반영했다(5986a350). MEDIUM은 hypothermia 20.1①이었다. 메인 값 「체온은 서서히 내려가요」는 체온이 오르는 장면에서 방향을 뒤집고 실제보다 안심되는 상태 보고가 되어, 사실문 「마취 중 고체온은 위험해요」로 바꿨다. LOW는 hypothermia 15.2①(정답에 한 단계를 더한 말), esu 18.2②(메인 값의 「~ㄹ수록」도 오답에만 있는 표지), esu 「~ㄹ + 명사」 5칸이다.
   - 재확인자의 범위 밖 메모(esu 4.3, 반영 전부터 오답 둘 다 정답보다 김)도 고쳤다(436eb189). 이 규칙은 기계 검사가 없어 두 주제 전체를 스크립트로 세었고, 어긴 문장은 0이다. **재확인 값 8칸과 4.3①은 다시 리뷰하지 않았다.** 재확인 값은 재확인자가 사본에 넣어 V20·W18~W21·어간 상한을 센 값이고, 4.3①은 메인 값이다.
   - 네 리뷰와 재확인 모두 임상 사실 판정의 일부는 원문을 다시 열지 않고 기억에 기댔다.
+  - 결과 검토 뒤 오너 결정(정할 것 3)을 반영한 값은 Fable로 다시 리뷰했다(`REVIEW-fable-owner-b13.md`). CRITICAL·HIGH·MEDIUM은 없었고, LOW 2건(17.4② 「다시 켜지 마세요」, w-deactivate cue 「꺼서」)을 리뷰어 값 그대로 고쳤다. 그대로 둔 것은 w-deactivate ko 「차단하다」(바꾸려면 오너)와 NIT 정본 skills 17 「즉각 차단」(seed)이다. 리뷰어가 적은 범위 밖 4건은 머지를 막지 않아 후속으로 넘겼다(아래 「승인 결과」).
 - **결정 밖에서 바꾼 것(메인 세션 판단과 리뷰 반영):**
   - 비keyPhrase en 3문장: esu 4.4 `A loose pencil on the drapes can make them catch fire.`(불이 붙는 것은 수술포), esu 19.3 `She has an ICD — has therapy been disabled?`(새 keyPhrase 19.1과 같은 질문을 되풀이하던 것), hypothermia 15.3 `Her coagulation seems worse now that she's cold.`(간호사가 의사에게 하는 응고 단정을 낮춤). 세 문장 모두 chunks·빈칸·오답·why와 단어 예문을 함께 고쳤다.
   - 수정 단계의 메인 판정: hypothermia 20.3①(「가온을 더 올립시다」는 38.5도에서 방향을 뒤집은 위험한 지시)·9.2 빈칸, esu 1.3②·13.2·20.2 빈칸. 교체 단계의 메인 판정: hypothermia 19.0①, esu 15.3·17.2①.
@@ -126,6 +127,32 @@ stage: 09-lesson-four-steps
 
 운영 배포는 앞 묶음처럼 쌓아 두었다가 한 번에 한다(콘텐츠 배포 묶음 OR 1~12). 묶음 13은 새 작업 세션이 맡고, PR #50이 머지될 때까지 주제 고르기만 한다.
 
+#### 결과 승인 — OR 묶음 13, 중간 PR #51 (2026-12-08, 오너)
+
+| 질문 | 답 |
+|---|---|
+| OR 묶음 13(or-esu-grounding·or-hypothermia)을 담은 PR #51을 머지하는가 | 승인. 오너 답 「추천대로·묶음 14 시작」(중재자가 전함). 검수 판정 「바로 승인 가능」(head ee43b29). 「정할 것」 3을 이 PR에 반영하고, 바뀐 값을 독립 리뷰한 뒤 머지한다 |
+| 정할 것 2: §9-1에 없던 seed 제안 값 6개(hypothermia 2·16, esu 5·7·11·14) | 추천대로 그대로 둔다 |
+| 정할 것 3: esu 상황 17의 말과 goal | 추천 (a)대로 이 PR에서 반영했다(e7fc2b77). 17.3 ko 「…발화 전에 소작기 사용을 멈추세요」, 17.4 ko 「위험이 더 커지기 전에 지금 사용을 멈추세요」, order 17 줄 1 ko를 keyPhrase 17.0 ko처럼 맞췄다. en(17.0 keyPhrase, 17.3·17.4)은 그대로다. 같은 모양의 오답(17.3①·17.4②), tag(17.0·17.4 「차단」 → 「멈춤」), order 17 줄 1 note와 why 첫 구절, 예문 ko 셋(w-smell·w-ignite·w-worse)을 함께 고쳤고, 바뀐 ko 두 문장은 changes 항목을 달았다. 정답 ko가 길어져 V20에 걸린 사실문 오답 둘(17.3②·17.4①)은 낱말만 더했다. goals 17은 seed r2로 [「소작기 사용을 즉시 멈춰 발화를 막는다」, 「마취과에 산소 조절을 요청하고 인화물을 치우며 소화를 준비한다」]가 되었다. brief 17 「…발화 위험을 즉시 차단하세요」의 「차단」은 위험을 막는다는 뜻이라 그대로 두었다 |
+| 바뀐 값의 독립 리뷰(작성자와 다른 모델) | Fable(`REVIEW-fable-owner-b13.md`): CRITICAL·HIGH·MEDIUM 0, LOW 2·NIT 1. LOW 2건을 리뷰어 값 그대로 고쳤다(2d31039d). LOW 1은 17.4② 「사용을 멈춘 소작기는 다시 켜지 마세요」의 「켜지」가 「끄다」의 짝이라 발생기 전원 읽기가 남은 것(→ 「…다시 작동시키지 마세요」)이고, LOW 2는 상황 17에서만 쓰는 단어 w-deactivate의 cue 「…기기를 꺼서 멈추는 것」이다(→ 「…기기 작동을 멈추는 것」, cue는 v44 키가 아니라 changes 항목이 없다). 그대로 둔 것은 2건이다. w-deactivate ko 「차단하다」는 사전 뜻으로 틀리지 않고 v44 키라 바꾸려면 오너가 정해야 하며, NIT 정본 skills 17 「즉각 차단」은 seed다. 결정의 범위를 넘는 판단이 필요한 결함은 없었다(아래 후속 4건은 이번 머지를 막지 않는다) |
+| 정할 것 4: 리뷰어가 다시 짚은, 이미 정한 값 | 추천대로 그대로 둔다(hypothermia 12.0·12.1·16.2·order 19 줄 4·goals 20[0], esu 12.0~12.2·19.2·tagline 20과 20.3) |
+
+**검수 대상 head ee43b29 뒤에 바뀐 것:**
+- 정본 `server/content/nurse/topics/or.yaml`: or-esu-grounding 상황 17의 문장·order와 goals 17(seed)
+- `nurse/lexicon/or.yaml`: 단어 w-smell·w-ignite·w-worse의 예문 ko와 w-deactivate의 cue
+- `nurse/scenarios/gen-or.yaml`: 위 정본에서 다시 만든 결과(esu 상황 17만 바뀜)
+- 작업 파일(`server/content/tools/wip/kp-2026-12-08/`): `or/_owner_or-esu-grounding.py`(오너 결정 반영과 독립 리뷰 반영), `or/seed-or-esu-grounding-r2.yaml`, `or/_fable_or-esu-grounding.py`(앞 단계가 오너 값을 받게 함), changes 2건(「오너 결정 반영(2026-12-08, 묶음 13 결과 검토)」), `REVIEW-fable-owner-b13.md`, 지시문 `server/content/tools/wip/icu-or-rest/prompts/batch13/fable-owner.md`
+- 문서: 이 문서의 승인 결과·독립 리뷰 표·진행 기록, `server/content/tools/wip/icu-or-rest/README.md`의 OR 묶음 13, rebase에 따른 커밋 해시
+- 학습 카드가 바뀐 곳은 esu 상황 17과 낱말 넷(w-smell·w-ignite·w-worse의 예문, w-deactivate의 cue)뿐이다. hypothermia는 바뀌지 않았다.
+
+**후속으로 넘긴 것(독립 리뷰의 범위 밖 4건):**
+- 17.3 en `kill the ESU`의 어감: 「꺼 버리다」에 가까워 새 ko 「사용을 멈추세요」보다 세다. 17.3은 keyPhrase가 아니지만 결정이 en을 그대로 두기로 했다.
+- 펜슬을 직접 작동시키는 사람은 대개 집도의다(리뷰어의 기억). 스크럽테크도 멈추자고 말할 수 있어 「사용을 멈추세요」는 그 범위 안에 있다. 상대를 집도의로 바꾸는 (c)는 sub를 두기로 한 결정과 부딪혀 오너가 고르지 않았다.
+- goals 17[0] 「소작기 사용을 즉시 멈춰 발화를 막는다」는 학습자가 직접 멈추는 말로도 읽힌다. 오너가 정한 문구라 그대로 둔다.
+- goals 17[1] 「인화물을 치우며」: 17.1에서 인화물을 치우는 사람은 상대다(`remove the fuel source`). 이번 변경 전부터 있던 구절이다.
+
+운영 배포는 앞 묶음처럼 쌓아 두었다가 한 번에 한다(콘텐츠 배포 묶음 OR 1~13). 묶음 14는 새 작업 세션이 맡고, PR #51이 머지될 때까지 주제 고르기만 한다.
+
 ## 독립 리뷰
 
 결과 검토 전에 다음 값들을 작성자(Opus·Sonnet)와 다른 모델로 리뷰했다.
@@ -143,6 +170,7 @@ stage: 09-lesson-four-steps
 | bd0d175 | Fable | or-hypothermia 상황 0~10, 새 seed 10상황 | 23(MEDIUM 7·LOW 12·NIT 4) — 5.3 빈칸 `high`(고열 환자를 데우는 문장), 5.3①, 6.2①(정답 둘), slider 7(데운 병을 가져올 사람은 학습자), 10.3 decoy, 2.4①, 0.0① | 그대로 둔 것 말고 모두, 메인 값 2.4①·6.2①(길이) | 0 | 0.3②(LOW, 리뷰어 값은 지금 값을 보는 길이라 정답에 더 가까움), NIT 2(0.1·1.2 decoy, tagline 0·8 틀) |
 | bd0d175 | Fable | or-hypothermia 상황 11~20, 새 seed 10상황 | 31(HIGH 1·MEDIUM 15·LOW 10·NIT 5) — slider 19·swap 19 「와 달라」, slider 16·18·20, order 15·16·17·20, 20.1①·20.3①·20.3 빈칸, 19.0①·19.0·14.1 decoy, 17.4 오답 둘 | 그대로 둔 것 말고 모두, 메인 값 20.1①·slider 18 why 둘째 문장·order 16·19 줄 1 ko·order 18 why | 0 | 17.4①의 같은 모양(리뷰어도 값을 내지 못함, 「~도」만 뺌. 15.2①은 재확인 값으로 고침), 20.0 `We've overshot`(오너가 유지를 고름), NIT(order 19 줄 3, 19.2②, 11.2 빈칸), 오너 확인 2(goals 20[0], 12.0·12.1·16.2·order 19 줄 4 방향) |
 | caf2ac0 | Opus(재확인 — 리뷰어와 다른 모델) | 리뷰어 제안과 다르게 넣거나 그대로 둔 값(hypothermia 7항목, esu 8항목), 오너 확인 6건의 사실과 선택지 | 고칠 것 MEDIUM 1·LOW 3(8칸), CRITICAL·HIGH 0 — hypothermia 20.1①(메인 값이 오르는 장면에서 「내려가요」), 15.2①(정답 + 한 단계), esu 18.2②(메인 값의 「~ㄹ수록」도 오답 전용), 「~ㄹ + 명사」 5칸. 범위 밖 메모: esu 4.3 오답 둘 다 정답보다 김 | 8 + 범위 밖 1(5986a35·436eb18). 재확인 값과 4.3①은 다시 리뷰하지 않음 | 0 | 0 |
+| e7fc2b7 | Fable(결과 검토 뒤 — 오너 결정 반영 값) | esu 상황 17의 바뀐 값(17.3·17.4 ko와 오답, tag, order 17 줄 1·why), 예문 ko 셋(w-smell·w-ignite·w-worse), goals 17 | 3(LOW 2·NIT 1) — 17.4② 「…다시 켜지 마세요」(「끄다」의 짝이라 전원 읽기), w-deactivate cue 「기기를 꺼서 멈추는 것」, NIT skills 17 「즉각 차단」 | 2(2d31039) | 0 | w-deactivate ko 「차단하다」(오너 몫), NIT skills 17(seed). 범위 밖 4(17.3 en `kill`, 펜슬 작동은 대개 집도의, goals 17[0]·[1]의 주어)는 후속 |
 
 ## 진행 기록
 
@@ -227,3 +255,4 @@ stage: 09-lesson-four-steps
 - 2026-12-08 Opus keyPhrase·seed 교체와 정본 합침(9591f4b5·5346dcb0·bd0d1752): 교체 지시문 `prompts/batch13/kp-*.md`(37d4234c)로 Opus 둘. hypothermia: K1 5.2·K3 15.0·K4 19.2, chunks 15(decoy 12 고침), seed 51항목(tagline 20·speakingStyle 16·personality 7·mood 11·20·goals 18·brief·goals 20), 새 tagline과 대조해 고친 곳 8상황(context 1 장면 1, slider 2·7·18·19 cue, 2.3①·4.3①·7.0① 오답, 10.0·11.2 빈칸 보기). order 15 줄 2는 수정 단계에서 keyPhrase가 빠진 줄이라 그대로. §9-1에 없던 제안 값 2 personality `성실하고 손이 빠름`, 16 mood `neutral`·personality `침착함`. 메인 판정: 19.0 오답① 「…심정지 위험이 매우 높아요」는 en에 very가 없어 정답 둘이라 「저체온성 부정맥 위험이 높아요.」(`_main_kp_or-hypothermia.py`). esu: K1~K6, chunks 13(decoy 8 고침), seed 50항목(상황 1 sub `집도의`·personality `바쁨`·speakingStyle, tagline 21, speakingStyle 17, personality 4·8, brief 11, goals 11·15·17), 연쇄 order 8·16·17·19와 예문 14, 새 tagline과 대조해 9.5 빈칸 보기·order 12·14·15 줄 1을 고침. 메인 판정으로 교체 담당에게 다시 맡긴 두 곳: 15.3 `There's a burn under the grounding pad…`가 상대가 이미 뗀 패드를 말해 `There's a burn at the pad site, let's stop right now.`로 바꾸고 v46 필드 전부를 다시 씀, 17.2 오답① 「소화기는 대개 이산화탄소용이에요」(확인하지 않은 일반화) → 「…소화기는 안전핀을 뽑고 써요.」. 12.3·14.3은 새 tagline의 질문에 답하는 말이라 그대로. 19.3과 새 K6 19.1의 겹침은 교체 담당도 선택이라 보아 독립 리뷰로 넘김. §9-1에 없던 제안 값 personality 5 `진행에 집중함`·7 `협조적`·11 `평소 방식대로 함`·14 `진행을 서두름`. 독립 리뷰 입력은 정본을 바꾸기 전에 만듦(hypothermia 문장 112·뉘앙스 63·order 21, esu 문장 126·뉘앙스 63·order 21, 나눔본 `_split_review_input.py`). 정본 keyPhrases 9줄·seed 101항목 적용(정본 대조 불일치 0)과 합침. 테스트: OR 위반 0(HEAD·origin/master, 경고 21은 이전 주제 MH·timeout, 새 두 주제 경고 0), go test 30개 패키지, 아이콘 9/9(메인 체크아웃 node_modules를 잠시 symlink하고 지움), kpcheck 63/63 ×2, gen-or는 두 주제 42시나리오만 바뀜. Fable 독립 리뷰 넷 시작(지시문 6af53d34, 생성 스크립트는 Python 3.9 토큰화 문제로 인코딩 선언을 넣음) / 다음: 리뷰 반영 → Opus 재확인 → README·검토 요약
 - 2026-12-08 Fable 독립 리뷰 넷과 반영(90ee765a·9603f7a7): 결과 `kp-2026-12-08/REVIEW-fable-<주제>-<1|2>.md`. CRITICAL 0, seed는 넷 모두 「그대로 써도 됨」. esu 0~10 MEDIUM 8·LOW 13·NIT 9, esu 11~20 MEDIUM 6·LOW 20·NIT 5, hypothermia 0~10 MEDIUM 7·LOW 12·NIT 4, hypothermia 11~20 HIGH 1(slider 19·swap 19 — 이미 곁에서 묻는 마취과 의사에게 「와 달라」)·MEDIUM 15·LOW 10·NIT 5. 반영 스크립트 `kp-2026-12-08/or/_fable_<주제>.py`(kp 스크립트 결과 위에 돌림, 다시 돌려도 같음, docstring에 받아들인 값·메인 값·그대로 둔 값). 비keyPhrase en 3문장(esu 4.4 `…can make them catch fire.`·19.3 `She has an ICD — has therapy been disabled?`, hypothermia 15.3 `…seems worse now that she's cold.`)과 그 연쇄(chunks·v46 필드·단어 예문·order)를 고침. 리뷰어 값을 그대로 넣으면 「오답 하나는 정답 길이 이하」나 오답 전용 「~면」·어간 상한(W19)을 어기는 칸은 메인 값으로 씀(hypothermia 2.4①·6.2①·20.1① 등 7, esu 18.2②·13.3②·14.4①·16.2②·6.2②·19.3② 등 9). 반영 전후 대조 `_fable_check.py`(V20·역할어·오답 전용 표지·길이·빈칸·decoy): 오답 전용 표지는 늘지 않음(hypothermia 「~면」 7 → 6·「~ㄴ 뒤」 3 → 2), esu 어미 계열이 정답과 다른 오답 칸 16 → 1. 테스트: OR 위반 0(HEAD·origin/master, 경고 21은 이전 주제), go test 30개 패키지, 아이콘 9/9, kpcheck 63/63 ×2, 두 주제 검사 경고 0 / 다음: 메인 값·그대로 둔 값 Opus 재확인
 - 2026-12-08 Opus 재확인과 반영(지시문 caf2ac0e, 결과 `kp-2026-12-08/RECHECK-opus-b13.md`, 반영 5986a350·436eb189): 리뷰어 제안과 다르게 넣거나 그대로 둔 15항목(hypothermia 7·esu 8)을 리뷰어와 다른 모델로 판정. CRITICAL·HIGH 0, 고칠 것 MEDIUM 1·LOW 3(8칸)을 모두 반영 — MEDIUM hypothermia 20.1①(메인 값 「체온은 서서히 내려가요」가 체온이 오르는 장면에서 방향을 뒤집고 안심시킴 → 「마취 중 고체온은 위험해요.」), LOW hypothermia 15.2①(정답 + 한 단계·「~ㄴ 뒤」 → 「출혈 위험은 수술 종류마다 달라요.」), esu 18.2②(「~ㄹ수록」 → 「좁은 접촉면에는 열이 몰려요.」), esu 「~ㄹ + 명사」 5칸(5.1①·6.2①·7.5①·8.3①·10.5②). 범위 밖 메모 esu 4.3(반영 전부터 오답 둘 다 정답보다 김)은 ①을 「팁에 묻은 찌꺼기를 자주 닦으세요.」로 줄이고 오답 전용 「~기 전에」도 뺌(메인 값). 두 주제 전체를 세어 길이 규칙을 어긴 문장 0. 재확인 값 8칸과 4.3①은 다시 리뷰하지 않음. 반영은 `_fable_<주제>.py`의 앞 단계 dk가 중간 값도 받게 해 두 번 돌려도 같음(확인함). 오너 확인 6건은 owner-decisions.md와 대조해, 2026-12-08 결정으로 이미 정한 것(말하는 방향, hypothermia goals 20[0], esu tagline 20)과 새로 정할 것(esu 상황 17의 「끄세요·차단하세요」와 goal 2 아래 17.2·17.5)으로 나눠 검토 요약 「정할 것」 3·4에 올림. 테스트: OR 위반 0(HEAD·origin/master, 경고 21은 이전 주제, 새 두 주제 0), go test 30개 패키지, 아이콘 9/9, kpcheck 63/63 ×2, 두 주제 검사 경고 0, gen-or는 두 주제 시나리오만 바뀜 / 다음: README 묶음 13·검토 요약 → PR #51 검토 준비 → AI_PROPOSED
+- 2026-12-08 결과 승인: 오너 「추천대로·묶음 14 시작」(중재자 경유, 검수 「바로 승인 가능」 head ee43b29). 「정할 것」 3을 추천 (a)대로 이 PR에 반영(e7fc2b77): esu 17.3 ko 「…발화 전에 소작기 사용을 멈추세요」, 17.4 ko 「위험이 더 커지기 전에 지금 사용을 멈추세요」, order 17 줄 1 ko를 keyPhrase 17.0 ko에 맞추고, 같은 모양의 오답 17.3①·17.4②, tag 17.0·17.4, order 17 줄 1 note·why 첫 구절, 예문 ko 셋(w-smell·w-ignite·w-worse)을 함께 고침. en(17.0 keyPhrase, 17.3·17.4)은 그대로. 정답 ko가 길어져 V20에 걸린 사실문 오답 17.3②·17.4①은 낱말만 더함. goals 17은 seed r2. 「정할 것」 2·4는 그대로. 바뀐 값만 Fable로 독립 리뷰(지시문 3ec23b66, `REVIEW-fable-owner-b13.md`): CRITICAL·HIGH·MEDIUM 0, LOW 2를 리뷰어 값 그대로 반영(2d31039d — 17.4② 「…다시 작동시키지 마세요」, w-deactivate cue 「…기기 작동을 멈추는 것」), w-deactivate ko·NIT skills 17은 그대로, 범위 밖 4건은 머지를 막지 않아 후속. 반영 스크립트 `_owner_or-esu-grounding.py`는 `_fable_or-esu-grounding.py` 다음에 돌리고, 앞 단계가 오너 값을 받게 해 두 번 돌려도 같음(확인함). 테스트: OR 위반 0(HEAD·origin/master, 경고 21은 이전 주제, 새 두 주제 0), go test 30개 패키지, 아이콘 9/9, kpcheck 63/63 ×2, 두 주제 검사 통과. 「승인 결과」에 기록 / 다음: 머지 준비(master rebase → 검사 → push), 묶음 14는 새 작업 세션
