@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 """OR 묶음 13 Fable 독립 리뷰 지시문 넷을 만든다(2026-12-08). 묶음 12 gen_fable.py 꼴.
     python3 gen_fable.py  → fable-<주제>-<1|2>.md
 """
