@@ -10,6 +10,13 @@
   - goals 17[0]·[1]은 seed r2(`seed-or-esu-grounding-r2.yaml`, `_apply_canon.py seed r2`)로 정본에만 적용 — lesson yaml에는 goals가 없다.
   brief 17 「소작기 오작동과 발화 위험을 즉시 차단하세요.」의 「차단」은 위험을 막는다는 뜻이라 그대로 둔다(결정 범위 밖).
 정할 것 2·4: 그대로(이 스크립트와 무관).
+
+바뀐 값 독립 리뷰(Fable, REVIEW-fable-owner-b13.md — CRITICAL·HIGH·MEDIUM 0, LOW 2·NIT 1) 반영(리뷰어 값 그대로):
+  LOW 1 17.4② 「…다시 켜지 마세요」 → 「…다시 작동시키지 마세요」(「켜다」는 「끄다」의 짝이라 전원 읽기가 남음)
+  LOW 2 w-deactivate cue 「…기기를 꺼서 멈추는 것」 → 「…기기 작동을 멈추는 것」(cue는 v44 키가 아니라 changes 항목 없음)
+  그대로: w-deactivate ko 「차단하다」(사전 뜻으로 틀리지 않음, 바꾸려면 오너), NIT 정본 skills 17 「즉각 차단」(seed, 오너 몫).
+  범위 밖 4(후속): 17.3 en `kill the ESU`의 어감, 펜슬 작동은 대개 집도의, goals 17[0] 「사용을 즉시 멈춰」가 학습자가 직접 멈추는 말로 읽힘(오너 문구),
+  goals 17[1] 「인화물을 치우며」의 주체(이번 변경 전부터).
 """
 import io, os, sys
 import yaml
@@ -33,17 +40,21 @@ def sent(j, en):
     return x
 
 
+def _olds(old):
+    return old if isinstance(old, tuple) else (old,)
+
+
 def setv(x, key, old, new):
     if x[key] == new:
         return
-    assert x[key] == old, (key, x[key])
+    assert x[key] in _olds(old), (key, x[key])
     x[key] = new
 
 
 def dk(x, k, old, new):
     if x['distractorsKo'][k] == new:
         return
-    assert x['distractorsKo'][k] == old, (x['en'], k, x['distractorsKo'][k])
+    assert x['distractorsKo'][k] in _olds(old), (x['en'], k, x['distractorsKo'][k])
     x['distractorsKo'][k] = new
 
 
@@ -67,11 +78,14 @@ CH_ENT.append({'kind': 'sentence', 'situation': S17['title'], 'index': 3, 'field
 x = sent(4, 'Deactivate it now, before the risk gets worse.')
 setv(x, 'ko', OLD174, NEW174)
 setv(x, 'tag', '지금 차단', '지금 멈춤')
-dk(x, 1, '차단한 소작기는 다시 켜지 마세요.', '사용을 멈춘 소작기는 다시 켜지 마세요.')
+dk(x, 1, ('차단한 소작기는 다시 켜지 마세요.', '사용을 멈춘 소작기는 다시 켜지 마세요.'), '사용을 멈춘 소작기는 다시 작동시키지 마세요.')  # 독립 리뷰 LOW 1 — 「켜지」는 「끄다」의 짝(전원 읽기)
 # V20 — 정답 ko가 19자로 길어져 사실문 오답①(14자)이 길이로 걸림 → 「이런」만 더함(16자, 재확인이 짚은 「~ㄹ수록」은 늘지 않음)
 dk(x, 0, '위험은 시간이 갈수록 더 커져요.', '이런 위험은 시간이 갈수록 더 커져요.')
 CH_ENT.append({'kind': 'sentence', 'situation': S17['title'], 'index': 4, 'fields': ['ko'],
                'why': '「지금 차단하세요」는 스크럽테크에게 발생기를 끄라는 말로 읽힘 → 17.0 ko처럼 「지금 사용을 멈추세요」(en 그대로)'})
+
+# 독립 리뷰 LOW 2 — w-deactivate는 상황 17에서만 쓰는데 cue에 「꺼서」가 남음(ko 「차단하다」는 사전 뜻으로 틀리지 않고 v44 키라 그대로 — 범위 밖)
+setv(W['w-deactivate'], 'cue', '전류가 더 나가지 않게 기기를 꺼서 멈추는 것', '전류가 더 나가지 않게 기기 작동을 멈추는 것')
 
 for wid, ex, old, new in (('w-smell', S17['sentences'][3]['en'], OLD173, NEW173),
                           ('w-ignite', S17['sentences'][3]['en'], OLD173, NEW173),
@@ -102,7 +116,7 @@ def walk(v, path):
             yield from walk(u, path + [i])
     elif isinstance(v, str):
         yield path, v
-left = [(p, s) for p, s in walk(load(P)['situations'][17], []) if any(t in s for t in ('차단', '끄세요', '끄게', '를 끄'))]
+left = [(p, s) for p, s in walk(load(P)['situations'][17], []) if any(t in s for t in ('차단', '끄세요', '끄게', '를 끄', '켜지 마'))]
 assert left == [], left
 for wid in ('w-smell', 'w-ignite', 'w-worse'):
     assert '차단' not in W[wid]['exKo'] and '끄세요' not in W[wid]['exKo']
