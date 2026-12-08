@@ -1,0 +1,406 @@
+척추마취 체위 보조:
+- kind: slider
+  words:
+  - w-hold
+  - w-lean
+  - w-still
+  cue: 'Patient: "I''m scared I''ll move at the wrong time." She is curled forward on the bed.'
+  scale:
+  - Stay still, and don't say a word.
+  - Just breathe, and try to relax your shoulders.
+  - I'll hold your shoulders, so you can lean on me.
+  answerAt: 2
+  why: 겁먹은 환자에게는 가만히 있으라는 명령보다 몸을 지지해 주는 말이 도움이 돼요. 체위를 잡고 지지하는 건 간호사의 일이에요. 몸을 움직여도 되는 시점과 시술 순서는 시술하는 마취과 의사가 알려요.
+  example: I've got you — lean into my arms.
+  exKo: 제가 잡고 있어요 — 제 팔에 기대세요.
+- kind: context
+  words:
+  - w-steady
+  word: steady
+  ko: 안정된
+  scenes:
+  - who: 환자에게
+    icon: me
+    en: Lean on me — I'll hold you steady.
+    ok: true
+  - who: 같은 환자에게 (전문어)
+    icon: me
+    en: Maintain steady lumbar flexion and minimize truncal movement.
+    ok: false
+    fix: Stay curled just like that — I've got you steady.
+  - who: 간호사 → 마취과 의사
+    icon: speech
+    en: She's sitting steady and well supported, with her back curled.
+    ok: true
+  why: 뜻은 셋 다 '자세가 흔들리지 않는다'예요. 마취과 의사에게는 상태를 짧게 보고해도 되지만, 겁먹은 환자에게 '요추 굴곡 유지, 체간 움직임 최소화'처럼 전문어로 말하면 못 알아들어 더 긴장해요. 쉬운 말로 지지하고 있다고 알려요.
+- kind: swap
+  words:
+  - w-lean
+  - w-arm
+  - w-hold
+  who: 간호사 → 환자 · 체위를 잡을 때
+  icon: me
+  before:
+  - ''
+  - Don't move! You must not move now!
+  - ''
+  options:
+  - I've got you — lean into my arms.
+  - Don't move! You must not move now!
+  - You'll be fine, it's an easy position.
+  answer: I've got you — lean into my arms.
+  notes:
+    I've got you — lean into my arms.: 몸을 받쳐 주고 있다고 알려 환자가 기대어 안정되게 한다. 간호사가 체위에서 하는 지지다.
+    Don't move! You must not move now!: 명령을 되풀이하면 겁먹은 환자가 더 굳는다. 어떻게 지지하는지는 말해 주지 않는다.
+    You'll be fine, it's an easy position.: 결과 장담뿐이라 무엇을 해야 하는지, 누가 받쳐 주는지 알려 주지 않는다.
+  why: 체위를 잡을 때는 환자가 몸을 맡길 수 있게 지지하고 있다고 말해 줘요.
+  ko: 제가 잡고 있어요, 제 팔에 기대세요
+무균 준비 보조:
+- kind: slider
+  words:
+  - w-antiseptic
+  - w-cold
+  - w-skin
+  - w-feel
+  cue: 'Patient: "That feels so cold — what are you putting on me?"'
+  scale:
+  - It's a cold antiseptic, so it feels cool on your skin.
+  - It's a cold antiseptic, and you'll barely feel the rest.
+  - It's a cold antiseptic, and you won't feel anything else.
+  answerAt: 0
+  why: 지금 느끼는 차가움이 무엇 때문인지 사실대로 말하면 충분해요. 다음에 느낄 것까지 '거의 못 느낀다', '아무것도 못 느낀다'고 장담하면 눌리는 느낌이 왔을 때 신뢰가 깨져요.
+  example: This antiseptic will feel cold on your skin.
+  exKo: 이 소독제는 피부에 차갑게 느껴질 거예요.
+- kind: context
+  words:
+  - w-cold
+  word: cold
+  ko: 차가운
+  scenes:
+  - who: 환자에게
+    icon: me
+    en: The antiseptic is cold, so your back may feel chilly for a moment.
+    ok: true
+  - who: 간호사 → 마취과 의사
+    icon: speech
+    en: She says the prep felt cold on her back, and otherwise she's comfortable.
+    ok: true
+  - who: 같은 환자에게 (딱딱하게)
+    icon: me
+    en: Cold stimulus applied; report any abnormal thermal perception.
+    ok: false
+    fix: Your back may feel a bit cold now — tell me if it feels strange.
+  why: 뜻은 셋 다 '차갑다'예요. 팀에는 느낌을 짧게 전해도 되지만, 환자에게 '냉자극 적용, 비정상 온도 지각 보고'처럼 차트 말투로 말하면 무슨 일인지 몰라 불안해요. 무엇이 왜 차가운지 풀어 말해요.
+- kind: swap
+  words:
+  - w-antiseptic
+  - w-cold
+  - w-clean
+  - w-back
+  who: 간호사 → 환자 · 차갑다고 물을 때
+  icon: me
+  before:
+  - ''
+  - It's nothing to worry about, it's just a quick little wipe.
+  - ''
+  options:
+  - It's nothing to worry about, it's just a quick little wipe.
+  - It's a cold antiseptic, so feeling the cold is expected.
+  - It's just a quick spray, so it'll be over in no time.
+  answer: It's a cold antiseptic, so feeling the cold is expected.
+  notes:
+    It's nothing to worry about, it's just a quick little wipe.: 환자가 물은 것에 답하지 않고 별것 아니라고만 해서 무시당하는 느낌이 든다.
+    It's a cold antiseptic, so feeling the cold is expected.: 무엇이고 차가운 게 정상이라는 사실을 함께 말해 준다.
+    It's just a quick spray, so it'll be over in no time.: 무엇인지 말하지 않고, 끝나는 시간까지 장담해 틀리면 신뢰를 잃는다.
+  why: 무엇을 묻는 환자에게는 지금 하는 일을 쉬운 말로 알려 주는 게 먼저예요.
+  ko: 차가운 소독제로 등을 닦는 중이라 차가운 게 맞아요
+블록 레벨 확인:
+- kind: slider
+  words:
+  - w-level
+  - w-tell
+  - w-feel
+  cue: 'Patient: "Is that where it''s supposed to be?" You are not the one who judges the block level.'
+  scale:
+  - I can't say anything about the level at all.
+  - The anesthesiologist checks the level; I'll pass it on.
+  - That level is exactly where it's supposed to be, so relax.
+  answerAt: 1
+  why: 블록 레벨이 적절한지 판정하는 건 마취과의 몫이에요. 간호사는 '맞아요'라고 판정하지도, '말할 수 없어요'라고 막지도 않고 환자가 느끼는 감각을 듣고 마취과 의사에게 전해요.
+  example: We're checking both sides so the block feels even.
+  exKo: 마취가 고르게 되도록 양쪽을 확인하고 있어요.
+- kind: context
+  words:
+  - w-even
+  word: even
+  ko: 고르게
+  scenes:
+  - who: 환자에게 (전문어)
+    icon: me
+    en: We're assessing bilateral dermatomal symmetry so the block is even.
+    ok: false
+    fix: I'm checking both sides to see if the numbness feels even.
+  - who: 환자에게
+    icon: me
+    en: We're checking both sides so the block feels even.
+    ok: true
+  - who: 간호사 → 마취과 의사
+    icon: speech
+    en: She says the cold feels even on both sides, and she's comfortable right now.
+    ok: true
+  why: 뜻은 셋 다 '양쪽이 고르다'예요. 마취과 의사에게는 느낀 그대로 전하면 되지만, 환자에게 '양측 피부분절 대칭성'처럼 말하면 무슨 검사인지 몰라 낯설어요. 쉬운 말로 양쪽을 비교한다고 알려요.
+- kind: swap
+  words:
+  - w-tell
+  - w-feel
+  who: 간호사 → 환자 · 레벨을 물을 때
+  icon: me
+  before:
+  - ''
+  - You're all set — that's exactly where it should be.
+  - ''
+  options:
+  - You're all set — that's exactly where it should be.
+  - Your dermatomes appear symmetric to cold on both of your sides.
+  - Thank you — I'll tell the anesthesiologist what you feel.
+  answer: Thank you — I'll tell the anesthesiologist what you feel.
+  notes:
+    You're all set — that's exactly where it should be.: 간호사가 레벨을 판정한 것처럼 들리고, 틀렸을 때 환자가 잘못 안심한다.
+    Your dermatomes appear symmetric to cold on both of your sides.: 환자에게 전문어를 써서 알아듣지 못하고, 이것 역시 판정이다.
+    Thank you — I'll tell the anesthesiologist what you feel.: 환자가 말한 감각을 마취과 의사에게 전하겠다고 해서 레벨 판정을 대신하지 않는다.
+  why: 레벨이 맞는지는 마취과가 판단해요. 간호사는 환자가 느끼는 것을 듣고 전해요.
+  ko: 고마워요, 느끼시는 걸 마취과 의사에게 알릴게요
+시술 중 활력 감시:
+- kind: slider
+  words:
+  - w-beep
+  - w-monitor
+  - w-number
+  - w-look
+  cue: 'Patient: "The machine keeps beeping — is something wrong with me?"'
+  scale:
+  - Ignore that beeping — it's nothing at all.
+  - That's just the monitor doing its job, nothing more.
+  - Let me look at your numbers, then I'll explain the beeping.
+  answerAt: 2
+  why: 왜 울리는지 확인하기 전에 '아무것도 아니에요'라고 하면 진짜 경보를 놓칠 수 있어요. 먼저 수치를 보고, 그다음 소리가 무슨 뜻인지 설명해요.
+  example: I'm watching everything closely the whole time.
+  exKo: 내내 모든 걸 자세히 지켜보고 있어요.
+- kind: context
+  words:
+  - w-monitor
+  word: monitor
+  ko: 모니터
+  scenes:
+  - who: 환자에게
+    icon: me
+    en: Let me look at the monitor and see what your numbers are doing.
+    ok: true
+  - who: 같은 환자에게 (전문어)
+    icon: me
+    en: The monitor is alarming on parameters outside set thresholds.
+    ok: false
+    fix: The monitor is beeping, so I'm checking your numbers right now.
+  - who: 간호사 → 마취과 의사
+    icon: speech
+    en: I'm watching the monitor — her numbers are steady so far.
+    ok: true
+  why: 뜻은 셋 다 '화면으로 수치를 보여 주는 기계'예요. 마취과 의사와는 짧게 주고받아도 되지만, 환자에게 '설정 기준을 벗어난 텔레메트리 알람'이라고 하면 무슨 일인지 몰라 더 불안해요. 쉬운 말로 확인하고 있다고 알려요.
+- kind: swap
+  words:
+  - w-number
+  - w-monitor
+  - w-beep
+  who: 간호사 → 환자 · 모니터가 울릴 때
+  icon: me
+  before:
+  - ''
+  - It's just the machine being noisy, so just ignore it.
+  - ''
+  options:
+  - Let me check your numbers — I'll tell you what I see.
+  - It's just the machine being noisy, so just ignore it.
+  - That's the alarm going off, so something must be wrong.
+  answer: Let me check your numbers — I'll tell you what I see.
+  notes:
+    Let me check your numbers — I'll tell you what I see.: 먼저 확인하고 본 것을 말해 주겠다고 해서 불안을 줄이고 경보도 놓치지 않는다.
+    It's just the machine being noisy, so just ignore it.: 확인도 전에 소리를 무시하라고 하면 진짜 경보를 놓칠 수 있다.
+    That's the alarm going off, so something must be wrong.: 확인하기 전에 이상이 있다고 단정해 불안만 키운다.
+  why: 모니터가 울리면 환자를 안심시키기 전에 먼저 수치를 확인해요.
+  ko: 수치를 확인하고 보이는 걸 말씀드릴게요
+환자 안심 소통:
+- kind: slider
+  words:
+  - w-feel
+  - w-pressure
+  - w-talk
+  - w-through
+  cue: 'Patient: "I''ve never been awake for surgery before — I''m really nervous about this."'
+  scale:
+  - I'll tell you what you may feel as we go.
+  - You won't feel a thing during the whole case.
+  - Nothing at all is going to bother you today.
+  answerAt: 0
+  why: 깨어 있는 환자에게는 결과를 장담하기보다 느낄 수 있는 것을 알려 주고 곁에서 안내하겠다고 말해요. 눌림이나 불편이 올 수 있어서 '아무것도 못 느낄 거예요'는 지킬 수 없는 약속이에요.
+  example: It's normal to feel a little scared right now.
+  exKo: 지금 조금 무서운 건 정상이에요.
+- kind: context
+  words:
+  - w-nervous
+  word: nervous
+  ko: 긴장되는
+  scenes:
+  - who: 차트 기록
+    icon: board
+    en: Pt nervous about being awake; reassured, emotional support given.
+    ok: true
+  - who: 간호사 → 마취과 의사
+    icon: speech
+    en: She's nervous about being awake, so I'll keep talking her through it.
+    ok: true
+  - who: 환자에게 (차갑게)
+    icon: me
+    en: You're nervous? Everyone is nervous. Just lie still.
+    ok: false
+    fix: It's normal to feel nervous being awake for this — I'm right here with you.
+  why: 뜻은 셋 다 '긴장된다'예요. 차트와 팀 사이에서는 사실로 짧게 적지만, 환자에게 '다들 긴장해요, 가만히 계세요'라고 하면 감정을 무시당했다고 느껴요. 긴장이 정상이라고 인정하고 곁에 있다고 말해요.
+- kind: swap
+  words:
+  - w-nervous
+  - w-talk
+  - w-step
+  - w-through
+  who: 간호사 → 환자 · 긴장을 말했을 때
+  icon: me
+  before:
+  - ''
+  - Try not to be so nervous — it's really not that hard at all.
+  - ''
+  options:
+  - Try not to be so nervous — it's really not that hard at all.
+  - It's normal to feel nervous — I'll talk you through it.
+  - You won't feel a single thing, I promise you that.
+  answer: It's normal to feel nervous — I'll talk you through it.
+  notes:
+    Try not to be so nervous — it's really not that hard at all.: 긴장하지 말라는 말은 감정을 무시하고, 쉽다는 말은 근거가 없다.
+    It's normal to feel nervous — I'll talk you through it.: 긴장을 인정하고 계속 말씀드리겠다는, 간호사가 지킬 수 있는 약속을 한다.
+    You won't feel a single thing, I promise you that.: 느낄 것을 장담하는 말이라 눌림이 오면 신뢰가 깨진다.
+  why: 깨어 있는 환자에게는 긴장을 인정하고 단계마다 알려 주겠다고 하는 말이 도움이 돼요.
+  ko: 긴장되는 게 당연해요, 단계마다 말씀드릴게요
+국소마취제 확인:
+- kind: slider
+  words:
+  - w-confirm
+  - w-together
+  - w-match
+  - w-order
+  cue: 'Anesthesiologist: "The local is drawn up." You are the second person for the drug check.'
+  scale:
+  - I'll trust that it's right and stay out of the way.
+  - Let's read the label together and match it to the order.
+  - I'll check the label by myself while you set up the tray.
+  answerAt: 1
+  why: 약 확인은 한 사람을 믿고 넘어가거나 혼자 하는 게 아니라, 두 사람이 라벨을 함께 읽고 처방과 맞춰 보는 이중 확인이에요. 정확한 절차는 기관 정책을 따라요.
+  example: Let's double-check the expiration together.
+  exKo: 유효기간을 함께 다시 확인합시다.
+- kind: context
+  words:
+  - w-confirm
+  word: confirm
+  ko: 확인하다
+  scenes:
+  - who: 간호사 → 마취과 의사 (가르치듯)
+    icon: speech
+    en: Let me explain what we confirm and why it matters, okay?
+    ok: false
+    fix: Can we confirm the drug, concentration, and expiration together?
+  - who: 환자에게
+    icon: me
+    en: We always confirm the medicine with a second person before we start.
+    ok: true
+  - who: 차트 기록
+    icon: board
+    en: Drug, concentration, and expiration confirmed with a second person.
+    ok: true
+  why: 뜻은 셋 다 '확인하다'예요. 환자에게는 풀어 말하고 차트에는 짧게 적지만, 시술 직전 마취과 의사에게 '왜 중요한지 단계별로 설명할게요'라고 하면 가르치는 말투라 어색해요. 같은 일을 하는 동료에게는 짧게 함께 확인하자고 해요.
+- kind: swap
+  words:
+  - w-draw
+  - w-expiration
+  - w-together
+  who: 간호사 → 마취과 의사 · 약을 준비하기 전
+  icon: speech
+  before:
+  - ''
+  - I'll check the expiration date later, after you draw it up.
+  - ''
+  options:
+  - Great, I trust it's right, so let's get started.
+  - I'll check the expiration date later, after you draw it up.
+  - Let's read the label together before we draw it up.
+  answer: Let's read the label together before we draw it up.
+  notes:
+    Great, I trust it's right, so let's get started.: 확인 없이 믿고 넘어가면 이중 확인이 없어진다.
+    I'll check the expiration date later, after you draw it up.: 유효기간은 약을 준비하기 전에 확인해야 해서 순서가 틀리다.
+    Let's read the label together before we draw it up.: 약을 준비하기 전에 라벨을 함께 읽어 이중 확인의 순서를 지킨다.
+  why: 약은 준비하기 전에 두 사람이 함께 확인해요. 나중에 하는 확인은 이중 확인이 되지 못해요.
+  ko: 약을 준비하기 전에 라벨을 함께 읽읍시다
+블록 레벨 상승 감시:
+- kind: slider
+  words:
+  - w-numbness
+  - w-chest
+  - w-breath
+  - w-team
+  cue: 'Patient: "My chest feels tight, and the numbness is moving up."'
+  scale:
+  - Let me know again if it keeps getting worse, okay?
+  - Take a slow breath and let's see if it settles down a bit.
+  - I'm telling the anesthesiologist now — breathe slowly.
+  answerAt: 2
+  why: 가슴 답답함과 감각이 올라오는 느낌은 블록 레벨이 오르는 신호일 수 있어서 기다리며 지켜볼 일이 아니에요. 간호사는 호흡을 살피며 바로 마취과 의사에게 알리고, 레벨 판단과 처치는 마취과가 해요.
+  example: I'll check your breathing and tell the team.
+  exKo: 호흡을 확인하고 팀에 알릴게요.
+- kind: context
+  words:
+  - w-breath
+  word: breath
+  ko: 숨
+  scenes:
+  - who: 환자에게
+    icon: me
+    en: Take a slow breath for me and tell me how that feels.
+    ok: true
+  - who: 같은 환자에게 (전문어)
+    icon: me
+    en: Describe your inspiratory breath effort and thoracic restriction.
+    ok: false
+    fix: Let's try a slow, easy breath together — tell me how it feels.
+  - who: 간호사 → 마취과 의사
+    icon: speech
+    en: She says her chest feels tight, and her breath looks shallow to me.
+    ok: true
+  why: 뜻은 셋 다 '숨'이에요. 마취과 의사에게는 본 것을 짧게 전해도 되지만, 가슴이 답답한 환자에게 '흡기 노력, 흉곽 제한을 설명하세요'라고 하면 무슨 말인지 몰라 더 불안해요. 쉬운 말로 숨을 쉬어 보게 하고 어떤지 물어요.
+- kind: swap
+  words:
+  - w-check
+  - w-breath
+  - w-tell
+  - w-team
+  who: 간호사 → 환자 · 가슴 답답함을 말했을 때
+  icon: me
+  before:
+  - ''
+  - That's perfectly normal after a spinal, so don't worry about it.
+  - ''
+  options:
+  - I'm checking your breathing and telling the anesthesiologist now.
+  - That's perfectly normal after a spinal, so don't worry about it.
+  - Try to relax now, and I'll come back to check on you in a minute.
+  answer: I'm checking your breathing and telling the anesthesiologist now.
+  notes:
+    I'm checking your breathing and telling the anesthesiologist now.: 환자 곁에서 호흡을 살피며 바로 마취과 의사에게 알린다.
+    That's perfectly normal after a spinal, so don't worry about it.: 확인하기 전에 정상이라고 안심시키면 레벨 상승 신호를 놓친다.
+    Try to relax now, and I'll come back to check on you in a minute.: 증상을 말한 환자 곁을 떠나고 시간을 약속한다.
+  why: 가슴 답답함 같은 증상을 말하면 안심시키기 전에 사정하고 바로 알려요.
+  ko: 호흡을 확인하고 지금 마취과 의사에게 알릴게요
