@@ -1,0 +1,1642 @@
+=== 0 척추마취 체위 보조
+{
+ "kind": "slider",
+ "words": [
+  "w-hold",
+  "w-lean",
+  "w-still"
+ ],
+ "cue": "Patient: \"I'm scared I'll move at the wrong time.\" She is curled forward on the bed.",
+ "scale": [
+  "Stay still, and don't say a word.",
+  "Just breathe, and try to relax your shoulders.",
+  "I'll hold your shoulders, so you can lean on me."
+ ],
+ "answerAt": 2,
+ "why": "겁먹은 환자에게는 가만히 있으라는 명령보다 몸을 지지해 주는 말이 도움이 돼요. 체위를 잡고 지지하는 건 간호사의 일이에요. 몸을 움직여도 되는 시점과 시술 순서는 시술하는 마취과 의사가 알려요.",
+ "example": "I've got you — lean into my arms.",
+ "exKo": "제가 잡고 있어요 — 제 팔에 기대세요."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-steady"
+ ],
+ "word": "steady",
+ "ko": "안정된",
+ "scenes": [
+  {
+   "who": "환자에게",
+   "icon": "me",
+   "en": "Lean on me — I'll hold you steady.",
+   "ok": true
+  },
+  {
+   "who": "같은 환자에게 (전문어)",
+   "icon": "me",
+   "en": "Maintain steady lumbar flexion and minimize truncal movement.",
+   "ok": false,
+   "fix": "Stay curled just like that — I've got you steady."
+  },
+  {
+   "who": "간호사 → 마취과 의사",
+   "icon": "speech",
+   "en": "She's sitting steady and well supported, with her back curled.",
+   "ok": true
+  }
+ ],
+ "why": "뜻은 셋 다 '자세가 흔들리지 않는다'예요. 마취과 의사에게는 상태를 짧게 보고해도 되지만, 겁먹은 환자에게 '요추 굴곡 유지, 체간 움직임 최소화'처럼 전문어로 말하면 못 알아들어 더 긴장해요. 쉬운 말로 지지하고 있다고 알려요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-lean",
+  "w-arm",
+  "w-hold"
+ ],
+ "who": "간호사 → 환자 · 체위를 잡을 때",
+ "icon": "me",
+ "before": [
+  "",
+  "Don't move! You must not move now!",
+  ""
+ ],
+ "options": [
+  "I've got you — lean into my arms.",
+  "Don't move! You must not move now!",
+  "You'll be fine, it's an easy position."
+ ],
+ "answer": "I've got you — lean into my arms.",
+ "notes": {
+  "I've got you — lean into my arms.": "몸을 받쳐 주고 있다고 알려 환자가 기대어 안정되게 한다. 간호사가 체위에서 하는 지지다.",
+  "Don't move! You must not move now!": "명령을 되풀이하면 겁먹은 환자가 더 굳는다. 어떻게 지지하는지는 말해 주지 않는다.",
+  "You'll be fine, it's an easy position.": "결과 장담뿐이라 무엇을 해야 하는지, 누가 받쳐 주는지 알려 주지 않는다."
+ },
+ "why": "체위를 잡을 때는 환자가 몸을 맡길 수 있게 지지하고 있다고 말해 줘요.",
+ "ko": "제가 잡고 있어요, 제 팔에 기대세요"
+}
+=== 1 무균 준비 보조
+{
+ "kind": "slider",
+ "words": [
+  "w-antiseptic",
+  "w-cold",
+  "w-skin",
+  "w-feel"
+ ],
+ "cue": "Patient: \"That feels so cold — what are you putting on me?\"",
+ "scale": [
+  "It's a cold antiseptic, so it feels cool on your skin.",
+  "It's a cold antiseptic, and you'll barely feel the rest.",
+  "It's a cold antiseptic, and you won't feel anything else."
+ ],
+ "answerAt": 0,
+ "why": "지금 느끼는 차가움이 무엇 때문인지 사실대로 말하면 충분해요. 다음에 느낄 것까지 '거의 못 느낀다', '아무것도 못 느낀다'고 장담하면 눌리는 느낌이 왔을 때 신뢰가 깨져요.",
+ "example": "This antiseptic will feel cold on your skin.",
+ "exKo": "이 소독제는 피부에 차갑게 느껴질 거예요."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-cold"
+ ],
+ "word": "cold",
+ "ko": "차가운",
+ "scenes": [
+  {
+   "who": "환자에게",
+   "icon": "me",
+   "en": "The antiseptic is cold, so your back may feel chilly for a moment.",
+   "ok": true
+  },
+  {
+   "who": "간호사 → 마취과 의사",
+   "icon": "speech",
+   "en": "She says the prep felt cold on her back, and otherwise she's comfortable.",
+   "ok": true
+  },
+  {
+   "who": "같은 환자에게 (딱딱하게)",
+   "icon": "me",
+   "en": "Cold stimulus applied; report any abnormal thermal perception.",
+   "ok": false,
+   "fix": "Your back may feel a bit cold now — tell me if it feels strange."
+  }
+ ],
+ "why": "뜻은 셋 다 '차갑다'예요. 팀에는 느낌을 짧게 전해도 되지만, 환자에게 '냉자극 적용, 비정상 온도 지각 보고'처럼 차트 말투로 말하면 무슨 일인지 몰라 불안해요. 무엇이 왜 차가운지 풀어 말해요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-antiseptic",
+  "w-cold",
+  "w-clean",
+  "w-back"
+ ],
+ "who": "간호사 → 환자 · 차갑다고 물을 때",
+ "icon": "me",
+ "before": [
+  "",
+  "It's nothing to worry about, it's just a quick little wipe.",
+  ""
+ ],
+ "options": [
+  "It's nothing to worry about, it's just a quick little wipe.",
+  "It's a cold antiseptic, so feeling the cold is expected.",
+  "It's just a quick spray, so it'll be over in no time."
+ ],
+ "answer": "It's a cold antiseptic, so feeling the cold is expected.",
+ "notes": {
+  "It's nothing to worry about, it's just a quick little wipe.": "환자가 물은 것에 답하지 않고 별것 아니라고만 해서 무시당하는 느낌이 든다.",
+  "It's a cold antiseptic, so feeling the cold is expected.": "무엇이고 차가운 게 정상이라는 사실을 함께 말해 준다.",
+  "It's just a quick spray, so it'll be over in no time.": "무엇인지 말하지 않고, 끝나는 시간까지 장담해 틀리면 신뢰를 잃는다."
+ },
+ "why": "무엇을 묻는 환자에게는 지금 하는 일을 쉬운 말로 알려 주는 게 먼저예요.",
+ "ko": "차가운 소독제로 등을 닦는 중이라 차가운 게 맞아요"
+}
+=== 2 블록 레벨 확인
+{
+ "kind": "slider",
+ "words": [
+  "w-level",
+  "w-tell",
+  "w-feel"
+ ],
+ "cue": "Patient: \"Is that where it's supposed to be?\" You are not the one who judges the block level.",
+ "scale": [
+  "I can't say anything about the level at all.",
+  "The anesthesiologist checks the level; I'll pass it on.",
+  "That level is exactly where it's supposed to be, so relax."
+ ],
+ "answerAt": 1,
+ "why": "블록 레벨이 적절한지 판정하는 건 마취과의 몫이에요. 간호사는 '맞아요'라고 판정하지도, '말할 수 없어요'라고 막지도 않고 환자가 느끼는 감각을 듣고 마취과 의사에게 전해요.",
+ "example": "We're checking both sides so the block feels even.",
+ "exKo": "마취가 고르게 되도록 양쪽을 확인하고 있어요."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-even"
+ ],
+ "word": "even",
+ "ko": "고르게",
+ "scenes": [
+  {
+   "who": "환자에게 (전문어)",
+   "icon": "me",
+   "en": "We're assessing bilateral dermatomal symmetry so the block is even.",
+   "ok": false,
+   "fix": "I'm checking both sides to see if the numbness feels even."
+  },
+  {
+   "who": "환자에게",
+   "icon": "me",
+   "en": "We're checking both sides so the block feels even.",
+   "ok": true
+  },
+  {
+   "who": "간호사 → 마취과 의사",
+   "icon": "speech",
+   "en": "She says the cold feels even on both sides, and she's comfortable right now.",
+   "ok": true
+  }
+ ],
+ "why": "뜻은 셋 다 '양쪽이 고르다'예요. 마취과 의사에게는 느낀 그대로 전하면 되지만, 환자에게 '양측 피부분절 대칭성'처럼 말하면 무슨 검사인지 몰라 낯설어요. 쉬운 말로 양쪽을 비교한다고 알려요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-tell",
+  "w-feel"
+ ],
+ "who": "간호사 → 환자 · 레벨을 물을 때",
+ "icon": "me",
+ "before": [
+  "",
+  "You're all set — that's exactly where it should be.",
+  ""
+ ],
+ "options": [
+  "You're all set — that's exactly where it should be.",
+  "Your dermatomes appear symmetric to cold on both of your sides.",
+  "Thank you — I'll tell the anesthesiologist what you feel."
+ ],
+ "answer": "Thank you — I'll tell the anesthesiologist what you feel.",
+ "notes": {
+  "You're all set — that's exactly where it should be.": "간호사가 레벨을 판정한 것처럼 들리고, 틀렸을 때 환자가 잘못 안심한다.",
+  "Your dermatomes appear symmetric to cold on both of your sides.": "환자에게 전문어를 써서 알아듣지 못하고, 이것 역시 판정이다.",
+  "Thank you — I'll tell the anesthesiologist what you feel.": "환자가 말한 감각을 마취과 의사에게 전하겠다고 해서 레벨 판정을 대신하지 않는다."
+ },
+ "why": "레벨이 맞는지는 마취과가 판단해요. 간호사는 환자가 느끼는 것을 듣고 전해요.",
+ "ko": "고마워요, 느끼시는 걸 마취과 의사에게 알릴게요"
+}
+=== 3 시술 중 활력 감시
+{
+ "kind": "slider",
+ "words": [
+  "w-beep",
+  "w-monitor",
+  "w-number",
+  "w-look"
+ ],
+ "cue": "Patient: \"The machine keeps beeping — is something wrong with me?\"",
+ "scale": [
+  "Ignore that beeping — it's nothing at all.",
+  "That's just the monitor doing its job, nothing more.",
+  "Let me look at your numbers, then I'll explain the beeping."
+ ],
+ "answerAt": 2,
+ "why": "왜 울리는지 확인하기 전에 '아무것도 아니에요'라고 하면 진짜 경보를 놓칠 수 있어요. 먼저 수치를 보고, 그다음 소리가 무슨 뜻인지 설명해요.",
+ "example": "I'm watching everything closely the whole time.",
+ "exKo": "내내 모든 걸 자세히 지켜보고 있어요."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-monitor"
+ ],
+ "word": "monitor",
+ "ko": "모니터",
+ "scenes": [
+  {
+   "who": "환자에게",
+   "icon": "me",
+   "en": "Let me look at the monitor and see what your numbers are doing.",
+   "ok": true
+  },
+  {
+   "who": "같은 환자에게 (전문어)",
+   "icon": "me",
+   "en": "The monitor is alarming on parameters outside set thresholds.",
+   "ok": false,
+   "fix": "The monitor is beeping, so I'm checking your numbers right now."
+  },
+  {
+   "who": "간호사 → 마취과 의사",
+   "icon": "speech",
+   "en": "I'm watching the monitor — her numbers are steady so far.",
+   "ok": true
+  }
+ ],
+ "why": "뜻은 셋 다 '화면으로 수치를 보여 주는 기계'예요. 마취과 의사와는 짧게 주고받아도 되지만, 환자에게 '설정 기준을 벗어난 텔레메트리 알람'이라고 하면 무슨 일인지 몰라 더 불안해요. 쉬운 말로 확인하고 있다고 알려요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-number",
+  "w-monitor",
+  "w-beep"
+ ],
+ "who": "간호사 → 환자 · 모니터가 울릴 때",
+ "icon": "me",
+ "before": [
+  "",
+  "It's just the machine being noisy, so just ignore it.",
+  ""
+ ],
+ "options": [
+  "Let me check your numbers — I'll tell you what I see.",
+  "It's just the machine being noisy, so just ignore it.",
+  "That's the alarm going off, so something must be wrong."
+ ],
+ "answer": "Let me check your numbers — I'll tell you what I see.",
+ "notes": {
+  "Let me check your numbers — I'll tell you what I see.": "먼저 확인하고 본 것을 말해 주겠다고 해서 불안을 줄이고 경보도 놓치지 않는다.",
+  "It's just the machine being noisy, so just ignore it.": "확인도 전에 소리를 무시하라고 하면 진짜 경보를 놓칠 수 있다.",
+  "That's the alarm going off, so something must be wrong.": "확인하기 전에 이상이 있다고 단정해 불안만 키운다."
+ },
+ "why": "모니터가 울리면 환자를 안심시키기 전에 먼저 수치를 확인해요.",
+ "ko": "수치를 확인하고 보이는 걸 말씀드릴게요"
+}
+=== 4 환자 안심 소통
+{
+ "kind": "slider",
+ "words": [
+  "w-feel",
+  "w-pressure",
+  "w-talk",
+  "w-through"
+ ],
+ "cue": "Patient: \"I've never been awake for surgery before — I'm really nervous about this.\"",
+ "scale": [
+  "I'll tell you what you may feel as we go.",
+  "You won't feel a thing during the whole case.",
+  "Nothing at all is going to bother you today."
+ ],
+ "answerAt": 0,
+ "why": "깨어 있는 환자에게는 결과를 장담하기보다 느낄 수 있는 것을 알려 주고 곁에서 안내하겠다고 말해요. 눌림이나 불편이 올 수 있어서 '아무것도 못 느낄 거예요'는 지킬 수 없는 약속이에요.",
+ "example": "It's normal to feel a little scared right now.",
+ "exKo": "지금 조금 무서운 건 정상이에요."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-nervous"
+ ],
+ "word": "nervous",
+ "ko": "긴장되는",
+ "scenes": [
+  {
+   "who": "차트 기록",
+   "icon": "board",
+   "en": "Pt nervous about being awake; reassured, emotional support given.",
+   "ok": true
+  },
+  {
+   "who": "간호사 → 마취과 의사",
+   "icon": "speech",
+   "en": "She's nervous about being awake, so I'll keep talking her through it.",
+   "ok": true
+  },
+  {
+   "who": "환자에게 (차갑게)",
+   "icon": "me",
+   "en": "You're nervous? Everyone is nervous. Just lie still.",
+   "ok": false,
+   "fix": "It's normal to feel nervous being awake for this — I'm right here with you."
+  }
+ ],
+ "why": "뜻은 셋 다 '긴장된다'예요. 차트와 팀 사이에서는 사실로 짧게 적지만, 환자에게 '다들 긴장해요, 가만히 계세요'라고 하면 감정을 무시당했다고 느껴요. 긴장이 정상이라고 인정하고 곁에 있다고 말해요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-nervous",
+  "w-talk",
+  "w-step",
+  "w-through"
+ ],
+ "who": "간호사 → 환자 · 긴장을 말했을 때",
+ "icon": "me",
+ "before": [
+  "",
+  "Try not to be so nervous — it's really not that hard at all.",
+  ""
+ ],
+ "options": [
+  "Try not to be so nervous — it's really not that hard at all.",
+  "It's normal to feel nervous — I'll talk you through it.",
+  "You won't feel a single thing, I promise you that."
+ ],
+ "answer": "It's normal to feel nervous — I'll talk you through it.",
+ "notes": {
+  "Try not to be so nervous — it's really not that hard at all.": "긴장하지 말라는 말은 감정을 무시하고, 쉽다는 말은 근거가 없다.",
+  "It's normal to feel nervous — I'll talk you through it.": "긴장을 인정하고 계속 말씀드리겠다는, 간호사가 지킬 수 있는 약속을 한다.",
+  "You won't feel a single thing, I promise you that.": "느낄 것을 장담하는 말이라 눌림이 오면 신뢰가 깨진다."
+ },
+ "why": "깨어 있는 환자에게는 긴장을 인정하고 단계마다 알려 주겠다고 하는 말이 도움이 돼요.",
+ "ko": "긴장되는 게 당연해요, 단계마다 말씀드릴게요"
+}
+=== 5 국소마취제 확인
+{
+ "kind": "slider",
+ "words": [
+  "w-confirm",
+  "w-together",
+  "w-match",
+  "w-order"
+ ],
+ "cue": "Anesthesiologist: \"The local is drawn up.\" You are the second person for the drug check.",
+ "scale": [
+  "I'll trust that it's right and stay out of the way.",
+  "Let's read the label together and match it to the order.",
+  "I'll check the label by myself while you set up the tray."
+ ],
+ "answerAt": 1,
+ "why": "약 확인은 한 사람을 믿고 넘어가거나 혼자 하는 게 아니라, 두 사람이 라벨을 함께 읽고 처방과 맞춰 보는 이중 확인이에요. 정확한 절차는 기관 정책을 따라요.",
+ "example": "Let's double-check the expiration together.",
+ "exKo": "유효기간을 함께 다시 확인합시다."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-confirm"
+ ],
+ "word": "confirm",
+ "ko": "확인하다",
+ "scenes": [
+  {
+   "who": "간호사 → 마취과 의사 (가르치듯)",
+   "icon": "speech",
+   "en": "Let me explain what we confirm and why it matters, okay?",
+   "ok": false,
+   "fix": "Can we confirm the drug, concentration, and expiration together?"
+  },
+  {
+   "who": "환자에게",
+   "icon": "me",
+   "en": "We always confirm the medicine with a second person before we start.",
+   "ok": true
+  },
+  {
+   "who": "차트 기록",
+   "icon": "board",
+   "en": "Drug, concentration, and expiration confirmed with a second person.",
+   "ok": true
+  }
+ ],
+ "why": "뜻은 셋 다 '확인하다'예요. 환자에게는 풀어 말하고 차트에는 짧게 적지만, 시술 직전 마취과 의사에게 '왜 중요한지 단계별로 설명할게요'라고 하면 가르치는 말투라 어색해요. 같은 일을 하는 동료에게는 짧게 함께 확인하자고 해요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-draw",
+  "w-expiration",
+  "w-together"
+ ],
+ "who": "간호사 → 마취과 의사 · 약을 준비하기 전",
+ "icon": "speech",
+ "before": [
+  "",
+  "I'll check the expiration date later, after you draw it up.",
+  ""
+ ],
+ "options": [
+  "Great, I trust it's right, so let's get started.",
+  "I'll check the expiration date later, after you draw it up.",
+  "Let's read the label together before we draw it up."
+ ],
+ "answer": "Let's read the label together before we draw it up.",
+ "notes": {
+  "Great, I trust it's right, so let's get started.": "확인 없이 믿고 넘어가면 이중 확인이 없어진다.",
+  "I'll check the expiration date later, after you draw it up.": "유효기간은 약을 준비하기 전에 확인해야 해서 순서가 틀리다.",
+  "Let's read the label together before we draw it up.": "약을 준비하기 전에 라벨을 함께 읽어 이중 확인의 순서를 지킨다."
+ },
+ "why": "약은 준비하기 전에 두 사람이 함께 확인해요. 나중에 하는 확인은 이중 확인이 되지 못해요.",
+ "ko": "약을 준비하기 전에 라벨을 함께 읽읍시다"
+}
+=== 6 블록 레벨 상승 감시
+{
+ "kind": "slider",
+ "words": [
+  "w-numbness",
+  "w-chest",
+  "w-breath",
+  "w-team"
+ ],
+ "cue": "Patient: \"My chest feels tight, and the numbness is moving up.\"",
+ "scale": [
+  "Let me know again if it keeps getting worse, okay?",
+  "Take a slow breath and let's see if it settles down a bit.",
+  "I'm telling the anesthesiologist now — breathe slowly."
+ ],
+ "answerAt": 2,
+ "why": "가슴 답답함과 감각이 올라오는 느낌은 블록 레벨이 오르는 신호일 수 있어서 기다리며 지켜볼 일이 아니에요. 간호사는 호흡을 살피며 바로 마취과 의사에게 알리고, 레벨 판단과 처치는 마취과가 해요.",
+ "example": "I'll check your breathing and tell the team.",
+ "exKo": "호흡을 확인하고 팀에 알릴게요."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-breath"
+ ],
+ "word": "breath",
+ "ko": "숨",
+ "scenes": [
+  {
+   "who": "환자에게",
+   "icon": "me",
+   "en": "Take a slow breath for me and tell me how that feels.",
+   "ok": true
+  },
+  {
+   "who": "같은 환자에게 (전문어)",
+   "icon": "me",
+   "en": "Describe your inspiratory breath effort and thoracic restriction.",
+   "ok": false,
+   "fix": "Let's try a slow, easy breath together — tell me how it feels."
+  },
+  {
+   "who": "간호사 → 마취과 의사",
+   "icon": "speech",
+   "en": "She says her chest feels tight, and her breath looks shallow to me.",
+   "ok": true
+  }
+ ],
+ "why": "뜻은 셋 다 '숨'이에요. 마취과 의사에게는 본 것을 짧게 전해도 되지만, 가슴이 답답한 환자에게 '흡기 노력, 흉곽 제한을 설명하세요'라고 하면 무슨 말인지 몰라 더 불안해요. 쉬운 말로 숨을 쉬어 보게 하고 어떤지 물어요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-check",
+  "w-breath",
+  "w-tell",
+  "w-team"
+ ],
+ "who": "간호사 → 환자 · 가슴 답답함을 말했을 때",
+ "icon": "me",
+ "before": [
+  "",
+  "That's perfectly normal after a spinal, so don't worry about it.",
+  ""
+ ],
+ "options": [
+  "I'm checking your breathing and telling the anesthesiologist now.",
+  "That's perfectly normal after a spinal, so don't worry about it.",
+  "Try to relax now, and I'll come back to check on you in a minute."
+ ],
+ "answer": "I'm checking your breathing and telling the anesthesiologist now.",
+ "notes": {
+  "I'm checking your breathing and telling the anesthesiologist now.": "환자 곁에서 호흡을 살피며 바로 마취과 의사에게 알린다.",
+  "That's perfectly normal after a spinal, so don't worry about it.": "확인하기 전에 정상이라고 안심시키면 레벨 상승 신호를 놓친다.",
+  "Try to relax now, and I'll come back to check on you in a minute.": "증상을 말한 환자 곁을 떠나고 시간을 약속한다."
+ },
+ "why": "가슴 답답함 같은 증상을 말하면 안심시키기 전에 사정하고 바로 알려요.",
+ "ko": "호흡을 확인하고 지금 마취과 의사에게 알릴게요"
+}
+=== 7 교감차단 저혈압·서맥
+{
+ "kind": "slider",
+ "words": [
+  "w-pressure",
+  "w-heart",
+  "w-rate",
+  "w-fall"
+ ],
+ "cue": "You are at the bedside and the anesthesiologist is at the head of the bed. You see her numbers drop.",
+ "scale": [
+  "I'm seeing her pressure and heart rate drop.",
+  "I think we should go ahead and give her ephedrine.",
+  "Give her ephedrine now, she's crashing on us."
+ ],
+ "answerAt": 0,
+ "why": "이 장면의 상대는 투약을 결정하는 마취과 의사라서 간호사는 본 수치를 먼저 보고해요. '투여해야 해요', '투여하세요'는 처치 결정을 대신하는 말이에요. 약이 필요하다고 하면 쓸 수 있게 준비해 두었다고 알려요.",
+ "example": "I'll grab atropine in case the rate keeps dropping.",
+ "exKo": "맥박수가 계속 떨어지면 대비해 아트로핀을 챙길게요."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-ready"
+ ],
+ "word": "ready",
+ "ko": "준비된",
+ "scenes": [
+  {
+   "who": "간호사 → 마취과 의사",
+   "icon": "speech",
+   "en": "I have fluids and ephedrine ready if you want them, and I'm right here.",
+   "ok": true
+  },
+  {
+   "who": "차트 기록",
+   "icon": "board",
+   "en": "Fluids and ephedrine kept ready at the bedside for the anesthesia team.",
+   "ok": true
+  },
+  {
+   "who": "간호사 → 마취과 의사 (달래듯)",
+   "icon": "speech",
+   "en": "Don't worry, we'll get everything ready for you, okay? Just relax.",
+   "ok": false,
+   "fix": "Fluids and ephedrine are ready — tell me what else you need."
+  }
+ ],
+ "why": "뜻은 셋 다 '준비돼 있다'예요. 위기 순간 마취과 의사에게는 무엇이 준비됐는지 짧고 분명하게 말해야 해요. '걱정 마세요, 편하게 계세요'는 환자를 달래는 말투라 동료에게는 맞지 않고, 무엇이 준비됐는지도 알려 주지 않아요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-fluid",
+  "w-ephedrine",
+  "w-ready",
+  "w-give"
+ ],
+ "who": "간호사 → 마취과 의사 · 저혈압을 보고한 뒤",
+ "icon": "speech",
+ "before": [
+  "",
+  "We should go ahead and give her some ephedrine.",
+  ""
+ ],
+ "options": [
+  "We should go ahead and give her some ephedrine.",
+  "Fluids and ephedrine are ready if you want them.",
+  "I'll give her ephedrine now so you don't have to."
+ ],
+ "answer": "Fluids and ephedrine are ready if you want them.",
+ "notes": {
+  "We should go ahead and give her some ephedrine.": "약을 쓰자는 말은 투약 결정을 간호사가 내리는 것처럼 들린다.",
+  "Fluids and ephedrine are ready if you want them.": "준비 상태를 알리고 쓸지는 마취과 의사가 정하게 둔다.",
+  "I'll give her ephedrine now so you don't have to.": "지시 없이 승압제를 직접 투여하겠다는 말이라 마취과의 결정을 건너뛴다."
+ },
+ "why": "승압제를 쓸지 정하는 건 마취과 의사예요. 간호사는 준비해 두고 필요할 때 바로 쓸 수 있다고 알려요.",
+ "ko": "수액과 에페드린은 필요하실 때 바로 쓸 수 있게 준비돼 있어요"
+}
+=== 8 부위마취 실패 보완
+{
+ "kind": "slider",
+ "words": [
+  "w-sharp",
+  "w-pain",
+  "w-show",
+  "w-tell",
+  "w-coverage"
+ ],
+ "cue": "Patient: \"I can still feel sharp pain right there — the numbing didn't really work for me.\"",
+ "scale": [
+  "It may just be pressure — let's wait and see how it goes.",
+  "Thank you — show me where, and I'll tell anesthesia.",
+  "I'll just add more numbing myself right now."
+ ],
+ "answerAt": 1,
+ "why": "날카로운 통증은 위치를 사정해 알려야 할 증상이지 지켜보며 기다릴 일이 아니에요. 마취를 더하는 건 마취과 의사가 결정하니 간호사가 '제가 더 넣을게요'라고 약속하지 않아요.",
+ "example": "Point to exactly where it still hurts.",
+ "exKo": "아직 아픈 곳을 정확히 가리켜 주세요."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-pain"
+ ],
+ "word": "pain",
+ "ko": "통증",
+ "scenes": [
+  {
+   "who": "환자에게 (전문어)",
+   "icon": "me",
+   "en": "Rate your pain on the visual analog scale and its nociceptive quality.",
+   "ok": false,
+   "fix": "Show me where you still feel pain."
+  },
+  {
+   "who": "환자에게",
+   "icon": "me",
+   "en": "I'm sorry you still have pain — show me exactly where.",
+   "ok": true
+  },
+  {
+   "who": "간호사 → 마취과 의사",
+   "icon": "speech",
+   "en": "She's reporting sharp pain over the surgical site, even with the block.",
+   "ok": true
+  }
+ ],
+ "why": "뜻은 셋 다 '통증'이에요. 마취과 의사에게는 어디가 얼마나 아픈지 짧게 보고하지만, 아픈 환자에게 '시각 아날로그 척도, 침해수용성 양상'이라고 하면 무슨 말인지 몰라요. 미안함을 전하고 어디가 아픈지 쉬운 말로 물어요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-tell",
+  "w-let",
+  "w-anesthesia"
+ ],
+ "who": "간호사 → 환자 · 아픔을 말했을 때",
+ "icon": "me",
+ "before": [
+  "",
+  "It's probably just pressure, so it's most likely nothing.",
+  ""
+ ],
+ "options": [
+  "It's probably just pressure, so it's most likely nothing.",
+  "The numbing will kick in soon, so just wait a little bit.",
+  "Thank you — I'll let the anesthesiologist know right now."
+ ],
+ "answer": "Thank you — I'll let the anesthesiologist know right now.",
+ "notes": {
+  "It's probably just pressure, so it's most likely nothing.": "통증을 사정하기 전에 압력일 거라고 단정하면 날카로운 통증을 놓친다.",
+  "The numbing will kick in soon, so just wait a little bit.": "마취가 곧 들 거라고 시간을 약속하고 환자를 기다리게 한다.",
+  "Thank you — I'll let the anesthesiologist know right now.": "말해 준 것에 감사하고 마취과 의사에게 바로 알리겠다고 한다. 간호사의 몫이다."
+ },
+ "why": "아프다고 말한 환자에게는 감사하고 마취과 의사에게 바로 알려요. 증상을 줄이거나 기다리라고 하지 않아요.",
+ "ko": "말씀해 주셔서 감사해요, 지금 마취과 의사에게 알릴게요"
+}
+=== 9 이상 감각 신경 자극
+{
+ "kind": "slider",
+ "words": [
+  "w-shoot",
+  "w-electric",
+  "w-leg",
+  "w-anesthesiologist",
+  "w-immediately"
+ ],
+ "cue": "Patient: \"I felt a sharp zing shoot down my leg just now!\" The anesthesiologist is at the table beside you.",
+ "scale": [
+  "Let's wait and see if it happens a second time.",
+  "She may have felt a little something in her leg.",
+  "Doctor, she just felt a sharp shock in her leg."
+ ],
+ "answerAt": 2,
+ "why": "시술 중 다리로 내려가는 찌릿한 감각은 신경 자극 가능성이 있어 바로 알려야 해요. '뭔가 느꼈을지도'처럼 흐리게 말하지 말고 무슨 감각이 어디로 갔는지 분명히 말해요. 시술을 계속할지는 마취과 의사가 판단해요.",
+ "example": "Which leg, and how far down did it go?",
+ "exKo": "어느 다리이고, 얼마나 아래까지 내려갔나요?"
+}
+{
+ "kind": "context",
+ "words": [
+  "w-leg"
+ ],
+ "word": "leg",
+ "ko": "다리",
+ "scenes": [
+  {
+   "who": "환자에게",
+   "icon": "me",
+   "en": "Which leg did you feel it in, and how far down did it go?",
+   "ok": true
+  },
+  {
+   "who": "같은 환자에게 (전문어)",
+   "icon": "me",
+   "en": "Any paresthesia or radicular pain in the lower leg?",
+   "ok": false,
+   "fix": "Did you feel a zing in your leg? Show me which part of the leg."
+  },
+  {
+   "who": "간호사 → 마취과 의사",
+   "icon": "speech",
+   "en": "She felt a sharp zing down her leg just now.",
+   "ok": true
+  }
+ ],
+ "why": "뜻은 셋 다 '다리'예요. 마취과 의사에게는 느낀 감각을 짧게 전하지만, 놀란 환자에게 '이상감각, 신경근 방사통'이라고 물으면 무슨 말인지 몰라 대답하기 어려워요. 쉬운 말로 어디서 느꼈는지 물어요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-tell",
+  "w-anesthesiologist",
+  "w-immediately"
+ ],
+ "who": "간호사 → 환자 · 찌릿하다고 했을 때",
+ "icon": "me",
+ "before": [
+  "",
+  "That's a totally normal feeling with a spinal, so relax.",
+  ""
+ ],
+ "options": [
+  "Stay as still as you can — I'm telling the anesthesiologist.",
+  "That's a totally normal feeling with a spinal, so relax.",
+  "Hold on, I'll go off and find the anesthesiologist for you."
+ ],
+ "answer": "Stay as still as you can — I'm telling the anesthesiologist.",
+ "notes": {
+  "Stay as still as you can — I'm telling the anesthesiologist.": "환자 곁에서 자세를 유지하게 하며 마취과 의사에게 바로 알린다.",
+  "That's a totally normal feeling with a spinal, so relax.": "확인하기 전에 정상이라고 안심시키면 신경 자극 신호를 놓친다.",
+  "Hold on, I'll go off and find the anesthesiologist for you.": "이상 감각을 말한 환자 곁을 떠나고, 마취과 의사는 바로 곁에 있을 수 있다."
+ },
+ "why": "찌릿한 감각을 말하면 안심시키기보다 곁에서 알려야 해요. 마취과 의사가 바로 곁에 있는 장면이면 자리를 떠나지 않고 말해요.",
+ "ko": "최대한 가만히 계세요, 지금 마취과 의사에게 알릴게요"
+}
+=== 10 배뇨 지연 감시
+{
+ "kind": "slider",
+ "words": [
+  "w-bladder",
+  "w-scan",
+  "w-full"
+ ],
+ "cue": "Patient (PACU): \"It's been hours and I still can't pee — my lower belly feels really full.\"",
+ "scale": [
+  "I'll scan your bladder to see how full it is.",
+  "It's probably the spinal, and it should pass soon.",
+  "It's definitely nothing serious, so don't worry."
+ ],
+ "answerAt": 0,
+ "why": "스캔으로 실제 방광 상태를 보기 전에는 원인을 단정하거나 곧 나아질 거라고 말하지 않아요. 방광 스캔은 기관 프로토콜에 따라 하고, 결과는 마취과나 담당 의사에게 보고해요.",
+ "example": "Let me check your bladder with a quick scan.",
+ "exKo": "빠른 스캔으로 방광을 확인해 볼게요."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-bladder"
+ ],
+ "word": "bladder",
+ "ko": "방광",
+ "scenes": [
+  {
+   "who": "환자에게",
+   "icon": "me",
+   "en": "Let me check your bladder with a quick scan, and I'll tell you what I see.",
+   "ok": true
+  },
+  {
+   "who": "차트 기록",
+   "icon": "board",
+   "en": "Bladder scan done per protocol; result reported to provider.",
+   "ok": true
+  },
+  {
+   "who": "같은 환자에게 (전문어)",
+   "icon": "me",
+   "en": "We'll quantify bladder volume by ultrasound to rule out retention.",
+   "ok": false,
+   "fix": "I'll use a quick scan to see how full your bladder is."
+  }
+ ],
+ "why": "뜻은 셋 다 '방광'이에요. 차트에는 짧게 기록하지만, 소변이 안 나와 걱정하는 환자에게 '경복부 초음파로 용적을 정량화해 요저류를 배제한다'고 하면 겁이 나요. 어떤 검사를 왜 하는지 쉬운 말로 알려요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-scan",
+  "w-bladder",
+  "w-full"
+ ],
+ "who": "간호사 → 환자 · 배뇨가 안 될 때",
+ "icon": "me",
+ "before": [
+  "",
+  "It's just the spinal wearing off, so it'll go away soon.",
+  ""
+ ],
+ "options": [
+  "It's just the spinal wearing off, so it'll go away soon.",
+  "Let me scan your bladder to see how full it is.",
+  "You're going to need a catheter right away, I think."
+ ],
+ "answer": "Let me scan your bladder to see how full it is.",
+ "notes": {
+  "It's just the spinal wearing off, so it'll go away soon.": "확인 전에 원인을 단정하고 곧 낫는다고 장담한다.",
+  "Let me scan your bladder to see how full it is.": "원인을 단정하지 않고 스캔으로 먼저 확인한다.",
+  "You're going to need a catheter right away, I think.": "도뇨는 스캔 결과와 기관 프로토콜, 의사 지시에 따라 정해서 간호사가 먼저 단정하지 않는다."
+ },
+ "why": "배뇨가 안 되는 환자는 먼저 방광 스캔으로 확인해요. 도뇨 같은 다음 단계는 스캔 결과와 기관 프로토콜에 따라요.",
+ "ko": "방광을 스캔해서 얼마나 찼는지 볼게요"
+}
+=== 11 항응고 척추혈종 위험
+{
+ "kind": "slider",
+ "words": [
+  "w-anticoagulant",
+  "w-last",
+  "w-safe",
+  "w-interval"
+ ],
+ "cue": "The anesthesiologist asks about the patient before a neuraxial block. Her chart lists an anticoagulant.",
+ "scale": [
+  "She's on some kind of blood thinner, but I'm not sure which one.",
+  "Her anticoagulant is charted; I'll read you the last dose time.",
+  "Her last anticoagulant dose was long enough ago, so it's safe."
+ ],
+ "answerAt": 1,
+ "why": "마지막 투여 시각을 정확히 알려 주는 건 간호사의 몫이에요. 간격이 안전한지 판단해 블록 진행 여부를 정하는 건 마취과 의사의 몫이에요(ASRA 지침과 기관 정책). '대충 먹는 것 같아요'는 너무 흐리고, '안전해요'는 판단을 대신해요.",
+ "example": "Let's confirm when the anticoagulant was last given.",
+ "exKo": "항응고제가 마지막으로 언제 투여됐는지 확인합시다."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-anticoagulant"
+ ],
+ "word": "anticoagulant",
+ "ko": "항응고제",
+ "scenes": [
+  {
+   "who": "환자에게 (전문어)",
+   "icon": "me",
+   "en": "Your anticoagulant half-life affects neuraxial hematoma risk.",
+   "ok": false,
+   "fix": "Your anticoagulant — the blood thinner — matters here, so we check when you last took it."
+  },
+  {
+   "who": "간호사 → 마취과 의사",
+   "icon": "speech",
+   "en": "She takes an anticoagulant, and her last dose is in the chart.",
+   "ok": true
+  },
+  {
+   "who": "환자에게",
+   "icon": "me",
+   "en": "When did you last take your anticoagulant — the blood thinner?",
+   "ok": true
+  }
+ ],
+ "why": "뜻은 셋 다 '피를 묽게 하는 약'이에요. 마취과 의사에게는 약 이름과 반감기 같은 말이 통하지만, 환자에게 '반감기가 척추 혈종 위험에 영향'이라고 하면 무슨 말인지 몰라 대답하기 어려워요. 혈액이 잘 굳지 않게 하는 약이라고 풀어 마지막 복용 시각을 물어요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-anticoagulant",
+  "w-last",
+  "w-give"
+ ],
+ "who": "간호사 → 마취과 의사 · 항응고제를 확인할 때",
+ "icon": "speech",
+ "before": [
+  "",
+  "She's fine, her last dose was a good while ago, I believe.",
+  ""
+ ],
+ "options": [
+  "She's fine, her last dose was a good while ago, I believe.",
+  "The hematoma risk is high, so I don't think we can proceed.",
+  "Her last anticoagulant dose is charted — want me to read it?"
+ ],
+ "answer": "Her last anticoagulant dose is charted — want me to read it?",
+ "notes": {
+  "She's fine, her last dose was a good while ago, I believe.": "얼마나 오래전인지 구체적이지 않고, 안전하다는 판단을 간호사가 내린다.",
+  "The hematoma risk is high, so I don't think we can proceed.": "진행 여부는 마취과 의사가 정하는데 간호사가 중단을 선언하는 말이다.",
+  "Her last anticoagulant dose is charted — want me to read it?": "기록된 마지막 투여를 알리고 읽어 주겠다고 한다. 판단은 마취과 의사에게 남긴다."
+ },
+ "why": "간호사는 마지막 투여 시각을 정확히 전하고, 안전한 간격인지와 진행 여부는 마취과 의사가 정해요.",
+ "ko": "기록에 마지막 항응고제 투여가 있어요, 읽어 드릴까요"
+}
+=== 12 두통 예방 소통
+{
+ "kind": "slider",
+ "words": [
+  "w-headache",
+  "w-happen",
+  "w-worse",
+  "w-sit"
+ ],
+ "cue": "Patient: \"My friend got a terrible headache after her spinal — will that happen to me?\"",
+ "scale": [
+  "You definitely won't get a headache, I promise.",
+  "It's rare, so you probably won't have any trouble at all.",
+  "It can happen, so tell us if sitting up makes it worse."
+ ],
+ "answerAt": 2,
+ "why": "'절대 안 생겨요'는 지킬 수 없는 약속이에요. 드물어도 생길 수 있다는 사실과, 앉으면 심해질 때 알려 달라는 구체적인 행동을 알려 줘요.",
+ "example": "It's uncommon, but let us know if it happens.",
+ "exKo": "흔치는 않지만, 생기면 저희에게 알려 주세요."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-headache"
+ ],
+ "word": "headache",
+ "ko": "두통",
+ "scenes": [
+  {
+   "who": "환자에게",
+   "icon": "me",
+   "en": "Tell us if you get a headache that's worse when you sit up.",
+   "ok": true
+  },
+  {
+   "who": "같은 환자에게 (전문어)",
+   "icon": "me",
+   "en": "Post-dural puncture headache is rare; please report any.",
+   "ok": false,
+   "fix": "A headache after a spinal is uncommon, but tell us if you get one."
+  },
+  {
+   "who": "간호사 → 마취과 의사",
+   "icon": "speech",
+   "en": "She's worried about getting a headache after the spinal, doctor.",
+   "ok": true
+  }
+ ],
+ "why": "뜻은 셋 다 '두통'이에요. 마취과 의사에게는 걱정을 짧게 전하지만, 걱정하는 환자에게 '경막 천자 후 두통 발생률, 기립성 두통'이라고 하면 무슨 말인지 몰라 더 불안해요. 쉬운 말로 드물지만 생기면 알려 달라고 해요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-headache",
+  "w-uncommon",
+  "w-let",
+  "w-happen"
+ ],
+ "who": "간호사 → 환자 · 두통을 걱정할 때",
+ "icon": "me",
+ "before": [
+  "",
+  "You definitely won't get a headache after a spinal.",
+  ""
+ ],
+ "options": [
+  "A headache is uncommon, but tell us if you get one.",
+  "You definitely won't get a headache after a spinal.",
+  "Headaches only happen to people who don't drink much."
+ ],
+ "answer": "A headache is uncommon, but tell us if you get one.",
+ "notes": {
+  "A headache is uncommon, but tell us if you get one.": "드물다는 사실과 생기면 알려 달라는 행동을 함께 전한다. 지킬 수 없는 약속이 없다.",
+  "You definitely won't get a headache after a spinal.": "결과를 장담하는 말이라 두통이 오면 신뢰가 깨진다.",
+  "Headaches only happen to people who don't drink much.": "근거 없이 원인을 단정해 환자 탓으로 들린다."
+ },
+ "why": "두통을 걱정하는 환자에게는 생기지 않을 거라고 장담하지 말고, 드물지만 생길 수 있다는 사실과 알릴 일을 말해 줘요.",
+ "ko": "두통은 흔치 않지만, 생기면 알려 주세요"
+}
+=== 13 진정 병용 감시
+{
+ "kind": "slider",
+ "words": [
+  "w-wake",
+  "w-gently",
+  "w-deep",
+  "w-breath"
+ ],
+ "cue": "Patient (sedated): \"I feel really drowsy now... may I just drift off?\" You want to check she is responsive and breathing well.",
+ "scale": [
+  "Can you take a nice, deep breath for me?",
+  "Wake up! Take a deep breath right now, come on!",
+  "Open your eyes, now! I said open them right now!"
+ ],
+ "answerAt": 0,
+ "why": "진정 중인 환자는 조용하고 부드럽게 말을 걸어 반응과 호흡을 확인해요. 큰 소리로 다그치면 놀라게 해요. 진정이 얼마나 깊은지 판단하고 조절하는 건 마취과의 몫이어서 이상하면 알려요.",
+ "example": "I'll wake you gently if I need you.",
+ "exKo": "필요하면 부드럽게 깨워 드릴게요."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-sleepy"
+ ],
+ "word": "sleepy",
+ "ko": "졸린",
+ "scenes": [
+  {
+   "who": "환자에게",
+   "icon": "me",
+   "en": "Feeling sleepy is expected with the sedation, and I'm right here.",
+   "ok": true
+  },
+  {
+   "who": "간호사 → 마취과 의사",
+   "icon": "speech",
+   "en": "She's sleepy but wakes when I say her name, and her breathing looks steady.",
+   "ok": true
+  },
+  {
+   "who": "같은 환자에게 (차트 말투)",
+   "icon": "me",
+   "en": "Sedation-related somnolence noted; patient sleepy, LOC reduced.",
+   "ok": false,
+   "fix": "It's okay to feel sleepy — I'm watching your breathing."
+  }
+ ],
+ "why": "뜻은 셋 다 '졸리다'예요. 마취과 의사에게는 의식 상태를 짧게 보고하지만, 졸린 환자에게 '진정 관련 기면 확인, 의식 수준 저하'라고 하면 무슨 일인지 몰라 놀라요. 졸린 게 괜찮다고 하고 호흡을 지켜본다고 알려요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-sleepy",
+  "w-watch",
+  "w-breath"
+ ],
+ "who": "간호사 → 환자 · 졸리다고 할 때",
+ "icon": "me",
+ "before": [
+  "",
+  "Go ahead and sleep, I'm stepping away for a minute.",
+  ""
+ ],
+ "options": [
+  "Go ahead and sleep, I'm stepping away for a minute.",
+  "It's okay to be sleepy — I'm watching your breathing.",
+  "Don't fall asleep now, you really have to stay awake."
+ ],
+ "answer": "It's okay to be sleepy — I'm watching your breathing.",
+ "notes": {
+  "Go ahead and sleep, I'm stepping away for a minute.": "진정 중인 환자의 호흡을 지켜보지 않고 곁을 떠난다.",
+  "It's okay to be sleepy — I'm watching your breathing.": "졸린 건 괜찮다고 하면서 호흡을 지켜보고 있다고 알려 안심시킨다.",
+  "Don't fall asleep now, you really have to stay awake.": "진정 중인 환자에게 깨어 있으라고 다그쳐 불안하게 만든다."
+ },
+ "why": "진정 중 졸린 환자에게는 괜찮다고 알리고 호흡을 지켜봐요. 호흡 감시를 멈추지 않아요.",
+ "ko": "졸린 건 괜찮아요, 호흡을 지켜보고 있어요"
+}
+=== 14 말초신경블록 부위 확인
+{
+ "kind": "slider",
+ "words": [
+  "w-confirm",
+  "w-together",
+  "w-mark",
+  "w-verify",
+  "w-site"
+ ],
+ "cue": "Patient: \"You're numbing my right shoulder for the surgery, correct?\"",
+ "scale": [
+  "Yes, the right shoulder — that's what I have in my notes too.",
+  "Let's check that together against your chart and the mark.",
+  "Don't worry, the team has already checked it without you."
+ ],
+ "answerAt": 1,
+ "why": "환자가 말한 부위에 그냥 동의하는 건 확인이 아니에요. 환자·동의서·수술 부위 표시를 팀과 함께 맞춰 보는 게 Universal Protocol의 취지예요. 표시는 시술하는 사람이 해요.",
+ "example": "Let's verify the surgical site matches the mark.",
+ "exKo": "수술 부위가 표시와 일치하는지 대조합시다."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-site"
+ ],
+ "word": "site",
+ "ko": "부위",
+ "scenes": [
+  {
+   "who": "환자에게 (전문어)",
+   "icon": "me",
+   "en": "Universal Protocol requires verifying the operative site laterality.",
+   "ok": false,
+   "fix": "We check your surgical site with you and the team before we start."
+  },
+  {
+   "who": "간호사 → 마취과 의사",
+   "icon": "speech",
+   "en": "The surgical site matches the mark and the signed consent form on the chart.",
+   "ok": true
+  },
+  {
+   "who": "차트 기록",
+   "icon": "board",
+   "en": "Surgical site verified with the patient, the consent, and the mark.",
+   "ok": true
+  }
+ ],
+ "why": "뜻은 셋 다 '수술 부위'예요. 팀과 차트에서는 확인 결과를 짧게 쓰지만, 환자에게 '수술 부위 좌우 구분의 독립적 검증이 요구된다'고 하면 무슨 말인지 몰라요. 환자와 팀이 함께 확인한다고 쉽게 알려요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-verify",
+  "w-mark",
+  "w-site"
+ ],
+ "who": "간호사 → 환자 · 부위를 말했을 때",
+ "icon": "me",
+ "before": [
+  "",
+  "Yes, that's right, so there's no need to check it again.",
+  ""
+ ],
+ "options": [
+  "Yes, that's right, so there's no need to check it again.",
+  "Surgical site laterality is verified per Universal Protocol.",
+  "Thanks — let's check it together against the chart and mark."
+ ],
+ "answer": "Thanks — let's check it together against the chart and mark.",
+ "notes": {
+  "Yes, that's right, so there's no need to check it again.": "환자 말만 믿고 확인을 건너뛰어 부위 오류를 막지 못한다.",
+  "Surgical site laterality is verified per Universal Protocol.": "환자에게 전문어를 써서 알아듣지 못하고, 환자 참여도 없다.",
+  "Thanks — let's check it together against the chart and mark.": "환자가 말한 부위를 차트와 표시와 함께 대조하겠다고 알린다."
+ },
+ "why": "환자가 부위를 말해도 동의만 하지 않고 차트와 표시, 팀과 함께 확인해요.",
+ "ko": "고마워요, 차트와 표시를 함께 대조해 봐요"
+}
+=== 15 전척수마취 호흡마비
+{
+ "kind": "slider",
+ "words": [
+  "w-airway",
+  "w-bag",
+  "w-call",
+  "w-help",
+  "w-ready"
+ ],
+ "cue": "The anesthesiologist is managing a very high block. The patient can barely breathe.",
+ "scale": [
+  "I'm watching her breathing and her pressure closely.",
+  "I'll keep watching and wait until you tell me what to do.",
+  "I'm calling for help and bringing the airway cart."
+ ],
+ "answerAt": 2,
+ "why": "블록이 너무 올라가 호흡이 힘들면 기도와 호흡은 마취과 의사가 관리해요. 간호사는 계속 지켜보고, 도움을 부르고, 기도 장비를 곁에 가져다 두어요. 약 투여와 기도 확보 결정은 마취과의 몫이에요."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-help"
+ ],
+ "word": "help",
+ "ko": "도움",
+ "scenes": [
+  {
+   "who": "간호사 → 마취과 의사",
+   "icon": "speech",
+   "en": "I'm calling for help right now — what else do you need from me?",
+   "ok": true
+  },
+  {
+   "who": "간호사 → 마취과 의사 (돌려 말함)",
+   "icon": "speech",
+   "en": "Doctor, it might perhaps be helpful if some help were called, if needed.",
+   "ok": false,
+   "fix": "I'm calling for help now — what do you need?"
+  },
+  {
+   "who": "차트 기록",
+   "icon": "board",
+   "en": "Help called when the block rose too high; airway support is in progress now.",
+   "ok": true
+  }
+ ],
+ "why": "뜻은 셋 다 '도움'이에요. 차트에는 사실로 짧게 남기지만, 위기 순간 마취과 의사에게 '괜찮으시다면 도움을 요청하는 것도 좋을 수 있겠습니다'처럼 돌려 말하면 시간을 잃고 무엇을 하는지도 흐려요. 하는 일과 필요한 것을 짧고 분명하게 말해요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-call",
+  "w-help",
+  "w-ready",
+  "w-bag"
+ ],
+ "who": "간호사 → 마취과 의사 · 호흡이 힘들어질 때",
+ "icon": "speech",
+ "before": [
+  "",
+  "Let's push the pressors and start bagging her right now.",
+  ""
+ ],
+ "options": [
+  "I'm calling for help and getting suction and the bag ready.",
+  "Let's push the pressors and start bagging her right now.",
+  "I'll step out for a moment to go and find her family now."
+ ],
+ "answer": "I'm calling for help and getting suction and the bag ready.",
+ "notes": {
+  "I'm calling for help and getting suction and the bag ready.": "도움을 부르고 장비를 준비하는 간호사의 역할이다. 처치 결정은 마취과 의사에게 남는다.",
+  "Let's push the pressors and start bagging her right now.": "승압제 투여와 환기 시작은 마취과 의사가 정하는데 간호사가 하자고 정하는 말이다.",
+  "I'll step out for a moment to go and find her family now.": "위기 순간에 현장을 떠나 도움이 필요한 일을 비운다."
+ },
+ "why": "호흡이 위험할 때 간호사는 현장에서 도움을 부르고 장비를 준비해요. 약과 기도 처치는 마취과 의사가 결정해요.",
+ "ko": "도움을 부르고 석션과 백을 준비하고 있어요"
+}
+=== 16 국소마취제 전신독성
+{
+ "kind": "slider",
+ "words": [
+  "w-tinnitus",
+  "w-muscle",
+  "w-twitch",
+  "w-stop",
+  "w-lipid"
+ ],
+ "cue": "You are the nurse. The patient says her ears are ringing, and you see her muscles twitch. The anesthesiologist is beside you.",
+ "scale": [
+  "She says her ears are ringing and she's twitching.",
+  "Her ears are ringing, so we should stop the injection now.",
+  "Stop the injection now and give her the lipid emulsion."
+ ],
+ "answerAt": 0,
+ "why": "본 징후를 본 대로 정확히 보고하는 게 간호사의 첫 역할이고, 걱정되면 독성이 의심된다는 말도 함께 해요. 주입을 멈출지, 지질 유제를 쓸지 정하는 건 마취과예요. 간호사는 이어서 도움을 부르고 지질 유제를 가져와요(기관 정책)."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-lipid"
+ ],
+ "word": "lipid",
+ "ko": "지질",
+ "scenes": [
+  {
+   "who": "간호사 → 마취과 의사",
+   "icon": "speech",
+   "en": "The lipid emulsion is here — tell me when you want it.",
+   "ok": true
+  },
+  {
+   "who": "차트 기록",
+   "icon": "board",
+   "en": "Lipid emulsion brought to bedside per local anesthetic toxicity protocol.",
+   "ok": true
+  },
+  {
+   "who": "간호사 → 마취과 의사 (가르치듯)",
+   "icon": "speech",
+   "en": "Lipid is a kind of fat, doctor — it goes in the vein for this, okay?",
+   "ok": false,
+   "fix": "The lipid emulsion is at the bedside — say when."
+  }
+ ],
+ "why": "뜻은 셋 다 '지질'이에요. 차트에는 사실만 적지만, 위기 순간 마취과 의사에게 '지질은 지방의 한 종류예요, 알겠죠?'라고 설명하면 가르치는 말투라 어색하고 시간도 걸려요. 어디에 있고 언제 쓸지 말하라고 짧게 알려요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-lipid",
+  "w-emulsion",
+  "w-call",
+  "w-help"
+ ],
+ "who": "간호사 → 마취과 의사 · 이명과 떨림을 본 뒤",
+ "icon": "speech",
+ "before": [
+  "",
+  "I think she's just anxious, so let's keep going.",
+  ""
+ ],
+ "options": [
+  "I think she's just anxious, so let's keep going.",
+  "I'll get the lipid emulsion and call for help.",
+  "Let's stop the injection and give the lipid emulsion."
+ ],
+ "answer": "I'll get the lipid emulsion and call for help.",
+ "notes": {
+  "I think she's just anxious, so let's keep going.": "초기 징후를 불안으로 돌려 위험 신호를 놓친다.",
+  "I'll get the lipid emulsion and call for help.": "지질 유제를 가져오고 도움을 부르는 간호사의 몫이다. 쓸지는 마취과 의사가 정한다.",
+  "Let's stop the injection and give the lipid emulsion.": "주입 중단과 지질 유제 투여는 마취과 의사가 결정하는데 간호사가 하자고 정하는 말이다."
+ },
+ "why": "국소마취제 독성이 의심되면 간호사는 도움을 부르고 지질 유제를 가져와요. 쓸지 정하는 건 마취과 의사예요.",
+ "ko": "지질 유제를 가져오고 도움을 부를게요"
+}
+=== 17 급성 서맥 심정지 위험
+{
+ "kind": "slider",
+ "words": [
+  "w-heart",
+  "w-rate",
+  "w-drop",
+  "w-crash",
+  "w-cart"
+ ],
+ "cue": "You are at the bedside with the anesthesiologist. Her heart rate keeps dropping.",
+ "scale": [
+  "Her heart rate seems a little slow, but I think it's probably fine.",
+  "Her heart rate keeps dropping — I'm bringing the crash cart.",
+  "Her heart rate is low, so start pacing her right now."
+ ],
+ "answerAt": 1,
+ "why": "서맥이 계속 떨어질 때는 본 것을 분명히 말하고 응급 카트를 가져오는 식으로 곁에서 돕는 게 간호사의 역할이에요. 아트로핀 투여와 페이싱 시작은 마취과 의사가 정해요. '괜찮을 거예요'로 줄이면 위기를 놓쳐요."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-rate"
+ ],
+ "word": "rate",
+ "ko": "맥박수",
+ "scenes": [
+  {
+   "who": "간호사 → 마취과 의사 (돌려 말함)",
+   "icon": "speech",
+   "en": "Doctor, the rate may be trending slightly down, if you agree.",
+   "ok": false,
+   "fix": "Her rate keeps dropping."
+  },
+  {
+   "who": "간호사 → 마취과 의사",
+   "icon": "speech",
+   "en": "Her rate keeps dropping — I'm getting the crash cart right now.",
+   "ok": true
+  },
+  {
+   "who": "차트 기록",
+   "icon": "board",
+   "en": "Heart rate dropped; anesthesia at the bedside, crash cart brought.",
+   "ok": true
+  }
+ ],
+ "why": "뜻은 셋 다 '맥박수'예요. 차트에는 경과를 짧게 쓰지만, 위기 순간 마취과 의사에게 '약간 내려가는 추세일 수도 있는데, 동의하신다면요'처럼 돌려 말하면 위급함이 전해지지 않아요. 지금 떨어지고 있다고 짧게 말해요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-rate",
+  "w-drop",
+  "w-keep",
+  "w-crash",
+  "w-cart"
+ ],
+ "who": "간호사 → 마취과 의사 · 맥박이 떨어질 때",
+ "icon": "speech",
+ "before": [
+  "",
+  "I'm sure her rate will come back up on its own in a little while.",
+  ""
+ ],
+ "options": [
+  "I'm sure her rate will come back up on its own in a little while.",
+  "Let's give atropine now and get ready to start pacing.",
+  "Her rate is still dropping — I'm bringing the crash cart."
+ ],
+ "answer": "Her rate is still dropping — I'm bringing the crash cart.",
+ "notes": {
+  "I'm sure her rate will come back up on its own in a little while.": "확인되지 않은 낙관으로 위기를 줄여 말한다.",
+  "Let's give atropine now and get ready to start pacing.": "아트로핀과 페이싱은 마취과 의사가 정하는데 간호사가 하자고 정하는 말이다.",
+  "Her rate is still dropping — I'm bringing the crash cart.": "본 것을 분명히 말하고 응급 카트를 가져오는 간호사의 몫이다."
+ },
+ "why": "서맥이 계속되면 간호사는 상황을 분명히 알리고 응급 장비를 가져와요. 아트로핀과 페이싱은 마취과 의사가 정해요.",
+ "ko": "맥박수가 계속 떨어지고 있어요, 지금 응급 카트를 가져올게요"
+}
+=== 18 척추혈종 신경 악화
+{
+ "kind": "slider",
+ "words": [
+  "w-call",
+  "w-anesthesia",
+  "w-worse",
+  "w-move",
+  "w-toe"
+ ],
+ "cue": "Patient (PACU): \"The numbness in my legs is getting worse and my back is really hurting now.\"",
+ "scale": [
+  "It may be the spinal wearing off — let's wait and see.",
+  "Let me recheck your legs in a little while.",
+  "I'm calling anesthesia now and staying here with you."
+ ],
+ "answerAt": 2,
+ "why": "다리 감각이 나빠지고 등 통증이 심해지는 건 척추혈종 같은 응급 가능성이 있어 지켜보며 기다릴 일이 아니에요. 곁을 지키며 신경 상태를 사정하고 바로 알려요. 평가와 처치 결정은 마취과·의사의 몫이에요.",
+ "example": "Can you still move your toes and feel me touch here?",
+ "exKo": "아직 발가락을 움직이고 여기 만지는 걸 느끼실 수 있나요?"
+}
+{
+ "kind": "context",
+ "words": [
+  "w-weakness"
+ ],
+ "word": "weakness",
+ "ko": "힘 빠짐",
+ "scenes": [
+  {
+   "who": "환자에게",
+   "icon": "me",
+   "en": "Do you notice any weakness in your legs, and is it spreading?",
+   "ok": true
+  },
+  {
+   "who": "같은 환자에게 (전문어)",
+   "icon": "me",
+   "en": "Lower extremity motor weakness with ascending sensory level noted.",
+   "ok": false,
+   "fix": "I hear the weakness and numbness in your legs are getting worse — I'm calling anesthesia now."
+  },
+  {
+   "who": "간호사 → 마취과 의사 (전화)",
+   "icon": "speech",
+   "en": "She reports new leg weakness and worsening back pain — please come see her now.",
+   "ok": true
+  }
+ ],
+ "why": "뜻은 셋 다 '힘이 빠진다'예요. 마취과 의사에게는 새 증상과 악화를 짧게 보고하지만, 다리에 힘이 빠져 겁먹은 환자에게 '하지 운동 약화, 상행 감각 수준, 에스컬레이션'이라고 하면 무슨 말인지 몰라요. 들은 증상을 쉬운 말로 되짚고 바로 알린다고 해요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-call",
+  "w-anesthesia",
+  "w-right",
+  "w-toe"
+ ],
+ "who": "간호사 → 환자 · 회복실에서 다리가 나빠질 때",
+ "icon": "me",
+ "before": [
+  "",
+  "That's probably just the spinal wearing off, nothing serious.",
+  ""
+ ],
+ "options": [
+  "I'm checking your legs and calling anesthesia right now.",
+  "That's probably just the spinal wearing off, nothing serious.",
+  "Try to rest now, and I'll check on you again in the morning."
+ ],
+ "answer": "I'm checking your legs and calling anesthesia right now.",
+ "notes": {
+  "I'm checking your legs and calling anesthesia right now.": "다리 상태를 사정하며 바로 마취과에 알린다. 환자 곁에서 하는 일이다.",
+  "That's probably just the spinal wearing off, nothing serious.": "확인하기 전에 마취가 풀리는 중이라고 단정해 척추혈종 신호를 놓친다.",
+  "Try to rest now, and I'll check on you again in the morning.": "악화되는 증상을 말한 환자를 쉬게 하고 확인을 미뤄 위험하다."
+ },
+ "why": "다리 감각이 나빠지는 환자에게는 안심시키기 전에 사정하고 바로 알려요. 기다리거나 아침으로 미루지 않아요.",
+ "ko": "다리를 확인하고 지금 바로 마취과에 알릴게요"
+}
+=== 19 경련 발생 대응
+{
+ "kind": "slider",
+ "words": [
+  "w-suction",
+  "w-oxygen",
+  "w-ready",
+  "w-benzodiazepine"
+ ],
+ "cue": "The patient has a seizure on the table. The anesthesiologist is managing him, and you are beside them.",
+ "scale": [
+  "Suction and oxygen are ready — what do you need?",
+  "I'll draw up a benzodiazepine now without waiting.",
+  "Give him a benzodiazepine now before it gets worse."
+ ],
+ "answerAt": 0,
+ "why": "경련이 오면 간호사는 다치지 않게 보호하고, 흡인기와 산소를 준비하고, 도움을 불러요. 항경련제는 마취과 의사가 결정하니 간호사는 '무엇이 필요하세요?'라고 묻고 요청이 오면 준비해요."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-suction"
+ ],
+ "word": "suction",
+ "ko": "흡인",
+ "scenes": [
+  {
+   "who": "간호사 → 마취과 의사",
+   "icon": "speech",
+   "en": "I have suction and oxygen at the bedside, ready to use.",
+   "ok": true
+  },
+  {
+   "who": "차트 기록",
+   "icon": "board",
+   "en": "Seizure noted; suction and oxygen set up at the bedside, airway protected.",
+   "ok": true
+  },
+  {
+   "who": "간호사 → 마취과 의사 (가르치듯)",
+   "icon": "speech",
+   "en": "Suction, the machine that pulls fluid from the mouth, is here, okay?",
+   "ok": false,
+   "fix": "Suction and oxygen are ready — what else do you need?"
+  }
+ ],
+ "why": "뜻은 셋 다 '흡인'이에요. 차트에는 사실로 짧게 적지만, 경련이 난 순간 마취과 의사에게 '흡인은 입에서 액체를 빼는 기계예요, 알겠죠?'라고 설명하면 가르치는 말투라 어색하고 시간을 써요. 무엇이 준비됐는지와 더 필요한 것을 짧게 말해요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-protect",
+  "w-seize",
+  "w-call",
+  "w-help"
+ ],
+ "who": "간호사 → 마취과 의사 · 경련이 시작됐을 때",
+ "icon": "speech",
+ "before": [
+  "",
+  "I'll step back for now and wait until it stops on its own.",
+  ""
+ ],
+ "options": [
+  "I'll step back for now and wait until it stops on its own.",
+  "I'm protecting his head and I'm calling for help now.",
+  "Hold him down firmly so that he can't move at all."
+ ],
+ "answer": "I'm protecting his head and I'm calling for help now.",
+ "notes": {
+  "I'll step back for now and wait until it stops on its own.": "경련 중인 환자 곁을 떠나 보호와 도움 요청을 놓친다.",
+  "I'm protecting his head and I'm calling for help now.": "머리를 보호하고 도움을 부르는, 경련 중 간호사가 하는 일이다.",
+  "Hold him down firmly so that he can't move at all.": "경련 중에 몸을 눌러 붙잡으면 다칠 수 있어 하지 않는다."
+ },
+ "why": "경련 중에는 환자를 다치지 않게 보호하고 도움을 불러요. 몸을 누르거나 곁을 떠나지 않아요.",
+ "ko": "머리를 보호하고 도움을 부르고 있어요"
+}
+=== 20 블록 실패 전신마취 전환
+{
+ "kind": "slider",
+ "words": [
+  "w-general",
+  "w-anesthesia",
+  "w-switch",
+  "w-coverage"
+ ],
+ "cue": "Patient: \"So the spinal isn't working — does that mean you'll put me all the way to sleep now?\"",
+ "scale": [
+  "It's already decided, so there's nothing to discuss.",
+  "The anesthesiologist will explain the plan and your options.",
+  "I'll explain the whole general anesthesia plan to you myself."
+ ],
+ "answerAt": 1,
+ "why": "전신마취로 바꿀지는 마취과 의사가 결정하고 설명하고 동의를 받아요. 간호사는 환자의 질문을 듣고 곁에서 지지하며 마취과 의사가 설명하도록 이어 줘요. '이미 정해졌어요'나 간호사가 직접 설명하는 것은 모두 맞지 않아요."
+}
+{
+ "kind": "context",
+ "words": [
+  "w-general"
+ ],
+ "word": "general",
+ "ko": "전신의",
+ "scenes": [
+  {
+   "who": "환자에게 (전문어)",
+   "icon": "me",
+   "en": "Neuraxial block failure requires conversion to general endotracheal anesthesia.",
+   "ok": false,
+   "fix": "If the spinal isn't enough, the anesthesiologist will talk with you about general anesthesia."
+  },
+  {
+   "who": "환자에게",
+   "icon": "me",
+   "en": "The anesthesiologist will talk with you about general anesthesia, and I'll be right here.",
+   "ok": true
+  },
+  {
+   "who": "간호사 → 마취과 의사",
+   "icon": "speech",
+   "en": "She's asking about general anesthesia, so she'd like to hear the plan from you.",
+   "ok": true
+  }
+ ],
+ "why": "뜻은 셋 다 '전신마취'예요. 마취과 의사와는 짧게 주고받아도 되지만, 불안한 환자에게 '신경축 차단 실패로 기관내 삽관 전신마취 전환이 필요하다'고 하면 무슨 말인지 몰라 더 놀라요. 쉬운 말로 마취과 의사가 설명하고 곁에 있겠다고 알려요."
+}
+{
+ "kind": "swap",
+ "words": [
+  "w-general",
+  "w-anesthesia",
+  "w-switch"
+ ],
+ "who": "간호사 → 환자 · 전신마취를 물을 때",
+ "icon": "me",
+ "before": [
+  "",
+  "Yes, you'll be completely asleep, and you won't feel a single thing.",
+  ""
+ ],
+ "options": [
+  "Yes, you'll be completely asleep, and you won't feel a single thing.",
+  "I can't discuss that with you, because it isn't part of my job here.",
+  "I hear you — the anesthesiologist will explain, and I'm right here."
+ ],
+ "answer": "I hear you — the anesthesiologist will explain, and I'm right here.",
+ "notes": {
+  "Yes, you'll be completely asleep, and you won't feel a single thing.": "전환 결정과 결과 장담을 간호사가 하는 말이라 지킬 수 없는 약속이 된다.",
+  "I can't discuss that with you, because it isn't part of my job here.": "질문을 거부해 환자가 무시당한다고 느끼고 마취과 의사와의 연결도 끊긴다.",
+  "I hear you — the anesthesiologist will explain, and I'm right here.": "걱정을 들었다고 하고 설명은 마취과 의사가 한다고 연결하며 곁에 있다고 알린다."
+ },
+ "why": "전신마취 전환은 마취과 의사가 설명해요. 간호사는 걱정을 듣고 연결하며 곁에 있어요.",
+ "ko": "걱정되시죠, 마취과 의사가 설명해 드릴 거고 저는 바로 곁에 있어요"
+}
