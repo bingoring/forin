@@ -1,0 +1,273 @@
+=== 0 유도 전 모니터 부착 | room=OR 1 role=patient acuity=routine diff=1
+  persona: {'name': 'Carol Bishop', 'ageRange': '50s', 'sub': '55y / Female', 'mood': 'anxious', 'personality': '긴장했으나 협조적', 'speakingStyle': '조용히 따른다', 'gender': 'female'}
+  tagline: We're placing a few monitors on you before you drift off — you'll just feel some little stickers.
+  brief: 마취 유도 전 환자에게 모니터 부착 과정을 설명하며 안심시키세요.
+  goals: ['모니터 부착 과정을 환자에게 설명한다', '환자를 안심시키며 유도를 준비한다']
+  skills: ['모니터링 준비', '환자 안심', '절차 설명']
+  0.0 KP These stickers let us watch your heart and breathing.  || 이 스티커들로 심장박동과 호흡을 지켜볼 거예요.
+  0.1 KP The cuff on your arm will squeeze now and then.  || 팔에 있는 커프가 가끔 조여올 거예요.
+  0.2 KP You're doing great — this is all routine.  || 잘하고 계세요 — 다 정해진 순서예요.
+  0.3    I'm putting a clip on your finger to check your oxygen.  || 산소 농도를 확인하려고 손가락에 클립을 끼울게요.
+  0.4    You'll feel a little squeeze, and then we're all set.  || 살짝 조이는 느낌이 들고 나면 다 준비된 거예요.
+  0.5    Just relax for me while I get everything connected.  || 제가 다 연결하는 동안 긴장을 풀고 계세요.
+  order1: These stickers let us watch your heart and breathing.
+=== 1 사전 산소화 보조 | room=OR 1 role=patient acuity=routine diff=1
+  persona: {'name': 'Dennis Krause', 'ageRange': '60s', 'sub': '62y / Male', 'mood': 'anxious', 'personality': '순응적이나 불안', 'speakingStyle': '지시를 따르려 애쓴다', 'gender': 'male'}
+  tagline: Just breathe normally through the mask for me — this oxygen keeps you safe while you fall asleep.
+  brief: 마취 유도 전 환자의 preoxygenation을 보조하며 마스크 호흡을 안내하세요.
+  goals: ['환자의 사전 산소화를 효과적으로 보조한다', '마스크 호흡을 안내해 협조를 얻는다']
+  skills: ['preoxygenation 보조', '마스크 안내', '환자 협조']
+  1.0 KP Take slow, deep breaths through the mask.  || 마스크로 천천히 깊게 숨을 쉬세요.
+  1.1 KP This builds up your oxygen before we start.  || 시작하기 전에 이게 산소를 채워 줘요.
+  1.2 KP You're breathing perfectly — keep it steady.  || 숨을 아주 잘 쉬고 계세요 — 그대로 안정적으로 계속하세요.
+  1.3    You'll start to feel sleepy in just a minute.  || 곧 졸린 느낌이 시작될 거예요.
+  1.4    When you wake up, it will all be over.  || 깨어나시면 다 끝나 있을 거예요.
+  1.5    I'll stay right here with you until you're asleep.  || 잠드실 때까지 바로 여기 옆에 있을게요.
+  order1: Take slow, deep breaths through the mask.
+=== 2 삽관 기구 준비 | room=OR 1 role=colleague acuity=routine diff=1
+  persona: {'name': 'Ian Foster', 'ageRange': '40s', 'sub': '마취과 의사', 'mood': 'neutral', 'personality': '체계적이고 명료함', 'speakingStyle': '필요 물품을 지정한다', 'gender': 'male'}
+  tagline: Let's have the blade, tube, and stylet ready — what size ET tube do you want for him?
+  brief: 삽관에 필요한 물품을 점검하고 마취의와 규격을 확인해 준비하세요.
+  goals: ['삽관 물품을 규격에 맞게 준비한다', '마취의와 장비를 확인하고 점검한다']
+  skills: ['삽관 물품 준비', '규격 확인', '장비 점검']
+  2.0 KP The laryngoscope and tube are ready and checked.  || 후두경과 튜브는 준비되고 확인됐어요.
+  2.1 KP Which tube size and blade would you like?  || 튜브 사이즈와 블레이드는 어떤 걸로 하시겠어요?
+  2.2 KP Stylet and backup are within reach.  || 스타일렛과 예비 물품은 손 닿는 곳에 있어요.
+  2.3    I'll set the stylet inside the tube now.  || 지금 튜브 안에 스타일렛을 넣어 둘게요.
+  2.4    Let's confirm the blade size before he's asleep.  || 환자분이 잠들기 전에 블레이드 사이즈를 확인해요.
+  2.5    Everything's laid out in case you need it fast.  || 빨리 필요할 때를 대비해 다 펼쳐 놓았어요.
+  order1: The laryngoscope and tube are ready and checked.
+=== 3 흡인기 준비 | room=OR 1 role=colleague acuity=routine diff=1
+  persona: {'name': 'Susan Ambrose', 'ageRange': '30s', 'sub': '마취과 의사', 'mood': 'neutral', 'personality': '대비가 철저함', 'speakingStyle': '준비를 지시한다', 'gender': 'female'}
+  tagline: Make sure suction is on and within reach before we induce — I want it ready if he vomits.
+  brief: 유도 전 흡인기를 작동 상태로 준비해 즉시 사용 가능하게 배치하세요.
+  goals: ['흡인기를 작동 상태로 준비한다', '즉시 사용 가능하도록 배치한다']
+  skills: ['suction 준비', '장비 점검', '응급 대비']
+  3.0 KP Suction is on and tested.  || 흡인기는 켜져 있고 확인했어요.
+  3.1 KP The Yankauer is right here within reach.  || 얀카우어는 바로 손 닿는 곳에 있어요.
+  3.2 KP I'll keep it ready throughout induction.  || 유도 내내 계속 준비해 둘게요.
+  3.3    I always test suction before we induce.  || 유도하기 전에 흡인기는 항상 확인해요.
+  3.4    If he vomits, I'll have it in my hand fast.  || 토하시면 빠르게 손에 쥐고 있을게요.
+  3.5    Everything's set for a smooth induction.  || 순조로운 유도를 위해 다 준비됐어요.
+  order1: I always test suction before we induce.
+=== 4 유도 약물 확인 | room=OR 1 role=colleague acuity=routine diff=1
+  persona: {'name': 'Robert Chan', 'ageRange': '40s', 'sub': '마취과 의사', 'mood': 'neutral', 'personality': '신중하고 정확함', 'speakingStyle': '복창을 요청한다', 'gender': 'male'}
+  tagline: Let's verify the induction drugs together — read me back the propofol and the paralytic doses.
+  brief: 유도 약물의 종류와 용량을 마취의와 이중 확인해 안전하게 준비하세요.
+  goals: ['유도 약물의 종류와 용량을 확인한다', '마취의와 이중 확인으로 안전을 확보한다']
+  skills: ['유도약 확인', '이중 확인', '약물 안전']
+  4.0 KP Propofol is drawn up and labeled.  || 프로포폴은 준비됐고 라벨도 붙였어요.
+  4.1 KP Let me read back the paralytic dose to you.  || 근이완제 용량을 복창해 드릴게요.
+  4.2 KP All induction meds are checked and ready.  || 유도 약물은 전부 확인됐고 준비됐어요.
+  4.3    Once these go in, he'll be asleep in seconds.  || 이게 들어가면 몇 초 안에 잠드실 거예요.
+  4.4    Let's keep the room quiet from here on.  || 지금부터는 방 안을 조용히 유지해요.
+  4.5    I won't say anything about him once he's under.  || 마취가 들어가면 환자분 얘기는 하지 않을게요.
+  order1: Propofol is drawn up and labeled.
+=== 5 삽관 후 위치 확인 | room=OR 1 role=colleague acuity=routine diff=1
+  persona: {'name': 'Emily Sato', 'ageRange': '30s', 'sub': '마취과 의사', 'mood': 'neutral', 'personality': '꼼꼼하고 확인 지향', 'speakingStyle': '단계별로 확인한다', 'gender': 'female'}
+  tagline: Tube's in — let's confirm placement with end-tidal CO2 and bilateral breath sounds.
+  brief: 삽관 후 ETT 위치를 EtCO2와 호흡음으로 확인해 정확한 삽관을 검증하세요.
+  goals: ['ETT 위치를 EtCO2와 호흡음으로 확인한다', '정확한 삽관을 검증하고 고정한다']
+  skills: ['ETT 위치 확인', 'EtCO2 확인', '호흡음 청진']
+  5.0 KP I see a good end-tidal CO2 waveform.  || 이산화탄소 파형이 좋게 나오고 있어요.
+  5.1 KP Breath sounds are equal on both sides.  || 호흡음이 양쪽 다 동일하게 들려요.
+  5.2 KP Let's secure the tube at this depth.  || 이 깊이에서 튜브를 고정해요.
+  5.3    Tube's in — let's keep our voices down now.  || 튜브 들어갔어요 — 이제 목소리를 낮춰요.
+  5.4    I'm confirming placement before we say anything else.  || 다른 말 하기 전에 위치부터 확인할게요.
+  5.5    Chest rise looks good on both sides.  || 가슴이 양쪽 다 잘 오르내려요.
+  order1: I'm confirming placement before we say anything else.
+=== 6 RSI 윤상연골 압박 | room=OR 2 role=colleague acuity=urgent diff=2
+  persona: {'name': 'Mark Rivera', 'ageRange': '40s', 'sub': '마취과 의사', 'mood': 'worried', 'personality': '지시가 명확함', 'speakingStyle': '타이밍을 짚어 지시한다', 'gender': 'male'}
+  tagline: This is a rapid sequence — apply cricoid pressure when I say and hold it until I tell you to release.
+  brief: RSI 중 윤상연골 압박을 지시에 맞춰 정확히 적용하고 유지하세요.
+  goals: ['윤상연골 압박을 정확한 시점에 적용한다', '마취의 지시에 맞춰 압박을 유지한다']
+  skills: ['cricoid pressure', 'RSI 보조', '지시 협응']
+  6.0 KP I'm ready to apply cricoid pressure on your cue.  || 신호 주시면 윤상연골 압박을 가할 준비 됐어요.
+  6.1 KP I'll hold steady until you tell me to release.  || 놓으라고 하실 때까지 계속 안정적으로 유지할게요.
+  6.2 KP Tell me if you need me to adjust the pressure.  || 압력을 조정해야 하면 말씀해 주세요.
+  6.3    Rapid sequence means no time to waste.  || 신속 유도라 시간 낭비할 틈이 없어요.
+  6.4    I'll press the moment you say go.  || 시작하라고 하시는 순간 바로 누를게요.
+  6.5    Let me know the instant you want it released.  || 놓아야 할 순간이 되면 바로 알려 주세요.
+  order1: I'm ready to apply cricoid pressure on your cue.
+=== 7 흡인 위험 환자 유도 | room=OR 2 role=colleague acuity=urgent diff=2
+  persona: {'name': 'Julia Kwon', 'ageRange': '40s', 'sub': '마취과 의사', 'mood': 'worried', 'personality': '신속하고 대비적', 'speakingStyle': '위험을 짚어 지시한다', 'gender': 'female'}
+  tagline: He's a full stomach — let's do a rapid sequence induction and keep suction ready.
+  brief: 흡인 위험이 높은 환자의 RSI 유도를 지원하고 흡인 예방을 준비하세요.
+  goals: ['흡인 위험 환자의 RSI를 지원한다', '흡인 예방 장비를 준비하고 대기한다']
+  skills: ['full stomach 유도', '흡인 예방', 'RSI 보조']
+  7.0 KP Suction is on and right at my hand.  || 흡인기는 켜져 있고 바로 제 손에 있어요.
+  7.1 KP I'm ready for cricoid pressure on your cue.  || 신호 주시면 윤상연골 압박할 준비 됐어요.
+  7.2 KP Tube and backup are prepped for a fast intubation.  || 빠른 삽관을 위해 튜브와 예비품이 준비됐어요.
+  7.3    He's not empty, so we skip the mask and go straight to the tube.  || 위가 비어 있지 않아서 마스크 없이 바로 튜브로 갈 거예요.
+  7.4    I'll press cricoid the second the drugs go in.  || 약물이 들어가는 순간 바로 윤상연골을 누를게요.
+  7.5    We already know who's doing what before we start.  || 시작하기 전에 누가 뭘 할지 이미 정해 뒀어요.
+  order1: He's not empty, so suction is on and right at my hand.
+=== 8 마스크 환기 보조 | room=OR 2 role=colleague acuity=urgent diff=2
+  persona: {'name': 'Andrew Platt', 'ageRange': '40s', 'sub': '마취과 의사', 'mood': 'worried', 'personality': '협업적이고 침착함', 'speakingStyle': '도움을 구체적으로 요청한다', 'gender': 'male'}
+  tagline: I'm having trouble ventilating — give me a two-handed mask seal while I bag him.
+  brief: 마스크 환기가 어려운 상황에서 two-hand seal과 기도 개방을 보조하세요.
+  goals: ['마스크 밀착과 기도 개방을 보조한다', '효과적인 환기를 확보하도록 지원한다']
+  skills: ['BVM 보조', '마스크 밀착', '기도 개방']
+  8.0 KP I've got a two-handed seal on the mask.  || 양손으로 마스크를 밀착시켰어요.
+  8.1 KP I'll do a jaw thrust to open his airway.  || 턱을 들어 기도를 열어 볼게요.
+  8.2 KP Let's add an oral airway if it's still tight.  || 여전히 빡빡하면 구강 기도기를 추가해요.
+  8.3    You're having trouble ventilating — let me help with the seal.  || 환기가 잘 안 되시네요 — 밀착을 도와드릴게요.
+  8.4    Two hands on the mask should get a better seal.  || 양손으로 마스크를 잡으면 밀착이 더 좋아질 거예요.
+  8.5    I'll keep his chin lifted so the airway stays open.  || 기도가 열려 있도록 턱을 계속 들어 올릴게요.
+  order1: You're having trouble ventilating — let me help with the seal.
+=== 9 삽관 재시도 준비 | room=OR 2 role=colleague acuity=urgent diff=2
+  persona: {'name': 'Lisa Grant', 'ageRange': '30s', 'sub': '마취과 의사', 'mood': 'worried', 'personality': '침착하고 유연함', 'speakingStyle': '다음 단계를 지시한다', 'gender': 'female'}
+  tagline: First attempt failed — let's reposition, switch blades, and I'll try again on the next pass.
+  brief: 삽관 실패 후 자세 재조정과 대체 장비를 준비해 재시도를 지원하세요.
+  goals: ['재시도를 위해 자세와 장비를 재조정한다', '재시도 사이 환기로 산소화를 유지한다']
+  skills: ['재시도 준비', '대체 장비', '자세 재조정']
+  9.0 KP I'll reposition his head into a better sniffing position.  || 머리를 더 나은 스니핑 자세로 다시 잡아 볼게요.
+  9.1 KP Here's the video laryngoscope for the next attempt.  || 다음 시도를 위한 비디오 후두경이에요.
+  9.2 KP Let's bag him back up before you try again.  || 다시 시도하기 전에 백으로 환기부터 해요.
+  9.3    First attempt didn't work, so let's change something.  || 첫 시도가 안 됐으니 뭔가 바꿔 봐요.
+  9.4    I've got a new blade ready this time.  || 이번엔 새 블레이드를 준비해 뒀어요.
+  9.5    Take a breath — we've got time to reset.  || 숨 한 번 쉬세요 — 다시 준비할 시간은 있어요.
+  order1: First attempt didn't work, so let's change something.
+=== 10 유도 중 저혈압 대응 | room=OR 2 role=colleague acuity=urgent diff=2
+  persona: {'name': 'Peter Osei', 'ageRange': '40s', 'sub': '마취과 의사', 'mood': 'worried', 'personality': '신속하고 침착함', 'speakingStyle': '대응을 지시한다', 'gender': 'male'}
+  tagline: His pressure dropped after induction — let's give fluids and I may need a vasopressor.
+  brief: 유도 중 발생한 저혈압에 수액과 승압제를 준비해 신속히 대응하세요.
+  goals: ['유도 중 저혈압을 인지하고 대응한다', '수액과 승압제를 신속히 준비한다']
+  skills: ['유도 저혈압 대응', '수액 투여', '승압제 준비']
+  10.0 KP Fluids are running wide open now.  || 수액이 지금 전속력으로 들어가고 있어요.
+  10.1 KP Phenylephrine is drawn up and ready.  || 페닐레프린은 준비됐고 뽑아 뒀어요.
+  10.2 KP I'm cycling the blood pressure every minute.  || 혈압을 매분 주기적으로 재고 있어요.
+  10.3    His pressure dropped right after induction.  || 유도 직후 혈압이 떨어졌어요.
+  10.4    I may need a vasopressor if this doesn't come up.  || 이게 회복되지 않으면 승압제가 필요할 수도 있어요.
+  10.5    Let's give a fluid bolus and recheck the pressure.  || 수액을 급속 주입하고 혈압을 재확인해요.
+  order1: His pressure dropped right after induction.
+=== 11 기도 확보 자세 보조 | room=OR 2 role=colleague acuity=routine diff=2
+  persona: {'name': 'Tanya Boyd', 'ageRange': '30s', 'sub': 'CRNA', 'mood': 'neutral', 'personality': '실무적이고 협업적', 'speakingStyle': '자세를 함께 맞춘다', 'gender': 'female'}
+  tagline: Help me get him into the sniffing position — I need his ear lined up with his sternal notch.
+  brief: 삽관을 위한 sniffing position을 정확히 잡도록 환자 자세를 보조하세요.
+  goals: ['sniffing position으로 기도를 정렬한다', '삽관 시야를 확보하도록 자세를 보조한다']
+  skills: ['sniffing position', '자세 보조', '기도 정렬']
+  11.0 KP I'll place a pad under his head for you.  || 머리 밑에 패드를 받쳐 드릴게요.
+  11.1 KP His ear is now level with the sternal notch.  || 귀가 이제 흉골절흔과 같은 높이예요.
+  11.2 KP Tell me if you need the head raised more.  || 머리를 더 들어야 하면 말씀해 주세요.
+  11.3    Good positioning makes the airway easier to see.  || 자세를 잘 잡으면 기도가 더 잘 보여요.
+  11.4    I've got both hands supporting his neck.  || 양손으로 목을 받치고 있어요.
+  11.5    Say the word and I'll adjust the pad again.  || 말씀만 하시면 패드를 다시 조정할게요.
+  order1: I'll place a pad under his head for you.
+=== 12 튜브 고정·커프 확인 | room=OR 2 role=colleague acuity=routine diff=2
+  persona: {'name': 'George Fulton', 'ageRange': '50s', 'sub': 'CRNA', 'mood': 'neutral', 'personality': '꼼꼼하고 안정적', 'speakingStyle': '수치로 확인한다', 'gender': 'male'}
+  tagline: Let's secure the tube at twenty-two and check the cuff pressure before we drape.
+  brief: 삽관 후 튜브 깊이 고정과 커프 압력을 확인해 기도를 안정화하세요.
+  goals: ['튜브 깊이를 확인하고 안전하게 고정한다', '커프 압력을 적정 범위로 확인한다']
+  skills: ['고정 확인', '커프 압력 확인', '기도 안정화']
+  12.0 KP Securing the tube at twenty-two centimeters.  || 튜브를 22센티미터에서 고정할게요.
+  12.1 KP Cuff pressure is within the safe range.  || 커프 압력은 안전한 범위 안에 있어요.
+  12.2 KP Let me confirm it's taped well before draping.  || 소독포 덮기 전에 테이프가 잘 붙었는지 확인할게요.
+  12.3    Twenty-two at the lip looks right for him.  || 입술 기준 22가 이 환자분께 맞아 보여요.
+  12.4    I'll check the cuff pressure one more time.  || 커프 압력을 한 번 더 확인할게요.
+  12.5    Tape's secure — we're ready to drape.  || 테이프 고정됐어요 — 소독포 덮을 준비 됐어요.
+  order1: Twenty-two at the lip looks right for him.
+=== 13 소아 유도 보조 | room=OR 2 role=colleague acuity=urgent diff=2
+  persona: {'name': 'Nicole Adler', 'ageRange': '30s', 'sub': '마취과 의사', 'mood': 'neutral', 'personality': '온화하고 세심함', 'speakingStyle': '차분하게 협응한다', 'gender': 'female'}
+  tagline: We'll do an inhalation induction — help me keep the mask gentle on his face as he drifts off.
+  brief: 소아 흡입 마취 유도를 보조하며 부드러운 마스크 적용과 안정을 지원하세요.
+  goals: ['소아 흡입 유도를 부드럽게 보조한다', '소아 규격 장비를 준비하고 대기한다']
+  skills: ['소아 유도 보조', '흡입 유도', '안정 유지']
+  13.0 KP I'll hold the mask gently and keep him calm.  || 마스크를 부드럽게 잡고 아이를 차분하게 해 줄게요.
+  13.1 KP Ready with the pediatric tube and blade.  || 소아용 튜브와 블레이드는 준비됐어요.
+  13.2 KP Watching his breathing as he goes under.  || 잠드는 동안 호흡을 지켜보고 있어요.
+  13.3    Let's have him blow up the balloon on the mask.  || 마스크에 달린 풍선을 불게 해요.
+  13.4    It's okay for his mom to stay right beside him.  || 엄마가 바로 옆에 있어도 괜찮아요.
+  13.5    He's drifting off nice and easy now.  || 아이가 편안하게 스르르 잠들고 있어요.
+  order1: It's okay for his mom to stay right beside him.
+=== 14 후두마스크 대안 준비 | room=OR 2 role=colleague acuity=urgent diff=2
+  persona: {'name': 'Daniel Espinoza', 'ageRange': '40s', 'sub': '마취과 의사', 'mood': 'worried', 'personality': '대비적이고 신중함', 'speakingStyle': '백업 계획을 지시한다', 'gender': 'male'}
+  tagline: If the tube won't pass, I want an LMA ready as a backup — pull the right size for me.
+  brief: 삽관 대안으로 후두마스크(LMA)를 규격에 맞게 준비해 대기하세요.
+  goals: ['후두마스크를 규격에 맞게 준비한다', '삽관 대안으로 즉시 사용 가능하게 대기한다']
+  skills: ['LMA 준비', '대안 기도', '규격 확인']
+  14.0 KP The correct-size LMA is ready and checked.  || 규격에 맞는 후두마스크가 준비되고 확인됐어요.
+  14.1 KP Cuff is tested and lubricated.  || 커프는 확인했고 윤활제도 발랐어요.
+  14.2 KP I'll have it in your hand the moment you need it.  || 필요한 순간에 바로 손에 쥐어 드릴게요.
+  14.3    If the tube can't pass, the LMA is our backup plan.  || 튜브가 안 들어가면 후두마스크가 예비 계획이에요.
+  14.4    I've got two sizes here just in case.  || 만약을 대비해 두 사이즈를 여기 뒀어요.
+  14.5    It's within reach the second you call for it.  || 부르는 순간 바로 손 닿는 곳에 있을 거예요.
+  order1: If the tube can't pass, the LMA is our backup plan.
+=== 15 삽관 실패 저산소 | room=OR 2 role=colleague acuity=critical diff=3
+  persona: {'name': 'Rachel Downing', 'ageRange': '40s', 'sub': '마취과 의사', 'mood': 'panic', 'personality': '신속하고 단호함', 'speakingStyle': '긴박하게 지시한다', 'gender': 'female'}
+  tagline: I can't intubate and his sats are dropping — go to the difficult airway algorithm and call for help.
+  brief: 삽관 실패로 저산소가 진행되는 위기에서 어려운 기도 알고리즘 대응을 지원하세요.
+  goals: ['삽관 실패와 저산소 위기를 인지한다', '어려운 기도 알고리즘과 자원을 신속히 동원한다']
+  skills: ['cannot intubate 대응', '어려운 기도 알고리즘', '위기 자원 동원']
+  15.0 KP I'm calling for the difficult airway cart and backup.  || 어려운 기도 카트와 지원 인력을 부르고 있어요.
+  15.1 KP Let's rescue with an LMA while you reoxygenate.  || 산소화하시는 동안 후두마스크로 구조해요.
+  15.2 KP Surgeon is alerted for a possible surgical airway.  || 외과적 기도 가능성 때문에 외과의에게 알렸어요.
+  15.3    Sats are dropping fast — we need help now.  || 산소포화도가 빠르게 떨어져요 — 지금 도움이 필요해요.
+  15.4    Second attempt failed, so we move to plan B.  || 두 번째 시도도 실패해서 계획 B로 넘어가요.
+  15.5    I'm getting the crash cart just in case.  || 만약을 대비해 응급 카트를 가져올게요.
+  order1: Sats are dropping fast — we need help now.
+=== 16 흡인 발생 대응 | room=OR 2 role=colleague acuity=critical diff=3
+  persona: {'name': 'Kyle Barnett', 'ageRange': '40s', 'sub': '마취과 의사', 'mood': 'panic', 'personality': '빠르고 결단력 있음', 'speakingStyle': '짧게 지시한다', 'gender': 'male'}
+  tagline: He aspirated — turn him to the side, deep suction now, and let's protect that airway.
+  brief: 유도 중 흡인이 발생한 상황에서 체위 변경과 흡인, 기도 보호를 지원하세요.
+  goals: ['흡인 발생을 인지하고 즉시 흡인한다', '기도를 보호하고 삽관을 지원한다']
+  skills: ['aspiration 대응', '흡인 처치', '기도 보호']
+  16.0 KP Suctioning the airway deeply right now.  || 지금 바로 기도를 깊이 흡인하고 있어요.
+  16.1 KP Turning his head to the side to clear it.  || 머리를 옆으로 돌려서 없애 볼게요.
+  16.2 KP Ready to secure the airway as soon as it's clear.  || 깨끗해지는 대로 바로 기도를 고정할 준비 됐어요.
+  16.3    He aspirated — I'm suctioning deep right now.  || 흡인이 발생했어요 — 지금 깊이 흡인하고 있어요.
+  16.4    I've got him turned so it can drain.  || 배출될 수 있게 옆으로 돌려 뒀어요.
+  16.5    The airway looks clear, so let's secure it.  || 기도가 깨끗해 보이니 고정해요.
+  order1: He aspirated — I'm suctioning deep right now.
+=== 17 유도 중 아나필락시스 | room=OR 2 role=colleague acuity=critical diff=3
+  persona: {'name': 'Sofia Marino', 'ageRange': '40s', 'sub': '마취과 의사', 'mood': 'panic', 'personality': '침착하나 다급함', 'speakingStyle': '긴박하게 지시한다', 'gender': 'female'}
+  tagline: He's crashing right after the drugs — this looks like anaphylaxis, get epinephrine and stop the agent.
+  brief: 유도 중 발생한 아나필락시스를 인지하고 원인 약물 중단과 epinephrine를 지원하세요.
+  goals: ['유도 중 아나필락시스를 즉시 인지한다', '원인 약물 중단과 epinephrine를 지원한다']
+  skills: ['유도 아나필락시스', 'epinephrine 준비', '원인 중단']
+  17.0 KP Stopping the suspected agent immediately.  || 의심되는 약제를 즉시 중단할게요.
+  17.1 KP Epinephrine and fluids are ready to go.  || 에피네프린과 수액이 바로 갈 준비 됐어요.
+  17.2 KP I'm calling for help and the crash cart.  || 도움과 응급 카트를 부르고 있어요.
+  17.3    His pressure crashed right after the drugs.  || 약물 직후 혈압이 급격히 떨어졌어요.
+  17.4    This looks like anaphylaxis to me.  || 이건 아나필락시스처럼 보여요.
+  17.5    Epinephrine is going in now.  || 에피네프린이 지금 들어가요.
+  order1: This looks like anaphylaxis to me.
+=== 18 후두경련 발생 | room=OR 2 role=colleague acuity=critical diff=3
+  persona: {'name': 'Brian Tucker', 'ageRange': '30s', 'sub': '마취과 의사', 'mood': 'panic', 'personality': '신속하고 집중적', 'speakingStyle': '긴박하게 지시한다', 'gender': 'male'}
+  tagline: He's laryngospasming — positive pressure and jaw thrust, and draw up succinylcholine now.
+  brief: 유도 중 후두경련을 인지하고 양압 환기와 응급 약물 준비를 지원하세요.
+  goals: ['후두경련을 즉시 인지하고 양압 환기를 지원한다', '응급 약물을 신속히 준비한다']
+  skills: ['laryngospasm 대응', '양압 환기', '응급 약물']
+  18.0 KP Applying positive pressure with a tight seal.  || 꽉 밀착시켜서 양압을 가하고 있어요.
+  18.1 KP Succinylcholine is drawn up and ready.  || 석시닐콜린은 준비됐고 뽑아 뒀어요.
+  18.2 KP Increasing oxygen to one hundred percent.  || 산소를 100퍼센트로 올리고 있어요.
+  18.3    His airway is spasming, so I'm sealing tight.  || 기도에 경련이 와서 꽉 밀착시키고 있어요.
+  18.4    Give me a second and the succinylcholine will be in.  || 잠깐만요, 석시닐콜린이 곧 들어갈 거예요.
+  18.5    Sats should come back up once this hits.  || 이게 듣기 시작하면 산소포화도가 돌아올 거예요.
+  order1: His airway is spasming, so I'm sealing tight.
+=== 19 산소포화도 급강하 | room=OR 2 role=colleague acuity=critical diff=3
+  persona: {'name': 'Deborah Lang', 'ageRange': '40s', 'sub': '마취과 의사', 'mood': 'panic', 'personality': '기민하고 단호함', 'speakingStyle': '긴박하게 지시한다', 'gender': 'female'}
+  tagline: His sats are dropping fast — bag him with a hundred percent oxygen and let's find the problem.
+  brief: 유도 중 산소포화도 급강하를 인지하고 산소화 회복을 신속히 지원하세요.
+  goals: ['산소포화도 급강하를 즉시 인지한다', '산소화를 회복하고 원인을 감별한다']
+  skills: ['desaturation 위기', '산소화 회복', '원인 감별']
+  19.0 KP Bagging with one hundred percent oxygen now.  || 지금 100퍼센트 산소로 백 환기하고 있어요.
+  19.1 KP Checking the seal, the tube, and breath sounds.  || 밀착, 튜브, 호흡음을 확인하고 있어요.
+  19.2 KP Calling for help if he doesn't come up quickly.  || 빨리 회복 안 되면 도움을 부를게요.
+  19.3    His oxygen is dropping and I don't know why yet.  || 산소가 떨어지고 있는데 아직 이유를 모르겠어요.
+  19.4    Everything looks fine, so let's check the circuit.  || 다 괜찮아 보이니 회로를 확인해요.
+  19.5    He's coming back up — sats look better now.  || 다시 올라오고 있어요 — 산소포화도가 좋아졌어요.
+  order1: His oxygen is dropping and I don't know why yet.
+=== 20 외과적 기도 준비 | room=OR 2 role=colleague acuity=critical diff=3
+  persona: {'name': 'Victor Hale', 'ageRange': '50s', 'sub': '마취과 의사', 'mood': 'panic', 'personality': '단호하고 신속함', 'speakingStyle': '위기 지시를 내린다', 'gender': 'male'}
+  tagline: We can't intubate or ventilate — I need the cricothyrotomy kit open and the surgeon scrubbed in.
+  brief: 삽관·환기 모두 실패한 위기에서 외과적 기도 준비를 신속히 지원하세요.
+  goals: ['외과적 기도 필요성을 인지하고 준비한다', '위기 팀을 즉시 동원해 협응한다']
+  skills: ['surgical airway 준비', 'cannot ventilate 대응', '위기 협응']
+  20.0 KP The cricothyrotomy kit is open and ready.  || 윤상갑상막절개술 키트가 열려 있고 준비됐어요.
+  20.1 KP The surgeon is at the head of the bed now.  || 외과의가 지금 침대 머리맡에 있어요.
+  20.2 KP I'm calling for all available help.  || 동원 가능한 도움을 전부 부르고 있어요.
+  20.3    We can't intubate and we can't ventilate him.  || 삽관도 안 되고 환기도 안 돼요.
+  20.4    Everyone, this is a surgical airway now.  || 여러분, 지금부터 외과적 기도예요.
+  20.5    I've got the kit open on the tray.  || 쟁반 위에 키트를 열어 뒀어요.
+  order1: We can't intubate and we can't ventilate him.

@@ -1,0 +1,58 @@
+=== 2 TAG: They said you'd check how numb I am — what do I need to do?
+  top sim: [(0.44, 'SLIDER[1]*', "The anesthesiologist checks the level; I'll pass it on."), (0.42, 'BLANK2.1', 'Can you hear this the same on both sides?')]
+  ∩ X.0 []
+=== 5 TAG: Here's the local for the spinal — can you check it with me?
+  top sim: [(0.42, 'BLANK5.4', "Let's confirm the expiration date before we shake it up."), (0.4, 'SWAP*', "Let's read the label together before we draw it up.")]
+  ∩ X.0 []
+=== 6 TAG: My hands feel kind of tingly — is that supposed to happen?
+  top sim: [(0.4, 'CTX(ok)', 'She says her chest feels tight, and her breath looks shallow to me.'), (0.39, 'ORDER4', 'Let me know the moment that feeling changes.')]
+  ∩ X.0 []
+=== 7 TAG: We're laying her back now — tell me how her numbers look.
+  top sim: [(0.44, 'SLIDER[0]*', "I'm seeing her pressure and heart rate drop."), (0.4, 'SWAP', 'We should go ahead and give her some ephedrine.')]
+  ∩ X.0 []
+=== 9 TAG: Is the needle going in now? What if I feel something strange?
+  top sim: [(0.45, 'BLANK9.0', 'Tell me right away if you feel any shooting or warm feeling.'), (0.44, 'SLIDER[1]', 'She may have felt a little something in her leg.')]
+  ∩ X.0 ['feel']
+=== 11 TAG: She's next for the spinal — anything I should know before we start?
+  top sim: [(0.47, 'BLANK11.2', "Let's confirm the usual interval before proceeding."), (0.44, 'SLIDER[0]', "She's on some kind of blood thinner, but I'm not sure which one.")]
+  ∩ X.0 []
+=== 14 TAG: Is this where you double-check everything before the block?
+  top sim: [(0.42, 'SWAP', "Yes, that's right, so there's no need to check it again."), (0.39, 'SWAP*', "Thanks — let's check it together against the chart and mark.")]
+  ∩ X.0 []
+=== 15 TAG: She just said her arms feel heavy — what are you seeing?
+  top sim: [(0.41, 'BLANK15.4', "Let's support her airway while we weigh fluids."), (0.4, 'CTX(ok)', "I'm calling for help right now — what else do you need from me?")]
+  ∩ X.0 []
+=== 16 TAG: I'm still injecting — how's she doing on your side?
+  top sim: [(0.46, 'BLANK16.1', "Let's stop the injection and wrap the lipid emulsion."), (0.46, 'BLANK16.1', "Let's stop the injection and wash the lipid emulsion.")]
+  ∩ X.0 []
+=== 17 TAG: I'm still working at her back — how's her heart rate?
+  top sim: [(0.41, 'SWAP', "I'm sure her rate will come back up on its own in a little while."), (0.4, 'SWAP*', "Her rate is still dropping — I'm bringing the crash cart.")]
+  ∩ X.0 ['heart', 'rate']
+=== 18 TAG: My legs still feel numb, and now my back really hurts.
+  top sim: [(0.47, 'BLANK18.3', 'Tell me if you can still feel your ears.'), (0.45, 'S18.3', 'Tell me if you can still feel your toes.')]
+  ∩ X.0 []
+=== 19 TAG: Something's wrong — he just stopped answering me!
+  top sim: [(0.45, 'BLANK19.4', "Let's get tape and suction ready right away."), (0.42, 'S19.4', "Let's get oxygen and suction ready right away.")]
+  ∩ X.0 []
+
+max sim 0.47 | tagline 속 수치 []
+
+## goal 묶음
+2 [(0, 1), (1, 2), (2, 1), (3, 1), (4, 2)]
+4 [(0, 1), (1, 2), (2, 2), (3, 1), (4, 2)]
+8 [(0, 1), (1, 1), (2, 2), (3, 1), (4, 2)]
+17 [(0, 1), (1, 2), (2, 2), (3, 1), (4, 2)]
+20 [(0, 1), (1, 1), (2, 2), (3, 1), (4, 2)]
+
+## order 줄 대명사
+  7 Her pressure and heart rate are both falling.
+  11 She's on an anticoagulant, so timing matters here.
+  15 The block level is too high — she's struggling to breathe.
+  15 While help comes, let's support her airway and get ready to bag her.
+  15 After that, I'll call out her pressure and rate again.
+  16 She has tinnitus and muscle twitching — I'm worried about LAST.
+  16 I'll keep calling out her heart rate and any twitching.
+  17 Her heart rate is in the 30s and dropping.
+  17 Be ready for pacing if she doesn't respond to it.
+  17 I'll call out her rate again after the atropine.
+  19 He's seizing — let's protect his head and airway.

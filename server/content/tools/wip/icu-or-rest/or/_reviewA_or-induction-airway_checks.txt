@@ -1,0 +1,274 @@
+## A. 단어
+  DECOY-WORD w-check: decoy 'chick'
+  CUE-KO w-med: ko '약' in cue: 처방과 투약 이야기에서 줄여 부르는 말
+  CUE-KO w-side: ko '쪽' in cue: 몸이나 사물의 왼쪽·오른쪽 한 편
+  CUE-KO w-second: ko '잠깐' in cue: 아주 짧은 시간 단위, 또는 잠깐만 기다려 달라고 부탁할 때
+
+## B. 문장 chunks·blank
+0.0 KP These stickers / let us watch / your heart / and breathing / .  
+0.1 KP The cuff / on your arm / will squeeze / now and then / .  
+0.2 KP You're doing great / — this is / all routine / .  
+0.3    I'm putting / a clip / on your finger / to check your oxygen / .  
+0.4    You'll feel / a little squeeze, / and then / we're all set / .  
+0.5    Just relax / for me / while I get / everything connected / .  
+1.0 KP Take slow, / deep breaths / through the mask / .  
+1.1 KP This builds up / your oxygen / before we start / .  
+1.2 KP You're breathing perfectly / — keep it / steady / .  
+1.3    You'll start / to feel / sleepy / in just a minute / .  
+1.4    When you / wake up, / it will / all be over / .  
+1.5    I'll stay / right here / with you / until you're asleep / .  
+2.0 KP The laryngoscope / and tube / are ready / and checked / .  ['blankLEN:monitor']
+2.1 KP Which tube size / and blade / would you like / ?  
+2.2 KP Stylet and backup / are within / reach / .  
+2.3    I'll set / the stylet / inside the tube / now / .  
+2.4    Let's confirm / the blade size / before he's asleep / .  
+2.5    Everything's laid out / in case / you need it / fast / .  
+3.0 KP Suction is / on / and tested / .  
+3.1 KP The Yankauer is / right here / within reach / .  
+3.2 KP I'll keep it / ready / throughout induction / .  ['blankLEN:before', 'blankLEN:after']
+3.3    I always test / suction / before we induce / .  
+3.4    If he vomits, / I'll have it / in my hand / fast / .  
+3.5    Everything's / set for / a smooth induction / .  
+4.0 KP Propofol is / drawn up / and labeled / .  
+4.1 KP Let me / read back / the paralytic dose / to you / .  
+4.2 KP All induction meds / are checked / and ready / .  ['blankLEN:pain', 'blankLEN:home']
+4.3    Once these go in, / he'll be / asleep / in seconds / .  
+4.4    Let's keep / the room quiet / from here on / .  
+4.5    I won't say / anything about him / once he's / under / .  ['blankLEN:although']
+5.0 KP I see / a good / end-tidal CO2 waveform / .  
+5.1 KP Breath sounds / are equal / on both sides / .  
+5.2 KP Let's secure / the tube / at this depth / .  
+5.3    Tube's in / — let's keep / our voices down / now / .  
+5.4    I'm confirming placement / before we say / anything else / .  
+5.5    Chest rise / looks good / on both sides / .  
+6.0 KP I'm ready / to apply / cricoid pressure / on your cue / .  ['blankLEN:jaw']
+6.1 KP I'll hold steady / until you / tell me / to release / .  
+6.2 KP Tell me / if you need me / to adjust / the pressure / .  
+6.3    Rapid sequence / means no time / to waste / .  
+6.4    I'll press / the moment / you say go / .  
+6.5    Let me know / the instant / you want it / released / .  
+7.0 KP Suction is on / and right / at my hand / .  
+7.1 KP I'm ready / for cricoid pressure / on your cue / .  
+7.2 KP Tube / and backup / are prepped for / a fast intubation / .  
+7.3    He's not empty, / so we skip / the mask / and go straight / to the tube / .  
+7.4    I'll press cricoid / the second / the drugs / go in / .  
+7.5    We already / know / who's doing what / before we start / .  
+8.0 KP I've got / a two-handed seal / on the mask / .  
+8.1 KP I'll do / a jaw thrust / to open / his airway / .  
+8.2 KP Let's add / an oral airway / if it's / still tight / .  
+8.3    You're having / trouble ventilating / — let me help / with the seal / .  
+8.4    Two hands / on the mask / should get / a better seal / .  
+8.5    I'll keep / his chin lifted / so the airway / stays open / .  
+9.0 KP I'll reposition / his head / into a better / sniffing position / .  
+9.1 KP Here's the video laryngoscope / for the next / attempt / .  
+9.2 KP Let's bag him / back up / before you / try again / .  
+9.3    First attempt / didn't work, / so let's change something / .  
+9.4    I've got / a new blade ready / this time / .  
+9.5    Take a breath / — we've / got time / to reset / .  
+10.0 KP Fluids are running / wide open / now / .  
+10.1 KP Phenylephrine is / drawn up / and ready / .  
+10.2 KP I'm cycling / the blood pressure / every minute / .  ['blankLEN:flow']
+10.3    His pressure dropped / right after / induction / .  
+10.4    I may need / a vasopressor / if this doesn't / come up / .  ['blankLEN:vaccine']
+10.5    Let's give / a fluid bolus / and recheck / the pressure / .  
+11.0 KP I'll place / a pad / under his head / for you / .  
+11.1 KP His ear / is now / level with / the sternal notch / .  
+11.2 KP Tell me / if you need / the head raised / more / .  
+11.3    Good positioning / makes the airway / easier to see / .  
+11.4    I've got / both hands / supporting his neck / .  
+11.5    Say the word / and I'll adjust / the pad / again / .  
+12.0 KP Securing the tube / at twenty-two / centimeters / .  
+12.1 KP Cuff pressure / is within / the safe range / .  
+12.2 KP Let me confirm / it's taped well / before draping / .  
+12.3    Twenty-two at the lip / looks right / for him / .  
+12.4    I'll check / the cuff pressure / one more time / .  
+12.5    Tape's secure / — we're ready / to drape / .  
+13.0 KP I'll hold / the mask gently / and keep him / calm / .  
+13.1 KP Ready with / the pediatric tube / and blade / .  ['blankLEN:clean']
+13.2 KP Watching his breathing / as he goes / under / .  
+13.3    Let's have him / blow up / the balloon / on the mask / .  
+13.4    It's okay / for his mom / to stay / right beside him / .  
+13.5    He's drifting off / nice and easy / now / .  
+14.0 KP The correct-size LMA / is ready / and checked / .  
+14.1 KP Cuff is / tested / and lubricated / .  ['blankLEN:folded']
+14.2 KP I'll have it / in your hand / the moment / you need it / .  
+14.3    If the tube can't pass, / the LMA / is our / backup plan / .  
+14.4    I've got / two sizes here / just in case / .  
+14.5    It's within reach / the second / you call / for it / .  
+15.0 KP I'm calling for / the difficult / airway cart / and backup / .  
+15.1 KP Let's rescue / with an LMA / while you reoxygenate / .  ['blankLEN:sedate', 'blankLEN:monitor']
+15.2 KP Surgeon is alerted / for a possible / surgical airway / .  ['blankLEN:oral']
+15.3    Sats are dropping fast / — we need / help / now / .  
+15.4    Second attempt failed, / so we move / to plan / B / .  
+15.5    I'm getting / the crash cart / just in case / .  
+16.0 KP Suctioning the airway / deeply / right now / .  
+16.1 KP Turning / his head / to the side / to clear it / .  
+16.2 KP Ready to secure / the airway / as soon as / it's clear / .  
+16.3    He aspirated / — I'm suctioning / deep right now / .  ['blankLEN:wiping', 'blankLEN:drying']
+16.4    I've got him / turned / so it can drain / .  
+16.5    The airway / looks clear, / so let's secure it / .  
+17.0 KP Stopping / the suspected agent / immediately / .  ['blankLEN:spare', 'blankLEN:final']
+17.1 KP Epinephrine and fluids / are ready / to go / .  
+17.2 KP I'm calling / for help / and the crash cart / .  
+17.3    His pressure crashed / right after / the drugs / .  
+17.4    This looks like / anaphylaxis / to me / .  
+17.5    Epinephrine / is going in / now / .  
+18.0 KP Applying positive pressure / with a tight / seal / .  
+18.1 KP Succinylcholine is / drawn up / and ready / .  
+18.2 KP Increasing oxygen / to one hundred / percent / .  
+18.3    His airway is spasming, / so I'm sealing / tight / .  
+18.4    Give me / a second / and the succinylcholine / will be in / .  
+18.5    Sats should / come back up / once this hits / .  
+19.0 KP Bagging with / one hundred percent oxygen / now / .  ['blankLEN:tonight']
+19.1 KP Checking the seal, / the tube, / and breath sounds / .  
+19.2 KP Calling for help / if he doesn't / come up / quickly / .  
+19.3    His oxygen is dropping / and I / don't know / why yet / .  
+19.4    Everything looks fine, / so let's check / the circuit / .  
+19.5    He's coming back up / — sats look / better / now / .  ['blankLEN:tonight']
+20.0 KP The cricothyrotomy kit / is open / and ready / .  
+20.1 KP The surgeon is / at the head / of the bed / now / .  
+20.2 KP I'm calling / for all / available help / .  
+20.3    We can't intubate / and we can't / ventilate him / .  
+20.4    Everyone, / this is / a surgical airway / now / .  ['blankLEN:oral']
+20.5    I've got / the kit open / on the tray / .  
+
+## C. 뉘앙스 분포·context word·자기모순
+  swap[1] answer has none of its words
+  slider answerAt: {0: 7, 1: 7, 2: 7}  context bad-scene idx: {0: 7, 1: 7, 2: 7}  swap answer idx: {0: 7, 1: 7, 2: 7}
+
+## D. 단어 쓰임(상황별 개수·고아)
+  0: 12 words
+  1: 11 words
+  2: 12 words
+  3: 9 words
+  4: 13 words
+  5: 12 words
+  6: 12 words
+  7: 16 words
+  8: 11 words
+  9: 13 words
+  10: 15 words
+  11: 13 words
+  12: 14 words
+  13: 17 words
+  14: 16 words
+  15: 21 words
+  16: 10 words
+  17: 14 words
+  18: 16 words
+  19: 14 words
+  20: 14 words
+  orphan: []
+
+## E. swap before+option 이어 읽기
+  swap[0] ANS They let us keep watching your heart and breathing.
+  swap[0]     They're just stickers, you don't need to know.
+  swap[0]     They're wired to a machine, and it's complicated.
+  swap[1]     Nothing can go wrong, I promise you.
+  swap[1] ANS We're right here watching you the whole time.
+  swap[1]     Please stop asking and just breathe.
+  swap[2]     Everything's probably fine over here.
+  swap[2]     I'll grab whatever you end up needing.
+  swap[2] ANS Laryngoscope, tube, and stylet are checked and within reach.
+  swap[3]     I'll hand you the Yankauer only if you ask for it.
+  swap[3] ANS The Yankauer stays within reach throughout induction.
+  swap[3]     He'll probably be fine, so I'll set the Yankauer aside.
+  swap[4]     I'm sure the dose is fine, so I'll skip the read-back.
+  swap[4]     I'll just trust the label and nod along.
+  swap[4] ANS Let me read the dose back so we both verify it.
+  swap[5] ANS I see the waveform and the chest rising evenly on both sides.
+  swap[5]     Looks fine to me, so you can tape it now.
+  swap[5]     Don't worry, it's definitely in the right place.
+  swap[6]     I'll let go whenever it looks safe to me.
+  swap[6] ANS I'll hold steady and let go only when you tell me.
+  swap[6]     I'll press as hard as I can until the tube is taped.
+  swap[7] ANS Let's agree on who does what before we start.
+  swap[7]     We'll all just figure it out as we go.
+  swap[7]     I'll cover my part, and the rest will sort itself out.
+  swap[8]     Maybe it's just the mask. Not my area, though.
+  swap[8]     I'll swap the mask for another one on my own.
+  swap[8] ANS Do you want me to hold a jaw thrust while you bag?
+  swap[9]     Just try again right away — you can do it.
+  swap[9] ANS The next blade and the video scope are ready when you are.
+  swap[9]     I've decided we should skip the video scope this time.
+  swap[10] ANS His pressure is dropping — I'll recheck and call out each reading.
+  swap[10]     His pressure is a bit low, I guess, maybe.
+  swap[10]     His pressure is low, so I'm starting the vasopressor.
+  swap[11]     I'll just crank the head up until it looks right.
+  swap[11]     I'll move the pad now and tell you afterward.
+  swap[11] ANS Tell me when his ear lines up, and I'll hold the pad there.
+  swap[12]     The cuff is fine, I'm sure, so no need to look.
+  swap[12]     I'll let a little air out of the cuff myself to be safe.
+  swap[12] ANS I'll check the cuff pressure again and tell you the reading.
+  swap[13] ANS Let's see how big you can blow this balloon up.
+  swap[13]     Hold still or I'll have to hold you down.
+  swap[13]     This is only air, so it won't be scary at all.
+  swap[14]     I'll look for it once you tell me the tube failed.
+  swap[14] ANS It's tested, lubricated, and in my hand when you ask.
+  swap[14]     I'll decide the size myself and open it when I like.
+  swap[15]     Nothing's decided yet, so I won't bother the surgeon.
+  swap[15]     I told the surgeon to start cutting right away.
+  swap[15] ANS I've let the surgeon know a surgical airway may be needed.
+  swap[16] ANS I'm suctioning now — tell me when you want him turned.
+  swap[16]     Don't worry, it's probably nothing serious.
+  swap[16]     I'll turn him onto his side and start treating the lungs myself.
+  swap[17]     I'm stopping the drug myself and giving epinephrine now.
+  swap[17] ANS I'll bring epinephrine and fluids now — tell me what to stop.
+  swap[17]     It's probably just a rash, so let's wait and watch.
+  swap[18]     I'm drawing up succinylcholine and I'll give it myself.
+  swap[18]     Maybe wait it out; spasms usually pass by themselves.
+  swap[18] ANS I'll keep the seal tight while you give the succinylcholine.
+  swap[19]     I'll finish this note first, then see what's wrong.
+  swap[19] ANS Calling for help now, and I'll check the probe and the circuit.
+  swap[19]     He needs a stronger drug — I'll go get one.
+  swap[20] ANS The kit is open on the tray, right where you can reach it.
+  swap[20]     Sorry, I'm still looking for the kit. Give me a bit.
+  swap[20]     I'll wait here until someone tells me what to do.
+
+## F. 위기·역할 단어가 든 문장(count/anesthesia/fluid/legs/supine/brace/strap/finger/palm)
+  0.3    I'm putting a clip on your finger to check your oxygen.
+  order[0] I'm putting a clip on your finger to check your oxygen.
+  2.0 KP The laryngoscope and tube are ready and checked.
+  2.1 KP Which tube size and blade would you like?
+  2.3    I'll set the stylet inside the tube now.
+  order[2] The laryngoscope and tube are ready and checked.
+  order[2] Which tube size and blade would you like?
+  order[2] I'll set the stylet inside the tube for that size now.
+  5.2 KP Let's secure the tube at this depth.
+  5.3    Tube's in — let's keep our voices down now.
+  order[5] With that confirmed, let's secure the tube at this depth.
+  7.2 KP Tube and backup are prepped for a fast intubation.
+  7.3    He's not empty, so we skip the mask and go straight to the tube.
+  order[7] With that in place, tube and backup are prepped for a fast intubation.
+  order[7] With the tube ready, I'm ready for cricoid pressure on your cue.
+  8.1 KP I'll do a jaw thrust to open his airway.
+  8.2 KP Let's add an oral airway if it's still tight.
+  8.5    I'll keep his chin lifted so the airway stays open.
+  order[8] With that seal, I'll do a jaw thrust to open his airway.
+  order[8] Let's add an oral airway if it's still tight.
+  10.0 KP Fluids are running wide open now.
+  10.5    Let's give a fluid bolus and recheck the pressure.
+  order[10] Based on those readings, fluids are running wide open now.
+  11.3    Good positioning makes the airway easier to see.
+  order[11] That makes the airway easier to see.
+  12.0 KP Securing the tube at twenty-two centimeters.
+  order[12] So I'm securing the tube at twenty-two centimeters.
+  13.1 KP Ready with the pediatric tube and blade.
+  14.3    If the tube can't pass, the LMA is our backup plan.
+  order[14] If the tube can't pass, the LMA is our backup plan.
+  15.0 KP I'm calling for the difficult airway cart and backup.
+  15.2 KP Surgeon is alerted for a possible surgical airway.
+  order[15] I'm calling for the difficult airway cart and backup.
+  order[15] With help coming, the surgeon is alerted for a possible surgical airway.
+  16.0 KP Suctioning the airway deeply right now.
+  16.2 KP Ready to secure the airway as soon as it's clear.
+  16.5    The airway looks clear, so let's secure it.
+  order[16] Ready to secure the airway as soon as it's clear.
+  order[16] The airway looks clear, so let's secure it.
+  17.1 KP Epinephrine and fluids are ready to go.
+  order[17] Epinephrine and fluids are ready to go.
+  18.3    His airway is spasming, so I'm sealing tight.
+  order[18] His airway is spasming, so I'm sealing tight.
+  19.1 KP Checking the seal, the tube, and breath sounds.
+  order[19] With that going, I'm checking the seal, the tube, and breath sounds.
+  20.4    Everyone, this is a surgical airway now.

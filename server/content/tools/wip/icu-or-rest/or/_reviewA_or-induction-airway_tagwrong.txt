@@ -1,0 +1,73 @@
+=== 0 What are all these stickers for? Is something wrong with my heart?
+  0.0 정답 'These stickers let us watch your heart and breathing.' | dKo ['이 스티커들로 심장박동과 호흡을 보여 드릴 거예요.', '이 스티커들은 가슴과 어깨에 붙여 둘 거예요.']
+  0.1 정답 'The cuff on your arm will squeeze now and then.' | dKo ['팔에 있는 커프가 자주 조여올 거예요.', '팔에 있는 커프는 소매 위에 감을 거예요.']
+  0.2 정답 "You're doing great — this is all routine." | dKo ['잘하고 계세요 — 다 정해진 부위예요.', '잘하고 계세요 — 다 가슴에 붙이는 거예요.']
+  0.3 정답 "I'm putting a clip on your finger to check your oxygen." | dKo ['산소 농도를 확인하려고 발가락에 클립을 끼울게요.', '산소 농도를 확인하려고 손가락에 커프를 감을게요.']
+  0.4 정답 "You'll feel a little squeeze, and then we're all set." | dKo ['살짝 따끔한 느낌이 들고 나면 다 준비된 거예요.', '살짝 조이는 느낌이 들고 나면 커프가 풀려요.']
+  0.5 정답 'Just relax for me while I get everything connected.' | dKo ['제가 다 연결하는 동안 편하게 앉아 계세요.', '제가 다 연결하는 동안 눈을 감고 계세요.']
+  slider오답 "It's nothing at all, so there's no need to worry." 겹침 set()
+  slider오답 "It's a cuff on your arm, and it stays there for a while." 겹침 set()
+  swap오답 "They're just stickers, you don't need to know." 겹침 {'sticker'}
+  swap오답 "They're wired to a machine, and it's complicated." 겹침 set()
+  order: These stickers let us watch your heart and breathing. | I'm putting a clip on your finger to check your oxygen. | You'll feel a little squeeze, and then we're all set. | Just relax for me while I get everything connected.
+=== 1 Do I really need this mask? It feels like I can't get enough air.
+  1.0 정답 'Take slow, deep breaths through the mask.' | dKo ['마스크로 편안하게 깊게 숨을 쉬세요.', '마스크는 코와 입을 덮고 있어요.']
+  1.1 정답 'This builds up your oxygen before we start.' | dKo ['시작하기 전에 마스크를 다시 맞춰요.', '시작하기 전에 침대 머리를 올릴게요.']
+  1.2 정답 "You're breathing perfectly — keep it steady." | dKo ['숨을 조금 빠르게 쉬고 계세요 — 그대로 계속하세요.', '숨을 아주 잘 쉬고 계세요 — 눈을 감고 안정적으로 계속하세요.']
+  1.3 정답 "You'll start to feel sleepy in just a minute." | dKo ['곧 따뜻한 느낌이 시작돼요.', '곧 가벼운 느낌이 시작될 거예요.']
+  1.4 정답 'When you wake up, it will all be over.' | dKo ['깨어나시면 회복실에 있어요.', '깨어나시면 목이 마를 수 있어요.']
+  1.5 정답 "I'll stay right here with you until you're asleep." | dKo ['잠드실 때까지 마스크를 잡고 있을게요.', '잠드실 때까지 바로 여기서 손을 잡아 드릴게요.']
+  slider오답 'Deeper breaths now, you need to do more than that.' 겹침 {'need'}
+  slider오답 "Breathe deep and fast — you're not doing it right!" 겹침 set()
+  swap오답 'Nothing can go wrong, I promise you.' 겹침 set()
+  swap오답 'Please stop asking and just breathe.' 겹침 set()
+  order: Take slow, deep breaths through the mask. | That builds up your oxygen before we start. | You'll start to feel sleepy in just a minute. | I'll stay right here with you through all of that.
+=== 2 Let's get the blade, tube, and stylet ready before we put him to sleep.
+  2.0 정답 'The laryngoscope and tube are ready and checked.' | dKo ['후두경과 튜브는 준비됐고 확인 전이에요.', '후두경과 튜브는 트레이에 올려 뒀어요.']
+  2.1 정답 'Which tube size and blade would you like?' | dKo ['튜브 사이즈와 블레이드는 몇 개씩 준비할까요?', '튜브 사이즈와 블레이드는 카트에서 꺼내 둘까요?']
+  2.2 빈칸오답 'Stylet and tubing are within reach.' 겹침 {'tub'}
+  2.2 정답 'Stylet and backup are within reach.' | dKo ['스타일렛과 예비 물품은 카트 안쪽에 있어요.', '스타일렛과 예비 물품은 둘째 서랍에 있어요.']
+  2.3 정답 "I'll set the stylet inside the tube now." | dKo ['스타일렛 넣게 튜브 포장을 먼저 뜯어 둘게요.', '지금 튜브 안에 윤활제를 발라 둘게요.']
+  2.4 정답 "Let's confirm the blade size before he's asleep." | dKo ['환자분이 눕기 전에 블레이드 사이즈를 확인해요.', '블레이드 사이즈를 확인하게 카트를 열어 둬요.']
+  2.5 정답 "Everything's laid out in case you need it fast." | dKo ['빨리 필요할 때를 대비해 다 닦아 놓았어요.', '빨리 필요할 때를 대비해 다 두 벌 놓았어요.']
+  slider오답 'Is the blade okay, or maybe something different?' 겹침 {'blad'}
+  slider오답 "Tell me the blade size right now — I'm waiting." 겹침 {'blad'}
+  swap오답 "Everything's probably fine over here." 겹침 set()
+  swap오답 "I'll grab whatever you end up needing." 겹침 set()
+  order: The laryngoscope and tube are ready and checked. | Which tube size and blade would you like? | I'll set the stylet inside the tube for that size now. | Everything's laid out in case you need it fast.
+=== 10 Watch his pressure after induction — if it drops, open the fluids and have phenylephrine ready.
+  10.0 정답 'Fluids are running wide open now.' | dKo ['수액이 지금 천천히 들어가고 있어요.', '수액이 지금 반쯤 열려 들어가고 있어요.']
+  10.1 정답 'Phenylephrine is drawn up and ready.' | dKo ['페닐레프린은 준비됐지만 안 뽑았어요.', '페닐레프린은 혈압 올리는 약이에요.']
+  10.2 정답 "I'm cycling the blood pressure every minute." | dKo ['혈압 커프는 매분 위팔을 조여요.', '혈압 커프는 위팔에 감고 있어요.']
+  10.3 정답 'His pressure dropped right after induction.' | dKo ['유도 직후 혈압이 많이 떨어졌어요.', '유도 직전 혈압이 떨어졌어요.']
+  10.4 정답 "I may need a vasopressor if this doesn't come up." | dKo ['승압제는 혈압을 높이는 데 쓰는 약이에요.', '이게 회복되지 않으면 승압제를 준비할 수도 있어요.']
+  10.5 정답 "Let's give a fluid bolus and recheck the pressure." | dKo ['수액을 급속 주입할 라인을 재확인해요.', '급속 주입 수액은 큰 정맥로로 들어가요.']
+  slider오답 "I'll keep an eye on the pressure myself." 겹침 {'pressur'}
+  slider오답 "I'll tell you if the pressure changes much." 겹침 {'pressur'}
+  swap오답 'His pressure is a bit low, I guess, maybe.' 겹침 {'pressur'}
+  swap오답 "His pressure is low, so I'm starting the vasopressor." 겹침 {'pressur'}
+  order: His pressure dropped right after induction. | I'm cycling the blood pressure every minute. | Based on those readings, fluids are running wide open now. | I may need a vasopressor if this doesn't come up.
+=== 18 He's laryngospasming — a hundred percent oxygen, positive pressure, jaw thrust, and draw up succinylcholine.
+  18.0 정답 'Applying positive pressure with a tight seal.' | dKo ['꽉 밀착시켜서 양압을 가하려고 백을 잡아요.', '양압은 산소를 폐로 밀어 넣는 거예요.']
+  18.1 정답 'Succinylcholine is drawn up and ready.' | dKo ['석시닐콜린은 아직 준비 중이에요.', '석시닐콜린은 근육을 이완시키는 약이에요.']
+  18.2 정답 'Increasing oxygen to one hundred percent.' | dKo ['100퍼센트 산소는 마취기에서 나와요.', '100퍼센트 산소는 회로로 흘러가요.']
+  18.3 정답 "His airway is spasming, so I'm sealing tight." | dKo ['경련이 와서 꽉 밀착시키기 전에 마스크를 잡아요.', '후두경련은 성대가 갑자기 닫히는 거예요.']
+  18.4 정답 'Give me a second and the succinylcholine will be in.' | dKo ['석시닐콜린이 들어가게 라인을 열게요.', '잠깐만요, 석시닐콜린은 근이완제예요.']
+  18.5 정답 'Sats should come back up once this hits.' | dKo ['이게 듣기 시작해도 산소포화도가 늦게 돌아올 수 있어요.', '이게 듣기 시작하면 산소포화도를 다시 볼게요.']
+  slider오답 "This is laryngospasm, I'm sure of it." 겹침 {'laryngospasm'}
+  slider오답 'This is laryngospasm, so give him succinylcholine now.' 겹침 {'succinylcholin', 'laryngospasm'}
+  swap오답 "I'm drawing up succinylcholine and I'll give it myself." 겹침 {'succinylcholin', 'draw'}
+  swap오답 'Maybe wait it out; spasms usually pass by themselves.' 겹침 set()
+  order: His airway is spasming, so I'm sealing tight. | With the seal tight, I'm increasing oxygen to one hundred percent. | In case that's not enough, succinylcholine is drawn up and ready. | Give me a second and the succinylcholine will be in.
+=== 20 We can't intubate or ventilate — open the cricothyrotomy kit and get the surgeon here now.
+  20.0 정답 'The cricothyrotomy kit is open and ready.' | dKo ['윤상갑상막절개술 키트가 열려 있지만 준비 중이에요.', '윤상갑상막절개술 키트에는 작은 튜브가 있어요.']
+  20.1 정답 'The surgeon is at the head of the bed now.' | dKo ['외과의가 지금 수술대 옆에 있어요.', '외과의가 지금 침대 발치에 있어요.']
+  20.2 정답 "I'm calling for all available help." | dKo ['도움을 전부 부를 번호를 눌러요.', '동원 가능한 도움에는 마취과 팀도 있어요.']
+  20.3 정답 "We can't intubate and we can't ventilate him." | dKo ['삽관도 안 되고 밀착도 안 돼요.', '삽관도 안 되고 후두마스크도 안 돼요.']
+  20.4 정답 'Everyone, this is a surgical airway now.' | dKo ['외과적 기도는 목 앞쪽에서 시작해요.', '외과적 기도는 윤상갑상막에 만들어요.']
+  20.5 정답 "I've got the kit open on the tray." | dKo ['키트엔 메스와 튜브가 있어요.', '키트를 열려고 쟁반에 올려 뒀어요.']
+  slider오답 "I'll look for the kit if we end up needing it." 겹침 {'kit'}
+  slider오답 "I'll start the cricothyrotomy myself while you keep trying." 겹침 {'cricothyrotom'}
+  swap오답 "Sorry, I'm still looking for the kit. Give me a bit." 겹침 {'kit'}
+  swap오답 "I'll wait here until someone tells me what to do." 겹침 {'her'}
+  order: We can't intubate and we can't ventilate him. | I'm calling for all available help. | For that, the cricothyrotomy kit is open and ready. | With the kit open, the surgeon is at the head of the bed now.

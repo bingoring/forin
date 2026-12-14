@@ -1,0 +1,409 @@
+교감차단 저혈압·서맥:
+- kind: slider
+  words:
+  - w-pressure
+  - w-heart
+  - w-rate
+  - w-fall
+  cue: You are at the bedside and the anesthesiologist is at the head of the bed. You see her numbers drop.
+  scale:
+  - I'm seeing her pressure and heart rate drop.
+  - I think we should go ahead and give her ephedrine.
+  - Give her ephedrine now, she's crashing on us.
+  answerAt: 0
+  why: 이 장면의 상대는 투약을 결정하는 마취과 의사라서 간호사는 본 수치를 먼저 보고해요. '투여해야 해요', '투여하세요'는 처치 결정을 대신하는 말이에요. 약이 필요하다고 하면 쓸 수 있게 준비해 두었다고 알려요.
+  example: I'll grab atropine in case the rate keeps dropping.
+  exKo: 맥박수가 계속 떨어지면 대비해 아트로핀을 챙길게요.
+- kind: context
+  words:
+  - w-ready
+  word: ready
+  ko: 준비된
+  scenes:
+  - who: 간호사 → 마취과 의사
+    icon: speech
+    en: I have fluids and ephedrine ready if you want them, and I'm right here.
+    ok: true
+  - who: 차트 기록
+    icon: board
+    en: Fluids and ephedrine kept ready at the bedside for the anesthesia team.
+    ok: true
+  - who: 간호사 → 마취과 의사 (달래듯)
+    icon: speech
+    en: Don't worry, we'll get everything ready for you, okay? Just relax.
+    ok: false
+    fix: Fluids and ephedrine are ready — tell me what else you need.
+  why: 뜻은 셋 다 '준비돼 있다'예요. 위기 순간 마취과 의사에게는 무엇이 준비됐는지 짧고 분명하게 말해야 해요. '걱정 마세요, 편하게 계세요'는 환자를 달래는 말투라 동료에게는 맞지 않고, 무엇이 준비됐는지도 알려 주지 않아요.
+- kind: swap
+  words:
+  - w-fluid
+  - w-ephedrine
+  - w-ready
+  - w-give
+  who: 간호사 → 마취과 의사 · 저혈압을 보고한 뒤
+  icon: speech
+  before:
+  - ''
+  - We should go ahead and give her some ephedrine.
+  - ''
+  options:
+  - We should go ahead and give her some ephedrine.
+  - Fluids and ephedrine are ready if you want them.
+  - I'll give her ephedrine now so you don't have to.
+  answer: Fluids and ephedrine are ready if you want them.
+  notes:
+    We should go ahead and give her some ephedrine.: 약을 쓰자는 말은 투약 결정을 간호사가 내리는 것처럼 들린다.
+    Fluids and ephedrine are ready if you want them.: 준비 상태를 알리고 쓸지는 마취과 의사가 정하게 둔다.
+    I'll give her ephedrine now so you don't have to.: 지시 없이 승압제를 직접 투여하겠다는 말이라 마취과의 결정을 건너뛴다.
+  why: 승압제를 쓸지 정하는 건 마취과 의사예요. 간호사는 준비해 두고 필요할 때 바로 쓸 수 있다고 알려요.
+  ko: 수액과 에페드린은 필요하실 때 바로 쓸 수 있게 준비돼 있어요
+부위마취 실패 보완:
+- kind: slider
+  words:
+  - w-sharp
+  - w-pain
+  - w-show
+  - w-tell
+  - w-coverage
+  cue: 'Patient: "I can still feel sharp pain right there — the numbing didn''t really work for me."'
+  scale:
+  - It may just be pressure — let's wait and see how it goes.
+  - Thank you — show me where, and I'll tell anesthesia.
+  - I'll just add more numbing myself right now.
+  answerAt: 1
+  why: 날카로운 통증은 위치를 사정해 알려야 할 증상이지 지켜보며 기다릴 일이 아니에요. 마취를 더하는 건 마취과 의사가 결정하니 간호사가 '제가 더 넣을게요'라고 약속하지 않아요.
+  example: Point to exactly where it still hurts.
+  exKo: 아직 아픈 곳을 정확히 가리켜 주세요.
+- kind: context
+  words:
+  - w-pain
+  word: pain
+  ko: 통증
+  scenes:
+  - who: 환자에게 (전문어)
+    icon: me
+    en: Rate your pain on the visual analog scale and its nociceptive quality.
+    ok: false
+    fix: Show me where you still feel pain.
+  - who: 환자에게
+    icon: me
+    en: I'm sorry you still have pain — show me exactly where.
+    ok: true
+  - who: 간호사 → 마취과 의사
+    icon: speech
+    en: She's reporting sharp pain over the surgical site, even with the block.
+    ok: true
+  why: 뜻은 셋 다 '통증'이에요. 마취과 의사에게는 어디가 얼마나 아픈지 짧게 보고하지만, 아픈 환자에게 '시각 아날로그 척도, 침해수용성 양상'이라고 하면 무슨 말인지 몰라요. 미안함을 전하고 어디가 아픈지 쉬운 말로 물어요.
+- kind: swap
+  words:
+  - w-tell
+  - w-let
+  - w-anesthesia
+  who: 간호사 → 환자 · 아픔을 말했을 때
+  icon: me
+  before:
+  - ''
+  - It's probably just pressure, so it's most likely nothing.
+  - ''
+  options:
+  - It's probably just pressure, so it's most likely nothing.
+  - The numbing will kick in soon, so just wait a little bit.
+  - Thank you — I'll let the anesthesiologist know right now.
+  answer: Thank you — I'll let the anesthesiologist know right now.
+  notes:
+    It's probably just pressure, so it's most likely nothing.: 통증을 사정하기 전에 압력일 거라고 단정하면 날카로운 통증을 놓친다.
+    The numbing will kick in soon, so just wait a little bit.: 마취가 곧 들 거라고 시간을 약속하고 환자를 기다리게 한다.
+    Thank you — I'll let the anesthesiologist know right now.: 말해 준 것에 감사하고 마취과 의사에게 바로 알리겠다고 한다. 간호사의 몫이다.
+  why: 아프다고 말한 환자에게는 감사하고 마취과 의사에게 바로 알려요. 증상을 줄이거나 기다리라고 하지 않아요.
+  ko: 말씀해 주셔서 감사해요, 지금 마취과 의사에게 알릴게요
+이상 감각 신경 자극:
+- kind: slider
+  words:
+  - w-shoot
+  - w-electric
+  - w-leg
+  - w-anesthesiologist
+  - w-immediately
+  cue: 'Patient: "I felt a sharp zing shoot down my leg just now!" The anesthesiologist is at the table beside you.'
+  scale:
+  - Let's wait and see if it happens a second time.
+  - She may have felt a little something in her leg.
+  - Doctor, she just felt a sharp shock in her leg.
+  answerAt: 2
+  why: 시술 중 다리로 내려가는 찌릿한 감각은 신경 자극 가능성이 있어 바로 알려야 해요. '뭔가 느꼈을지도'처럼 흐리게 말하지 말고 무슨 감각이 어디로 갔는지 분명히 말해요. 시술을 계속할지는 마취과 의사가 판단해요.
+  example: Which leg, and how far down did it go?
+  exKo: 어느 다리이고, 얼마나 아래까지 내려갔나요?
+- kind: context
+  words:
+  - w-leg
+  word: leg
+  ko: 다리
+  scenes:
+  - who: 환자에게
+    icon: me
+    en: Which leg did you feel it in, and how far down did it go?
+    ok: true
+  - who: 같은 환자에게 (전문어)
+    icon: me
+    en: Any paresthesia or radicular pain in the lower leg?
+    ok: false
+    fix: Did you feel a zing in your leg? Show me which part of the leg.
+  - who: 간호사 → 마취과 의사
+    icon: speech
+    en: She felt a sharp zing down her leg just now.
+    ok: true
+  why: 뜻은 셋 다 '다리'예요. 마취과 의사에게는 느낀 감각을 짧게 전하지만, 놀란 환자에게 '이상감각, 신경근 방사통'이라고 물으면 무슨 말인지 몰라 대답하기 어려워요. 쉬운 말로 어디서 느꼈는지 물어요.
+- kind: swap
+  words:
+  - w-tell
+  - w-anesthesiologist
+  - w-immediately
+  who: 간호사 → 환자 · 찌릿하다고 했을 때
+  icon: me
+  before:
+  - ''
+  - That's a totally normal feeling with a spinal, so relax.
+  - ''
+  options:
+  - Stay as still as you can — I'm telling the anesthesiologist.
+  - That's a totally normal feeling with a spinal, so relax.
+  - Hold on, I'll go off and find the anesthesiologist for you.
+  answer: Stay as still as you can — I'm telling the anesthesiologist.
+  notes:
+    Stay as still as you can — I'm telling the anesthesiologist.: 환자 곁에서 자세를 유지하게 하며 마취과 의사에게 바로 알린다.
+    That's a totally normal feeling with a spinal, so relax.: 확인하기 전에 정상이라고 안심시키면 신경 자극 신호를 놓친다.
+    Hold on, I'll go off and find the anesthesiologist for you.: 이상 감각을 말한 환자 곁을 떠나고, 마취과 의사는 바로 곁에 있을 수 있다.
+  why: 찌릿한 감각을 말하면 안심시키기보다 곁에서 알려야 해요. 마취과 의사가 바로 곁에 있는 장면이면 자리를 떠나지 않고 말해요.
+  ko: 최대한 가만히 계세요, 지금 마취과 의사에게 알릴게요
+배뇨 지연 감시:
+- kind: slider
+  words:
+  - w-bladder
+  - w-scan
+  - w-full
+  cue: 'Patient (PACU): "It''s been hours and I still can''t pee — my lower belly feels really full."'
+  scale:
+  - I'll scan your bladder to see how full it is.
+  - It's probably the spinal, and it should pass soon.
+  - It's definitely nothing serious, so don't worry.
+  answerAt: 0
+  why: 스캔으로 실제 방광 상태를 보기 전에는 원인을 단정하거나 곧 나아질 거라고 말하지 않아요. 방광 스캔은 기관 프로토콜에 따라 하고, 결과는 마취과나 담당 의사에게 보고해요.
+  example: Let me check your bladder with a quick scan.
+  exKo: 빠른 스캔으로 방광을 확인해 볼게요.
+- kind: context
+  words:
+  - w-bladder
+  word: bladder
+  ko: 방광
+  scenes:
+  - who: 환자에게
+    icon: me
+    en: Let me check your bladder with a quick scan, and I'll tell you what I see.
+    ok: true
+  - who: 차트 기록
+    icon: board
+    en: Bladder scan done per protocol; result reported to provider.
+    ok: true
+  - who: 같은 환자에게 (전문어)
+    icon: me
+    en: We'll quantify bladder volume by ultrasound to rule out retention.
+    ok: false
+    fix: I'll use a quick scan to see how full your bladder is.
+  why: 뜻은 셋 다 '방광'이에요. 차트에는 짧게 기록하지만, 소변이 안 나와 걱정하는 환자에게 '경복부 초음파로 용적을 정량화해 요저류를 배제한다'고 하면 겁이 나요. 어떤 검사를 왜 하는지 쉬운 말로 알려요.
+- kind: swap
+  words:
+  - w-scan
+  - w-bladder
+  - w-full
+  who: 간호사 → 환자 · 배뇨가 안 될 때
+  icon: me
+  before:
+  - ''
+  - It's just the spinal wearing off, so it'll go away soon.
+  - ''
+  options:
+  - It's just the spinal wearing off, so it'll go away soon.
+  - Let me scan your bladder to see how full it is.
+  - You're going to need a catheter right away, I think.
+  answer: Let me scan your bladder to see how full it is.
+  notes:
+    It's just the spinal wearing off, so it'll go away soon.: 확인 전에 원인을 단정하고 곧 낫는다고 장담한다.
+    Let me scan your bladder to see how full it is.: 원인을 단정하지 않고 스캔으로 먼저 확인한다.
+    You're going to need a catheter right away, I think.: 도뇨는 스캔 결과와 기관 프로토콜, 의사 지시에 따라 정해서 간호사가 먼저 단정하지 않는다.
+  why: 배뇨가 안 되는 환자는 먼저 방광 스캔으로 확인해요. 도뇨 같은 다음 단계는 스캔 결과와 기관 프로토콜에 따라요.
+  ko: 방광을 스캔해서 얼마나 찼는지 볼게요
+항응고 척추혈종 위험:
+- kind: slider
+  words:
+  - w-anticoagulant
+  - w-last
+  - w-safe
+  - w-interval
+  cue: The anesthesiologist asks about the patient before a neuraxial block. Her chart lists an anticoagulant.
+  scale:
+  - She's on some kind of blood thinner, but I'm not sure which one.
+  - Her anticoagulant is charted; I'll read you the last dose time.
+  - Her last anticoagulant dose was long enough ago, so it's safe.
+  answerAt: 1
+  why: 마지막 투여 시각을 정확히 알려 주는 건 간호사의 몫이에요. 간격이 안전한지 판단해 블록 진행 여부를 정하는 건 마취과 의사의 몫이에요(ASRA 지침과 기관 정책). '대충 먹는 것 같아요'는 너무 흐리고, '안전해요'는 판단을 대신해요.
+  example: Let's confirm when the anticoagulant was last given.
+  exKo: 항응고제가 마지막으로 언제 투여됐는지 확인합시다.
+- kind: context
+  words:
+  - w-anticoagulant
+  word: anticoagulant
+  ko: 항응고제
+  scenes:
+  - who: 환자에게 (전문어)
+    icon: me
+    en: Your anticoagulant half-life affects neuraxial hematoma risk.
+    ok: false
+    fix: Your anticoagulant — the blood thinner — matters here, so we check when you last took it.
+  - who: 간호사 → 마취과 의사
+    icon: speech
+    en: She takes an anticoagulant, and her last dose is in the chart.
+    ok: true
+  - who: 환자에게
+    icon: me
+    en: When did you last take your anticoagulant — the blood thinner?
+    ok: true
+  why: 뜻은 셋 다 '피를 묽게 하는 약'이에요. 마취과 의사에게는 약 이름과 반감기 같은 말이 통하지만, 환자에게 '반감기가 척추 혈종 위험에 영향'이라고 하면 무슨 말인지 몰라 대답하기 어려워요. 혈액이 잘 굳지 않게 하는 약이라고 풀어 마지막 복용 시각을 물어요.
+- kind: swap
+  words:
+  - w-anticoagulant
+  - w-last
+  - w-give
+  who: 간호사 → 마취과 의사 · 항응고제를 확인할 때
+  icon: speech
+  before:
+  - ''
+  - She's fine, her last dose was a good while ago, I believe.
+  - ''
+  options:
+  - She's fine, her last dose was a good while ago, I believe.
+  - The hematoma risk is high, so I don't think we can proceed.
+  - Her last anticoagulant dose is charted — want me to read it?
+  answer: Her last anticoagulant dose is charted — want me to read it?
+  notes:
+    She's fine, her last dose was a good while ago, I believe.: 얼마나 오래전인지 구체적이지 않고, 안전하다는 판단을 간호사가 내린다.
+    The hematoma risk is high, so I don't think we can proceed.: 진행 여부는 마취과 의사가 정하는데 간호사가 중단을 선언하는 말이다.
+    Her last anticoagulant dose is charted — want me to read it?: 기록된 마지막 투여를 알리고 읽어 주겠다고 한다. 판단은 마취과 의사에게 남긴다.
+  why: 간호사는 마지막 투여 시각을 정확히 전하고, 안전한 간격인지와 진행 여부는 마취과 의사가 정해요.
+  ko: 기록에 마지막 항응고제 투여가 있어요, 읽어 드릴까요
+두통 예방 소통:
+- kind: slider
+  words:
+  - w-headache
+  - w-happen
+  - w-worse
+  - w-sit
+  cue: 'Patient: "My friend got a terrible headache after her spinal — will that happen to me?"'
+  scale:
+  - You definitely won't get a headache, I promise.
+  - It's rare, so you probably won't have any trouble at all.
+  - It can happen, so tell us if sitting up makes it worse.
+  answerAt: 2
+  why: '''절대 안 생겨요''는 지킬 수 없는 약속이에요. 드물어도 생길 수 있다는 사실과, 앉으면 심해질 때 알려 달라는 구체적인 행동을 알려 줘요.'
+  example: It's uncommon, but let us know if it happens.
+  exKo: 흔치는 않지만, 생기면 저희에게 알려 주세요.
+- kind: context
+  words:
+  - w-headache
+  word: headache
+  ko: 두통
+  scenes:
+  - who: 환자에게
+    icon: me
+    en: Tell us if you get a headache that's worse when you sit up.
+    ok: true
+  - who: 같은 환자에게 (전문어)
+    icon: me
+    en: Post-dural puncture headache is rare; please report any.
+    ok: false
+    fix: A headache after a spinal is uncommon, but tell us if you get one.
+  - who: 간호사 → 마취과 의사
+    icon: speech
+    en: She's worried about getting a headache after the spinal, doctor.
+    ok: true
+  why: 뜻은 셋 다 '두통'이에요. 마취과 의사에게는 걱정을 짧게 전하지만, 걱정하는 환자에게 '경막 천자 후 두통 발생률, 기립성 두통'이라고 하면 무슨 말인지 몰라 더 불안해요. 쉬운 말로 드물지만 생기면 알려 달라고 해요.
+- kind: swap
+  words:
+  - w-headache
+  - w-uncommon
+  - w-let
+  - w-happen
+  who: 간호사 → 환자 · 두통을 걱정할 때
+  icon: me
+  before:
+  - ''
+  - You definitely won't get a headache after a spinal.
+  - ''
+  options:
+  - A headache is uncommon, but tell us if you get one.
+  - You definitely won't get a headache after a spinal.
+  - Headaches only happen to people who don't drink much.
+  answer: A headache is uncommon, but tell us if you get one.
+  notes:
+    A headache is uncommon, but tell us if you get one.: 드물다는 사실과 생기면 알려 달라는 행동을 함께 전한다. 지킬 수 없는 약속이 없다.
+    You definitely won't get a headache after a spinal.: 결과를 장담하는 말이라 두통이 오면 신뢰가 깨진다.
+    Headaches only happen to people who don't drink much.: 근거 없이 원인을 단정해 환자 탓으로 들린다.
+  why: 두통을 걱정하는 환자에게는 생기지 않을 거라고 장담하지 말고, 드물지만 생길 수 있다는 사실과 알릴 일을 말해 줘요.
+  ko: 두통은 흔치 않지만, 생기면 알려 주세요
+진정 병용 감시:
+- kind: slider
+  words:
+  - w-wake
+  - w-gently
+  - w-deep
+  - w-breath
+  cue: 'Patient (sedated): "I feel really drowsy now... may I just drift off?" You want to check she is responsive and breathing well.'
+  scale:
+  - Can you take a nice, deep breath for me?
+  - Wake up! Take a deep breath right now, come on!
+  - Open your eyes, now! I said open them right now!
+  answerAt: 0
+  why: 진정 중인 환자는 조용하고 부드럽게 말을 걸어 반응과 호흡을 확인해요. 큰 소리로 다그치면 놀라게 해요. 진정이 얼마나 깊은지 판단하고 조절하는 건 마취과의 몫이어서 이상하면 알려요.
+  example: I'll wake you gently if I need you.
+  exKo: 필요하면 부드럽게 깨워 드릴게요.
+- kind: context
+  words:
+  - w-sleepy
+  word: sleepy
+  ko: 졸린
+  scenes:
+  - who: 환자에게
+    icon: me
+    en: Feeling sleepy is expected with the sedation, and I'm right here.
+    ok: true
+  - who: 간호사 → 마취과 의사
+    icon: speech
+    en: She's sleepy but wakes when I say her name, and her breathing looks steady.
+    ok: true
+  - who: 같은 환자에게 (차트 말투)
+    icon: me
+    en: Sedation-related somnolence noted; patient sleepy, LOC reduced.
+    ok: false
+    fix: It's okay to feel sleepy — I'm watching your breathing.
+  why: 뜻은 셋 다 '졸리다'예요. 마취과 의사에게는 의식 상태를 짧게 보고하지만, 졸린 환자에게 '진정 관련 기면 확인, 의식 수준 저하'라고 하면 무슨 일인지 몰라 놀라요. 졸린 게 괜찮다고 하고 호흡을 지켜본다고 알려요.
+- kind: swap
+  words:
+  - w-sleepy
+  - w-watch
+  - w-breath
+  who: 간호사 → 환자 · 졸리다고 할 때
+  icon: me
+  before:
+  - ''
+  - Go ahead and sleep, I'm stepping away for a minute.
+  - ''
+  options:
+  - Go ahead and sleep, I'm stepping away for a minute.
+  - It's okay to be sleepy — I'm watching your breathing.
+  - Don't fall asleep now, you really have to stay awake.
+  answer: It's okay to be sleepy — I'm watching your breathing.
+  notes:
+    Go ahead and sleep, I'm stepping away for a minute.: 진정 중인 환자의 호흡을 지켜보지 않고 곁을 떠난다.
+    It's okay to be sleepy — I'm watching your breathing.: 졸린 건 괜찮다고 하면서 호흡을 지켜보고 있다고 알려 안심시킨다.
+    Don't fall asleep now, you really have to stay awake.: 진정 중인 환자에게 깨어 있으라고 다그쳐 불안하게 만든다.
+  why: 진정 중 졸린 환자에게는 괜찮다고 알리고 호흡을 지켜봐요. 호흡 감시를 멈추지 않아요.
+  ko: 졸린 건 괜찮아요, 호흡을 지켜보고 있어요

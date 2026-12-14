@@ -1,0 +1,253 @@
+=== 0 척추마취 체위 보조 | room=OR 6 role=patient acuity=routine diff=1
+  persona: {'name': 'Katherine Ellis', 'ageRange': '40s', 'sub': '43y / Female', 'mood': 'anxious', 'personality': '겁이 많고 긴장함', 'speakingStyle': '떨리는 목소리로 묻는다', 'gender': 'female'}
+  tagline: Can you help me curl forward? I'm scared I'll move at the wrong time.
+  brief: 척추마취를 위해 좌위·측와위 체위를 취하도록 환자를 보조하세요.
+  goals: ['환자가 바른 척추마취 자세를 취하도록 돕는다', '움직이지 않도록 안심시키고 지지한다']
+  skills: ['체위 보조', '자세 안내', '환자 안심']
+  0.0 KP Round your back out toward me, like a shrimp.  || 새우처럼 등을 저를 향해 둥글게 말아 보세요.
+  0.1 KP Rest your arms on the pillow and stay still.  || 베개에 팔을 얹고 가만히 계세요.
+  0.2 KP I'll hold your shoulders so you feel steady.  || 어깨를 잡아 드릴 테니 안정감을 느끼실 거예요.
+  0.3    Curl your back like a cat would.  || 고양이처럼 등을 둥글게 말아 보세요.
+  0.4    Try not to move, but tell me if you need to.  || 움직이지 않으려 해 보시고, 그래야 하면 말씀해 주세요.
+  0.5    I've got you — lean into my arms.  || 제가 잡고 있어요 — 제 팔에 기대세요.
+  order1: I'm going to help you into position for the spinal.
+=== 1 무균 준비 보조 | room=OR 6 role=patient acuity=routine diff=1
+  persona: {'name': 'Roy Sanders', 'ageRange': '50s', 'sub': '54y / Male', 'mood': 'anxious', 'personality': '예민하고 궁금해함', 'speakingStyle': '감각을 즉시 묻는다', 'gender': 'male'}
+  tagline: That feels cold on my back — what are you putting on me?
+  brief: 무균 준비를 진행하며 환자에게 절차를 설명하고 안심시키세요.
+  goals: ['무균 준비 절차를 환자에게 설명한다', '감각을 미리 안내해 불안을 줄인다']
+  skills: ['무균 준비', '절차 설명', '환자 소통']
+  1.0 KP I'm cleaning your back with a cold antiseptic.  || 차가운 소독제로 등을 닦고 있어요.
+  1.1 KP You'll feel cold and some pressure, but no cutting.  || 차갑고 약간 눌리는 느낌이 들 텐데, 절개는 아니에요.
+  1.2 KP Try to stay still while I prep the area.  || 부위를 준비하는 동안 가만히 계셔 보세요.
+  1.3    This antiseptic will feel cold on your skin.  || 이 소독제는 피부에 차갑게 느껴질 거예요.
+  1.4    I need you to hold still while I clean the area.  || 부위를 닦는 동안 가만히 계셔 주셔야 해요.
+  order1: I'm cleaning your back with a cold antiseptic.
+=== 2 블록 레벨 확인 | room=OR 6 role=patient acuity=routine diff=1
+  persona: {'name': 'Brenda Pace', 'ageRange': '50s', 'sub': '51y / Female', 'mood': 'anxious', 'personality': '협조적이지만 긴장함', 'speakingStyle': '감각을 자세히 설명한다', 'gender': 'female'}
+  tagline: It feels cold up to about my belly button — is that where it's supposed to be?
+  brief: 감각 레벨을 확인하며 환자와 소통하세요.
+  goals: ['냉감 검사로 블록 감각 레벨을 확인한다', '좌우 대칭과 레벨을 환자와 함께 점검한다']
+  skills: ['감각 레벨 확인', '냉감 검사', '환자 소통']
+  2.0 KP Tell me where the cold feels different as I move up.  || 제가 위로 올라가면서 차가운 느낌이 달라지는 곳을 말씀해 주세요.
+  2.1 KP Can you feel this the same on both sides?  || 양쪽에서 이게 똑같이 느껴지시나요?
+  2.2 KP That level looks just right for your surgery.  || 그 레벨이 수술에 딱 맞아 보이네요.
+  2.3    Let me know if you feel anything sharp instead of cold.  || 차가운 대신 날카로운 느낌이 들면 알려 주세요.
+  2.4    We're checking both sides so the block feels even.  || 마취가 고르게 되도록 양쪽을 확인하고 있어요.
+  order1: I'm going to check how far the numbness goes.
+=== 3 시술 중 활력 감시 | room=OR 6 role=patient acuity=routine diff=1
+  persona: {'name': 'Alan Whitfield', 'ageRange': '60s', 'sub': '62y / Male', 'mood': 'worried', 'personality': '기계 소리에 민감함', 'speakingStyle': '걱정스레 묻는다', 'gender': 'male'}
+  tagline: The machine keeps beeping — is something wrong with me?
+  brief: 시술 중 활력징후를 감시하며 환자를 안심시키세요.
+  goals: ['활력징후를 감시하며 이상을 조기에 파악한다', '모니터 소리를 설명해 불안을 줄인다']
+  skills: ['활력 감시', '기계 설명', '환자 안심']
+  3.0 KP The beeping is just the monitor tracking your numbers.  || 삐 소리는 모니터가 수치를 추적하는 것뿐이에요.
+  3.1 KP Your blood pressure and heart rate look good.  || 혈압과 심박수가 좋아 보여요.
+  3.2 KP I'm watching everything closely the whole time.  || 내내 모든 걸 자세히 지켜보고 있어요.
+  3.3    That beeping sound just means the monitor is working.  || 그 삐 소리는 모니터가 작동하고 있다는 뜻일 뿐이에요.
+  3.4    Your numbers still look good right now.  || 수치는 지금도 계속 좋아 보여요.
+  order1: I know the beeping can be startling.
+=== 4 환자 안심 소통 | room=OR 6 role=patient acuity=routine diff=1
+  persona: {'name': 'Melissa Grant', 'ageRange': '30s', 'sub': '36y / Female', 'mood': 'anxious', 'personality': '처음이라 긴장함', 'speakingStyle': '솔직히 불안을 말한다', 'gender': 'female'}
+  tagline: I've never been awake for surgery before — I'm really nervous about this.
+  brief: 척추마취로 깨어 있는 환자를 안심시키세요.
+  goals: ['깨어 있는 수술에 대한 불안을 정서적으로 지지한다', '통증 없이 진행됨을 설명하고 곁을 지킨다']
+  skills: ['환자 안심', '절차 안내', '정서 지지']
+  4.0 KP It's normal to feel nervous being awake for this.  || 이걸 위해 깨어 있으면서 긴장되는 건 정상이에요.
+  4.1 KP You won't feel pain, just some pressure at times.  || 통증은 없고, 가끔 눌리는 느낌만 있을 거예요.
+  4.2 KP I'll be right here talking you through it.  || 제가 바로 여기서 계속 말씀드리며 함께할게요.
+  4.3    It's normal to feel a little scared right now.  || 지금 조금 무서운 건 정상이에요.
+  4.4    I'll talk you through every step.  || 모든 단계를 말씀드리며 함께할게요.
+  order1: It's normal to feel nervous being awake for this.
+=== 5 국소마취제 확인 | room=OR 6 role=colleague acuity=routine diff=1
+  persona: {'name': 'Dr. Julia Novak', 'ageRange': '40s', 'sub': '마취과 의사', 'mood': 'neutral', 'personality': '원칙적이고 정확함', 'speakingStyle': '항목을 소리내어 확인한다', 'gender': 'female'}
+  tagline: Let's confirm the local — bupivacaine 0.5 percent, right dose and expiration?
+  brief: 국소마취제 종류와 용량을 팀과 확인하세요.
+  goals: ['국소마취제 종류·농도·용량을 이중 확인한다', '유효기간을 함께 점검한다']
+  skills: ['약물 확인', 'two-check', '팀 소통']
+  5.0 KP Can we confirm the drug, concentration, and dose?  || 약물과 농도, 용량을 확인할까요?
+  5.1 KP Bupivacaine 0.5 percent — is that what's drawn up?  || 부피바카인 0.5퍼센트 — 준비된 게 맞나요?
+  5.2 KP Let's double-check the expiration together.  || 유효기간을 함께 다시 확인합시다.
+  5.3    The dose and concentration match what's ordered.  || 용량과 농도가 처방과 일치해요.
+  5.4    Let's confirm the expiration date before we draw it up.  || 준비하기 전에 유효기간을 확인합시다.
+  order1: Can we confirm the drug, concentration, and dose?
+=== 6 블록 레벨 상승 감시 | room=OR 6 role=patient acuity=urgent diff=2
+  persona: {'name': 'Gary Lambert', 'ageRange': '50s', 'sub': '57y / Male', 'mood': 'anxious', 'personality': '변화에 예민함', 'speakingStyle': '증상을 즉시 알린다', 'gender': 'male'}
+  tagline: My chest feels a little tight now, and the numbness seems to be creeping up.
+  brief: 블록 레벨이 상승하는지 감시하고 환자를 사정하세요.
+  goals: ['블록 레벨 상승 징후를 감시한다', '호흡 변화를 사정하고 팀에 보고한다']
+  skills: ['level 상승 감시', '호흡 사정', '환자 소통']
+  6.0 KP Tell me if the numbness is moving up your chest.  || 감각 없는 느낌이 가슴 쪽으로 올라오면 말씀해 주세요.
+  6.1 KP Take a slow, easy breath for me — how does that feel?  || 천천히 편하게 숨을 쉬어 보세요 — 어떤 느낌이세요?
+  6.2 KP I'm letting anesthesia know right away.  || 마취과에 바로 알리고 있어요.
+  6.3    Let me know the moment it feels different.  || 느낌이 달라지는 순간 바로 알려 주세요.
+  6.4    I'll check your breathing and tell the team.  || 호흡을 확인하고 팀에 알릴게요.
+  order1: Take a slow, easy breath for me — how does that feel?
+=== 7 교감차단 저혈압·서맥 | room=OR 6 role=colleague acuity=urgent diff=2
+  persona: {'name': 'Dr. Paul Vega', 'ageRange': '40s', 'sub': '마취과 의사', 'mood': 'neutral', 'personality': '침착하고 빠름', 'speakingStyle': '약물을 지시한다', 'gender': 'male'}
+  tagline: Her pressure and heart rate are both dropping — classic sympathetic block; let's treat it.
+  brief: 교감신경 차단에 따른 저혈압과 서맥에 대응하세요.
+  goals: ['교감차단성 저혈압·서맥을 인지한다', '수액과 승압제·atropine를 준비해 대응한다']
+  skills: ['저혈압·서맥 대응', '약물 준비', '팀 협조']
+  7.0 KP Her pressure and heart rate are both falling.  || 혈압과 심박수가 둘 다 떨어지고 있어요.
+  7.1 KP Let's give fluids and have ephedrine ready.  || 수액을 주고 에페드린을 준비해 둡시다.
+  7.2 KP I'll grab atropine in case the rate keeps dropping.  || 맥박수가 계속 떨어지면 대비해 아트로핀을 챙길게요.
+  7.3    Both her pressure and rate keep falling.  || 혈압과 맥박수가 둘 다 계속 떨어지고 있어요.
+  7.4    I'm giving fluids now and keeping ephedrine ready.  || 지금 수액을 주면서 에페드린도 준비해 두고 있어요.
+  order1: Her pressure and heart rate are both falling.
+=== 8 부위마취 실패 보완 | room=OR 6 role=patient acuity=urgent diff=2
+  persona: {'name': 'Cynthia Ross', 'ageRange': '40s', 'sub': '45y / Female', 'mood': 'anxious', 'personality': '통증에 민감하고 불안함', 'speakingStyle': '통증을 분명히 호소한다', 'gender': 'female'}
+  tagline: I can still feel sharp pain right there — the numbing didn't really work for me.
+  brief: 부위마취가 충분치 않은 환자를 사정하고 보완 계획을 안내하세요.
+  goals: ['마취 실패 부위와 통증을 사정한다', '팀에 보고해 보완 계획을 안내한다']
+  skills: ['block 실패 사정', '통증 확인', '대안 설명']
+  8.0 KP Show me exactly where you still feel sharp pain.  || 아직 날카롭게 아픈 곳을 정확히 보여 주세요.
+  8.1 KP You shouldn't feel anything sharp — thank you for telling me.  || 날카로운 느낌은 없어야 해요 — 말씀해 주셔서 감사해요.
+  8.2 KP I'll let anesthesia know so we can add more coverage.  || 마취과에 알려서 마취 범위를 더 넓힐게요.
+  8.3    Point to exactly where it still hurts.  || 아직 아픈 곳을 정확히 가리켜 주세요.
+  8.4    Thank you for telling me — I'll add more coverage now.  || 말씀해 주셔서 감사해요 — 지금 마취 범위를 더 넓힐게요.
+  order1: Show me exactly where you still feel sharp pain.
+=== 9 이상 감각 신경 자극 | room=OR 6 role=patient acuity=urgent diff=2
+  persona: {'name': 'Derek Hollis', 'ageRange': '30s', 'sub': '38y / Male', 'mood': 'anxious', 'personality': '예민하고 불안함', 'speakingStyle': '즉각 반응한다', 'gender': 'male'}
+  tagline: I felt a sharp zing shoot down my leg just now — is that normal?
+  brief: 시술 중 이상 감각을 호소하는 환자를 사정하세요.
+  goals: ['이상 감각의 위치와 양상을 사정한다', '신경 자극 가능성을 즉시 팀에 보고한다']
+  skills: ['paresthesia 사정', '신경 자극 인지', '즉시 보고']
+  9.0 KP Tell me right away if you feel any shooting or electric feeling.  || 찌릿하거나 전기가 흐르는 느낌이 들면 바로 말씀해 주세요.
+  9.1 KP Which leg, and how far down did it go?  || 어느 다리이고, 얼마나 아래까지 내려갔나요?
+  9.2 KP I'm letting the anesthesiologist know immediately.  || 마취과 의사에게 즉시 알리고 있어요.
+  9.3    Tell me which leg it's in.  || 어느 다리인지 말씀해 주세요.
+  9.4    I'll go let anesthesia know right away.  || 지금 바로 마취과에 알리러 갈게요.
+  order1: Which leg, and how far down did it go?
+=== 10 배뇨 지연 감시 | room=PACU role=patient acuity=routine diff=2
+  persona: {'name': 'Helen Mercer', 'ageRange': '60s', 'sub': '63y / Female', 'mood': 'worried', 'personality': '참을성 있지만 불편해함', 'speakingStyle': '조심스레 호소한다', 'gender': 'female'}
+  tagline: It's been hours and I still can't pee — my lower belly feels really full.
+  brief: 척추마취 후 요저류를 감시하고 환자를 사정하세요.
+  goals: ['요저류 징후를 사정한다', '방광 스캔과 필요 시 도뇨를 안내한다']
+  skills: ['요저류 감시', '방광 사정', '환자 안내']
+  10.0 KP It can be hard to void for a while after a spinal.  || 척추마취 후에는 한동안 배뇨가 어려울 수 있어요.
+  10.1 KP Let me check your bladder with a quick scan.  || 빠른 스캔으로 방광을 확인해 볼게요.
+  10.2 KP We can help empty it if it's too full.  || 너무 가득 차면 비우도록 도와드릴 수 있어요.
+  10.3    It's normal to feel full after a spinal.  || 척추마취 후에 가득 찬 느낌이 드는 건 정상이에요.
+  10.4    Let's scan your bladder and see how full it is.  || 방광을 스캔해서 얼마나 찼는지 봅시다.
+  order1: It can be hard to void for a while after a spinal.
+=== 11 항응고 척추혈종 위험 | room=OR 6 role=colleague acuity=urgent diff=2
+  persona: {'name': 'Dr. Sofia Marin', 'ageRange': '40s', 'sub': '마취과 의사', 'mood': 'neutral', 'personality': '안전 지침에 철저함', 'speakingStyle': '근거를 확인한다', 'gender': 'female'}
+  tagline: She's on a DOAC — before any neuraxial block, we need to confirm the timing for hematoma risk.
+  brief: 항응고 환자의 척추혈종 위험을 선별하고 팀과 확인하세요.
+  goals: ['항응고제 마지막 투여 시각을 확인한다', '척추혈종 위험을 선별해 팀과 안전 간격을 확인한다']
+  skills: ['혈종 위험 선별', '항응고 시각 확인', '팀 확인']
+  11.0 KP When did she last take her anticoagulant?  || 마지막으로 항응고제를 언제 복용했나요?
+  11.1 KP Neuraxial anesthesia raises the risk of spinal hematoma.  || 신경축 마취는 척추혈종 위험을 높입니다.
+  11.2 KP Let's confirm the safe interval before proceeding.  || 진행하기 전에 안전한 간격을 확인합시다.
+  11.3    The risk of hematoma is higher with anticoagulants.  || 항응고제를 쓰면 혈종 위험이 더 높아집니다.
+  11.4    Let's confirm when the anticoagulant was last given.  || 항응고제가 마지막으로 언제 투여됐는지 확인합시다.
+  order1: She's on an anticoagulant, so timing matters here.
+=== 12 두통 예방 소통 | room=OR 6 role=patient acuity=routine diff=2
+  persona: {'name': 'Tara Nguyen', 'ageRange': '30s', 'sub': '32y / Female', 'mood': 'worried', 'personality': '정보를 찾아보고 걱정함', 'speakingStyle': '사례를 들며 묻는다', 'gender': 'female'}
+  tagline: My friend got a terrible headache after her spinal — will that happen to me?
+  brief: 척추마취 후 두통 예방과 대처를 환자에게 설명하세요.
+  goals: ['PDPH 가능성과 특징을 환자에게 설명한다', '증상 발생 시 알리도록 안내한다']
+  skills: ['PDPH 설명', '예방 안내', '환자 안심']
+  12.0 KP Post-spinal headaches are uncommon but can happen.  || 척추마취 후 두통은 흔치 않지만 생길 수 있어요.
+  12.1 KP Tell us if you get a headache that's worse when you sit up.  || 앉으면 더 심해지는 두통이 생기면 알려 주세요.
+  12.2 KP Staying hydrated and resting can help.  || 수분을 충분히 섭취하고 쉬는 게 도움이 돼요.
+  12.3    It's uncommon, but let us know if it happens.  || 흔치는 않지만, 생기면 저희에게 알려 주세요.
+  12.4    Sitting up can make the headache worse.  || 앉아 있으면 두통이 더 심해질 수 있어요.
+  order1: Many people worry about a headache after a spinal.
+=== 13 진정 병용 감시 | room=OR 6 role=patient acuity=routine diff=2
+  persona: {'name': 'Louis Barrett', 'ageRange': '50s', 'sub': '56y / Male', 'mood': 'neutral', 'personality': '나른하고 편안함', 'speakingStyle': '느릿하게 말한다', 'gender': 'male'}
+  tagline: I feel really drowsy now... is it okay if I just drift off a little?
+  brief: 진정을 병용한 환자의 의식과 호흡을 감시하세요.
+  goals: ['진정 중 의식 수준과 호흡을 감시한다', '환자를 안심시키며 반응을 확인한다']
+  skills: ['진정 감시', '호흡 사정', '환자 소통']
+  13.0 KP It's okay to feel sleepy — I'm watching your breathing.  || 졸린 건 괜찮아요 — 호흡을 지켜보고 있어요.
+  13.1 KP Take a nice deep breath for me now and then.  || 가끔씩 편하고 깊게 숨을 쉬어 보세요.
+  13.2 KP I'll wake you gently if I need you.  || 필요하면 부드럽게 깨워 드릴게요.
+  13.3    It's okay if you drift off a little.  || 살짝 잠드셔도 괜찮아요.
+  13.4    I'm watching your breathing closely while you rest.  || 쉬시는 동안 호흡을 자세히 지켜보고 있어요.
+  order1: You may feel sleepy, and that's okay.
+=== 14 말초신경블록 부위 확인 | room=OR 6 role=patient acuity=routine diff=2
+  persona: {'name': 'George Pratt', 'ageRange': '60s', 'sub': '64y / Male', 'mood': 'worried', 'personality': '정확성을 중시함', 'speakingStyle': '확인차 되묻는다', 'gender': 'male'}
+  tagline: You're numbing my right shoulder for the surgery, correct?
+  brief: 말초신경블록 시행 전 시술 부위를 환자와 확인하세요.
+  goals: ['블록 시행 부위를 환자와 함께 확인한다', '수술 부위와 일치하는지 팀과 재확인한다']
+  skills: ['부위 확인', 'time-out', '환자 참여']
+  14.0 KP Let's confirm together — which side are we blocking?  || 다 같이 확인합시다 — 어느 쪽을 블록하나요?
+  14.1 KP The right shoulder, matching your surgical site?  || 오른쪽 어깨, 수술 부위와 일치하나요?
+  14.2 KP I'll mark it and verify with the team.  || 표시하고 팀과 함께 대조할게요.
+  14.3    Let's verify the surgical site matches the mark.  || 수술 부위가 표시와 일치하는지 대조합시다.
+  14.4    Which side and site are we confirming together?  || 어느 쪽과 부위를 함께 확인할까요?
+  order1: Let's confirm together — which side are we blocking?
+=== 15 전척수마취 호흡마비 | room=OR 6 role=colleague acuity=critical diff=3
+  persona: {'name': 'Dr. Tom Rhodes', 'ageRange': '50s', 'sub': '마취과 의사', 'mood': 'panic', 'personality': '위기 대응에 능함', 'speakingStyle': '급하지만 명확히 지시한다', 'gender': 'male'}
+  tagline: The block's gone way too high — she can't breathe well and her pressure's crashing.
+  brief: 전척수마취로 호흡마비가 온 환자에게 응급 대응하세요.
+  goals: ['전척수마취에 따른 호흡마비를 인지한다', '기도·호흡 지원과 순환 유지를 협조한다']
+  skills: ['high spinal 인지', '기도·호흡 지원', '응급 협조']
+  15.0 KP The block level is too high — she's struggling to breathe.  || 블록 레벨이 너무 높아요 — 호흡하기 힘들어하고 있어요.
+  15.1 KP Let's support her airway and get ready to bag her.  || 기도를 지지하고 백 마스크 준비를 합시다.
+  15.2 KP Push fluids and pressors — I'll call for help.  || 수액과 승압제를 투여하고 — 도움을 요청할게요.
+  15.3    Her breathing is struggling — the block went too high.  || 호흡이 힘겨워요 — 블록이 너무 높이 올라갔어요.
+  15.4    Let's support her airway while we push fluids.  || 수액을 투여하는 동안 기도를 지지합시다.
+  order1: The block level is too high — she's struggling to breathe.
+=== 16 국소마취제 전신독성 | room=OR 6 role=colleague acuity=critical diff=3
+  persona: {'name': 'Dr. Angela Storm', 'ageRange': '40s', 'sub': '마취과 의사', 'mood': 'neutral', 'personality': '위기에 단호함', 'speakingStyle': '프로토콜을 지시한다', 'gender': 'female'}
+  tagline: She's got ringing in her ears and twitching — I think this is local anesthetic toxicity.
+  brief: 국소마취제 전신독성(LAST)을 인지하고 응급 대응하세요.
+  goals: ['LAST의 초기 징후를 신속히 인지한다', '주입 중단과 lipid emulsion 준비를 협조한다']
+  skills: ['LAST 인지', 'lipid emulsion 준비', '응급 협조']
+  16.0 KP She has tinnitus and muscle twitching — I'm worried about LAST.  || 이명과 근육 씰룩거림이 있어요 — LAST가 걱정돼요.
+  16.1 KP Let's stop the injection and get the lipid emulsion.  || 주입을 멈추고 지질 유제를 가져옵시다.
+  16.2 KP Call for help and prepare for possible seizures.  || 도움을 요청하고 경련에 대비합시다.
+  16.3    I'm worried this could be LAST from the local.  || 국소마취제 때문에 LAST일 수도 있어 걱정돼요.
+  16.4    Let's stop and prepare the lipid emulsion now.  || 지금 멈추고 지질 유제를 준비합시다.
+  order1: She has tinnitus and muscle twitching — I'm worried about LAST.
+=== 17 급성 서맥 심정지 위험 | room=OR 6 role=colleague acuity=critical diff=3
+  persona: {'name': 'Dr. Brian Alcott', 'ageRange': '50s', 'sub': '마취과 의사', 'mood': 'panic', 'personality': '신속하고 결단력 있음', 'speakingStyle': '짧게 지시한다', 'gender': 'male'}
+  tagline: Her heart rate just dropped into the 30s — grab atropine, we can't let this stall.
+  brief: 급성 서맥으로 심정지 위험이 있는 환자에게 대응하세요.
+  goals: ['급성 서맥을 심정지 위험으로 인지한다', 'atropine 투여와 응급 장비를 신속히 준비한다']
+  skills: ['서맥 위기 대응', 'atropine 준비', '응급 호출']
+  17.0 KP Her heart rate is in the 30s and dropping.  || 심박수가 30대로 떨어지고 있어요.
+  17.1 KP Let's give atropine now and get the crash cart.  || 지금 아트로핀을 주고 크래시 카트를 가져옵시다.
+  17.2 KP Be ready for pacing if she doesn't respond.  || 반응이 없으면 페이싱에 대비해 두세요.
+  17.3    Her rate keeps dropping into the 30s.  || 맥박수가 계속 30대로 떨어지고 있어요.
+  17.4    Get the crash cart ready in case she doesn't respond.  || 반응이 없을 경우를 대비해 크래시 카트를 준비해 두세요.
+  order1: Her heart rate is in the 30s and dropping.
+=== 18 척추혈종 신경 악화 | room=PACU role=patient acuity=critical diff=3
+  persona: {'name': 'Susan Blythe', 'ageRange': '50s', 'sub': '53y / Female', 'mood': 'panic', 'personality': '두려움에 다급함', 'speakingStyle': '증상 악화를 호소한다', 'gender': 'female'}
+  tagline: The numbness in my legs is getting worse and my back is really hurting now.
+  brief: 척추혈종이 의심되는 신경 악화 환자를 사정하고 긴급 보고하세요.
+  goals: ['진행하는 신경 악화와 등 통증을 사정한다', '척추혈종을 의심해 즉시 팀에 보고한다']
+  skills: ['신경 악화 사정', '혈종 의심 인지', '긴급 보고']
+  18.0 KP Tell me if the weakness is getting worse or spreading.  || 힘 빠짐이 심해지거나 퍼지면 말씀해 주세요.
+  18.1 KP Can you still move your toes and feel me touch here?  || 아직 발가락을 움직이고 여기 만지는 걸 느끼실 수 있나요?
+  18.2 KP I'm calling anesthesia right now — this needs quick attention.  || 지금 바로 마취과에 알리고 있어요 — 빠른 조치가 필요해요.
+  18.3    Tell me if you can still feel your toes.  || 발가락을 아직 느끼실 수 있는지 말씀해 주세요.
+  18.4    This needs quick attention — I'm calling anesthesia now.  || 빠른 조치가 필요해요 — 지금 마취과에 알리고 있어요.
+  order1: Can you still move your toes and feel me touch here?
+=== 19 경련 발생 대응 | room=OR 6 role=colleague acuity=critical diff=3
+  persona: {'name': 'Dr. Nina Patel', 'ageRange': '40s', 'sub': '마취과 의사', 'mood': 'panic', 'personality': '집중력 강함', 'speakingStyle': '지시가 명확하다', 'gender': 'female'}
+  tagline: He's seizing — protect his head and get suction and airway ready now.
+  brief: 경련이 발생한 환자에게 응급 처치를 시행하세요.
+  goals: ['경련 발생을 즉시 인지하고 기도를 보호한다', '항경련제 준비와 응급 협조를 시행한다']
+  skills: ['경련 처치', '기도 보호', '응급 협조']
+  19.0 KP He's seizing — let's protect his head and airway.  || 경련이 왔어요 — 머리와 기도를 보호합시다.
+  19.1 KP Get suction and oxygen ready.  || 흡인기와 산소를 준비해 주세요.
+  19.2 KP I'll draw up a benzodiazepine — call for help.  || 벤조디아제핀을 준비할게요 — 도움을 요청해 주세요.
+  19.3    Protect his head while he's seizing.  || 경련이 있는 동안 머리를 보호하세요.
+  19.4    Let's get oxygen and suction ready right away.  || 산소와 흡인기를 바로 준비합시다.
+  order1: He's seizing — let's protect his head and airway.
+=== 20 블록 실패 전신마취 전환 | room=OR 6 role=patient acuity=urgent diff=3
+  persona: {'name': 'Kevin Ashford', 'ageRange': '40s', 'sub': '41y / Male', 'mood': 'anxious', 'personality': '갑작스러운 변화에 당황함', 'speakingStyle': '상황을 확인하려 한다', 'gender': 'male'}
+  tagline: So the spinal isn't working — does that mean you'll put me all the way to sleep now?
+  brief: 부위마취 실패로 전신마취 전환이 필요한 환자에게 설명하세요.
+  goals: ['부위마취 실패와 전신마취 전환의 이유를 설명한다', '환자를 안심시키고 전환에 동의를 확인한다']
+  skills: ['GA 전환 설명', '동의 확인', '환자 안심']
+  20.0 KP The spinal didn't give us enough coverage.  || 척추마취로는 충분한 범위를 주지 못했어요.
+  20.1 KP For your comfort and safety, we'll switch to general anesthesia.  || 편안함과 안전을 위해 전신마취로 전환하겠습니다.
+  20.2 KP You'll be fully asleep and won't feel anything.  || 완전히 잠드셔서 아무것도 느끼지 않으실 거예요.
+  20.3    We'll switch to general anesthesia for your safety.  || 안전을 위해 전신마취로 전환하겠습니다.
+  20.4    You won't feel anything once you're fully asleep.  || 완전히 잠드시면 아무것도 느끼지 않으실 거예요.
+  order1: The spinal didn't give us enough coverage.

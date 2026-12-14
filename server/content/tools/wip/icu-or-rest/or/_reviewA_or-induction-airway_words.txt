@@ -1,0 +1,516 @@
+w-sticker | sticker | 스티커 | tag=모니터링 | icon=bandage | dEn=['stacker', 'stapler'] | dKo=['소독솜', '붕대'] | chips=stick+er | decoy=['stack']
+    cue: 몸에 붙여 두고 전선을 이어 쓰는 작은 일회용 전극 조각
+    ex: These stickers let us watch your heart and breathing. / 이 스티커들로 심장박동과 호흡을 지켜볼 거예요.
+w-watch | watch | 지켜보다 | tag=모니터링 | icon=monitor | dEn=['wash', 'match'] | dKo=['맡기다', '건네다'] | chips=watch | decoy=['wash']
+    cue: 화면이나 환자 상태에서 눈을 떼지 않고 살필 때
+    ex: These stickers let us watch your heart and breathing. / 이 스티커들로 심장박동과 호흡을 지켜볼 거예요.
+w-heart | heart | 심장 | tag=모니터링 | icon=monitor | dEn=['heard', 'hearth'] | dKo=['폐', '간'] | chips=heart | decoy=['hear']
+    cue: 모니터에 박동이 그려지는 가슴속 장기
+    ex: These stickers let us watch your heart and breathing. / 이 스티커들로 심장박동과 호흡을 지켜볼 거예요.
+w-breathe | breathe | 숨쉬다 | tag=환자 안내 | icon=stetho | dEn=['bathe', 'breadth'] | dKo=['삼키다', '기침하다'] | chips=breathe | decoy=['breath']
+    cue: 공기를 들이마시고 내쉴 때 쓰는 동사
+    ex: You're breathing perfectly — keep it steady. / 숨을 아주 잘 쉬고 계세요 — 그대로 안정적으로 계속하세요.
+w-cuff | cuff | 커프 | tag=모니터링 | icon=board | dEn=['cough', 'buff'] | dKo=['커버', '클립'] | chips=cuff | decoy=['cuf']
+    cue: 팔에 감아 공기를 넣는 띠, 또 튜브 끝에서 부풀어 기도를 막아 주는 작은 주머니
+    ex: The cuff on your arm will squeeze now and then. / 팔에 있는 커프가 가끔 조여올 거예요.
+w-arm | arm | 팔 | tag=모니터링 | icon=bandage | dEn=['alarm', 'farm'] | dKo=['다리', '어깨'] | chips=arm | decoy=['harm']
+    cue: 혈압 커프를 감는 곳, 어깨와 손목 사이
+    ex: The cuff on your arm will squeeze now and then. / 팔에 있는 커프가 가끔 조여올 거예요.
+w-squeeze | squeeze | 조이다 | tag=환자 안내 | icon=board | dEn=['sneeze', 'freeze'] | dKo=['풀다', '떼다'] | chips=squeeze | decoy=['sneeze']
+    cue: 커프가 부풀면서 팔을 꽉 눌러 오는 느낌을 설명할 때
+    ex: The cuff on your arm will squeeze now and then. / 팔에 있는 커프가 가끔 조여올 거예요.
+w-routine | routine | 일상적인 | tag=환자 안내 | icon=check | dEn=['ritual', 'routing'] | dKo=['예외적인', '긴급한'] | chips=rou+tine | decoy=['tune']
+    cue: 특별한 일이 아니라 늘 하는 정해진 절차라고 안심시킬 때
+    ex: You're doing great — this is all routine. / 잘하고 계세요 — 다 정해진 순서예요.
+w-oxygen | oxygen | 산소 | tag=모니터링 | icon=lab | dEn=['oxide', 'hydrogen'] | dKo=['질소', '수소'] | chips=ox+y+gen | decoy=['hy']
+    cue: 숨 쉬는 공기 중에서 몸이 꼭 필요로 하는 기체
+    ex: This builds up your oxygen before we start. / 시작하기 전에 이게 산소를 채워 줘요.
+w-relax | relax | 긴장을 풀다 | tag=환자 안내 | icon=me | dEn=['relay', 'relapse'] | dKo=['긴장하다', '집중하다'] | chips=re+lax | decoy=['lag']
+    cue: 몸과 마음의 힘을 빼 달라고 환자에게 부탁할 때
+    ex: Just relax for me while I get everything connected. / 제가 다 연결하는 동안 긴장을 풀고 계세요.
+w-check | check | 확인하다 | tag=준비·확인 | icon=check | dEn=['chuck', 'cheek'] | dKo=['기록하다', '보류하다'] | chips=check | decoy=['chick']
+    cue: 이상이 없는지 직접 살펴볼 때
+    ex: The laryngoscope and tube are ready and checked. / 후두경과 튜브는 준비되고 확인됐어요.
+w-finger | finger | 손가락 | tag=모니터링 | icon=hospital | dEn=['singer', 'fringe'] | dKo=['손목', '손바닥'] | chips=fin+ger | decoy=['fan']
+    cue: 산소포화도 클립을 끼우는 손끝 쪽 부위
+    ex: I'm putting a clip on your finger to check your oxygen. / 산소 농도를 확인하려고 손가락에 클립을 끼울게요.
+w-slow | slow | 느린 | tag=환자 안내 | icon=board | dEn=['slot', 'slap'] | dKo=['가벼운', '짧은'] | chips=slow | decoy=['slew']
+    cue: 서두르지 말고 천천히 하라고 안내할 때
+    ex: Take slow, deep breaths through the mask. / 마스크로 천천히 깊게 숨을 쉬세요.
+w-deep | deep | 깊은 | tag=환자 안내 | icon=board | dEn=['deck', 'steep'] | dKo=['얕은', '높은'] | chips=deep | decoy=['deer']
+    cue: 숨을 가슴 안쪽 끝까지 가득 채울 때
+    ex: Take slow, deep breaths through the mask. / 마스크로 천천히 깊게 숨을 쉬세요.
+w-mask | mask | 마스크 | tag=마스크·환기 | icon=shield | dEn=['task', 'mast'] | dKo=['장갑', '모자'] | chips=mask | decoy=['task']
+    cue: 코와 입을 덮어 산소를 전해 주는 둥근 기구
+    ex: Take slow, deep breaths through the mask. / 마스크로 천천히 깊게 숨을 쉬세요.
+w-start | start | 시작하다 | tag=상태·표현 | icon=gear | dEn=['stare', 'stir'] | dKo=['끝내다', '멈추다'] | chips=start | decoy=['stir']
+    cue: 이제부터 일을 시작할 때 쓰는 동사
+    ex: This builds up your oxygen before we start. / 시작하기 전에 이게 산소를 채워 줘요.
+w-steady | steady | 안정적인 | tag=상태·표현 | icon=check | dEn=['study', 'steamy'] | dKo=['불규칙한', '느슨한'] | chips=stead+y | decoy=['steam']
+    cue: 흔들리거나 들쭉날쭉하지 않고 고르게 이어질 때
+    ex: You're breathing perfectly — keep it steady. / 숨을 아주 잘 쉬고 계세요 — 그대로 안정적으로 계속하세요.
+w-sleepy | sleepy | 졸린 | tag=환자 안내 | icon=board | dEn=['speedy', 'sloppy'] | dKo=['어지러운', '메스꺼운'] | chips=sleep+y | decoy=['sheep']
+    cue: 곧 잠들 것 같은 나른한 느낌을 설명할 때
+    ex: You'll start to feel sleepy in just a minute. / 곧 졸린 느낌이 시작될 거예요.
+w-wakeup | wake up | 깨어나다 | tag=환자 안내 | icon=board | dEn=['make up', 'wrap up'] | dKo=['잠들다', '쓰러지다'] | chips=wake|up | decoy=['wait']
+    cue: 마취나 잠에서 의식이 돌아올 때
+    ex: When you wake up, it will all be over. / 깨어나시면 다 끝나 있을 거예요.
+w-stay | stay | 곁에 있다 | tag=환자 안내 | icon=me | dEn=['stray', 'stand'] | dKo=['떠나다', '돌아가다'] | chips=stay | decoy=['stray']
+    cue: 자리를 뜨지 않고 환자 가까이에 머무를 때
+    ex: I'll stay right here with you until you're asleep. / 잠드실 때까지 바로 여기 옆에 있을게요.
+w-asleep | asleep | 잠든 | tag=환자 안내 | icon=board | dEn=['awake', 'asset'] | dKo=['깨어 있는', '쓰러진'] | chips=a+sleep | decoy=['slip']
+    cue: 의식 없이 푹 잠들어 있는 상태
+    ex: I'll stay right here with you until you're asleep. / 잠드실 때까지 바로 여기 옆에 있을게요.
+w-laryngoscope | laryngoscope | 후두경 | tag=기도 기구 | icon=gear | dEn=['laryngitis', 'endoscope'] | dKo=['기관지경', '청진기'] | chips=la+ryn+go+scope | decoy=['lary']
+    cue: 입을 열어 후두를 들여다보도록 쓰는 손잡이 달린 기구
+    ex: The laryngoscope and tube are ready and checked. / 후두경과 튜브는 준비되고 확인됐어요.
+w-tube | tube | 튜브 | tag=기도 기구 | icon=board | dEn=['tune', 'tote'] | dKo=['밴드', '필터'] | chips=tube | decoy=['tub']
+    cue: 기도에 넣어 숨길을 확보하는 가는 관
+    ex: The laryngoscope and tube are ready and checked. / 후두경과 튜브는 준비되고 확인됐어요.
+w-ready | ready | 준비된 | tag=준비·확인 | icon=check | dEn=['reedy', 'rowdy'] | dKo=['미완성의', '사용된'] | chips=read+y | decoy=['real']
+    cue: 바로 쓸 수 있게 갖춰져 있을 때
+    ex: The laryngoscope and tube are ready and checked. / 후두경과 튜브는 준비되고 확인됐어요.
+w-size | size | 크기 | tag=기도 기구 | icon=board | dEn=['seize', 'sine'] | dKo=['무게', '색상'] | chips=size | decoy=['seize']
+    cue: 맞는 규격을 고를 때 기준이 되는 치수
+    ex: Which tube size and blade would you like? / 튜브 사이즈와 블레이드는 어떤 걸로 하시겠어요?
+w-blade | blade | 블레이드 | tag=기도 기구 | icon=scalpel | dEn=['blame', 'glade'] | dKo=['손잡이', '전구'] | chips=blade | decoy=['blame']
+    cue: 후두경 끝에 끼워 혀를 젖히는 금속 날
+    ex: Which tube size and blade would you like? / 튜브 사이즈와 블레이드는 어떤 걸로 하시겠어요?
+w-stylet | stylet | 스타일렛 | tag=기도 기구 | icon=gear | dEn=['stiletto', 'stylus'] | dKo=['고정끈', '윤활제'] | chips=sty+let | decoy=['sly']
+    cue: 튜브 속에 넣어 모양을 잡아 주는 가는 금속 심
+    ex: Stylet and backup are within reach. / 스타일렛과 예비 물품은 손 닿는 곳에 있어요.
+w-backup | backup | 예비 | tag=준비·확인 | icon=shield | dEn=['backpack', 'backlog'] | dKo=['폐기', '주문'] | chips=back+up | decoy=['pack']
+    cue: 쓰던 것이 안 될 때 대신 쓰려고 따로 둔 것
+    ex: Stylet and backup are within reach. / 스타일렛과 예비 물품은 손 닿는 곳에 있어요.
+w-reach | reach | 손 닿는 곳 | tag=준비·확인 | icon=pushpin | dEn=['beach', 'breach'] | dKo=['시야 밖', '보관 선반'] | chips=reach | decoy=['teach']
+    cue: 팔을 뻗으면 바로 집을 수 있는 거리
+    ex: Stylet and backup are within reach. / 스타일렛과 예비 물품은 손 닿는 곳에 있어요.
+w-confirm | confirm | 맞는지 확인하다 | tag=준비·확인 | icon=check | dEn=['conform', 'confine'] | dKo=['취소하다', '반려하다'] | chips=con+firm | decoy=['form']
+    cue: 알고 있는 내용이 맞는지 한 번 더 따져 볼 때
+    ex: Let's confirm the blade size before he's asleep. / 환자분이 잠들기 전에 블레이드 사이즈를 확인해요.
+w-suction | suction | 흡인 | tag=기도 기구 | icon=gear | dEn=['section', 'suture'] | dKo=['주입', '세척'] | chips=suc+tion | decoy=['sec']
+    cue: 입안이나 기도의 분비물·토물을 빨아들이는 장치나 그 작용
+    ex: Suction is on and tested. / 흡인기는 켜져 있고 확인했어요.
+w-test | test | 검사하다 | tag=준비·확인 | icon=check | dEn=['text', 'tent'] | dKo=['교체하다', '포장하다'] | chips=test | decoy=['text']
+    cue: 제대로 작동하는지 직접 써 보며 알아볼 때
+    ex: Suction is on and tested. / 흡인기는 켜져 있고 확인했어요.
+w-yankauer | Yankauer | 얀카우어 흡인관 | tag=기도 기구 | icon=gear | dEn=['Poole', 'Frazier'] | dKo=['소변 배액관', '위 영양 튜브'] | chips=Yan+kau+er | decoy=['Yank']
+    cue: 굵고 단단한 끝으로 입안 분비물을 빨아들이는 손잡이형 관
+    ex: The Yankauer is right here within reach. / 얀카우어는 바로 손 닿는 곳에 있어요.
+w-throughout | throughout | 내내 | tag=상태·표현 | icon=board | dEn=['thorough', 'throughput'] | dKo=['잠깐', '이따가'] | chips=through+out | decoy=['though']
+    cue: 처음부터 끝날 때까지 쭉 이어서
+    ex: I'll keep it ready throughout induction. / 유도 내내 계속 준비해 둘게요.
+w-induction | induction | 마취 유도 | tag=약물·수액 | icon=monitor | dEn=['introduction', 'abduction'] | dKo=['마취 회복', '마취 유지'] | chips=in+duc+tion | decoy=['pro']
+    cue: 약을 써서 의식을 잃게 만드는 마취의 첫 단계
+    ex: I'll keep it ready throughout induction. / 유도 내내 계속 준비해 둘게요.
+w-vomit | vomit | 토하다 | tag=기도 기구 | icon=bell | dEn=['volt', 'comet'] | dKo=['기침하다', '삼키다'] | chips=vom+it | decoy=['vim']
+    cue: 위 속 내용물이 입으로 올라와 나올 때
+    ex: If he vomits, I'll have it in my hand fast. / 토하시면 빠르게 손에 쥐고 있을게요.
+w-fast | fast | 빠르게 | tag=상태·표현 | icon=board | dEn=['fist', 'fact'] | dKo=['천천히', '조심스레'] | chips=fast | decoy=['past']
+    cue: 시간을 끌지 않고 서두를 때
+    ex: If he vomits, I'll have it in my hand fast. / 토하시면 빠르게 손에 쥐고 있을게요.
+w-propofol | propofol | 프로포폴 | tag=약물·수액 | icon=pill | dEn=['propranolol', 'ketamine'] | dKo=['케타민', '로쿠로니움'] | chips=pro+po+fol | decoy=['pre']
+    cue: 정맥으로 주사해 빠르게 잠들게 하는 흰색 유도 약
+    ex: Propofol is drawn up and labeled. / 프로포폴은 준비됐고 라벨도 붙였어요.
+w-drawup | draw up | (약물을) 준비하다 | tag=약물·수액 | icon=pill | dEn=['draw out', 'throw up'] | dKo=['(약물을) 폐기하다', '(약물을) 주입하다'] | chips=draw|up | decoy=['down']
+    cue: 주사기에 약을 필요한 만큼 빨아들여 채울 때
+    ex: Propofol is drawn up and labeled. / 프로포폴은 준비됐고 라벨도 붙였어요.
+w-label | label | 라벨을 붙이다 | tag=약물·수액 | icon=pencil | dEn=['lapel', 'libel'] | dKo=['라벨을 떼다', '라벨을 읽다'] | chips=la+bel | decoy=['lab']
+    cue: 약 이름과 내용을 겉에 적어 붙여 둘 때
+    ex: Propofol is drawn up and labeled. / 프로포폴은 준비됐고 라벨도 붙였어요.
+w-readback | read back | 복창하다 | tag=약물·수액 | icon=speech | dEn=['read on', 'lead back'] | dKo=['받아 적다', '되묻다'] | chips=read|back | decoy=['lead']
+    cue: 상대가 한 말이나 약 용량을 그대로 되받아 말해 확인할 때
+    ex: Let me read back the paralytic dose to you. / 근이완제 용량을 복창해 드릴게요.
+w-paralytic | paralytic | 근이완제 | tag=약물·수액 | icon=pill | dEn=['paralysis', 'analytic'] | dKo=['진통제', '항생제'] | chips=par+a+lyt+ic | decoy=['pol']
+    cue: 근육을 움직이지 못하게 해 삽관을 돕는 약
+    ex: Let me read back the paralytic dose to you. / 근이완제 용량을 복창해 드릴게요.
+w-dose | dose | 용량 | tag=약물·수액 | icon=pill | dEn=['doze', 'dole'] | dKo=['농도', '시간'] | chips=dose | decoy=['doze']
+    cue: 한 번에 주는 약의 양
+    ex: Let me read back the paralytic dose to you. / 근이완제 용량을 복창해 드릴게요.
+w-med | med | 약 | tag=약물·수액 | icon=pill | dEn=['mad', 'mid'] | dKo=['병동', '수술'] | chips=med | decoy=['men']
+    cue: 처방과 투약 이야기에서 줄여 부르는 말
+    ex: All induction meds are checked and ready. / 유도 약물은 전부 확인됐고 준비됐어요.
+w-quiet | quiet | 조용한 | tag=상태·표현 | icon=speaker | dEn=['quite', 'quit'] | dKo=['시끄러운', '바쁜'] | chips=qui+et | decoy=['quit']
+    cue: 소리와 대화를 줄여 방 안이 고요할 때
+    ex: Let's keep the room quiet from here on. / 지금부터는 방 안을 조용히 유지해요.
+w-under | under | 마취 상태인 | tag=환자 안내 | icon=board | dEn=['until', 'upper'] | dKo=['퇴원한', '입원한'] | chips=un+der | decoy=['ow']
+    cue: 환자가 마취로 의식이 없는 상태를 이를 때
+    ex: I won't say anything about him once he's under. / 마취가 들어가면 환자분 얘기는 하지 않을게요.
+w-waveform | waveform | 파형 | tag=모니터링 | icon=monitor | dEn=['waveband', 'platform'] | dKo=['수치', '경보음'] | chips=wave+form | decoy=['save']
+    cue: 모니터 화면에 호흡마다 그려지는 곡선 모양
+    ex: I see a good end-tidal CO2 waveform. / 이산화탄소 파형이 좋게 나오고 있어요.
+w-breathsound | breath sounds | 호흡음 | tag=위치·고정 | icon=stetho | dEn=['heart sounds', 'bowel sounds'] | dKo=['심음', '장음'] | chips=breath|sounds | decoy=['bath']
+    cue: 청진기를 대면 폐 쪽에서 들리는 숨소리
+    ex: Breath sounds are equal on both sides. / 호흡음이 양쪽 다 동일하게 들려요.
+w-equal | equal | 동일한 | tag=상태·표현 | icon=check | dEn=['equip', 'equate'] | dKo=['다른', '약한'] | chips=equal | decoy=['equip']
+    cue: 양쪽의 크기나 정도가 서로 같을 때
+    ex: Breath sounds are equal on both sides. / 호흡음이 양쪽 다 동일하게 들려요.
+w-side | side | 쪽 | tag=상태·표현 | icon=compass | dEn=['sigh', 'slide'] | dKo=['가운데', '위쪽'] | chips=side | decoy=['slide']
+    cue: 몸이나 사물의 왼쪽·오른쪽 한 편
+    ex: Breath sounds are equal on both sides. / 호흡음이 양쪽 다 동일하게 들려요.
+w-secure | secure | 고정하다 | tag=위치·고정 | icon=shield | dEn=['secrete', 'seclude'] | dKo=['풀다', '교체하다'] | chips=se+cure | decoy=['sure']
+    cue: 움직이지 않도록 단단히 붙들어 매 둘 때
+    ex: Let's secure the tube at this depth. / 이 깊이에서 튜브를 고정해요.
+w-depth | depth | 깊이 | tag=위치·고정 | icon=board | dEn=['death', 'width'] | dKo=['너비', '두께'] | chips=depth | decoy=['death']
+    cue: 입술에서 튜브 끝까지처럼 표면에서 안쪽까지의 거리
+    ex: Let's secure the tube at this depth. / 이 깊이에서 튜브를 고정해요.
+w-voice | voice | 목소리 | tag=환자 안내 | icon=speaker | dEn=['choice', 'vice'] | dKo=['호흡', '표정'] | chips=voice | decoy=['vice']
+    cue: 말할 때 목에서 나는 소리
+    ex: Tube's in — let's keep our voices down now. / 튜브 들어갔어요 — 이제 목소리를 낮춰요.
+w-placement | placement | 위치 | tag=위치·고정 | icon=pushpin | dEn=['replacement', 'displacement'] | dKo=['크기', '방향'] | chips=place+ment | decoy=['plain']
+    cue: 튜브나 기구가 자리 잡은 곳이 제대로인지를 말할 때
+    ex: I'm confirming placement before we say anything else. / 다른 말 하기 전에 위치부터 확인할게요.
+w-chest | chest | 가슴 | tag=위치·고정 | icon=stetho | dEn=['chess', 'cheat'] | dKo=['배', '등'] | chips=chest | decoy=['chess']
+    cue: 갈비뼈가 둘러싼 몸통 윗부분, 숨 쉴 때 오르내리는 곳
+    ex: Chest rise looks good on both sides. / 가슴이 양쪽 다 잘 오르내려요.
+w-rise | rise | 오르다 | tag=위치·고정 | icon=board | dEn=['rinse', 'risk'] | dKo=['내려가다', '멈추다'] | chips=rise | decoy=['rinse']
+    cue: 아래에서 위로 올라갈 때
+    ex: Chest rise looks good on both sides. / 가슴이 양쪽 다 잘 오르내려요.
+w-cricoid | cricoid | 윤상연골 | tag=압박·지시 | icon=gear | dEn=['thyroid', 'cricket'] | dKo=['갑상연골', '후두개'] | chips=cri+coid | decoy=['cro']
+    cue: 목 앞쪽 갑상연골 아래에 있는 고리 모양 연골
+    ex: I'm ready to apply cricoid pressure on your cue. / 신호 주시면 윤상연골 압박을 가할 준비 됐어요.
+w-pressure | pressure | 압력 | tag=압박·지시 | icon=gear | dEn=['pleasure', 'procedure'] | dKo=['온도', '속도'] | chips=pres+sure | decoy=['pleas']
+    cue: 누르는 힘, 또는 커프 안이나 혈관 속 힘의 세기
+    ex: I'm ready to apply cricoid pressure on your cue. / 신호 주시면 윤상연골 압박을 가할 준비 됐어요.
+w-apply | apply | 가하다 | tag=압박·지시 | icon=gear | dEn=['apple', 'reply'] | dKo=['빼다', '덜다'] | chips=ap+ply | decoy=['sup']
+    cue: 힘이나 약을 어떤 자리에 대어 쓸 때
+    ex: I'm ready to apply cricoid pressure on your cue. / 신호 주시면 윤상연골 압박을 가할 준비 됐어요.
+w-cue | cue | 신호 | tag=압박·지시 | icon=bell | dEn=['queue', 'clue'] | dKo=['경보', '허락'] | chips=cue | decoy=['queue']
+    cue: 마취과 의사가 행동을 시작하라고 알리는 말이나 몸짓
+    ex: I'm ready to apply cricoid pressure on your cue. / 신호 주시면 윤상연골 압박을 가할 준비 됐어요.
+w-hold | hold | 유지하다 | tag=압박·지시 | icon=gear | dEn=['hole', 'hood'] | dKo=['늦추다', '올리다'] | chips=hold | decoy=['hole']
+    cue: 자세나 힘을 놓지 않고 그대로 이어 갈 때
+    ex: I'll hold steady until you tell me to release. / 놓으라고 하실 때까지 계속 안정적으로 유지할게요.
+w-release | release | 놓다 | tag=압박·지시 | icon=gear | dEn=['relief', 'replace'] | dKo=['잡다', '세우다'] | chips=re+lease | decoy=['lace']
+    cue: 누르던 것을 풀어 힘을 거두고 놓아줄 때
+    ex: I'll hold steady until you tell me to release. / 놓으라고 하실 때까지 계속 안정적으로 유지할게요.
+w-adjust | adjust | 조정하다 | tag=압박·지시 | icon=gear | dEn=['adjourn', 'adjunct'] | dKo=['고정하다', '중단하다'] | chips=ad+just | decoy=['add']
+    cue: 세기나 위치를 상황에 맞게 조금 바꿀 때
+    ex: Tell me if you need me to adjust the pressure. / 압력을 조정해야 하면 말씀해 주세요.
+w-rapid | rapid | 신속한 | tag=상태·표현 | icon=siren | dEn=['rabid', 'rancid'] | dKo=['신중한', '느슨한'] | chips=rap+id | decoy=['rip']
+    cue: 지체 없이 빠르게 진행되는 절차를 가리킬 때
+    ex: Rapid sequence means no time to waste. / 신속 유도라 시간 낭비할 틈이 없어요.
+w-sequence | sequence | 순서 | tag=상태·표현 | icon=board | dEn=['consequence', 'frequency'] | dKo=['속도', '간격'] | chips=se+quence | decoy=['sub']
+    cue: 정해진 단계가 차례로 이어지는 흐름
+    ex: Rapid sequence means no time to waste. / 신속 유도라 시간 낭비할 틈이 없어요.
+w-press | press | 누르다 | tag=압박·지시 | icon=gear | dEn=['dress', 'price'] | dKo=['당기다', '두드리다'] | chips=press | decoy=['dress']
+    cue: 손으로 어떤 자리를 눌러 힘을 줄 때
+    ex: I'll press the moment you say go. / 시작하라고 하시는 순간 바로 누를게요.
+w-prep | prep | 준비하다 | tag=준비·확인 | icon=gear | dEn=['prop', 'prey'] | dKo=['점검하다', '정리하다'] | chips=prep | decoy=['prop']
+    cue: 쓰기 전에 미리 손봐 두는 일을 줄여 말할 때
+    ex: Tube and backup are prepped for a fast intubation. / 빠른 삽관을 위해 튜브와 예비품이 준비됐어요.
+w-intubation | intubation | 삽관 | tag=기도 기구 | icon=monitor | dEn=['extubation', 'incubation'] | dKo=['발관', '인공호흡'] | chips=in+tu+ba+tion | decoy=['ex']
+    cue: 튜브를 입이나 코로 기관에 넣는 처치
+    ex: Tube and backup are prepped for a fast intubation. / 빠른 삽관을 위해 튜브와 예비품이 준비됐어요.
+w-empty | empty | 비어 있는 | tag=상태·표현 | icon=board | dEn=['empire', 'entry'] | dKo=['가득 찬', '막힌'] | chips=emp+ty | decoy=['tie']
+    cue: 속에 아무것도 남아 있지 않을 때
+    ex: He's not empty, so we skip the mask and go straight to the tube. / 위가 비어 있지 않아서 마스크 없이 바로 튜브로 갈 거예요.
+w-skip | skip | 건너뛰다 | tag=상태·표현 | icon=board | dEn=['skin', 'slip'] | dKo=['반복하다', '서두르다'] | chips=skip | decoy=['skin']
+    cue: 하려던 단계를 하지 않고 넘어갈 때
+    ex: He's not empty, so we skip the mask and go straight to the tube. / 위가 비어 있지 않아서 마스크 없이 바로 튜브로 갈 거예요.
+w-drug | drug | 약물 | tag=약물·수액 | icon=pill | dEn=['drag', 'drum'] | dKo=['독소', '음료'] | chips=drug | decoy=['drag']
+    cue: 처방이나 마취 때 몸에 들어가는 약
+    ex: I'll press cricoid the second the drugs go in. / 약물이 들어가는 순간 바로 윤상연골을 누를게요.
+w-seal | seal | 밀착 | tag=마스크·환기 | icon=shield | dEn=['seat', 'steal'] | dKo=['공간', '틈새'] | chips=seal | decoy=['seat']
+    cue: 마스크 가장자리가 얼굴에 틈 없이 닿아 공기가 새지 않는 상태
+    ex: I've got a two-handed seal on the mask. / 양손으로 마스크를 밀착시켰어요.
+w-jawthrust | jaw thrust | 하악거상법 | tag=마스크·환기 | icon=gear | dEn=['jaw clamp', 'jaw tilt'] | dKo=['두부후굴법', '흉부압박'] | chips=jaw|thrust | decoy=['jam']
+    cue: 아래턱뼈를 앞으로 들어 올려 혀가 기도를 막지 않게 하는 방법
+    ex: I'll do a jaw thrust to open his airway. / 턱을 들어 기도를 열어 볼게요.
+w-open | open | 열다 | tag=마스크·환기 | icon=board | dEn=['oven', 'upon'] | dKo=['닫다', '잠그다'] | chips=open | decoy=['oven']
+    cue: 닫혀 있던 것을 열어 안을 쓸 수 있게 할 때
+    ex: I'll do a jaw thrust to open his airway. / 턱을 들어 기도를 열어 볼게요.
+w-airway | airway | 기도 | tag=마스크·환기 | icon=stetho | dEn=['hallway', 'runway'] | dKo=['식도', '혈관'] | chips=air+way | decoy=['hair']
+    cue: 코와 입에서 폐까지 공기가 지나는 길
+    ex: I'll do a jaw thrust to open his airway. / 턱을 들어 기도를 열어 볼게요.
+w-tight | tight | 빡빡한 | tag=마스크·환기 | icon=board | dEn=['tide', 'light'] | dKo=['헐거운', '가벼운'] | chips=tight | decoy=['light']
+    cue: 공기가 잘 안 들어갈 만큼 꽉 조이고 여유가 없을 때
+    ex: Let's add an oral airway if it's still tight. / 여전히 빡빡하면 구강 기도기를 추가해요.
+w-trouble | trouble | 어려움 | tag=위기 대응 | icon=bell | dEn=['double', 'tremble'] | dKo=['여유', '성공'] | chips=trou+ble | decoy=['dou']
+    cue: 일이 잘 안 풀려서 애를 먹는 상황
+    ex: You're having trouble ventilating — let me help with the seal. / 환기가 잘 안 되시네요 — 밀착을 도와드릴게요.
+w-ventilate | ventilate | 환기하다 | tag=마스크·환기 | icon=gear | dEn=['venerate', 'vaccinate'] | dKo=['관류하다', '흡인하다'] | chips=ven+ti+late | decoy=['vent']
+    cue: 폐로 공기를 넣어 주어 숨을 쉬게 할 때
+    ex: You're having trouble ventilating — let me help with the seal. / 환기가 잘 안 되시네요 — 밀착을 도와드릴게요.
+w-help | help | 돕다 | tag=위기 대응 | icon=siren | dEn=['held', 'hemp'] | dKo=['막다', '가르치다'] | chips=help | decoy=['held']
+    cue: 상대가 하는 일에 손을 보태 줄 때
+    ex: You're having trouble ventilating — let me help with the seal. / 환기가 잘 안 되시네요 — 밀착을 도와드릴게요.
+w-chin | chin | 턱 | tag=마스크·환기 | icon=bandage | dEn=['chain', 'shin'] | dKo=['이마', '볼'] | chips=chin | decoy=['chip']
+    cue: 입 아래 얼굴 맨 아래쪽 뼈가 있는 부위
+    ex: I'll keep his chin lifted so the airway stays open. / 기도가 열려 있도록 턱을 계속 들어 올릴게요.
+w-lift | lift | 들어 올리다 | tag=마스크·환기 | icon=gear | dEn=['left', 'loft'] | dKo=['내리다', '밀다'] | chips=lift | decoy=['left']
+    cue: 아래쪽에 있는 것을 위로 번쩍 들어 올릴 때
+    ex: I'll keep his chin lifted so the airway stays open. / 기도가 열려 있도록 턱을 계속 들어 올릴게요.
+w-reposition | reposition | 자세를 바꾸다 | tag=자세·정렬 | icon=gear | dEn=['repossess', 'preposition'] | dKo=['자세를 유지하다', '자세를 확인하다'] | chips=re+po+si+tion | decoy=['pro']
+    cue: 이미 잡은 자리를 다시 옮겨 새 위치에 맞출 때
+    ex: I'll reposition his head into a better sniffing position. / 머리를 더 나은 스니핑 자세로 다시 잡아 볼게요.
+w-sniffing | sniffing position | 스니핑 자세 | tag=자세·정렬 | icon=compass | dEn=['lithotomy position', 'jackknife position'] | dKo=['쇄석위 자세', '측와위 자세'] | chips=sniff+ing|po+si+tion | decoy=['pose']
+    cue: 코로 냄새를 맡듯 턱을 살짝 내밀고 머리를 받친 삽관용 자세
+    ex: I'll reposition his head into a better sniffing position. / 머리를 더 나은 스니핑 자세로 다시 잡아 볼게요.
+w-video | video laryngoscope | 비디오 후두경 | tag=기도 기구 | icon=monitor | dEn=['direct laryngoscope', 'flexible bronchoscope'] | dKo=['직접 후두경', '굴곡형 기관지경'] | chips=vid+eo|la+ryn+go+scope | decoy=['vide']
+    cue: 끝에 카메라가 달려 화면으로 후두를 보며 삽관하게 해 주는 기구
+    ex: Here's the video laryngoscope for the next attempt. / 다음 시도를 위한 비디오 후두경이에요.
+w-attempt | attempt | 시도 | tag=위기 대응 | icon=check | dEn=['attend', 'attack'] | dKo=['성공', '중단'] | chips=at+tempt | decoy=['tent']
+    cue: 한 번 해 보는 일, 삽관을 한 차례 해 보는 것
+    ex: Here's the video laryngoscope for the next attempt. / 다음 시도를 위한 비디오 후두경이에요.
+w-bag | bag | 백으로 환기하다 | tag=마스크·환기 | icon=shield | dEn=['bang', 'beg'] | dKo=['튜브로 환기하다', '기계로 환기하다'] | chips=bag | decoy=['beg']
+    cue: 손으로 짜는 주머니로 공기를 불어 넣어 줄 때
+    ex: Let's bag him back up before you try again. / 다시 시도하기 전에 백으로 환기부터 해요.
+w-tryagain | try again | 다시 시도하다 | tag=위기 대응 | icon=board | dEn=['try out', 'try on'] | dKo=['다시 확인하다', '다시 설명하다'] | chips=try|a+gain | decoy=['cry']
+    cue: 한 번 안 되어서 같은 일을 또 해 볼 때
+    ex: Let's bag him back up before you try again. / 다시 시도하기 전에 백으로 환기부터 해요.
+w-work | work | 되다(효과가 있다) | tag=위기 대응 | icon=gear | dEn=['walk', 'wire'] | dKo=['움직이다(자리를 옮긴다)', '다치다(몸이 다친다)'] | chips=work | decoy=['walk']
+    cue: 방법이 통해서 원하는 결과가 날 때
+    ex: First attempt didn't work, so let's change something. / 첫 시도가 안 됐으니 뭔가 바꿔 봐요.
+w-change | change | 바꾸다 | tag=위기 대응 | icon=gear | dEn=['chance', 'charge'] | dKo=['유지하다', '반복하다'] | chips=change | decoy=['chance']
+    cue: 하던 방식이나 물건을 다른 것으로 새로 정할 때
+    ex: First attempt didn't work, so let's change something. / 첫 시도가 안 됐으니 뭔가 바꿔 봐요.
+w-breath | breath | 숨 | tag=환자 안내 | icon=stetho | dEn=['breadth', 'broth'] | dKo=['맥박', '기침'] | chips=breath | decoy=['bread']
+    cue: 한 번 들이쉬고 내쉬는 호흡 한 차례
+    ex: Take a breath — we've got time to reset. / 숨 한 번 쉬세요 — 다시 준비할 시간은 있어요.
+w-reset | reset | 다시 준비하다 | tag=위기 대응 | icon=gear | dEn=['recess', 'regret'] | dKo=['다시 기록하다', '다시 설명하다'] | chips=re+set | decoy=['sit']
+    cue: 엉킨 상태를 처음처럼 되돌려 새로 갖출 때
+    ex: Take a breath — we've got time to reset. / 숨 한 번 쉬세요 — 다시 준비할 시간은 있어요.
+w-fluid | fluid | 수액 | tag=약물·수액 | icon=lab | dEn=['fluent', 'flood'] | dKo=['혈액', '소변'] | chips=flu+id | decoy=['fly']
+    cue: 정맥으로 넣어 혈관 속을 채우는 투명한 액체
+    ex: Fluids are running wide open now. / 수액이 지금 전속력으로 들어가고 있어요.
+w-run | run | 흐르다 | tag=약물·수액 | icon=board | dEn=['rub', 'rung'] | dKo=['멈추다', '새다'] | chips=run | decoy=['rub']
+    cue: 액체가 관을 따라 계속 들어갈 때
+    ex: Fluids are running wide open now. / 수액이 지금 전속력으로 들어가고 있어요.
+w-wideopen | wide open | 전속력으로 | tag=약물·수액 | icon=board | dEn=['wide awake', 'wide eyed'] | dKo=['천천히', '간헐적으로'] | chips=wide|open | decoy=['wise']
+    cue: 조절 장치를 끝까지 열어 가장 빠르게 들어가게 할 때
+    ex: Fluids are running wide open now. / 수액이 지금 전속력으로 들어가고 있어요.
+w-phenylephrine | phenylephrine | 페닐레프린 | tag=약물·수액 | icon=pill | dEn=['phenelzine', 'phenobarbital'] | dKo=['페니토인', '미다졸람'] | chips=phen+yl+eph+rine | decoy=['pen']
+    cue: 혈압을 올리려고 쓰는 혈관 수축 약
+    ex: Phenylephrine is drawn up and ready. / 페닐레프린은 준비됐고 뽑아 뒀어요.
+w-cycle | cycle | 주기적으로 측정하다 | tag=모니터링 | icon=monitor | dEn=['recycle', 'circle'] | dKo=['한 번만 측정하다', '수동으로 측정하다'] | chips=cy+cle | decoy=['cry']
+    cue: 혈압계가 정해진 간격으로 되풀이해 재도록 맞춰 둘 때
+    ex: I'm cycling the blood pressure every minute. / 혈압을 매분 주기적으로 재고 있어요.
+w-bloodpressure | blood pressure | 혈압 | tag=모니터링 | icon=monitor | dEn=['blood sugar', 'blood count'] | dKo=['혈당', '체온'] | chips=blood|pres+sure | decoy=['flood']
+    cue: 심장이 내보낸 피가 혈관벽을 미는 힘, 팔의 커프로 재는 수치
+    ex: I'm cycling the blood pressure every minute. / 혈압을 매분 주기적으로 재고 있어요.
+w-drop | drop | 떨어지다 | tag=모니터링 | icon=board | dEn=['drip', 'drown'] | dKo=['오르다', '흔들리다'] | chips=drop | decoy=['drip']
+    cue: 수치나 값이 아래로 내려갈 때
+    ex: His pressure dropped right after induction. / 유도 직후 혈압이 떨어졌어요.
+w-vasopressor | vasopressor | 승압제 | tag=약물·수액 | icon=pill | dEn=['vasodilator', 'anticoagulant'] | dKo=['혈관확장제', '항응고제'] | chips=vas+o+press+or | decoy=['pro']
+    cue: 혈관을 조여 떨어진 혈압을 끌어올리는 약
+    ex: I may need a vasopressor if this doesn't come up. / 이게 회복되지 않으면 승압제가 필요할 수도 있어요.
+w-comeup | come up | 회복되다 | tag=모니터링 | icon=board | dEn=['come in', 'come off'] | dKo=['악화되다', '정체되다'] | chips=come|up | decoy=['cone']
+    cue: 떨어졌던 수치가 다시 올라와 정상 쪽으로 돌아올 때
+    ex: I may need a vasopressor if this doesn't come up. / 이게 회복되지 않으면 승압제가 필요할 수도 있어요.
+w-bolus | bolus | 급속 주입 | tag=약물·수액 | icon=pill | dEn=['bonus', 'focus'] | dKo=['천천히 주입', '부분 주입'] | chips=bo+lus | decoy=['bon']
+    cue: 정해진 양을 짧은 시간에 한꺼번에 밀어 넣는 것
+    ex: Let's give a fluid bolus and recheck the pressure. / 수액을 급속 주입하고 혈압을 재확인해요.
+w-recheck | recheck | 재확인하다 | tag=준비·확인 | icon=check | dEn=['reject', 'respect'] | dKo=['재기록하다', '재주문하다'] | chips=re+check | decoy=['wreck']
+    cue: 한 번 본 수치를 시간이 지난 뒤 다시 확인할 때
+    ex: Let's give a fluid bolus and recheck the pressure. / 수액을 급속 주입하고 혈압을 재확인해요.
+w-place | place | 두다 | tag=자세·정렬 | icon=pushpin | dEn=['plane', 'plate'] | dKo=['빼다', '던지다'] | chips=place | decoy=['plane']
+    cue: 물건을 어떤 자리에 놓을 때
+    ex: I'll place a pad under his head for you. / 머리 밑에 패드를 받쳐 드릴게요.
+w-pad | pad | 패드 | tag=자세·정렬 | icon=board | dEn=['pan', 'pat'] | dKo=['시트', '압박붕대'] | chips=pad | decoy=['pan']
+    cue: 머리나 어깨 밑에 받치는 푹신한 받침
+    ex: I'll place a pad under his head for you. / 머리 밑에 패드를 받쳐 드릴게요.
+w-ear | ear | 귀 | tag=자세·정렬 | icon=hospital | dEn=['bear', 'era'] | dKo=['코', '눈'] | chips=ear | decoy=['bear']
+    cue: 머리 양옆에 있는, 소리를 듣는 기관
+    ex: His ear is now level with the sternal notch. / 귀가 이제 흉골절흔과 같은 높이예요.
+w-level | level | 같은 높이인 | tag=자세·정렬 | icon=compass | dEn=['lever', 'revel'] | dKo=['더 낮은', '더 높은'] | chips=lev+el | decoy=['bev']
+    cue: 두 지점이 한 수평선 위에 놓인 높이일 때
+    ex: His ear is now level with the sternal notch. / 귀가 이제 흉골절흔과 같은 높이예요.
+w-sternalnotch | sternal notch | 흉골절흔 | tag=자세·정렬 | icon=compass | dEn=['sternal wound', 'clavicle notch'] | dKo=['쇄골', '검상돌기'] | chips=ster+nal|notch | decoy=['stern']
+    cue: 목 아래 가슴뼈 맨 위에 움푹 들어간 곳
+    ex: His ear is now level with the sternal notch. / 귀가 이제 흉골절흔과 같은 높이예요.
+w-raise | raise | 높이다 | tag=자세·정렬 | icon=board | dEn=['praise', 'rouse'] | dKo=['낮추다', '눕히다'] | chips=raise | decoy=['praise']
+    cue: 아래 있던 것을 더 위 높이로 끌어올릴 때
+    ex: Tell me if you need the head raised more. / 머리를 더 들어야 하면 말씀해 주세요.
+w-position | positioning | 자세 잡기 | tag=자세·정렬 | icon=compass | dEn=['pointing', 'portioning'] | dKo=['자세 평가', '자세 기록'] | chips=po+si+tion+ing | decoy=['pro']
+    cue: 환자의 몸을 원하는 방향과 자세로 맞추는 일
+    ex: Good positioning makes the airway easier to see. / 자세를 잘 잡으면 기도가 더 잘 보여요.
+w-easy | easy | 쉬운 | tag=상태·표현 | icon=check | dEn=['eager', 'edgy'] | dKo=['어려운', '위험한'] | chips=eas+y | decoy=['ease']
+    cue: 큰 노력이나 어려움 없이 해낼 수 있을 때
+    ex: Good positioning makes the airway easier to see. / 자세를 잘 잡으면 기도가 더 잘 보여요.
+w-support | support | 받치다 | tag=자세·정렬 | icon=shield | dEn=['suppose', 'supply'] | dKo=['누르다', '흔들다'] | chips=sup+port | decoy=['sip']
+    cue: 아래에서 떠받쳐 무너지지 않게 할 때
+    ex: I've got both hands supporting his neck. / 양손으로 목을 받치고 있어요.
+w-neck | neck | 목 | tag=자세·정렬 | icon=bandage | dEn=['nick', 'deck'] | dKo=['어깨', '허리'] | chips=neck | decoy=['nick']
+    cue: 머리와 몸통을 잇는 가는 부위
+    ex: I've got both hands supporting his neck. / 양손으로 목을 받치고 있어요.
+w-word | word | 말 한마디 | tag=압박·지시 | icon=speech | dEn=['ward', 'wood'] | dKo=['손짓 하나', '이름 하나'] | chips=word | decoy=['ward']
+    cue: 신호가 될 만한 짧은 한마디
+    ex: Say the word and I'll adjust the pad again. / 말씀만 하시면 패드를 다시 조정할게요.
+w-centimeter | centimeter | 센티미터 | tag=위치·고정 | icon=board | dEn=['kilometer', 'millimeter'] | dKo=['밀리미터', '킬로그램'] | chips=cen+ti+me+ter | decoy=['mil']
+    cue: 튜브가 입술에서 얼마나 들어갔는지 잴 때 쓰는 길이 단위
+    ex: Securing the tube at twenty-two centimeters. / 튜브를 22센티미터에서 고정할게요.
+w-safe | safe | 안전한 | tag=위치·고정 | icon=shield | dEn=['sage', 'sale'] | dKo=['위험한', '불안정한'] | chips=safe | decoy=['sage']
+    cue: 위험이나 해가 없는 범위에 있을 때
+    ex: Cuff pressure is within the safe range. / 커프 압력은 안전한 범위 안에 있어요.
+w-range | range | 범위 | tag=위치·고정 | icon=board | dEn=['rage', 'ranch'] | dKo=['평균', '단위'] | chips=range | decoy=['rage']
+    cue: 너무 낮지도 높지도 않은, 허용되는 구간
+    ex: Cuff pressure is within the safe range. / 커프 압력은 안전한 범위 안에 있어요.
+w-tape | tape | 테이프 | tag=위치·고정 | icon=bandage | dEn=['tale', 'tame'] | dKo=['붕대', '거즈'] | chips=tape | decoy=['tap']
+    cue: 튜브를 입가에 붙여 움직이지 않게 하는 접착띠
+    ex: Tape's secure — we're ready to drape. / 테이프 고정됐어요 — 소독포 덮을 준비 됐어요.
+w-drape | drape | 소독포를 덮다 | tag=위치·고정 | icon=shield | dEn=['grape', 'draft'] | dKo=['소독포를 걷다', '소독포를 접다'] | chips=drape | decoy=['grape']
+    cue: 수술 부위 둘레에 멸균 천을 펼쳐 덮을 때
+    ex: Tape's secure — we're ready to drape. / 테이프 고정됐어요 — 소독포 덮을 준비 됐어요.
+w-lip | lip | 입술 | tag=위치·고정 | icon=bandage | dEn=['lap', 'lid'] | dKo=['혀', '치아'] | chips=lip | decoy=['lap']
+    cue: 입 가장자리를 이루는 붉은 부위, 튜브 깊이를 읽는 기준점
+    ex: Twenty-two at the lip looks right for him. / 입술 기준 22가 이 환자분께 맞아 보여요.
+w-right | right | 맞는 | tag=상태·표현 | icon=check | dEn=['rite', 'light'] | dKo=['틀린', '이른'] | chips=right | decoy=['rite']
+    cue: 틀리지 않고 알맞을 때
+    ex: Twenty-two at the lip looks right for him. / 입술 기준 22가 이 환자분께 맞아 보여요.
+w-gentle | gently | 부드럽게 | tag=소아 유도 | icon=handshake2 | dEn=['generally', 'genuinely'] | dKo=['세게', '거칠게'] | chips=gent+ly | decoy=['gen']
+    cue: 세게 누르거나 거칠게 하지 않고 살살 다룰 때
+    ex: I'll hold the mask gently and keep him calm. / 마스크를 부드럽게 잡고 아이를 차분하게 해 줄게요.
+w-calm | calm | 차분한 | tag=소아 유도 | icon=board | dEn=['calf', 'claim'] | dKo=['불안한', '흥분한'] | chips=calm | decoy=['calf']
+    cue: 흥분하거나 겁먹지 않고 가라앉아 있을 때
+    ex: I'll hold the mask gently and keep him calm. / 마스크를 부드럽게 잡고 아이를 차분하게 해 줄게요.
+w-pediatric | pediatric | 소아용 | tag=소아 유도 | icon=baby | dEn=['geriatric', 'bariatric'] | dKo=['노인용', '성인용'] | chips=pe+di+at+ric | decoy=['ger']
+    cue: 어린이에게 맞게 만들어진
+    ex: Ready with the pediatric tube and blade. / 소아용 튜브와 블레이드는 준비됐어요.
+w-balloon | balloon | 풍선 | tag=소아 유도 | icon=board | dEn=['ballot', 'saloon'] | dKo=['비눗방울', '고무장갑'] | chips=bal+loon | decoy=['ball']
+    cue: 숨을 불어 넣으면 부푸는 고무 주머니
+    ex: Let's have him blow up the balloon on the mask. / 마스크에 달린 풍선을 불게 해요.
+w-blow | blow up | 불어서 부풀리다 | tag=소아 유도 | icon=board | dEn=['blow out', 'blow off'] | dKo=['불어서 끄다', '빨아서 비우다'] | chips=blow|up | decoy=['flow']
+    cue: 입김을 세게 불어 안을 공기로 채울 때
+    ex: Let's have him blow up the balloon on the mask. / 마스크에 달린 풍선을 불게 해요.
+w-beside | beside | 곁에 | tag=소아 유도 | icon=compass | dEn=['decide', 'begin'] | dKo=['뒤에', '맞은편에'] | chips=be+side | decoy=['bet']
+    cue: 바로 옆자리에 나란히 있을 때
+    ex: It's okay for his mom to stay right beside him. / 엄마가 바로 옆에 있어도 괜찮아요.
+w-drift | drift off | 스르르 잠들다 | tag=소아 유도 | icon=board | dEn=['drift away', 'drive off'] | dKo=['벌떡 일어나다', '몸부림치다'] | chips=drift|off | decoy=['draft']
+    cue: 서서히 힘이 빠지며 조용히 잠에 빠져들 때
+    ex: He's drifting off nice and easy now. / 아이가 편안하게 스르르 잠들고 있어요.
+w-correct | correct | 정확한 | tag=상태·표현 | icon=check | dEn=['collect', 'connect'] | dKo=['비슷한', '임의의'] | chips=cor+rect | decoy=['col']
+    cue: 틀린 데 없이 규격이 알맞을 때
+    ex: The correct-size LMA is ready and checked. / 규격에 맞는 후두마스크가 준비되고 확인됐어요.
+w-lma | LMA | 후두마스크 | tag=기도 기구 | icon=gear | dEn=['ETT', 'CPAP'] | dKo=['기관튜브', '비강캐뉼라'] | chips=LMA | decoy=['LMS']
+    cue: 삽관이 어려울 때 입으로 밀어 넣어 후두 위를 덮는 대체 기도 기구
+    ex: The correct-size LMA is ready and checked. / 규격에 맞는 후두마스크가 준비되고 확인됐어요.
+w-lubricate | lubricate | 윤활제를 바르다 | tag=기도 기구 | icon=board | dEn=['lacerate', 'fabricate'] | dKo=['소독제를 뿌리다', '접착제를 바르다'] | chips=lu+bri+cate | decoy=['lab']
+    cue: 기구가 매끄럽게 들어가도록 미끈한 젤을 입혀 둘 때
+    ex: Cuff is tested and lubricated. / 커프는 확인했고 윤활제도 발랐어요.
+w-moment | moment | 순간 | tag=상태·표현 | icon=calendar | dEn=['movement', 'monument'] | dKo=['하루', '평생'] | chips=mo+ment | decoy=['man']
+    cue: 아주 짧은 한 시점
+    ex: I'll have it in your hand the moment you need it. / 필요한 순간에 바로 손에 쥐어 드릴게요.
+w-pass | pass | 통과하다 | tag=기도 기구 | icon=board | dEn=['past', 'pace'] | dKo=['막히다', '돌아가다'] | chips=pass | decoy=['past']
+    cue: 좁은 곳을 걸리지 않고 지나갈 때
+    ex: If the tube can't pass, the LMA is our backup plan. / 튜브가 안 들어가면 후두마스크가 예비 계획이에요.
+w-plan | plan | 계획 | tag=위기 대응 | icon=board | dEn=['plant', 'plank'] | dKo=['기록', '결과'] | chips=plan | decoy=['plane']
+    cue: 일이 어떻게 흘러갈지 미리 짜 둔 방법
+    ex: If the tube can't pass, the LMA is our backup plan. / 튜브가 안 들어가면 후두마스크가 예비 계획이에요.
+w-incase | in case | 만약을 대비해 | tag=준비·확인 | icon=board | dEn=['in fact', 'in time'] | dKo=['서둘러서 먼저', '그 일 때문에'] | chips=in|case | decoy=['cave']
+    cue: 일이 잘못될 때를 미리 생각해서
+    ex: I've got two sizes here just in case. / 만약을 대비해 두 사이즈를 여기 뒀어요.
+w-call | call | 부르다 | tag=위기 대응 | icon=siren | dEn=['cell', 'coal'] | dKo=['찾다', '보내다'] | chips=call | decoy=['cell']
+    cue: 도움을 청하려고 누군가를 불러 올 때
+    ex: I'm calling for the difficult airway cart and backup. / 어려운 기도 카트와 지원 인력을 부르고 있어요.
+w-difficult | difficult | 어려운 | tag=위기 대응 | icon=siren | dEn=['diffident', 'different'] | dKo=['쉬운', '흔한'] | chips=dif+fi+cult | decoy=['dig']
+    cue: 해내기가 쉽지 않아 애를 먹을 때
+    ex: I'm calling for the difficult airway cart and backup. / 어려운 기도 카트와 지원 인력을 부르고 있어요.
+w-cart | cart | 카트 | tag=기도 기구 | icon=gear | dEn=['card', 'cast'] | dKo=['침대', '선반'] | chips=cart | decoy=['card']
+    cue: 장비와 물품을 싣고 밀고 다니는 바퀴 달린 수레
+    ex: I'm calling for the difficult airway cart and backup. / 어려운 기도 카트와 지원 인력을 부르고 있어요.
+w-rescue | rescue | 구조하다 | tag=위기 대응 | icon=siren | dEn=['rescind', 'rehearse'] | dKo=['포기하다', '방치하다'] | chips=res+cue | decoy=['rest']
+    cue: 위험에 빠진 사람이 그 상태를 벗어나게 도울 때
+    ex: Let's rescue with an LMA while you reoxygenate. / 산소화하시는 동안 후두마스크로 구조해요.
+w-reoxygenate | reoxygenate | 재산소화하다 | tag=위기 대응 | icon=lab | dEn=['reoxidize', 'deoxygenate'] | dKo=['탈산소화하다', '재환기하다'] | chips=re+oxy+gen+ate | decoy=['de']
+    cue: 산소가 모자라진 몸에 산소를 다시 채워 줄 때
+    ex: Let's rescue with an LMA while you reoxygenate. / 산소화하시는 동안 후두마스크로 구조해요.
+w-surgeon | surgeon | 외과의 | tag=위기 대응 | icon=me | dEn=['surgery', 'sergeant'] | dKo=['마취과의', '내과의'] | chips=sur+geon | decoy=['sir']
+    cue: 수술을 직접 집도하는 의사
+    ex: Surgeon is alerted for a possible surgical airway. / 외과적 기도 가능성 때문에 외과의에게 알렸어요.
+w-alert | alert | 알리다 | tag=위기 대응 | icon=bell | dEn=['alter', 'alarm'] | dKo=['숨기다', '미루다'] | chips=alert | decoy=['alter']
+    cue: 위험이나 문제를 미리 알려 주의를 환기할 때
+    ex: Surgeon is alerted for a possible surgical airway. / 외과적 기도 가능성 때문에 외과의에게 알렸어요.
+w-possible | possible | 가능성 있는 | tag=상태·표현 | icon=board | dEn=['passable', 'plausible'] | dKo=['확정된', '불가능한'] | chips=pos+si+ble | decoy=['pol']
+    cue: 일어날 수도 있다고 보는, 아직 확정되지 않은
+    ex: Surgeon is alerted for a possible surgical airway. / 외과적 기도 가능성 때문에 외과의에게 알렸어요.
+w-surgical | surgical | 외과적인 | tag=위기 대응 | icon=scalpel | dEn=['medical', 'vertical'] | dKo=['내과적인', '약물의'] | chips=sur+gi+cal | decoy=['sir']
+    cue: 칼로 절개해서 하는 수술적 방법과 관련된
+    ex: Surgeon is alerted for a possible surgical airway. / 외과적 기도 가능성 때문에 외과의에게 알렸어요.
+w-sat | sats | 산소포화도 | tag=모니터링 | icon=monitor | dEn=['seats', 'sets'] | dKo=['혈압', '맥박수'] | chips=sats | decoy=['seats']
+    cue: 손가락 클립이 재는, 혈액 속 산소 비율을 줄여 부르는 말
+    ex: Sats are dropping fast — we need help now. / 산소포화도가 빠르게 떨어져요 — 지금 도움이 필요해요.
+w-fail | fail | 실패하다 | tag=위기 대응 | icon=board | dEn=['fall', 'file'] | dKo=['성공하다', '취소하다'] | chips=fail | decoy=['fall']
+    cue: 시도한 일이 뜻대로 되지 않을 때
+    ex: Second attempt failed, so we move to plan B. / 두 번째 시도도 실패해서 계획 B로 넘어가요.
+w-move | move | 옮기다 | tag=위기 대응 | icon=board | dEn=['mow', 'love'] | dKo=['멈추다', '되돌리다'] | chips=move | decoy=['mode']
+    cue: 지금 단계에서 다음 단계나 자리로 넘어갈 때
+    ex: Second attempt failed, so we move to plan B. / 두 번째 시도도 실패해서 계획 B로 넘어가요.
+w-turn | turn | 돌리다 | tag=자세·정렬 | icon=board | dEn=['tune', 'burn'] | dKo=['젖히다', '세우다'] | chips=turn | decoy=['tune']
+    cue: 머리나 몸을 한쪽 방향으로 돌릴 때
+    ex: Turning his head to the side to clear it. / 머리를 옆으로 돌려서 없애 볼게요.
+w-clear | clear | 깨끗한 | tag=위기 대응 | icon=check | dEn=['clever', 'clerk'] | dKo=['더러운', '막힌'] | chips=clear | decoy=['clean']
+    cue: 막히거나 남은 것 없이 말끔할 때
+    ex: Ready to secure the airway as soon as it's clear. / 깨끗해지는 대로 바로 기도를 고정할 준비 됐어요.
+w-aspirate | aspirate | 흡인되다(이물이 기도로) | tag=위기 대응 | icon=bell | dEn=['aspire', 'separate'] | dKo=['배출되다(이물이 밖으로)', '삼켜지다(이물이 식도로)'] | chips=as+pi+rate | decoy=['ease']
+    cue: 위 속 내용물 같은 것이 기도나 폐 쪽으로 빨려 들어갈 때
+    ex: He aspirated — I'm suctioning deep right now. / 흡인이 발생했어요 — 지금 깊이 흡인하고 있어요.
+w-drain | drain | 배출되다 | tag=위기 대응 | icon=board | dEn=['drawn', 'brain'] | dKo=['고이다', '스며들다'] | chips=drain | decoy=['brain']
+    cue: 고인 액체가 아래로나 관을 따라 빠져나갈 때
+    ex: I've got him turned so it can drain. / 배출될 수 있게 옆으로 돌려 뒀어요.
+w-stop | stop | 멈추다 | tag=위기 대응 | icon=siren | dEn=['step', 'shop'] | dKo=['서두르다', '이어가다'] | chips=stop | decoy=['step']
+    cue: 하던 것을 그만두고 그 자리에서 끝낼 때
+    ex: Stopping the suspected agent immediately. / 의심되는 약제를 즉시 중단할게요.
+w-suspect | suspect | 의심되는 | tag=위기 대응 | icon=magnify | dEn=['suspend', 'prospect'] | dKo=['확인된', '안전한'] | chips=sus+pect | decoy=['sun']
+    cue: 원인일지도 모른다고 보는, 확정은 아닌
+    ex: Stopping the suspected agent immediately. / 의심되는 약제를 즉시 중단할게요.
+w-agent | agent | 약제 | tag=약물·수액 | icon=pill | dEn=['angle', 'urgent'] | dKo=['기구', '증상'] | chips=a+gent | decoy=['age']
+    cue: 몸에 작용하도록 쓴 약이나 물질
+    ex: Stopping the suspected agent immediately. / 의심되는 약제를 즉시 중단할게요.
+w-immediate | immediately | 즉시 | tag=위기 대응 | icon=siren | dEn=['imminently', 'ultimately'] | dKo=['나중에', '천천히'] | chips=im+medi+ate+ly | decoy=['dim']
+    cue: 시간을 두지 않고 바로 곧
+    ex: Stopping the suspected agent immediately. / 의심되는 약제를 즉시 중단할게요.
+w-epinephrine | epinephrine | 에피네프린 | tag=약물·수액 | icon=pill | dEn=['norepinephrine', 'ephedrine'] | dKo=['에페드린', '아트로핀'] | chips=ep+i+neph+rine | decoy=['eph']
+    cue: 아나필락시스나 심정지에서 쓰는 응급 약
+    ex: Epinephrine and fluids are ready to go. / 에피네프린과 수액이 바로 갈 준비 됐어요.
+w-crash | crash | 급격히 나빠지다 | tag=위기 대응 | icon=siren | dEn=['crush', 'crass'] | dKo=['서서히 좋아지다', '안정되다'] | chips=crash | decoy=['crush']
+    cue: 혈압이나 상태가 갑자기 무너지듯 나빠질 때
+    ex: His pressure crashed right after the drugs. / 약물 직후 혈압이 급격히 떨어졌어요.
+w-anaphylaxis | anaphylaxis | 아나필락시스 | tag=위기 대응 | icon=bell | dEn=['asphyxia', 'hypoxemia'] | dKo=['호흡곤란', '패혈증 쇼크'] | chips=ana+phy+lax+is | decoy=['pro']
+    cue: 약이나 음식 같은 원인에 몸 전체가 급히 반응하는 중증 알레르기
+    ex: This looks like anaphylaxis to me. / 이건 아나필락시스처럼 보여요.
+w-positive | positive pressure | 양압 | tag=마스크·환기 | icon=gear | dEn=['negative pressure', 'positive pulse'] | dKo=['음압', '대기압'] | chips=pos+i+tive|pres+sure | decoy=['neg']
+    cue: 공기를 밀어 넣어 폐 안 압력을 올려 주는 방식
+    ex: Applying positive pressure with a tight seal. / 꽉 밀착시켜서 양압을 가하고 있어요.
+w-succinylcholine | succinylcholine | 석시닐콜린 | tag=약물·수액 | icon=pill | dEn=['acetylcholine', 'physostigmine'] | dKo=['네오스티그민', '케타민'] | chips=suc+cin+yl+choline | decoy=['sub']
+    cue: 삽관이나 후두경련 때 쓰는 속효성 근이완제
+    ex: Succinylcholine is drawn up and ready. / 석시닐콜린은 준비됐고 뽑아 뒀어요.
+w-increase | increase | 늘리다 | tag=위기 대응 | icon=gear | dEn=['decrease', 'increment'] | dKo=['줄이다', '유지하다'] | chips=in+crease | decoy=['de']
+    cue: 수치나 양을 지금보다 더 크게 올릴 때
+    ex: Increasing oxygen to one hundred percent. / 산소를 100퍼센트로 올리고 있어요.
+w-percent | percent | 퍼센트 | tag=모니터링 | icon=board | dEn=['present', 'precinct'] | dKo=['밀리그램', '리터'] | chips=per+cent | decoy=['pre']
+    cue: 전체를 백으로 나눈 비율을 말할 때 붙이는 말
+    ex: Increasing oxygen to one hundred percent. / 산소를 100퍼센트로 올리고 있어요.
+w-spasm | spasm | 경련 | tag=위기 대응 | icon=bell | dEn=['spam', 'stasis'] | dKo=['마비', '떨림'] | chips=spasm | decoy=['spam']
+    cue: 근육이 저절로 확 조여 풀리지 않는 것
+    ex: His airway is spasming, so I'm sealing tight. / 기도에 경련이 와서 꽉 밀착시키고 있어요.
+w-second | second | 잠깐(초) | tag=상태·표현 | icon=calendar | dEn=['segment', 'secant'] | dKo=['한참', '하루'] | chips=sec+ond | decoy=['sock']
+    cue: 아주 짧은 시간 단위, 또는 잠깐만 기다려 달라고 부탁할 때
+    ex: Give me a second and the succinylcholine will be in. / 잠깐만요, 석시닐콜린이 곧 들어갈 거예요.
+w-hit | hit | 효과가 나타나다 | tag=약물·수액 | icon=board | dEn=['hid', 'hip'] | dKo=['효과가 사라지다', '효과가 없다'] | chips=hit | decoy=['hat']
+    cue: 넣은 약이 몸에서 작용하기 시작할 때
+    ex: Sats should come back up once this hits. / 이게 듣기 시작하면 산소포화도가 돌아올 거예요.
+w-quick | quickly | 빨리 | tag=상태·표현 | icon=board | dEn=['quietly', 'quirkily'] | dKo=['천천히', '나중에'] | chips=quick+ly | decoy=['quiet']
+    cue: 오래 걸리지 않고 서둘러서
+    ex: Calling for help if he doesn't come up quickly. / 빨리 회복 안 되면 도움을 부를게요.
+w-circuit | circuit | 회로 | tag=기도 기구 | icon=gear | dEn=['circus', 'circle'] | dKo=['밸브', '필터'] | chips=cir+cuit | decoy=['cut']
+    cue: 마취 기계에서 환자의 입까지 공기와 가스가 오가는 관 연결
+    ex: Everything looks fine, so let's check the circuit. / 다 괜찮아 보이니 회로를 확인해요.
+w-cricothyrotomy | cricothyrotomy | 윤상갑상막절개술 | tag=위기 대응 | icon=scalpel | dEn=['thoracotomy', 'thyroidectomy'] | dKo=['갑상선 절제술', '후두 전절제술'] | chips=crico+thyro+to+my | decoy=['cry']
+    cue: 삽관도 환기도 안 될 때 목 앞 막을 절개해 기도를 만드는 응급 처치
+    ex: The cricothyrotomy kit is open and ready. / 윤상갑상막절개술 키트가 열려 있고 준비됐어요.
+w-kit | kit | 키트 | tag=기도 기구 | icon=board | dEn=['kid', 'kin'] | dKo=['약병', '장갑'] | chips=kit | decoy=['kid']
+    cue: 한 가지 처치에 필요한 도구를 한 묶음으로 담은 세트
+    ex: The cricothyrotomy kit is open and ready. / 윤상갑상막절개술 키트가 열려 있고 준비됐어요.
+w-bed | bed | 침대 | tag=자세·정렬 | icon=hospital | dEn=['bad', 'bud'] | dKo=['의자', '휠체어'] | chips=bed | decoy=['bad']
+    cue: 환자가 눕는 수술대나 병상
+    ex: The surgeon is at the head of the bed now. / 외과의가 지금 침대 머리맡에 있어요.
+w-available | available | 동원 가능한 | tag=위기 대응 | icon=check | dEn=['valuable', 'avoidable'] | dKo=['동원 불가한', '필수적인'] | chips=a+vail+able | decoy=['vain']
+    cue: 쓸 수 있게 지금 바로 여유가 있는
+    ex: I'm calling for all available help. / 동원 가능한 도움을 전부 부르고 있어요.
+w-intubate | intubate | 삽관하다 | tag=기도 기구 | icon=monitor | dEn=['extubate', 'incubate'] | dKo=['발관하다', '소독하다'] | chips=in+tu+bate | decoy=['ex']
+    cue: 튜브를 기관에 넣을 때 쓰는 동사
+    ex: We can't intubate and we can't ventilate him. / 삽관도 안 되고 환기도 안 돼요.
+w-tray | tray | 쟁반 | tag=기도 기구 | icon=board | dEn=['train', 'tarp'] | dKo=['선반', '서랍'] | chips=tray | decoy=['train']
+    cue: 기구를 올려 두는 평평하고 가장자리가 낮은 받침
+    ex: I've got the kit open on the tray. / 쟁반 위에 키트를 열어 뒀어요.

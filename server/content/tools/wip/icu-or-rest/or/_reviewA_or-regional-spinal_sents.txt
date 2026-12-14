@@ -1,0 +1,657 @@
+=== 0 척추마취 체위 보조
+0.0 KP Round your back out toward me, like a shrimp.
+     ko: 새우처럼 등을 저를 향해 둥글게 말아 보세요.
+     chunks: Round your back out / toward me / , like / a shrimp / .   words=['w-round', 'w-back', 'w-shrimp'] goal=1
+     tag=체위 안내 icon=board decoy='a snail' blank='shrimp' opts=['shrimp', 'ball', 'bridge', 'turtle']
+     dKo: ['공처럼 등을 저를 향해 둥글게 말아 보세요.', '등을 둥글게 말기 쉽게 침대 높이를 맞출게요.']
+     why: like a shrimp처럼 눈에 그려지는 비유는 긴 설명 없이도 동작을 한 번에 전해 줘요. 긴장한 환자에게 쓰기 좋은 방식이에요.
+0.1 KP Rest your arms on the pillow and stay still.
+     ko: 베개에 팔을 얹고 가만히 계세요.
+     chunks: Rest your arms / on the pillow / and / stay still / .   words=['w-rest', 'w-arm', 'w-pillow', 'w-stay', 'w-still'] goal=1
+     tag=자세 유지 icon=board decoy='over your head' blank='still' opts=['awake', 'quiet', 'brave', 'still']
+     dKo: ['무릎에 팔을 얹고 가만히 계세요.', '베개에 머리를 얹고 가만히 계세요.']
+     why: Rest와 stay still을 and로 이어 두 동작을 한 호흡에 말해요. 팔 놓을 자리가 정해지면 몸이 덜 흔들려서 움직임 요청이 자연스러워요.
+0.2 KP I'll hold your shoulders so you feel steady.
+     ko: 어깨를 잡아 드릴 테니 안정감을 느끼실 거예요.
+     chunks: I'll hold your shoulders / so you feel / steady / .   words=['w-hold', 'w-shoulder', 'w-steady'] goal=2
+     tag=지지 안내 icon=handshake2 decoy='so you can see' blank='steady' opts=['dizzy', 'drowsy', 'steady', 'numb']
+     dKo: ['팔을 잡아 드릴 테니 안정감을 느끼실 거예요.', '어깨를 잡아 드릴 테니 숨을 천천히 쉬어 보세요.']
+     why: I'll hold 뒤에 so you feel을 붙여 손길의 이유를 바로 말해요. 하는 동작과 기대하는 느낌을 함께 알리는 안심 문장이에요.
+0.3    Curl your back like a cat would.
+     ko: 고양이처럼 등을 둥글게 말아 보세요.
+     chunks: Curl your back / like a cat / would / .   words=['w-curl', 'w-back'] goal=1
+     tag=자세 안내 icon=board decoy='like a bear' blank='back' opts=['neck', 'back', 'knees', 'shoulders']
+     dKo: ['강아지처럼 등을 둥글게 말아 보세요.', '고양이처럼 어깨를 둥글게 말아 보세요.']
+     why: 비유를 다른 동물로 바꿔 말해도 같은 동작을 가리켜요. like a cat would의 would는 고양이가 하는 모습을 떠올리게 하는 말투예요.
+0.4    Try not to move, but tell me if you need to.
+     ko: 움직이지 않으려 해 보시고, 그래야 하면 말씀해 주세요.
+     chunks: Try not to move / , but tell me / if you need / to / .   words=['w-move', 'w-tell', 'w-need'] goal=2
+     tag=움직임 안내 icon=speech decoy='if you sneeze' blank='move' opts=['speak', 'move', 'laugh', 'cough']
+     dKo: ['기침하지 않으려 해 보시고, 그래야 하면 말씀해 주세요.', '움직이지 않으려 해 보시고, 그래야 하면 눈짓으로 알려 주세요.']
+     why: Try not to move는 부드럽게 요청하고, but tell me로 말할 길을 열어 줘요. 환자가 억지로 참지 않고 필요를 알릴 수 있게 해요.
+0.5    I've got you — lean into my arms.
+     ko: 제가 잡고 있어요 — 제 팔에 기대세요.
+     chunks: I've got you / — lean into / my arms / .   words=['w-lean', 'w-arm'] goal=2
+     tag=지지 안내 icon=handshake2 decoy='the bed' blank='lean' opts=['lean', 'step', 'turn', 'back']
+     dKo: ['제가 잡고 있어요 — 제 팔을 잡으세요.', '제가 잡고 있어요 — 제 어깨에 기대세요.']
+     why: I've got you는 내가 받치고 있다는 짧은 확인이에요. 뒤의 명령형 lean into가 몸을 맡겨도 된다는 허락으로 들려요.
+=== 1 무균 준비 보조
+1.0 KP I'm cleaning your back with a cold antiseptic.
+     ko: 차가운 소독제로 등을 닦고 있어요.
+     chunks: I'm cleaning / your back / with a cold antiseptic / .   words=['w-clean', 'w-back', 'w-cold', 'w-antiseptic'] goal=1
+     tag=절차 설명 icon=shield decoy='with a dry gauze' blank='antiseptic' opts=['lotion', 'ointment', 'gel', 'antiseptic']
+     dKo: ['차가운 소독제로 등을 닦기 시작해요.', '따뜻한 소독제로 등을 닦고 있어요.']
+     why: 지금 하는 일을 진행형 I'm cleaning으로 말해 주면 차가운 느낌이 오기 전에 이유를 알 수 있어요. with a cold antiseptic이 곧 올 감각까지 미리 알려 줘요.
+1.1 KP You'll feel cold and some pressure, but no cutting.
+     ko: 차갑고 약간 눌리는 느낌이 들 텐데, 절개는 아니에요.
+     chunks: You'll feel / cold / and some pressure / , but no cutting / .   words=['w-feel', 'w-cold', 'w-pressure', 'w-cut'] goal=2
+     tag=감각 안내 icon=faceWorried decoy='and some tapping' blank='pressure' opts=['warmth', 'tapping', 'pressure', 'buzzing']
+     dKo: ['축축하고 약간 눌리는 느낌이 들 텐데, 절개는 아니에요.', '차갑고 약간 따끔한 느낌이 들 텐데, 절개는 아니에요.']
+     why: 느낌을 먼저 나열하고 but no cutting으로 아닌 것을 분명히 짚어요. 환자가 가장 걱정하는 감각을 이름 붙여 불안을 줄이는 구조예요.
+1.2 KP Try to stay still while I prep the area.
+     ko: 부위를 준비하는 동안 가만히 계셔 보세요.
+     chunks: Try to stay still / while I / prep / the area / .   words=['w-stay', 'w-still', 'w-prep', 'w-area'] goal=1
+     tag=자세 유지 icon=shield decoy='the tray' blank='area' opts=['room', 'tray', 'area', 'chart']
+     dKo: ['부위를 살피는 동안 가만히 계셔 보세요.', '부위를 준비하는 동안 소독제가 차갑게 닿아요.']
+     why: Try to stay still은 명령이 아니라 부탁처럼 들려서 환자가 덜 긴장해요. while I prep the area가 가만히 있어야 하는 이유와 때를 함께 알려 줘요.
+1.3    This antiseptic will feel cold on your skin.
+     ko: 이 소독제는 피부에 차갑게 느껴질 거예요.
+     chunks: This antiseptic / will feel cold / on your skin / .   words=['w-antiseptic', 'w-feel', 'w-cold', 'w-skin'] goal=2
+     tag=감각 안내 icon=faceWorried decoy='on your sheet' blank='cold' opts=['warm', 'cold', 'sticky', 'tight']
+     dKo: ['이 소독제는 피부에 끈적하게 느껴질 거예요.', '이 소독제는 피부에 차갑게 뿌려질 거예요.']
+     why: will feel을 쓰면 곧 올 감각을 미리 알리는 말이 돼요. cold on your skin처럼 닿는 자리까지 말해 주면 놀라지 않아요.
+1.4    I need you to hold still while I clean the area.
+     ko: 부위를 닦는 동안 가만히 계셔 주셔야 해요.
+     chunks: I need you / to hold still / while I clean / the area / .   words=['w-need', 'w-still', 'w-clean', 'w-area'] goal=1
+     tag=자세 유지 icon=shield decoy='the drape' blank='clean' opts=['clean', 'mark', 'scan', 'tape']
+     dKo: ['부위를 가리는 동안 가만히 계셔 주셔야 해요.', '부위를 닦는 동안 이불을 덮어 둘게요.']
+     why: I need you to는 상대가 해야 할 일을 분명하게 말하는 틀이에요. hold still처럼 짧은 동사구라 긴장한 환자도 바로 알아들어요.
+=== 2 블록 레벨 확인
+2.0 KP Tell me where the cold feels different as I move up.
+     ko: 제가 위로 올라가면서 차가운 느낌이 달라지는 곳을 말씀해 주세요.
+     chunks: Tell me / where the cold / feels different / as I move up / .   words=['w-tell', 'w-cold', 'w-feel', 'w-different', 'w-move'] goal=1
+     tag=확인 요청 icon=stetho decoy='as I count' blank='different' opts=['warmer', 'heavier', 'sharper', 'different']
+     dKo: ['제가 위로 올라가면서 차가운 느낌이 달라지는 곳을 표시할게요.', '제가 위로 올라가기 전에 차가운 느낌이 어떤지 말씀해 주세요.']
+     why: where the cold feels different처럼 환자가 느낀 것을 위치로 말하게 해요. as I move up이 확인이 어느 방향으로 진행되는지 알려 줘요.
+2.1 KP Can you feel this the same on both sides?
+     ko: 양쪽에서 이게 똑같이 느껴지시나요?
+     chunks: Can you feel / this / the same / on both sides / ?   words=['w-feel', 'w-same', 'w-both'] goal=2
+     tag=확인 질문 icon=stetho decoy='in one hand' blank='feel' opts=['see', 'hear', 'taste', 'feel']
+     dKo: ['양쪽을 똑같이 만져 보시겠어요?', '양쪽이 똑같이 느껴지시면 끄덕여 주세요.']
+     why: Can you feel...? 질문으로 환자가 느끼는 것을 묻고, the same on both sides로 비교할 기준을 줘요. 예 아니오로 답할 수 있어서 마취 중에도 쉽게 대답해요.
+2.2 KP That level looks just right for your surgery.
+     ko: 그 레벨이 수술에 딱 맞아 보이네요.
+     chunks: That level looks / just right / for your surgery / .   words=['w-level', 'w-look', 'w-right', 'w-surgery'] goal=1
+     tag=상태 전달 icon=monitor decoy='for your position' blank='level' opts=['angle', 'position', 'level', 'height']
+     dKo: ['그 레벨이 수술에 조금 모자라 보이네요.', '그 레벨이 수술에 맞는지 알아봐요.']
+     why: looks just right는 판단을 전하는 말이라 환자에게는 결과 위주로 짧게 들려요. 레벨이 맞는지 판정하는 일은 마취과가 해요.
+2.3    Let me know if you feel anything sharp instead of cold.
+     ko: 차가운 대신 날카로운 느낌이 들면 알려 주세요.
+     chunks: Let me know / if you feel anything / sharp / instead of cold / .   words=['w-feel', 'w-sharp', 'w-cold'] goal=1
+     tag=이상 알림 요청 icon=bell decoy='instead of warm' blank='sharp' opts=['dull', 'sharp', 'itchy', 'wet']
+     dKo: ['따뜻한 대신 날카로운 느낌이 들면 알려 주세요.', '차가운 느낌이 어디까지 올라왔는지 짚어요.']
+     why: Let me know는 환자가 알려 줄 일을 부탁하는 틀이에요. sharp instead of cold로 달라져야 할 감각을 구체적으로 말해 줘요.
+2.4    We're checking both sides so the block feels even.
+     ko: 마취가 고르게 되도록 양쪽을 확인하고 있어요.
+     chunks: We're checking / both sides / so the block / feels even / .   words=['w-check', 'w-both', 'w-block', 'w-feel', 'w-even'] goal=2
+     tag=이유 설명 icon=check decoy='for your comfort' blank='block' opts=['block', 'bed', 'table', 'sheet']
+     dKo: ['마취가 아직 고르지 않아 양쪽을 확인하고 있어요.', '양쪽을 확인하는 동안 불빛을 낮출게요.']
+     why: so the block feels even처럼 so 뒤에 목적을 붙이면 왜 양쪽을 보는지 바로 이해돼요. We're checking은 환자와 팀이 함께 한다는 느낌을 줘요.
+=== 3 시술 중 활력 감시
+3.0 KP The beeping is just the monitor tracking your numbers.
+     ko: 삐 소리는 모니터가 수치를 추적하는 것뿐이에요.
+     chunks: The beeping / is just / the monitor / tracking your numbers / .   words=['w-beep', 'w-monitor', 'w-track', 'w-number'] goal=2
+     tag=소리 설명 icon=monitor decoy='recording your voice' blank='monitor' opts=['monitor', 'pump', 'cuff', 'bed']
+     dKo: ['삐 소리는 모니터가 수치 변화를 알리는 거예요.', '삐 소리는 모니터가 심장 박동에 맞춰 나는 것뿐이에요.']
+     why: The beeping is just...의 just가 소리가 아무 문제 신호가 아니라는 뜻처럼 들려요. 환자가 소리에 놀라는 상황에서 소리의 정체를 먼저 말해 줘요.
+3.1 KP Your blood pressure and heart rate look good.
+     ko: 혈압과 심박수가 좋아 보여요.
+     chunks: Your blood pressure / and heart rate / look good / .   words=['w-blood', 'w-pressure', 'w-heart', 'w-rate', 'w-look'] goal=1
+     tag=상태 전달 icon=chartup decoy='and oxygen level' blank='good' opts=['low', 'high', 'weak', 'good']
+     dKo: ['혈압과 심박수가 조금 낮아 보여요.', '혈압과 심박수는 화면에 떠요.']
+     why: look good처럼 짧은 평가 문장은 환자가 가장 궁금한 결과를 바로 알려 줘요. 항목 이름을 먼저 대면 무엇이 좋은지도 전해져요.
+3.2 KP I'm watching everything closely the whole time.
+     ko: 내내 모든 걸 자세히 지켜보고 있어요.
+     chunks: I'm watching everything / closely / the whole time / .   words=['w-watch', 'w-everything', 'w-closely', 'w-whole'] goal=1
+     tag=감시 안내 icon=magnify decoy='your numbers' blank='closely' opts=['quietly', 'loosely', 'closely', 'slowly']
+     dKo: ['내내 모든 걸 조용히 지켜보고 있어요.', '저희 팀도 곁에서 지켜보고 있어요.']
+     why: 진행형 I'm watching은 지금 하고 있는 일을 알려 줘요. closely와 the whole time이 계속 지켜본다는 점을 강조해요.
+3.3    That beeping sound just means the monitor is working.
+     ko: 그 삐 소리는 모니터가 작동하고 있다는 뜻일 뿐이에요.
+     chunks: That beeping sound / just means / the monitor / is working / .   words=['w-beep', 'w-mean', 'w-monitor', 'w-work'] goal=2
+     tag=소리 설명 icon=monitor decoy='is charging' blank='working' opts=['charging', 'working', 'resetting', 'updating']
+     dKo: ['그 삐 소리는 모니터가 확인이 필요하다는 뜻일 수 있어요.', '그 불빛은 모니터가 작동하고 있다는 뜻일 뿐이에요.']
+     why: just means 뒤에 소리가 뜻하는 것을 한 줄로 붙이는 틀이에요. 확인되지 않은 소리를 단정하지 않도록 이 문장은 상황을 보고 쓰는 게 좋아요.
+3.4    Your numbers still look good right now.
+     ko: 수치는 지금도 계속 좋아 보여요.
+     chunks: Your numbers / still look good / right now / .   words=['w-number', 'w-look', 'w-right'] goal=1
+     tag=상태 전달 icon=chartup decoy='this morning' blank='still' opts=['barely', 'still', 'rarely', 'hardly']
+     dKo: ['수치는 지금도 흔들려 보여요.', '수치는 화면에 올라오고 있어요.']
+     why: still을 넣으면 앞서 말한 좋은 상태가 지금도 이어진다는 뜻이 돼요. right now가 말하는 시점을 현재로 못 박아 줘요.
+=== 4 환자 안심 소통
+4.0 KP It's normal to feel nervous being awake for this.
+     ko: 이걸 위해 깨어 있으면서 긴장되는 건 정상이에요.
+     chunks: It's normal / to feel nervous / being awake / for this / .   words=['w-normal', 'w-feel', 'w-nervous', 'w-awake'] goal=1
+     tag=공감 icon=faceWorried decoy='being cold' blank='nervous' opts=['nervous', 'bored', 'angry', 'proud']
+     dKo: ['이걸 위해 깨어 있으면서 궁금한 건 정상이에요.', '이걸 위해 깨어 있으면서 지치는 건 정상이에요.']
+     why: It's normal to feel...은 감정을 먼저 인정하는 말이에요. being awake for this가 긴장의 원인을 짚어 줘서 환자가 이해받는다고 느껴요.
+4.1 KP You won't feel pain, just some pressure at times.
+     ko: 통증은 없고, 가끔 눌리는 느낌만 있을 거예요.
+     chunks: You won't feel / pain / , just some pressure / at times / .   words=['w-feel', 'w-pain', 'w-pressure'] goal=2
+     tag=감각 안내 icon=faceWorried decoy='at night' blank='pressure' opts=['warmth', 'tapping', 'buzzing', 'pressure']
+     dKo: ['통증은 없고, 가끔 차가운 느낌만 있을 거예요.', '통증은 없고, 계속 눌리는 느낌만 있을 거예요.']
+     why: You won't feel...로 오지 않을 감각을 먼저 말하고 just some pressure로 올 감각을 알려요. 이 약속은 환자 상태에 따라 달라질 수 있어서 이 문장은 상황을 보고 써요.
+4.2 KP I'll be right here talking you through it.
+     ko: 제가 바로 여기서 계속 말씀드리며 함께할게요.
+     chunks: I'll be right here / talking you / through it / .   words=['w-right', 'w-talk', 'w-through'] goal=2
+     tag=곁에서 지지 icon=handshake2 decoy='right behind' blank='talking' opts=['singing', 'joking', 'talking', 'whistling']
+     dKo: ['제가 바로 여기서 어깨를 받치며 함께할게요.', '제가 바로 여기서 계속 이야기를 들으며 함께할게요.']
+     why: right here는 지금 이 자리에 있다는 뜻으로 곁에 머문다는 약속처럼 들려요. talking you through it은 말로 이끌어 준다는 표현이에요.
+4.3    It's normal to feel a little scared right now.
+     ko: 지금 조금 무서운 건 정상이에요.
+     chunks: It's normal / to feel / a little scared / right now / .   words=['w-normal', 'w-feel', 'w-scared', 'w-right'] goal=1
+     tag=공감 icon=faceWorried decoy='this morning' blank='scared' opts=['hungry', 'proud', 'scared', 'tired']
+     dKo: ['지금 조금 추운 건 정상이에요.', '지금 조금 지치는 건 정상이에요.']
+     why: a little을 넣으면 큰 두려움이 아니라 조금 무서운 정도로 부드럽게 말해져요. right now는 지금 이 순간의 감정이라는 걸 알려 줘요.
+4.4    I'll talk you through every step.
+     ko: 모든 단계를 말씀드리며 함께할게요.
+     chunks: I'll talk you / through every / step / .   words=['w-talk', 'w-through', 'w-step'] goal=2
+     tag=곁에서 지지 icon=handshake2 decoy='the monitor' blank='step' opts=['sound', 'step', 'tool', 'light']
+     dKo: ['모든 단계를 보여 드리며 함께할게요.', '모든 단계마다 질문을 받으며 함께할게요.']
+     why: every step이 모든 단계마다 말해 준다는 범위를 보여 줘요. talk you through는 도와주는 사람이 말로 이끈다는 표현이에요.
+=== 5 국소마취제 확인
+5.0 KP Can we confirm the drug, concentration, and dose?
+     ko: 약물과 농도, 용량을 확인할까요?
+     chunks: Can we confirm / the drug / , concentration, and dose / ?   words=['w-confirm', 'w-drug', 'w-concentration', 'w-dose'] goal=1
+     tag=확인 요청 icon=pill decoy='the needle' blank='dose' opts=['dose', 'color', 'shape', 'size']
+     dKo: ['약물과 농도, 용량을 읽어 볼까요?', '약물과 농도, 용량이 적힌 라벨을 볼까요?']
+     why: Can we...?로 함께 확인하자고 묻는 형태라 동료에게 부담이 적어요. 약물, 농도, 용량을 한 번에 나열해서 확인할 항목을 빠뜨리지 않게 해요.
+5.1 KP Bupivacaine 0.5 percent — is that what's drawn up?
+     ko: 부피바카인 0.5퍼센트 — 준비된 게 맞나요?
+     chunks: Bupivacaine 0.5 percent / — is that / what's drawn / up / ?   words=['w-bupivacaine', 'w-percent', 'w-draw'] goal=1
+     tag=확인 질문 icon=pill decoy="what's labeled" blank='drawn' opts=['mixed', 'poured', 'picked', 'drawn']
+     dKo: ['부피바카인 0.5퍼센트 — 라벨이 맞나요?', '부피바카인 0.5퍼센트 — 처방에 적힌 게 맞나요?']
+     why: 숫자와 이름을 먼저 대고 is that what's drawn up?으로 맞는지 묻는 방식이에요. 준비된 것을 소리 내어 읽으면 확인이 분명해져요.
+5.2 KP Let's double-check the expiration together.
+     ko: 유효기간을 함께 다시 확인합시다.
+     chunks: Let's double-check / the expiration / together / .   words=['w-double', 'w-expiration', 'w-together'] goal=2
+     tag=함께 확인 icon=pill decoy='the tubing' blank='together' opts=['alone', 'quietly', 'briefly', 'together']
+     dKo: ['유효기간을 라벨에서 찾읍시다.', '유효기간을 함께 읽읍시다.']
+     why: Let's double-check는 한 번 확인한 것을 다시 한 번 보자는 제안이에요. together가 혼자가 아니라 함께 본다는 뜻이에요.
+5.3    The dose and concentration match what's ordered.
+     ko: 용량과 농도가 처방과 일치해요.
+     chunks: The dose / and concentration match / what's ordered / .   words=['w-dose', 'w-concentration', 'w-match', 'w-order'] goal=1
+     tag=확인 보고 icon=check decoy="what's stocked" blank='ordered' opts=['stocked', 'delivered', 'ordered', 'billed']
+     dKo: ['용량과 농도를 처방과 맞춰 봐요.', '용량과 농도가 처방과 거의 일치해요.']
+     why: match what's ordered는 처방과 맞는지 비교한 결과를 전하는 틀이에요. 용량과 농도를 같이 말해 확인한 항목을 분명히 해요.
+5.4    Let's confirm the expiration date before we draw it up.
+     ko: 준비하기 전에 유효기간을 확인합시다.
+     chunks: Let's confirm / the expiration date / before we draw / it up / .   words=['w-confirm', 'w-expiration', 'w-date', 'w-draw'] goal=2
+     tag=함께 확인 icon=pill decoy='the delivery date' blank='draw' opts=['mix', 'draw', 'open', 'shake']
+     dKo: ['유효기간이 적힌 앰풀을 듭시다.', '준비하기 전에 유효기간을 읽읍시다.']
+     why: before we draw it up으로 확인할 때를 준비 전으로 못 박아요. Let's confirm은 같이 하자는 청유라 동료 사이에 어울려요.
+=== 6 블록 레벨 상승 감시
+6.0 KP Tell me if the numbness is moving up your chest.
+     ko: 감각 없는 느낌이 가슴 쪽으로 올라오면 말씀해 주세요.
+     chunks: Tell me / if the numbness / is moving up / your chest / .   words=['w-tell', 'w-numbness', 'w-move', 'w-chest'] goal=1
+     tag=이상 알림 요청 icon=bell decoy='your spine' blank='numbness' opts=['numbness', 'itching', 'swelling', 'redness']
+     dKo: ['감각 없는 느낌이 가슴까지 올라오는지 먼저 살필게요.', '감각 없는 느낌이 가슴 쪽으로 올라오면 고개를 끄덕여 주세요.']
+     why: Tell me if로 환자가 알려 줄 때를 정해 줘요. numbness is moving up처럼 방향까지 말해야 환자가 무엇을 느껴야 알릴지 알 수 있어요.
+6.1 KP Take a slow, easy breath for me — how does that feel?
+     ko: 천천히 편하게 숨을 쉬어 보세요 — 어떤 느낌이세요?
+     chunks: Take a slow, easy breath / for me / — how does that / feel / ?   words=['w-slow', 'w-easy', 'w-breath', 'w-feel'] goal=2
+     tag=호흡 확인 icon=stetho decoy='a quick look' blank='breath' opts=['breath', 'stretch', 'rest', 'step']
+     dKo: ['천천히 편하게 숨을 쉬어 보세요 — 말하기 편하세요?', '천천히 편하게 숨을 쉬어 보세요 — 같이 세어 드릴게요.']
+     why: Take a slow, easy breath for me처럼 for me를 붙이면 지시가 부탁처럼 들려요. how does that feel?로 환자가 느낀 점을 바로 물어요.
+6.2 KP I'm letting anesthesia know right away.
+     ko: 마취과에 바로 알리고 있어요.
+     chunks: I'm letting / anesthesia know / right away / .   words=['w-let', 'w-anesthesia', 'w-right'] goal=2
+     tag=알림 보고 icon=siren decoy='about the cuff' blank='anesthesia' opts=['pharmacy', 'radiology', 'laboratory', 'anesthesia']
+     dKo: ['숨 쉬는 속도를 세고 있어요.', '지금 느낌을 잘 듣고 있어요.']
+     why: 진행형 I'm letting과 right away를 함께 써서 지금 바로 하고 있다는 뜻을 전해요. 환자에게 알리는 일을 숨기지 않고 말하는 방식이에요.
+6.3    Let me know the moment it feels different.
+     ko: 느낌이 달라지는 순간 바로 알려 주세요.
+     chunks: Let me know / the moment / it feels different / .   words=['w-let', 'w-moment', 'w-feel', 'w-different'] goal=1
+     tag=이상 알림 요청 icon=bell decoy='you hear a beep' blank='feels' opts=['looks', 'sounds', 'feels', 'smells']
+     dKo: ['느낌이 달라지는지 먼저 물어볼게요.', '느낌이 달라지는지 함께 지켜봐요.']
+     why: the moment는 바로 그 순간이라는 뜻으로 즉시 알려 달라는 말이에요. 느낌이 달라지는 시점이 중요한 장면에서 쓰기 좋아요.
+6.4    I'll check your breathing and tell the team.
+     ko: 호흡을 확인하고 팀에 알릴게요.
+     chunks: I'll check / your breathing / and tell the team / .   words=['w-check', 'w-breath', 'w-tell', 'w-team'] goal=2
+     tag=확인 보고 icon=stetho decoy='your gown' blank='breathing' opts=['hearing', 'breathing', 'vision', 'mood']
+     dKo: ['호흡이 편해지게 도울게요.', '호흡하는 동안 팔을 잡을게요.']
+     why: I'll check와 and tell the team을 한 문장으로 이어 확인한 뒤 알린다는 순서를 보여 줘요. 환자에게는 무엇을 할지와 누구에게 알릴지를 함께 말하게 돼요.
+=== 7 교감차단 저혈압·서맥
+7.0 KP Her pressure and heart rate are both falling.
+     ko: 혈압과 심박수가 둘 다 떨어지고 있어요.
+     chunks: Her pressure / and heart rate / are both falling / .   words=['w-pressure', 'w-heart', 'w-rate', 'w-both', 'w-fall'] goal=1
+     tag=상태 보고 icon=chartup decoy='are both displayed' blank='pressure' opts=['glucose', 'pressure', 'sodium', 'hemoglobin']
+     dKo: ['혈압과 심박수가 둘 다 빠르게 떨어지고 있어요.', '혈압과 심박수가 둘 다 낮게 나와요.']
+     why: Her pressure and heart rate처럼 두 수치를 이름으로 나란히 말하고 are both falling으로 방향을 이어요. 간결하게 항목과 변화를 함께 알리는 보고 틀이에요.
+7.1 KP Let's give fluids and have ephedrine ready.
+     ko: 수액을 주고 에페드린을 준비해 둡시다.
+     chunks: Let's give fluids / and have / ephedrine ready / .   words=['w-give', 'w-fluid', 'w-ephedrine', 'w-ready'] goal=2
+     tag=대응 제안 icon=pill decoy='a warmer ready' blank='fluids' opts=['fluids', 'blankets', 'towels', 'pillows']
+     dKo: ['수액을 주기 전에 라인이 열려 있는지 봅시다.', '수액을 주고 에페드린 둘 자리를 봅시다.']
+     why: Let's로 함께 하자고 제안하면서 give와 have ready로 지금 할 일과 준비할 일을 나눠요. 약을 쓸지 정하는 일은 마취과의 판단을 따라요.
+7.2 KP I'll grab atropine in case the rate keeps dropping.
+     ko: 맥박수가 계속 떨어지면 대비해 아트로핀을 챙길게요.
+     chunks: I'll grab atropine / in case / the rate keeps / dropping / .   words=['w-grab', 'w-atropine', 'w-rate', 'w-keep', 'w-drop'] goal=2
+     tag=대비 보고 icon=pill decoy='since the rate keeps' blank='grab' opts=['hide', 'label', 'mark', 'grab']
+     dKo: ['맥박수가 더 떨어지기 전에 아트로핀을 챙길게요.', '맥박수는 모니터 오른쪽 아래 숫자로 나와요.']
+     why: in case 뒤에 걱정되는 상황을 붙이면 미리 준비하는 이유가 돼요. I'll grab은 짧고 바로 움직이겠다는 해요체 구어예요.
+7.3    Both her pressure and rate keep falling.
+     ko: 혈압과 맥박수가 둘 다 계속 떨어지고 있어요.
+     chunks: Both her pressure / and rate / keep falling / .   words=['w-both', 'w-pressure', 'w-rate', 'w-keep', 'w-fall'] goal=1
+     tag=상태 보고 icon=chartup decoy='and temperature' blank='pressure' opts=['temperature', 'sodium', 'pressure', 'potassium']
+     dKo: ['혈압과 맥박수가 둘 다 점점 빨리 떨어지고 있어요.', '혈압과 맥박수가 둘 다 많이 떨어졌어요.']
+     why: Both를 문장 앞에 두면 두 수치가 함께 변한다는 점이 먼저 들려요. keep falling은 한 번이 아니라 계속된다는 뜻이에요.
+7.4    I'm giving fluids now and keeping ephedrine ready.
+     ko: 지금 수액을 주면서 에페드린도 준비해 두고 있어요.
+     chunks: I'm giving fluids / now and / keeping ephedrine ready / .   words=['w-give', 'w-fluid', 'w-keep', 'w-ephedrine', 'w-ready'] goal=2
+     tag=진행 보고 icon=siren decoy='the pump ready' blank='giving' opts=['taking', 'losing', 'giving', 'wasting']
+     dKo: ['지금 수액을 주면서 맥을 다시 짚고 있어요.', '지금 수액을 주면서 라인이 잘 들어가는지 보고 있어요.']
+     why: I'm giving과 keeping으로 지금 하고 있는 일 둘을 and로 이어 말해요. now가 들어가 있어서 아직 끝나지 않은 일이라는 게 전해져요.
+=== 8 부위마취 실패 보완
+8.0 KP Show me exactly where you still feel sharp pain.
+     ko: 아직 날카롭게 아픈 곳을 정확히 보여 주세요.
+     chunks: Show me / exactly where / you still feel / sharp pain / .   words=['w-show', 'w-exactly', 'w-where', 'w-feel', 'w-sharp', 'w-pain'] goal=1
+     tag=확인 요청 icon=magnify decoy='dull aching' blank='sharp' opts=['dull', 'sharp', 'mild', 'constant']
+     dKo: ['아픈 곳이 잘 보이도록 불을 더 켤게요.', '아직 날카롭게 아프시다니 많이 힘드시겠어요.']
+     why: Show me exactly where처럼 위치를 정확히 말하게 하는 요청이에요. still이 앞서 있던 통증이 아직 남아 있다는 뜻을 더해요.
+8.1 KP You shouldn't feel anything sharp — thank you for telling me.
+     ko: 날카로운 느낌은 없어야 해요 — 말씀해 주셔서 감사해요.
+     chunks: You shouldn't feel anything sharp / — thank you / for telling / me / .   words=['w-feel', 'w-sharp', 'w-thank', 'w-tell'] goal=1
+     tag=공감 icon=faceWorried decoy='for asking' blank='telling' opts=['telling', 'asking', 'waiting', 'staying']
+     dKo: ['날카로운 느낌은 없어야 해요 — 기다려 주셔서 감사해요.', '날카로운 느낌이 어디서 오는지 함께 살펴볼게요.']
+     why: You shouldn't...로 말하면 환자가 느끼는 게 이상하다는 걸 확인해 줘요. thank you for telling me가 알려 준 일을 고맙게 받아들이는 말이에요.
+8.2 KP I'll let anesthesia know so we can add more coverage.
+     ko: 마취과에 알려서 마취 범위를 더 넓힐게요.
+     chunks: I'll let anesthesia know / so we can / add more / coverage / .   words=['w-let', 'w-anesthesia', 'w-add', 'w-coverage'] goal=2
+     tag=알림 보고 icon=siren decoy='go over' blank='coverage' opts=['drapes', 'lights', 'pillows', 'coverage']
+     dKo: ['마취과에 알려서 방법을 의논할게요.', '마취과에 알려서 마취 범위를 살필게요.']
+     why: I'll let anesthesia know로 누구에게 알릴지 말하고 so we can으로 목적을 붙여요. 범위를 늘리는 결정과 시행은 마취과가 해요.
+8.3    Point to exactly where it still hurts.
+     ko: 아직 아픈 곳을 정확히 가리켜 주세요.
+     chunks: Point to exactly / where it / still hurts / .   words=['w-point', 'w-exactly', 'w-where', 'w-hurt'] goal=1
+     tag=확인 요청 icon=magnify decoy='still itches' blank='hurts' opts=['itches', 'pulls', 'shakes', 'hurts']
+     dKo: ['아픈 곳을 가리키기 쉽게 팔을 풀게요.', '아직 아픈 곳을 정확히 말로 설명해 주세요.']
+     why: Point to는 말이 아니라 손가락으로 가리키게 하는 요청이에요. exactly where it still hurts가 아픈 자리를 정확히 짚게 해요.
+8.4    Thank you for telling me — I'll add more coverage now.
+     ko: 말씀해 주셔서 감사해요 — 지금 마취 범위를 더 넓힐게요.
+     chunks: Thank you / for telling me / — I'll add / more coverage now / .   words=['w-thank', 'w-tell', 'w-add', 'w-coverage'] goal=2
+     tag=공감 icon=handshake2 decoy='more blankets now' blank='add' opts=['lose', 'drop', 'add', 'trim']
+     dKo: ['도와주셔서 감사해요 — 지금 마취 범위를 더 넓힐게요.', '말씀해 주셔서 감사해요 — 지금 호흡을 세고 있어요.']
+     why: Thank you for telling me로 먼저 고마움을 말해 환자가 계속 말할 마음이 들게 해요. 추가 마취를 누가 하는지는 장면에 따라 달라서 이 문장은 상황을 보고 써요.
+=== 9 이상 감각 신경 자극
+9.0 KP Tell me right away if you feel any shooting or electric feeling.
+     ko: 찌릿하거나 전기가 흐르는 느낌이 들면 바로 말씀해 주세요.
+     chunks: Tell me / right away / if you feel any shooting / or electric feeling / .   words=['w-tell', 'w-right', 'w-feel', 'w-shoot', 'w-electric'] goal=1
+     tag=이상 알림 요청 icon=bell decoy='if you feel any itching' blank='electric' opts=['heavy', 'electric', 'itchy', 'warm']
+     dKo: ['찌릿하거나 전기가 흐르는 느낌이 드는지 먼저 물어볼게요.', '찌릿하거나 전기가 흐르는 느낌은 신경에서 와요.']
+     why: Tell me right away if로 즉시 알려 달라는 때를 정해요. shooting or electric feeling처럼 환자가 알아들을 만한 느낌 말로 설명해 줘요.
+9.1 KP Which leg, and how far down did it go?
+     ko: 어느 다리이고, 얼마나 아래까지 내려갔나요?
+     chunks: Which leg / , and how far / down did it / go / ?   words=['w-which', 'w-leg', 'w-far', 'w-down'] goal=1
+     tag=증상 확인 icon=magnify decoy='Which arm' blank='leg' opts=['leg', 'arm', 'hand', 'neck']
+     dKo: ['어느 다리이고, 얼마나 오래 찌릿했나요?', '어느 다리이고, 지금도 계속 찌릿하세요?']
+     why: Which leg로 쪽을 먼저 묻고 how far down으로 범위를 묻는 두 부분 질문이에요. 한 문장에 위치와 정도를 함께 묻는 틀이에요.
+9.2 KP I'm letting the anesthesiologist know immediately.
+     ko: 마취과 의사에게 즉시 알리고 있어요.
+     chunks: I'm letting / the anesthesiologist / know immediately / .   words=['w-let', 'w-anesthesiologist', 'w-immediately'] goal=2
+     tag=알림 보고 icon=siren decoy='the monitor' blank='anesthesiologist' opts=['anesthesiologist', 'radiologist', 'cardiologist', 'ophthalmologist']
+     dKo: ['다리 상태를 바로 살펴보고 있어요.', '다리가 어떤지 천천히 말씀해 주세요.']
+     why: 진행형으로 immediately를 붙이면 지금 즉시 하고 있다는 뜻이 돼요. 시술한 마취과 의사가 곁에 있을 수 있어서 이 문장은 상황을 보고 써요.
+9.3    Tell me which leg it's in.
+     ko: 어느 다리인지 말씀해 주세요.
+     chunks: Tell me / which leg / it's in / .   words=['w-tell', 'w-which', 'w-leg'] goal=1
+     tag=증상 확인 icon=magnify decoy='which hand' blank='leg' opts=['wrist', 'jaw', 'elbow', 'leg']
+     dKo: ['어느 다리인지 가리켜 주세요.', '다리가 보이게 가운을 올릴게요.']
+     why: Tell me which leg처럼 which를 쓰면 정해진 후보 중에서 고르게 해요. 짧게 하나만 답하면 되니 환자가 말하기 쉬워요.
+9.4    I'll go let anesthesia know right away.
+     ko: 지금 바로 마취과에 알리러 갈게요.
+     chunks: I'll go / let anesthesia know / right away / .   words=['w-let', 'w-anesthesia', 'w-right'] goal=2
+     tag=알림 보고 icon=siren decoy='bring the cart' blank='anesthesia' opts=['radiology', 'pharmacy', 'anesthesia', 'laboratory']
+     dKo: ['지금 바로 다리 상태를 살펴요.', '지금 바로 증상을 다시 들어 볼게요.']
+     why: I'll go ... right away로 지금 가겠다는 뜻을 전해요. 환자 곁을 떠나야 하는지는 장면에 따라 달라서 이 문장은 상황을 보고 써요.
+=== 10 배뇨 지연 감시
+10.0 KP It can be hard to void for a while after a spinal.
+     ko: 척추마취 후에는 한동안 배뇨가 어려울 수 있어요.
+     chunks: It can be hard / to void / for a while / after a spinal / .   words=['w-hard', 'w-void', 'w-while', 'w-after', 'w-spinal'] goal=1
+     tag=예상 설명 icon=hospital decoy='at night' blank='void' opts=['hear', 'void', 'chew', 'blink']
+     dKo: ['척추마취 후에는 한동안 많이 졸릴 수 있어요.', '척추마취 후에는 한동안 다리가 무거울 수 있어요.']
+     why: It can be hard to...처럼 can을 쓰면 늘 그런 게 아니라 그럴 수 있다는 가능성을 말해요. after a spinal로 원인이 되는 때를 짚어 줘요.
+10.1 KP Let me check your bladder with a quick scan.
+     ko: 빠른 스캔으로 방광을 확인해 볼게요.
+     chunks: Let me check / your bladder / with a quick / scan / .   words=['w-check', 'w-bladder', 'w-quick', 'w-scan'] goal=2
+     tag=확인 제안 icon=stetho decoy='press' blank='bladder' opts=['kidney', 'bladder', 'spine', 'lungs']
+     dKo: ['방광을 스캔할 수 있게 이불을 살짝 걷을게요.', '아랫배를 만져 방광을 확인할게요.']
+     why: Let me check는 허락을 구하는 말투라 환자가 거부감 없이 받아들여요. with a quick scan으로 방법과 짧은 시간을 함께 알려 줘요.
+10.2 KP We can help empty it if it's too full.
+     ko: 너무 가득 차면 비우도록 도와드릴 수 있어요.
+     chunks: We can help / empty it / if it's / too full / .   words=['w-help', 'w-empty', 'w-too', 'w-full'] goal=2
+     tag=도움 제안 icon=handshake2 decoy='walk you' blank='full' opts=['full', 'tight', 'heavy', 'high']
+     dKo: ['불편하시면 자세를 바꾸도록 도와드려요.', '너무 가득 차면 의사 선생님께 말씀드려요.']
+     why: We can help는 대신 해 준다기보다 돕겠다는 뜻이에요. if it's too full로 도움이 필요한 때를 구체적으로 말해요.
+10.3    It's normal to feel full after a spinal.
+     ko: 척추마취 후에 가득 찬 느낌이 드는 건 정상이에요.
+     chunks: It's normal / to feel full / after a spinal / .   words=['w-normal', 'w-feel', 'w-full', 'w-after', 'w-spinal'] goal=1
+     tag=증상 설명 icon=faceWorried decoy='to feel itchy' blank='full' opts=['numb', 'itchy', 'hungry', 'full']
+     dKo: ['척추마취 후에 가득 찬 느낌이 드는 건 알려 주셔야 해요.', '척추마취 후에 졸린 느낌이 드는 건 정상이에요.']
+     why: It's normal to...로 시작하면 환자가 느낀 것을 인정하는 말이에요. 이 정도가 정상인지는 상황에 따라 달라서 이 문장은 상황을 보고 써요.
+10.4    Let's scan your bladder and see how full it is.
+     ko: 방광을 스캔해서 얼마나 찼는지 봅시다.
+     chunks: Let's scan / your bladder / and see / how full it is / .   words=['w-scan', 'w-bladder', 'w-full'] goal=2
+     tag=확인 제안 icon=stetho decoy='what color it is' blank='bladder' opts=['spine', 'knee', 'bladder', 'shoulder']
+     dKo: ['방광을 스캔하러 스캐너를 가져옵시다.', '방광을 스캔해서 얼마나 찼는지 적읍시다.']
+     why: Let's scan에서 Let's는 환자와 함께 하자는 말이에요. and see how full it is로 확인할 목적을 덧붙여요.
+=== 11 항응고 척추혈종 위험
+11.0 KP When did she last take her anticoagulant?
+     ko: 마지막으로 항응고제를 언제 복용했나요?
+     chunks: When did she / last take / her anticoagulant / ?   words=['w-when', 'w-last', 'w-anticoagulant'] goal=1
+     tag=복용 시각 질문 icon=calendar decoy='her antibiotic' blank='anticoagulant' opts=['antibiotic', 'antacid', 'anticoagulant', 'vitamin']
+     dKo: ['마지막 복용 시각이 차트에 있나요?', '마지막 복용 날짜를 보호자께 물어볼까요?']
+     why: When did she last...?는 마지막이 언제인지 시각을 묻는 틀이에요. last를 take 앞에 두면 처음이 아니라 가장 최근 복용을 묻는다는 점이 분명해요.
+11.1 KP Neuraxial anesthesia raises the risk of spinal hematoma.
+     ko: 신경축 마취는 척추혈종 위험을 높입니다.
+     chunks: Neuraxial anesthesia raises / the risk / of spinal hematoma / .   words=['w-neuraxial', 'w-anesthesia', 'w-raise', 'w-risk', 'w-spinal', 'w-hematoma'] goal=2
+     tag=위험 설명 icon=lab decoy='of knee pain' blank='spinal' opts=['dental', 'spinal', 'ankle', 'scalp']
+     dKo: ['신경축 마취는 저혈압 위험을 높입니다.', '신경축 마취는 두통 위험을 높일 수 있습니다.']
+     why: raises the risk of처럼 위험이 커지는 방향을 동사 하나로 말해요. 동료끼리 원리를 확인하는 문장은 장면에 따라 쓰는 사람이 달라서 이 문장은 상황을 보고 써요.
+11.2 KP Let's confirm the safe interval before proceeding.
+     ko: 진행하기 전에 안전한 간격을 확인합시다.
+     chunks: Let's confirm / the safe interval / before proceeding / .   words=['w-confirm', 'w-safe', 'w-interval', 'w-before', 'w-proceed'] goal=2
+     tag=함께 확인 icon=check decoy='the lab values' blank='safe' opts=['safe', 'short', 'usual', 'same']
+     dKo: ['안전한 간격이 나온 기록을 찾읍시다.', '진행하기 전에 안전한 간격을 기록에서 확인합시다.']
+     why: Let's confirm에 before proceeding을 붙여 진행 전에 확인할 일이라는 순서를 짚어요. the safe interval은 확인할 대상을 이름으로 말해요.
+11.3    The risk of hematoma is higher with anticoagulants.
+     ko: 항응고제를 쓰면 혈종 위험이 더 높아집니다.
+     chunks: The risk / of hematoma / is higher with anticoagulants / .   words=['w-risk', 'w-hematoma', 'w-high', 'w-anticoagulant'] goal=2
+     tag=위험 설명 icon=lab decoy='is higher with caffeine' blank='anticoagulants' opts=['antihistamines', 'antacids', 'laxatives', 'anticoagulants']
+     dKo: ['항응고제를 쓰면 출혈 위험이 더 높아집니다.', '항응고제를 쓰면 멍 위험이 더 높아집니다.']
+     why: is higher with 뒤에 원인을 붙이면 무엇 때문에 위험이 커지는지 말해져요. 동료끼리는 위험의 방향과 원인을 짧게 주고받아요.
+11.4    Let's confirm when the anticoagulant was last given.
+     ko: 항응고제가 마지막으로 언제 투여됐는지 확인합시다.
+     chunks: Let's confirm / when the anticoagulant / was last given / .   words=['w-confirm', 'w-when', 'w-anticoagulant', 'w-last', 'w-give'] goal=1
+     tag=함께 확인 icon=calendar decoy='how the anticoagulant' blank='last' opts=['first', 'ever', 'only', 'last']
+     dKo: ['항응고제 마지막 투여 시간을 차트에서 봅시다.', '항응고제 마지막 투여 시각을 함께 찾읍시다.']
+     why: when 절을 확인 대상으로 삼아 언제였는지를 한 번에 짚어요. was last given은 마지막 투여라는 수동 표현이라 누가 줬는지보다 시점이 먼저 들려요.
+=== 12 두통 예방 소통
+12.0 KP Post-spinal headaches are uncommon but can happen.
+     ko: 척추마취 후 두통은 흔치 않지만 생길 수 있어요.
+     chunks: Post-spinal headaches / are uncommon / but can happen / .   words=['w-post', 'w-spinal', 'w-headache', 'w-uncommon', 'w-happen'] goal=1
+     tag=환자 안심 icon=faceWorried decoy='Post-op nausea' blank='headaches' opts=['rashes', 'fevers', 'headaches', 'chills']
+     dKo: ['척추마취 후 어지러움은 흔치 않지만 생길 수 있어요.', '척추마취 후 요통은 흔치 않지만 생길 수 있어요.']
+     why: are uncommon but can happen처럼 but으로 낮은 가능성과 그래도 생길 수 있다는 점을 함께 말해요. 겁주지 않으면서 사실을 숨기지 않는 방식이에요.
+12.1 KP Tell us if you get a headache that's worse when you sit up.
+     ko: 앉으면 더 심해지는 두통이 생기면 알려 주세요.
+     chunks: Tell us / if you get a headache / that's worse / when you sit up / .   words=['w-tell', 'w-headache', 'w-worse', 'w-when', 'w-sit'] goal=2
+     tag=이상 알림 요청 icon=bell decoy='when you cough' blank='headache' opts=['backache', 'headache', 'stomachache', 'earache']
+     dKo: ['앉으면 더 심해지는 두통이 있는지 물어볼게요.', '앉으면 더 심해지는 두통이 생기면 벨을 눌러 주세요.']
+     why: Tell us if you get 뒤에 알릴 증상을 붙이고 that's worse when으로 알릴 특징을 말해요. 앉을 때 심해지는 두통이라는 구체적인 단서를 주어요.
+12.2 KP Staying hydrated and resting can help.
+     ko: 수분을 충분히 섭취하고 쉬는 게 도움이 돼요.
+     chunks: Staying hydrated / and resting / can help / .   words=['w-hydrated', 'w-help'] goal=1
+     tag=일반 안내 icon=coffee decoy='and sleeping' blank='resting' opts=['resting', 'standing', 'bending', 'sitting']
+     dKo: ['수분을 충분히 섭취하고 천천히 일어나는 게 좋아요.', '따뜻하게 지내고 쉬는 게 도움이 돼요.']
+     why: Staying hydrated and resting처럼 동명사 둘을 and로 이어 주어로 삼아요. 두통 예방 효과가 확실한지는 장면에 따라 달라서 이 문장은 상황을 보고 써요.
+12.3    It's uncommon, but let us know if it happens.
+     ko: 흔치는 않지만, 생기면 저희에게 알려 주세요.
+     chunks: It's uncommon / , but let us / know / if it happens / .   words=['w-uncommon', 'w-let', 'w-happen'] goal=2
+     tag=이상 알림 요청 icon=bell decoy='if it itches' blank='know' opts=['know', 'hear', 'guess', 'doubt']
+     dKo: ['흔치는 않지만, 생기면 저희에게 적어 주세요.', '흔치는 않지만, 생기는지 저희가 살펴볼게요.']
+     why: It's uncommon, but으로 가능성을 낮춰 말한 뒤 let us know로 알려 달라고 이어요. if it happens의 it이 앞서 말한 두통을 가리켜요.
+12.4    Sitting up can make the headache worse.
+     ko: 앉아 있으면 두통이 더 심해질 수 있어요.
+     chunks: Sitting up / can make / the headache worse / .   words=['w-sit', 'w-headache', 'w-worse'] goal=2
+     tag=증상 설명 icon=stetho decoy='the cramp worse' blank='headache' opts=['cramp', 'itch', 'rash', 'headache']
+     dKo: ['서 있으면 두통이 더 심해질 수 있어요.', '앉아 있으면 어지러움이 더 심해질 수 있어요.']
+     why: Sitting up처럼 자세를 주어로 쓰면 어떤 행동이 두통을 심하게 하는지 말해져요. can make ... worse로 가능성을 부드럽게 알려요.
+=== 13 진정 병용 감시
+13.0 KP It's okay to feel sleepy — I'm watching your breathing.
+     ko: 졸린 건 괜찮아요 — 호흡을 지켜보고 있어요.
+     chunks: It's okay / to feel sleepy / — I'm watching / your breathing / .   words=['w-okay', 'w-feel', 'w-sleepy', 'w-watch', 'w-breath'] goal=1
+     tag=공감 icon=faceWorried decoy='to feel relaxed' blank='breathing' opts=['temperature', 'expression', 'breathing', 'posture']
+     dKo: ['눈 감으셔도 돼요 — 호흡을 지켜보고 있어요.', '졸린 건 괜찮아요 — 모니터를 지켜보고 있어요.']
+     why: It's okay to...로 졸린 것이 괜찮다고 먼저 인정해 줘요. 뒤의 I'm watching이 안전하게 지켜본다는 이유를 바로 붙여요.
+13.1 KP Take a nice deep breath for me now and then.
+     ko: 가끔씩 편하고 깊게 숨을 쉬어 보세요.
+     chunks: Take a nice deep breath / for me / now / and then / .   words=['w-deep', 'w-breath'] goal=1
+     tag=행동 요청 icon=stetho decoy='through your nose' blank='breath' opts=['stretch', 'breath', 'sigh', 'yawn']
+     dKo: ['가끔씩 눈을 떠서 저를 봐 주세요.', '가끔씩 편하게 손가락을 움직여 보세요.']
+     why: Take a nice deep breath for me 에서 for me가 지시를 부탁으로 바꿔 줘요. now and then이 가끔씩이라는 뜻이라 계속하라는 말이 아니에요.
+13.2 KP I'll wake you gently if I need you.
+     ko: 필요하면 부드럽게 깨워 드릴게요.
+     chunks: I'll wake you / gently / if I need you / .   words=['w-wake', 'w-gently', 'w-need'] goal=2
+     tag=안내 icon=handshake2 decoy='at once' blank='gently' opts=['loudly', 'gently', 'quickly', 'rudely']
+     dKo: ['필요하시면 언제든 불러 주세요.', '필요하면 부드럽게 이불을 덮어 드릴게요.']
+     why: I'll wake you gently처럼 일어날 때의 방식을 미리 말하면 놀라지 않아요. if I need you가 깨우는 이유를 짧게 알려요.
+13.3    It's okay if you drift off a little.
+     ko: 살짝 잠드셔도 괜찮아요.
+     chunks: It's okay / if you drift / off a little / .   words=['w-okay', 'w-drift'] goal=2
+     tag=공감 icon=faceWorried decoy='if you blink' blank='drift' opts=['drift', 'wander', 'back', 'step']
+     dKo: ['눈을 감으셔도 괜찮아요.', '마취과 선생님이 보고 계세요.']
+     why: It's okay if...로 허락을 주면 환자가 긴장을 풀어요. drift off는 스르르 잠든다는 부드러운 표현이에요.
+13.4    I'm watching your breathing closely while you rest.
+     ko: 쉬시는 동안 호흡을 자세히 지켜보고 있어요.
+     chunks: I'm watching / your breathing closely / while you rest / .   words=['w-watch', 'w-breath', 'w-closely', 'w-while'] goal=1
+     tag=감시 안내 icon=magnify decoy='your pulse closely' blank='closely' opts=['lightly', 'rarely', 'briefly', 'closely']
+     dKo: ['쉬시는 동안 조명을 낮춰 두고 있어요.', '쉬시는 동안 필요한 건 없는지 살피고 있어요.']
+     why: 진행형 I'm watching에 closely를 붙여 지켜보는 정도를 말해요. while you rest가 쉬는 동안에도 계속된다는 범위를 알려요.
+=== 14 말초신경블록 부위 확인
+14.0 KP Let's confirm together — which side are we blocking?
+     ko: 다 같이 확인합시다 — 어느 쪽을 블록하나요?
+     chunks: Let's confirm together / — which side / are we / blocking / ?   words=['w-confirm', 'w-together', 'w-which', 'w-side', 'w-block'] goal=1
+     tag=부위 확인 icon=compass decoy='which nerve' blank='side' opts=['drug', 'day', 'side', 'room']
+     dKo: ['다 같이 확인합시다 — 동의서에 적힌 쪽이 어디죠?', '다 같이 확인합시다 — 어느 쪽에 표시했나요?']
+     why: Let's confirm together로 함께 확인하자고 제안한 뒤 which side로 쪽을 물어요. 부위 확인은 한 사람의 말이 아니라 함께 대조한다는 점을 보여 줘요.
+14.1 KP The right shoulder, matching your surgical site?
+     ko: 오른쪽 어깨, 수술 부위와 일치하나요?
+     chunks: The right shoulder / , matching your / surgical site / ?   words=['w-shoulder', 'w-match', 'w-surgical', 'w-site'] goal=1
+     tag=부위 확인 icon=compass decoy='your wristband' blank='site' opts=['date', 'team', 'site', 'bed']
+     dKo: ['오른쪽 어깨, 동의서와 일치하나요?', '오른쪽 어깨, 환자분 말씀과 일치하나요?']
+     why: 쪽과 부위를 먼저 말하고 matching your surgical site?로 일치하는지 되물어요. 부위를 묻는 방식과 표시는 장면에 따라 달라서 이 문장은 상황을 보고 써요.
+14.2 KP I'll mark it and verify with the team.
+     ko: 표시하고 팀과 함께 대조할게요.
+     chunks: I'll mark it / and verify / with the team / .   words=['w-mark', 'w-verify', 'w-team'] goal=2
+     tag=표시와 대조 icon=pencil decoy='with the chart' blank='mark' opts=['move', 'mark', 'wash', 'lift']
+     dKo: ['표시하고 차트와 대조할게요.', '표시하고 팀과 함께 서명할게요.']
+     why: I'll mark it and verify with the team은 표시와 대조를 한 문장에 이어요. 표시를 누가 하는지는 장면에 따라 달라서 이 문장은 상황을 보고 써요.
+14.3    Let's verify the surgical site matches the mark.
+     ko: 수술 부위가 표시와 일치하는지 대조합시다.
+     chunks: Let's verify / the surgical site / matches the mark / .   words=['w-verify', 'w-surgical', 'w-site', 'w-match', 'w-mark'] goal=2
+     tag=표시와 대조 icon=pencil decoy='matches the date' blank='mark' opts=['mark', 'date', 'color', 'shape']
+     dKo: ['수술 부위가 동의서와 일치하는지 봅시다.', '수술 부위가 표시와 일치하는지 읽읍시다.']
+     why: Let's verify는 함께 대조하자는 청유예요. matches the mark가 수술 부위와 표시를 맞춰 본다는 뜻을 분명히 해요.
+14.4    Which side and site are we confirming together?
+     ko: 어느 쪽과 부위를 함께 확인할까요?
+     chunks: Which side / and site / are we confirming together / ?   words=['w-which', 'w-side', 'w-site', 'w-confirm', 'w-together'] goal=1
+     tag=부위 확인 icon=compass decoy='Which nerve' blank='site' opts=['time', 'room', 'team', 'site']
+     dKo: ['어느 쪽과 부위인지 동의서 볼까요?', '어느 쪽과 부위를 표시에서 찾아볼까요?']
+     why: Which side and site처럼 쪽과 부위를 한 질문에 묶으면 빠뜨리지 않아요. are we confirming together가 확인이 함께 이루어진다는 점을 다시 알려요.
+=== 15 전척수마취 호흡마비
+15.0 KP The block level is too high — she's struggling to breathe.
+     ko: 블록 레벨이 너무 높아요 — 호흡하기 힘들어하고 있어요.
+     chunks: The block level / is too high / — she's struggling / to breathe / .   words=['w-block', 'w-level', 'w-too', 'w-high', 'w-struggle', 'w-breath'] goal=1
+     tag=상태 보고 icon=siren decoy='to swallow' blank='breathe' opts=['speak', 'cough', 'sleep', 'breathe']
+     dKo: ['블록 레벨이 너무 높아요 — 말하기도 힘들어하고 있어요.', '블록 레벨이 너무 높아요 — 팔에 힘이 빠지고 있어요.']
+     why: The block level is too high에서 too가 이미 한계를 넘었다는 뜻이에요. 대시 뒤에 she's struggling to breathe로 결과를 이어 상황이 급하다는 점을 전해요.
+15.1 KP Let's support her airway and get ready to bag her.
+     ko: 기도를 지지하고 백 마스크 준비를 합시다.
+     chunks: Let's support her airway / and get ready / to bag / her / .   words=['w-support', 'w-airway', 'w-ready', 'w-bag'] goal=2
+     tag=대응 제안 icon=siren decoy='with a pillow' blank='airway' opts=['arm', 'leg', 'airway', 'foot']
+     dKo: ['머리 쪽에 백 마스크를 쓸 자리를 비웁시다.', '기도를 지지하는 사람과 준비하는 사람을 나눕시다.']
+     why: Let's로 시작해 함께 하자고 제안하고 support와 get ready로 동시에 할 일을 나눠요. 위기 장면에서는 짧은 동사구를 이어 말해요.
+15.2 KP Push fluids and pressors — I'll call for help.
+     ko: 수액과 승압제를 투여하고 — 도움을 요청할게요.
+     chunks: Push fluids / and pressors / — I'll call / for help / .   words=['w-push', 'w-fluid', 'w-pressor', 'w-call', 'w-help'] goal=2
+     tag=대응 보고 icon=siren decoy='and the cuff' blank='pressors' opts=['lines', 'pressors', 'bags', 'pads']
+     dKo: ['수액과 승압제는 이미 라인에 연결됐어요.', '수액과 승압제를 투여할 라인을 잡고 — 도움을 요청할게요.']
+     why: Push fluids and pressors — I'll call for help처럼 지시와 자기 행동을 대시로 이어요. 약과 투여 판단은 마취과를 따르고 이 문장은 상황을 보고 써요.
+15.3    Her breathing is struggling — the block went too high.
+     ko: 호흡이 힘겨워요 — 블록이 너무 높이 올라갔어요.
+     chunks: Her breathing / is struggling / — the block went / too high / .   words=['w-breath', 'w-struggle', 'w-block', 'w-too', 'w-high'] goal=1
+     tag=상태 보고 icon=siren decoy='the monitor went' blank='block' opts=['block', 'pump', 'line', 'cuff']
+     dKo: ['호흡이 힘겨워요 — 블록이 가슴 위까지 올라갔어요.', '호흡이 힘겨워요 — 혈압도 너무 낮아졌어요.']
+     why: is struggling과 the block went too high로 증상과 원인을 대시로 이어 말해요. went는 이미 올라갔다는 과거 표현이에요.
+15.4    Let's support her airway while we push fluids.
+     ko: 수액을 투여하는 동안 기도를 지지합시다.
+     chunks: Let's support her airway / while we / push fluids / .   words=['w-support', 'w-airway', 'w-while', 'w-push', 'w-fluid'] goal=2
+     tag=대응 제안 icon=siren decoy='check her pressure' blank='push' opts=['push', 'chart', 'weigh', 'label']
+     dKo: ['수액을 투여하는 동안 역할을 정해 둡시다.', '수액을 투여하는 동안 서로 상황을 알립시다.']
+     why: while we로 두 일을 동시에 하자는 뜻을 말해요. support her airway가 먼저 오고 push fluids가 뒤에 붙어 두 일이 겹친다는 걸 보여 줘요.
+=== 16 국소마취제 전신독성
+16.0 KP She has tinnitus and muscle twitching — I'm worried about LAST.
+     ko: 이명과 근육 씰룩거림이 있어요 — LAST가 걱정돼요.
+     chunks: She has tinnitus / and muscle twitching / — I'm worried / about LAST / .   words=['w-tinnitus', 'w-muscle', 'w-twitch', 'w-worried'] goal=1
+     tag=상태 보고 icon=siren decoy='and itchy skin' blank='worried' opts=['sure', 'calm', 'glad', 'worried']
+     dKo: ['이명과 근육 씰룩거림이 심해요 — LAST가 걱정돼요.', '이명과 근육 씰룩거림이 있어요 — 경련이 걱정돼요.']
+     why: She has 뒤에 증상 둘을 and로 이어 근거를 먼저 말하고 대시 뒤에 걱정을 붙여요. 의심되는 진단 이름 LAST를 약어 그대로 말하면 동료끼리 빠르게 통해요.
+16.1 KP Let's stop the injection and get the lipid emulsion.
+     ko: 주입을 멈추고 지질 유제를 가져옵시다.
+     chunks: Let's stop / the injection / and get / the lipid emulsion / .   words=['w-stop', 'w-injection', 'w-lipid', 'w-emulsion'] goal=2
+     tag=대응 제안 icon=siren decoy='the pulse oximeter' blank='get' opts=['wrap', 'weigh', 'get', 'wash']
+     dKo: ['주입을 멈추고 지질 유제 자리를 봅시다.', '지금 일어난 일을 서로 크게 알립시다.']
+     why: Let's stop에 and get을 이어 멈추는 일과 가져오는 일을 함께 말해요. 약과 투여 판단은 마취과를 따르고 이 문장은 상황을 보고 써요.
+16.2 KP Call for help and prepare for possible seizures.
+     ko: 도움을 요청하고 경련에 대비합시다.
+     chunks: Call for help / and prepare / for possible seizures / .   words=['w-call', 'w-help', 'w-prepare', 'w-possible', 'w-seizure'] goal=2
+     tag=대응 제안 icon=siren decoy='possible swelling' blank='seizures' opts=['nausea', 'seizures', 'fevers', 'rashes']
+     dKo: ['도움을 요청하고 호흡에 대비합시다.', '도움을 요청하고 산소 준비를 합시다.']
+     why: Call for help and prepare처럼 명령형 동사 둘을 and로 이어 말해요. for possible seizures는 아직 일어나지 않은 일에 대비한다는 뜻이에요.
+16.3    I'm worried this could be LAST from the local.
+     ko: 국소마취제 때문에 LAST일 수도 있어 걱정돼요.
+     chunks: I'm worried / this could be / LAST / from the local / .   words=['w-worried', 'w-could', 'w-local'] goal=1
+     tag=상태 보고 icon=siren decoy='from the sedation' blank='local' opts=['saline', 'local', 'oxygen', 'mask']
+     dKo: ['국소마취제 때문에 LAST일 가능성이 높아 걱정돼요.', '국소마취제 때문에 경련이 올까 걱정돼요.']
+     why: I'm worried this could be LAST는 확신하지 않고 의심하는 말투예요. could be가 가능성이라는 점을 알려 주고 from the local이 원인으로 짚어요.
+16.4    Let's stop and prepare the lipid emulsion now.
+     ko: 지금 멈추고 지질 유제를 준비합시다.
+     chunks: Let's stop / and prepare / the lipid emulsion / now / .   words=['w-stop', 'w-prepare', 'w-lipid', 'w-emulsion'] goal=2
+     tag=대응 제안 icon=siren decoy='the syringe' blank='prepare' opts=['prepare', 'label', 'wrap', 'seal']
+     dKo: ['지금 멈추고 지질 유제 둘 자리를 만듭시다.', '지금 침착하게 순서대로 대응합시다.']
+     why: Let's stop and prepare에서 stop과 prepare를 and로 이어 순서를 말해요. 끝의 now가 지금 바로 한다는 점을 강조해요.
+=== 17 급성 서맥 심정지 위험
+17.0 KP Her heart rate is in the 30s and dropping.
+     ko: 심박수가 30대로 떨어지고 있어요.
+     chunks: Her heart rate / is in / the 30s / and dropping / .   words=['w-heart', 'w-rate', 'w-drop'] goal=1
+     tag=상태 보고 icon=chartup decoy='and irregular' blank='heart' opts=['lung', 'blood', 'brain', 'heart']
+     dKo: ['심박수가 30대이고 맥이 약해요.', '심박수가 30대로 떨어지고 안색이 창백해요.']
+     why: Her heart rate is in the 30s로 수치 범위를 먼저 말하고 and dropping으로 방향을 이어요. 구체적인 범위로 보고하면 얼마나 급한지 바로 전해져요.
+17.1 KP Let's give atropine now and get the crash cart.
+     ko: 지금 아트로핀을 주고 크래시 카트를 가져옵시다.
+     chunks: Let's give atropine / now and / get the crash / cart / .   words=['w-give', 'w-atropine', 'w-crash', 'w-cart'] goal=2
+     tag=대응 제안 icon=pill decoy='the ultrasound' blank='crash' opts=['linen', 'supply', 'crash', 'lab']
+     dKo: ['지금 아트로핀을 주려고 크래시 카트를 가져옵시다.', '지금 아트로핀을 주고 카트가 오는 길을 터 줍시다.']
+     why: Let's give atropine now and get the crash cart처럼 지금 할 일 둘을 and로 이어요. 약을 쓸지 정하는 일은 마취과의 판단을 따라요.
+17.2 KP Be ready for pacing if she doesn't respond.
+     ko: 반응이 없으면 페이싱에 대비해 두세요.
+     chunks: Be ready / for pacing / if she doesn't respond / .   words=['w-ready', 'w-pacing', 'w-respond'] goal=2
+     tag=대비 요청 icon=pill decoy='for transport' blank='pacing' opts=['charting', 'tilting', 'pacing', 'cooling']
+     dKo: ['반응이 없으면 페이싱할 자리를 비워 두세요.', '아트로핀은 이미 들어가는 중이에요.']
+     why: Be ready for처럼 명령형 형용사로 준비하라고 말해요. if she doesn't respond가 다음 단계를 쓰는 조건이에요. 상대 의사의 지시로 읽힐 수 있어 이 문장은 상황을 보고 써요.
+17.3    Her rate keeps dropping into the 30s.
+     ko: 맥박수가 계속 30대로 떨어지고 있어요.
+     chunks: Her rate keeps / dropping / into the 30s / .   words=['w-rate', 'w-keep', 'w-drop'] goal=1
+     tag=상태 보고 icon=chartup decoy='bouncing' blank='rate' opts=['appetite', 'rate', 'pain', 'sodium']
+     dKo: ['맥박이 약해지며 30대로 떨어져요.', '맥박수가 30대로 떨어지고 환자가 처져 보여요.']
+     why: keeps dropping은 한 번이 아니라 계속 떨어진다는 뜻이에요. into the 30s로 어느 범위까지 내려갔는지 알려요.
+17.4    Get the crash cart ready in case she doesn't respond.
+     ko: 반응이 없을 경우를 대비해 크래시 카트를 준비해 두세요.
+     chunks: Get the crash cart / ready / in case / she doesn't respond / .   words=['w-crash', 'w-cart', 'w-ready', 'w-respond'] goal=2
+     tag=대비 요청 icon=pill decoy='she vomits' blank='respond' opts=['respond', 'vomit', 'cough', 'relax']
+     dKo: ['반응이 없을 경우를 대비해 크래시 카트 바퀴를 풀어 두세요.', '반응이 없을 경우를 대비해 크래시 카트를 열어 두세요.']
+     why: Get ... ready를 먼저 말하고 in case로 이유를 붙여요. she doesn't respond가 카트를 쓸 상황을 가리켜요.
+=== 18 척추혈종 신경 악화
+18.0 KP Tell me if the weakness is getting worse or spreading.
+     ko: 힘 빠짐이 심해지거나 퍼지면 말씀해 주세요.
+     chunks: Tell me / if the weakness / is getting worse / or spreading / .   words=['w-tell', 'w-weakness', 'w-worse', 'w-spread'] goal=1
+     tag=이상 알림 요청 icon=bell decoy='or turning cold' blank='weakness' opts=['nausea', 'itching', 'headache', 'weakness']
+     dKo: ['힘 빠짐이 심해지는지 먼저 확인할게요.', '힘 빠짐은 척수 신경 쪽 문제와 관련돼요.']
+     why: Tell me if로 알려 달라는 때를 정하고 getting worse or spreading으로 알릴 변화를 말해요. 힘 빠짐이 심해지거나 퍼지는 것이 가장 중요한 단서예요.
+18.1 KP Can you still move your toes and feel me touch here?
+     ko: 아직 발가락을 움직이고 여기 만지는 걸 느끼실 수 있나요?
+     chunks: Can you still move / your toes / and feel me / touch here / ?   words=['w-move', 'w-toe', 'w-feel', 'w-touch'] goal=1
+     tag=증상 확인 icon=magnify decoy='your fingers' blank='toes' opts=['fingers', 'lips', 'eyes', 'toes']
+     dKo: ['아직 발가락이 움직이는지 여기를 천천히 만져 봐요.', '아직 발가락을 움직이고 여기 누르는 걸 느끼실 수 있나요?']
+     why: Can you still move와 feel me touch here를 and로 이어 움직임과 감각을 한 질문으로 물어요. still이 앞서 있던 기능이 지금도 남았는지를 묻는 말이에요.
+18.2 KP I'm calling anesthesia right now — this needs quick attention.
+     ko: 지금 바로 마취과에 알리고 있어요 — 빠른 조치가 필요해요.
+     chunks: I'm calling anesthesia / right now / — this needs / quick attention / .   words=['w-call', 'w-anesthesia', 'w-right', 'w-need', 'w-quick', 'w-attention'] goal=2
+     tag=알림 보고 icon=siren decoy='careful notes' blank='quick' opts=['slow', 'patient', 'quick', 'formal']
+     dKo: ['지금 바로 마취과에 알리고 있어요 — 신경 쪽이 걱정돼요.', '지금 바로 마취과에 알리고 있어요 — 마취 상태를 다시 봐야 해요.']
+     why: I'm calling anesthesia right now와 this needs quick attention을 대시로 이어 알리는 일과 이유를 함께 말해요. 급한 상황이라는 걸 환자에게도 솔직하게 전해요.
+18.3    Tell me if you can still feel your toes.
+     ko: 발가락을 아직 느끼실 수 있는지 말씀해 주세요.
+     chunks: Tell me / if you can / still feel / your toes / .   words=['w-tell', 'w-feel', 'w-toe'] goal=1
+     tag=증상 확인 icon=magnify decoy='your knees' blank='toes' opts=['lips', 'toes', 'ears', 'nose']
+     dKo: ['발가락을 아직 느끼실 수 있는지 눈을 감고 말씀해 주세요.', '발가락을 아직 느끼시는지 만져서 확인할게요.']
+     why: Tell me if you can still feel처럼 if 절 안에 can still을 넣어 여전히 느끼는지를 묻는 틀이에요. 감각이 남아 있는지는 척추 부위 문제를 가려내는 중요한 단서예요.
+18.4    This needs quick attention — I'm calling anesthesia now.
+     ko: 빠른 조치가 필요해요 — 지금 마취과에 알리고 있어요.
+     chunks: This needs quick attention / — I'm calling / anesthesia / now / .   words=['w-need', 'w-quick', 'w-attention', 'w-call', 'w-anesthesia'] goal=2
+     tag=알림 보고 icon=siren decoy='a clean sheet' blank='calling' opts=['calling', 'texting', 'charting', 'emailing']
+     dKo: ['빠른 확인이 필요해요 — 지금 마취과에 알리고 있어요.', '다리 상태가 걱정돼요 — 지금 마취과에 알리고 있어요.']
+     why: This needs quick attention을 앞에 두면 왜 알리는지가 먼저 들려요. I'm calling이 진행형이라 지금 하고 있는 일이라는 점을 분명히 해요.
+=== 19 경련 발생 대응
+19.0 KP He's seizing — let's protect his head and airway.
+     ko: 경련이 왔어요 — 머리와 기도를 보호합시다.
+     chunks: He's seizing / — let's protect / his head / and airway / .   words=['w-seize', 'w-protect', 'w-airway'] goal=1
+     tag=대응 제안 icon=siren decoy='and the bed rails' blank='seizing' opts=['seizing', 'fainting', 'choking', 'sleeping']
+     dKo: ['경련이 왔어요 — 모두 침착하게 대응합시다.', '경련이 왔어요 — 서로 역할을 나눠 맡읍시다.']
+     why: He's seizing으로 지금 벌어지는 일을 먼저 말하고 let's protect로 함께 할 일을 이어요. 머리와 기도를 하나로 묶어 가장 중요한 두 곳을 알려요.
+19.1 KP Get suction and oxygen ready.
+     ko: 흡인기와 산소를 준비해 주세요.
+     chunks: Get suction / and oxygen / ready / .   words=['w-suction', 'w-oxygen', 'w-ready'] goal=2
+     tag=준비 요청 icon=siren decoy='the stretcher' blank='suction' opts=['scissors', 'tape', 'linen', 'suction']
+     dKo: ['흡인기와 산소는 머리맡에 둬요.', '흡인기와 산소는 침대 머리맡에 둬요.']
+     why: Get ... ready는 지금 준비하라는 짧은 명령형이에요. 장비 이름 둘을 and로 이어 빠르게 말해요.
+19.2 KP I'll draw up a benzodiazepine — call for help.
+     ko: 벤조디아제핀을 준비할게요 — 도움을 요청해 주세요.
+     chunks: I'll draw up / a benzodiazepine / — call / for help / .   words=['w-draw', 'w-benzodiazepine', 'w-call', 'w-help'] goal=2
+     tag=대응 보고 icon=siren decoy='an extra syringe' blank='draw' opts=['hide', 'drop', 'draw', 'lock']
+     dKo: ['벤조디아제핀을 가져올게요 — 도움을 요청해 주세요.', '벤조디아제핀 준비를 도울게요 — 도움을 요청해 주세요.']
+     why: I'll draw up과 call for help를 대시로 이어 약 준비와 도움 요청을 함께 말해요. 약을 쓸지와 도움 요청을 누가 하는지는 상황에 따라 달라서 이 문장은 상황을 보고 써요.
+19.3    Protect his head while he's seizing.
+     ko: 경련이 있는 동안 머리를 보호하세요.
+     chunks: Protect his head / while he's / seizing / .   words=['w-protect', 'w-while', 'w-seize'] goal=1
+     tag=대응 요청 icon=siren decoy='Watch his head' blank='seizing' opts=['sleeping', 'seizing', 'coughing', 'vomiting']
+     dKo: ['경련이 있는 동안 침착하게 대응하세요.', '경련이 있는 동안 팔다리가 떨려요.']
+     why: Protect his head while he's seizing처럼 while 절로 언제까지 하는지 말해요. 짧은 명령형이라 급할 때 쓰기 좋아요.
+19.4    Let's get oxygen and suction ready right away.
+     ko: 산소와 흡인기를 바로 준비합시다.
+     chunks: Let's get oxygen / and suction ready / right away / .   words=['w-oxygen', 'w-suction', 'w-ready', 'w-right'] goal=2
+     tag=준비 제안 icon=siren decoy='and a stretcher ready' blank='oxygen' opts=['gloves', 'oxygen', 'tape', 'bags']
+     dKo: ['모두 침착하고 바로 대응합시다.', '산소와 흡인기 위치를 서로 알립시다.']
+     why: Let's get ... ready right away에서 right away가 지금 바로 한다는 뜻을 더해요. 장비 이름 둘을 먼저 말해서 무엇을 챙길지 분명해요.
+=== 20 블록 실패 전신마취 전환
+20.0 KP The spinal didn't give us enough coverage.
+     ko: 척추마취로는 충분한 범위를 주지 못했어요.
+     chunks: The spinal didn't give us / enough / coverage / .   words=['w-spinal', 'w-give', 'w-enough', 'w-coverage'] goal=1
+     tag=상황 설명 icon=faceWorried decoy='relaxation' blank='spinal' opts=['spinal', 'epidural', 'sedative', 'catheter']
+     dKo: ['척추마취로는 충분한 시간을 주지 못했어요.', '척추마취로는 충분한 이완을 주지 못했어요.']
+     why: The spinal didn't give us enough coverage처럼 we를 쓰면 환자 탓이 아니라 우리 쪽 결과라는 느낌이 들어요. enough는 부족했다는 정도를 알려요.
+20.1 KP For your comfort and safety, we'll switch to general anesthesia.
+     ko: 편안함과 안전을 위해 전신마취로 전환하겠습니다.
+     chunks: For your comfort / and safety / , we'll switch / to general anesthesia / .   words=['w-comfort', 'w-safety', 'w-switch', 'w-general', 'w-anesthesia'] goal=1
+     tag=전환 설명 icon=shield decoy='to light sedation' blank='general' opts=['local', 'regional', 'topical', 'general']
+     dKo: ['수술 진행을 위해 전신마취로 전환하겠습니다.', '편안함과 안전을 위해 전신마취로 전환할지 상의하겠습니다.']
+     why: For your comfort and safety처럼 이유를 먼저 말하면 환자가 결정을 받아들이기 쉬워요. 전환을 정하고 설명하는 일은 마취과가 해서 이 문장은 상황을 보고 써요.
+20.2 KP You'll be fully asleep and won't feel anything.
+     ko: 완전히 잠드셔서 아무것도 느끼지 않으실 거예요.
+     chunks: You'll be fully asleep / and won't feel / anything / .   words=['w-fully', 'w-asleep', 'w-feel'] goal=2
+     tag=감각 안내 icon=faceWorried decoy="and won't hear" blank='fully' opts=['barely', 'partly', 'fully', 'lightly']
+     dKo: ['완전히 잠드실 때까지 옆에서 손을 잡을게요.', '완전히 잠드셔서 편안히 수술을 받으실 거예요.']
+     why: You'll be fully asleep과 won't feel anything을 and로 이어 결과를 말해요. 약속처럼 들리는 말은 장면에 따라 달라서 이 문장은 상황을 보고 써요.
+20.3    We'll switch to general anesthesia for your safety.
+     ko: 안전을 위해 전신마취로 전환하겠습니다.
+     chunks: We'll switch / to general anesthesia / for your safety / .   words=['w-switch', 'w-general', 'w-anesthesia', 'w-safety'] goal=1
+     tag=전환 설명 icon=shield decoy='for the surgeon' blank='safety' opts=['speed', 'schedule', 'safety', 'convenience']
+     dKo: ['편안함을 위해 전신마취로 전환하겠습니다.', '안전을 위해 전신마취 준비를 하겠습니다.']
+     why: We'll switch to를 쓰면 방향이 바뀐다는 뜻이 분명히 들려요. for your safety로 이유를 끝에 붙여요.
+20.4    You won't feel anything once you're fully asleep.
+     ko: 완전히 잠드시면 아무것도 느끼지 않으실 거예요.
+     chunks: You won't feel anything / once / you're fully asleep / .   words=['w-feel', 'w-fully', 'w-asleep'] goal=2
+     tag=감각 안내 icon=faceWorried decoy='with the mask' blank='asleep' opts=['afraid', 'asleep', 'anxious', 'alone']
+     dKo: ['완전히 잠드시면 수술이 시작될 거예요.', '완전히 잠드시면 마취과 선생님이 지켜보실 거예요.']
+     why: Once you're fully asleep으로 시점을 말한 뒤 You won't feel anything을 붙여요. 약속처럼 들리는 말은 장면에 따라 달라서 이 문장은 상황을 보고 써요.

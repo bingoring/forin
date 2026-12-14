@@ -1,0 +1,407 @@
+말초신경블록 부위 확인:
+- kind: slider
+  words:
+  - w-confirm
+  - w-together
+  - w-mark
+  - w-verify
+  - w-site
+  cue: 'Patient: "You''re numbing my right shoulder for the surgery, correct?"'
+  scale:
+  - Yes, the right shoulder — that's what I have in my notes too.
+  - Let's check that together against your chart and the mark.
+  - Don't worry, the team has already checked it without you.
+  answerAt: 1
+  why: 환자가 말한 부위에 그냥 동의하는 건 확인이 아니에요. 환자·동의서·수술 부위 표시를 팀과 함께 맞춰 보는 게 Universal Protocol의 취지예요. 표시는 시술하는 사람이 해요.
+  example: Let's verify the surgical site matches the mark.
+  exKo: 수술 부위가 표시와 일치하는지 대조합시다.
+- kind: context
+  words:
+  - w-site
+  word: site
+  ko: 부위
+  scenes:
+  - who: 환자에게 (전문어)
+    icon: me
+    en: Universal Protocol requires verifying the operative site laterality.
+    ok: false
+    fix: We check your surgical site with you and the team before we start.
+  - who: 간호사 → 마취과 의사
+    icon: speech
+    en: The surgical site matches the mark and the signed consent form on the chart.
+    ok: true
+  - who: 차트 기록
+    icon: board
+    en: Surgical site verified with the patient, the consent, and the mark.
+    ok: true
+  why: 뜻은 셋 다 '수술 부위'예요. 팀과 차트에서는 확인 결과를 짧게 쓰지만, 환자에게 '수술 부위 좌우 구분의 독립적 검증이 요구된다'고 하면 무슨 말인지 몰라요. 환자와 팀이 함께 확인한다고 쉽게 알려요.
+- kind: swap
+  words:
+  - w-verify
+  - w-mark
+  - w-site
+  who: 간호사 → 환자 · 부위를 말했을 때
+  icon: me
+  before:
+  - ''
+  - Yes, that's right, so there's no need to check it again.
+  - ''
+  options:
+  - Yes, that's right, so there's no need to check it again.
+  - Surgical site laterality is verified per Universal Protocol.
+  - Thanks — let's check it together against the chart and mark.
+  answer: Thanks — let's check it together against the chart and mark.
+  notes:
+    Yes, that's right, so there's no need to check it again.: 환자 말만 믿고 확인을 건너뛰어 부위 오류를 막지 못한다.
+    Surgical site laterality is verified per Universal Protocol.: 환자에게 전문어를 써서 알아듣지 못하고, 환자 참여도 없다.
+    Thanks — let's check it together against the chart and mark.: 환자가 말한 부위를 차트와 표시와 함께 대조하겠다고 알린다.
+  why: 환자가 부위를 말해도 동의만 하지 않고 차트와 표시, 팀과 함께 확인해요.
+  ko: 고마워요, 차트와 표시를 함께 대조해 봐요
+전척수마취 호흡마비:
+- kind: slider
+  words:
+  - w-airway
+  - w-bag
+  - w-call
+  - w-help
+  - w-ready
+  cue: The anesthesiologist is managing a very high block. The patient can barely breathe.
+  scale:
+  - I'm watching her breathing and her pressure closely.
+  - I'll keep watching and wait until you tell me what to do.
+  - I'm calling for help and bringing the airway cart.
+  answerAt: 2
+  why: 블록이 너무 올라가 호흡이 힘들면 기도와 호흡은 마취과 의사가 관리해요. 간호사는 계속 지켜보고, 도움을 부르고, 기도 장비를 곁에 가져다 두어요. 약 투여와 기도 확보 결정은 마취과의 몫이에요.
+- kind: context
+  words:
+  - w-help
+  word: help
+  ko: 도움
+  scenes:
+  - who: 간호사 → 마취과 의사
+    icon: speech
+    en: I'm calling for help right now — what else do you need from me?
+    ok: true
+  - who: 간호사 → 마취과 의사 (돌려 말함)
+    icon: speech
+    en: Doctor, it might perhaps be helpful if some help were called, if needed.
+    ok: false
+    fix: I'm calling for help now — what do you need?
+  - who: 차트 기록
+    icon: board
+    en: Help called when the block rose too high; airway support is in progress now.
+    ok: true
+  why: 뜻은 셋 다 '도움'이에요. 차트에는 사실로 짧게 남기지만, 위기 순간 마취과 의사에게 '괜찮으시다면 도움을 요청하는 것도 좋을 수 있겠습니다'처럼 돌려 말하면 시간을 잃고 무엇을 하는지도 흐려요. 하는 일과 필요한 것을 짧고 분명하게 말해요.
+- kind: swap
+  words:
+  - w-call
+  - w-help
+  - w-ready
+  - w-bag
+  who: 간호사 → 마취과 의사 · 호흡이 힘들어질 때
+  icon: speech
+  before:
+  - ''
+  - Let's push the pressors and start bagging her right now.
+  - ''
+  options:
+  - I'm calling for help and getting suction and the bag ready.
+  - Let's push the pressors and start bagging her right now.
+  - I'll step out for a moment to go and find her family now.
+  answer: I'm calling for help and getting suction and the bag ready.
+  notes:
+    I'm calling for help and getting suction and the bag ready.: 도움을 부르고 장비를 준비하는 간호사의 역할이다. 처치 결정은 마취과 의사에게 남는다.
+    Let's push the pressors and start bagging her right now.: 승압제 투여와 환기 시작은 마취과 의사가 정하는데 간호사가 하자고 정하는 말이다.
+    I'll step out for a moment to go and find her family now.: 위기 순간에 현장을 떠나 도움이 필요한 일을 비운다.
+  why: 호흡이 위험할 때 간호사는 현장에서 도움을 부르고 장비를 준비해요. 약과 기도 처치는 마취과 의사가 결정해요.
+  ko: 도움을 부르고 석션과 백을 준비하고 있어요
+국소마취제 전신독성:
+- kind: slider
+  words:
+  - w-tinnitus
+  - w-muscle
+  - w-twitch
+  - w-stop
+  - w-lipid
+  cue: You are the nurse. The patient says her ears are ringing, and you see her muscles twitch. The anesthesiologist is beside you.
+  scale:
+  - She says her ears are ringing and she's twitching.
+  - Her ears are ringing, so we should stop the injection now.
+  - Stop the injection now and give her the lipid emulsion.
+  answerAt: 0
+  why: 본 징후를 본 대로 정확히 보고하는 게 간호사의 첫 역할이고, 걱정되면 독성이 의심된다는 말도 함께 해요. 주입을 멈출지, 지질 유제를 쓸지 정하는 건 마취과예요. 간호사는 이어서 도움을 부르고 지질 유제를 가져와요(기관 정책).
+- kind: context
+  words:
+  - w-lipid
+  word: lipid
+  ko: 지질
+  scenes:
+  - who: 간호사 → 마취과 의사
+    icon: speech
+    en: The lipid emulsion is here — tell me when you want it.
+    ok: true
+  - who: 차트 기록
+    icon: board
+    en: Lipid emulsion brought to bedside per local anesthetic toxicity protocol.
+    ok: true
+  - who: 간호사 → 마취과 의사 (가르치듯)
+    icon: speech
+    en: Lipid is a kind of fat, doctor — it goes in the vein for this, okay?
+    ok: false
+    fix: The lipid emulsion is at the bedside — say when.
+  why: 뜻은 셋 다 '지질'이에요. 차트에는 사실만 적지만, 위기 순간 마취과 의사에게 '지질은 지방의 한 종류예요, 알겠죠?'라고 설명하면 가르치는 말투라 어색하고 시간도 걸려요. 어디에 있고 언제 쓸지 말하라고 짧게 알려요.
+- kind: swap
+  words:
+  - w-lipid
+  - w-emulsion
+  - w-call
+  - w-help
+  who: 간호사 → 마취과 의사 · 이명과 떨림을 본 뒤
+  icon: speech
+  before:
+  - ''
+  - I think she's just anxious, so let's keep going.
+  - ''
+  options:
+  - I think she's just anxious, so let's keep going.
+  - I'll get the lipid emulsion and call for help.
+  - Let's stop the injection and give the lipid emulsion.
+  answer: I'll get the lipid emulsion and call for help.
+  notes:
+    I think she's just anxious, so let's keep going.: 초기 징후를 불안으로 돌려 위험 신호를 놓친다.
+    I'll get the lipid emulsion and call for help.: 지질 유제를 가져오고 도움을 부르는 간호사의 몫이다. 쓸지는 마취과 의사가 정한다.
+    Let's stop the injection and give the lipid emulsion.: 주입 중단과 지질 유제 투여는 마취과 의사가 결정하는데 간호사가 하자고 정하는 말이다.
+  why: 국소마취제 독성이 의심되면 간호사는 도움을 부르고 지질 유제를 가져와요. 쓸지 정하는 건 마취과 의사예요.
+  ko: 지질 유제를 가져오고 도움을 부를게요
+급성 서맥 심정지 위험:
+- kind: slider
+  words:
+  - w-heart
+  - w-rate
+  - w-drop
+  - w-crash
+  - w-cart
+  cue: You are at the bedside with the anesthesiologist. Her heart rate keeps dropping.
+  scale:
+  - Her heart rate seems a little slow, but I think it's probably fine.
+  - Her heart rate keeps dropping — I'm bringing the crash cart.
+  - Her heart rate is low, so start pacing her right now.
+  answerAt: 1
+  why: 서맥이 계속 떨어질 때는 본 것을 분명히 말하고 응급 카트를 가져오는 식으로 곁에서 돕는 게 간호사의 역할이에요. 아트로핀 투여와 페이싱 시작은 마취과 의사가 정해요. '괜찮을 거예요'로 줄이면 위기를 놓쳐요.
+- kind: context
+  words:
+  - w-rate
+  word: rate
+  ko: 맥박수
+  scenes:
+  - who: 간호사 → 마취과 의사 (돌려 말함)
+    icon: speech
+    en: Doctor, the rate may be trending slightly down, if you agree.
+    ok: false
+    fix: Her rate keeps dropping.
+  - who: 간호사 → 마취과 의사
+    icon: speech
+    en: Her rate keeps dropping — I'm getting the crash cart right now.
+    ok: true
+  - who: 차트 기록
+    icon: board
+    en: Heart rate dropped; anesthesia at the bedside, crash cart brought.
+    ok: true
+  why: 뜻은 셋 다 '맥박수'예요. 차트에는 경과를 짧게 쓰지만, 위기 순간 마취과 의사에게 '약간 내려가는 추세일 수도 있는데, 동의하신다면요'처럼 돌려 말하면 위급함이 전해지지 않아요. 지금 떨어지고 있다고 짧게 말해요.
+- kind: swap
+  words:
+  - w-rate
+  - w-drop
+  - w-keep
+  - w-crash
+  - w-cart
+  who: 간호사 → 마취과 의사 · 맥박이 떨어질 때
+  icon: speech
+  before:
+  - ''
+  - I'm sure her rate will come back up on its own in a little while.
+  - ''
+  options:
+  - I'm sure her rate will come back up on its own in a little while.
+  - Let's give atropine now and get ready to start pacing.
+  - Her rate is still dropping — I'm bringing the crash cart.
+  answer: Her rate is still dropping — I'm bringing the crash cart.
+  notes:
+    I'm sure her rate will come back up on its own in a little while.: 확인되지 않은 낙관으로 위기를 줄여 말한다.
+    Let's give atropine now and get ready to start pacing.: 아트로핀과 페이싱은 마취과 의사가 정하는데 간호사가 하자고 정하는 말이다.
+    Her rate is still dropping — I'm bringing the crash cart.: 본 것을 분명히 말하고 응급 카트를 가져오는 간호사의 몫이다.
+  why: 서맥이 계속되면 간호사는 상황을 분명히 알리고 응급 장비를 가져와요. 아트로핀과 페이싱은 마취과 의사가 정해요.
+  ko: 맥박수가 계속 떨어지고 있어요, 지금 응급 카트를 가져올게요
+척추혈종 신경 악화:
+- kind: slider
+  words:
+  - w-call
+  - w-anesthesia
+  - w-worse
+  - w-move
+  - w-toe
+  cue: 'Patient (PACU): "The numbness in my legs is getting worse and my back is really hurting now."'
+  scale:
+  - It may be the spinal wearing off — let's wait and see.
+  - Let me recheck your legs in a little while.
+  - I'm calling anesthesia now and staying here with you.
+  answerAt: 2
+  why: 다리 감각이 나빠지고 등 통증이 심해지는 건 척추혈종 같은 응급 가능성이 있어 지켜보며 기다릴 일이 아니에요. 곁을 지키며 신경 상태를 사정하고 바로 알려요. 평가와 처치 결정은 마취과·의사의 몫이에요.
+  example: Can you still move your toes and feel me touch here?
+  exKo: 아직 발가락을 움직이고 여기 만지는 걸 느끼실 수 있나요?
+- kind: context
+  words:
+  - w-weakness
+  word: weakness
+  ko: 힘 빠짐
+  scenes:
+  - who: 환자에게
+    icon: me
+    en: Do you notice any weakness in your legs, and is it spreading?
+    ok: true
+  - who: 같은 환자에게 (전문어)
+    icon: me
+    en: Lower extremity motor weakness with ascending sensory level noted.
+    ok: false
+    fix: I hear the weakness and numbness in your legs are getting worse — I'm calling anesthesia now.
+  - who: 간호사 → 마취과 의사 (전화)
+    icon: speech
+    en: She reports new leg weakness and worsening back pain — please come see her now.
+    ok: true
+  why: 뜻은 셋 다 '힘이 빠진다'예요. 마취과 의사에게는 새 증상과 악화를 짧게 보고하지만, 다리에 힘이 빠져 겁먹은 환자에게 '하지 운동 약화, 상행 감각 수준, 에스컬레이션'이라고 하면 무슨 말인지 몰라요. 들은 증상을 쉬운 말로 되짚고 바로 알린다고 해요.
+- kind: swap
+  words:
+  - w-call
+  - w-anesthesia
+  - w-right
+  - w-toe
+  who: 간호사 → 환자 · 회복실에서 다리가 나빠질 때
+  icon: me
+  before:
+  - ''
+  - That's probably just the spinal wearing off, nothing serious.
+  - ''
+  options:
+  - I'm checking your legs and calling anesthesia right now.
+  - That's probably just the spinal wearing off, nothing serious.
+  - Try to rest now, and I'll check on you again in the morning.
+  answer: I'm checking your legs and calling anesthesia right now.
+  notes:
+    I'm checking your legs and calling anesthesia right now.: 다리 상태를 사정하며 바로 마취과에 알린다. 환자 곁에서 하는 일이다.
+    That's probably just the spinal wearing off, nothing serious.: 확인하기 전에 마취가 풀리는 중이라고 단정해 척추혈종 신호를 놓친다.
+    Try to rest now, and I'll check on you again in the morning.: 악화되는 증상을 말한 환자를 쉬게 하고 확인을 미뤄 위험하다.
+  why: 다리 감각이 나빠지는 환자에게는 안심시키기 전에 사정하고 바로 알려요. 기다리거나 아침으로 미루지 않아요.
+  ko: 다리를 확인하고 지금 바로 마취과에 알릴게요
+경련 발생 대응:
+- kind: slider
+  words:
+  - w-suction
+  - w-oxygen
+  - w-ready
+  - w-benzodiazepine
+  cue: The patient has a seizure on the table. The anesthesiologist is managing him, and you are beside them.
+  scale:
+  - Suction and oxygen are ready — what do you need?
+  - I'll draw up a benzodiazepine now without waiting.
+  - Give him a benzodiazepine now before it gets worse.
+  answerAt: 0
+  why: 경련이 오면 간호사는 다치지 않게 보호하고, 흡인기와 산소를 준비하고, 도움을 불러요. 항경련제는 마취과 의사가 결정하니 간호사는 '무엇이 필요하세요?'라고 묻고 요청이 오면 준비해요.
+- kind: context
+  words:
+  - w-suction
+  word: suction
+  ko: 흡인
+  scenes:
+  - who: 간호사 → 마취과 의사
+    icon: speech
+    en: I have suction and oxygen at the bedside, ready to use.
+    ok: true
+  - who: 차트 기록
+    icon: board
+    en: Seizure noted; suction and oxygen set up at the bedside, airway protected.
+    ok: true
+  - who: 간호사 → 마취과 의사 (가르치듯)
+    icon: speech
+    en: Suction, the machine that pulls fluid from the mouth, is here, okay?
+    ok: false
+    fix: Suction and oxygen are ready — what else do you need?
+  why: 뜻은 셋 다 '흡인'이에요. 차트에는 사실로 짧게 적지만, 경련이 난 순간 마취과 의사에게 '흡인은 입에서 액체를 빼는 기계예요, 알겠죠?'라고 설명하면 가르치는 말투라 어색하고 시간을 써요. 무엇이 준비됐는지와 더 필요한 것을 짧게 말해요.
+- kind: swap
+  words:
+  - w-protect
+  - w-seize
+  - w-call
+  - w-help
+  who: 간호사 → 마취과 의사 · 경련이 시작됐을 때
+  icon: speech
+  before:
+  - ''
+  - I'll step back for now and wait until it stops on its own.
+  - ''
+  options:
+  - I'll step back for now and wait until it stops on its own.
+  - I'm protecting his head and I'm calling for help now.
+  - Hold him down firmly so that he can't move at all.
+  answer: I'm protecting his head and I'm calling for help now.
+  notes:
+    I'll step back for now and wait until it stops on its own.: 경련 중인 환자 곁을 떠나 보호와 도움 요청을 놓친다.
+    I'm protecting his head and I'm calling for help now.: 머리를 보호하고 도움을 부르는, 경련 중 간호사가 하는 일이다.
+    Hold him down firmly so that he can't move at all.: 경련 중에 몸을 눌러 붙잡으면 다칠 수 있어 하지 않는다.
+  why: 경련 중에는 환자를 다치지 않게 보호하고 도움을 불러요. 몸을 누르거나 곁을 떠나지 않아요.
+  ko: 머리를 보호하고 도움을 부르고 있어요
+블록 실패 전신마취 전환:
+- kind: slider
+  words:
+  - w-general
+  - w-anesthesia
+  - w-switch
+  - w-coverage
+  cue: 'Patient: "So the spinal isn''t working — does that mean you''ll put me all the way to sleep now?"'
+  scale:
+  - It's already decided, so there's nothing to discuss.
+  - The anesthesiologist will explain the plan and your options.
+  - I'll explain the whole general anesthesia plan to you myself.
+  answerAt: 1
+  why: 전신마취로 바꿀지는 마취과 의사가 결정하고 설명하고 동의를 받아요. 간호사는 환자의 질문을 듣고 곁에서 지지하며 마취과 의사가 설명하도록 이어 줘요. '이미 정해졌어요'나 간호사가 직접 설명하는 것은 모두 맞지 않아요.
+- kind: context
+  words:
+  - w-general
+  word: general
+  ko: 전신의
+  scenes:
+  - who: 환자에게 (전문어)
+    icon: me
+    en: Neuraxial block failure requires conversion to general endotracheal anesthesia.
+    ok: false
+    fix: If the spinal isn't enough, the anesthesiologist will talk with you about general anesthesia.
+  - who: 환자에게
+    icon: me
+    en: The anesthesiologist will talk with you about general anesthesia, and I'll be right here.
+    ok: true
+  - who: 간호사 → 마취과 의사
+    icon: speech
+    en: She's asking about general anesthesia, so she'd like to hear the plan from you.
+    ok: true
+  why: 뜻은 셋 다 '전신마취'예요. 마취과 의사와는 짧게 주고받아도 되지만, 불안한 환자에게 '신경축 차단 실패로 기관내 삽관 전신마취 전환이 필요하다'고 하면 무슨 말인지 몰라 더 놀라요. 쉬운 말로 마취과 의사가 설명하고 곁에 있겠다고 알려요.
+- kind: swap
+  words:
+  - w-general
+  - w-anesthesia
+  - w-switch
+  who: 간호사 → 환자 · 전신마취를 물을 때
+  icon: me
+  before:
+  - ''
+  - Yes, you'll be completely asleep, and you won't feel a single thing.
+  - ''
+  options:
+  - Yes, you'll be completely asleep, and you won't feel a single thing.
+  - I can't discuss that with you, because it isn't part of my job here.
+  - I hear you — the anesthesiologist will explain, and I'm right here.
+  answer: I hear you — the anesthesiologist will explain, and I'm right here.
+  notes:
+    Yes, you'll be completely asleep, and you won't feel a single thing.: 전환 결정과 결과 장담을 간호사가 하는 말이라 지킬 수 없는 약속이 된다.
+    I can't discuss that with you, because it isn't part of my job here.: 질문을 거부해 환자가 무시당한다고 느끼고 마취과 의사와의 연결도 끊긴다.
+    I hear you — the anesthesiologist will explain, and I'm right here.: 걱정을 들었다고 하고 설명은 마취과 의사가 한다고 연결하며 곁에 있다고 알린다.
+  why: 전신마취 전환은 마취과 의사가 설명해요. 간호사는 걱정을 듣고 연결하며 곁에 있어요.
+  ko: 걱정되시죠, 마취과 의사가 설명해 드릴 거고 저는 바로 곁에 있어요

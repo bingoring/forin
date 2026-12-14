@@ -1,0 +1,126 @@
+[0] word='cuff' ko=커프 words=['w-cuff']
+   0 OK  (환자에게 (안내)/me) The cuff on your arm will squeeze now and then.
+   1 BAD (환자에게 (장비 설명)/me) The NIBP cuff will auto-cycle at a preset interval.
+       fix: The cuff on your arm will squeeze a little every so often.
+   2 OK  (마취과 의사에게 (보고)/speech) BP cuff is on and cycling.
+  why: 뜻은 셋 다 팔에 감는 혈압 커프예요. 동료에게는 짧은 장비 용어가 맞지만, 환자에게는 이 말이 어떤 느낌인지 남지 않아요. 환자에게는 가끔 팔을 조인다고 쉬운 말로 알려요.
+[1] word='oxygen' ko=산소 words=['w-oxygen']
+   0 OK  (환자에게 (안내)/me) This oxygen helps keep you safe while you fall asleep.
+   1 OK  (마취과 의사에게 (보고)/speech) Oxygen is flowing and the mask is on.
+   2 BAD (환자에게 (장비 설명)/me) We're flushing nitrogen out of your lungs with high-flow oxygen.
+       fix: This oxygen fills your lungs, so you have extra while you fall asleep.
+  why: 뜻은 셋 다 산소예요. 환자에게 질소를 뺀다는 식으로 말하면 알아듣기 어렵고 겁을 줘요. 왜 마스크로 산소를 주는지를 쉬운 말로 알려요.
+[2] word='tube' ko=튜브 words=['w-tube']
+   0 BAD (환자에게 (잠들기 전)/me) The ET tube goes past your vocal cords once you're under.
+       fix: We'll place a small breathing tube once you're asleep.
+   1 OK  (마취과 의사에게 (보고)/speech) The tube and stylet are ready and checked.
+   2 OK  (물품 기록/board) Tube checked and cuff tested before induction.
+  why: 뜻은 셋 다 호흡용 튜브예요. 동료에게는 ET tube라고 간단히 말해도 되지만, 환자에게 성대 같은 말을 풀이 없이 하면 겁이 나요. 환자에게는 숨 쉬게 도와줄 작은 관이라고 알려요.
+[3] word='suction' ko=흡인 words=['w-suction']
+   0 OK  (마취과 의사에게 (보고)/speech) Suction is on and ready before we induce.
+   1 OK  (장비 점검 기록/board) Suction tested and working.
+   2 BAD (환자에게 (잠들기 전)/me) We'll have suction on hand to evacuate gastric contents if you regurgitate.
+       fix: We keep a suction tube ready, just in case you feel sick.
+  why: 뜻은 셋 다 흡인기예요. 동료에게는 짧게 말해도 되지만, 환자에게 위 내용물 역류를 설명하면 겁이 나요. 환자에게는 속이 불편할 때를 대비해 준비해 둔다고만 알려요.
+[4] word='dose' ko=용량 words=['w-dose']
+   0 BAD (환자에게 (잠들기 전)/me) The paralytic dose is calculated by your ideal body weight.
+       fix: The medicine is measured carefully for you.
+   1 OK  (마취과 의사에게 (복창)/speech) Let me read back the dose to you.
+   2 OK  (마취 기록/board) Dose read back and verified before induction.
+  why: 뜻은 셋 다 약의 양이에요. 동료와는 용량을 되받아 읽어 확인하지만, 환자에게 체중 기준 계산 같은 말을 하면 불안해져요. 환자에게는 정해진 양을 조심해서 쓴다고 알려요.
+[5] word='breath sounds' ko=호흡음 words=['w-breathsound']
+   0 OK  (마취과 의사에게 (보고)/speech) Breath sounds are equal on both sides.
+   1 BAD (보호자에게 (수술 중 안내)/me) Bilateral breath sounds were auscultated and are symmetric.
+       fix: We listened to his lungs, and the air is going in evenly.
+   2 OK  (마취 기록/board) Breath sounds equal bilaterally after intubation.
+  why: 뜻은 셋 다 양쪽 폐의 숨소리예요. 팀과 기록에는 짧은 임상어가 맞지만, 보호자에게 청진 용어를 쓰면 무슨 말인지 몰라 걱정만 커져요. 보호자에게는 폐 소리를 들어 봤다고 쉽게 말해요.
+[6] word='cricoid' ko=윤상연골 words=['w-cricoid']
+   0 OK  (마취과 의사에게 (준비 보고)/speech) I'm ready for cricoid pressure on your cue.
+   1 OK  (마취 기록/board) Cricoid pressure applied on cue and released on request.
+   2 BAD (환자에게 (압박 전)/me) I'm going to press on your cricoid cartilage now.
+       fix: I'll press gently on your neck for a moment, as we do for this kind of induction.
+  why: 뜻은 셋 다 윤상연골 압박이에요. 동료와 기록에는 용어가 맞지만, 환자에게 연골 이름을 말하면 낯설고 무서워요. 환자에게는 목을 잠깐 눌러 준다고 쉽게 알려요. 압박의 시작과 해제는 마취과 의사의 지시예요.
+[7] word='ready' ko=준비된 words=['w-ready']
+   0 OK  (마취과 의사에게 (보고)/speech) Suction is on and ready.
+   1 BAD (환자에게 (잠들기 전)/me) We're rapid-sequence ready, with suction primed for emesis.
+       fix: We have everything ready in case your stomach acts up.
+   2 OK  (인계 기록/board) Suction and backup tube ready at the head of the bed.
+  why: 뜻은 셋 다 준비가 끝났다는 거예요. 동료와 기록에는 짧게 말해도 되지만, 환자에게 신속 유도나 구토 같은 말을 풀이 없이 쓰면 겁이 나요. 환자에게는 속이 불편할 때를 대비했다고 쉽게 알려요.
+[8] word='mask' ko=마스크 words=['w-mask']
+   0 BAD (마취과 의사에게 (환기가 어려운 순간)/speech) A mask is a device placed over the nose and mouth, and a seal keeps the gas from leaking.
+       fix: Both hands on the mask — sealing now.
+   1 OK  (마취과 의사에게 (보고)/speech) I've got a two-handed seal on the mask.
+   2 OK  (마취 기록/board) Difficult mask ventilation; two-person technique used.
+  why: 뜻은 셋 다 마스크예요. 환기가 어려운 순간에는 마취과 의사에게 짧고 분명한 말이 필요해요. 마스크가 무엇인지 풀어 설명하면 그 시간이 아까워요.
+[9] word='attempt' ko=시도 words=['w-attempt']
+   0 OK  (마취과 의사에게 (준비 보고)/speech) I've got a new blade ready for the next attempt.
+   1 OK  (마취 기록/board) First intubation attempt unsuccessful; second attempt with video laryngoscope.
+   2 BAD (보호자에게 (설명)/me) The first intubation attempt was unsuccessful due to an anterior larynx.
+       fix: The breathing tube didn't go in on the first try, so we changed our approach.
+  why: 뜻은 셋 다 한 번의 삽관 시도예요. 동료와 기록에는 정확히 적지만, 보호자에게 전방 후두 같은 말을 쓰면 알아듣지 못하고 불안해해요. 보호자에게는 첫 번에 안 들어가서 방법을 바꿨다고 쉽게 알려요.
+[10] word='blood pressure' ko=혈압 words=['w-bloodpressure']
+   0 OK  (마취과 의사에게 (보고)/speech) His blood pressure dropped right after induction.
+   1 BAD (보호자에게 (설명)/me) His blood pressure nadired post-induction and required vasopressor support.
+       fix: His blood pressure dipped after the anesthesia medicine, and the team treated it right away.
+   2 OK  (마취 기록/board) Blood pressure dropped after induction; fluids given.
+  why: 뜻은 셋 다 혈압이에요. 동료와 기록에는 정확한 임상어가 맞지만, 보호자에게 승압제 같은 말을 쓰면 겁만 줘요. 보호자에게는 혈압이 잠깐 떨어졌고 바로 처치했다고 쉽게 알려요.
+[11] word='neck' ko=목 words=['w-neck']
+   0 BAD (보호자에게 (설명)/me) His neck was held in neutral cervical alignment during positioning.
+       fix: We supported his neck carefully so it stayed comfortable and safe.
+   1 OK  (CRNA에게 (자세 보조)/speech) I've got both hands supporting his neck.
+   2 OK  (자세 기록/board) Neck supported during positioning.
+  why: 뜻은 셋 다 환자의 목을 받쳐 준다는 거예요. CRNA와 기록에는 짧게 말해도 되지만, 보호자에게 경추 정렬 같은 말을 쓰면 알아듣기 어려워요. 보호자에게는 목을 조심스럽게 받쳤다고 쉽게 알려요.
+[12] word='tape' ko=테이프 words=['w-tape']
+   0 OK  (CRNA에게 (보고)/speech) The tape is on and the tube is secure.
+   1 BAD (보호자에게 (설명)/me) The ETT is secured with adhesive tape at the corner of the mouth.
+       fix: His breathing tube is held in place with tape so it stays steady.
+   2 OK  (마취 기록/board) Tube secured with tape before draping.
+  why: 뜻은 셋 다 튜브를 고정한 테이프예요. 동료와 기록에는 짧게 말해도 되지만, 보호자에게 ETT나 구각 같은 말을 쓰면 알아듣기 어려워요. 보호자에게는 튜브가 움직이지 않게 테이프로 붙였다고 쉽게 알려요.
+[13] word='balloon' ko=풍선 words=['w-balloon']
+   0 OK  (마취 기록/board) Balloon distraction used during mask induction.
+   1 OK  (마취과 의사에게 (보고)/speech) He's blowing up the balloon on the mask nicely.
+   2 BAD (아이에게/me) Please inflate the balloon with a maximal expiratory effort.
+       fix: Can you blow up this balloon for me? Nice and big!
+  why: 뜻은 셋 다 마스크에 달린 풍선을 불게 한다는 거예요. 기록과 동료에게는 그대로 말해도 되지만, 아이에게 최대 호기 노력 같은 말을 쓰면 알아듣지 못해요. 아이에게는 풍선을 크게 불어 보자고 놀이처럼 말해요.
+[14] word='backup' ko=예비 words=['w-backup']
+   0 BAD (환자에게 (잠들기 전)/me) We have a supraglottic backup device on standby.
+       fix: We have another breathing option ready, just so we're prepared.
+   1 OK  (마취과 의사에게 (보고)/speech) The LMA is here as a backup, within reach.
+   2 OK  (마취 기록/board) LMA prepared as backup airway.
+  why: 뜻은 셋 다 예비 기구예요. 동료와 기록에는 짧게 말해도 되지만, 환자에게 성문 위 기구 같은 말을 쓰면 알아듣기 어렵고 걱정이 돼요. 환자에게는 만약을 위한 다른 방법도 준비해 뒀다고 쉽게 말해요.
+[15] word='help' ko=도움 words=['w-help']
+   0 OK  (마취과 의사에게 (위기)/speech) I'm calling for help and the difficult airway cart.
+   1 OK  (마취 기록/board) Help called; difficult airway cart brought into the room.
+   2 BAD (마취과 의사에게 (위기)/speech) If it's convenient, I was wondering whether I might call for some help.
+       fix: Calling for help now.
+  why: 뜻은 셋 다 도움을 청한다는 거예요. 위기에서 동료에게 공손하게 에둘러 말하면 시간이 새요. 지금 부른다고 짧고 분명하게 말해요.
+[16] word='suction' ko=흡인 words=['w-suction']
+   0 BAD (보호자에게 (설명)/me) Oropharyngeal suctioning was performed after emesis with aspiration.
+       fix: We cleared his airway right away, and we're watching his breathing closely.
+   1 OK  (마취과 의사에게 (위기)/speech) Suctioning the airway deeply right now.
+   2 OK  (마취 기록/board) Airway suctioned after emesis.
+  why: 뜻은 셋 다 기도 흡인이에요. 동료와 기록에는 짧은 임상어가 맞지만, 보호자에게 구인두 흡인 같은 말을 쓰면 알아듣기 어렵고 겁이 나요. 보호자에게는 기도를 바로 비웠고 호흡을 지켜본다고 쉽게 알려요.
+[17] word='anaphylaxis' ko=아나필락시스 words=['w-anaphylaxis']
+   0 OK  (마취과 의사에게 (위기)/speech) Could this be anaphylaxis? I have epinephrine and fluids ready.
+   1 BAD (보호자에게 (설명)/me) He had anaphylaxis with hemodynamic collapse after induction.
+       fix: He had a severe allergic reaction after the medicine, and the team is treating it.
+   2 OK  (마취 기록/board) Anaphylaxis suspected after induction; epinephrine given by anesthesia.
+  why: 뜻은 셋 다 아나필락시스예요. 동료와 기록에는 이 말이 정확하지만, 보호자에게 혈역학 허탈 같은 말을 붙이면 알아듣지 못해요. 보호자에게는 약 때문에 심한 알레르기 반응이 있었다고 쉽게 알려요.
+[18] word='seal' ko=밀착 words=['w-seal']
+   0 BAD (마취과 의사에게 (위기)/speech) A seal is when the mask edge touches the face with no leaks so gas can't escape.
+       fix: Tight seal — positive pressure on.
+   1 OK  (마취과 의사에게 (보고)/speech) I'm keeping a tight seal on the mask.
+   2 OK  (마취 기록/board) Mask seal maintained during positive pressure.
+  why: 뜻은 셋 다 마스크가 얼굴에 틈 없이 닿는 밀착이에요. 후두경련 중에는 마취과 의사에게 짧고 분명한 말이 필요해요. 밀착이 무엇인지 풀어 설명하면 그 시간이 아까워요.
+[19] word='circuit' ko=회로 words=['w-circuit']
+   0 OK  (마취과 의사에게 (위기)/speech) I'm checking the circuit for a disconnect.
+   1 OK  (마취 기록/board) Circuit checked; no disconnect found.
+   2 BAD (보호자에게 (설명)/me) Breathing circuit integrity was verified to rule out a disconnect.
+       fix: We checked all the breathing connections to make sure nothing came loose.
+  why: 뜻은 셋 다 호흡 회로 점검이에요. 동료와 기록에는 짧은 말이 맞지만, 보호자에게 회로 무결성 같은 말을 쓰면 무슨 일인지 몰라 불안해요. 보호자에게는 연결이 풀리지 않았는지 확인했다고 쉽게 알려요.
+[20] word='kit' ko=키트 words=['w-kit']
+   0 OK  (마취과 의사에게 (보고)/speech) The cricothyrotomy kit is open and ready.
+   1 BAD (마취과 의사에게 (위기)/speech) A kit is a package of the instruments we would need to make the emergency airway.
+       fix: Kit's open on the tray and ready.
+   2 OK  (마취 기록/board) Emergency airway kit opened and placed at the head of the bed.
+  why: 뜻은 셋 다 열어 둔 외과적 기도 키트예요. 기록에는 정확히 적고, 위기 순간 동료에게는 짧고 분명하게 말해요. 키트가 무엇인지 풀어 설명하면 그 시간이 아까워요.
