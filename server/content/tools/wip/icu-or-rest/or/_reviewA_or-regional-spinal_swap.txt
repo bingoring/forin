@@ -1,0 +1,147 @@
+[0] who=간호사 → 환자 · 체위를 잡을 때 words=['w-lean', 'w-arm', 'w-hold']
+  before=['', "Don't move! You must not move now!", '']
+  ko: 제가 잡고 있어요, 제 팔에 기대세요
+   * I've got you — lean into my arms.  -- 몸을 받쳐 주고 있다고 알려 환자가 기대어 안정되게 한다. 간호사가 체위에서 하는 지지다.
+     Don't move! You must not move now!  -- 명령을 되풀이하면 겁먹은 환자가 더 굳는다. 어떻게 지지하는지는 말해 주지 않는다.
+     You'll be fine, it's an easy position.  -- 결과 장담뿐이라 무엇을 해야 하는지, 누가 받쳐 주는지 알려 주지 않는다.
+  why: 체위를 잡을 때는 환자가 몸을 맡길 수 있게 지지하고 있다고 말해 줘요.
+[1] who=간호사 → 환자 · 차갑다고 물을 때 words=['w-antiseptic', 'w-cold', 'w-clean', 'w-back']
+  before=['', "It's nothing to worry about, it's just a quick little wipe.", '']
+  ko: 차가운 소독제로 등을 닦는 중이라 차가운 게 맞아요
+     It's nothing to worry about, it's just a quick little wipe.  -- 환자가 물은 것에 답하지 않고 별것 아니라고만 해서 무시당하는 느낌이 든다.
+   * It's a cold antiseptic, so feeling the cold is expected.  -- 무엇이고 차가운 게 정상이라는 사실을 함께 말해 준다.
+     It's just a quick spray, so it'll be over in no time.  -- 무엇인지 말하지 않고, 끝나는 시간까지 장담해 틀리면 신뢰를 잃는다.
+  why: 무엇을 묻는 환자에게는 지금 하는 일을 쉬운 말로 알려 주는 게 먼저예요.
+[2] who=간호사 → 환자 · 레벨을 물을 때 words=['w-tell', 'w-feel']
+  before=['', "You're all set — that's exactly where it should be.", '']
+  ko: 고마워요, 느끼시는 걸 마취과 의사에게 알릴게요
+     You're all set — that's exactly where it should be.  -- 간호사가 레벨을 판정한 것처럼 들리고, 틀렸을 때 환자가 잘못 안심한다.
+     Your dermatomes appear symmetric to cold on both of your sides.  -- 환자에게 전문어를 써서 알아듣지 못하고, 이것 역시 판정이다.
+   * Thank you — I'll tell the anesthesiologist what you feel.  -- 환자가 말한 감각을 마취과 의사에게 전하겠다고 해서 레벨 판정을 대신하지 않는다.
+  why: 레벨이 맞는지는 마취과가 판단해요. 간호사는 환자가 느끼는 것을 듣고 전해요.
+[3] who=간호사 → 환자 · 모니터가 울릴 때 words=['w-number', 'w-monitor', 'w-beep']
+  before=['', "It's just the machine being noisy, so just ignore it.", '']
+  ko: 수치를 확인하고 보이는 걸 말씀드릴게요
+   * Let me check your numbers — I'll tell you what I see.  -- 먼저 확인하고 본 것을 말해 주겠다고 해서 불안을 줄이고 경보도 놓치지 않는다.
+     It's just the machine being noisy, so just ignore it.  -- 확인도 전에 소리를 무시하라고 하면 진짜 경보를 놓칠 수 있다.
+     That's the alarm going off, so something must be wrong.  -- 확인하기 전에 이상이 있다고 단정해 불안만 키운다.
+  why: 모니터가 울리면 환자를 안심시키기 전에 먼저 수치를 확인해요.
+[4] who=간호사 → 환자 · 긴장을 말했을 때 words=['w-nervous', 'w-talk', 'w-step', 'w-through']
+  before=['', "Try not to be so nervous — it's really not that hard at all.", '']
+  ko: 긴장되는 게 당연해요, 단계마다 말씀드릴게요
+     Try not to be so nervous — it's really not that hard at all.  -- 긴장하지 말라는 말은 감정을 무시하고, 쉽다는 말은 근거가 없다.
+   * It's normal to feel nervous — I'll talk you through it.  -- 긴장을 인정하고 계속 말씀드리겠다는, 간호사가 지킬 수 있는 약속을 한다.
+     You won't feel a single thing, I promise you that.  -- 느낄 것을 장담하는 말이라 눌림이 오면 신뢰가 깨진다.
+  why: 깨어 있는 환자에게는 긴장을 인정하고 단계마다 알려 주겠다고 하는 말이 도움이 돼요.
+[5] who=간호사 → 마취과 의사 · 약을 준비하기 전 words=['w-draw', 'w-expiration', 'w-together']
+  before=['', "I'll check the expiration date later, after you draw it up.", '']
+  ko: 약을 준비하기 전에 라벨을 함께 읽읍시다
+     Great, I trust it's right, so let's get started.  -- 확인 없이 믿고 넘어가면 이중 확인이 없어진다.
+     I'll check the expiration date later, after you draw it up.  -- 유효기간은 약을 준비하기 전에 확인해야 해서 순서가 틀리다.
+   * Let's read the label together before we draw it up.  -- 약을 준비하기 전에 라벨을 함께 읽어 이중 확인의 순서를 지킨다.
+  why: 약은 준비하기 전에 두 사람이 함께 확인해요. 나중에 하는 확인은 이중 확인이 되지 못해요.
+[6] who=간호사 → 환자 · 가슴 답답함을 말했을 때 words=['w-check', 'w-breath', 'w-tell', 'w-team']
+  before=['', "That's perfectly normal after a spinal, so don't worry about it.", '']
+  ko: 호흡을 확인하고 지금 마취과 의사에게 알릴게요
+   * I'm checking your breathing and telling the anesthesiologist now.  -- 환자 곁에서 호흡을 살피며 바로 마취과 의사에게 알린다.
+     That's perfectly normal after a spinal, so don't worry about it.  -- 확인하기 전에 정상이라고 안심시키면 레벨 상승 신호를 놓친다.
+     Try to relax now, and I'll come back to check on you in a minute.  -- 증상을 말한 환자 곁을 떠나고 시간을 약속한다.
+  why: 가슴 답답함 같은 증상을 말하면 안심시키기 전에 사정하고 바로 알려요.
+[7] who=간호사 → 마취과 의사 · 저혈압을 보고한 뒤 words=['w-fluid', 'w-ephedrine', 'w-ready', 'w-give']
+  before=['', 'We should go ahead and give her some ephedrine.', '']
+  ko: 수액과 에페드린은 필요하실 때 바로 쓸 수 있게 준비돼 있어요
+     We should go ahead and give her some ephedrine.  -- 약을 쓰자는 말은 투약 결정을 간호사가 내리는 것처럼 들린다.
+   * Fluids and ephedrine are ready if you want them.  -- 준비 상태를 알리고 쓸지는 마취과 의사가 정하게 둔다.
+     I'll give her ephedrine now so you don't have to.  -- 지시 없이 승압제를 직접 투여하겠다는 말이라 마취과의 결정을 건너뛴다.
+  why: 승압제를 쓸지 정하는 건 마취과 의사예요. 간호사는 준비해 두고 필요할 때 바로 쓸 수 있다고 알려요.
+[8] who=간호사 → 환자 · 아픔을 말했을 때 words=['w-tell', 'w-let', 'w-anesthesia']
+  before=['', "It's probably just pressure, so it's most likely nothing.", '']
+  ko: 말씀해 주셔서 감사해요, 지금 마취과 의사에게 알릴게요
+     It's probably just pressure, so it's most likely nothing.  -- 통증을 사정하기 전에 압력일 거라고 단정하면 날카로운 통증을 놓친다.
+     The numbing will kick in soon, so just wait a little bit.  -- 마취가 곧 들 거라고 시간을 약속하고 환자를 기다리게 한다.
+   * Thank you — I'll let the anesthesiologist know right now.  -- 말해 준 것에 감사하고 마취과 의사에게 바로 알리겠다고 한다. 간호사의 몫이다.
+  why: 아프다고 말한 환자에게는 감사하고 마취과 의사에게 바로 알려요. 증상을 줄이거나 기다리라고 하지 않아요.
+[9] who=간호사 → 환자 · 찌릿하다고 했을 때 words=['w-tell', 'w-anesthesiologist', 'w-immediately']
+  before=['', "That's a totally normal feeling with a spinal, so relax.", '']
+  ko: 최대한 가만히 계세요, 지금 마취과 의사에게 알릴게요
+   * Stay as still as you can — I'm telling the anesthesiologist.  -- 환자 곁에서 자세를 유지하게 하며 마취과 의사에게 바로 알린다.
+     That's a totally normal feeling with a spinal, so relax.  -- 확인하기 전에 정상이라고 안심시키면 신경 자극 신호를 놓친다.
+     Hold on, I'll go off and find the anesthesiologist for you.  -- 이상 감각을 말한 환자 곁을 떠나고, 마취과 의사는 바로 곁에 있을 수 있다.
+  why: 찌릿한 감각을 말하면 안심시키기보다 곁에서 알려야 해요. 마취과 의사가 바로 곁에 있는 장면이면 자리를 떠나지 않고 말해요.
+[10] who=간호사 → 환자 · 배뇨가 안 될 때 words=['w-scan', 'w-bladder', 'w-full']
+  before=['', "It's just the spinal wearing off, so it'll go away soon.", '']
+  ko: 방광을 스캔해서 얼마나 찼는지 볼게요
+     It's just the spinal wearing off, so it'll go away soon.  -- 확인 전에 원인을 단정하고 곧 낫는다고 장담한다.
+   * Let me scan your bladder to see how full it is.  -- 원인을 단정하지 않고 스캔으로 먼저 확인한다.
+     You're going to need a catheter right away, I think.  -- 도뇨는 스캔 결과와 기관 프로토콜, 의사 지시에 따라 정해서 간호사가 먼저 단정하지 않는다.
+  why: 배뇨가 안 되는 환자는 먼저 방광 스캔으로 확인해요. 도뇨 같은 다음 단계는 스캔 결과와 기관 프로토콜에 따라요.
+[11] who=간호사 → 마취과 의사 · 항응고제를 확인할 때 words=['w-anticoagulant', 'w-last', 'w-give']
+  before=['', "She's fine, her last dose was a good while ago, I believe.", '']
+  ko: 기록에 마지막 항응고제 투여가 있어요, 읽어 드릴까요
+     She's fine, her last dose was a good while ago, I believe.  -- 얼마나 오래전인지 구체적이지 않고, 안전하다는 판단을 간호사가 내린다.
+     The hematoma risk is high, so I don't think we can proceed.  -- 진행 여부는 마취과 의사가 정하는데 간호사가 중단을 선언하는 말이다.
+   * Her last anticoagulant dose is charted — want me to read it?  -- 기록된 마지막 투여를 알리고 읽어 주겠다고 한다. 판단은 마취과 의사에게 남긴다.
+  why: 간호사는 마지막 투여 시각을 정확히 전하고, 안전한 간격인지와 진행 여부는 마취과 의사가 정해요.
+[12] who=간호사 → 환자 · 두통을 걱정할 때 words=['w-headache', 'w-uncommon', 'w-let', 'w-happen']
+  before=['', "You definitely won't get a headache after a spinal.", '']
+  ko: 두통은 흔치 않지만, 생기면 알려 주세요
+   * A headache is uncommon, but tell us if you get one.  -- 드물다는 사실과 생기면 알려 달라는 행동을 함께 전한다. 지킬 수 없는 약속이 없다.
+     You definitely won't get a headache after a spinal.  -- 결과를 장담하는 말이라 두통이 오면 신뢰가 깨진다.
+     Headaches only happen to people who don't drink much.  -- 근거 없이 원인을 단정해 환자 탓으로 들린다.
+  why: 두통을 걱정하는 환자에게는 생기지 않을 거라고 장담하지 말고, 드물지만 생길 수 있다는 사실과 알릴 일을 말해 줘요.
+[13] who=간호사 → 환자 · 졸리다고 할 때 words=['w-sleepy', 'w-watch', 'w-breath']
+  before=['', "Go ahead and sleep, I'm stepping away for a minute.", '']
+  ko: 졸린 건 괜찮아요, 호흡을 지켜보고 있어요
+     Go ahead and sleep, I'm stepping away for a minute.  -- 진정 중인 환자의 호흡을 지켜보지 않고 곁을 떠난다.
+   * It's okay to be sleepy — I'm watching your breathing.  -- 졸린 건 괜찮다고 하면서 호흡을 지켜보고 있다고 알려 안심시킨다.
+     Don't fall asleep now, you really have to stay awake.  -- 진정 중인 환자에게 깨어 있으라고 다그쳐 불안하게 만든다.
+  why: 진정 중 졸린 환자에게는 괜찮다고 알리고 호흡을 지켜봐요. 호흡 감시를 멈추지 않아요.
+[14] who=간호사 → 환자 · 부위를 말했을 때 words=['w-verify', 'w-mark', 'w-site']
+  before=['', "Yes, that's right, so there's no need to check it again.", '']
+  ko: 고마워요, 차트와 표시를 함께 대조해 봐요
+     Yes, that's right, so there's no need to check it again.  -- 환자 말만 믿고 확인을 건너뛰어 부위 오류를 막지 못한다.
+     Surgical site laterality is verified per Universal Protocol.  -- 환자에게 전문어를 써서 알아듣지 못하고, 환자 참여도 없다.
+   * Thanks — let's check it together against the chart and mark.  -- 환자가 말한 부위를 차트와 표시와 함께 대조하겠다고 알린다.
+  why: 환자가 부위를 말해도 동의만 하지 않고 차트와 표시, 팀과 함께 확인해요.
+[15] who=간호사 → 마취과 의사 · 호흡이 힘들어질 때 words=['w-call', 'w-help', 'w-ready', 'w-bag']
+  before=['', "Let's push the pressors and start bagging her right now.", '']
+  ko: 도움을 부르고 석션과 백을 준비하고 있어요
+   * I'm calling for help and getting suction and the bag ready.  -- 도움을 부르고 장비를 준비하는 간호사의 역할이다. 처치 결정은 마취과 의사에게 남는다.
+     Let's push the pressors and start bagging her right now.  -- 승압제 투여와 환기 시작은 마취과 의사가 정하는데 간호사가 하자고 정하는 말이다.
+     I'll step out for a moment to go and find her family now.  -- 위기 순간에 현장을 떠나 도움이 필요한 일을 비운다.
+  why: 호흡이 위험할 때 간호사는 현장에서 도움을 부르고 장비를 준비해요. 약과 기도 처치는 마취과 의사가 결정해요.
+[16] who=간호사 → 마취과 의사 · 이명과 떨림을 본 뒤 words=['w-lipid', 'w-emulsion', 'w-call', 'w-help']
+  before=['', "I think she's just anxious, so let's keep going.", '']
+  ko: 지질 유제를 가져오고 도움을 부를게요
+     I think she's just anxious, so let's keep going.  -- 초기 징후를 불안으로 돌려 위험 신호를 놓친다.
+   * I'll get the lipid emulsion and call for help.  -- 지질 유제를 가져오고 도움을 부르는 간호사의 몫이다. 쓸지는 마취과 의사가 정한다.
+     Let's stop the injection and give the lipid emulsion.  -- 주입 중단과 지질 유제 투여는 마취과 의사가 결정하는데 간호사가 하자고 정하는 말이다.
+  why: 국소마취제 독성이 의심되면 간호사는 도움을 부르고 지질 유제를 가져와요. 쓸지 정하는 건 마취과 의사예요.
+[17] who=간호사 → 마취과 의사 · 맥박이 떨어질 때 words=['w-rate', 'w-drop', 'w-keep', 'w-crash', 'w-cart']
+  before=['', "I'm sure her rate will come back up on its own in a little while.", '']
+  ko: 맥박수가 계속 떨어지고 있어요, 지금 응급 카트를 가져올게요
+     I'm sure her rate will come back up on its own in a little while.  -- 확인되지 않은 낙관으로 위기를 줄여 말한다.
+     Let's give atropine now and get ready to start pacing.  -- 아트로핀과 페이싱은 마취과 의사가 정하는데 간호사가 하자고 정하는 말이다.
+   * Her rate is still dropping — I'm bringing the crash cart.  -- 본 것을 분명히 말하고 응급 카트를 가져오는 간호사의 몫이다.
+  why: 서맥이 계속되면 간호사는 상황을 분명히 알리고 응급 장비를 가져와요. 아트로핀과 페이싱은 마취과 의사가 정해요.
+[18] who=간호사 → 환자 · 회복실에서 다리가 나빠질 때 words=['w-call', 'w-anesthesia', 'w-right', 'w-toe']
+  before=['', "That's probably just the spinal wearing off, nothing serious.", '']
+  ko: 다리를 확인하고 지금 바로 마취과에 알릴게요
+   * I'm checking your legs and calling anesthesia right now.  -- 다리 상태를 사정하며 바로 마취과에 알린다. 환자 곁에서 하는 일이다.
+     That's probably just the spinal wearing off, nothing serious.  -- 확인하기 전에 마취가 풀리는 중이라고 단정해 척추혈종 신호를 놓친다.
+     Try to rest now, and I'll check on you again in the morning.  -- 악화되는 증상을 말한 환자를 쉬게 하고 확인을 미뤄 위험하다.
+  why: 다리 감각이 나빠지는 환자에게는 안심시키기 전에 사정하고 바로 알려요. 기다리거나 아침으로 미루지 않아요.
+[19] who=간호사 → 마취과 의사 · 경련이 시작됐을 때 words=['w-protect', 'w-seize', 'w-call', 'w-help']
+  before=['', "I'll step back for now and wait until it stops on its own.", '']
+  ko: 머리를 보호하고 도움을 부르고 있어요
+     I'll step back for now and wait until it stops on its own.  -- 경련 중인 환자 곁을 떠나 보호와 도움 요청을 놓친다.
+   * I'm protecting his head and I'm calling for help now.  -- 머리를 보호하고 도움을 부르는, 경련 중 간호사가 하는 일이다.
+     Hold him down firmly so that he can't move at all.  -- 경련 중에 몸을 눌러 붙잡으면 다칠 수 있어 하지 않는다.
+  why: 경련 중에는 환자를 다치지 않게 보호하고 도움을 불러요. 몸을 누르거나 곁을 떠나지 않아요.
+[20] who=간호사 → 환자 · 전신마취를 물을 때 words=['w-general', 'w-anesthesia', 'w-switch']
+  before=['', "Yes, you'll be completely asleep, and you won't feel a single thing.", '']
+  ko: 걱정되시죠, 마취과 의사가 설명해 드릴 거고 저는 바로 곁에 있어요
+     Yes, you'll be completely asleep, and you won't feel a single thing.  -- 전환 결정과 결과 장담을 간호사가 하는 말이라 지킬 수 없는 약속이 된다.
+     I can't discuss that with you, because it isn't part of my job here.  -- 질문을 거부해 환자가 무시당한다고 느끼고 마취과 의사와의 연결도 끊긴다.
+   * I hear you — the anesthesiologist will explain, and I'm right here.  -- 걱정을 들었다고 하고 설명은 마취과 의사가 한다고 연결하며 곁에 있다고 알린다.
+  why: 전신마취 전환은 마취과 의사가 설명해요. 간호사는 걱정을 듣고 연결하며 곁에 있어요.

@@ -1,0 +1,147 @@
+[0] words=['w-hold', 'w-lean', 'w-still'] ans=2
+  cue: Patient: "I'm scared I'll move at the wrong time." She is curled forward on the bed.
+    0 Stay still, and don't say a word.
+    1 Just breathe, and try to relax your shoulders.
+   *2 I'll hold your shoulders, so you can lean on me.
+  why: 겁먹은 환자에게는 가만히 있으라는 명령보다 몸을 지지해 주는 말이 도움이 돼요. 체위를 잡고 지지하는 건 간호사의 일이에요. 몸을 움직여도 되는 시점과 시술 순서는 시술하는 마취과 의사가 알려요.
+  ex: I've got you — lean into my arms. / 제가 잡고 있어요 — 제 팔에 기대세요.
+[1] words=['w-antiseptic', 'w-cold', 'w-skin', 'w-feel'] ans=0
+  cue: Patient: "That feels so cold — what are you putting on me?"
+   *0 It's a cold antiseptic, so it feels cool on your skin.
+    1 It's a cold antiseptic, and you'll barely feel the rest.
+    2 It's a cold antiseptic, and you won't feel anything else.
+  why: 지금 느끼는 차가움이 무엇 때문인지 사실대로 말하면 충분해요. 다음에 느낄 것까지 '거의 못 느낀다', '아무것도 못 느낀다'고 장담하면 눌리는 느낌이 왔을 때 신뢰가 깨져요.
+  ex: This antiseptic will feel cold on your skin. / 이 소독제는 피부에 차갑게 느껴질 거예요.
+[2] words=['w-level', 'w-tell', 'w-feel'] ans=1
+  cue: Patient: "Is that where it's supposed to be?" You are not the one who judges the block level.
+    0 I can't say anything about the level at all.
+   *1 The anesthesiologist checks the level; I'll pass it on.
+    2 That level is exactly where it's supposed to be, so relax.
+  why: 블록 레벨이 적절한지 판정하는 건 마취과의 몫이에요. 간호사는 '맞아요'라고 판정하지도, '말할 수 없어요'라고 막지도 않고 환자가 느끼는 감각을 듣고 마취과 의사에게 전해요.
+  ex: We're checking both sides so the block feels even. / 마취가 고르게 되도록 양쪽을 확인하고 있어요.
+[3] words=['w-beep', 'w-monitor', 'w-number', 'w-look'] ans=2
+  cue: Patient: "The machine keeps beeping — is something wrong with me?"
+    0 Ignore that beeping — it's nothing at all.
+    1 That's just the monitor doing its job, nothing more.
+   *2 Let me look at your numbers, then I'll explain the beeping.
+  why: 왜 울리는지 확인하기 전에 '아무것도 아니에요'라고 하면 진짜 경보를 놓칠 수 있어요. 먼저 수치를 보고, 그다음 소리가 무슨 뜻인지 설명해요.
+  ex: I'm watching everything closely the whole time. / 내내 모든 걸 자세히 지켜보고 있어요.
+[4] words=['w-feel', 'w-pressure', 'w-talk', 'w-through'] ans=0
+  cue: Patient: "I've never been awake for surgery before — I'm really nervous about this."
+   *0 I'll tell you what you may feel as we go.
+    1 You won't feel a thing during the whole case.
+    2 Nothing at all is going to bother you today.
+  why: 깨어 있는 환자에게는 결과를 장담하기보다 느낄 수 있는 것을 알려 주고 곁에서 안내하겠다고 말해요. 눌림이나 불편이 올 수 있어서 '아무것도 못 느낄 거예요'는 지킬 수 없는 약속이에요.
+  ex: It's normal to feel a little scared right now. / 지금 조금 무서운 건 정상이에요.
+[5] words=['w-confirm', 'w-together', 'w-match', 'w-order'] ans=1
+  cue: Anesthesiologist: "The local is drawn up." You are the second person for the drug check.
+    0 I'll trust that it's right and stay out of the way.
+   *1 Let's read the label together and match it to the order.
+    2 I'll check the label by myself while you set up the tray.
+  why: 약 확인은 한 사람을 믿고 넘어가거나 혼자 하는 게 아니라, 두 사람이 라벨을 함께 읽고 처방과 맞춰 보는 이중 확인이에요. 정확한 절차는 기관 정책을 따라요.
+  ex: Let's double-check the expiration together. / 유효기간을 함께 다시 확인합시다.
+[6] words=['w-numbness', 'w-chest', 'w-breath', 'w-team'] ans=2
+  cue: Patient: "My chest feels tight, and the numbness is moving up."
+    0 Let me know again if it keeps getting worse, okay?
+    1 Take a slow breath and let's see if it settles down a bit.
+   *2 I'm telling the anesthesiologist now — breathe slowly.
+  why: 가슴 답답함과 감각이 올라오는 느낌은 블록 레벨이 오르는 신호일 수 있어서 기다리며 지켜볼 일이 아니에요. 간호사는 호흡을 살피며 바로 마취과 의사에게 알리고, 레벨 판단과 처치는 마취과가 해요.
+  ex: I'll check your breathing and tell the team. / 호흡을 확인하고 팀에 알릴게요.
+[7] words=['w-pressure', 'w-heart', 'w-rate', 'w-fall'] ans=0
+  cue: You are at the bedside and the anesthesiologist is at the head of the bed. You see her numbers drop.
+   *0 I'm seeing her pressure and heart rate drop.
+    1 I think we should go ahead and give her ephedrine.
+    2 Give her ephedrine now, she's crashing on us.
+  why: 이 장면의 상대는 투약을 결정하는 마취과 의사라서 간호사는 본 수치를 먼저 보고해요. '투여해야 해요', '투여하세요'는 처치 결정을 대신하는 말이에요. 약이 필요하다고 하면 쓸 수 있게 준비해 두었다고 알려요.
+  ex: I'll grab atropine in case the rate keeps dropping. / 맥박수가 계속 떨어지면 대비해 아트로핀을 챙길게요.
+[8] words=['w-sharp', 'w-pain', 'w-show', 'w-tell', 'w-coverage'] ans=1
+  cue: Patient: "I can still feel sharp pain right there — the numbing didn't really work for me."
+    0 It may just be pressure — let's wait and see how it goes.
+   *1 Thank you — show me where, and I'll tell anesthesia.
+    2 I'll just add more numbing myself right now.
+  why: 날카로운 통증은 위치를 사정해 알려야 할 증상이지 지켜보며 기다릴 일이 아니에요. 마취를 더하는 건 마취과 의사가 결정하니 간호사가 '제가 더 넣을게요'라고 약속하지 않아요.
+  ex: Point to exactly where it still hurts. / 아직 아픈 곳을 정확히 가리켜 주세요.
+[9] words=['w-shoot', 'w-electric', 'w-leg', 'w-anesthesiologist', 'w-immediately'] ans=2
+  cue: Patient: "I felt a sharp zing shoot down my leg just now!" The anesthesiologist is at the table beside you.
+    0 Let's wait and see if it happens a second time.
+    1 She may have felt a little something in her leg.
+   *2 Doctor, she just felt a sharp shock in her leg.
+  why: 시술 중 다리로 내려가는 찌릿한 감각은 신경 자극 가능성이 있어 바로 알려야 해요. '뭔가 느꼈을지도'처럼 흐리게 말하지 말고 무슨 감각이 어디로 갔는지 분명히 말해요. 시술을 계속할지는 마취과 의사가 판단해요.
+  ex: Which leg, and how far down did it go? / 어느 다리이고, 얼마나 아래까지 내려갔나요?
+[10] words=['w-bladder', 'w-scan', 'w-full'] ans=0
+  cue: Patient (PACU): "It's been hours and I still can't pee — my lower belly feels really full."
+   *0 I'll scan your bladder to see how full it is.
+    1 It's probably the spinal, and it should pass soon.
+    2 It's definitely nothing serious, so don't worry.
+  why: 스캔으로 실제 방광 상태를 보기 전에는 원인을 단정하거나 곧 나아질 거라고 말하지 않아요. 방광 스캔은 기관 프로토콜에 따라 하고, 결과는 마취과나 담당 의사에게 보고해요.
+  ex: Let me check your bladder with a quick scan. / 빠른 스캔으로 방광을 확인해 볼게요.
+[11] words=['w-anticoagulant', 'w-last', 'w-safe', 'w-interval'] ans=1
+  cue: The anesthesiologist asks about the patient before a neuraxial block. Her chart lists an anticoagulant.
+    0 She's on some kind of blood thinner, but I'm not sure which one.
+   *1 Her anticoagulant is charted; I'll read you the last dose time.
+    2 Her last anticoagulant dose was long enough ago, so it's safe.
+  why: 마지막 투여 시각을 정확히 알려 주는 건 간호사의 몫이에요. 간격이 안전한지 판단해 블록 진행 여부를 정하는 건 마취과 의사의 몫이에요(ASRA 지침과 기관 정책). '대충 먹는 것 같아요'는 너무 흐리고, '안전해요'는 판단을 대신해요.
+  ex: Let's confirm when the anticoagulant was last given. / 항응고제가 마지막으로 언제 투여됐는지 확인합시다.
+[12] words=['w-headache', 'w-happen', 'w-worse', 'w-sit'] ans=2
+  cue: Patient: "My friend got a terrible headache after her spinal — will that happen to me?"
+    0 You definitely won't get a headache, I promise.
+    1 It's rare, so you probably won't have any trouble at all.
+   *2 It can happen, so tell us if sitting up makes it worse.
+  why: '절대 안 생겨요'는 지킬 수 없는 약속이에요. 드물어도 생길 수 있다는 사실과, 앉으면 심해질 때 알려 달라는 구체적인 행동을 알려 줘요.
+  ex: It's uncommon, but let us know if it happens. / 흔치는 않지만, 생기면 저희에게 알려 주세요.
+[13] words=['w-wake', 'w-gently', 'w-deep', 'w-breath'] ans=0
+  cue: Patient (sedated): "I feel really drowsy now... may I just drift off?" You want to check she is responsive and breathing well.
+   *0 Can you take a nice, deep breath for me?
+    1 Wake up! Take a deep breath right now, come on!
+    2 Open your eyes, now! I said open them right now!
+  why: 진정 중인 환자는 조용하고 부드럽게 말을 걸어 반응과 호흡을 확인해요. 큰 소리로 다그치면 놀라게 해요. 진정이 얼마나 깊은지 판단하고 조절하는 건 마취과의 몫이어서 이상하면 알려요.
+  ex: I'll wake you gently if I need you. / 필요하면 부드럽게 깨워 드릴게요.
+[14] words=['w-confirm', 'w-together', 'w-mark', 'w-verify', 'w-site'] ans=1
+  cue: Patient: "You're numbing my right shoulder for the surgery, correct?"
+    0 Yes, the right shoulder — that's what I have in my notes too.
+   *1 Let's check that together against your chart and the mark.
+    2 Don't worry, the team has already checked it without you.
+  why: 환자가 말한 부위에 그냥 동의하는 건 확인이 아니에요. 환자·동의서·수술 부위 표시를 팀과 함께 맞춰 보는 게 Universal Protocol의 취지예요. 표시는 시술하는 사람이 해요.
+  ex: Let's verify the surgical site matches the mark. / 수술 부위가 표시와 일치하는지 대조합시다.
+[15] words=['w-airway', 'w-bag', 'w-call', 'w-help', 'w-ready'] ans=2
+  cue: The anesthesiologist is managing a very high block. The patient can barely breathe.
+    0 I'm watching her breathing and her pressure closely.
+    1 I'll keep watching and wait until you tell me what to do.
+   *2 I'm calling for help and bringing the airway cart.
+  why: 블록이 너무 올라가 호흡이 힘들면 기도와 호흡은 마취과 의사가 관리해요. 간호사는 계속 지켜보고, 도움을 부르고, 기도 장비를 곁에 가져다 두어요. 약 투여와 기도 확보 결정은 마취과의 몫이에요.
+  ex: None / None
+[16] words=['w-tinnitus', 'w-muscle', 'w-twitch', 'w-stop', 'w-lipid'] ans=0
+  cue: You are the nurse. The patient says her ears are ringing, and you see her muscles twitch. The anesthesiologist is beside you.
+   *0 She says her ears are ringing and she's twitching.
+    1 Her ears are ringing, so we should stop the injection now.
+    2 Stop the injection now and give her the lipid emulsion.
+  why: 본 징후를 본 대로 정확히 보고하는 게 간호사의 첫 역할이고, 걱정되면 독성이 의심된다는 말도 함께 해요. 주입을 멈출지, 지질 유제를 쓸지 정하는 건 마취과예요. 간호사는 이어서 도움을 부르고 지질 유제를 가져와요(기관 정책).
+  ex: None / None
+[17] words=['w-heart', 'w-rate', 'w-drop', 'w-crash', 'w-cart'] ans=1
+  cue: You are at the bedside with the anesthesiologist. Her heart rate keeps dropping.
+    0 Her heart rate seems a little slow, but I think it's probably fine.
+   *1 Her heart rate keeps dropping — I'm bringing the crash cart.
+    2 Her heart rate is low, so start pacing her right now.
+  why: 서맥이 계속 떨어질 때는 본 것을 분명히 말하고 응급 카트를 가져오는 식으로 곁에서 돕는 게 간호사의 역할이에요. 아트로핀 투여와 페이싱 시작은 마취과 의사가 정해요. '괜찮을 거예요'로 줄이면 위기를 놓쳐요.
+  ex: None / None
+[18] words=['w-call', 'w-anesthesia', 'w-worse', 'w-move', 'w-toe'] ans=2
+  cue: Patient (PACU): "The numbness in my legs is getting worse and my back is really hurting now."
+    0 It may be the spinal wearing off — let's wait and see.
+    1 Let me recheck your legs in a little while.
+   *2 I'm calling anesthesia now and staying here with you.
+  why: 다리 감각이 나빠지고 등 통증이 심해지는 건 척추혈종 같은 응급 가능성이 있어 지켜보며 기다릴 일이 아니에요. 곁을 지키며 신경 상태를 사정하고 바로 알려요. 평가와 처치 결정은 마취과·의사의 몫이에요.
+  ex: Can you still move your toes and feel me touch here? / 아직 발가락을 움직이고 여기 만지는 걸 느끼실 수 있나요?
+[19] words=['w-suction', 'w-oxygen', 'w-ready', 'w-benzodiazepine'] ans=0
+  cue: The patient has a seizure on the table. The anesthesiologist is managing him, and you are beside them.
+   *0 Suction and oxygen are ready — what do you need?
+    1 I'll draw up a benzodiazepine now without waiting.
+    2 Give him a benzodiazepine now before it gets worse.
+  why: 경련이 오면 간호사는 다치지 않게 보호하고, 흡인기와 산소를 준비하고, 도움을 불러요. 항경련제는 마취과 의사가 결정하니 간호사는 '무엇이 필요하세요?'라고 묻고 요청이 오면 준비해요.
+  ex: None / None
+[20] words=['w-general', 'w-anesthesia', 'w-switch', 'w-coverage'] ans=1
+  cue: Patient: "So the spinal isn't working — does that mean you'll put me all the way to sleep now?"
+    0 It's already decided, so there's nothing to discuss.
+   *1 The anesthesiologist will explain the plan and your options.
+    2 I'll explain the whole general anesthesia plan to you myself.
+  why: 전신마취로 바꿀지는 마취과 의사가 결정하고 설명하고 동의를 받아요. 간호사는 환자의 질문을 듣고 곁에서 지지하며 마취과 의사가 설명하도록 이어 줘요. '이미 정해졌어요'나 간호사가 직접 설명하는 것은 모두 맞지 않아요.
+  ex: None / None
