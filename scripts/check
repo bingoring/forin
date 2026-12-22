@@ -29,11 +29,16 @@ cd "$(dirname "$0")/.."
 tmp=$(mktemp -d)
 cleanup() {
   # Present only while route_types has Expo running: put the original back on any exit.
-  if [ -f "$tmp/tsconfig.json" ]; then cp "$tmp/tsconfig.json" mobile/tsconfig.json; fi
+  if [ -f "$tmp/tsconfig.json" ] && ! cp "$tmp/tsconfig.json" mobile/tsconfig.json; then
+    echo "mobile/tsconfig.json 을 되돌리지 못했다. 원본은 $tmp/tsconfig.json 에 있다." >&2
+    return 0
+  fi
   rm -rf "$tmp"
 }
 trap cleanup EXIT
+trap 'exit 129' HUP
 trap 'exit 130' INT
+trap 'exit 131' QUIT
 trap 'exit 143' TERM
 
 passed=0
