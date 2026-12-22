@@ -149,7 +149,9 @@ mobile_deps() {
 # or tsc would pass on settings that are not in the commit.
 route_types() {
   rm -f mobile/.expo/types/router.d.ts || return 1
-  cp mobile/tsconfig.json "$tmp/tsconfig.json" || return 1
+  # Copy, then rename: cleanup must never restore from a half-written copy.
+  cp mobile/tsconfig.json "$tmp/tsconfig.partial" || return 1
+  mv "$tmp/tsconfig.partial" "$tmp/tsconfig.json" || return 1
   (
     cd mobile || exit 1
     export EXPO_OFFLINE=1 EXPO_NO_TELEMETRY=1
