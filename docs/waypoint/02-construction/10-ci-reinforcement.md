@@ -44,6 +44,8 @@ stage: 10-ci-reinforcement
 둘째 PR (`ci/2-10-gate`, 오너 머지)
 - [ ] `ci.yml` 작성(`changes`·`rebase`·`secrets`·`deps-vuln`·블록 잡·`ci-ok`), 옛 워크플로 세 개 제거
 - [ ] `periodic.yml`(주간 취약점 스캔)
+- [ ] `content-verify`에 필요한 Python 의존성(PyYAML)을 버전을 고정해 설치
+- [ ] 3-1 문서 §3에 2-10을 가리키는 한 줄
 - [ ] `scripts/check`에 golangci-lint 단계 추가
 - [ ] actionlint, 경로 판정과 `ci-ok` 판정의 로컬 시험, PR에서 실패·성공 확인
 - [ ] 시간 예산 측정
@@ -138,13 +140,14 @@ stage: 10-ci-reinforcement
 | `server-image` | `docker build`. 올리지 않는다 | server |
 | `contract-drift` | 옛 `contract.yml` 전체 | contract |
 | `mobile-test` | 옛 `mobile.yml` 전체, 커버리지 표시 | mobile |
-| `content-verify` | `verify_lesson_content.py --selftest`와 전체 검사 | content |
+| `content-verify` | `verify_lesson_content.py --selftest`와 전체 검사. 새 관문이다. 지금 master에서 둘 다 종료 코드 0이다(위반 0, 경고 566) | content |
 | `ci-ok` | 위 잡이 모두 `success`나 `skipped`인지 단언한다 | 늘 |
 
 - 잡마다 `timeout-minutes`를 두고, 최상단은 `permissions: contents: read`다. PR의 앞선 실행은 취소한다.
 - golangci-lint 설정은 `.github/golangci.yml`에 둔다. 보호 경로라서 일반 PR이 기준을 낮출 수 없고, `server/**`가 아니라서 staging 배포도 일으키지 않는다.
 - **건너뛴 테스트 확인:** `go test -json`의 결과에서 `adapters/postgres`와 `adapters/redis`의 건너뜀이 0이 아니면 실패한다. 통과·건너뜀 수는 잡 요약에 적는다. Redis 테스트 2개는 지금까지 CI에서 돈 적이 없다. 로컬 `redis:7-alpine`에서는 통과했다.
-- `.github/workflows/periodic.yml`은 템플릿의 주간 취약점 스캔만 켠다. 지금 알려진 취약점이 npm 126건, Go 6건이므로 첫 실행에서 이슈가 하나 열린다.
+- `.github/workflows/periodic.yml`은 템플릿의 주간 취약점 스캔만 켠다. 지금 알려진 취약점이 npm 126건, Go 6건이므로 첫 실행에서 이슈가 하나 열린다. 야간 잡은 성숙 단계의 자리이므로 꺼 둔다.
+- 템플릿의 `release-guard.yml`은 넣지 않는다. 부르는 워크플로가 없으면 쓰이지 않는 파일이다(§5 ②).
 
 #### 3.2 옮기는 검사
 
@@ -170,6 +173,7 @@ stage: 10-ci-reinforcement
 | 서버 `avatar_keys_test.go` | `mobile/src/data/nbAvatar.ts` | 없음 |
 | 모바일 `contentIcons.test.ts` | `server/content/`, `server/cmd/gencontent/main.go` | `main.go`는 없음 |
 | 모바일 `ficons.test.ts`, `nbMotion.test.tsx` | `docs/waypoint/inputs/`의 핸드오프 v25·v46·v49 | 없음 |
+| 콘텐츠 검사기 `verify_lesson_content.py` | `mobile/src/components/nb/NbIcon.tsx` | CI에서 돌지 않았음 |
 | 모바일 `deployConfig.test.ts` | 레포 전체의 `.js`·`.ts`·`.sh`·`.yml`·`.json` 등과 `build.yml` | 없음 |
 
 | 출력 | 정규식 |
@@ -177,7 +181,7 @@ stage: 10-ci-reinforcement
 | `server` | `^server/\|^mobile/src/data/nbAvatar\.ts$` |
 | `contract` | `^(server\|packages/contract)/` |
 | `mobile` | `^(mobile\|packages\|server/content\|server/cmd/gencontent\|docs/waypoint/inputs)/\|\.(mjs\|cjs\|js\|ts\|tsx\|sh\|ya?ml\|json)$` |
-| `content` | `^server/(content\|internal/domain/content)/` |
+| `content` | `^server/(content\|internal/domain/content)/\|^mobile/src/components/nb/NbIcon\.tsx$` |
 
 `.github/`가 바뀌면 모두 돈다. 정규식이 새로 생긴 교차 읽기를 놓쳐도 master push 실행이 모든 잡을 돌려 잡아낸다.
 
@@ -186,6 +190,7 @@ stage: 10-ci-reinforcement
 - 잡이 병렬로 돌므로 가장 긴 잡(`server-test`, 지금 3분 안팎)과 앞뒤 잡을 더해 5분 안팎으로 예상한다. 머지 전에 이 PR의 실행으로 재고, 10회가 쌓이면 다시 잰다.
 - 머지할 때 열려 있는 PR은 옛 검사만 보고된 상태다. rebase해서 push하면 `ci-ok`가 붙는다.
 - `deploy.yml`·`ota.yml`·`build.yml`과 `server/Makefile`의 주석이 지워진 파일 이름을 가리킨 채 남는다. `deploy.yml`과 `server/**`는 고치면 staging 배포가 돌므로 이번에는 두고, 다음에 그 파일을 고칠 때 함께 바꾼다. 옮긴 곳은 `ci.yml` 머리 주석에 적는다.
+- 3-1 문서 §3의 「PR 게이트(경로 필터 유지)」가 낡게 되므로, 둘째 PR에서 이 문서를 가리키는 한 줄을 그 절에 덧붙인다.
 
 ### 4. 표준과의 차이 가운데 이번에 넣지 않는 것
 
@@ -204,10 +209,10 @@ golangci-lint 지적 50건과 gofmt가 필요한 파일 6개는 그대로 둔다
 아래는 「늘 오너를 기다리는 일」에 닿는다. 답이 없어도 두 PR은 진행할 수 있다.
 
 **① 비밀 정보 스캔을 전체 이력으로 넓힐지**
-- 전체 이력을 스캔하면 16건이 걸린다. 모두 `generic-api-key` 규칙이고 확인해 보니 비밀이 아니었다: 테스트용 서명 키, 앱에 들어가는 카카오 네이티브 앱 키, 화면용 키 이름, 값이 빈 `GOOGLE_CLIENT_SECRET`(보관 브랜치의 `server/.env`는 `.env.example`과 같은 파일이다).
+- 전체 이력을 스캔하면 16건이 걸린다. 모두 `generic-api-key` 규칙이다. 걸린 줄의 값을 하나씩 확인했다: 테스트와 계획 문서의 서명 키 6건은 숫자를 차례로 늘어놓은 자리 표시이고, 앱 코드 5건은 읽을 수 있는 이름 상수(번역 키, 저장소 키)이고, 2건은 값이 비어 있다(보관 브랜치의 `server/.env`는 `.env.example`과 같은 파일이다). 나머지 3건은 카카오 네이티브 앱 키로, 앱에 그대로 들어가는 공개 식별자다.
 - 가: 이 PR의 커밋만 스캔한다. 허용 목록이 필요 없다. **계획의 기본값이다.**
 - 나: 전체 이력을 스캔하고 16건의 지문을 `.gitleaksignore`에 적는다. 표준에 맞지만 검사를 억누르는 설정이라 오너의 승인이 필요하다.
-- 어느 쪽이든 새 오탐은 PR을 막는다. 16건 가운데 5건이 `KEY = '...'` 꼴의 앱 코드였으므로 가끔 생길 수 있다. GitHub의 비밀 정보 스캔과 push 차단은 이미 켜져 있다.
+- 어느 쪽이든 새 오탐은 PR을 막는다. 위 앱 코드 5건 같은 이름 상수에서 가끔 생길 수 있다. GitHub의 비밀 정보 스캔과 push 차단은 이미 켜져 있다.
 
 **② `release-guard`를 배포 워크플로에 연결할지**
 - 표준은 운영 배포의 첫 잡에서 그 커밋의 `ci-ok`를 확인하게 한다. `ota.yml`·`build.yml`·`promote.yml`의 동작이 바뀌므로 이번 계획에서 뺐다.
