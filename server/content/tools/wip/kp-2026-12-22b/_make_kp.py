@@ -57,7 +57,7 @@ for theme, (nen, nch) in EXPECT.items():
     for n, old, new, ch, ko in entries(theme, doc):
         if (theme, n) in DROP:
             continue
-        ens[n] = dict(old=old, en=new, chunks=ch, ko=ko)
+        ens[n] = dict(old=old, en=new, chunks=ch, ko=ko.replace('마취팀', '마취과'))  # 부서 표기는 두 주제 모두 「마취과」
     for (t, n), v in OVERRIDE.items():
         if t == theme:
             ens[n] = dict(old=sent(n)['en'], **v)

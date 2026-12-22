@@ -68,3 +68,10 @@
 6. 독립 리뷰 입력을 먼저 만든다. 그다음 정본에 `_apply_canon.py kp`와 `_apply_canon.py seed`를 적용한다(사본에 시험 적용해 keyPhrase 28건·seed 135건이 맞고 다른 변경이 없음을 확인했다).
 7. 결과를 `merge/`에 두고 `merge_dept_lessons.py or wip/kp-2026-12-22b/merge --replace` → changes를 `changes/or/`로 복사 → `go run ./cmd/gencontent` → 검사기(HEAD, origin/master)·`go test ./...`·아이콘 테스트를 나란히.
 8. 독립 리뷰(Fable, 작성자와 다른 모델). anaphylaxis는 셋 이상으로 나누고, 17.0·4.2·15.2의 별도 판정을 넣는다.
+
+## 검토 A 2단계에서 더해진 것(or-pacu-emergence)
+- 새 en 9문장의 why는 A 문서 §5-4의 「새 en」 행, 단어 예문은 §3-2의 표를 따른다. 20.1의 words에 `w-start`를 더한다.
+- 부서를 가리키는 `anesthesia`의 ko는 「마취과」다(11.2의 새 ko도 `kpdata`에서 맞췄다).
+- 정답이 둘이 되는 지금 오답: 2.2 「호흡이 어떤지 살필게요.」, 8.2 「떨림에 쓸 약이 있는지 물어볼게요.」·「약을 써도 되는지 마취과에 물을게요.」. 앞 절이 새 정답과 같은 오답: 16.0·18.0에 하나씩. 반드시 새로 쓴다.
+- `or/_reviewB_or-pacu-emergence_after.yaml`의 이 9문장은 옛 값이다. 검토 B 문서의 「교체하는 사람이 피해야 할 것」을 함께 본다.
+- 요청서에 없는 제안 둘(seed 13 goals 1, seed 7 goals 2 「마취팀」)은 반영하지 않고 결과 검토의 「정할 것」에 올린다.

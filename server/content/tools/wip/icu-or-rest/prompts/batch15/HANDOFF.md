@@ -25,3 +25,5 @@
 - 2026-12-22 21:0x 결정 답: 모두 권고 값(중재자(자동)). 요청서 머리에 적음. 독립 리뷰 지시문에 anaphylaxis 17.0·4.2·15.2 별도 판정을 넣을 것. 21:50이 되면 체크포인트 커밋·push 후 보고하고 멈춤.
 
 - 2026-12-22 21:1x 교체 단계 준비물 `../../../kp-2026-12-22b/`: BRIEF, `_make_kp.py`→`or/kpdata-<주제>.yaml`(en 28·chunks 23, 검사 통과), `_make_seed.py`→`or/seed-<주제>.yaml`(135건, 정본 옛 값과 일치), `_apply_canon.py` 사본에 시험 적용함. 새 상대 값 `마취 테크`는 코드에 값 목록이 없어 그대로 받아들임(`persona.sub`는 자유 문자열, 대화 화면·인계에 그대로 표시).
+
+- 2026-12-22 21:24 검토 A 2단계 pacu 끝(165e8232, 101건·HIGH 7). 검토 B pacu에 새 문장 18개와 ko 기준으로 v46 값을 맞춰 달라고 전달함. 수정 지시문은 `gen_fix.py`(pacu `fix-or-pacu-emergence.md` 만듦, anaphylaxis는 SPEC을 채워야 함). 「정할 것」 후보: pacu seed 13 goals 1, seed 7 goals 2(A §10).
