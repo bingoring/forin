@@ -1,0 +1,597 @@
+theme: or-induction-airway
+changes:
+- kind: word
+  id: w-confirm
+  fields:
+  - ko
+  why: w-check와 ko가 「확인하다」로 겹쳐 가른다
+- kind: word-remove
+  id: w-hand
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(hand); 어느 문장도 태그하지 않게 됐다
+- kind: word
+  id: w-fast
+  fields:
+  - ko
+  why: 태그된 문장 4개 중 3개(2.5·3.4·15.3)가 부사 용법이고 w-quick의 「빠른」과 ko가 겹쳤다
+- kind: word-remove
+  id: w-room
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(room); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-know
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(know); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-head
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(head); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-time
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(time); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-minute
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(minute); 어느 문장도 태그하지 않게 됐다
+- kind: word
+  id: w-raise
+  fields:
+  - ko
+  why: w-lift와 ko가 「들어 올리다」로 겹쳐 가른다 — 11.2는 머리를 더 높이는 말
+- kind: word-remove
+  id: w-see
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(see); 어느 문장도 태그하지 않게 됐다
+- kind: word
+  id: w-gentle
+  fields:
+  - en
+  - ipa
+  - ko
+  why: 문장이 gently(부사)인데 형용사 헤드워드 — 부사로
+- kind: word-remove
+  id: w-mom
+  why: 너무 쉬움 — 목록 밖 판단분(mom); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-need
+  why: 너무 쉬움 — 목록 밖 판단분(need); 어느 문장도 태그하지 않게 됐다
+- kind: word
+  id: w-immediate
+  fields:
+  - en
+  - ipa
+  - ko
+  why: 문장이 immediately(부사)인데 형용사 헤드워드 — 부사로
+- kind: word-remove
+  id: w-give
+  why: 너무 쉬움 — 목록 밖 판단분(give); 어느 문장도 태그하지 않게 됐다
+- kind: word
+  id: w-quick
+  fields:
+  - en
+  - ipa
+  - ko
+  why: 문장이 quickly(부사)인데 형용사 헤드워드 — 부사로
+- kind: word-remove
+  id: w-why
+  why: 너무 쉬움 — 목록 밖 판단분(why); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-fine
+  why: 너무 쉬움 — 목록 밖 판단분(fine); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-look
+  why: 너무 쉬움 — 목록 밖 판단분(look); 어느 문장도 태그하지 않게 됐다
+- kind: word-remove
+  id: w-good
+  why: 너무 쉬움 — 공통 쉬운 단어 목록(good); 어느 문장도 태그하지 않게 됐다
+- kind: sentence
+  situation: 흡인기 준비
+  index: 4
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-hand'
+- kind: sentence
+  situation: 유도 약물 확인
+  index: 4
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-room'
+- kind: sentence
+  situation: 흡인 위험 환자 유도
+  index: 0
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-hand'
+- kind: sentence
+  situation: 흡인 위험 환자 유도
+  index: 5
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-know'
+- kind: sentence
+  situation: 삽관 재시도 준비
+  index: 0
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-head'
+- kind: sentence
+  situation: 삽관 재시도 준비
+  index: 4
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-time'
+- kind: sentence
+  situation: 삽관 재시도 준비
+  index: 5
+  fields:
+  - words
+  - en
+  - ko
+  - chunks
+  why: '쉬운 단어 태그 빼기: w-time / 검토 A §5-1·§9-1-2 — 문장 교체(역할 범위·사실·tagline 이어짐)'
+- kind: sentence
+  situation: 유도 중 저혈압 대응
+  index: 2
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-minute'
+- kind: sentence
+  situation: 기도 확보 자세 보조
+  index: 0
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-head'
+- kind: sentence
+  situation: 기도 확보 자세 보조
+  index: 2
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-head'
+- kind: sentence
+  situation: 기도 확보 자세 보조
+  index: 3
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-see'
+- kind: sentence
+  situation: 소아 유도 보조
+  index: 4
+  fields:
+  - words
+  - en
+  - ko
+  - chunks
+  why: '쉬운 단어 태그 빼기: w-mom / 검토 A §5-1·§9-1-2 — 문장 교체(역할 범위·사실·tagline 이어짐)'
+- kind: sentence
+  situation: 후두마스크 대안 준비
+  index: 2
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-hand, w-need'
+- kind: sentence
+  situation: 삽관 실패 저산소
+  index: 3
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-need'
+- kind: sentence
+  situation: 흡인 발생 대응
+  index: 1
+  fields:
+  - words
+  - ko
+  why: '쉬운 단어 태그 빼기: w-head / 검토 A §5-2 — keyPhrase ko 바로잡음'
+- kind: sentence
+  situation: 후두경련 발생
+  index: 4
+  fields:
+  - words
+  - en
+  - ko
+  - chunks
+  why: '쉬운 단어 태그 빼기: w-give / 검토 A §5-1·§9-1-2 — 문장 교체(역할 범위·사실·tagline 이어짐)'
+- kind: sentence
+  situation: 산소포화도 급강하
+  index: 3
+  fields:
+  - words
+  - chunks
+  why: '쉬운 단어 태그 빼기: w-know, w-why / 검토 A §5-1 — chunks를 구 경계로'
+- kind: sentence
+  situation: 산소포화도 급강하
+  index: 4
+  fields:
+  - words
+  - en
+  - ko
+  - chunks
+  why: '쉬운 단어 태그 빼기: w-look, w-fine / 검토 A §5-1·§9-1-2 — 문장 교체(역할 범위·사실·tagline 이어짐)'
+- kind: sentence
+  situation: 산소포화도 급강하
+  index: 5
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-look, w-good'
+- kind: sentence
+  situation: 외과적 기도 준비
+  index: 1
+  fields:
+  - words
+  why: '쉬운 단어 태그 빼기: w-head'
+- kind: word
+  id: w-sleepy
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: word
+  id: w-stay
+  fields:
+  - ko
+  why: w-beside와 ko가 거의 같아 가른다
+- kind: word
+  id: w-drawup
+  fields:
+  - ko
+  why: w-prep와 ko가 같아 「뽑다」로 가른다
+- kind: word
+  id: w-placement
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: word
+  id: w-rise
+  fields:
+  - ko
+  why: 문장에서 명사라 ko를 「상승」으로
+- kind: word
+  id: w-empty
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: word
+  id: w-skip
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: word
+  id: w-drug
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: word
+  id: w-trouble
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: word
+  id: w-ventilate
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: word
+  id: w-help
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: word
+  id: w-work
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: word
+  id: w-change
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: word
+  id: w-breath
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: word
+  id: w-reset
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: word
+  id: w-wideopen
+  fields:
+  - ko
+  why: 수액 속도에 맞는 우리말로
+- kind: word
+  id: w-vasopressor
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: word
+  id: w-comeup
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: word
+  id: w-lip
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: word
+  id: w-right
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: word
+  id: w-beside
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: word
+  id: w-pass
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: word
+  id: w-plan
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: word
+  id: w-incase
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: word
+  id: w-fail
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: word
+  id: w-move
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: word
+  id: w-aspirate
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: word
+  id: w-anaphylaxis
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: word
+  id: w-spasm
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: word
+  id: w-second
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: word
+  id: w-hit
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: word
+  id: w-circuit
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: word
+  id: w-intubate
+  fields:
+  - example
+  why: 예문 문장이 바뀌어 example을 맞춘다
+- kind: sentence
+  situation: 사전 산소화 보조
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 검토 A §5-1·§9-1-2 — 문장 교체(역할 범위·사실·tagline 이어짐)
+- kind: sentence
+  situation: 삽관 기구 준비
+  index: 2
+  fields:
+  - ko
+  why: 검토 A §5-2 — keyPhrase ko 바로잡음
+- kind: sentence
+  situation: 삽관 기구 준비
+  index: 5
+  fields:
+  - chunks
+  why: 검토 A §5-1 — chunks를 구 경계로
+- kind: sentence
+  situation: 흡인기 준비
+  index: 5
+  fields:
+  - chunks
+  why: 검토 A §5-1 — chunks를 구 경계로
+- kind: sentence
+  situation: 유도 약물 확인
+  index: 0
+  fields:
+  - ko
+  why: 검토 A §5-2 — keyPhrase ko 바로잡음
+- kind: sentence
+  situation: 유도 약물 확인
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 검토 A §5-1·§9-1-2 — 문장 교체(역할 범위·사실·tagline 이어짐)
+- kind: sentence
+  situation: 유도 약물 확인
+  index: 5
+  fields:
+  - chunks
+  why: 검토 A §5-1 — chunks를 구 경계로
+- kind: sentence
+  situation: 삽관 후 위치 확인
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 검토 A §5-1·§9-1-2 — 문장 교체(역할 범위·사실·tagline 이어짐)
+- kind: sentence
+  situation: 흡인 위험 환자 유도
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 검토 A §5-1·§9-1-2 — 문장 교체(역할 범위·사실·tagline 이어짐)
+- kind: sentence
+  situation: 흡인 위험 환자 유도
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 검토 A §5-1·§9-1-2 — 문장 교체(역할 범위·사실·tagline 이어짐)
+- kind: sentence
+  situation: 마스크 환기 보조
+  index: 1
+  fields:
+  - ko
+  why: 검토 A §5-2 — keyPhrase ko 바로잡음
+- kind: sentence
+  situation: 마스크 환기 보조
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 검토 A §5-1·§9-1-2 — 문장 교체(역할 범위·사실·tagline 이어짐)
+- kind: sentence
+  situation: 삽관 재시도 준비
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 검토 A §5-1·§9-1-2 — 문장 교체(역할 범위·사실·tagline 이어짐)
+- kind: sentence
+  situation: 유도 중 저혈압 대응
+  index: 0
+  fields:
+  - ko
+  why: 검토 A §5-2 — keyPhrase ko 바로잡음
+- kind: sentence
+  situation: 유도 중 저혈압 대응
+  index: 1
+  fields:
+  - ko
+  why: 검토 A §5-2 — keyPhrase ko 바로잡음
+- kind: sentence
+  situation: 유도 중 저혈압 대응
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 검토 A §5-1·§9-1-2 — 문장 교체(역할 범위·사실·tagline 이어짐)
+- kind: sentence
+  situation: 튜브 고정·커프 확인
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 검토 A §5-1·§9-1-2 — 문장 교체(역할 범위·사실·tagline 이어짐)
+- kind: sentence
+  situation: 후두마스크 대안 준비
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 검토 A §5-1·§9-1-2 — 문장 교체(역할 범위·사실·tagline 이어짐)
+- kind: sentence
+  situation: 후두마스크 대안 준비
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: V15 — 뉘앙스 context 카드의 backup을 쓰던 문장이 14.3 교체로 없어져, 이 문장에 backup을 넣음(검토 목록 밖)
+- kind: sentence
+  situation: 삽관 실패 저산소
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 검토 A §5-1·§9-1-2 — 문장 교체(역할 범위·사실·tagline 이어짐)
+- kind: sentence
+  situation: 흡인 발생 대응
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 검토 A §5-1·§9-1-2 — 문장 교체(역할 범위·사실·tagline 이어짐)
+- kind: sentence
+  situation: 흡인 발생 대응
+  index: 5
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 검토 A §5-1·§9-1-2 — 문장 교체(역할 범위·사실·tagline 이어짐)
+- kind: sentence
+  situation: 유도 중 아나필락시스
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 검토 A §5-1·§9-1-2 — 문장 교체(역할 범위·사실·tagline 이어짐)
+- kind: sentence
+  situation: 유도 중 아나필락시스
+  index: 5
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 검토 A §5-1·§9-1-2 — 문장 교체(역할 범위·사실·tagline 이어짐)
+- kind: sentence
+  situation: 후두경련 발생
+  index: 1
+  fields:
+  - ko
+  why: 검토 A §5-2 — keyPhrase ko 바로잡음
+- kind: sentence
+  situation: 후두경련 발생
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 검토 A §5-1·§9-1-2 — 문장 교체(역할 범위·사실·tagline 이어짐)
+- kind: sentence
+  situation: 후두경련 발생
+  index: 5
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 검토 A §5-1·§9-1-2 — 문장 교체(역할 범위·사실·tagline 이어짐)
+- kind: sentence
+  situation: 외과적 기도 준비
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 검토 A §5-1·§9-1-2 — 문장 교체(역할 범위·사실·tagline 이어짐)
+- kind: sentence
+  situation: 외과적 기도 준비
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 검토 A §5-1·§9-1-2 — 문장 교체(역할 범위·사실·tagline 이어짐)

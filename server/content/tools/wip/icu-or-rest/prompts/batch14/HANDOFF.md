@@ -29,3 +29,9 @@
   - regional order 17 줄 3: B 값 `…in case she doesn't respond to it.` → `…to the atropine.` 이유: 줄 2가 약과 카트를 함께 말해 `it`이 흐려진다.
 - 교체 단계에 넘길 order 값: induction 5 줄 4·8 줄 4·9 줄 2(A §9-2 K4~K6), regional 0 줄 2·1 줄 1·7 줄 2(O1·O2·O5), 14 줄 2(위), 17 줄 2 `I'll grab the atropine and the crash cart.`(A §9-1-2 (3)).
 - 수정 결과가 오면: pre-fix와 직접 비교해 keyPhrase en·chunks 변경 0을 확인하고, 다시 고른 빈칸 보기를 검토 B가 뺀 낱말과 대조한다(verify는 잡지 못함).
+- **2026-12-22 Sonnet 수정 끝.** 두 주제 모두 검사 통과(위반 0·경고 0), kpcheck 63/63, keyPhrase en·chunks 변경 0, 검토 B가 뺀 빈칸 낱말 복귀 0(`_check_fix.py`·`_check_src.py`로 pre-fix·B 사본과 직접 비교). 메인 세션 보정은 `or/fix_<주제>_main.py`: regional 오답 4(2.4·9.4·10.3·19.3)와 why 문법 1, induction 오답 3(15.4·16.3·18.4)·decoy 15·빈칸 2(4.2·8.3)·order 18 줄 2 ko.
+  - 재현 순서: `fix_<주제>.py` → `fix_<주제>_main.py`(main은 앞 결과를 제자리에서 고친다).
+  - 목록 밖 en 변경 1: induction 14.4 `I've got two sizes here…` → `I've got two backup sizes here just in case.` 새 14.3에서 backup이 빠져 context 14가 V15에 걸렸기 때문이다(keyPhrase 아님). 독립 리뷰 범위에 넣는다.
+  - 출처를 확인하지 않은 사실문 오답 13개: 그대로 6.0·8.5·14.2(induction), 2.2·6.2·9.2·12.3·12.4(regional), 말끝만 바뀜 11.3. 문장이 바뀌어 없어지거나 새 값이 된 것 7.3·18.4(induction), 9.4·10.3(regional).
+  - 새로 들어온 사실문 오답(출처 확인 안 함): induction 17.4 「아나필락시스는 혈압을 크게 낮춰요」, regional 10.3 「척추마취 후의 어지러운 느낌은 확인해 봐야 해요」. 독립 리뷰 범위에 넣는다.
+- **「정할 것」 후보(반영하지 않음):** regional 상황 12의 skills `예방 안내`(제목·brief의 「예방」을 「안내」로 바꾼 것과 어긋남, 요청서에 없던 값).

@@ -11,7 +11,7 @@
 1. `ROOT/wip/kp-2026-12-22/BRIEF.md`의 머리말, 「폴더」, 「or-induction-airway」, 「두 주제 공통」, 「새 문장·다시 자른 문장의 v46 필드 기준」, 「검증과 그 뒤 순서」 절. 바꿀 값, 연쇄, 손대지 않을 목록, seed 범위가 모두 여기에 있습니다.
 2. 근거와 값: `ROOT/wip/icu-or-rest/or/fix-or-induction-airway-A.md` §9-1, §9-1-2(앞 절보다 우선), §9-2, §9-3, §10. 오너가 받은 요청서는 `ROOT/wip/icu-or-rest/prompts/batch14/owner-decisions.md`(결정 1~3)이고, 값이 다르면 요청서가 우선합니다.
 3. 오답·빈칸·decoy의 판정 기준: `ROOT/wip/icu-or-rest/or/fix-or-induction-airway-B.md`의 「판정 기준」 절. 새로 쓰는 값은 검토 B를 거치지 않으므로 이 기준으로 스스로 판정하세요.
-4. 수정 단계가 한 일: `ROOT/wip/icu-or-rest/or/_fixcheck_or-induction-airway.txt`와 `changes-or-induction-airway.yaml`.
+4. 수정 단계가 한 일: `ROOT/wip/icu-or-rest/or/_fixcheck_or-induction-airway.txt`와 `changes-or-induction-airway.yaml`. 그 뒤 메인 세션이 `fix_or-induction-airway_main.py`로 몇 값을 더 고쳤습니다. base는 그 결과입니다.
 5. 본보기: `ROOT/wip/kp-2026-12-08/or/`의 `kp_or-esu-grounding.py`·`_verify_kp_or-esu-grounding.py`·`_diff_kp_or-esu-grounding.py`·`seed-or-esu-grounding.yaml`. 도우미는 `ROOT/wip/kp-2026-12-22/kp_common.py`를 씁니다(MARK가 이번 묶음 값).
 6. 기준: `ROOT/lesson_author_brief.md`의 "v46 — 문장 낱장과 순서 배열 카드" 절, `ROOT/pipeline/TASK.md` B 절의 실패 목록(마지막 단락까지).
 
