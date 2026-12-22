@@ -180,7 +180,28 @@ stage: 09-lesson-four-steps
 | OR 묶음 14(or-induction-airway·or-regional-spinal)를 담은 PR #52를 머지하는가 | 승인. 오너 답 「추천대로·묶음 15 시작」(중재자가 전함, head 688d1db3). 정할 것 2를 이 PR에 반영하고, 바뀐 값과 재확인 값 20칸을 작성자와 다른 모델로 다시 리뷰한 뒤 머지한다 |
 | 정할 것 2: 리뷰가 고치자고 한 9곳 | 추천대로. 표의 1·2·3·4·5·7·8번(regional 17.2·19.2 ko·12.2·15.0·20.0·상황 12 skills, induction 5.3)을 바꾸고, 6번(regional 9.0)과 9번(induction 상황 10의 문장 순서)은 그대로 둔다. 15.0은 15.3·order 15 줄 1과, 19.2는 order 19 줄 4 ko와 함께 바꾼다. 대안의 ko는 초안이라 다듬어도 된다 |
 | 정할 것 3: 이미 정한 값을 리뷰어가 다시 짚은 것(regional 0.0·5.0·11.0·20.1·20.2, induction order 20 줄 1) | 추천대로 그대로 둔다 |
-| regional 15.3의 앞 절 `Her breathing is struggling`(중재자가 어색하다고 짚음) | 오너 「추천대로 바꾸기」(이 세션에서 직접). `Her breathing looks labored — could the block be too high?`로 바꾼다 |
+| regional 15.3의 앞 절 `Her breathing is struggling`(중재자가 어색하다고 짚음) | 오너 「추천대로 바꾸기」(이 세션에서 직접). `Her breathing looks labored — could the block be too high?`로 바꿨다(00b8608f). `breathing`에 `struggle`을 쓴 문장은 정본 전체에서 이 하나뿐이었고, 15.0 `She's struggling to breathe`와도 다른 연습이 된다 |
+| 바뀐 값과 재확인 값 20칸의 독립 리뷰(작성자와 다른 모델) | Fable(`REVIEW-fable-owner-b14.md`): CRITICAL·HIGH·MEDIUM 0, LOW 4·NIT 4. LOW 4건을 리뷰어 값 그대로 고쳤다(1b3b29aa): 12.2 ko에 빠진 목적어 「통증을」, 12.2②(「물을 손 닿는 곳에 두세요」가 `stay hydrated`를 풀어 쓴 말), 15.0①(「말하기도」의 「도」), context 15의 차트 기록(원인을 단정해 새 15.0·15.3과 어긋남). 재확인 20칸은 모두 통과했다. 그 가운데 판단이 갈릴 수 있다고 한 7.0①은 검토 B와 묶음 13의 선을 따라 리뷰어의 대안 「혈압과 심박수가 둘 다 낮고 안색이 창백해요」로 바꿨고, NIT 1건(20.0 ko의 「마취과 의사 말씀」 → 「마취과 선생님 말씀」)도 받아들였다. NIT 3건(16.4①의 「더」, induction 5.3 ko, 15.3①)은 그대로 둔다 |
+
+**검수 대상 head 688d1db3 뒤에 바뀐 것**(정본의 문장 필드는 상황 번호와 문장 번호로 적는다):
+- `nurse/topics/or.yaml` or-regional-spinal
+  - 상황 7: 7.0 오답 ①
+  - 상황 12: skills(「예방 안내」 → 「두통 안내」), keyPhrase 12.2, 12.2의 en·ko·chunks·why·decoy·오답 둘
+  - 상황 15: keyPhrase 15.0, 15.0의 en·ko·chunks·why·오답 둘, 15.3의 en·ko·chunks·words·why·decoy·오답 둘·빈칸 보기 둘, context 장면 2 en, order 줄 1 en·ko
+  - 상황 17: keyPhrase 17.2, 17.2의 en·ko·chunks·why·오답 둘
+  - 상황 19: 19.2의 ko·why, order 줄 4 ko와 why
+  - 상황 20: keyPhrase 20.0, 20.0의 en·ko·chunks·why·decoy·오답 둘·빈칸 보기 하나, slider 예문, order 줄 1·2의 en·ko와 why
+- `nurse/topics/or.yaml` or-induction-airway 상황 5: 5.3의 en·ko·chunks·words·why·decoy·오답 둘·빈칸 보기 하나
+- `nurse/lexicon/or.yaml`: 단어 여섯의 예문(regional w-hydrated·w-struggle·w-pacing·w-enough와 w-benzodiazepine의 예문 ko, induction w-voice)
+- `nurse/scenarios/gen-or.yaml`: 위 정본에서 다시 만든 결과. 시나리오 id는 그대로다.
+- 작업 파일(`server/content/tools/`): `wip/kp-2026-12-22/or/owner_b14.py`(오너 결정과 재리뷰 반영), `or/seed-or-regional-spinal-r2.yaml`, 변경 목록 10건, `_apply_canon.py`(skills 지원), `REVIEW-fable-owner-b14.md`, 지시문 `wip/icu-or-rest/prompts/batch14/fable-owner.md`
+- 문서: 이 문서, `wip/icu-or-rest/README.md`(묶음 14 결과와 묶음 15에 넘기는 기준), `prompts/batch14/HANDOFF.md`, rebase에 따른 커밋 해시
+
+**후속으로 넘긴 것(재리뷰의 범위 밖, 이 PR에서는 바꾸지 않음):**
+- regional 5.1·5.4 ko의 `draw up`: 19.2를 「뽑아 둘까요」로 바꾸면서 같은 주제에서 「준비」와 「뽑다」가 섞였다. 맞춘다면 5.1 「…뽑아 둔 게 맞나요?」, 5.4 「뽑기 전에 유효기간을 확인합시다.」다. 5.1은 keyPhrase라 오너가 정할 몫이다.
+- induction 5.3 en은 듣는 사람이 섞인다(`Let's … our voices`는 방 전체, `while you`는 마취과 의사). 오너가 정한 en이라 그대로 둔다.
+- `labored`의 단어 카드가 없다. 단어를 더하는 일은 이번 결정의 범위가 아니다.
+- regional 6.4② 「숨소리를 듣고 팀에 알릴게요」가 정답 「호흡을 확인하고 팀에 알릴게요」를 풀어 쓴 말에 가깝다. 리뷰어가 범위 밖이라 판정하지 않았고, OR 전 주제 일괄 정비에서 본다.
 
 운영 배포는 앞 묶음처럼 쌓아 두었다가 한 번에 한다(콘텐츠 배포 묶음 OR 1~14). 묶음 15는 새 작업 세션이 맡고, PR #52가 머지될 때까지 파일을 쓰지 않는다.
 
@@ -201,6 +222,7 @@ stage: 09-lesson-four-steps
 | 02e47474 | Fable | or-regional-spinal 상황 0~10 | 22(HIGH 1·MEDIUM 6·LOW 11·NIT 4) — HIGH 9.4①(이상 감각을 마취과에 알리기를 뺌), order 7·3, swap 7, 3.0①, 8.2①, 10.1 decoy | 그대로 둔 것 말고 모두. 메인 값 order 2 줄 1 ko | 0 | 10.3 빈칸(몸 감각 낱말로 바꾸면 정답 둘), 단어 카드 w-right·w-area, NIT 3, 오너 확인 3(9.0 en, 0.0·5.0과 tagline) |
 | 02e47474 | Fable | or-regional-spinal 상황 11~20 | 27(MEDIUM 10·LOW 13·NIT 4) — 14.2①·15.4①·19.3①·12.1①·order 18(안전), 18.4①·20.2①·15.2①·19.1①(정답 둘), order 15·16·17. 따로 「정답 + 하나」 오답 목록(F-14)의 선을 정해 달라고 함 | 그대로 둔 것 말고 모두. F-14는 브리프대로 정답 둘로 보고 7칸을 새로 씀. 리뷰어 값이 같은 꼴인 7칸도 메인 값 | 0 | 18.0①, 15.4②, 12.2①, 16.2②, 19.2①, 분야 밖 빈칸(일괄 정비), order 19 줄 2, w-prepare(NIT), 오너 확인(15.0·20.0·17.2·12.2 en, 19.2 ko, 상황 12 skills, 11.0·20.1·20.2) |
 | efe8c57e | Opus(재확인 — 리뷰어와 다른 모델) | 리뷰어 제안과 다르게 넣거나 그대로 둔 값, 두 주제 오답 464칸의 「정답 + 하나」, 오너 확인 9건의 사실과 선택지 | 고칠 것 regional 19칸(MEDIUM 4·LOW 13·NIT 2 — MEDIUM은 11.4②·16.2①·16.4①·19.0①), induction NIT 2 | 20(regional 19·induction order 2 줄 4, 340b15c4). 재확인 값은 다시 리뷰하지 않음 | 0 | induction 18.4②(NIT, 같은 사실이 두 번), 19.2①(ko 결정에 달림 — 「정할 것」 2의 3) |
+| 00b8608f | Fable(결과 검토 뒤 — 작성자와 다른 모델) | 오너 결정으로 바뀐 값 전부(regional 12.2·15.0·15.3·17.2·19.2·20.0과 연쇄, skills 12, induction 5.3)와 재확인 값 20칸 | 8(LOW 4·NIT 4), 재확인 20칸은 통과 | LOW 4, NIT 1(20.0 ko), 판단이 갈릴 수 있는 7.0①(1b3b29aa, 모두 리뷰어 값) | 0 | NIT 3(16.4①, induction 5.3 ko, 15.3①), 범위 밖 4는 후속 |
 
 ## 진행 기록
 
@@ -306,3 +328,4 @@ stage: 09-lesson-four-steps
 - 2026-12-22 정본 다시 합침(42c59805): 검사기 위반 0(HEAD·origin/master), `go test ./...` 30개 패키지, 아이콘 9/9, kpcheck 63/63 ×2, 시나리오 id 그대로. 직전 정본과 견줘 바뀐 것은 두 주제의 문장(오답·빈칸·decoy·why·tag)·order·nuance와 단어 w-twitch ko뿐이고, 문장 en·ko·chunks와 seed 변경은 0. README 묶음 14(남은 OR 5주제)와 검토 요약을 씀(「정할 것」: 머지, 리뷰가 고치자고 한 9곳, 이미 정한 값) / 다음: 결과 검토
 - 2026-12-22 결과 승인(오너 「추천대로·묶음 15 시작」, 중재자 경유, head 688d1db3): 정할 것 2의 7곳을 이 PR에서 바꾸고 2곳은 둠, 정할 것 3은 그대로. 바뀐 값과 재확인 값 20칸을 다시 리뷰(20칸은 정답이 둘로 읽히는지도 봄) / 다음: 7곳과 딸린 필드 → Fable 재리뷰 → 정본 합침·검사 → 머지 준비
 - 2026-12-22 정할 것 2의 7곳과 딸린 필드 반영(04615208, 스크립트 `wip/kp-2026-12-22/or/owner_b14.py`), 정본 합침·검사 통과. 이어서 regional 15.3 앞 절을 오너 답 「추천대로 바꾸기」(이 세션에서 직접)로 다시 바꿈(00b8608f): `breathing`에 `struggle`을 쓴 문장은 정본 전체에서 이 하나뿐이었고, ICU는 `labored`를 씀. 바뀐 값과 재확인 값 20칸은 Fable이 다시 리뷰하는 중
+- 2026-12-22 Fable 재리뷰(CRITICAL·HIGH·MEDIUM 0, LOW 4·NIT 4, 재확인 20칸 통과)를 리뷰어 값 그대로 반영(1b3b29aa)하고 정본을 다시 합침: 검사기 위반 0(HEAD·origin/master), `go test ./...` 30개 패키지, 아이콘 9/9, kpcheck 63/63 ×2, 시나리오 id 그대로. 688d1db3 뒤에 바뀐 정본 값을 구조로 대조해 승인 범위(regional 7·12·15·17·19·20, induction 5) 밖의 변경이 없음을 확인. 승인 범위 밖의 keyPhrase나 seed를 꼭 바꿔야 한다는 결함은 없었음 / 다음: rebase → CI 확인 → 머지 준비 보고
