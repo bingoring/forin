@@ -1,0 +1,154 @@
+## 0 알레르기 재확인
+  지금: Before induction, let's reconfirm every allergy on her band and chart.
+  제안: I'm about to take her back — anything we should go over first?
+   [지금] 0.0 겹친 낱말 ['before', 'induction'] 3단어 [] | Let's read back her allergies before induction.
+   [제안] 0.0 겹친 낱말 ['back'] 3단어 [] | Let's read back her allergies before induction.
+   [지금] 0.3 겹친 낱말 ['allergy', 'chart', 'every'] 3단어 ['allergy on her', 'every allergy on'] | Let's confirm every allergy on her wristband and chart.
+   둘 다: I'm about to take her back — anything we should go over first? → Let's read back her allergies before induction. → Any reaction to antibiotics or latex? → I'll flag these in the room for everyone.
+## 1 흔한 원인 약물 인지
+  지금: The usual triggers here are muscle relaxants, antibiotics, and latex, so let's stay alert.
+  제안: I've never seen anaphylaxis in the OR — what usually sets it off?
+   [지금] 1.0 겹친 낱말 ['antibiotics', 'are', 'triggers'] 3단어 [] | NMBAs and antibiotics are top triggers.
+   [제안] 1.1 겹친 낱말 [] 3단어 ['in the or'] | Latex is still a common cause in the OR.
+   [지금] 1.3 겹친 낱말 ['muscle', 'relaxants'] 3단어 [] | Muscle relaxants can trigger a reaction fast.
+   [지금] 1.4 겹친 낱말 ['alert', 'stay'] 3단어 [] | Stay alert whenever we push a new drug.
+   둘 다: I've never seen anaphylaxis in the OR — what usually sets it off? → NMBAs and antibiotics are top triggers. → Latex is a less common cause now, but still a risk. → Watch closely right after we give these.
+   seed만: I've never seen anaphylaxis in the OR — what usually sets it off? → NMBAs and antibiotics are top triggers. → Latex is still a common cause in the OR. → Watch closely right after we give these.
+   문장만: The usual triggers here are muscle relaxants, antibiotics, and latex, so let's stay alert. → NMBAs and antibiotics are top triggers. → Latex is a less common cause now, but still a risk. → Watch closely right after we give these.
+## 2 epinephrine 위치 확인
+  지금: Let's confirm where the epinephrine is before we induce.
+  제안: I want epi ready to go before we induce — anything you need to know?
+   [제안] 2.0 겹친 낱말 ['epi'] 3단어 [] | Where's the epi if we need it fast?
+   [제안] 2.3 겹친 낱말 ['epi'] 3단어 [] | Keep the epi within reach at all times.
+   [제안] 2.4 겹친 낱말 ['know'] 3단어 [] | Everyone on the team should know where it is.
+   둘 다: I want epi ready to go before we induce — anything you need to know? → Where's the epi if we need it fast? → Let's have a syringe drawn up and labeled. → The code cart is right outside the door.
+## 3 활력 급변 감시
+  지금: Keep an eye on the monitor, I want to catch any sudden vital change early.
+  제안: There are so many numbers on that monitor — what do I need to catch?
+   [지금] 3.0 겹친 낱말 ['any', 'sudden'] 3단어 [] | Call out any sudden drop in pressure.
+   둘 다: There are so many numbers on that monitor — what do I need to catch? → Call out any sudden drop in pressure. → Watch the heart rate and end-tidal CO2. → Early recognition buys us time.
+## 4 피부 발진 관찰
+  지금: Lift the drape edge and check her skin for any flushing or hives.
+  제안: Anesthesia asked me to check her skin — what am I looking for?
+   [지금] 4.0 겹친 낱말 ['flushing', 'hives'] 3단어 [] | Look for flushing, hives, or wheals.
+   [제안] 4.1 겹친 낱말 ['check'] 3단어 [] | Check areas the drapes are hiding.
+   [제안] 4.2 겹친 낱말 ['skin'] 3단어 [] | Skin signs can be the first clue.
+   둘 다: Anesthesia asked me to check her skin — what am I looking for? → Look for flushing, hives, or wheals. → Check areas the drapes are hiding. → Skin signs can be the first clue.
+## 5 산소 공급 준비
+  지금: Let's have high-flow oxygen ready in case her airway reacts.
+  제안: Anesthesia sent me in to help set up — what do you want ready for her?
+   [제안] 5.0 겹친 낱말 ['set', 'up'] 3단어 [] | Set up for 100 percent oxygen if needed.
+   [지금] 5.3 겹친 낱말 ['airway', 'have'] 3단어 [] | Let's have the airway equipment set up early.
+   [제안] 5.3 겹친 낱말 ['set', 'up'] 3단어 [] | Let's have the airway equipment set up early.
+   둘 다: Anesthesia sent me in to help set up — what do you want ready for her? → Set up for 100 percent oxygen in case we need it. → Check the circuit and the bag are ready. → Suction should be within reach too.
+   seed만: Anesthesia sent me in to help set up — what do you want ready for her? → Set up for 100 percent oxygen if needed. → Check the circuit and the bag are ready. → Suction should be within reach too.
+   문장만: Let's have high-flow oxygen ready in case her airway reacts. → Set up for 100 percent oxygen in case we need it. → Check the circuit and the bag are ready. → Suction should be within reach too.
+## 6 저혈압·빈맥 초기
+  지금: Her pressure's dropping and she's tachycardic, this could be an early reaction.
+  제안: I'm tied up at her airway — what are her numbers doing?
+   둘 다: I'm tied up at her airway — what are her numbers doing? → Pressure's falling and heart rate's climbing. → I'll tell the surgeon — want me to open the fluids? → Could this be the start of anaphylaxis?
+   seed만: I'm tied up at her airway — what are her numbers doing? → Pressure's falling and heart rate's climbing. → Let's open the fluids and tell the surgeon. → Could this be the start of anaphylaxis?
+   문장만: Her pressure's dropping and she's tachycardic, this could be an early reaction. → Pressure's falling and heart rate's climbing. → I'll tell the surgeon — want me to open the fluids? → Could this be the start of anaphylaxis?
+## 7 기관지 경련 감시
+  지금: I'm hearing wheeze and the peak pressures are up, watch for bronchospasm.
+  제안: Just checking on your room — is everything okay in here?
+   둘 다: Just checking on your room — is everything okay in here? → There's wheezing and rising airway pressures. → It's getting hard to ventilate her. → I'm worried about bronchospasm, let's escalate.
+   seed만: Just checking on your room — is everything okay in here? → There's wheezing and rising airway pressures. → It's getting hard to ventilate her. → This looks like bronchospasm, let's escalate.
+   문장만: I'm hearing wheeze and the peak pressures are up, watch for bronchospasm. → There's wheezing and rising airway pressures. → It's getting hard to ventilate her. → I'm worried about bronchospasm, let's escalate.
+## 8 원인 물질 중단
+  지금: Stop the antibiotic infusion now, it may be the trigger.
+  제안: She turned red right after that bag went up, and anesthesia knows — what do I do?
+   둘 다: She turned red right after that bag went up, and anesthesia knows — what do I do? → Stop whatever we just started. → Clamp the antibiotic and swap the IV tubing. → Remove any latex from contact too.
+   seed만: She turned red right after that bag went up, and anesthesia knows — what do I do? → Stop whatever we just started. → Clamp the antibiotic and swap the line. → Remove any latex from contact too.
+   문장만: Stop the antibiotic infusion now, it may be the trigger. → Stop whatever we just started. → Clamp the antibiotic and swap the IV tubing. → Remove any latex from contact too.
+## 9 항생제 유발 반응
+  지금: She reacted right after the cefazolin, let's treat this as antibiotic anaphylaxis.
+  제안: She was fine a minute ago — what went in right before this?
+   둘 다: She was fine a minute ago — what went in right before this? → The timing points to the antibiotic. → I'm stopping the infusion and noting the dose and time. → Should we start the anaphylaxis pathway?
+   seed만: She was fine a minute ago — what went in right before this? → The timing points to the antibiotic. → Stop the infusion and note the dose and time. → Let's start the anaphylaxis pathway.
+   문장만: She reacted right after the cefazolin, let's treat this as antibiotic anaphylaxis. → The timing points to the antibiotic. → I'm stopping the infusion and noting the dose and time. → Should we start the anaphylaxis pathway?
+## 10 근이완제 반응
+  지금: This started seconds after the rocuronium, so suspect an NMBA reaction.
+  제안: Anesthesia thinks it was the muscle relaxant — can that really do this?
+   [제안] 10.2 겹친 낱말 ['relaxant'] 3단어 [] | Document which relaxant and the exact time.
+   [지금] 10.3 겹친 낱말 ['after', 'reaction', 'rocuronium', 'started'] 3단어 [] | This reaction started right after we gave rocuronium.
+   둘 다: Anesthesia thinks it was the muscle relaxant — can that really do this? → NMBAs are a leading cause of OR anaphylaxis. → Onset right after induction fits the picture. → Document which relaxant and the exact time.
+## 11 조영제·라텍스 감별
+  지금: We gave contrast and there's latex in the room, let's work out which is the culprit.
+  제안: None of my drugs explain this — what else could it be?
+   [지금] 11.0 겹친 낱말 ['contrast', 'latex'] 3단어 [] | Was it the contrast or a latex exposure?
+   [지금] 11.2 겹친 낱말 ['contrast', 'latex'] 3단어 [] | Let's remove latex and note the contrast timing.
+   [지금] 11.4 겹친 낱말 ['out', 'which'] 3단어 [] | Let's figure out which exposure came first.
+   둘 다: None of my drugs explain this — what else could it be? → Was it the contrast or a latex exposure? → Latex reactions often build more slowly. → Let's remove latex and note the contrast timing.
+## 12 중증도 등급 사정
+  지금: Let's grade this reaction so we match the treatment to the severity.
+  제안: My hands are full — can you read me the grading off the card?
+   [지금] 12.3 겹친 낱말 ['grade', 'reaction'] 3단어 ['grade this reaction', "let's grade this"] | Let's grade this reaction before we treat it.
+   둘 다: My hands are full — can you read me the grading off the card? → Grade one is skin only, grade three is life-threatening. → She has severe hypotension, so this is at least grade three. → The grade drives the epi dose and route.
+   seed만: My hands are full — can you read me the grading off the card? → Grade one is skin only, grade three is life-threatening. → She has hypotension, so this is at least grade three. → The grade drives the epi dose and route.
+   문장만: Let's grade this reaction so we match the treatment to the severity. → Grade one is skin only, grade three is life-threatening. → She has severe hypotension, so this is at least grade three. → The grade drives the epi dose and route.
+## 13 수액 부하 대응
+  지금: She needs volume, let's bolus fluids wide open through both lines.
+  제안: Anesthesia wants fluids in fast — how can I help?
+   [지금] 13.0 겹친 낱말 ['both', 'open', 'wide'] 3단어 [] | Run both IVs wide open.
+   [지금] 13.4 겹친 낱말 ['both', 'lines', 'open', 'wide'] 3단어 [] | Keep both fluid lines running wide open.
+   둘 다: Anesthesia wants fluids in fast — how can I help? → Run both IVs wide open. → She may need liters, not milliliters. → Squeeze the bags and get pressure bags ready.
+   seed만: Anesthesia wants fluids in fast — how can I help? → Run both IVs wide open. → She may need liters, not milliliters. → Squeeze the bags and get pressure lines ready.
+   문장만: She needs volume, let's bolus fluids wide open through both lines. → Run both IVs wide open. → She may need liters, not milliliters. → Squeeze the bags and get pressure bags ready.
+## 14 이상성 반응 감시
+  지금: She looks better now, but let's watch closely for a biphasic rebound.
+  제안: She looks great now — can I start her discharge paperwork?
+   [제안] 14.1 겹친 낱말 ['discharge'] 3단어 [] | Keep her monitored and don't rush the discharge.
+   [지금] 14.3 겹친 낱말 ['biphasic', 'looks'] 3단어 [] | Biphasic reactions can happen even after she looks fine.
+   [제안] 14.3 겹친 낱말 ['looks'] 3단어 [] | Biphasic reactions can happen even after she looks fine.
+   둘 다: She looks great now — can I start her discharge paperwork? → A second wave can hit hours later. → Keep her monitored and don't rush the discharge. → Have epi and fluids stay at the bedside.
+## 15 아나필락시스 쇼크
+  지금: She's in anaphylactic shock, call it, we're running the algorithm now.
+  제안: I'm here for your break — what's going on in here?
+   [지금] 15.0 겹친 낱말 ['anaphylactic', 'shock'] 3단어 [] | This is anaphylactic shock, get the epi drawn.
+   [지금] 15.2 겹친 낱말 ['algorithm', 'call'] 3단어 [] | Call for help and start the algorithm.
+   [지금] 15.4 겹친 낱말 ['algorithm', 'shock'] 3단어 [] | Let's follow the shock algorithm step by step.
+   둘 다: I'm here for your break — what's going on in here? → Anesthesia says it's anaphylactic shock — get the epi drawn. → Stop all triggers while anesthesia goes to 100 percent oxygen. → Call for help and start the algorithm.
+   seed만: I'm here for your break — what's going on in here? → This is anaphylactic shock, get the epi drawn. → Stop all triggers and go 100 percent oxygen. → Call for help and start the algorithm.
+   문장만: She's in anaphylactic shock, call it, we're running the algorithm now. → Anesthesia says it's anaphylactic shock — get the epi drawn. → Stop all triggers while anesthesia goes to 100 percent oxygen. → Call for help and start the algorithm.
+## 16 epinephrine 투여
+  지금: Give epinephrine now and let's titrate to her response.
+  제안: I've got the epi, and I need someone to keep track for me.
+   [제안] 16.0 겹친 낱말 ['epi'] 3단어 [] | Push epi and note the dose and time.
+   둘 다: I've got the epi, and I need someone to keep track for me. → Tell me when you push epi, and I'll note the dose and time. → Do you want to repeat it every few minutes if she doesn't respond? → I'll read the dose back so we're closed-loop.
+   seed만: I've got the epi, and I need someone to keep track for me. → Push epi and note the dose and time. → Repeat every few minutes if she doesn't respond. → Read the dose back so we're closed-loop.
+   문장만: Give epinephrine now and let's titrate to her response. → Tell me when you push epi, and I'll note the dose and time. → Do you want to repeat it every few minutes if she doesn't respond? → I'll read the dose back so we're closed-loop.
+## 17 순환 허탈 CPR 준비
+  지금: She's losing her pulse, get the code cart and be ready to start compressions.
+  제안: The code cart's here — where do you want me?
+   [지금] 17.0 겹친 낱말 ['compressions', 'pulse'] 3단어 [] | Pulse is fading, prep for compressions.
+   [지금] 17.3 겹친 낱말 ['compressions', 'pulse', 'start'] 3단어 [] | Start chest compressions if the pulse disappears.
+   [지금] 17.4 겹친 낱말 ['cart', 'code', 'get'] 3단어 [] | Call the code and get the cart ready.
+   [제안] 17.4 겹친 낱말 ['code'] 3단어 [] | Call the code and get the cart ready.
+   둘 다: The code cart's here — where do you want me? → Pulse is fading, prep for compressions. → Get the defibrillator pads on now. → Let's assign roles — anesthesia owns the airway.
+   seed만: The code cart's here — where do you want me? → Pulse is fading, prep for compressions. → Get the defibrillator pads on now. → Assign roles, someone owns the airway.
+   문장만: She's losing her pulse, get the code cart and be ready to start compressions. → Pulse is fading, prep for compressions. → Get the defibrillator pads on now. → Let's assign roles — anesthesia owns the airway.
+## 18 기도 부종 폐쇄
+  지금: Her airway is swelling shut, we need to secure it before we lose it.
+  제안: I can grab whatever you need — what's going on with her?
+   [지금] 18.3 겹친 낱말 ['airway', 'secure'] 3단어 [] | This airway looks harder to secure now.
+   둘 다: I can grab whatever you need — what's going on with her? → The airway is edematous and closing. → Get the difficult airway cart and a smaller tube. → Be ready for a surgical airway in case we can't intubate.
+   seed만: I can grab whatever you need — what's going on with her? → The airway is edematous and closing. → Get the difficult airway cart and a smaller tube. → Be ready for a surgical airway if we can't intubate.
+   문장만: Her airway is swelling shut, we need to secure it before we lose it. → The airway is edematous and closing. → Get the difficult airway cart and a smaller tube. → Be ready for a surgical airway in case we can't intubate.
+## 19 난치성 쇼크 승압
+  지금: She's not responding to epi, let's start a vasopressor infusion.
+  제안: I'm still pushing epi — help me get the next step ready.
+   [제안] 19.0 겹친 낱말 ['epi'] 3단어 [] | She's refractory, we need an epi or norepi drip.
+   [지금] 19.4 겹친 낱말 ['not', 'responding'] 3단어 ["she's not responding"] | She's not responding, let's add a second pressor.
+   둘 다: I'm still pushing epi — help me get the next step ready. → If she's refractory, do you want an epi or norepi drip? → Should we consider glucagon if she's on beta blockers? → I'll keep the fluids running alongside the pressor.
+   seed만: I'm still pushing epi — help me get the next step ready. → She's refractory, we need an epi or norepi drip. → Consider glucagon if she's on beta blockers. → Keep the fluids running alongside the pressor.
+   문장만: She's not responding to epi, let's start a vasopressor infusion. → If she's refractory, do you want an epi or norepi drip? → Should we consider glucagon if she's on beta blockers? → I'll keep the fluids running alongside the pressor.
+## 20 위기 후 중환자 이송
+  지금: She's stabilized but fragile, let's set up a safe transfer to the ICU.
+  제안: Her pressure's been holding — should I call PACU for a spot?
+   둘 다: Her pressure's been holding — should I call PACU for a spot? → She needs ICU-level monitoring after this. → Keep the drips running while anesthesia keeps the airway secured. → Bring epi and the transport monitor for the trip.
+   seed만: Her pressure's been holding — should I call PACU for a spot? → She needs ICU-level monitoring after this. → Keep the drips running and the airway secured. → Bring epi and the transport monitor for the trip.
+   문장만: She's stabilized but fragile, let's set up a safe transfer to the ICU. → She needs ICU-level monitoring after this. → Keep the drips running while anesthesia keeps the airway secured. → Bring epi and the transport monitor for the trip.
+
+== 다른 상황 문장과 3단어 겹침(제안)
+같은 tagline 돌려쓰기: 0
