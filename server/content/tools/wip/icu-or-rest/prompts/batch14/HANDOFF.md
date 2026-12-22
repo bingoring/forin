@@ -21,3 +21,11 @@
   - regional tagline 15를 받으면 15.0 오답2 「…팔에 힘이 빠지고 있어요」를 바꾼다(B 제안 「블록 레벨이 너무 높아요 — 혈압도 떨어지고 있어요.」). tagline 20을 받으면 slider 20 cue의 환자 말도 바꾼다. K13을 받으면 17.2 오답2 「아트로핀은 이미 들어가는 중이에요」를 바꾼다.
   - 사실 확인이 남은 새 사실문: induction 6.0·7.3·8.5·14.2·18.4, regional 2.2·6.2·9.2·9.4·10.3·11.3·12.3·12.4 → Fable 독립 리뷰에서 출처를 확인하게 한다.
 - 2026-12-22 오너 답 「권고대로」(결정 1~6 전부, 값은 owner-decisions.md 39765a43). 다음: 수정 지시문 `fix-<주제>.md` 둘 → Sonnet 수정(백그라운드) → 확인·커밋 → `wip/kp-2026-12-22/`(본보기 kp-2026-12-08) → Opus 교체 → 정본 합침. 요청서에 없던 keyPhrase·seed 값은 반영하지 않고 「정할 것」으로.
+- **독립 리뷰 범위에 넣을 메인 세션 값(두 검토 모두 거치지 않음).** 작업 세션이 정한 값 다섯(요청서 「검토 A의 권고와 다른 값」)에 더해, 수정 지시문에서 새로 쓴 값이다.
+  - induction order 14 줄 2~4: B 값 `I've got two sizes here just in case.` / `The one that fits is ready and checked, with the cuff tested.` / `I'll have it in your hand the moment you need it.` → `The size you asked for is ready and checked, with the cuff tested.` / `Besides that one, I've got a second size here just in case.` / `I'll have either one in your hand the moment you need it.` 이유: 새 줄 1(14.3)이 사이즈를 묻는 말이라 옛 줄 2와 순서를 바꿔도 자연스럽다.
+  - induction order 20 줄 2: B 값 `So I'm calling for all available help.` → `As I tell them, I'm calling for all available help.` 이유: 새 줄 1(20.3 팀에 알림)과 묶고 도움 요청이 늦어지지 않게 한다.
+  - induction 20.3 ko 「삽관도 환기도 안 된다고 팀 전체에 알릴게요.」: 검토 A의 대안에 ko가 없었다.
+  - regional order 14 줄 3: B 값 `I'll check that shoulder against…` → `I'll check that spot against your consent and the site mark.` 이유: K9로 줄 2가 가리키기가 되어 어깨를 아직 말하지 않았다. 줄 2는 교체 단계에서 `On that side, can you point to your surgical site for me?`(줄 1과 순서가 바뀌지 않게 `On that side,`를 붙임).
+  - regional order 17 줄 3: B 값 `…in case she doesn't respond to it.` → `…to the atropine.` 이유: 줄 2가 약과 카트를 함께 말해 `it`이 흐려진다.
+- 교체 단계에 넘길 order 값: induction 5 줄 4·8 줄 4·9 줄 2(A §9-2 K4~K6), regional 0 줄 2·1 줄 1·7 줄 2(O1·O2·O5), 14 줄 2(위), 17 줄 2 `I'll grab the atropine and the crash cart.`(A §9-1-2 (3)).
+- 수정 결과가 오면: pre-fix와 직접 비교해 keyPhrase en·chunks 변경 0을 확인하고, 다시 고른 빈칸 보기를 검토 B가 뺀 낱말과 대조한다(verify는 잡지 못함).
