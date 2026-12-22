@@ -212,12 +212,12 @@ en·ko를 바꾸는 문장은 B가 v46 필드(tag·icon·why·decoy·distractors
 | O5 | 7 줄 2 · 설명 | `Let's give fluids and have ephedrine ready.` · `함께 할 대응을 제안하고` | (K7) `Do you want fluids, and should I have ephedrine ready?` · `수액과 약을 쓸지 묻고` |
 | O6 | 14 줄 2·3 · 설명 | `The right shoulder, matching your surgical site?` · `I'll mark it and verify with the team.` | (K9·K10) `Can you point to your surgical site for me?` · `We'll check the mark and verify it with the team.` · 설명 `부위가 수술 부위와 맞는지 되묻고, 표시와 대조하겠다고 말한 뒤`를 `수술 부위를 직접 가리키게 하고, 표시를 확인해 팀과 대조하겠다고 말한 뒤`로 |
 | O7 (중) | 16 줄 3 · 설명 | `While help comes, get the lipid emulsion ready and prepare for possible seizures.` | (K와 상관없이, 의사에게 하는 명령형) `While help comes, I'll get the lipid emulsion and set up for possible seizures.` · 설명 `지질 유제와 경련 대비를 하고`는 그대로 |
-| O8 | 17 줄 2·3 · 설명 | `Let's give atropine now and get the crash cart.` · `Be ready for pacing if she doesn't respond to it.` | (K13·K14) `Atropine is ready, and I'm getting the crash cart.` · `I'll set up for pacing if she doesn't respond to it.` · 설명 `아트로핀과 카트를 준비하자고 말하고, 반응이 없으면 페이싱에 대비하라고 이어 가고`를 `아트로핀이 준비됐다고 알리며 카트를 가져오고, 반응이 없으면 페이싱을 준비하겠다고 이어 가고`로 |
+| O8 | 17 줄 2·3 · 설명 | `Let's give atropine now and get the crash cart.` · `Be ready for pacing if she doesn't respond to it.` | (K13·K14) `Atropine is ready, and I'm getting the crash cart.` · `I'll set up for pacing if she doesn't respond to it.` · 설명 `아트로핀과 카트를 준비하자고 말하고, 반응이 없으면 페이싱에 대비하라고 이어 가고`를 `아트로핀이 준비됐다고 알리며 카트를 가져오고, 반응이 없으면 페이싱을 준비하겠다고 이어 가고`로 「§9-1-2에서 바뀜」 |
 | O9 (중) | 19 줄 2·3 · 설명 | `Call for help now.` · `While help comes, get suction and oxygen ready.` | (K와 상관없이, 의사에게 하는 명령형) `I'm calling for help now.` · `While help comes, I'll get suction and oxygen ready.` · 설명 `바로 도움을 요청하고, 도움이 오는 동안 장비를 준비한 뒤`는 그대로 맞는다 |
 | O10 ★ [범위] | 20 줄 2·3 · 설명 | `So for your comfort and safety, we'll switch to general anesthesia.` · `You'll be fully asleep and won't feel anything.` | (K와 상관없이, [범위]·약속) `So the anesthesiologist will talk with you about general anesthesia.` · `You'll be fully asleep, and the team will watch you closely.` · 설명 `전신마취로 전환한다고 알리고, 잠든 뒤의 느낌을 안내하고`를 `전환 설명은 마취과 의사가 한다고 잇고, 잠든 뒤에도 팀이 지켜본다고 안내하고`로 |
 | O11 (약) | 9 줄 3 | `I'm right beside you, and I'm not going anywhere.` | 순회간호사는 장비를 가지러 자리를 뜰 수 있다 → `I'm right beside you through this.` |
 
-order 줄 ko(B가 그대로 쓰거나 다듬는다): O1 `먼저 앞으로 숙여 새우처럼 등을 둥글게 말아 보세요` · O2 `등을 닦는 차가운 소독제예요` · O3 `마취가 고르게 됐는지 보려는 거예요 — 날카로운 느낌이 들면 알려 주세요` · O4 `모니터가 수치를 추적하는 소리예요 — 확인해 볼게요` · O5 `수액을 쓸까요, 에페드린도 준비해 둘까요` · O6 `수술 부위를 저에게 가리켜 주시겠어요` / `표시를 확인하고 팀과 함께 대조할게요` · O7 `도움이 오는 동안 지질 유제를 가져오고 경련에 대비할게요` · O8 `아트로핀 준비됐고, 응급 카트를 가져올게요` / `그것에 반응이 없으면 페이싱을 준비할게요` · O9 `지금 도움을 요청하고 있어요` / `도움이 오는 동안 흡인기와 산소를 준비할게요` · O10 `그래서 전신마취에 대해서는 마취과 의사가 말씀드릴 거예요` / `완전히 잠드시고, 팀이 곁에서 자세히 지켜볼 거예요` · O11 `이 시간 내내 바로 곁에 있을게요`. 그 밖에 order 16 줄 4 ko `씰룩거림` → `근육 떨림`(KO4와 맞춤), order 17 줄 2 ko `크래시 카트` → `응급 카트`(K13을 유지할 때도).
+order 줄 ko(B가 그대로 쓰거나 다듬는다): O1 `먼저 앞으로 숙여 새우처럼 등을 둥글게 말아 보세요` · O2 `등을 닦는 차가운 소독제예요` · O3 `마취가 고르게 됐는지 보려는 거예요 — 날카로운 느낌이 들면 알려 주세요` · O4 `모니터가 수치를 추적하는 소리예요 — 확인해 볼게요` · O5 `수액을 쓸까요, 에페드린도 준비해 둘까요` · O6 `수술 부위를 저에게 가리켜 주시겠어요` / `표시를 확인하고 팀과 함께 대조할게요` · O7 `도움이 오는 동안 지질 유제를 가져오고 경련에 대비할게요` · O8 `아트로핀 준비됐고, 응급 카트를 가져올게요` / `그것에 반응이 없으면 페이싱을 준비할게요` · O9 `지금 도움을 요청하고 있어요` / `도움이 오는 동안 흡인기와 산소를 준비할게요` · O10 `그래서 전신마취에 대해서는 마취과 의사가 말씀드릴 거예요` / `완전히 잠드시고, 팀이 곁에서 자세히 지켜볼 거예요` · O11 `이 시간 내내 바로 곁에 있을게요`. 그 밖에 order 16 줄 4 ko `씰룩거림` → `근육 떨림`(KO4와 맞춤), order 17 줄 2 ko `크래시 카트` → `응급 카트`(K13을 유지할 때도). O8의 ko는 「§9-1-2에서 바뀜」.
 
 ### 5-2. keyPhrase 문장의 ko만 (en·chunks 그대로, changes에 `fields: [ko]`)
 
@@ -367,19 +367,19 @@ keyPhrase는 학습자(수술실 간호사)가 하는 말이다. tagline은 상�
 | 3 활력 감시 | 환자 Alan 62 | `The machine keeps beeping — is something wrong with me?` | `The beeping is just the monitor …` | ✓(KP는 K5) | tagline ✓ |
 | 4 안심 | 환자 Melissa 36 | `I've never been awake for surgery before …` | `It's normal to feel nervous …` | ✓ · goals[1] `통증 없이 진행됨을 설명하고 곁을 지킨다`는 약속 | goals[1] → `느낄 수 있는 감각을 미리 알리고 곁을 지킨다`(묶인 4.1·4.2·4.4와 맞음, K6을 받을 때) |
 | 5 국소마취제 확인 | 마취과 Novak · `항목을 소리내어 확인한다` | `Let's confirm the local — bupivacaine 0.5 percent, right dose and expiration?` | `Can we confirm the drug, concentration, and dose?` | **(다)** 5.0~5.2를 먼저 한다 · (나, 약) 말투가 학습자가 할 일 | **B** `Here's the local for the spinal — can you check it with me?` · speakingStyle `확인을 청하고 함께 읽는다` |
-| 6 레벨 상승 | 환자 Gary 57 | `My chest feels a little tight now, and the numbness seems to be creeping up.` | `Tell me if the numbness is moving up your chest.` | (다) 이미 말한 증상을 다시 묻는다 | **B** `My hands feel kind of tingly — is that supposed to happen?`(손 저림은 레벨 상승 신호. swap 6 오답 `That's perfectly normal…`은 그대로 틀린 말) |
+| 6 레벨 상승 | 환자 Gary 57 | `My chest feels a little tight now, and the numbness seems to be creeping up.` | `Tell me if the numbness is moving up your chest.` | (다) 이미 말한 증상을 다시 묻는다 | **B** `My hands feel kind of tingly — is that supposed to happen?`(손 저림은 레벨 상승 신호. swap 6 오답 `That's perfectly normal…`은 그대로 틀린 말) 「§9-1-2에서 바뀜」 |
 | 7 저혈압·서맥 | 마취과 Vega · `약물을 지시한다` | `Her pressure and heart rate are both dropping — classic sympathetic block; let's treat it.` | `Her pressure and heart rate are both falling.` | **(다)** 7.0을 먼저 한다 · (가) 7.1 | **B** `We're laying her back now — tell me how her numbers look.` + K7 |
 | 8 블록 실패 | 환자 Cynthia 45 | `I can still feel sharp pain right there …` | `Show me exactly where you still feel sharp pain.` | ✓(위치를 묻는 후속 질문) | tagline ✓ |
-| 9 이상 감각 | 환자 Derek 38 | `I felt a sharp zing shoot down my leg just now — is that normal?` | `Tell me right away if you feel any shooting or electric feeling.` | (다) 이미 느낀 감각을 "느끼면 말하라"고 한다 | **B** `Is the needle going in now? What if I feel something strange?`(9.0 안내 → 감각 → 9.1 질문 → 9.2 알림 순서가 된다) |
+| 9 이상 감각 | 환자 Derek 38 | `I felt a sharp zing shoot down my leg just now — is that normal?` | `Tell me right away if you feel any shooting or electric feeling.` | (다) 이미 느낀 감각을 "느끼면 말하라"고 한다 | **B** `Is the needle going in now? What if I feel something strange?`(9.0 안내 → 감각 → 9.1 질문 → 9.2 알림 순서가 된다) 「§9-1-2에서 바뀜」 |
 | 10 배뇨 지연 | 환자 Helen 63 | `It's been hours and I still can't pee …` | `It can be hard to void for a while after a spinal.` | ✓ | tagline ✓ |
-| 11 항응고 | 마취과 Marin · `근거를 확인한다` | `She's on a DOAC — before any neuraxial block, we need to confirm the timing for hematoma risk.` | `When did she last take her anticoagulant?` | **(다)** 11.0~11.2를 먼저 한다 | **B** `She's next for the spinal — anything I should know before we start?`(그러면 11.1은 학습자가 걱정의 근거를 대는 말이 된다) |
+| 11 항응고 | 마취과 Marin · `근거를 확인한다` | `She's on a DOAC — before any neuraxial block, we need to confirm the timing for hematoma risk.` | `When did she last take her anticoagulant?` | **(다)** 11.0~11.2를 먼저 한다 | **B** `She's next for the spinal — anything I should know before we start?`(그러면 11.1은 학습자가 걱정의 근거를 대는 말이 된다) 「§9-1-2에서 바뀜」 |
 | 12 두통 | 환자 Tara 32 | `My friend got a terrible headache after her spinal …` | `Post-spinal headaches are uncommon but can happen.` | ✓ | tagline ✓ · K8 · K8을 받으면 title `두통 예방 소통`(order 제목 ko도)과 brief `척추마취 후 두통 예방과 대처를 환자에게 설명하세요.`의 '예방'을 '안내'로(환자 행동으로 예방할 근거 없음, F1·F2) |
 | 13 진정 | 환자 Louis 56 | `I feel really drowsy now… is it okay if I just drift off a little?` | `It's okay to feel sleepy — …` | ✓ | tagline ✓ |
 | 14 부위 확인 | 환자 George 64 · `확인차 되묻는다` | `You're numbing my right shoulder for the surgery, correct?` | `Let's confirm together — which side are we blocking?` | (다) 환자가 먼저 부위를 말해 열린 질문이 뜻을 잃는다 · (가)·[사실] 14.1·14.2 | **B** `Is this where you double-check everything before the block?` · K9·K10 |
-| 15 전척수마취 | 마취과 Rhodes | `The block's gone way too high — she can't breathe well and her pressure's crashing.` | `The block level is too high — she's struggling to breathe.` | **(다)** 15.0을 먼저 한다 · (가) 15.2 | **B** `She just said her arms feel heavy — what are you seeing?` + K11 |
+| 15 전척수마취 | 마취과 Rhodes | `The block's gone way too high — she can't breathe well and her pressure's crashing.` | `The block level is too high — she's struggling to breathe.` | **(다)** 15.0을 먼저 한다 · (가) 15.2 | **B** `She just said her arms feel heavy — what are you seeing?` + K11 「§9-1-2에서 바뀜」 |
 | 16 LAST | 마취과 Storm · `프로토콜을 지시한다` | `She's got ringing in her ears and twitching — I think this is local anesthetic toxicity.` | `She has tinnitus and muscle twitching — I'm worried about LAST.` | **(다)** 16.0을 먼저 한다 · (가) 16.2 | **B** `I'm still injecting — how's she doing on your side?`(16.1 `stop the injection`이 뜻을 갖는다) + K12 |
-| 17 급성 서맥 | 마취과 Alcott · `짧게 지시한다` | `Her heart rate just dropped into the 30s — grab atropine, we can't let this stall.` | `Her heart rate is in the 30s and dropping.` | **(다)** 17.0을 먼저 하고 아트로핀까지 지시한다 · (가) 17.1·17.2 · goals[1] `atropine 투여` | **B** `I'm still working at her back — how's her heart rate?` + K13·K14 · goals[1] → `atropine과 응급 장비를 신속히 준비한다`(묶인 17.1·17.2·17.4와 맞음) |
-| 18 척추혈종 | 환자 Susan 53 | `The numbness in my legs is getting worse and my back is really hurting now.` | `Tell me if the weakness is getting worse or spreading.` | (다) 이미 말한 악화를 다시 묻는다 | **B** `My legs still feel numb, and now my back really hurts.`(오래가는 저림은 F9의 주 징후다) |
+| 17 급성 서맥 | 마취과 Alcott · `짧게 지시한다` | `Her heart rate just dropped into the 30s — grab atropine, we can't let this stall.` | `Her heart rate is in the 30s and dropping.` | **(다)** 17.0을 먼저 하고 아트로핀까지 지시한다 · (가) 17.1·17.2 · goals[1] `atropine 투여` | **B** `I'm still working at her back — how's her heart rate?` + K13·K14 · goals[1] → `atropine과 응급 장비를 신속히 준비한다`(묶인 17.1·17.2·17.4와 맞음) 「§9-1-2에서 바뀜」 |
+| 18 척추혈종 | 환자 Susan 53 | `The numbness in my legs is getting worse and my back is really hurting now.` | `Tell me if the weakness is getting worse or spreading.` | (다) 이미 말한 악화를 다시 묻는다 | **B** `My legs still feel numb, and now my back really hurts.`(오래가는 저림은 F9의 주 징후다) 「§9-1-2에서 바뀜」 |
 | 19 경련 | 마취과 Patel · `지시가 명확하다` | `He's seizing — protect his head and get suction and airway ready now.` | `He's seizing — let's protect his head and airway.` | **(다)** 19.0·19.1을 먼저 하고 장비를 지시한다 · (가) 19.1·19.2 | **B** `Something's wrong — he just stopped answering me!` + K15·K16 |
 | 20 전신마취 전환 | 환자 Kevin 41 | `So the spinal isn't working — does that mean you'll put me all the way to sleep now?` | `The spinal didn't give us enough coverage.` | (가) 20.1·20.2 · goals 둘 다 [범위](전환 이유 설명·동의 확인) | tagline ✓ · K17·K18 · brief `부위마취 실패로 전신마취 전환이 필요한 환자에게 설명하세요.` → `…환자의 걱정을 듣고 마취과 의사의 설명으로 이어 주세요.` · goals[0] → `블록이 충분하지 않았음을 알리고 전환 설명을 마취과 의사에게 잇는다`(20.0·20.1·20.3) · goals[1] → `잠든 뒤에도 팀이 곁에 있음을 알려 안심시킨다`(20.2·20.4) |
 
@@ -396,6 +396,54 @@ keyPhrase는 학습자(수술실 간호사)가 하는 말이다. tagline은 상�
 | 19 | 19.0 보고 + **흡인·기도 장비 지시** | ✗ | ✓ 장비를 지시하지 않아야 19.1이 학습자가 스스로 하는 준비가 된다 | ✓ 19.1·19.2(K15·K16) | **B + C** |
 
 선택 A는 7상황 모두 권하지 않는다. 동료 카드 세 장(slider cue·swap who·context 장면 who와 why)이 모두 "투약·처치는 마취과가 정한다"를 축으로 쓰여 있어, 상대를 바꾸면 상황마다 세 장을 다시 써야 하고 KP 대부분의 청자도 어긋난다.
+
+### 9-1-2. 새 tagline 보완 — 증상 출처·장면 이어짐·K13 (2026-12-22)
+
+앞 절과 다르면 이 절이 맞다. 바뀐 곳은 앞 절의 그 자리에 「§9-1-2에서 바뀜」이라고 적었다.
+
+**(1) 새 tagline이 들인 증상의 출처**
+
+| # | 사실 | 판정에 쓴 내용 | 출처(URL, 조회일 2026-12-22) | 확인 수준 |
+|---|---|---|---|---|
+| F14 | 손·팔의 저림이나 감각 저하 | NYSORA의 척수 분절별 표: C6~C8(손·팔)이 막히면 이상 감각·감각 저하, 근력 저하, 숨참. T1~T4는 저혈압·서맥 | https://www.nysora.com/anesthesia/high-or-total-spinal-anesthesia/ | 원문에서 해당 표를 읽음(교육 자료) |
+| F15 | 팔 힘 빠짐 | NHS Borders: 고위 블록의 특징에 `weakness of upper limbs`와 호흡 곤란. NHS SJH: 저혈압·서맥 → 호흡 곤란 → 팔 마비 순서 | https://www.rightdecisions.scot.nhs.uk/nhs-borders-clinical-guidelines/emergency-care/obstetric-emergencies/high-regional-or-total-spinal-block · https://www.rightdecisions.scot.nhs.uk/sjh-theatres-and-anaesthetics/anaesthetic-emergencies/3-11-high-central-neuraxial-block/ | 원문에서 해당 문장을 읽음(기관 지침) |
+
+- **6 손 저림:** 고위 블록의 신호라는 근거는 있다(F14). 그래도 tagline은 바꾼다. 손(C6~C8)은 가슴(T1~T4)보다 위 분절이라, 손이 저리다는 환자에게 KP 6.0이 「가슴 쪽으로 올라오면 말해 달라」고 하면 순서가 거꾸로다.
+- **15 팔이 무거움:** 세 자료 모두 「무겁다」고 쓰지 않는다. 확인된 말은 힘 빠짐(weakness)이라 `heavy`를 `weak`으로 바꾼다.
+
+**(2) 새 tagline → X.0 → order 첫 줄 → 뉘앙스 장면**
+
+| 상황 | 이어짐 | 최종 tagline | 함께 다시 볼 곳 |
+|---|---|---|---|
+| 2 | 이어진다. 검사 전이라 2.0·order 줄 1이 바로 답이 된다 | 그대로 `They said you'd check how numb I am — what do I need to do?` | slider 2 cue의 `Is that where it's supposed to be?`는 옛 tagline에 기대고 있어 `that`이 가리킬 것이 없다 → `Patient: "I only start to feel the cold around my belly button — is that where it's supposed to be?" You are not the one who judges the block level.` swap 2 who(레벨을 물을 때)는 검사 뒤 장면이라 둔다 |
+| 5 | 이어진다 | 그대로 `Here's the local for the spinal — can you check it with me?` | 없음. 다만 5.1(이미 뽑음)과 5.4·swap 5(뽑기 전)의 시점은 tagline과 상관없이 원래 다르다(약, 유지) |
+| 6 | **안 이어진다**((1)의 해부 순서). slider cue·swap who·context는 모두 가슴 답답함을 전제한다 | **`My chest feels a little tight — is that supposed to happen?`** | 없음. 답답함은 환자가, 「올라오는지」는 학습자가 처음 꺼내므로 6.0이 새 질문이 된다. order 줄 1·4, slider cue, swap who, context와 모두 맞는다 |
+| 7 | 이어진다 | 그대로 `We're laying her back now — tell me how her numbers look.` | 없음(swap 7은 보고한 뒤 장면) |
+| 9 | **안 이어진다.** 9.0만 감각이 오기 전에도 맞고 9.1·9.3·order 줄 1·4·slider cue·swap who·context·brief·goals는 모두 감각이 온 뒤다 | **`Whoa, a weird feeling just went down my leg — is that normal?`** | 없음. 「찌릿함」인지는 환자가 말하지 않아 9.0이 어떤 느낌인지 짚는 말이 되고, 9.1·order 줄 1은 바로 이어진다. 9.0은 앞으로의 일을 말하는 꼴이라 조금 어색하지만 둔다(확신 낮음) |
+| 11 | **어색하다.** `anything I should know?`라고 묻는 의사에게 11.0이 되묻고, 항응고제가 갑자기 나온다. order 줄 1과는 맞는다 | **`I'm about to start her spinal — can you go over her meds with me?`** | 없음. 약을 함께 훑는 자리라 11.0과 order 줄 1이 모두 이어지고, slider cue·swap 11(투여 시각이 차트에 있음)과도 맞는다 |
+| 14 | 이어진다. 단 **K9를 받을 때만**이다. 14.1을 유지하면 환자가 말하지 않은 `The right shoulder`를 학습자가 먼저 꺼낸다 | 그대로 `Is this where you double-check everything before the block?` | K9를 유지하면 14.1과 order 줄 2가 답을 먼저 준다. slider cue(환자가 오른쪽 어깨라고 말함)·swap who는 14.0에 답한 뒤 장면이라 둔다 |
+| 15 | 이어진다. `heavy`만 바꾼다 | **`She says her arms feel weak now — what are you seeing?`** | 없음. 팔 증상은 이 상황의 다른 보기에 없다 |
+| 16 | 이어진다. 주입 중이라 16.1·16.4의 「멈추자」와 맞는다 | 그대로 `I'm still injecting — how's she doing on your side?` | 없음 |
+| 17 | X.0과는 이어진다. 그러나 `still working at her back`은 척추마취가 들어가기 전으로 읽혀, 블록 뒤의 서맥(F12)과 시점이 어긋날 수 있다 | **`The spinal's in — how's her heart rate doing?`** | order 줄 2~3은 (3)대로. 뉘앙스는 없음 |
+| 18 | **첫 KP와 어긋난다.** 환자는 저림만 말했는데 18.0이 `the weakness`라고 한다 | **`My legs feel weak, and now my back really hurts.`** | 없음. order 줄 1·4, slider cue(더 나빠진 뒤), swap who, context 보고(`new leg weakness and worsening back pain`)와 맞는다. 운동 차단은 F9의 징후다 |
+| 19 | 이어진다 | 그대로 `Something's wrong — he just stopped answering me!` | 없음 |
+
+- 최종 tagline 12개를 같은 상황의 문장·order·slider·swap·context 보기와 대조했다. 유사도는 최대 0.49다(6 ↔ context의 의사 보고). blank 오답과 distractorsKo는 문장에 딸린 것이라 tagline이 바뀌어도 고칠 것이 없다.
+
+**(3) K13 판정 — 바꾼다**
+
+`Atropine is ready`는 요청 없이 이미 뽑아 두었다는 말로 읽힐 수 있다. 새 tagline 17도 아트로핀을 요청하지 않는다. 가져오는 일로만 읽히게 바꾼다.
+
+| 곳 | 앞 제안 | 새 값 |
+|---|---|---|
+| K13(17.1) | `Atropine is ready — I'm getting the crash cart now.` | `I'll grab the atropine and the crash cart right now.` · chunks `I'll grab / the atropine / and the crash cart / right now / .` · words `[w-grab, w-atropine, w-crash, w-cart, w-right]` · ko `지금 바로 아트로핀과 응급 카트를 가져올게요.` |
+| O8 줄 2 | `Atropine is ready, and I'm getting the crash cart.` | `I'll grab the atropine and the crash cart.` · ko `아트로핀과 응급 카트를 가져올게요` |
+| O8 줄 3 | `I'll set up for pacing if she doesn't respond to it.` | `I'll set up for pacing if she doesn't respond to the atropine.` · ko `아트로핀에 반응이 없으면 페이싱을 준비할게요`(줄 2가 바뀌어 `it`이 흐려진다) |
+| O8 설명 | `아트로핀이 준비됐다고 알리며 카트를 가져오고` | `아트로핀과 카트를 가져오겠다고 알리고` |
+
+- 새 K13은 V5·V8·V9·`word_appears`를 통과했다. 상황 17의 slider·swap 보기와는 최대 0.55다. 17.1의 tag·icon·why·decoy·distractorsKo·blank는 B가 새 en에 맞춰 쓴다. ready의 example은 17.1로 옮기지 않는다.
+- **같은 잣대에 걸릴 수 있는 K11(15.2 `…fluids and pressors are ready.`):** 상황 15도 승압제를 요청하지 않는다. K13과 똑같이 맞추려면 `I'm calling for help — I'll bring the fluids and pressors.`(chunks `I'm calling / for help / — I'll bring / the fluids and pressors / .` · words `[w-call, w-help, w-fluid, w-pressor]` · ko `도움을 요청할게요 — 수액과 승압제를 가져올게요.` · 검사 통과). 요청받은 범위 밖이라 K11 칸은 그대로 두고 **고를 대안**으로만 적는다.
+- K7(7.1)은 준비할지 묻는 말이라 걸리지 않는다.
 
 ### 9-2. keyPhrase 문장 결정
 
@@ -417,7 +465,7 @@ keyPhrase는 학습자(수술실 간호사)가 하는 말이다. tagline은 상�
 | K10 ★ [사실·범위] | 14.2 | `I'll mark it and verify with the team.` | 부위 표시는 시술에 책임지고 그 자리에 있을 licensed practitioner가 한다(F5 원문). slider 14 why `표시는 시술하는 사람이 해요`와 정면으로 부딪힌다 | `We'll check the mark and verify it with the team.` | `We'll check / the mark / and verify it / with the team / .` | `[w-check, w-mark, w-verify, w-team]`(+check) | `표시를 확인하고 팀과 함께 대조할게요.` | **바꾸기** | O6 · example mark·verify |
 | K11 ★ [범위] | 15.2 | `Push fluids and pressors — I'll call for help.` | 마취과 의사에게 승압제 투여를 지시한다. swap 15 오답 `Let's push the pressors…`와 같은 꼴, slider 15 why와 어긋난다 | `I'm calling for help — fluids and pressors are ready.` | `I'm calling / for help / — fluids and pressors / are ready / .` | `[w-call, w-help, w-fluid, w-pressor, w-ready]`(−push) | `도움을 요청할게요 — 수액과 승압제가 준비돼 있어요.` | **바꾸기** | example push(15.4로)·pressor·call |
 | K12 (중) | 16.2 | `Call for help and prepare for possible seizures.` | 마취과 의사에게 도움을 부르라고 시키는 명령형. 도움 요청은 간호사가 스스로 한다 | `I'm calling for help — let's prepare for possible seizures.` | `I'm calling / for help / — let's prepare / for possible seizures / .` | 그대로 | `도움을 요청할게요 — 경련 가능성에 대비합시다.` | **바꾸기** | O7(K와 상관없이) · example prepare·possible·seizure |
-| K13 ★ [범위] | 17.1 | `Let's give atropine now and get the crash cart.` | 아트로핀 투여를 간호사가 정한다. swap 17 오답 `Let's give atropine now and get ready to start pacing.`(0.77)과 같은 말이고, slider 17 why가 `아트로핀 투여와 페이싱 시작은 마취과 의사가 정해요`라고 가르친다. tagline 17이 아트로핀을 지시하는 지금은 복창처럼도 읽힌다(seed 17) | `Atropine is ready — I'm getting the crash cart now.` | `Atropine is ready / — I'm getting / the crash cart / now / .` | `[w-atropine, w-ready, w-crash, w-cart]`(−give) | `아트로핀 준비됐어요 — 지금 응급 카트를 가져올게요.` | **바꾸기** | O8 · example crash·cart · goals 17[1] · seed 17 |
+| K13 ★ [범위] | 17.1 | `Let's give atropine now and get the crash cart.` | 아트로핀 투여를 간호사가 정한다. swap 17 오답 `Let's give atropine now and get ready to start pacing.`(0.77)과 같은 말이고, slider 17 why가 `아트로핀 투여와 페이싱 시작은 마취과 의사가 정해요`라고 가르친다. tagline 17이 아트로핀을 지시하는 지금은 복창처럼도 읽힌다(seed 17) | `Atropine is ready — I'm getting the crash cart now.` | `Atropine is ready / — I'm getting / the crash cart / now / .` | `[w-atropine, w-ready, w-crash, w-cart]`(−give) | `아트로핀 준비됐어요 — 지금 응급 카트를 가져올게요.` | **바꾸기** | O8 · example crash·cart · goals 17[1] · seed 17 「§9-1-2에서 바뀜」 |
 | K14 (중) | 17.2 | `Be ready for pacing if she doesn't respond.` | 마취과 의사에게 하는 명령형 | `I'll set up for pacing if the atropine doesn't work.` | `I'll set up / for pacing / if the atropine / doesn't work / .` | `[w-pacing, w-atropine]`(−ready −respond) | `아트로핀이 듣지 않으면 페이싱을 준비할게요.` | **바꾸기** | O8 · example pacing·respond(17.4로) |
 | K15 (중) | 19.1 | `Get suction and oxygen ready.` | 마취과 의사에게 하는 명령형. tagline 19가 같은 지시를 먼저 한다 | `I'm getting suction and oxygen ready.` | `I'm getting / suction and oxygen / ready / .` | 그대로 | `흡인기와 산소를 준비할게요.` | **바꾸기** | O9(K와 상관없이) · example suction·oxygen · seed 19 |
 | K16 ★ [범위] | 19.2 | `I'll draw up a benzodiazepine — call for help.` | 지시 없이 항경련제를 준비하고 의사에게 도움 요청을 시킨다. slider 19 [1] `I'll draw up a benzodiazepine now without waiting.`이 같은 말을 오답으로 두고, slider 19 why가 `항경련제는 마취과 의사가 결정`이라고 가르친다. order 19 줄 4 `…on your order.`와도 어긋난다 | `I'm calling for help — want me to draw up a benzodiazepine?` | `I'm calling / for help / — want me / to draw up / a benzodiazepine / ?` | 그대로 | `도움을 요청할게요 — 벤조디아제핀을 준비할까요?` | **바꾸기** | example benzodiazepine · N10과 함께 |
