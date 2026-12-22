@@ -1,0 +1,1556 @@
+
+######## S0 각성 의식 사정 | role=patient persona=George Ellis/63y / Male/neutral acuity=routine
+   tagline: Mmm... where... where am I right now? | brief: 마취에서 깨어나는 환자의 각성 상태를 사정하세요.
+   keyPhrases: ["You're in the recovery room and your surgery went well.", 'Can you open your eyes for me?', "You're safe — I'm right here with you."]
+[0.0] You're in the recovery room and your surgery went well.  || 회복실에 계시고, 수술은 잘 끝났어요. (17)  tag=지남력 안내 icon=hospital
+     D1: 여기서는 숨 쉬는 것을 계속 살펴봐요. (16)
+     D2: 마취가 풀리느라 졸리실 거예요. (14)
+     why: 장소를 먼저, 수술 소식을 뒤에 두면 막 깨어난 사람이 상황을 순서대로 잡을 수 있어요.
+     B  You're in the recovery room and your [X-ray] went well.
+     B  You're in the recovery room and your [dressing] went well.
+     B* You're in the recovery room and your [surgery] went well.
+     B  You're in the recovery room and your [visit] went well.
+     chunks: You're in / the recovery room / and your surgery / went well / .   decoy=<the stretcher>
+       ~0: THE STRETCHER the recovery room and your surgery went well .
+       ~1: You're in THE STRETCHER and your surgery went well .
+       ~2: You're in the recovery room THE STRETCHER went well .
+       ~3: You're in the recovery room and your surgery THE STRETCHER .
+[0.1] Can you open your eyes for me?  || 눈을 떠 보시겠어요? (9)  tag=눈뜨기 요청 icon=faceWorried
+     D1: 눈이 무거우시죠? (8)
+     D2: 눈이 많이 부시죠? (8)
+     why: "Can you…?"로 부탁하면 지시처럼 들리지 않고, 반응하는지도 바로 볼 수 있어요.
+     B* Can you open your [eyes] for me?
+     B  Can you open your [mouth] for me?
+     B  Can you open your [fists] for me?
+     B  Can you open your [lips] for me?
+     chunks: Can you open / your eyes / for me / ?   decoy=<your gown>
+       ~0: YOUR GOWN your eyes for me ?
+       ~1: Can you open YOUR GOWN for me ?
+       ~2: Can you open your eyes YOUR GOWN ?
+[0.2] You're safe — I'm right here with you.  || 안전해요 — 제가 바로 옆에 있어요. (15)  tag=곁에 있기 icon=shield
+     D1: 지금은 마취에서 깨고 계세요. (13)
+     D2: 여기는 회복실이고 저는 간호사예요. (16)
+     why: "I'm right here"는 혼자가 아니라는 신호라서 깨어날 때의 불안을 덜어 줘요.
+     B  You're [late] — I'm right here with you.
+     B  You're [next] — I'm right here with you.
+     B* You're [safe] — I'm right here with you.
+     B  You're [done] — I'm right here with you.
+     chunks: You're safe / — I'm right here / with you / .   decoy=<with your chart>
+       ~0: WITH YOUR CHART — I'm right here with you .
+       ~1: You're safe WITH YOUR CHART with you .
+       ~2: You're safe — I'm right here WITH YOUR CHART .
+[0.3] Can you hear my voice?  || 제 목소리 들리세요? (9)  tag=청각 반응 icon=speaker
+     D1: 제 말이 울려요? (7)
+     D2: 제 목소리가 낯설죠? (9)
+     why: 짧은 한 문장 질문은 몽롱한 사람도 대답하기 쉬워요.
+     B  Can you hear my [pager]?
+     B  Can you hear my [badge]?
+     B  Can you hear my [glove]?
+     B* Can you hear my [voice]?
+     chunks: Can you / hear / my voice / ?   decoy=<my glasses>
+       ~0: MY GLASSES hear my voice ?
+       ~1: Can you MY GLASSES my voice ?
+       ~2: Can you hear MY GLASSES ?
+[0.4] Squeeze my hand if you can.  || 할 수 있으면 제 손을 꽉 쥐어 보세요. (15)  tag=악력 확인 icon=handshake2
+     D1: 제 손 위에 손가락을 올려 보세요. (14)
+     D2: 제가 손을 잡아도 놀라지 마세요. (14)
+     why: "if you can"을 붙이면 못 해도 부담이 없고, 지시를 따르는지 확인할 수 있어요.
+     B  Squeeze my [elbow] if you can.
+     B  Squeeze my [shoulder] if you can.
+     B* Squeeze my [hand] if you can.
+     B  Squeeze my [badge] if you can.
+     chunks: Squeeze / my hand / if you can / .   decoy=<my sleeve>
+       ~0: MY SLEEVE my hand if you can .
+       ~1: Squeeze MY SLEEVE if you can .
+       ~2: Squeeze my hand MY SLEEVE .
+  ORDER ko=깨어난 환자 첫 대화 순서 | tag=None | why=어디인지부터 알려 드리고, 들리는지 확인한 뒤 눈과 손의 반응을 보고 곁에 있다고 안심시켜요.
+    1. You're in the recovery room, and your surgery is over.  (회복실이고 수술은 끝났어요/지남력/hospital)
+    2. Before we try anything, can you hear my voice?  (무엇을 해 보기 전에, 제 목소리 들리세요?/청각/speaker)
+    3. If you can hear me, open your eyes and squeeze my hand.  (들리시면 눈을 뜨고 손을 쥐어 보세요/반응/handshake2)
+    4. I'm staying right beside you while you try both of those.  (두 가지 해 보시는 동안 곁에 있을게요/안심/shield)
+    swap12: Before we try anything, can you hear my voice? | You're in the recovery room, and your surgery is over. | If you can hear me, open your eyes and squeeze my hand. | I'm staying right beside you while you try both of those.
+    swap23: You're in the recovery room, and your surgery is over. | If you can hear me, open your eyes and squeeze my hand. | Before we try anything, can you hear my voice? | I'm staying right beside you while you try both of those.
+    swap34: You're in the recovery room, and your surgery is over. | Before we try anything, can you hear my voice? | I'm staying right beside you while you try both of those. | If you can hear me, open your eyes and squeeze my hand.
+
+######## S1 기도 개방 확인 | role=colleague persona=Tina Marsh/PACU RN / Female/neutral acuity=routine
+   tagline: Let's confirm his airway's patent — I want to hear clear breath sounds before we relax. | brief: 회복 중 환자의 기도 개방 상태를 확인하세요.
+   keyPhrases: ["Let's confirm his airway is patent.", 'I hear clear, unobstructed breath sounds.', "Let's reposition his head to keep it open."]
+[1.0] Let's confirm his airway is patent.  || 기도가 개방되어 있는지 확인해 봅시다. (17)  tag=개방 확인 icon=stetho
+     D1: 기도 개방을 살필 청진기를 챙깁시다. (16)
+     D2: 기도가 개방됐는지 말해 봅시다. (14)
+     why: "Let's confirm"은 혼자 판단하지 않고 함께 확인하자는 팀의 말이에요.
+     B  Let's confirm his airway is [painful].
+     B* Let's confirm his airway is [patent].
+     B  Let's confirm his airway is [dry].
+     B  Let's confirm his airway is [swollen].
+     chunks: Let's confirm / his airway / is patent / .   decoy=<his ID band>
+       ~0: HIS ID BAND his airway is patent .
+       ~1: Let's confirm HIS ID BAND is patent .
+       ~2: Let's confirm his airway HIS ID BAND .
+[1.1] I hear clear, unobstructed breath sounds.  || 깨끗하고 막히지 않은 호흡음이 들려요. (17)  tag=호흡음 보고 icon=speaker
+     D1: 호흡음은 들리는데 조금 거칠게 들려요. (17)
+     D2: 깨끗한 호흡음이 조금 작게 들려요. (15)
+     why: 들은 것을 "I hear"로 말하면 추측이 아니라 관찰이라는 점이 분명해요.
+     B  I hear [muffled], unobstructed breath sounds.
+     B  I hear [wheezy], unobstructed breath sounds.
+     B  I hear [faint], unobstructed breath sounds.
+     B* I hear [clear], unobstructed breath sounds.
+     chunks: I hear / clear / , unobstructed / breath sounds / .   decoy=<bowel sounds>
+       ~0: BOWEL SOUNDS clear , unobstructed breath sounds .
+       ~1: I hear BOWEL SOUNDS , unobstructed breath sounds .
+       ~2: I hear clear BOWEL SOUNDS breath sounds .
+       ~3: I hear clear , unobstructed BOWEL SOUNDS .
+[1.2] Let's reposition his head to keep it open.  || 기도를 열어 두게 머리 자세를 바꿔 봅시다. (18)  tag=머리 자세 icon=bandage
+     D1: 머리 자세를 바꾸도록 베개를 뺍시다. (16)
+     D2: 기도 관리용 흡인기를 곁에 둡시다. (15)
+     why: "to keep it open"으로 목적을 붙이면 왜 자세를 바꾸는지 팀이 바로 알아요.
+     B* Let's reposition his [head] to keep it open.
+     B  Let's reposition his [knee] to keep it open.
+     B  Let's reposition his [ankle] to keep it open.
+     B  Let's reposition his [wrist] to keep it open.
+     chunks: Let's reposition / his head / to keep it / open / .   decoy=<his ankles>
+       ~0: HIS ANKLES his head to keep it open .
+       ~1: Let's reposition HIS ANKLES to keep it open .
+       ~2: Let's reposition his head HIS ANKLES open .
+       ~3: Let's reposition his head to keep it HIS ANKLES .
+[1.3] Breath sounds are equal on both sides.  || 양쪽 호흡음이 동일해요. (11)  tag=양측 비교 icon=stetho
+     D1: 양쪽 호흡음이 작아요. (10)
+     D2: 양쪽 가슴이 올라와요. (10)
+     why: "both sides"를 말하면 좌우를 비교해 들었다는 것까지 전해져요.
+     B* Breath sounds are [equal] on both sides.
+     B  Breath sounds are [absent] on both sides.
+     B  Breath sounds are [diminished] on both sides.
+     B  Breath sounds are [noisy] on both sides.
+     chunks: Breath sounds / are equal / on both sides / .   decoy=<on the left arm>
+       ~0: ON THE LEFT ARM are equal on both sides .
+       ~1: Breath sounds ON THE LEFT ARM on both sides .
+       ~2: Breath sounds are equal ON THE LEFT ARM .
+[1.4] Let's watch him closely for the next few minutes.  || 앞으로 몇 분간 면밀히 지켜봅시다. (15)  tag=면밀 관찰 icon=magnify
+     D1: 앞으로 몇 분은 귀 기울입시다. (13)
+     D2: 앞으로 몇 분간 옆에 머뭅시다. (13)
+     why: "for the next few minutes"로 언제까지 더 살필지 팀에 알려요.
+     B  Let's watch him [loosely] for the next few minutes.
+     B  Let's watch him [politely] for the next few minutes.
+     B* Let's watch him [closely] for the next few minutes.
+     B  Let's watch him [loudly] for the next few minutes.
+     chunks: Let's watch him / closely / for the next / few minutes / .   decoy=<from the desk>
+       ~0: FROM THE DESK closely for the next few minutes .
+       ~1: Let's watch him FROM THE DESK for the next few minutes .
+       ~2: Let's watch him closely FROM THE DESK few minutes .
+       ~3: Let's watch him closely for the next FROM THE DESK .
+  ORDER ko=기도 개방 확인 순서 | tag=None | why=먼저 양쪽을 들어 보고 결과를 말한 뒤, 자세를 잡아 주고 이어서 지켜봐요.
+    1. Sure, I'll listen to both sides of his chest now.  (네, 지금 양쪽 가슴을 들어 볼게요/청진/stetho)
+    2. Both of those sides have clear, unobstructed breath sounds.  (양쪽 모두 깨끗한 호흡음이에요/보고/speaker)
+    3. To keep it that way, let's hold his head in neutral.  (그대로 유지되게 머리를 중립으로 둡시다/자세/bandage)
+    4. With his head set, I'll watch him closely for a few minutes.  (머리를 잡았으니 몇 분간 지켜볼게요/관찰/magnify)
+    swap12: Both of those sides have clear, unobstructed breath sounds. | Sure, I'll listen to both sides of his chest now. | To keep it that way, let's hold his head in neutral. | With his head set, I'll watch him closely for a few minutes.
+    swap23: Sure, I'll listen to both sides of his chest now. | To keep it that way, let's hold his head in neutral. | Both of those sides have clear, unobstructed breath sounds. | With his head set, I'll watch him closely for a few minutes.
+    swap34: Sure, I'll listen to both sides of his chest now. | Both of those sides have clear, unobstructed breath sounds. | With his head set, I'll watch him closely for a few minutes. | To keep it that way, let's hold his head in neutral.
+
+######## S2 산소 투여 | role=patient persona=Nancy Boyd/57y / Female/anxious acuity=routine
+   tagline: I feel like I can't get a full breath — is that normal? | brief: 회복 중 환자에게 산소를 투여하며 안심시키세요.
+   keyPhrases: ["I'm giving you some oxygen to help you breathe easier.", 'Take slow, deep breaths for me.', 'Your breathing is doing just fine.']
+[2.0] I'm giving you some oxygen to help you breathe easier.  || 숨쉬기 편하시라고 산소를 좀 드릴게요. (17)  tag=산소 설명 icon=bulb
+     D1: 산소를 드리기 전에 센서를 붙일게요. (16)
+     D2: 산소는 숨찬 느낌을 덜어 주는 편이에요. (17)
+     why: 무엇을 하는지와 이유("to help you")를 함께 말하면 마스크를 받아들이기 쉬워요.
+     B  I'm giving you some [ice] to help you breathe easier.
+     B  I'm giving you some [juice] to help you breathe easier.
+     B  I'm giving you some [lotion] to help you breathe easier.
+     B* I'm giving you some [oxygen] to help you breathe easier.
+     chunks: I'm giving you / some oxygen / to help you / breathe easier / .   decoy=<a fresh sheet>
+       ~0: A FRESH SHEET some oxygen to help you breathe easier .
+       ~1: I'm giving you A FRESH SHEET to help you breathe easier .
+       ~2: I'm giving you some oxygen A FRESH SHEET breathe easier .
+       ~3: I'm giving you some oxygen to help you A FRESH SHEET .
+[2.1] Take slow, deep breaths for me.  || 천천히 깊게 숨을 쉬어 보세요. (13)  tag=심호흡 유도 icon=speech
+     D1: 어깨 힘을 편히 빼 보세요. (11)
+     D2: 숨 쉬기 전에 등을 곧게 세워 보세요. (15)
+     why: "for me"는 명령을 부탁처럼 부드럽게 해 줘요.
+     B* Take slow, [deep] breaths for me.
+     B  Take slow, [rapid] breaths for me.
+     B  Take slow, [loud] breaths for me.
+     B  Take slow, [forced] breaths for me.
+     chunks: Take slow / , deep breaths / for me / .   decoy=<for the clipboard>
+       ~0: FOR THE CLIPBOARD , deep breaths for me .
+       ~1: Take slow FOR THE CLIPBOARD for me .
+       ~2: Take slow , deep breaths FOR THE CLIPBOARD .
+[2.2] Your breathing is doing just fine.  || 호흡은 아주 잘 하고 계세요. (12)  tag=호흡 안심 icon=check
+     D1: 호흡이 어떤지 살필게요. (11)
+     D2: 숨쉬기 편한 자세가 따로 정해져요. (15)
+     why: 사정해서 확인한 뒤에 전해야 하는 말이에요. 호소 직후에는 먼저 확인부터 해요.
+     B* Your [breathing] is doing just fine.
+     B  Your [hearing] is doing just fine.
+     B  Your [walking] is doing just fine.
+     B  Your [eating] is doing just fine.
+     chunks: Your breathing / is doing / just fine / .   decoy=<is scheduled>
+       ~0: IS SCHEDULED is doing just fine .
+       ~1: Your breathing IS SCHEDULED just fine .
+       ~2: Your breathing is doing IS SCHEDULED .
+[2.3] This mask will give you extra oxygen.  || 이 마스크가 산소를 더 드릴 거예요. (15)  tag=마스크 설명 icon=shield
+     D1: 이 마스크 끈은 귀에 걸 거예요. (13)
+     D2: 이 마스크는 코와 입을 덮어요. (13)
+     why: 기구의 역할을 한 문장으로 말하면 얼굴에 덮이는 느낌의 불안이 줄어요.
+     B  This [sling] will give you extra oxygen.
+     B* This [mask] will give you extra oxygen.
+     B  This [drape] will give you extra oxygen.
+     B  This [splint] will give you extra oxygen.
+     chunks: This mask / will give you / extra oxygen / .   decoy=<This sheet>
+       ~0: THIS SHEET will give you extra oxygen .
+       ~1: This mask THIS SHEET extra oxygen .
+       ~2: This mask will give you THIS SHEET .
+[2.4] Let me know if you feel short of breath.  || 숨이 차게 느껴지면 알려 주세요. (14)  tag=증상 알림 icon=pager
+     D1: 숨이 차면 제가 앉혀 드릴게요. (13)
+     D2: 숨이 찬지 제가 수시로 볼게요. (13)
+     why: "Let me know"는 증상을 참지 말고 바로 말해도 된다는 초대예요.
+     B  Let me know if you feel short of [sleep].
+     B* Let me know if you feel short of [breath].
+     B  Let me know if you feel short of [time].
+     B  Let me know if you feel short of [patience].
+     chunks: Let me / know / if you feel / short of breath / .   decoy=<if you feel bored>
+       ~0: IF YOU FEEL BORED know if you feel short of breath .
+       ~1: Let me IF YOU FEEL BORED if you feel short of breath .
+       ~2: Let me know IF YOU FEEL BORED short of breath .
+       ~3: Let me know if you feel IF YOU FEEL BORED .
+  ORDER ko=숨이 답답한 환자 응대 순서 | tag=None | why=호소를 받고 먼저 확인한 뒤 마스크를 대고, 호흡을 돕고 다시 알릴 방법을 알려요.
+    1. Thank you for telling me — I'm checking your breathing now.  (말해 줘서 고마워요, 숨을 확인할게요/사정/stetho)
+    2. While I check, this mask will give you extra oxygen.  (확인하는 동안 마스크로 산소를 드려요/산소/shield)
+    3. With that mask on, take slow, deep breaths for me.  (마스크를 쓴 채 천천히 깊게 숨 쉬세요/호흡/speech)
+    4. If those breaths still feel short, press this button right away.  (그래도 답답하면 바로 이 버튼을 누르세요/알림/pager)
+    swap12: While I check, this mask will give you extra oxygen. | Thank you for telling me — I'm checking your breathing now. | With that mask on, take slow, deep breaths for me. | If those breaths still feel short, press this button right away.
+    swap23: Thank you for telling me — I'm checking your breathing now. | With that mask on, take slow, deep breaths for me. | While I check, this mask will give you extra oxygen. | If those breaths still feel short, press this button right away.
+    swap34: Thank you for telling me — I'm checking your breathing now. | While I check, this mask will give you extra oxygen. | If those breaths still feel short, press this button right away. | With that mask on, take slow, deep breaths for me.
+
+######## S3 회복 활력 감시 | role=colleague persona=Brandon Lee/PACU RN / Male/neutral acuity=routine
+   tagline: Let's keep a close eye on her vitals every five minutes while she wakes up. | brief: 회복 중 환자의 활력징후를 지속적으로 감시하세요.
+   keyPhrases: ["Let's check her vitals every five minutes.", 'Her pressure and heart rate look stable.', "I'll flag any change right away."]
+[3.0] Let's check her vitals every five minutes.  || 5분마다 활력징후를 확인합시다. (15)  tag=활력 주기 icon=monitor
+     D1: 5분마다 활력징후를 비교합시다. (15)
+     D2: 5분마다 활력징후 커프를 둡시다. (15)
+     why: "every five minutes"처럼 간격을 정해 말해야 팀이 같은 박자로 봐요.
+     B  Let's check her [drains] every five minutes.
+     B  Let's check her [splints] every five minutes.
+     B* Let's check her [vitals] every five minutes.
+     B  Let's check her [meals] every five minutes.
+     chunks: Let's check / her vitals / every five minutes / .   decoy=<her linens>
+       ~0: HER LINENS her vitals every five minutes .
+       ~1: Let's check HER LINENS every five minutes .
+       ~2: Let's check her vitals HER LINENS .
+[3.1] Her pressure and heart rate look stable.  || 혈압과 심박수가 안정적으로 보여요. (16)  tag=안정 보고 icon=chartup
+     D1: 혈압과 심박수가 조금 흔들려요. (14)
+     D2: 혈압과 심박수를 함께 화면에 띄웠어요. (17)
+     why: "look stable"은 지금 본 수치를 말하는 것이라 단정하지 않는 보고예요.
+     B  Her pressure and heart rate look [erratic].
+     B  Her pressure and heart rate look [high].
+     B  Her pressure and heart rate look [faint].
+     B* Her pressure and heart rate look [stable].
+     chunks: Her pressure / and heart rate / look stable / .   decoy=<her gown>
+       ~0: HER GOWN and heart rate look stable .
+       ~1: Her pressure HER GOWN look stable .
+       ~2: Her pressure and heart rate HER GOWN .
+[3.2] I'll flag any change right away.  || 변화가 있으면 바로 표시할게요. (14)  tag=변화 표시 icon=pushpin
+     D1: 변화에 대비해 알람을 켤게요. (13)
+     D2: 변화가 있는지 화면을 볼게요. (13)
+     why: "right away"는 모아 두지 않고 그때그때 알린다는 약속이에요.
+     B* I'll flag any [change] right away.
+     B  I'll flag any [diet] right away.
+     B  I'll flag any [room] right away.
+     B  I'll flag any [visitor] right away.
+     chunks: I'll flag / any change / right away / .   decoy=<any label>
+       ~0: ANY LABEL any change right away .
+       ~1: I'll flag ANY LABEL right away .
+       ~2: I'll flag any change ANY LABEL .
+[3.3] We'll check her pressure again in five minutes.  || 5분 후에 혈압을 다시 확인할게요. (15)  tag=재측정 icon=redo
+     D1: 5분 후에 혈압 알람을 맞출게요. (14)
+     D2: 5분 후까지 커프를 팔에 둘게요. (14)
+     why: 언제 다시 잴지 말해 두면 그 사이에 누가 볼지 헷갈리지 않아요.
+     B  We'll check her [pulse] again in five minutes.
+     B* We'll check her [pressure] again in five minutes.
+     B  We'll check her [height] again in five minutes.
+     B  We'll check her [glucose] again in five minutes.
+     chunks: We'll check / her pressure / again / in five minutes / .   decoy=<in this room>
+       ~0: IN THIS ROOM her pressure again in five minutes .
+       ~1: We'll check IN THIS ROOM again in five minutes .
+       ~2: We'll check her pressure IN THIS ROOM in five minutes .
+       ~3: We'll check her pressure again IN THIS ROOM .
+[3.4] I'll let you know the moment anything changes.  || 무엇이든 바뀌는 순간 바로 알려 드릴게요. (18)  tag=즉시 알림 icon=speech
+     D1: 바뀐 내용은 인계 때 한 번 더 정리할게요. (17)
+     D2: 바뀌는 게 있는지 화면을 지켜볼게요. (16)
+     why: "the moment"로 변화가 생기는 즉시 알린다고 분명히 해요.
+     B  I'll let you know the moment anything [arrives].
+     B  I'll let you know the moment anything [closes].
+     B  I'll let you know the moment anything [rings].
+     B* I'll let you know the moment anything [changes].
+     chunks: I'll let you know / the moment / anything changes / .   decoy=<the curtain>
+       ~0: THE CURTAIN the moment anything changes .
+       ~1: I'll let you know THE CURTAIN anything changes .
+       ~2: I'll let you know the moment THE CURTAIN .
+  ORDER ko=5분 활력 감시 순서 | tag=None | why=간격을 먼저 맞추고, 첫 수치를 기준 삼아 이후 값을 비교해 바로 알려요.
+    1. Got it — I'll set the monitor to cycle every five minutes.  (네, 모니터를 5분 간격으로 맞출게요/설정/monitor)
+    2. Its first cycle shows a stable pressure and heart rate.  (첫 측정은 혈압과 심박수가 안정적이에요/보고/chartup)
+    3. I'll compare each later reading with that first one.  (이후 값은 그 첫 값과 비교할게요/비교/magnify)
+    4. If any of those differ from it, I'll tell you right away.  (그중 다른 게 있으면 바로 말할게요/알림/speech)
+    swap12: Its first cycle shows a stable pressure and heart rate. | Got it — I'll set the monitor to cycle every five minutes. | I'll compare each later reading with that first one. | If any of those differ from it, I'll tell you right away.
+    swap23: Got it — I'll set the monitor to cycle every five minutes. | I'll compare each later reading with that first one. | Its first cycle shows a stable pressure and heart rate. | If any of those differ from it, I'll tell you right away.
+    swap34: Got it — I'll set the monitor to cycle every five minutes. | Its first cycle shows a stable pressure and heart rate. | If any of those differ from it, I'll tell you right away. | I'll compare each later reading with that first one.
+
+######## S4 통증·오심 초기 사정 | role=patient persona=Emma Wallace/43y / Female/pain acuity=routine
+   tagline: I'm hurting a lot and I feel really nauseous — I might be sick. | brief: 회복 초기 환자의 통증과 오심을 사정하세요.
+   keyPhrases: ['On a scale of zero to ten, how bad is your pain?', 'I can give you something for the nausea right now.', "Let me know if it gets worse and I'll help."]
+[4.0] On a scale of zero to ten, how bad is your pain?  || 0부터 10까지 중에 통증이 얼마나 심하세요? (20)  tag=통증 점수 icon=chartup
+     D1: 0부터 10까지 눈금에서 통증을 짚어 보실래요? (21)
+     D2: 0부터 10까지 숫자의 뜻을 알려 드릴까요? (19)
+     why: 0~10의 기준을 먼저 주면 환자가 자기 통증을 숫자로 말하기 쉬워요.
+     B  On a scale of zero to ten, how bad is your [fever]?
+     B* On a scale of zero to ten, how bad is your [pain]?
+     B  On a scale of zero to ten, how bad is your [thirst]?
+     B  On a scale of zero to ten, how bad is your [cough]?
+     chunks: On a scale / of zero to ten / , how bad / is your pain / ?   decoy=<how soon>
+       ~0: HOW SOON of zero to ten , how bad is your pain ?
+       ~1: On a scale HOW SOON , how bad is your pain ?
+       ~2: On a scale of zero to ten HOW SOON is your pain ?
+       ~3: On a scale of zero to ten , how bad HOW SOON ?
+[4.1] I can give you something for the nausea right now.  || 메스꺼움에 지금 바로 약을 드릴 수 있어요. (18)  tag=오심 처치 icon=pill
+     D1: 메스꺼움이 언제부터인지 여쭤볼게요. (17)
+     D2: 메스꺼움에 대비해 봉투를 지금 드릴게요. (18)
+     why: 약 선택과 투여는 오더를 따르는 일이라, 환자에게는 확인 뒤 도와드리겠다고 해요.
+     B  I can give you something for the [itching] right now.
+     B* I can give you something for the [nausea] right now.
+     B  I can give you something for the [cough] right now.
+     B  I can give you something for the [dryness] right now.
+     chunks: I can give you / something / for the nausea / right now / .   decoy=<for the dry lips>
+       ~0: FOR THE DRY LIPS something for the nausea right now .
+       ~1: I can give you FOR THE DRY LIPS for the nausea right now .
+       ~2: I can give you something FOR THE DRY LIPS right now .
+       ~3: I can give you something for the nausea FOR THE DRY LIPS .
+[4.2] Let me know if it gets worse and I'll help.  || 더 심해지면 알려 주세요, 도와드릴게요. (18)  tag=악화 알림 icon=pager
+     D1: 더 심해지는 때가 언제인지 여쭤볼게요. (17)
+     D2: 더 심해지지 않게 자세를 바꿔 드릴게요. (17)
+     why: "and I'll help"를 덧붙이면 말해도 도움을 받는다는 걸 알아 말하기 쉬워져요.
+     B  Let me know if it gets [quiet] and I'll help.
+     B  Let me know if it gets [bright] and I'll help.
+     B  Let me know if it gets [early] and I'll help.
+     B* Let me know if it gets [worse] and I'll help.
+     chunks: Let me / know if it / gets worse / and I'll help / .   decoy=<feels warm>
+       ~0: FEELS WARM know if it gets worse and I'll help .
+       ~1: Let me FEELS WARM gets worse and I'll help .
+       ~2: Let me know if it FEELS WARM and I'll help .
+       ~3: Let me know if it gets worse FEELS WARM .
+[4.3] Can you point to where it hurts most?  || 어디가 가장 아픈지 짚어 주시겠어요? (16)  tag=통증 위치 icon=magnify
+     D1: 아픈 곳에 손을 대 봐도 될까요? (13)
+     D2: 아픈 곳을 말로 알려 주시겠어요? (14)
+     why: "point to"는 말하기 힘든 환자가 손으로 답할 수 있게 해 줘요.
+     B  Can you point to where it [sweats] most?
+     B* Can you point to where it [hurts] most?
+     B  Can you point to where it [tingles] most?
+     B  Can you point to where it [itches] most?
+     chunks: Can you point / to where / it hurts most / ?   decoy=<where you sleep>
+       ~0: WHERE YOU SLEEP to where it hurts most ?
+       ~1: Can you point WHERE YOU SLEEP it hurts most ?
+       ~2: Can you point to where WHERE YOU SLEEP ?
+[4.4] I'll get you medicine for the nausea now.  || 메스꺼움에 지금 약을 갖다 드릴게요. (16)  tag=약 전달 icon=run
+     D1: 메스꺼움 약 처방을 확인할게요. (14)
+     D2: 메스꺼우니 지금 고개를 돌려 드릴게요. (17)
+     why: 약은 오더를 확인한 뒤 가져오는 일이에요. 무엇을 언제 할지 말해 두면 환자가 기다릴 수 있어요.
+     B* I'll get you [medicine] for the nausea now.
+     B  I'll get you [pillows] for the nausea now.
+     B  I'll get you [tissues] for the nausea now.
+     B  I'll get you [slippers] for the nausea now.
+     chunks: I'll get you / medicine / for the nausea / now / .   decoy=<for the dry mouth>
+       ~0: FOR THE DRY MOUTH medicine for the nausea now .
+       ~1: I'll get you FOR THE DRY MOUTH for the nausea now .
+       ~2: I'll get you medicine FOR THE DRY MOUTH now .
+       ~3: I'll get you medicine for the nausea FOR THE DRY MOUTH .
+  ORDER ko=통증·오심 첫 대응 순서 | tag=None | why=토할 수 있어 먼저 옆으로 눕히고, 위치와 점수를 물은 뒤 약을 알아봐요.
+    1. You feel sick, so let's turn you onto your side first.  (메스꺼우니 먼저 옆으로 돌려 드릴게요/자세/bandage)
+    2. Now that you're on your side, where does it hurt most?  (옆으로 누운 지금, 어디가 제일 아파요?/위치/magnify)
+    3. How bad is that spot, from zero to ten?  (그 부위는 0에서 10 중 몇이에요?/점수/chartup)
+    4. I'll pass that number along and ask about medicine for both.  (그 점수를 전하고 둘 다 약을 알아볼게요/보고/pill)
+    swap12: Now that you're on your side, where does it hurt most? | You feel sick, so let's turn you onto your side first. | How bad is that spot, from zero to ten? | I'll pass that number along and ask about medicine for both.
+    swap23: You feel sick, so let's turn you onto your side first. | How bad is that spot, from zero to ten? | Now that you're on your side, where does it hurt most? | I'll pass that number along and ask about medicine for both.
+    swap34: You feel sick, so let's turn you onto your side first. | Now that you're on your side, where does it hurt most? | I'll pass that number along and ask about medicine for both. | How bad is that spot, from zero to ten?
+
+######## S5 지남력 확인 | role=patient persona=Arthur Payne/74y / Male/worried acuity=routine
+   tagline: Wait... is the surgery over? What day is it? | brief: 회복 중 환자의 지남력을 확인하고 안심시키세요.
+   keyPhrases: ['Your surgery is all done and it went well.', "You're in the recovery room — it's Thursday afternoon.", "It's normal to feel foggy as the anesthesia wears off."]
+[5.0] Your surgery is all done and it went well.  || 수술은 다 끝났고 잘 되었어요. (13)  tag=수술 종료 icon=check
+     D1: 수술 부위는 이따 볼게요. (11)
+     D2: 수술 뒤라 여기서 지켜봐요. (12)
+     why: "all done"을 먼저 말하면 끝났는지부터 궁금한 환자에게 바로 답이 돼요.
+     B  Your [visit] is all done and it went well.
+     B* Your [surgery] is all done and it went well.
+     B  Your [meal] is all done and it went well.
+     B  Your [scan] is all done and it went well.
+     chunks: Your surgery / is all done / and it / went well / .   decoy=<is on the whiteboard>
+       ~0: IS ON THE WHITEBOARD is all done and it went well .
+       ~1: Your surgery IS ON THE WHITEBOARD and it went well .
+       ~2: Your surgery is all done IS ON THE WHITEBOARD went well .
+       ~3: Your surgery is all done and it IS ON THE WHITEBOARD .
+[5.1] You're in the recovery room — it's Thursday afternoon.  || 회복실에 계시고, 지금은 목요일 오후예요. (19)  tag=장소·시간 icon=calendar
+     D1: 지금 계신 곳은 이따 다시 여쭤볼게요. (16)
+     D2: 지금 계신 곳과 요일을 말씀해 보세요. (16)
+     why: 장소와 요일을 함께 말하면 흐릿한 시간 감각을 잡아 줘요.
+     B  You're in the recovery room — it's Thursday [morning].
+     B* You're in the recovery room — it's Thursday [afternoon].
+     B  You're in the recovery room — it's Thursday [evening].
+     B  You're in the recovery room — it's Thursday [night].
+     chunks: You're in / the recovery room / — it's Thursday / afternoon / .   decoy=<the other bay>
+       ~0: THE OTHER BAY the recovery room — it's Thursday afternoon .
+       ~1: You're in THE OTHER BAY — it's Thursday afternoon .
+       ~2: You're in the recovery room THE OTHER BAY afternoon .
+       ~3: You're in the recovery room — it's Thursday THE OTHER BAY .
+[5.2] It's normal to feel foggy as the anesthesia wears off.  || 마취가 풀리면서 몽롱한 건 정상이에요. (17)  tag=몽롱함 설명 icon=bulb
+     D1: 마취가 풀리면서 몸이 떨리기도 하죠. (16)
+     D2: 수술 뒤에는 목이 마르기도 하죠. (14)
+     why: 이유를 붙여 말하면 몽롱한 느낌이 덜 두렵게 들려요. 지남력은 계속 확인해요.
+     B  It's normal to feel [itchy] as the anesthesia wears off.
+     B* It's normal to feel [foggy] as the anesthesia wears off.
+     B  It's normal to feel [thirsty] as the anesthesia wears off.
+     B  It's normal to feel [sore] as the anesthesia wears off.
+     chunks: It's normal / to feel foggy / as the anesthesia / wears off / .   decoy=<as the tubing bends>
+       ~0: AS THE TUBING BENDS to feel foggy as the anesthesia wears off .
+       ~1: It's normal AS THE TUBING BENDS as the anesthesia wears off .
+       ~2: It's normal to feel foggy AS THE TUBING BENDS wears off .
+       ~3: It's normal to feel foggy as the anesthesia AS THE TUBING BENDS .
+[5.3] It's normal to feel confused right after surgery.  || 수술 직후에 혼란스러운 건 정상이에요. (17)  tag=혼란 안심 icon=faceWorried
+     D1: 수술 직후에는 지남력을 자주 봐요. (15)
+     D2: 수술 직후에 혼란스러우면 말씀해 주세요. (18)
+     why: 혼란을 흔한 일로 말해 주되, 계속되는지는 따로 살펴야 해요.
+     B  It's normal to feel [hungry] right after surgery.
+     B  It's normal to feel [sweaty] right after surgery.
+     B* It's normal to feel [confused] right after surgery.
+     B  It's normal to feel [stiff] right after surgery.
+     chunks: It's normal / to feel confused / right after / surgery / .   decoy=<right after transfer>
+       ~0: RIGHT AFTER TRANSFER to feel confused right after surgery .
+       ~1: It's normal RIGHT AFTER TRANSFER right after surgery .
+       ~2: It's normal to feel confused RIGHT AFTER TRANSFER surgery .
+       ~3: It's normal to feel confused right after RIGHT AFTER TRANSFER .
+[5.4] I'll remind you where you are as often as you need.  || 필요하신 만큼 자주 어디 계신지 알려 드릴게요. (20)  tag=재지남 약속 icon=redo
+     D1: 잘 보이는 곳에 지금 장소를 적어 둘게요. (17)
+     D2: 필요하신 만큼 자주 어디 계신지 여쭤볼게요. (19)
+     why: "as often as you need"로 몇 번 물어도 괜찮다고 알려 줘요.
+     B* I'll [remind] you where you are as often as you need.
+     B  I'll [charge] you where you are as often as you need.
+     B  I'll [weigh] you where you are as often as you need.
+     B  I'll [bathe] you where you are as often as you need.
+     chunks: I'll remind you / where you are / as often as / you need / .   decoy=<what you brought>
+       ~0: WHAT YOU BROUGHT where you are as often as you need .
+       ~1: I'll remind you WHAT YOU BROUGHT as often as you need .
+       ~2: I'll remind you where you are WHAT YOU BROUGHT you need .
+       ~3: I'll remind you where you are as often as WHAT YOU BROUGHT .
+  ORDER ko=혼란스러운 환자 재지남 순서 | tag=None | why=물은 것에 먼저 답하고, 장소와 상태를 알려 안심시킨 뒤 언제든 다시 묻도록 해요.
+    1. Yes, your surgery is done, and it's Thursday afternoon.  (네, 수술은 끝났고 목요일 오후예요/답/calendar)
+    2. You're waking up in the recovery room after that surgery.  (그 수술 뒤 회복실에서 깨어나고 계세요/장소/hospital)
+    3. As your anesthesia wears off there, feeling foggy can be normal.  (거기서 마취가 풀리는 동안 몽롱할 수 있어요/설명/bulb)
+    4. So whenever that fog hides where you are, just ask me.  (몽롱해서 헷갈리면 언제든 물어보세요/약속/redo)
+    swap12: You're waking up in the recovery room after that surgery. | Yes, your surgery is done, and it's Thursday afternoon. | As your anesthesia wears off there, feeling foggy can be normal. | So whenever that fog hides where you are, just ask me.
+    swap23: Yes, your surgery is done, and it's Thursday afternoon. | As your anesthesia wears off there, feeling foggy can be normal. | You're waking up in the recovery room after that surgery. | So whenever that fog hides where you are, just ask me.
+    swap34: Yes, your surgery is done, and it's Thursday afternoon. | You're waking up in the recovery room after that surgery. | So whenever that fog hides where you are, just ask me. | As your anesthesia wears off there, feeling foggy can be normal.
+
+######## S6 호흡 억제 감시 | role=colleague persona=Chris Doyle/PACU RN / Male/worried acuity=urgent
+   tagline: His respiratory rate's down to eight and shallow — I think the opioids are depressing his breathing. | brief: 회복 중 호흡 억제를 감시하고 조기에 중재하세요.
+   keyPhrases: ['His respiratory rate is dropping — now eight.', "Let's stimulate him and encourage deep breaths.", "I'll have naloxone ready if it worsens."]
+[6.0] His respiratory rate is dropping — now eight.  || 호흡수가 떨어지고 있어요 — 지금 여덟이에요. (20)  tag=호흡수 보고 icon=siren
+     D1: 마약성 진통제는 숨을 느리게 만들어요. (17)
+     D2: 호흡수 여덟은 어른에게 너무 느린 편이에요. (19)
+     why: 수치와 방향("dropping")을 함께 말해야 급한 정도가 전해져요.
+     B  His respiratory [history] is dropping — now eight.
+     B* His respiratory [rate] is dropping — now eight.
+     B  His respiratory [therapist] is dropping — now eight.
+     B  His respiratory [mask] is dropping — now eight.
+     chunks: His respiratory rate / is dropping / — now eight / .   decoy=<— now louder>
+       ~0: — NOW LOUDER is dropping — now eight .
+       ~1: His respiratory rate — NOW LOUDER — now eight .
+       ~2: His respiratory rate is dropping — NOW LOUDER .
+[6.1] Let's stimulate him and encourage deep breaths.  || 자극을 주고 깊게 숨쉬도록 격려합시다. (17)  tag=자극·심호흡 icon=speech
+     D1: 깊은 숨을 쉬기 좋게 베개를 고칩시다. (16)
+     D2: 상체를 조금 세우고 베개를 받칩시다. (16)
+     why: "Let's"로 동료와 함께 바로 움직이자고 제안해요.
+     B* Let's [stimulate] him and encourage deep breaths.
+     B  Let's [weigh] him and encourage deep breaths.
+     B  Let's [bathe] him and encourage deep breaths.
+     B  Let's [photograph] him and encourage deep breaths.
+     chunks: Let's stimulate him / and encourage / deep breaths / .   decoy=<and lower>
+       ~0: AND LOWER and encourage deep breaths .
+       ~1: Let's stimulate him AND LOWER deep breaths .
+       ~2: Let's stimulate him and encourage AND LOWER .
+[6.2] I'll have naloxone ready if it worsens.  || 악화되면 대비해 날록손을 준비해 둘게요. (18)  tag=길항제 대기 icon=pill
+     D1: 날록손은 마약성 진통제의 작용을 되돌려요. (19)
+     D2: 날록손의 효과는 그리 오래 가지 않아요. (17)
+     why: 날록손을 쓸지와 용량은 의사의 결정이에요. 호흡이 억제되면 도움 요청을 미루지 않아요.
+     B  I'll have naloxone ready if it [improves].
+     B  I'll have naloxone ready if it [settles].
+     B* I'll have naloxone ready if it [worsens].
+     B  I'll have naloxone ready if it [resolves].
+     chunks: I'll have naloxone / ready / if it worsens / .   decoy=<if he talks>
+       ~0: IF HE TALKS ready if it worsens .
+       ~1: I'll have naloxone IF HE TALKS if it worsens .
+       ~2: I'll have naloxone ready IF HE TALKS .
+[6.3] Let's give him a moment and reassess his breathing.  || 잠시 지켜본 뒤 호흡을 다시 사정합시다. (17)  tag=재사정 icon=redo
+     D1: 잠시 뒤를 위해 청진기를 챙깁시다. (15)
+     D2: 잠시 그의 머리 자세를 바로잡읍시다. (16)
+     why: 지켜보는 동안에도 호흡은 계속 보고, 나빠지면 기다리지 않고 알려요.
+     B* Let's give him a moment and [reassess] his breathing.
+     B  Let's give him a moment and [reorder] his breathing.
+     B  Let's give him a moment and [repeat] his breathing.
+     B  Let's give him a moment and [record] his breathing.
+     chunks: Let's give him / a moment / and reassess / his breathing / .   decoy=<his feet>
+       ~0: HIS FEET a moment and reassess his breathing .
+       ~1: Let's give him HIS FEET and reassess his breathing .
+       ~2: Let's give him a moment HIS FEET his breathing .
+       ~3: Let's give him a moment and reassess HIS FEET .
+[6.4] Call me right away if his rate drops below eight.  || 수치가 여덟 아래로 떨어지면 바로 불러 주세요. (20)  tag=즉시 호출 icon=pager
+     D1: 수치가 여덟 아래인지 함께 봐 주세요. (16)
+     D2: 수치를 불러 드리니 곁에 계셔 주세요. (16)
+     why: 기준 수치를 먼저 정해 두는 말이지만, 이미 낮으면 바로 불러요.
+     B* Call me right away if his [rate] drops below eight.
+     B  Call me right away if his [glucose] drops below eight.
+     B  Call me right away if his [volume] drops below eight.
+     B  Call me right away if his [dose] drops below eight.
+     chunks: Call me right away / if his rate / drops below / eight / .   decoy=<drops the cuff>
+       ~0: DROPS THE CUFF if his rate drops below eight .
+       ~1: Call me right away DROPS THE CUFF drops below eight .
+       ~2: Call me right away if his rate DROPS THE CUFF eight .
+       ~3: Call me right away if his rate drops below DROPS THE CUFF .
+  ORDER ko=호흡 억제 대응 순서 | tag=None | why=도움을 먼저 부르고, 자극해 숨을 쉬게 하고, 기도를 열고, 계속 세어 알려요.
+    1. I see it too — I'm calling anesthesia right now.  (저도 보여요, 지금 마취과를 부를게요/호출/pager)
+    2. While they're coming, let's stimulate him and coach deep breaths.  (오시는 동안 깨우고 깊은 숨을 유도해요/자극/speech)
+    3. As we coach those breaths, I'll hold a chin lift.  (호흡을 유도하며 제가 턱을 들게요/기도/bandage)
+    4. With that airway held, I'll keep counting his rate aloud.  (기도를 잡은 채 호흡수를 계속 셀게요/감시/monitor)
+    swap12: While they're coming, let's stimulate him and coach deep breaths. | I see it too — I'm calling anesthesia right now. | As we coach those breaths, I'll hold a chin lift. | With that airway held, I'll keep counting his rate aloud.
+    swap23: I see it too — I'm calling anesthesia right now. | As we coach those breaths, I'll hold a chin lift. | While they're coming, let's stimulate him and coach deep breaths. | With that airway held, I'll keep counting his rate aloud.
+    swap34: I see it too — I'm calling anesthesia right now. | While they're coming, let's stimulate him and coach deep breaths. | With that airway held, I'll keep counting his rate aloud. | As we coach those breaths, I'll hold a chin lift.
+
+######## S7 잔류 근이완 감시 | role=colleague persona=Alicia Green/PACU RN / Female/worried acuity=urgent
+   tagline: Her grip's weak and she can't lift her head — I'm worried about residual neuromuscular blockade. | brief: 회복 중 잔류 근이완 여부를 감시하고 보고하세요.
+   keyPhrases: ['Her grip strength is weak and head lift is poor.', 'This may be residual neuromuscular blockade.', "Let's notify anesthesia and monitor her closely."]
+[7.0] Her grip strength is weak and head lift is poor.  || 쥐는 힘이 약하고 머리 들기도 좋지 않아요. (18)  tag=근력 보고 icon=stetho
+     D1: 근이완이 남으면 손힘도 약해지곤 하죠. (17)
+     D2: 머리 들기는 근력 회복을 보는 검사예요. (17)
+     why: 쥐는 힘과 머리 들기를 나란히 말해야 근력 소견이 한 번에 전해져요.
+     B* Her grip strength is [weak] and head lift is poor.
+     B  Her grip strength is [sore] and head lift is poor.
+     B  Her grip strength is [cold] and head lift is poor.
+     B  Her grip strength is [sweaty] and head lift is poor.
+     chunks: Her grip strength / is weak / and head lift / is poor / .   decoy=<and leg lift>
+       ~0: AND LEG LIFT is weak and head lift is poor .
+       ~1: Her grip strength AND LEG LIFT and head lift is poor .
+       ~2: Her grip strength is weak AND LEG LIFT is poor .
+       ~3: Her grip strength is weak and head lift AND LEG LIFT .
+[7.1] This may be residual neuromuscular blockade.  || 잔류 신경근 차단일 수 있어요. (13)  tag=가능성 제시 icon=bulb
+     D1: 신경근 차단인지 검사해요. (12)
+     D2: 차단이 남으면 숨도 약해져요. (13)
+     why: "may be"는 진단을 단정하지 않고 가능성을 마취과에 넘기는 말이에요.
+     B  This may be [temporary] neuromuscular blockade.
+     B  This may be [complete] neuromuscular blockade.
+     B* This may be [residual] neuromuscular blockade.
+     B  This may be [local] neuromuscular blockade.
+     chunks: This may be / residual neuromuscular / blockade / .   decoy=<a muscle cramp>
+       ~0: A MUSCLE CRAMP residual neuromuscular blockade .
+       ~1: This may be A MUSCLE CRAMP blockade .
+       ~2: This may be residual neuromuscular A MUSCLE CRAMP .
+[7.2] Let's notify anesthesia and monitor her closely.  || 마취팀에 알리고 면밀히 관찰합시다. (16)  tag=마취과 알림 icon=pager
+     D1: 마취팀이 올 때까지 호흡을 살핍시다. (16)
+     D2: 마취팀에 알릴 때 호흡음도 전합시다. (16)
+     why: 알리는 일과 지켜보는 일을 함께 말해 환자가 비지 않게 해요.
+     B  Let's notify anesthesia and [weigh] her closely.
+     B  Let's notify anesthesia and [bathe] her closely.
+     B* Let's notify anesthesia and [monitor] her closely.
+     B  Let's notify anesthesia and [feed] her closely.
+     chunks: Let's notify anesthesia / and monitor her / closely / .   decoy=<and update her>
+       ~0: AND UPDATE HER and monitor her closely .
+       ~1: Let's notify anesthesia AND UPDATE HER closely .
+       ~2: Let's notify anesthesia and monitor her AND UPDATE HER .
+[7.3] Can you squeeze my hand and lift your head for me?  || 제 손을 쥐고 머리를 들어 보시겠어요? (16)  tag=근력 검사 icon=handshake2
+     D1: 제 손을 쥐고 머리 드는 게 힘드세요? (15)
+     D2: 머리를 들 때 어지러우면 말씀해 주시겠어요? (19)
+     why: 두 동작을 한 번에 부탁하면 손과 목의 근력을 함께 볼 수 있어요.
+     B* Can you squeeze my hand and lift your [head] for me?
+     B  Can you squeeze my hand and lift your [knee] for me?
+     B  Can you squeeze my hand and lift your [foot] for me?
+     B  Can you squeeze my hand and lift your [elbow] for me?
+     chunks: Can you squeeze / my hand / and lift / your head / for me / ?   decoy=<and lift your leg>
+       ~0: AND LIFT YOUR LEG my hand and lift your head for me ?
+       ~1: Can you squeeze AND LIFT YOUR LEG and lift your head for me ?
+       ~2: Can you squeeze my hand AND LIFT YOUR LEG your head for me ?
+       ~3: Can you squeeze my hand and lift AND LIFT YOUR LEG for me ?
+       ~4: Can you squeeze my hand and lift your head AND LIFT YOUR LEG ?
+[7.4] I'll keep monitoring her strength until it returns.  || 힘이 돌아올 때까지 계속 관찰할게요. (16)  tag=지속 관찰 icon=magnify
+     D1: 힘이 돌아오는지 가끔 쥐게 할게요. (15)
+     D2: 힘이 돌아오는 정도를 적어 둘게요. (15)
+     why: "until it returns"로 언제까지 볼지 정해 두면 감시가 끊기지 않아요.
+     B  I'll keep monitoring her [weight] until it returns.
+     B  I'll keep monitoring her [appetite] until it returns.
+     B  I'll keep monitoring her [vision] until it returns.
+     B* I'll keep monitoring her [strength] until it returns.
+     chunks: I'll keep monitoring / her strength / until it returns / .   decoy=<until it beeps>
+       ~0: UNTIL IT BEEPS her strength until it returns .
+       ~1: I'll keep monitoring UNTIL IT BEEPS until it returns .
+       ~2: I'll keep monitoring her strength UNTIL IT BEEPS .
+  ORDER ko=잔류 근이완 보고 순서 | tag=None | why=걱정에 동의하고 바로 알린 뒤, 호흡을 보고 힘의 회복을 이어서 지켜봐요.
+    1. I'm worried too, so I'm notifying anesthesia about that weakness.  (저도 걱정돼요, 마취팀에 알릴게요/알림/pager)
+    2. While they're on the way, I'll check her breathing and saturation.  (오는 동안 호흡과 산소포화도를 볼게요/사정/stetho)
+    3. With those checked, I'll test her grip and head lift again.  (그 확인 뒤 악력과 머리 들기를 다시 볼게요/재검/handshake2)
+    4. I'll report all of that to anesthesia when they arrive.  (오시면 그 모두를 전할게요/보고/speech)
+    swap12: While they're on the way, I'll check her breathing and saturation. | I'm worried too, so I'm notifying anesthesia about that weakness. | With those checked, I'll test her grip and head lift again. | I'll report all of that to anesthesia when they arrive.
+    swap23: I'm worried too, so I'm notifying anesthesia about that weakness. | With those checked, I'll test her grip and head lift again. | While they're on the way, I'll check her breathing and saturation. | I'll report all of that to anesthesia when they arrive.
+    swap34: I'm worried too, so I'm notifying anesthesia about that weakness. | While they're on the way, I'll check her breathing and saturation. | I'll report all of that to anesthesia when they arrive. | With those checked, I'll test her grip and head lift again.
+
+######## S8 shivering 대응 | role=patient persona=Diane Cooper/53y / Female/pain acuity=routine
+   tagline: I'm freezing — I can't stop shaking, it's awful. | brief: 회복 중 shivering을 보이는 환자를 가온하고 중재하세요.
+   keyPhrases: ["I'm bringing you warm blankets right now.", 'The shivering is common as you wake up.', 'I can give you medication to help it settle.']
+[8.0] I'm bringing you warm blankets right now.  || 지금 바로 따뜻한 담요를 갖다 드릴게요. (17)  tag=가온 제공 icon=fire
+     D1: 따뜻한 담요는 떨림을 덜어 주는 법이에요. (18)
+     D2: 지금 젖은 시트를 걷어 드릴게요. (14)
+     why: "right now"로 바로 움직인다고 알리면 추위를 참는 시간이 덜 길게 느껴져요.
+     B  I'm bringing you warm [towels] right now.
+     B* I'm bringing you warm [blankets] right now.
+     B  I'm bringing you warm [gowns] right now.
+     B  I'm bringing you warm [socks] right now.
+     chunks: I'm bringing you / warm blankets / right now / .   decoy=<extra towels>
+       ~0: EXTRA TOWELS warm blankets right now .
+       ~1: I'm bringing you EXTRA TOWELS right now .
+       ~2: I'm bringing you warm blankets EXTRA TOWELS .
+[8.1] The shivering is common as you wake up.  || 깨어나면서 떨리는 건 흔한 일이에요. (16)  tag=떨림 설명 icon=bulb
+     D1: 떨림은 열을 내려는 반응이에요. (14)
+     D2: 깨어날 때에는 체온도 같이 재요. (14)
+     why: 흔한 일이라고 말해 주되 체온은 따로 확인해야 해요.
+     B* The shivering is [common] as you wake up.
+     B  The shivering is [rare] as you wake up.
+     B  The shivering is [serious] as you wake up.
+     B  The shivering is [painful] as you wake up.
+     chunks: The shivering / is common / as you / wake up / .   decoy=<as you sit up>
+       ~0: AS YOU SIT UP is common as you wake up .
+       ~1: The shivering AS YOU SIT UP as you wake up .
+       ~2: The shivering is common AS YOU SIT UP wake up .
+       ~3: The shivering is common as you AS YOU SIT UP .
+[8.2] I can give you medication to help it settle.  || 가라앉게 도와줄 약을 드릴 수 있어요. (16)  tag=약 선택지 icon=pill
+     D1: 떨림에 쓸 약이 있는지 물어볼게요. (15)
+     D2: 약을 써도 되는지 마취과에 물을게요. (16)
+     why: 떨림에 약을 쓸지는 오더를 따르는 일이라, 환자에게는 확인하겠다고 말해요.
+     B  I can give you medication to help it [spread].
+     B  I can give you medication to help it [start].
+     B* I can give you medication to help it [settle].
+     B  I can give you medication to help it [double].
+     chunks: I can give you / medication / to help it / settle / .   decoy=<to help it spread>
+       ~0: TO HELP IT SPREAD medication to help it settle .
+       ~1: I can give you TO HELP IT SPREAD to help it settle .
+       ~2: I can give you medication TO HELP IT SPREAD settle .
+       ~3: I can give you medication to help it TO HELP IT SPREAD .
+[8.3] I know it's uncomfortable, but the shivering will pass.  || 불편하신 거 알아요, 하지만 떨림은 지나갈 거예요. (22)  tag=공감 안심 icon=handshake2
+     D1: 불편하시죠, 떨림은 추위 때문일지도 몰라요. (20)
+     D2: 불편하신 거 알아요, 어느 쪽이 제일 떨리는지 볼게요. (23)
+     why: 불편을 먼저 인정하고 나서 전망을 말해야 빈말로 들리지 않아요.
+     B  I know it's [embarrassing], but the shivering will pass.
+     B* I know it's [uncomfortable], but the shivering will pass.
+     B  I know it's [convenient], but the shivering will pass.
+     B  I know it's [entertaining], but the shivering will pass.
+     chunks: I know / it's uncomfortable / , but the shivering / will pass / .   decoy=<but the monitor>
+       ~0: BUT THE MONITOR it's uncomfortable , but the shivering will pass .
+       ~1: I know BUT THE MONITOR , but the shivering will pass .
+       ~2: I know it's uncomfortable BUT THE MONITOR will pass .
+       ~3: I know it's uncomfortable , but the shivering BUT THE MONITOR .
+[8.4] Let's warm you up and check your temperature.  || 몸을 데우고 체온을 확인합시다. (14)  tag=가온·체온 icon=monitor
+     D1: 몸을 데울 담요를 꺼내 옵시다. (13)
+     D2: 몸을 데우기 전에 시트를 걷읍시다. (15)
+     why: 가온과 체온 확인을 함께 말해야 효과를 수치로 볼 수 있어요.
+     B* Let's warm you up and check your [temperature].
+     B  Let's warm you up and check your [prescription].
+     B  Let's warm you up and check your [handwriting].
+     B  Let's warm you up and check your [appointment].
+     chunks: Let's warm you up / and check / your temperature / .   decoy=<your bed height>
+       ~0: YOUR BED HEIGHT and check your temperature .
+       ~1: Let's warm you up YOUR BED HEIGHT your temperature .
+       ~2: Let's warm you up and check YOUR BED HEIGHT .
+  ORDER ko=떨림 환자 대응 순서 | tag=None | why=먼저 따뜻하게 하고 체온을 잰 뒤, 결과를 전하고 약을 알아봐요.
+    1. I can see you're freezing, so here's a warm blanket.  (많이 추우시죠, 따뜻한 담요예요/가온/fire)
+    2. With that on, I'll check your temperature.  (덮은 채로 체온을 잴게요/측정/monitor)
+    3. I'll share that number with anesthesia and mention the shaking.  (그 수치와 떨림을 마취과에 전할게요/보고/pager)
+    4. If they order medicine after hearing that, I'll bring it.  (들은 뒤 처방이 나면 약을 가져올게요/후속/pill)
+    swap12: With that on, I'll check your temperature. | I can see you're freezing, so here's a warm blanket. | I'll share that number with anesthesia and mention the shaking. | If they order medicine after hearing that, I'll bring it.
+    swap23: I can see you're freezing, so here's a warm blanket. | I'll share that number with anesthesia and mention the shaking. | With that on, I'll check your temperature. | If they order medicine after hearing that, I'll bring it.
+    swap34: I can see you're freezing, so here's a warm blanket. | With that on, I'll check your temperature. | If they order medicine after hearing that, I'll bring it. | I'll share that number with anesthesia and mention the shaking.
+
+######## S9 기도 폐쇄 조기 인지 | role=colleague persona=Marcus Reed/PACU RN / Male/worried acuity=urgent
+   tagline: I'm hearing snoring respirations — his airway's starting to obstruct, let's reposition now. | brief: 회복 중 기도 폐쇄를 조기에 인지하고 개방하세요.
+   keyPhrases: ['I hear snoring — his airway is partially obstructed.', "Let's do a jaw thrust and reposition his head.", 'Get an oral airway ready if needed.']
+[9.0] I hear snoring — his airway is partially obstructed.  || 코골이가 들려요 — 기도가 부분적으로 막혔어요. (21)  tag=폐쇄 인지 icon=siren
+     D1: 코골이가 커져요 — 기도 쪽을 보고 있어요. (18)
+     D2: 코골이는 혀가 뒤로 처지면 생기곤 하죠. (17)
+     why: 들은 소리와 판단을 이어 말하면 왜 지금 움직여야 하는지 전해져요.
+     B* I hear [snoring] — his airway is partially obstructed.
+     B  I hear [coughing] — his airway is partially obstructed.
+     B  I hear [sneezing] — his airway is partially obstructed.
+     B  I hear [humming] — his airway is partially obstructed.
+     chunks: I hear snoring / — his airway / is partially / obstructed / .   decoy=<— his stomach>
+       ~0: — HIS STOMACH — his airway is partially obstructed .
+       ~1: I hear snoring — HIS STOMACH is partially obstructed .
+       ~2: I hear snoring — his airway — HIS STOMACH obstructed .
+       ~3: I hear snoring — his airway is partially — HIS STOMACH .
+[9.1] Let's do a jaw thrust and reposition his head.  || 턱을 밀어 올리고 머리 자세를 바꿔 봅시다. (18)  tag=턱 밀기 icon=bandage
+     D1: 머리맡에 서서 손 위치를 잡읍시다. (15)
+     D2: 턱이 처지면 혀가 기도를 막는 걸 잊지 맙시다. (19)
+     why: 처치 이름을 그대로 불러 주면 함께 손을 맞춰 바로 할 수 있어요.
+     B  Let's do a [knee] thrust and reposition his head.
+     B* Let's do a [jaw] thrust and reposition his head.
+     B  Let's do a [hip] thrust and reposition his head.
+     B  Let's do a [toe] thrust and reposition his head.
+     chunks: Let's do / a jaw thrust / and reposition / his head / .   decoy=<a leg raise>
+       ~0: A LEG RAISE a jaw thrust and reposition his head .
+       ~1: Let's do A LEG RAISE and reposition his head .
+       ~2: Let's do a jaw thrust A LEG RAISE his head .
+       ~3: Let's do a jaw thrust and reposition A LEG RAISE .
+[9.2] Get an oral airway ready if needed.  || 필요하면 구강 기도기를 준비해 주세요. (17)  tag=기도기 준비 icon=gear
+     D1: 구강 기도기 쪽 서랍을 열어 두세요. (15)
+     D2: 필요한 구강 기도기 크기를 대 보세요. (16)
+     why: "if needed"는 쓸지 말지를 정하기 전에 손 닿는 곳에 두자는 뜻이에요.
+     B  Get an [ostomy] airway ready if needed.
+     B  Get an [ear] airway ready if needed.
+     B* Get an [oral] airway ready if needed.
+     B  Get an [eye] airway ready if needed.
+     chunks: Get an oral airway / ready / if needed / .   decoy=<a nasal cannula>
+       ~0: A NASAL CANNULA ready if needed .
+       ~1: Get an oral airway A NASAL CANNULA if needed .
+       ~2: Get an oral airway ready A NASAL CANNULA .
+[9.3] I can hear him snoring from the doorway.  || 문가에서도 코고는 소리가 들려요. (15)  tag=원거리 청취 icon=speaker
+     D1: 문가의 코골이가 지금은 거칠어요. (15)
+     D2: 코골이를 곁에서 다시 살필게요. (14)
+     why: 어디서 들렸는지 말하면 소리가 얼마나 큰지 알 수 있어요.
+     B  I can hear him snoring from the [pharmacy].
+     B  I can hear him snoring from the [stairwell].
+     B  I can hear him snoring from the [lobby].
+     B* I can hear him snoring from the [doorway].
+     chunks: I can hear him / snoring / from the doorway / .   decoy=<from the hallway>
+       ~0: FROM THE HALLWAY snoring from the doorway .
+       ~1: I can hear him FROM THE HALLWAY from the doorway .
+       ~2: I can hear him snoring FROM THE HALLWAY .
+[9.4] Let's call for help if the obstruction doesn't clear.  || 폐쇄가 풀리지 않으면 도움을 요청합시다. (18)  tag=도움 요청 icon=pager
+     D1: 이어진 폐쇄는 산소를 낮춘다는 데 유의합시다. (20)
+     D2: 도움을 요청할 버튼 위치를 봅시다. (15)
+     why: 폐쇄가 남으면 바로 도움을 부른다는 기준을 팀이 함께 알아 둬요.
+     B  Let's call for [linens] if the obstruction doesn't clear.
+     B  Let's call for [privacy] if the obstruction doesn't clear.
+     B  Let's call for [directions] if the obstruction doesn't clear.
+     B* Let's call for [help] if the obstruction doesn't clear.
+     chunks: Let's call / for help / if the obstruction / doesn't clear / .   decoy=<for a chair>
+       ~0: FOR A CHAIR for help if the obstruction doesn't clear .
+       ~1: Let's call FOR A CHAIR if the obstruction doesn't clear .
+       ~2: Let's call for help FOR A CHAIR doesn't clear .
+       ~3: Let's call for help if the obstruction FOR A CHAIR .
+  ORDER ko=코골이 기도 폐쇄 대응 순서 | tag=None | why=도움을 부르며 턱을 밀어 올리고, 공기 흐름을 듣고, 도착한 사람에게 전해요.
+    1. On it — I'm calling for help and doing a jaw thrust.  (네, 도움을 부르고 턱을 밀어 올릴게요/처치/siren)
+    2. While I hold that thrust, I'm listening for air movement.  (턱을 유지하며 공기 흐름을 들을게요/사정/stetho)
+    3. With that airflow in mind, I'll keep an oral airway handy.  (그 공기 흐름을 염두에 두고 기도기를 곁에 둘게요/대비/gear)
+    4. When help arrives, I'll report what I've heard and done.  (도움이 오면 들은 것과 한 것을 알릴게요/보고/speech)
+    swap12: While I hold that thrust, I'm listening for air movement. | On it — I'm calling for help and doing a jaw thrust. | With that airflow in mind, I'll keep an oral airway handy. | When help arrives, I'll report what I've heard and done.
+    swap23: On it — I'm calling for help and doing a jaw thrust. | With that airflow in mind, I'll keep an oral airway handy. | While I hold that thrust, I'm listening for air movement. | When help arrives, I'll report what I've heard and done.
+    swap34: On it — I'm calling for help and doing a jaw thrust. | While I hold that thrust, I'm listening for air movement. | When help arrives, I'll report what I've heard and done. | With that airflow in mind, I'll keep an oral airway handy.
+
+######## S10 저산소 조기 감시 | role=colleague persona=Holly Barnes/PACU RN / Female/worried acuity=urgent
+   tagline: Her sat's drifting down to 90 and she looks a little dusky — let's act before it drops further. | brief: 회복 중 저산소증을 조기에 감시하고 중재하세요.
+   keyPhrases: ['Her oxygen saturation is drifting down to 90.', "Let's increase her oxygen and stimulate her.", 'Encourage deep breaths and watch the trend.']
+[10.0] Her oxygen saturation is drifting down to 90.  || 산소포화도가 90까지 서서히 내려가고 있어요. (21)  tag=포화도 보고 icon=monitor
+     D1: 산소포화도 90은 정상보다 낮은 편이에요. (19)
+     D2: 산소포화도는 손끝에 끼운 센서로 재요. (17)
+     why: "drifting down"은 서서히 내려간다는 흐름까지 담은 말이에요.
+     B  Her oxygen [pressure] is drifting down to 90.
+     B* Her oxygen [saturation] is drifting down to 90.
+     B  Her oxygen [temperature] is drifting down to 90.
+     B  Her oxygen [count] is drifting down to 90.
+     chunks: Her oxygen saturation / is drifting down / to 90 / .   decoy=<on her arm>
+       ~0: ON HER ARM is drifting down to 90 .
+       ~1: Her oxygen saturation ON HER ARM to 90 .
+       ~2: Her oxygen saturation is drifting down ON HER ARM .
+[10.1] Let's increase her oxygen and stimulate her.  || 산소를 늘리고 자극을 줍시다. (13)  tag=산소·자극 icon=bulb
+     D1: 산소 부족은 안색에 드러남을 압시다. (16)
+     D2: 늘릴 산소 유량계를 찾읍시다. (13)
+     why: 산소 늘리기와 깨우기를 함께 말해 두 손이 동시에 움직여요.
+     B  Let's increase her [alarm] and stimulate her.
+     B* Let's increase her [oxygen] and stimulate her.
+     B  Let's increase her [monitor] and stimulate her.
+     B  Let's increase her [chart] and stimulate her.
+     chunks: Let's increase / her oxygen / and stimulate her / .   decoy=<and dim the screen>
+       ~0: AND DIM THE SCREEN her oxygen and stimulate her .
+       ~1: Let's increase AND DIM THE SCREEN and stimulate her .
+       ~2: Let's increase her oxygen AND DIM THE SCREEN .
+[10.2] Encourage deep breaths and watch the trend.  || 깊게 숨쉬도록 격려하고 추세를 지켜보세요. (19)  tag=추세 관찰 icon=chartup
+     D1: 깊게 숨쉬는 법을 천천히 보여 주세요. (16)
+     D2: 깊은 호흡은 폐를 펴는 데 도움이 돼요. (16)
+     why: "the trend"는 한 번의 값보다 방향을 보라는 말이에요.
+     B  Encourage deep breaths and watch the [clock].
+     B  Encourage deep breaths and watch the [pain].
+     B  Encourage deep breaths and watch the [drain].
+     B* Encourage deep breaths and watch the [trend].
+     chunks: Encourage deep breaths / and watch / the trend / .   decoy=<the clock>
+       ~0: THE CLOCK and watch the trend .
+       ~1: Encourage deep breaths THE CLOCK the trend .
+       ~2: Encourage deep breaths and watch THE CLOCK .
+[10.3] Her saturation was 96 just a few minutes ago.  || 몇 분 전만 해도 산소포화도가 96이었어요. (19)  tag=이전 수치 icon=redo
+     D1: 몇 분 전 산소포화도도 제가 재 뒀어요. (16)
+     D2: 산소포화도는 몇 분 사이에도 바뀌어요. (17)
+     why: 직전 값을 알려 주면 얼마나 빨리 바뀌었는지 판단할 수 있어요.
+     B  Her [elimination] was 96 just a few minutes ago.
+     B  Her [medication] was 96 just a few minutes ago.
+     B* Her [saturation] was 96 just a few minutes ago.
+     B  Her [hydration] was 96 just a few minutes ago.
+     chunks: Her saturation / was 96 / just a few / minutes ago / .   decoy=<was on the screen>
+       ~0: WAS ON THE SCREEN was 96 just a few minutes ago .
+       ~1: Her saturation WAS ON THE SCREEN just a few minutes ago .
+       ~2: Her saturation was 96 WAS ON THE SCREEN minutes ago .
+       ~3: Her saturation was 96 just a few WAS ON THE SCREEN .
+[10.4] Let's recheck the reading and stay close.  || 수치를 다시 확인하고 가까이 있읍시다. (17)  tag=재측정·곁 지키기 icon=magnify
+     D1: 수치를 다시 확인할 센서를 손에 듭시다. (17)
+     D2: 안색도 같이 살피고 옆에 섭시다. (14)
+     why: 수치를 의심해 다시 재면서도 환자 곁을 떠나지 않아요.
+     B* Let's recheck the [reading] and stay close.
+     B  Let's recheck the [wristband] and stay close.
+     B  Let's recheck the [armrest] and stay close.
+     B  Let's recheck the [label] and stay close.
+     chunks: Let's recheck / the reading / and stay close / .   decoy=<and stay seated>
+       ~0: AND STAY SEATED the reading and stay close .
+       ~1: Let's recheck AND STAY SEATED and stay close .
+       ~2: Let's recheck the reading AND STAY SEATED .
+  ORDER ko=산소포화도 하락 대응 순서 | tag=None | why=산소를 올리며 도움을 부르고, 자극하고 지켜본 결과를 전해요.
+    1. Agreed — I'm raising her oxygen and calling anesthesia.  (네, 산소를 올리고 마취과를 부를게요/처치/pager)
+    2. While they're coming, I'll stimulate her and coach deep breaths.  (오시는 동안 깨우고 깊은 숨을 유도할게요/자극/speech)
+    3. As she takes those breaths, I'll watch the saturation trend.  (그 호흡 동안 산소포화도 흐름을 볼게요/감시/chartup)
+    4. I'll report that trend to anesthesia at the bedside.  (그 흐름을 침상에서 전할게요/보고/monitor)
+    swap12: While they're coming, I'll stimulate her and coach deep breaths. | Agreed — I'm raising her oxygen and calling anesthesia. | As she takes those breaths, I'll watch the saturation trend. | I'll report that trend to anesthesia at the bedside.
+    swap23: Agreed — I'm raising her oxygen and calling anesthesia. | As she takes those breaths, I'll watch the saturation trend. | While they're coming, I'll stimulate her and coach deep breaths. | I'll report that trend to anesthesia at the bedside.
+    swap34: Agreed — I'm raising her oxygen and calling anesthesia. | While they're coming, I'll stimulate her and coach deep breaths. | I'll report that trend to anesthesia at the bedside. | As she takes those breaths, I'll watch the saturation trend.
+
+######## S11 서맥·저혈압 관찰 | role=colleague persona=Derek Shaw/PACU RN / Male/worried acuity=urgent
+   tagline: His heart rate's dropped to 48 and pressure's soft — let's watch his hemodynamics closely. | brief: 회복 중 서맥과 저혈압을 관찰하고 보고하세요.
+   keyPhrases: ['His heart rate is down to 48 and pressure is low.', "Let's recheck and look for a cause.", "I'll notify anesthesia if it doesn't improve."]
+[11.0] His heart rate is down to 48 and pressure is low.  || 심박수가 48까지 떨어졌고 혈압도 낮아요. (19)  tag=서맥·저혈압 icon=monitor
+     D1: 서맥은 약의 영향 때문에도 생기곤 해요. (17)
+     D2: 심박수가 낮으면 장기로 가는 피가 줄어요. (18)
+     why: 수치와 혈압 상태를 한 문장에 담으면 심박과 혈압이 함께 문제라는 게 전해져요.
+     B* His [heart] rate is down to 48 and pressure is low.
+     B  His [liver] rate is down to 48 and pressure is low.
+     B  His [urine] rate is down to 48 and pressure is low.
+     B  His [pain] rate is down to 48 and pressure is low.
+     chunks: His heart rate / is down to 48 / and pressure / is low / .   decoy=<is on the screen>
+       ~0: IS ON THE SCREEN is down to 48 and pressure is low .
+       ~1: His heart rate IS ON THE SCREEN and pressure is low .
+       ~2: His heart rate is down to 48 IS ON THE SCREEN is low .
+       ~3: His heart rate is down to 48 and pressure IS ON THE SCREEN .
+[11.1] Let's recheck and look for a cause.  || 다시 확인하고 원인을 찾아봅시다. (15)  tag=원인 탐색 icon=magnify
+     D1: 커프 위치를 다시 살펴봅시다. (13)
+     D2: 서맥을 만드는 약도 있음에 유의합시다. (17)
+     why: 다시 재서 맞는지 본 뒤 원인을 찾자는 순서예요.
+     B  Let's recheck and look for a [chart].
+     B  Let's recheck and look for a [chair].
+     B  Let's recheck and look for a [blanket].
+     B* Let's recheck and look for a [cause].
+     chunks: Let's recheck / and look / for a cause / .   decoy=<and relabel>
+       ~0: AND RELABEL and look for a cause .
+       ~1: Let's recheck AND RELABEL for a cause .
+       ~2: Let's recheck and look AND RELABEL .
+[11.2] I'll notify anesthesia if it doesn't improve.  || 나아지지 않으면 마취팀에 알릴게요. (16)  tag=마취과 알림 icon=pager
+     D1: 약 영향으로 심박수가 느려지는 일도 있죠. (18)
+     D2: 마취 뒤 혈압은 출혈로도 낮아져요. (15)
+     why: 이 말은 기다림의 조건이 되기 쉬워요. 낮은 혈압은 마취과와 기관 기준에 따라 바로 알려요.
+     B  I'll notify anesthesia if it doesn't [print].
+     B  I'll notify anesthesia if it doesn't [ring].
+     B  I'll notify anesthesia if it doesn't [expire].
+     B* I'll notify anesthesia if it doesn't [improve].
+     chunks: I'll notify anesthesia / if it doesn't / improve / .   decoy=<if it beeps>
+       ~0: IF IT BEEPS if it doesn't improve .
+       ~1: I'll notify anesthesia IF IT BEEPS improve .
+       ~2: I'll notify anesthesia if it doesn't IF IT BEEPS .
+[11.3] His pressure has been trending low for the last hour.  || 지난 한 시간 동안 혈압이 계속 낮았어요. (17)  tag=추세 보고 icon=chartup
+     D1: 지난 한 시간의 혈압 흐름을 말할게요. (16)
+     D2: 지난 한 시간 동안 혈압이 들쭉날쭉했어요. (18)
+     why: "for the last hour"로 일시적인 값이 아니라 흐름이라고 알려요.
+     B  His [appetite] has been trending low for the last hour.
+     B  His [weight] has been trending low for the last hour.
+     B  His [sodium] has been trending low for the last hour.
+     B* His [pressure] has been trending low for the last hour.
+     chunks: His pressure / has been / trending low / for the last hour / .   decoy=<for the last shift>
+       ~0: FOR THE LAST SHIFT has been trending low for the last hour .
+       ~1: His pressure FOR THE LAST SHIFT trending low for the last hour .
+       ~2: His pressure has been FOR THE LAST SHIFT for the last hour .
+       ~3: His pressure has been trending low FOR THE LAST SHIFT .
+[11.4] Let's find the cause before it gets worse.  || 더 나빠지기 전에 원인을 찾읍시다. (15)  tag=선제 대응 icon=run
+     D1: 원인이 하나가 아닐 수 있음에 유의합시다. (18)
+     D2: 원인을 찾으려면 수치를 모읍시다. (15)
+     why: "before it gets worse"가 지금 움직이는 이유를 말해 줘요.
+     B* Let's find the [cause] before it gets worse.
+     B  Let's find the [room] before it gets worse.
+     B  Let's find the [cart] before it gets worse.
+     B  Let's find the [form] before it gets worse.
+     chunks: Let's find / the cause / before it gets worse / .   decoy=<the label>
+       ~0: THE LABEL the cause before it gets worse .
+       ~1: Let's find THE LABEL before it gets worse .
+       ~2: Let's find the cause THE LABEL .
+  ORDER ko=서맥·저혈압 대응 순서 | tag=None | why=다시 재며 바로 알리고, 원인을 살핀 결과를 도착한 마취과에 넘겨요.
+    1. I'm rechecking both of those and calling anesthesia now.  (둘 다 다시 재고 마취과를 부를게요/호출/pager)
+    2. While they're on the way, I'll look for bleeding or other causes.  (오는 동안 출혈 등 원인을 살필게요/탐색/magnify)
+    3. Whatever that search shows, I'll note it with fresh vitals.  (살핀 내용을 새 활력과 함께 적을게요/기록/board)
+    4. I'll hand anesthesia all of those notes when they arrive.  (도착하면 그 기록을 전달할게요/전달/speech)
+    swap12: While they're on the way, I'll look for bleeding or other causes. | I'm rechecking both of those and calling anesthesia now. | Whatever that search shows, I'll note it with fresh vitals. | I'll hand anesthesia all of those notes when they arrive.
+    swap23: I'm rechecking both of those and calling anesthesia now. | Whatever that search shows, I'll note it with fresh vitals. | While they're on the way, I'll look for bleeding or other causes. | I'll hand anesthesia all of those notes when they arrive.
+    swap34: I'm rechecking both of those and calling anesthesia now. | While they're on the way, I'll look for bleeding or other causes. | I'll hand anesthesia all of those notes when they arrive. | Whatever that search shows, I'll note it with fresh vitals.
+
+######## S12 Aldrete 점수 평가 | role=colleague persona=Sandra Hill/PACU RN / Female/neutral acuity=routine
+   tagline: Let's score her Aldrete — I want to make sure she meets criteria before we discharge her. | brief: 회복 중 Aldrete 점수를 평가해 퇴실 기준을 확인하세요.
+   keyPhrases: ["Let's calculate her Aldrete score together.", 'She needs to meet discharge criteria first.', "Let's document her activity, breathing, and circulation."]
+[12.0] Let's calculate her Aldrete score together.  || 함께 Aldrete 점수를 계산해 봅시다. (19)  tag=점수 계산 icon=board
+     D1: 함께 Aldrete 항목을 차례로 읽읍시다. (20)
+     D2: 함께 Aldrete 기록지를 폅시다. (17)
+     why: "together"로 두 사람이 같은 항목을 함께 보자고 해요.
+     B  Let's calculate her Aldrete [schedule] together.
+     B  Let's calculate her Aldrete [diet] together.
+     B  Let's calculate her Aldrete [supply] together.
+     B* Let's calculate her Aldrete [score] together.
+     chunks: Let's calculate / her Aldrete score / together / .   decoy=<her ID band>
+       ~0: HER ID BAND her Aldrete score together .
+       ~1: Let's calculate HER ID BAND together .
+       ~2: Let's calculate her Aldrete score HER ID BAND .
+[12.1] She needs to meet discharge criteria first.  || 먼저 퇴실 기준을 충족해야 해요. (14)  tag=퇴실 기준 icon=check
+     D1: 퇴실 기준에는 순환도 들어가죠. (14)
+     D2: 퇴실 기준표를 같이 봐야 해요. (13)
+     why: 점수와 판단은 순서가 있어요. 최종 퇴실은 마취과 판단과 기관 정책을 따라요.
+     B  She needs to meet discharge [visiting] first.
+     B  She needs to meet discharge [admission] first.
+     B  She needs to meet discharge [billing] first.
+     B* She needs to meet discharge [criteria] first.
+     chunks: She needs / to meet / discharge criteria / first / .   decoy=<to print>
+       ~0: TO PRINT to meet discharge criteria first .
+       ~1: She needs TO PRINT discharge criteria first .
+       ~2: She needs to meet TO PRINT first .
+       ~3: She needs to meet discharge criteria TO PRINT .
+[12.2] Let's document her activity, breathing, and circulation.  || 활동, 호흡, 순환을 기록합시다. (15)  tag=항목 기록 icon=pencil
+     D1: 활동, 호흡, 순환 점수를 읽읍시다. (16)
+     D2: 활동, 호흡, 순환을 말합시다. (14)
+     why: 평가한 세 영역을 순서대로 말해 빠지는 게 없게 해요.
+     B  Let's document her activity, [hydration], and circulation.
+     B* Let's document her activity, [breathing], and circulation.
+     B  Let's document her activity, [nutrition], and circulation.
+     B  Let's document her activity, [elimination], and circulation.
+     chunks: Let's document / her activity / , breathing / , and circulation / .   decoy=<, seating>
+       ~0: , SEATING her activity , breathing , and circulation .
+       ~1: Let's document , SEATING , breathing , and circulation .
+       ~2: Let's document her activity , SEATING , and circulation .
+       ~3: Let's document her activity , breathing , SEATING .
+[12.3] Her Aldrete score meets discharge criteria today.  || 오늘 Aldrete 점수가 퇴실 기준을 충족해요. (22)  tag=기준 충족 icon=star
+     D1: Aldrete 점수는 활동과 호흡 등을 봐요. (20)
+     D2: 오늘 Aldrete 점수는 방금 새로 매겼어요. (21)
+     why: 점수가 기준에 닿았다는 사실만 말해요. 퇴실 결정은 따로예요.
+     B  Her Aldrete score meets [visiting] criteria today.
+     B  Her Aldrete score meets [diet] criteria today.
+     B  Her Aldrete score meets [transfusion] criteria today.
+     B* Her Aldrete score meets [discharge] criteria today.
+     chunks: Her Aldrete score / meets discharge / criteria today / .   decoy=<meets visiting>
+       ~0: MEETS VISITING meets discharge criteria today .
+       ~1: Her Aldrete score MEETS VISITING criteria today .
+       ~2: Her Aldrete score meets discharge MEETS VISITING .
+[12.4] Let's check her activity level together.  || 함께 활동 수준을 확인합시다. (13)  tag=활동 확인 icon=run
+     D1: 함께 움직여 보라고 부탁합시다. (14)
+     D2: 활동 수준의 뜻을 설명합시다. (13)
+     why: 활동 수준은 점수 항목 하나라서, 함께 직접 움직임을 보고 매겨요.
+     B  Let's check her [sodium] level together.
+     B* Let's check her [activity] level together.
+     B  Let's check her [noise] level together.
+     B  Let's check her [literacy] level together.
+     chunks: Let's check / her activity level / together / .   decoy=<her bed level>
+       ~0: HER BED LEVEL her activity level together .
+       ~1: Let's check HER BED LEVEL together .
+       ~2: Let's check her activity level HER BED LEVEL .
+  ORDER ko=Aldrete 평가 순서 | tag=None | why=함께 시작해 활동·호흡, 순환·의식·산소포화도를 차례로 매기고 마취과에 확인해요.
+    1. Sure, let's score her Aldrete together at the bedside.  (네, 침상에서 함께 매겨 봐요/시작/board)
+    2. We'll start with activity and breathing from that scale.  (그 척도의 활동과 호흡부터 해요/항목1/run)
+    3. Next come circulation, consciousness, and oxygen saturation.  (이어서 순환, 의식, 산소포화도예요/항목2/monitor)
+    4. With all five scored, we'll take the total to anesthesia.  (다섯 항목을 매기면 합계를 마취과에 가져가요/확인/pager)
+    swap12: We'll start with activity and breathing from that scale. | Sure, let's score her Aldrete together at the bedside. | Next come circulation, consciousness, and oxygen saturation. | With all five scored, we'll take the total to anesthesia.
+    swap23: Sure, let's score her Aldrete together at the bedside. | Next come circulation, consciousness, and oxygen saturation. | We'll start with activity and breathing from that scale. | With all five scored, we'll take the total to anesthesia.
+    swap34: Sure, let's score her Aldrete together at the bedside. | We'll start with activity and breathing from that scale. | With all five scored, we'll take the total to anesthesia. | Next come circulation, consciousness, and oxygen saturation.
+
+######## S13 각성 흥분 관찰 | role=patient persona=Tyler Nguyen/24y / Male/panic acuity=urgent
+   tagline: Get these off me — I have to leave, let me go! | brief: 각성 흥분을 보이는 환자를 안전하게 진정시키세요.
+   keyPhrases: ["You're safe — your surgery is over.", "I'm right here, let me help you settle.", 'Try to relax and take a slow breath with me.']
+[13.0] You're safe — your surgery is over.  || 안전해요 — 수술은 끝났어요. (13)  tag=안전 안내 icon=shield
+     D1: 잠에서 깨고 계신 거예요. (11)
+     D2: 여기는 회복실이에요. (10)
+     why: "surgery is over"처럼 사실을 주면 흥분한 환자가 상황을 붙잡을 수 있어요.
+     B  You're safe — your [visit] is over.
+     B  You're safe — your [shift] is over.
+     B  You're safe — your [course] is over.
+     B* You're safe — your [surgery] is over.
+     chunks: You're safe / — your surgery / is over / .   decoy=<— your gown>
+       ~0: — YOUR GOWN — your surgery is over .
+       ~1: You're safe — YOUR GOWN is over .
+       ~2: You're safe — your surgery — YOUR GOWN .
+[13.1] I'm right here, let me help you settle.  || 제가 바로 여기 있어요, 진정하시게 도와드릴게요. (22)  tag=진정 돕기 icon=handshake2
+     D1: 제가 바로 여기 있어요, 조명을 낮춰 드릴게요. (20)
+     D2: 제가 바로 여기서 천천히 말씀을 드릴게요. (18)
+     why: "let me help"는 붙잡는 대신 돕겠다고 건네는 말이에요.
+     B* I'm right here, let me help you [settle].
+     B  I'm right here, let me help you [sweat].
+     B  I'm right here, let me help you [count].
+     B  I'm right here, let me help you [shout].
+     chunks: I'm right here / , let me / help you settle / .   decoy=<let me move>
+       ~0: LET ME MOVE , let me help you settle .
+       ~1: I'm right here LET ME MOVE help you settle .
+       ~2: I'm right here , let me LET ME MOVE .
+[13.2] Try to relax and take a slow breath with me.  || 긴장을 풀고 저와 함께 천천히 숨을 쉬어 봐요. (19)  tag=호흡 유도 icon=speech
+     D1: 긴장을 풀고 침대에 어깨를 편히 기대 봐요. (18)
+     D2: 긴장을 풀고 저와 함께 주위를 둘러 봐요. (17)
+     why: "with me"로 같이 하자고 하면 시키는 느낌이 줄어요.
+     B  Try to relax and take a slow [step] with me.
+     B  Try to relax and take a slow [look] with me.
+     B* Try to relax and take a slow [breath] with me.
+     B  Try to relax and take a slow [sip] with me.
+     chunks: Try to relax / and take / a slow breath / with me / .   decoy=<a warm sheet>
+       ~0: A WARM SHEET and take a slow breath with me .
+       ~1: Try to relax A WARM SHEET a slow breath with me .
+       ~2: Try to relax and take A WARM SHEET with me .
+       ~3: Try to relax and take a slow breath A WARM SHEET .
+[13.3] I know you're scared, but you're safe now.  || 무서우신 거 알아요, 하지만 이제 안전해요. (19)  tag=두려움 인정 icon=faceWorried
+     D1: 무서우신 거 알아요, 처음 보는 곳이죠. (17)
+     D2: 무서우실 만해요, 방금 깨어나셨잖아요. (18)
+     why: 두려움을 먼저 알아준 뒤 안전을 말하면 반박으로 들리지 않아요.
+     B  I know you're [hungry], but you're safe now.
+     B* I know you're [scared], but you're safe now.
+     B  I know you're [tired], but you're safe now.
+     B  I know you're [busy], but you're safe now.
+     chunks: I know you're scared / , but you're / safe now / .   decoy=<but the room>
+       ~0: BUT THE ROOM , but you're safe now .
+       ~1: I know you're scared BUT THE ROOM safe now .
+       ~2: I know you're scared , but you're BUT THE ROOM .
+[13.4] Let's take this one slow breath at a time.  || 천천히 한 호흡씩 해 봅시다. (12)  tag=한 호흡씩 icon=redo
+     D1: 천천히 어깨를 내려 봅시다. (12)
+     D2: 천천히 손을 한 번 쥐어 봅시다. (13)
+     why: "one… at a time"은 한 번에 하나만 하면 된다고 부담을 줄여요.
+     B  Let's take this one slow [bite] at a time.
+     B  Let's take this one slow [sip] at a time.
+     B* Let's take this one slow [breath] at a time.
+     B  Let's take this one slow [step] at a time.
+     chunks: Let's take / this one / slow breath / at a time / .   decoy=<one more line>
+       ~0: ONE MORE LINE this one slow breath at a time .
+       ~1: Let's take ONE MORE LINE slow breath at a time .
+       ~2: Let's take this one ONE MORE LINE at a time .
+       ~3: Let's take this one slow breath ONE MORE LINE .
+  ORDER ko=각성 흥분 환자 진정 순서 | tag=None | why=어디인지 먼저 알리고, 곁에 있겠다고 한 뒤 호흡을 함께하고 줄을 설명해요.
+    1. You're safe in the recovery room, and your surgery is over.  (회복실이고 안전해요, 수술은 끝났어요/지남력/hospital)
+    2. I'm staying right with you while you wake up from that.  (깨는 동안 곁에 있을게요/안심/shield)
+    3. With me beside you, try one slow breath.  (곁에 있으니 천천히 한 번 숨 쉬어 봐요/호흡/speech)
+    4. As you breathe like that, I'll explain what each line does.  (그렇게 숨 쉬는 동안 줄마다 설명할게요/설명/bulb)
+    swap12: I'm staying right with you while you wake up from that. | You're safe in the recovery room, and your surgery is over. | With me beside you, try one slow breath. | As you breathe like that, I'll explain what each line does.
+    swap23: You're safe in the recovery room, and your surgery is over. | With me beside you, try one slow breath. | I'm staying right with you while you wake up from that. | As you breathe like that, I'll explain what each line does.
+    swap34: You're safe in the recovery room, and your surgery is over. | I'm staying right with you while you wake up from that. | As you breathe like that, I'll explain what each line does. | With me beside you, try one slow breath.
+
+######## S14 각성 지연 회복 | role=colleague persona=Paula Reyes/PACU RN / Female/worried acuity=urgent
+   tagline: She's still not fully waking up — her emergence is slower than expected, let's keep monitoring. | brief: 각성이 지연되는 환자를 감시하고 원인을 살피세요.
+   keyPhrases: ["Her emergence is slower than we'd expect.", "Let's check for residual anesthetic or other causes.", "I'll keep stimulating her and watching closely."]
+[14.0] Her emergence is slower than we'd expect.  || 각성이 예상보다 느려요. (11)  tag=지연 보고 icon=monitor
+     D1: 지금 깨우는 중이에요. (10)
+     D2: 각성에 약이 남아 있나 봐요. (12)
+     why: "than we'd expect"로 기준이 팀의 예상이라는 점을 드러내요.
+     B  Her [healing] is slower than we'd expect.
+     B  Her [digestion] is slower than we'd expect.
+     B* Her [emergence] is slower than we'd expect.
+     B  Her [swelling] is slower than we'd expect.
+     chunks: Her emergence / is slower / than we'd expect / .   decoy=<than the clock>
+       ~0: THAN THE CLOCK is slower than we'd expect .
+       ~1: Her emergence THAN THE CLOCK than we'd expect .
+       ~2: Her emergence is slower THAN THE CLOCK .
+[14.1] Let's check for residual anesthetic or other causes.  || 잔류 마취제나 다른 원인이 있는지 확인합시다. (20)  tag=원인 확인 icon=magnify
+     D1: 남은 마취제는 각성을 늦춘다는 데 유의합시다. (20)
+     D2: 잔류 마취제 관련 투약 내역을 폅시다. (16)
+     why: "residual anesthetic or other causes"는 가능성을 열어 두는 표현이에요.
+     B  Let's check for residual [caffeine] or other causes.
+     B  Let's check for residual [antibiotic] or other causes.
+     B  Let's check for residual [contrast] or other causes.
+     B* Let's check for residual [anesthetic] or other causes.
+     chunks: Let's check / for residual anesthetic / or other causes / .   decoy=<for missing labels>
+       ~0: FOR MISSING LABELS for residual anesthetic or other causes .
+       ~1: Let's check FOR MISSING LABELS or other causes .
+       ~2: Let's check for residual anesthetic FOR MISSING LABELS .
+[14.2] I'll keep stimulating her and watching closely.  || 계속 자극을 주고 면밀히 지켜볼게요. (16)  tag=자극 지속 icon=bell
+     D1: 자극에 늦게 반응하는 건 살필 신호예요. (17)
+     D2: 남은 약은 자극 반응을 늦추곤 해요. (15)
+     why: "keep"과 "watching"을 이어 말해 지켜보기가 끊기지 않는다고 알려요.
+     B  I'll keep stimulating her and [charting] closely.
+     B  I'll keep stimulating her and [bathing] closely.
+     B* I'll keep stimulating her and [watching] closely.
+     B  I'll keep stimulating her and [feeding] closely.
+     chunks: I'll keep stimulating / her / and watching closely / .   decoy=<and relabeling>
+       ~0: AND RELABELING her and watching closely .
+       ~1: I'll keep stimulating AND RELABELING and watching closely .
+       ~2: I'll keep stimulating her AND RELABELING .
+[14.3] Let's rule out low sugar or leftover anesthetic.  || 저혈당이나 남은 마취제를 배제해 봅시다. (18)  tag=배제 확인 icon=lab
+     D1: 저혈당도 각성을 늦춘다는 점을 기억합시다. (19)
+     D2: 저혈당 확인용 혈당기를 가져옵시다. (16)
+     why: "rule out"은 가능한 원인을 하나씩 지워 간다는 뜻이에요.
+     B  Let's rule out low [salt] or leftover anesthetic.
+     B* Let's rule out low [sugar] or leftover anesthetic.
+     B  Let's rule out low [iron] or leftover anesthetic.
+     B  Let's rule out low [water] or leftover anesthetic.
+     chunks: Let's rule out / low sugar / or leftover anesthetic / .   decoy=<or leftover tape>
+       ~0: OR LEFTOVER TAPE low sugar or leftover anesthetic .
+       ~1: Let's rule out OR LEFTOVER TAPE or leftover anesthetic .
+       ~2: Let's rule out low sugar OR LEFTOVER TAPE .
+[14.4] I'll update the team if she doesn't wake soon.  || 곧 깨어나지 않으면 팀에 알릴게요. (15)  tag=팀 보고 icon=speech
+     D1: 깨어나지 않으면 크게 부를게요. (14)
+     D2: 각성 지연은 팀이 함께 살필 일이에요. (16)
+     why: "if she doesn't wake soon"은 조건이지만, 늦어지면 바로 알려야 해요.
+     B  I'll update the [family] if she doesn't wake soon.
+     B  I'll update the [kitchen] if she doesn't wake soon.
+     B* I'll update the [team] if she doesn't wake soon.
+     B  I'll update the [valet] if she doesn't wake soon.
+     chunks: I'll update / the team / if she doesn't / wake soon / .   decoy=<if it prints>
+       ~0: IF IT PRINTS the team if she doesn't wake soon .
+       ~1: I'll update IF IT PRINTS if she doesn't wake soon .
+       ~2: I'll update the team IF IT PRINTS wake soon .
+       ~3: I'll update the team if she doesn't IF IT PRINTS .
+  ORDER ko=각성 지연 대응 순서 | tag=None | why=지켜보면서 바로 알리고, 호흡과 산소를 먼저 본 뒤 혈당을 확인해 전해요.
+    1. I'll keep watching, and I'm letting anesthesia know right now.  (계속 지켜보며 지금 마취과에 알릴게요/알림/pager)
+    2. Until they arrive, I'll keep calling her name and squeezing her hand.  (오실 때까지 이름을 부르며 손을 쥐어 볼게요/자극/speech)
+    3. Between those calls, I'll check her breathing and blood sugar.  (부르는 사이에 호흡과 혈당을 볼게요/확인/lab)
+    4. I'll give them those findings with her drug record.  (그 소견과 투약 기록을 전할게요/보고/board)
+    swap12: Until they arrive, I'll keep calling her name and squeezing her hand. | I'll keep watching, and I'm letting anesthesia know right now. | Between those calls, I'll check her breathing and blood sugar. | I'll give them those findings with her drug record.
+    swap23: I'll keep watching, and I'm letting anesthesia know right now. | Between those calls, I'll check her breathing and blood sugar. | Until they arrive, I'll keep calling her name and squeezing her hand. | I'll give them those findings with her drug record.
+    swap34: I'll keep watching, and I'm letting anesthesia know right now. | Until they arrive, I'll keep calling her name and squeezing her hand. | I'll give them those findings with her drug record. | Between those calls, I'll check her breathing and blood sugar.
+
+######## S15 무호흡 발생 | role=colleague persona=Jordan Blake/PACU RN / Male/panic acuity=critical
+   tagline: She's stopped breathing — no respiratory effort, I'm bagging her now, call anesthesia! | brief: 회복 중 무호흡이 발생한 환자에게 즉시 대응하세요.
+   keyPhrases: ["No respiratory effort — I'm starting bag-mask ventilation.", 'Call anesthesia and get the airway cart.', "Let's check for a reversible cause."]
+[15.0] No respiratory effort — I'm starting bag-mask ventilation.  || 호흡 노력이 없어요 — 백마스크 환기를 시작할게요. (22)  tag=환기 시작 icon=siren
+     D1: 호흡이 멎으면 산소는 금방 떨어지게 돼요. (18)
+     D2: 호흡 노력이 없어요 — 마스크를 대기 좋게 턱을 들게요. (23)
+     why: 본 것과 지금 하는 일을 이어 말해 팀이 바로 맞춰 움직여요.
+     B  No respiratory effort — I'm starting bag-mask [bandaging].
+     B* No respiratory effort — I'm starting bag-mask [ventilation].
+     B  No respiratory effort — I'm starting bag-mask [lifting].
+     B  No respiratory effort — I'm starting bag-mask [dressing].
+     chunks: No respiratory effort / — I'm starting / bag-mask ventilation / .   decoy=<— I'm sorting>
+       ~0: — I'M SORTING — I'm starting bag-mask ventilation .
+       ~1: No respiratory effort — I'M SORTING bag-mask ventilation .
+       ~2: No respiratory effort — I'm starting — I'M SORTING .
+[15.1] Call anesthesia and get the airway cart.  || 마취팀을 부르고 기도 카트를 가져오세요. (18)  tag=호출·카트 icon=pager
+     D1: 기도 카트를 가져올 길을 비우세요. (15)
+     D2: 마취팀을 부를 때 무호흡이라고 하세요. (17)
+     why: 부를 곳과 가져올 물건을 한 번에 말해 지체를 줄여요.
+     B  Call anesthesia and get the [medication] cart.
+     B* Call anesthesia and get the [airway] cart.
+     B  Call anesthesia and get the [isolation] cart.
+     B  Call anesthesia and get the [splint] cart.
+     chunks: Call anesthesia / and get / the airway cart / .   decoy=<the linen cart>
+       ~0: THE LINEN CART and get the airway cart .
+       ~1: Call anesthesia THE LINEN CART the airway cart .
+       ~2: Call anesthesia and get THE LINEN CART .
+[15.2] Let's check for a reversible cause.  || 되돌릴 수 있는 원인이 있는지 확인합시다. (18)  tag=원인 점검 icon=magnify
+     D1: 남은 근이완제도 원인 후보로 올립시다. (17)
+     D2: 원인을 알아보게 투약 내역을 띄웁시다. (17)
+     why: "reversible"은 고치면 되돌릴 수 있는 원인을 먼저 찾자는 말이에요. 환기는 계속해요.
+     B  Let's check for a [visible] cause.
+     B  Let's check for a [distant] cause.
+     B  Let's check for a [billable] cause.
+     B* Let's check for a [reversible] cause.
+     chunks: Let's check / for a reversible / cause / .   decoy=<for a printed>
+       ~0: FOR A PRINTED for a reversible cause .
+       ~1: Let's check FOR A PRINTED cause .
+       ~2: Let's check for a reversible FOR A PRINTED .
+[15.3] She's not breathing — start bagging her now.  || 숨을 안 쉬어요 — 지금 백을 짜기 시작하세요. (19)  tag=백 환기 지시 icon=siren
+     D1: 숨을 안 쉬어요 — 백에 달 마스크를 잡으세요. (19)
+     D2: 숨이 멎으면 산소가 빨리 떨어지게 돼요. (17)
+     why: "start bagging"처럼 짧은 동사로 말해야 급할 때 바로 움직여요.
+     B* She's not [breathing] — start bagging her now.
+     B  She's not [eating] — start bagging her now.
+     B  She's not [walking] — start bagging her now.
+     B  She's not [sleeping] — start bagging her now.
+     chunks: She's not breathing / — start bagging her / now / .   decoy=<— label the bag>
+       ~0: — LABEL THE BAG — start bagging her now .
+       ~1: She's not breathing — LABEL THE BAG now .
+       ~2: She's not breathing — start bagging her — LABEL THE BAG .
+[15.4] Someone call anesthesia and bring the code cart.  || 누군가 마취팀을 부르고 코드 카트를 가져오세요. (21)  tag=코드 카트 요청 icon=pager
+     D1: 누군가 마취팀을 부를 전화를 바로 드세요. (18)
+     D2: 누군가 응급 카트를 가져올 길을 터 주세요. (18)
+     why: "Someone"은 누군가 맡게 하는 말이라, 가능하면 이름을 불러 지정해요.
+     B* Someone call anesthesia and bring the [code] cart.
+     B  Someone call anesthesia and bring the [linen] cart.
+     B  Someone call anesthesia and bring the [gown] cart.
+     B  Someone call anesthesia and bring the [food] cart.
+     chunks: Someone call anesthesia / and bring / the code cart / .   decoy=<and bring a chair>
+       ~0: AND BRING A CHAIR and bring the code cart .
+       ~1: Someone call anesthesia AND BRING A CHAIR the code cart .
+       ~2: Someone call anesthesia and bring AND BRING A CHAIR .
+  ORDER ko=무호흡 대응 순서 | tag=None | why=호출을 바로 하고 카트를 가져온 뒤, 흡인과 기도기를 갖추고 환기 효과를 살펴요.
+    1. Calling anesthesia for you right now.  (지금 마취과를 부를게요/호출/pager)
+    2. With that call made, I'm bringing the airway cart over.  (부른 뒤 기도 카트를 가져올게요/카트/run)
+    3. From that cart, I'll set up suction and an oral airway.  (그 카트에서 흡인기와 기도기를 꺼낼게요/준비/gear)
+    4. With those ready, I'll watch her chest rise and saturation.  (갖춰졌으니 가슴과 산소포화도를 볼게요/확인/stetho)
+    swap12: With that call made, I'm bringing the airway cart over. | Calling anesthesia for you right now. | From that cart, I'll set up suction and an oral airway. | With those ready, I'll watch her chest rise and saturation.
+    swap23: Calling anesthesia for you right now. | From that cart, I'll set up suction and an oral airway. | With that call made, I'm bringing the airway cart over. | With those ready, I'll watch her chest rise and saturation.
+    swap34: Calling anesthesia for you right now. | With that call made, I'm bringing the airway cart over. | With those ready, I'll watch her chest rise and saturation. | From that cart, I'll set up suction and an oral airway.
+
+######## S16 후두경련 재발 | role=colleague persona=Vanessa Ortiz/PACU RN / Female/panic acuity=critical
+   tagline: She's laryngospasming again — I can't move air, let's do positive pressure and call for help! | brief: 후두경련이 재발한 환자에게 즉시 대응하세요.
+   keyPhrases: ["She's in laryngospasm — apply positive pressure now.", 'Call anesthesia and prep for medication.', 'Perform a jaw thrust and get the airway open.']
+[16.0] She's in laryngospasm — apply positive pressure now.  || 후두경련이에요 — 지금 양압을 적용하세요. (19)  tag=양압 적용 icon=siren
+     D1: 후두경련이에요 — 양압 마스크를 맞추세요. (19)
+     D2: 후두경련은 성대가 닫혀 버리는 상태예요. (18)
+     why: 상태 이름을 먼저 말하면 왜 양압이 필요한지 바로 알아요.
+     B  She's in [hypothermia] — apply positive pressure now.
+     B  She's in [retention] — apply positive pressure now.
+     B  She's in [isolation] — apply positive pressure now.
+     B* She's in [laryngospasm] — apply positive pressure now.
+     chunks: She's in laryngospasm / — apply positive / pressure now / .   decoy=<— adjust the pillow>
+       ~0: — ADJUST THE PILLOW — apply positive pressure now .
+       ~1: She's in laryngospasm — ADJUST THE PILLOW pressure now .
+       ~2: She's in laryngospasm — apply positive — ADJUST THE PILLOW .
+[16.1] Call anesthesia and prep for medication.  || 마취팀을 부르고 투약을 준비하세요. (16)  tag=호출·투약 준비 icon=pager
+     D1: 후두경련은 순식간에 올 수 있어요. (15)
+     D2: 마취팀 호출 버튼에 손을 올리세요. (15)
+     why: "prep for"는 결정된 약을 바로 줄 수 있게 갖춰 두라는 말이에요.
+     B* Call anesthesia and prep for [medication].
+     B  Call anesthesia and prep for [imaging].
+     B  Call anesthesia and prep for [visiting].
+     B  Call anesthesia and prep for [dialysis].
+     chunks: Call anesthesia / and prep / for medication / .   decoy=<for transport>
+       ~0: FOR TRANSPORT and prep for medication .
+       ~1: Call anesthesia FOR TRANSPORT for medication .
+       ~2: Call anesthesia and prep FOR TRANSPORT .
+[16.2] Perform a jaw thrust and get the airway open.  || 턱을 밀어 올리고 기도를 여세요. (14)  tag=턱 밀기 icon=bandage
+     D1: 턱 밀기를 할 손을 귀밑에 두세요. (14)
+     D2: 턱을 밀며 공기 소리를 들으세요. (14)
+     why: 자세와 목표("airway open")를 이어 말해 무엇을 위해 하는지 분명해요.
+     B  Perform a jaw thrust and get the [gown] open.
+     B* Perform a jaw thrust and get the [airway] open.
+     B  Perform a jaw thrust and get the [splint] open.
+     B  Perform a jaw thrust and get the [wound] open.
+     chunks: Perform a jaw / thrust / and get / the airway open / .   decoy=<a neck pillow>
+       ~0: A NECK PILLOW thrust and get the airway open .
+       ~1: Perform a jaw A NECK PILLOW and get the airway open .
+       ~2: Perform a jaw thrust A NECK PILLOW the airway open .
+       ~3: Perform a jaw thrust and get A NECK PILLOW .
+[16.3] I can't move air — let's apply positive pressure.  || 공기가 안 통해요 — 양압을 적용합시다. (17)  tag=환기 불가 icon=speaker
+     D1: 양압을 줄 마스크를 손에 꽉 쥡시다. (15)
+     D2: 닫힌 성대는 공기를 막는다는 점을 기억합시다. (20)
+     why: "can't move air"는 환기가 안 된다는 것을 짧게 알리는 말이에요.
+     B* I can't move air — let's apply positive [pressure].
+     B  I can't move air — let's apply positive [traction].
+     B  I can't move air — let's apply positive [heat].
+     B  I can't move air — let's apply positive [ice].
+     chunks: I can't move / air / — let's apply / positive pressure / .   decoy=<positive traction>
+       ~0: POSITIVE TRACTION air — let's apply positive pressure .
+       ~1: I can't move POSITIVE TRACTION — let's apply positive pressure .
+       ~2: I can't move air POSITIVE TRACTION positive pressure .
+       ~3: I can't move air — let's apply POSITIVE TRACTION .
+[16.4] Let's call the team and get ready for medication.  || 팀을 부르고 투약을 준비합시다. (14)  tag=팀 호출 icon=pager
+     D1: 팀을 부를 버튼을 손에 듭시다. (13)
+     D2: 양압만으론 모자라기도 함을 압시다. (16)
+     why: 호출과 준비를 함께 말해 도움과 약이 같이 도착하게 해요.
+     B  Let's call the [family] and get ready for medication.
+     B* Let's call the [team] and get ready for medication.
+     B  Let's call the [kitchen] and get ready for medication.
+     B  Let's call the [valet] and get ready for medication.
+     chunks: Let's call / the team / and get ready / for medication / .   decoy=<for bed transfer>
+       ~0: FOR BED TRANSFER the team and get ready for medication .
+       ~1: Let's call FOR BED TRANSFER and get ready for medication .
+       ~2: Let's call the team FOR BED TRANSFER for medication .
+       ~3: Let's call the team and get ready FOR BED TRANSFER .
+  ORDER ko=후두경련 대응 순서 | tag=None | why=도움을 부른 뒤 턱을 밀어 올리고 양압을 주며, 막히면 약 준비를 해 둬요.
+    1. Calling for help now, so keep that mask sealed.  (지금 도움을 부를게요, 마스크를 밀착해 주세요/호출/pager)
+    2. With help coming, I'll do a jaw thrust for you.  (도움이 오니 제가 턱을 밀어 올릴게요/자세/bandage)
+    3. While I hold that thrust, squeeze steady positive pressure.  (턱을 유지하는 동안 일정한 양압을 주세요/양압/stetho)
+    4. With that pressure going, I'll ask a second nurse for medication supplies.  (압이 들어가는 동안 다른 간호사에게 약 물품을 부탁할게요/대비/pill)
+    swap12: With help coming, I'll do a jaw thrust for you. | Calling for help now, so keep that mask sealed. | While I hold that thrust, squeeze steady positive pressure. | With that pressure going, I'll ask a second nurse for medication supplies.
+    swap23: Calling for help now, so keep that mask sealed. | While I hold that thrust, squeeze steady positive pressure. | With help coming, I'll do a jaw thrust for you. | With that pressure going, I'll ask a second nurse for medication supplies.
+    swap34: Calling for help now, so keep that mask sealed. | With help coming, I'll do a jaw thrust for you. | With that pressure going, I'll ask a second nurse for medication supplies. | While I hold that thrust, squeeze steady positive pressure.
+
+######## S17 재삽관 필요 판단 | role=colleague persona=Nathan Ford/Anesthesiologist / Male/worried acuity=critical
+   tagline: She's not protecting her airway and her sats keep falling — I think we need to reintubate. | brief: 회복 중 재삽관 필요성을 판단하고 팀에 연계하세요.
+   keyPhrases: ["She can't protect her airway and is desaturating.", "Let's prepare for reintubation.", 'Call anesthesia and get the intubation kit ready.']
+[17.0] She can't protect her airway and is desaturating.  || 기도를 보호하지 못하고 산소포화도가 떨어지고 있어요. (24)  tag=기도 위험 icon=siren
+     D1: 기도를 보호하는 반사가 수술 뒤에는 둔해져요. (20)
+     D2: 기도를 지키지 못해 산소를 주며 살피는 상황이에요. (22)
+     why: 보호 실패와 산소 저하를 함께 말해 재삽관 판단의 근거를 건네요.
+     B  She can't [clean] her airway and is desaturating.
+     B  She can't [see] her airway and is desaturating.
+     B* She can't [protect] her airway and is desaturating.
+     B  She can't [rest] her airway and is desaturating.
+     chunks: She can't protect / her airway / and is desaturating / .   decoy=<and is sitting>
+       ~0: AND IS SITTING her airway and is desaturating .
+       ~1: She can't protect AND IS SITTING and is desaturating .
+       ~2: She can't protect her airway AND IS SITTING .
+[17.1] Let's prepare for reintubation.  || 재삽관을 준비합시다. (10)  tag=재삽관 준비 icon=gear
+     D1: 재삽관용 흡인기를 켭시다. (12)
+     D2: 환기를 이어 갑시다. (9)
+     why: 결정은 의사의 몫이고, 간호사는 바로 할 수 있게 갖춰 둬요.
+     B  Let's prepare for [reeducation].
+     B  Let's prepare for [retraining].
+     B  Let's prepare for [recovery].
+     B* Let's prepare for [reintubation].
+     chunks: Let's prepare / for reintubation / .   decoy=<for relocation>
+       ~0: FOR RELOCATION for reintubation .
+       ~1: Let's prepare FOR RELOCATION .
+[17.2] Call anesthesia and get the intubation kit ready.  || 마취팀을 부르고 삽관 키트를 준비하세요. (18)  tag=호출·키트 icon=pager
+     D1: 마취팀에 산소 수치도 바로 말하세요. (16)
+     D2: 삽관 키트 놓는 머리맡을 비우세요. (15)
+     why: "intubation kit"는 삽관에 쓰는 물품을 모아 둔 묶음을 가리켜요.
+     B  Call anesthesia and get the [catheter] kit ready.
+     B* Call anesthesia and get the [intubation] kit ready.
+     B  Call anesthesia and get the [dressing] kit ready.
+     B  Call anesthesia and get the [suture] kit ready.
+     chunks: Call anesthesia / and get / the intubation kit / ready / .   decoy=<the sewing kit>
+       ~0: THE SEWING KIT and get the intubation kit ready .
+       ~1: Call anesthesia THE SEWING KIT the intubation kit ready .
+       ~2: Call anesthesia and get THE SEWING KIT ready .
+       ~3: Call anesthesia and get the intubation kit THE SEWING KIT .
+[17.3] Her oxygen levels keep dropping despite the mask.  || 마스크를 써도 산소 수치가 계속 떨어져요. (18)  tag=악화 보고 icon=chartup
+     D1: 마스크 산소만으로는 부족할 때가 있어요. (18)
+     D2: 산소를 주는 동안에도 수치는 살펴야 해요. (18)
+     why: "despite the mask"로 산소를 주는데도 나빠진다는 점이 급함을 알려요.
+     B  Her [glucose] levels keep dropping despite the mask.
+     B  Her [protein] levels keep dropping despite the mask.
+     B  Her [bilirubin] levels keep dropping despite the mask.
+     B* Her [oxygen] levels keep dropping despite the mask.
+     chunks: Her oxygen levels / keep dropping / despite the mask / .   decoy=<despite the blanket>
+       ~0: DESPITE THE BLANKET keep dropping despite the mask .
+       ~1: Her oxygen levels DESPITE THE BLANKET despite the mask .
+       ~2: Her oxygen levels keep dropping DESPITE THE BLANKET .
+[17.4] Let's protect her airway before she gets worse.  || 더 나빠지기 전에 기도를 보호합시다. (16)  tag=기도 선제 확보 icon=shield
+     D1: 늦은 삽관은 더 힘들다는 걸 새깁시다. (16)
+     D2: 기도 보호 장비를 한데 모읍시다. (14)
+     why: "before"는 더 나빠지기 전에 움직이자는 말이에요.
+     B  Let's protect her [dignity] before she gets worse.
+     B  Let's protect her [dentures] before she gets worse.
+     B  Let's protect her [drain] before she gets worse.
+     B* Let's protect her [airway] before she gets worse.
+     chunks: Let's protect / her airway / before she gets worse / .   decoy=<before she sits>
+       ~0: BEFORE SHE SITS her airway before she gets worse .
+       ~1: Let's protect BEFORE SHE SITS before she gets worse .
+       ~2: Let's protect her airway BEFORE SHE SITS .
+  ORDER ko=재삽관 준비 순서 | tag=None | why=동의하고 장비를 가져온 뒤, 그 곁에서 환기를 하며 수치를 알려요.
+    1. Agreed, I'm getting the intubation kit and suction now.  (네, 삽관 키트와 흡인기를 가져올게요/장비/run)
+    2. With those beside you, I'll keep bag-mask ventilating her.  (장비를 옆에 두고 제가 백마스크 환기를 이어 갈게요/환기/stetho)
+    3. As I ventilate, I'm watching her saturation and chest rise.  (환기하며 산소포화도와 가슴을 볼게요/감시/monitor)
+    4. I'll call out both of those while you intubate.  (삽관하시는 동안 둘 다 불러 드릴게요/알림/speaker)
+    swap12: With those beside you, I'll keep bag-mask ventilating her. | Agreed, I'm getting the intubation kit and suction now. | As I ventilate, I'm watching her saturation and chest rise. | I'll call out both of those while you intubate.
+    swap23: Agreed, I'm getting the intubation kit and suction now. | As I ventilate, I'm watching her saturation and chest rise. | With those beside you, I'll keep bag-mask ventilating her. | I'll call out both of those while you intubate.
+    swap34: Agreed, I'm getting the intubation kit and suction now. | With those beside you, I'll keep bag-mask ventilating her. | I'll call out both of those while you intubate. | As I ventilate, I'm watching her saturation and chest rise.
+
+######## S18 마약 과다 호흡정지 | role=colleague persona=Olivia Grant/PACU RN / Female/panic acuity=critical
+   tagline: He's in respiratory arrest from the opioids — start bagging, give naloxone, call the code! | brief: 마약 과다로 인한 호흡정지에 즉시 대응하세요.
+   keyPhrases: ['Respiratory arrest from opioids — bag him now.', 'Give naloxone and call the code team.', 'Keep ventilating until he responds.']
+[18.0] Respiratory arrest from opioids — bag him now.  || 마약성 진통제로 인한 호흡정지예요 — 지금 백을 짜세요. (24)  tag=호흡정지 환기 icon=siren
+     D1: 마약성 진통제로 숨이 멈췄어요 — 마스크를 잡으세요. (23)
+     D2: 마약성 진통제는 숨쉬려는 신호를 약하게 해요. (20)
+     why: "bag him"은 백마스크로 환기하라는 짧은 현장 표현이에요.
+     B  Respiratory arrest from [vitamins] — bag him now.
+     B  Respiratory arrest from [laxatives] — bag him now.
+     B* Respiratory arrest from [opioids] — bag him now.
+     B  Respiratory arrest from [antacids] — bag him now.
+     chunks: Respiratory arrest / from opioids / — bag him now / .   decoy=<— turn him now>
+       ~0: — TURN HIM NOW from opioids — bag him now .
+       ~1: Respiratory arrest — TURN HIM NOW — bag him now .
+       ~2: Respiratory arrest from opioids — TURN HIM NOW .
+[18.1] Give naloxone and call the code team.  || 날록손을 주고 코드팀을 부르세요. (15)  tag=투약·코드 icon=pill
+     D1: 날록손은 효과가 짧은 약이에요. (14)
+     D2: 날록손은 마약성 진통제의 작용을 막아요. (18)
+     why: 약은 처방과 프로토콜에 따라 주고, 호출은 동시에 해요.
+     B  Give naloxone and call the code [cart].
+     B  Give naloxone and call the code [word].
+     B* Give naloxone and call the code [team].
+     B  Give naloxone and call the code [status].
+     chunks: Give naloxone / and call / the code team / .   decoy=<and page the desk>
+       ~0: AND PAGE THE DESK and call the code team .
+       ~1: Give naloxone AND PAGE THE DESK the code team .
+       ~2: Give naloxone and call AND PAGE THE DESK .
+[18.2] Keep ventilating until he responds.  || 반응할 때까지 계속 환기하세요. (14)  tag=환기 지속 icon=redo
+     D1: 환기를 멈추면 산소가 떨어져요. (14)
+     D2: 날록손 효과는 금세 사라져 버려요. (15)
+     why: "until he responds"로 멈추는 때를 분명히 해 환기가 중간에 끊기지 않게 해요.
+     B  Keep ventilating until he [sneezes].
+     B  Keep ventilating until he [yawns].
+     B  Keep ventilating until he [hiccups].
+     B* Keep ventilating until he [responds].
+     chunks: Keep / ventilating / until he responds / .   decoy=<until it rings>
+       ~0: UNTIL IT RINGS ventilating until he responds .
+       ~1: Keep UNTIL IT RINGS until he responds .
+       ~2: Keep ventilating UNTIL IT RINGS .
+[18.3] This is a respiratory arrest — call the code now.  || 호흡정지예요 — 지금 코드를 부르세요. (17)  tag=코드 호출 icon=pager
+     D1: 호흡이 멎은 뇌는 오래 못 버텨요. (14)
+     D2: 호흡정지예요 — 코드 부를 전화를 드세요. (18)
+     why: 상태를 먼저 말하면 코드를 왜 부르는지 바로 전달돼요.
+     B* This is a respiratory arrest — call the [code] now.
+     B  This is a respiratory arrest — call the [family] now.
+     B  This is a respiratory arrest — call the [chaplain] now.
+     B  This is a respiratory arrest — call the [porter] now.
+     chunks: This is / a respiratory arrest / — call the code / now / .   decoy=<— check the clock>
+       ~0: — CHECK THE CLOCK a respiratory arrest — call the code now .
+       ~1: This is — CHECK THE CLOCK — call the code now .
+       ~2: This is a respiratory arrest — CHECK THE CLOCK now .
+       ~3: This is a respiratory arrest — call the code — CHECK THE CLOCK .
+[18.4] Let's give the naloxone and keep bagging him.  || 날록손을 주고 계속 백을 짭시다. (14)  tag=투약·환기 icon=pill
+     D1: 날록손이 먼저 풀림을 압시다. (13)
+     D2: 날록손은 진통 효과도 되돌림을 압시다. (17)
+     why: 약을 주는 동안에도 환기를 멈추지 않는다는 말을 함께 해요.
+     B  Let's give the naloxone and keep [counting] him.
+     B  Let's give the naloxone and keep [charting] him.
+     B* Let's give the naloxone and keep [bagging] him.
+     B  Let's give the naloxone and keep [weighing] him.
+     chunks: Let's give / the naloxone / and keep bagging / him / .   decoy=<and keep sorting>
+       ~0: AND KEEP SORTING the naloxone and keep bagging him .
+       ~1: Let's give AND KEEP SORTING and keep bagging him .
+       ~2: Let's give the naloxone AND KEEP SORTING him .
+       ~3: Let's give the naloxone and keep bagging AND KEEP SORTING .
+  ORDER ko=마약성 호흡정지 대응 순서 | tag=None | why=환기와 코드 호출이 먼저이고, 처방된 길항제를 준 뒤에도 환기와 감시를 이어요.
+    1. I'm bagging him now and calling the code.  (지금 백을 짜고 코드를 부를게요/환기/siren)
+    2. While I do that, please get the ordered naloxone.  (그동안 처방된 날록손을 가져와 주세요/요청/pill)
+    3. Once it's given, I'll keep ventilating until he breathes well.  (들어가면 잘 숨쉴 때까지 환기를 이어 갈게요/지속/redo)
+    4. After he does, I'll watch for that sedation coming back.  (숨을 쉬면 진정이 다시 오는지 볼게요/감시/monitor)
+    swap12: While I do that, please get the ordered naloxone. | I'm bagging him now and calling the code. | Once it's given, I'll keep ventilating until he breathes well. | After he does, I'll watch for that sedation coming back.
+    swap23: I'm bagging him now and calling the code. | Once it's given, I'll keep ventilating until he breathes well. | While I do that, please get the ordered naloxone. | After he does, I'll watch for that sedation coming back.
+    swap34: I'm bagging him now and calling the code. | While I do that, please get the ordered naloxone. | After he does, I'll watch for that sedation coming back. | Once it's given, I'll keep ventilating until he breathes well.
+
+######## S19 각성 지연 원인 위기 | role=colleague persona=Ellen Ross/PACU RN / Female/worried acuity=critical
+   tagline: He should be awake by now but he's completely unresponsive — something's wrong, let's investigate fast. | brief: 각성이 심각하게 지연된 환자의 원인을 긴급히 파악하세요.
+   keyPhrases: ["He's unresponsive well past expected emergence.", "Let's check glucose, oxygen, and residual drugs.", 'Call anesthesia and escalate immediately.']
+[19.0] He's unresponsive well past expected emergence.  || 예상 각성 시점을 훨씬 지났는데 반응이 없어요. (20)  tag=반응 없음 icon=siren
+     D1: 반응이 없는 환자는 기도가 가장 먼저예요. (18)
+     D2: 늦은 각성은 저혈당이나 저산소 탓일 때도 있죠. (20)
+     why: 예상 시점을 기준으로 말해야 이상이라는 것이 분명해져요.
+     B  He's [cheerful] well past expected emergence.
+     B  He's [hungry] well past expected emergence.
+     B  He's [talkative] well past expected emergence.
+     B* He's [unresponsive] well past expected emergence.
+     chunks: He's unresponsive / well past / expected emergence / .   decoy=<expected visiting>
+       ~0: EXPECTED VISITING well past expected emergence .
+       ~1: He's unresponsive EXPECTED VISITING expected emergence .
+       ~2: He's unresponsive well past EXPECTED VISITING .
+[19.1] Let's check glucose, oxygen, and residual drugs.  || 혈당, 산소, 잔류 약물을 확인합시다. (17)  tag=원인 점검 icon=lab
+     D1: 뇌 문제도 원인 후보로 올립시다. (14)
+     D2: 각성 지연의 원인은 여럿이라는 걸 새깁시다. (19)
+     why: 세 항목을 순서대로 말해 빠지는 원인이 없게 해요.
+     B  Let's check [sodium], oxygen, and residual drugs.
+     B  Let's check [calcium], oxygen, and residual drugs.
+     B  Let's check [iron], oxygen, and residual drugs.
+     B* Let's check [glucose], oxygen, and residual drugs.
+     chunks: Let's check / glucose / , oxygen / , and residual drugs / .   decoy=<, and seating>
+       ~0: , AND SEATING glucose , oxygen , and residual drugs .
+       ~1: Let's check , AND SEATING , oxygen , and residual drugs .
+       ~2: Let's check glucose , AND SEATING , and residual drugs .
+       ~3: Let's check glucose , oxygen , AND SEATING .
+[19.2] Call anesthesia and escalate immediately.  || 마취팀을 부르고 즉시 상황을 격상하세요. (18)  tag=즉시 격상 icon=pager
+     D1: 반응 없음은 기도를 위협하기도 해요. (16)
+     D2: 마취팀에 무반응이라고 먼저 말하세요. (17)
+     why: "escalate immediately"는 기다리지 않고 윗선까지 알리라는 말이에요.
+     B  Call anesthesia and [document] immediately.
+     B  Call anesthesia and [rehearse] immediately.
+     B* Call anesthesia and [escalate] immediately.
+     B  Call anesthesia and [translate] immediately.
+     chunks: Call anesthesia / and escalate / immediately / .   decoy=<and stand aside>
+       ~0: AND STAND ASIDE and escalate immediately .
+       ~1: Call anesthesia AND STAND ASIDE immediately .
+       ~2: Call anesthesia and escalate AND STAND ASIDE .
+[19.3] His glucose and oxygen levels both look normal.  || 혈당과 산소 수치 모두 정상으로 보여요. (17)  tag=수치 정상 icon=chartup
+     D1: 저혈당과 저산소는 각성을 늦출 수 있어요. (18)
+     D2: 혈당과 산소 수치를 방금 불러 드렸어요. (17)
+     why: "look normal"은 그 두 항목에 대한 말일 뿐, 반응 없음은 여전히 문제예요.
+     B  His glucose and oxygen levels both look [absent].
+     B  His glucose and oxygen levels both look [high].
+     B* His glucose and oxygen levels both look [normal].
+     B  His glucose and oxygen levels both look [low].
+     chunks: His glucose / and oxygen levels / both look normal / .   decoy=<look blurry>
+       ~0: LOOK BLURRY and oxygen levels both look normal .
+       ~1: His glucose LOOK BLURRY both look normal .
+       ~2: His glucose and oxygen levels LOOK BLURRY .
+[19.4] Let's escalate now and call for backup.  || 지금 상황을 격상하고 지원을 요청합시다. (18)  tag=지원 요청 icon=siren
+     D1: 지원을 요청할 번호를 크게 읽읍시다. (16)
+     D2: 지원이 오면 누가 뭘 할지 미리 나눕시다. (17)
+     why: "now"로 지원 요청을 뒤로 미루지 않는다고 분명히 해요.
+     B* Let's escalate now and call for [backup].
+     B  Let's escalate now and call for [linens].
+     B  Let's escalate now and call for [a porter].
+     B  Let's escalate now and call for [an interpreter].
+     chunks: Let's escalate now / and call / for backup / .   decoy=<and call for linens>
+       ~0: AND CALL FOR LINENS and call for backup .
+       ~1: Let's escalate now AND CALL FOR LINENS for backup .
+       ~2: Let's escalate now and call AND CALL FOR LINENS .
+  ORDER ko=원인 모를 각성 지연 대응 순서 | tag=None | why=먼저 부르고 기도를 지키며, 호흡과 혈당을 확인해 도착한 팀에 전해요.
+    1. I'm calling anesthesia now and staying on his airway.  (마취과를 부르고 기도를 지킬게요/호출/pager)
+    2. While I hold it, I'm reading his saturation off the monitor.  (기도를 지키며 모니터의 산소포화도를 읽을게요/호흡/stetho)
+    3. With that number noted, I'll get a glucose check next.  (그 수치를 확인했으니 다음은 혈당을 잴게요/혈당/lab)
+    4. They'll get both values and his drug list from me.  (두 수치와 투약 목록을 제가 전할게요/보고/board)
+    swap12: While I hold it, I'm reading his saturation off the monitor. | I'm calling anesthesia now and staying on his airway. | With that number noted, I'll get a glucose check next. | They'll get both values and his drug list from me.
+    swap23: I'm calling anesthesia now and staying on his airway. | With that number noted, I'll get a glucose check next. | While I hold it, I'm reading his saturation off the monitor. | They'll get both values and his drug list from me.
+    swap34: I'm calling anesthesia now and staying on his airway. | While I hold it, I'm reading his saturation off the monitor. | They'll get both values and his drug list from me. | With that number noted, I'll get a glucose check next.
+
+######## S20 순환 허탈 발생 | role=colleague persona=Aaron Webb/PACU RN / Male/panic acuity=critical
+   tagline: His pressure just crashed and he's barely perfusing — we're heading into circulatory collapse, call the code! | brief: 회복 중 순환 허탈이 발생한 환자에게 즉시 대응하세요.
+   keyPhrases: ["His pressure has crashed — he's collapsing.", 'Start fluids, call the code, and get help now.', "Let's find the cause while we resuscitate."]
+[20.0] His pressure has crashed — he's collapsing.  || 혈압이 급격히 떨어졌어요 — 허탈에 빠지고 있어요. (22)  tag=급격 저하 icon=siren
+     D1: 낮은 혈압은 뇌로 가는 피를 눈에 띄게 줄여요. (19)
+     D2: 낮은 혈압은 장기로 가는 피를 점점 줄여 가요. (19)
+     why: "crashed"와 "collapsing"을 이어 말해 지금 위급하다는 점이 전해져요.
+     B* His [pressure] has crashed — he's collapsing.
+     B  His [mood] has crashed — he's collapsing.
+     B  His [weight] has crashed — he's collapsing.
+     B  His [appetite] has crashed — he's collapsing.
+     chunks: His pressure / has crashed / — he's collapsing / .   decoy=<— he's sitting>
+       ~0: — HE'S SITTING has crashed — he's collapsing .
+       ~1: His pressure — HE'S SITTING — he's collapsing .
+       ~2: His pressure has crashed — HE'S SITTING .
+[20.1] Start fluids, call the code, and get help now.  || 수액을 시작하고, 코드를 부르고, 지금 도움을 요청하세요. (26)  tag=수액·코드 icon=pill
+     D1: 혈압 붕괴는 여러 장기의 손상을 아주 빠르게 불러와요. (23)
+     D2: 순환 허탈은 수액만으로는 풀리지 않는 때도 있어요. (22)
+     why: "call the code"는 병원 응급팀을 부른다는 표현이에요. 수액은 처방과 프로토콜을 따라요.
+     B  Start [meals], call the code, and get help now.
+     B  Start [visitors], call the code, and get help now.
+     B* Start [fluids], call the code, and get help now.
+     B  Start [lotion], call the code, and get help now.
+     chunks: Start fluids / , call the code / , and get help / now / .   decoy=<, move the chair>
+       ~0: , MOVE THE CHAIR , call the code , and get help now .
+       ~1: Start fluids , MOVE THE CHAIR , and get help now .
+       ~2: Start fluids , call the code , MOVE THE CHAIR now .
+       ~3: Start fluids , call the code , and get help , MOVE THE CHAIR .
+[20.2] Let's find the cause while we resuscitate.  || 소생시키면서 원인을 찾읍시다. (14)  tag=원인 탐색 icon=magnify
+     D1: 소생하며 쓸 기록지를 챙깁시다. (14)
+     D2: 허탈은 출혈 탓도 있음을 압시다. (14)
+     why: "while we resuscitate"로 처치를 멈추지 않고 원인을 함께 찾아요.
+     B  Let's find the cause while we [chart].
+     B  Let's find the cause while we [register].
+     B* Let's find the cause while we [resuscitate].
+     B  Let's find the cause while we [admit].
+     chunks: Let's find / the cause / while we resuscitate / .   decoy=<while we relocate>
+       ~0: WHILE WE RELOCATE the cause while we resuscitate .
+       ~1: Let's find WHILE WE RELOCATE while we resuscitate .
+       ~2: Let's find the cause WHILE WE RELOCATE .
+[20.3] His pressure is crashing — I need help in here now.  || 혈압이 급격히 떨어지고 있어요 — 지금 여기 도움이 필요해요. (26)  tag=도움 호출 icon=pager
+     D1: 급격한 혈압 저하는 의식까지 흐리게 만드는 법이죠. (22)
+     D2: 혈압 저하에는 출혈 같은 원인이 숨어 있기도 하죠. (21)
+     why: "in here now"로 어디에 언제 필요한지 바로 알려요.
+     B  His pressure is crashing — I need [privacy] in here now.
+     B* His pressure is crashing — I need [help] in here now.
+     B  His pressure is crashing — I need [directions] in here now.
+     B  His pressure is crashing — I need [advice] in here now.
+     chunks: His pressure / is crashing / — I need help / in here now / .   decoy=<— I need linens>
+       ~0: — I NEED LINENS is crashing — I need help in here now .
+       ~1: His pressure — I NEED LINENS — I need help in here now .
+       ~2: His pressure is crashing — I NEED LINENS in here now .
+       ~3: His pressure is crashing — I need help — I NEED LINENS .
+[20.4] Let's start fluids and call for backup right away.  || 수액을 시작하고 바로 지원을 요청합시다. (18)  tag=수액·지원 icon=siren
+     D1: 수액을 시작할 정맥로를 확인합시다. (16)
+     D2: 허탈은 금방 나빠진다는 점을 잊지 맙시다. (18)
+     why: 시작과 호출을 함께 말해 처치와 도움이 동시에 와요.
+     B  Let's start fluids and call for [a chaplain] right away.
+     B  Let's start fluids and call for [a porter] right away.
+     B* Let's start fluids and call for [backup] right away.
+     B  Let's start fluids and call for [an interpreter] right away.
+     chunks: Let's start fluids / and call / for backup / right away / .   decoy=<and call for takeout>
+       ~0: AND CALL FOR TAKEOUT and call for backup right away .
+       ~1: Let's start fluids AND CALL FOR TAKEOUT for backup right away .
+       ~2: Let's start fluids and call AND CALL FOR TAKEOUT right away .
+       ~3: Let's start fluids and call for backup AND CALL FOR TAKEOUT .
+  ORDER ko=순환 허탈 대응 순서 | tag=None | why=코드를 먼저 부르고 맥박을 확인한 뒤, 수액을 주며 도착한 팀에 알려요.
+    1. Calling the code now, so help is coming to us.  (지금 코드를 부를게요, 도움이 와요/호출/siren)
+    2. With the code called, I'm checking his pulse.  (코드를 불렀으니 맥박을 볼게요/맥박/stetho)
+    3. While someone stays on that pulse, I'll run the ordered fluids.  (누가 맥박을 계속 보는 동안 처방 수액을 올릴게요/수액/pill)
+    4. When the team arrives, I'll report his pressure and those fluids.  (팀이 오면 혈압과 수액을 알릴게요/보고/speech)
+    swap12: With the code called, I'm checking his pulse. | Calling the code now, so help is coming to us. | While someone stays on that pulse, I'll run the ordered fluids. | When the team arrives, I'll report his pressure and those fluids.
+    swap23: Calling the code now, so help is coming to us. | While someone stays on that pulse, I'll run the ordered fluids. | With the code called, I'm checking his pulse. | When the team arrives, I'll report his pressure and those fluids.
+    swap34: Calling the code now, so help is coming to us. | With the code called, I'm checking his pulse. | When the team arrives, I'll report his pressure and those fluids. | While someone stays on that pulse, I'll run the ordered fluids.

@@ -1,0 +1,457 @@
+theme: or-anaphylaxis
+changes:
+- kind: word-remove
+  id: w-room
+  why: 공통 쉬운 단어(room) — 어느 문장도 태그하지 않게 됨
+- kind: word
+  id: w-confirm
+  fields:
+  - ko
+  why: w-check의 ko(확인하다)와 같아 가름
+- kind: word-remove
+  id: w-door
+  why: 간호사가 이미 아는 말 — 어느 문장도 태그하지 않게 됨
+- kind: word-remove
+  id: w-know
+  why: 공통 쉬운 단어(know) — 어느 문장도 태그하지 않게 됨
+- kind: word
+  id: w-call
+  fields:
+  - ko
+  why: 태그 문장 대부분이 call for help·call the code — 소리 내어 알리다는 좁음
+- kind: word-remove
+  id: w-time
+  why: 공통 쉬운 단어(time) — 어느 문장도 태그하지 않게 됨
+- kind: word
+  id: w-flush
+  fields:
+  - en
+  - ipa
+  why: 문장에서 쓰는 증상 이름은 flushing
+- kind: word-remove
+  id: w-see
+  why: 공통 쉬운 단어(see) — 어느 문장도 태그하지 않게 됨
+- kind: word
+  id: w-set
+  fields:
+  - ko
+  why: w-prep의 ko(준비하다)와 같아 가름
+- kind: word
+  id: w-bag
+  fields:
+  - ko
+  why: 환기 백·수액 백 — 가방이 아님
+- kind: word
+  id: w-anesthesia
+  fields:
+  - ko
+  why: 태그 문장 call anesthesia는 마취과
+- kind: word
+  id: w-lead
+  fields:
+  - en
+  - ko
+  - ipa
+  why: 유일한 태그 문장이 a leading cause — 이끌다는 틀린 뜻
+- kind: word
+  id: w-document
+  fields:
+  - ko
+  why: w-note의 ko(기록하다)와 같아 가름
+- kind: word-remove
+  id: w-arm
+  why: 간호사가 이미 아는 말 — 어느 문장도 태그하지 않게 됨
+- kind: word-remove
+  id: w-hour
+  why: 공통 쉬운 단어(hour) — 어느 문장도 태그하지 않게 됨
+- kind: word
+  id: w-draw
+  fields:
+  - ko
+  why: '용어 지침: draw up은 뽑아 두다'
+- kind: word-remove
+  id: w-minute
+  why: 공통 쉬운 단어(minute) — 어느 문장도 태그하지 않게 됨
+- kind: word
+  id: w-respond
+  fields:
+  - ko
+  why: w-react의 ko와 가름
+- kind: word
+  id: w-difficult
+  fields:
+  - ko
+  why: difficult airway의 뜻에 맞춤
+- kind: word-remove
+  id: w-small
+  why: 간호사가 이미 아는 말 — 어느 문장도 태그하지 않게 됨
+- kind: word
+  id: w-surgical
+  fields:
+  - ko
+  why: surgical airway는 외과적 기도
+- kind: word
+  id: w-react
+  fields:
+  - ko
+  why: w-respond의 ko(반응하다)와 같아 가름
+- kind: sentence
+  situation: 알레르기 재확인
+  index: 2
+  fields:
+  - words
+  why: w-room 태그를 뺌(쉬운 단어)
+- kind: sentence
+  situation: epinephrine 위치 확인
+  index: 2
+  fields:
+  - words
+  why: w-door 태그를 뺌(쉬운 단어)
+- kind: sentence
+  situation: epinephrine 위치 확인
+  index: 4
+  fields:
+  - words
+  why: w-know 태그를 뺌(쉬운 단어)
+- kind: sentence
+  situation: 활력 급변 감시
+  index: 2
+  fields:
+  - words
+  why: w-time 태그를 뺌(쉬운 단어)
+- kind: sentence
+  situation: 피부 발진 관찰
+  index: 3
+  fields:
+  - words
+  why: w-see 태그를 뺌(쉬운 단어)
+- kind: sentence
+  situation: 원인 물질 중단
+  index: 4
+  fields:
+  - words
+  why: w-room 태그를 뺌(쉬운 단어)
+- kind: sentence
+  situation: 항생제 유발 반응
+  index: 1
+  fields:
+  - words
+  why: w-time 태그를 뺌(쉬운 단어)
+- kind: sentence
+  situation: 근이완제 반응
+  index: 2
+  fields:
+  - words
+  why: w-time 태그를 뺌(쉬운 단어)
+- kind: sentence
+  situation: 수액 부하 대응
+  index: 3
+  fields:
+  - words
+  why: w-arm 태그를 뺌(쉬운 단어)
+- kind: sentence
+  situation: 이상성 반응 감시
+  index: 0
+  fields:
+  - words
+  why: w-hour 태그를 뺌(쉬운 단어)
+- kind: sentence
+  situation: 이상성 반응 감시
+  index: 4
+  fields:
+  - words
+  why: w-hour 태그를 뺌(쉬운 단어)
+- kind: sentence
+  situation: epinephrine 투여
+  index: 0
+  fields:
+  - words
+  why: w-time 태그를 뺌(쉬운 단어)
+- kind: sentence
+  situation: epinephrine 투여
+  index: 1
+  fields:
+  - words
+  why: w-minute 태그를 뺌(쉬운 단어)
+- kind: sentence
+  situation: 기도 부종 폐쇄
+  index: 1
+  fields:
+  - words
+  why: w-small 태그를 뺌(쉬운 단어)
+- kind: sentence
+  situation: 알레르기 재확인
+  index: 0
+  fields:
+  - ko
+  why: 검토 A 반영
+- kind: sentence
+  situation: 알레르기 재확인
+  index: 2
+  fields:
+  - ko
+  why: 검토 A 반영
+- kind: sentence
+  situation: epinephrine 위치 확인
+  index: 0
+  fields:
+  - ko
+  why: 검토 A 반영
+- kind: sentence
+  situation: epinephrine 위치 확인
+  index: 1
+  fields:
+  - ko
+  why: 검토 A 반영
+- kind: sentence
+  situation: epinephrine 위치 확인
+  index: 2
+  fields:
+  - ko
+  why: 검토 A 반영
+- kind: sentence
+  situation: 활력 급변 감시
+  index: 4
+  fields:
+  - ko
+  why: 검토 A 반영
+- kind: sentence
+  situation: 저혈압·빈맥 초기
+  index: 3
+  fields:
+  - ko
+  why: 검토 A 반영
+- kind: sentence
+  situation: 저혈압·빈맥 초기
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 검토 A 반영
+- kind: sentence
+  situation: 기관지 경련 감시
+  index: 2
+  fields:
+  - ko
+  why: 검토 A 반영
+- kind: sentence
+  situation: 기관지 경련 감시
+  index: 3
+  fields:
+  - ko
+  why: 검토 A 반영
+- kind: sentence
+  situation: 기관지 경련 감시
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 검토 A 반영
+- kind: sentence
+  situation: 원인 물질 중단
+  index: 2
+  fields:
+  - ko
+  why: 검토 A 반영
+- kind: sentence
+  situation: 원인 물질 중단
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 검토 A 반영
+- kind: sentence
+  situation: 항생제 유발 반응
+  index: 0
+  fields:
+  - ko
+  why: 검토 A 반영
+- kind: sentence
+  situation: 항생제 유발 반응
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 검토 A 반영
+- kind: sentence
+  situation: 항생제 유발 반응
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 검토 A 반영
+- kind: sentence
+  situation: 근이완제 반응
+  index: 1
+  fields:
+  - ko
+  why: 검토 A 반영
+- kind: sentence
+  situation: 조영제·라텍스 감별
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 검토 A 반영
+- kind: sentence
+  situation: 중증도 등급 사정
+  index: 2
+  fields:
+  - ko
+  why: 검토 A 반영
+- kind: sentence
+  situation: 중증도 등급 사정
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 검토 A 반영
+- kind: sentence
+  situation: 이상성 반응 감시
+  index: 0
+  fields:
+  - ko
+  why: 검토 A 반영
+- kind: sentence
+  situation: 이상성 반응 감시
+  index: 2
+  fields:
+  - ko
+  why: 검토 A 반영
+- kind: sentence
+  situation: 이상성 반응 감시
+  index: 3
+  fields:
+  - ko
+  why: 검토 A 반영
+- kind: sentence
+  situation: epinephrine 투여
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 검토 A 반영
+- kind: sentence
+  situation: epinephrine 투여
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 검토 A 반영
+- kind: sentence
+  situation: 순환 허탈 CPR 준비
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 검토 A 반영(17.3은 코디네이터가 정한 값)
+- kind: sentence
+  situation: 기도 부종 폐쇄
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 검토 A 반영
+- kind: sentence
+  situation: 난치성 쇼크 승압
+  index: 3
+  fields:
+  - en
+  - ko
+  - chunks
+  - words
+  why: 검토 A 반영
+- kind: sentence
+  situation: 난치성 쇼크 승압
+  index: 4
+  fields:
+  - en
+  - ko
+  - chunks
+  why: 검토 A 반영
+- kind: sentence
+  situation: 위기 후 중환자 이송
+  index: 2
+  fields:
+  - ko
+  why: 검토 A 반영
+- kind: word
+  id: w-pattern
+  fields:
+  - example
+  why: 예문으로 쓰는 6.4의 en이 바뀜
+- kind: word
+  id: w-bronchodilator
+  fields:
+  - example
+  why: 예문으로 쓰는 7.4의 en이 바뀜
+- kind: word
+  id: w-anesthesia
+  fields:
+  - example
+  why: 예문으로 쓰는 7.4의 en이 바뀜
+- kind: word
+  id: w-switch
+  fields:
+  - example
+  why: 예문으로 쓰는 8.3의 en이 바뀜
+- kind: word
+  id: w-write
+  fields:
+  - example
+  why: 예문으로 쓰는 9.3의 en이 바뀜
+- kind: word
+  id: w-begin
+  fields:
+  - example
+  why: 예문으로 쓰는 9.3의 en이 바뀜
+- kind: word
+  id: w-likely
+  fields:
+  - example
+  why: 예문으로 쓰는 9.4의 en이 바뀜
+- kind: word
+  id: w-treat
+  fields:
+  - example
+  why: 예문으로 쓰는 12.3의 en이 바뀜
+- kind: word
+  id: w-chest
+  fields:
+  - example
+  why: 예문으로 쓰는 17.3의 en이 바뀜
+- kind: word-remove
+  id: w-disappear
+  why: 17.3의 새 en에 없고 다른 문장이 쓰지 않음
+- kind: word
+  id: w-plan
+  fields:
+  - example
+  why: 예문으로 쓰는 18.4의 en이 바뀜
+- kind: word
+  id: w-low
+  fields:
+  - example
+  why: 예문으로 쓰는 19.3의 en이 바뀜
+- kind: word
+  id: w-react
+  fields:
+  - example
+  why: 예문으로 쓰는 16.3의 en이 바뀜
