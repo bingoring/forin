@@ -35,3 +35,6 @@
   - 출처를 확인하지 않은 사실문 오답 13개: 그대로 6.0·8.5·14.2(induction), 2.2·6.2·9.2·12.3·12.4(regional), 말끝만 바뀜 11.3. 문장이 바뀌어 없어지거나 새 값이 된 것 7.3·18.4(induction), 9.4·10.3(regional).
   - 새로 들어온 사실문 오답(출처 확인 안 함): induction 17.4 「아나필락시스는 혈압을 크게 낮춰요」, regional 10.3 「척추마취 후의 어지러운 느낌은 확인해 봐야 해요」. 독립 리뷰 범위에 넣는다.
 - **「정할 것」 후보(반영하지 않음):** regional 상황 12의 skills `예방 안내`(제목·brief의 「예방」을 「안내」로 바꾼 것과 어긋남, 요청서에 없던 값).
+- **2026-12-22 Opus 교체·정본 합침 끝(02e47474).** 비교는 `kp-2026-12-22/_check_kp.py <주제>`. Fable 독립 리뷰 넷을 백그라운드로 시작(지시문 `fable-<주제>-<1|2>.md`, 결과 `kp-2026-12-22/REVIEW-fable-<주제>-<1|2>.md`). 끝나면: 결함마다 판정 → `kp-2026-12-22/or/fable_<주제>.py`로 반영(keyPhrase·seed가 걸린 것은 반영하지 않고 「정할 것」) → 리뷰어 제안과 다르게 넣은 값은 Opus 재확인(본보기 `prompts/batch13/recheck-opus.md`) → merge 다시(`merge_dept_lessons.py or wip/kp-2026-12-22/merge --replace` → changes 복사 → gencontent → 검사기 두 기준 → Go·아이콘 테스트).
+- 아이콘 테스트: `cd mobile && ln -s /Users/ywyeom/private/forin/mobile/node_modules node_modules && npx jest src/theme/contentIcons.test.ts; rm node_modules`(링크를 커밋하지 않는다).
+- **「정할 것」 후보 추가(반영하지 않음):** regional 15.0 `The block level is too high…`과 20.0 `The spinal didn't give us enough coverage.`(진단·실패를 학습자가 먼저 말함, 공통 선 4), 9.0 `Tell me right away if you feel any shooting…`(환자가 이미 느낌을 말한 뒤라 어색). 리뷰어 의견을 받아 추천을 정한다.
