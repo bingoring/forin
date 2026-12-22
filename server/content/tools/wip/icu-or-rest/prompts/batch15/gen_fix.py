@@ -9,7 +9,20 @@ KPEN = {
 }
 NEN = {"or-anaphylaxis": 19, "or-pacu-emergence": 9}
 SPEC = {
-"or-anaphylaxis": """(검토 A 2단계와 검토 B가 끝난 뒤 채움)""",
+"or-anaphylaxis": """
+### 검토 A(`fix-or-anaphylaxis-A.md`)에서 넣을 것
+- 단어 §3의 19건, slider·swap §4-1의 15건, context §4-2, 비keyPhrase 문장 §5-1(en 13문장, ko만 4문장, 1.3·2.1의 words), keyPhrase ko §5-2의 13문장, why §5-4(앞의 두 표). distractorsEn의 품사가 다른 37단어(§7)는 LOW라 넣지 않고 OR 일괄 정비로 넘깁니다.
+- 값은 검토자가 남긴 데이터 `_reviewA_or-anaphylaxis_vals.py`에서 가져와도 됩니다. 표와 데이터가 다르면 표를 따르고 돌려줄 말에 적으세요.
+- **17.3만 A의 값을 쓰지 않습니다**(작업 세션이 정함, 결정 요청서가 압박 시작 기준을 17.3 문장에도 넣기로 했기 때문): en `Start chest compressions if systolic is under 50, even with a pulse.` · chunks `["Start", "chest compressions", "if systolic is under 50", ", even with a pulse", "."]` · words `[w-chest, w-compression, w-pulse]` · ko 「수축기 혈압이 50 아래면, 맥박이 있어도 흉부 압박을 시작하세요.」 · goal 1 · why 「맥박이 없을 때만이 아니라, 맥박이 있어도 수축기 혈압이 50 아래면 바로 압박을 시작해요. 마취과가 부르면 바로 움직여요.」. `w-disappear`는 쓰임이 0이 되니 카드를 지우고 changes에 `word-remove`로 적습니다.
+- **유지하는 17.0·4.2·15.2의 보완은 반드시 넣습니다**(결정에 붙은 조건): why는 §5-4의 첫 표, order 17·4·15는 B 사본의 값입니다. B 사본의 값에 다음이 남아 있는지 확인하고, 없으면 A §5-5의 완결 값을 넣으세요. 17은 맥박이 남은 채로 압박을 시작하는 말로 끝난다. 4에는 「피부가 깨끗해도 안심할 수 없다」가 있다. 15는 도움 요청이 맨 앞이다.
+- order 15의 첫 줄은 `Anesthesia says it's anaphylactic shock — please call for help right now.` · 「마취과가 아나필락시스 쇼크래요. 지금 도움을 불러 주세요.」입니다.
+- `w-line`의 예문은 8.1이 다음 단계에서 바뀌므로 지금 새 8.3으로 옮깁니다(A §11).
+- A §11(교체 단계용 값)과 §5-4의 「교체 단계에서 넣는 why」는 다음 단계의 몫입니다.
+
+### 두 검토가 겹치는 곳
+- 비keyPhrase 13문장의 en·chunks·words·ko·goal·why는 A(17.3은 위 값)를, tag·icon·decoy·distractorsKo·blank는 B를 따릅니다.
+- order는 B 사본의 값을 따릅니다. 다만 1·3·7·14·15·17·18·20에서 A의 지적(HIGH)이 남아 있으면 A의 방향대로 고치고 적으세요.
+""",
 "or-pacu-emergence": """
 ### 검토 A(`fix-or-pacu-emergence-A.md`)에서 넣을 것
 - 단어 §3의 30건과 §3-2(예문을 가는 카드 25장, exKo만 바꾸는 카드), 뉘앙스 §4-1·§4-2, 비keyPhrase 문장 §5-1(S1~S20), keyPhrase ko §5-2의 9문장, why §5-4.
@@ -73,6 +86,4 @@ def make(t):
 
 if __name__ == "__main__":
     for t in SPEC:
-        if t == "or-anaphylaxis" and SPEC[t].startswith("(검토"):
-            print(t, "아직 채우지 않음"); continue
         s = make(t); io.open(os.path.join(HERE, f"fix-{t}.md"), "w", encoding="utf-8").write(s); print(t, len(s))

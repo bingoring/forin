@@ -27,3 +27,6 @@
 - 2026-12-22 21:1x 교체 단계 준비물 `../../../kp-2026-12-22b/`: BRIEF, `_make_kp.py`→`or/kpdata-<주제>.yaml`(en 28·chunks 23, 검사 통과), `_make_seed.py`→`or/seed-<주제>.yaml`(135건, 정본 옛 값과 일치), `_apply_canon.py` 사본에 시험 적용함. 새 상대 값 `마취 테크`는 코드에 값 목록이 없어 그대로 받아들임(`persona.sub`는 자유 문자열, 대화 화면·인계에 그대로 표시).
 
 - 2026-12-22 21:24 검토 A 2단계 pacu 끝(165e8232, 101건·HIGH 7). 검토 B pacu에 새 문장 18개와 ko 기준으로 v46 값을 맞춰 달라고 전달함. 수정 지시문은 `gen_fix.py`(pacu `fix-or-pacu-emergence.md` 만듦, anaphylaxis는 SPEC을 채워야 함). 「정할 것」 후보: pacu seed 13 goals 1, seed 7 goals 2(A §10).
+- 2026-12-22 21:39 검토 A 2단계 anaphylaxis 끝(edc9b901, 117건·CRITICAL 2·HIGH 18). 두 검토 B에 A의 새 문장·ko·order 문제를 전달해 v46 값을 새 문장 기준으로 다시 쓰게 함. 수정 지시문 둘은 `gen_fix.py`로 만듦.
+- **작업 세션이 정한 값(독립 리뷰 대상):** anaphylaxis 17.3 en `Start chest compressions if systolic is under 50, even with a pulse.`(A의 제안은 `Don't wait for the pulse to disappear to start chest compressions.`. 요청서가 기준을 17.3 문장에도 넣기로 했음), `w-disappear` 카드 삭제.
+- **「정할 것」 후보:** pacu seed 13 goals 1, seed 7 goals 2(A §10) · anaphylaxis 8.1 `IV tubing`의 근거가 요청서에 적은 것보다 약함(NAP6 권고 20은 콜로이드 한정) · 17.0·4.2·15.2의 독립 리뷰 판정과 대안 문장.
