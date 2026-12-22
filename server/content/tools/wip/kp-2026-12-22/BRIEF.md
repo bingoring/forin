@@ -1,6 +1,6 @@
 # kp-2026-12-22 — OR 묶음 14 keyPhrase·seed 교체
 
-2026-12-22 오너 결정: 요청서 `../icu-or-rest/prompts/batch14/owner-decisions.md`(bbddd963)의 결정 1~6 권고 전부 **「권고대로」**(중재자 경유).
+2026-12-22 오너 결정: 요청서 `../icu-or-rest/prompts/batch14/owner-decisions.md`(ca21bec8)의 결정 1~6 권고 전부 **「권고대로」**(중재자 경유).
 근거와 대안 원문: `../icu-or-rest/or/fix-or-induction-airway-A.md` §9·§9-1-2·§10, `../icu-or-rest/or/fix-or-regional-spinal-A.md` §9·§9-1-2·§10. 두 문서 모두 **§9-1-2가 앞 절보다 우선하고, 요청서의 값이 두 문서보다 우선한다.**
 seed 기준: DECISIONS 2026-12-03(tagline이 학습자 대사와 겹치면 keyPhrase는 두고 seed를 고친다)·2026-12-04(tagline은 상대가 할 수 있는 말로, 학습자가 이어서 묻거나 확인할 내용을 상대가 먼저 말하지 않게).
 

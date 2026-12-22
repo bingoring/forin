@@ -1,6 +1,6 @@
 # OR 묶음 14 — 오너 결정 반영 값과 재확인 20칸 독립 리뷰 (Fable)
 
-2026-12-22. 지시문은 `wip/icu-or-rest/prompts/batch14/fable-owner.md`와 중재자의 추가 전달 둘(15.3 앞 절 판정 → 오너 결정으로 `Her breathing looks labored`가 된 새 값 리뷰, 커밋 00b8608f)이다. 리뷰한 head는 4d3d6bcb이고, 저장소 파일은 이 문서 말고 고치지 않았다.
+2026-12-22. 지시문은 `wip/icu-or-rest/prompts/batch14/fable-owner.md`와 중재자의 추가 전달 둘(15.3 앞 절 판정 → 오너 결정으로 `Her breathing looks labored`가 된 새 값 리뷰, 커밋 eae55039)이다. 리뷰한 head는 400ad564이고, 저장소 파일은 이 문서 말고 고치지 않았다.
 
 ## 결론
 
@@ -44,7 +44,7 @@ NIT(고치지 않아도 된다, 값은 참고):
 - order 15: 줄 1 → 줄 2 `So I'm calling for help right now.` 순서가 바뀌면 `So`가 뜨므로 고정된다. 줄 1 ko는 15.0 ko와 같다.
 - 옆 값: L4.
 
-### regional 15.3 (새 값, 00b8608f)
+### regional 15.3 (새 값, eae55039)
 - en `Her breathing looks labored — could the block be too high?`: 자연스러운 영어다. `labored`는 호흡을 주어로 쓰는 표준 표현이고 `looks`가 본 대로 말하는 톤을 만든다. 높은 블록에서는 숨이 얕고 약해지며 목소리가 작아지는 모습이 더 흔하지만(내 기억), 힘들게 쉬는 모습도 `labored`로 부르는 범위라 사실 오류로 보지 않는다. en은 그대로 둔다.
 - `could the block be too high?`: 위기에서 간호사가 마취과 의사에게 원인을 묻는 말로 자연스럽고, 판단을 넘기지 않는다.
 - 15.0과 다른 연습이 된다. 주어(She ↔ Her breathing), 동사(struggling to breathe ↔ looks labored), 뒤 절(I'm worried … ↔ could … ?)이 모두 다르다. 내용이 같은 것은 17.0·17.3처럼 이 주제의 비keyPhrase 변주 관례다.

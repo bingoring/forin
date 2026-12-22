@@ -16,7 +16,7 @@ import yaml
 from _fable_lib import Doc, HERE
 
 CH = {'or-regional-spinal': [], 'or-induction-airway': []}
-EARLIER = {'15.3': 'Her breathing is struggling — could the block be too high?'}  # 이 스크립트가 처음 넣었던 값(04615208)
+EARLIER = {'15.3': 'Her breathing is struggling — could the block be too high?'}  # 이 스크립트가 처음 넣었던 값(c74f51c9)
 
 
 def put(D, ref, old_en, fields, reason, /, **new):

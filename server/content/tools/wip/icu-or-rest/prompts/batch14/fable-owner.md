@@ -13,7 +13,7 @@ git worktree `/Users/ywyeom/private/forin/.claude/worktrees/2-9-or-batch14-18d23
 
 ## 읽을 것
 
-- 바뀐 값: `git diff b87d6bfc 04615208 -- server/content/tools/wip/kp-2026-12-22/or/or-regional-spinal.yaml server/content/tools/wip/kp-2026-12-22/or/or-induction-airway.yaml`
+- 바뀐 값: `git diff 5a502a11 c74f51c9 -- server/content/tools/wip/kp-2026-12-22/or/or-regional-spinal.yaml server/content/tools/wip/kp-2026-12-22/or/or-induction-airway.yaml`
 - 반영 스크립트 `wip/kp-2026-12-22/or/owner_b14.py`(이유가 적혀 있다), `wip/kp-2026-12-22/or/seed-or-regional-spinal-r2.yaml`
 - 장면(tagline·persona·goals): `../nurse/topics/or.yaml`의 두 주제
 - 결정의 근거: `docs/waypoint/02-construction/09-lesson-four-steps.md` 맨 위 검토 요약의 정할 것 2, `wip/kp-2026-12-22/RECHECK-opus-b14.md` 4절
