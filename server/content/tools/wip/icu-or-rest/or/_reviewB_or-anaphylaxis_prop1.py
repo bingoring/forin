@@ -110,7 +110,7 @@ ORD = {
   'c':('기타',"첫 줄 「Sure, …」가 새 tagline의 물음(먼저 짚을 것이 있나요?)에 답하지 않음")},
 '1': {'lines':{0:{'en':'Mostly antibiotics and muscle relaxants, and sometimes latex.','ko':'주로 항생제와 근이완제고, 가끔 라텍스예요.','note':'답','icon':'pill'},
   1:{'en':'She already has that last one, latex, on her allergy list.','ko':'마지막에 말한 라텍스는 이미 알레르기 목록에 있어요.'},
-  2:{'en':"So I've set out latex-free gloves and supplies for her.",'ko':'그래서 라텍스 없는 장갑과 물품을 꺼내 놨어요.'},
+  2:{'en':"With that on her list, I've set out latex-free gloves and supplies.",'ko':'목록에 있으니 라텍스 없는 장갑과 물품을 꺼내 놨어요.'},
   3:{'en':"With latex covered, let's watch her skin as each drug goes in.",'ko':'라텍스는 챙겼으니 약이 들어갈 때마다 피부를 봅시다.'}},
   'ko':'원인을 알려 주고 대비하기',
   'why':'무엇이 흔한 원인인지 답한 뒤 이 환자의 위험을 짚고, 그에 맞춘 준비를 알리고, 투여 순간을 함께 보자고 해요.',

@@ -40,10 +40,11 @@ for si,s in enumerate(src['situations']):
         for f in('ko','why'):
             if f in v: L.append(f"  - {f} → {v[f]}")
 tot=sum(cnt.values())
+_n=[c for v in P.values() for c in v['c'].values() if c[1].startswith(('새 en:','새 ko:'))]; nw=len(_n); ns=sum(c[0]=='안전' for c in _n); assert not [c for c in _n if c[0]=='정답둘']; print('새 en·ko 때문',nw,'안전',ns)
 h=f"## 상황별 고칠 것 — {tot}건 (안전 {cnt['안전']} · 정답 둘 {cnt['정답둘']} · 기타 {cnt['기타']})\n"
 h+=' · '.join(f"{f} {sum(c.values())}(안전 {c['안전']} · 정답 둘 {c['정답둘']} · 기타 {c['기타']})" for f,c in by.items())
 h+=(f"\n\n문장 {len(P)}개 · order {len(ORD)}장 · en이 바뀌는 keyPhrase {len(B.NEWEN)}개(피할 것만, 사본은 옛 값). 새 값은 모두 사본 `_reviewB_{T}_after.yaml`에 들어 있습니다. 「검토 A 값」 줄(문장 {len(set(AB.SENT)|set(AB.KO)|set(AB.WHY))}개, 17.3은 「코디네이터 값」)은 A의 결정을 옮긴 것이라 건수에 넣지 않았고, 완결된 값이므로 그대로 넣으면 됩니다. "
-    "[안전]·[정답 둘]·[기타]와 사유는 **원래 값**에 대한 것입니다. 모양은 오답 두 칸의 전→후입니다(S 장면 속 상태·행동의 세부·참인 다른 이유·묻는 길 / P 앞 단계 / N 뒤 단계 / F 장면 밖에서도 그대로인 일반 사실). "
+    f"[안전]·[정답 둘]·[기타]와 사유는 **원래 값**에 대한 것입니다. 다만 사유가 「새 en:」이나 「새 ko:」로 시작하는 {nw}건은 원본의 결함이 아니라 문장이 바뀌어서 생긴 것입니다(안전 {ns} · 기타 {nw-ns}). 모양은 오답 두 칸의 전→후입니다(S 장면 속 상태·행동의 세부·참인 다른 이유·묻는 길 / P 앞 단계 / N 뒤 단계 / F 장면 밖에서도 그대로인 일반 사실). "
     "빈칸 정답 칸의 자리는 원래와 같습니다. order 줄은 적힌 필드만 바뀝니다.")
 L.append("\n### 단어 카드(새 문장 때문에 검사가 요구한 것만)\n예문으로 쓰는 문장이 바뀐 카드의 `example`·`exKo`와, 쓰는 문장이 없어진 카드의 삭제입니다. 단어의 나머지 값은 검토 A §3에서 가져옵니다.")
 bw={w['id']:w for w in aft['words']}

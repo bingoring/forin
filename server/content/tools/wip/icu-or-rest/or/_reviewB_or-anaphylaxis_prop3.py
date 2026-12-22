@@ -65,8 +65,10 @@ P = {
   'c':{'d0':('기타',"「수액의 기간」은 우리말로 뜻이 서지 않음"),
        'decoy':('안전',"「Have epi and linens stay at the bedside」는 곁에 둘 수액을 침구로 바꿈(나열 항목 바꾸기)")}},
 '14.3': {'shape':'FS',
+  'd0':'이상성(두 단계) 반응은 첫 반응과 다른 모습일 수도 있어요.',
   'd1':'아직도 목이 조이는 느낌이 조금 남아 있을 수 있어요.',
-  'c':{'d1':('기타',"오답 둘 다 사실문. 정답과 같은 틀(~ㄹ 수 있어요)의 덜 안심되는 상태로")}},
+  'c':{'d0':('기타',"새 ko: 정답이 「이상성(두 단계)」로 바뀌어 풀이 없는 「이상성」이 모양으로 걸러짐. 표기를 맞춤"),
+       'd1':('기타',"오답 둘 다 사실문. 정답과 같은 틀(~ㄹ 수 있어요)의 덜 안심되는 상태로")}},
 }
 ORD = {
 '10': {'lines':{0:{'en':'Yes, they can — and hers went in just before her pressure fell.','ko':'네, 그럴 수 있어요. 혈압이 떨어지기 직전에 들어갔어요.','note':'답'},
@@ -91,12 +93,12 @@ ORD = {
 '13': {'lines':{0:{'en':'Open the left IV all the way while I open the right.','ko':'왼쪽 라인을 끝까지 열어 주세요. 저는 오른쪽을 열게요.','note':'개방','icon':'run'},
   1:{'en':'Now that both are flowing, put pressure bags on them.','ko':'이제 둘 다 흐르니 압력백을 씌워 주세요.','note':'가압','icon':'gear'},
   2:{'en':'With those squeezing, get the next two bags ready to hang.','ko':'압력이 걸렸으니 다음 백 두 개를 준비해 주세요.','note':'다음 백','icon':'pushpin'},
-  3:{'en':"As each bag finishes, I'll call out the volume to anesthesia.",'ko':'백이 끝날 때마다 제가 마취과에 양을 알릴게요.'}},
+  3:{'en':"As you hang each of those two, I'll call out the total to anesthesia.",'ko':'그 두 백을 걸 때마다 제가 마취과에 총량을 알릴게요.'}},
   'why':'두 라인을 나눠 열고, 흐르는 백에 압력을 걸고, 이어서 걸 백을 준비시킨 뒤, 들어간 양을 알려요.',
   'c':('기타',"새 상대가 「어떻게 도울까요」라고 묻는데 네 줄이 모두 혼자 하는 일이라 도울 일을 말하지 않음")},
 '14': {'lines':{0:{'en':'Not yet — keep her on the monitor, because it can come back.','ko':'아직이요, 반응이 다시 올 수 있으니 모니터를 계속 달아 두세요.'},
   1:{'en':"While she's on it, tell her which symptoms to report.",'ko':'달아 둔 동안 알려야 할 증상을 환자에게 말해 주세요.'},
-  3:{'en':'If she mentions any of them, call anesthesia right away.','ko':'그중 하나라도 말하면 바로 마취과에 연락하세요.','note':'연락'}},
+  3:{'en':'If she mentions any of those three, call anesthesia right away.','ko':'그 셋 중 하나라도 말하면 바로 마취과에 연락하세요.','note':'연락'}},
   'why':'좋아 보여도 퇴실 준비로 넘어가지 않고 감시부터 이어 둬요. 알릴 증상을 환자에게 말해 두고, 퇴실 시점은 병원 기준과 마취과 지시를 따라요.',
-  'c':('안전',"새 상대가 「퇴실 서류를 시작해도 되나요」라고 묻는데 첫 줄 「Agreed」는 퇴실에 동의하는 말로 들림. 값은 검토 A §5-5와 같게 맞춤")},
+  'c':('안전',"새 상대가 「퇴실 서류를 시작해도 되나요」라고 묻는데 첫 줄 「Agreed」는 퇴실에 동의하는 말로 들림. 검토 A §5-5의 값에서 4줄만 `any of them`을 `any of those three`로 다듬음(3·4줄을 바꿔 읽어도 자연스러워서)")},
 }

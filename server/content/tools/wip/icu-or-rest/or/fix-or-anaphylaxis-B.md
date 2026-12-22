@@ -5,7 +5,9 @@
 - **사본에 든 것:** ① 검토 A의 최종 문장 값(en이 바뀌는 비keyPhrase 13문장, ko만 바뀌는 17문장, 4.2·15.2·17.0의 why) ② 그 위에서 새로 쓰거나 고친 `distractorsKo`·`blank`·`decoy`·`tag`·`icon`·`why`와 order 21장 ③ 새 문장을 예문으로 쓰는 단어 카드의 `example`·`exKo`.
 - **17.3은 검토 A의 값이 아니라 코디네이터가 정한 값입니다.** 「수축기 혈압 50 아래면 맥박이 있어도 시작」이 en에 들어갔습니다. 사실과 안전에서 문제를 찾지 못했습니다(검토 A §0 F14와 같음). `w-disappear`는 쓰는 문장이 없어져 사본에서 지웠습니다.
 - **옛 값 그대로인 것:** en이 바뀌는 keyPhrase 19문장은 교체 단계 몫이라 옛 값을 뒀고, 목록에는 「피할 것」만 적었습니다. 단어의 나머지 값, 뉘앙스, 새 tagline·상대, 다시 자르는 chunks도 넣지 않았습니다.
-- **대조:** 아래 목록과 사본을 `crosscheck.py`로 양방향 대조했습니다(새 값 366개, 사본 변경 523개, 불일치 0). 문장 en·ko·chunks·words가 A의 값과 같은지도 봤습니다.
+- **대조:** 아래 목록과 사본을 `crosscheck.py`로 양방향 대조했습니다(새 값 368개, 사본 변경 526개, 불일치 0). 문장 en·ko·chunks·words가 A의 값과 같은지도 봤습니다.
+- **건수를 견줄 때:** 198건 가운데 31건은 원본의 결함이 아니라 en·ko가 바뀌어서 생긴 것입니다(안전 2, 기타 29). 사유가 「새 en:」이나 「새 ko:」로 시작합니다. 원본의 결함은 167건(안전 109 · 정답 둘 16 · 기타 42)입니다.
+- **검토 A 값의 출처:** `abase.py`가 `_reviewA_or-anaphylaxis_vals.py`를 돌릴 때마다 읽습니다. 이번에 쓴 것은 12-22 21:38 판(md5 `c9af293647dc069308d20af1464e2f40`)입니다. 그 파일이 또 바뀌면 사본도 다시 만들어 대조해야 합니다.
 - **다시 읽기:** 사본을 표로 다시 뽑아 빈칸 네 줄, decoy를 청크 자리마다 넣은 문장, order 이웃 줄 교환을 끝까지 읽었습니다.
 
 **검사하는 법.** `_reviewB_or-anaphylaxis_verify.sh`를 돌립니다. 사본과 `_reviewB_or-anaphylaxis_changes-merged.yaml`(원래 변경 목록 36건 + 이번 43건)을 임시 폴더에 나란히 두고 검사합니다. 사본만 `verify_one_theme.py`에 넣으면 작업 폴더의 옛 변경 목록을 읽어 V16이 납니다. 수정 단계에서는 이 43건을 `changes-or-anaphylaxis.yaml`에 더해야 합니다.
@@ -16,18 +18,18 @@
 | 항목 | 점수 | 근거 |
 |---|---|---|
 | 1 why | 4 | 저작 메모가 남은 곳은 없습니다. 이 문서가 고치는 것은 둘(8.0 정맥로를 지킨다는 말, 12.2 용량을 정하는 사람)이고 값은 검토 A와 같습니다. [안전]인 4.2·15.2·17.0·17.3은 A와 코디네이터의 값으로 이미 들어갔습니다 |
-| 2 빈칸 | 2 | 32곳을 고칩니다. 넣어 읽으면 위험한 것 28, 정답이 둘인 것 1(14.1), 새 en 때문에 바꾸는 것 3입니다 |
+| 2 빈칸 | 2 | 33곳을 고칩니다. 넣어 읽으면 위험한 것 29, 정답이 둘인 것 1(14.1), 새 en 때문에 바꾸는 것 3입니다 |
 | 3 decoy | 2 | 36곳을 고칩니다. 조립하면 확인 대상·시점·지시가 바뀌는 것 30, 정답 둘 1(15.4), 새 en 때문에 바꾸는 것 5입니다 |
-| 4 distractorsKo | 2 | 210칸 중 92칸을 고칩니다. 안전 41, 정답 둘 14, 기타 37입니다. 오답 둘 다 사실문인 문장이 26, 위기 15~20의 앞 단계 오답이 24문장 35칸이었습니다 |
+| 4 distractorsKo | 2 | 210칸 중 93칸을 고칩니다. 안전 41, 정답 둘 14, 기타 38입니다. 오답 둘 다 사실문인 문장이 26, 위기 15~20의 앞 단계 오답이 24문장 35칸이었습니다 |
 | 5 order | 1 | 21장 모두 새 tagline에 답하지 않거나 상대와 맞지 않아 다시 썼습니다. 안전 문제가 8장입니다 |
 | 6 tag·icon | 4 | 고치는 것은 tag 9, icon 4입니다. 대부분 새 en에 맞춘 것이고, tag 둘(8.3 「라인 새로」, 12.3 「사정 제안」)은 뜻이 안전과 어긋났습니다 |
 | 8 파일럿 갈래 | 2 | 「둘 다 사실문이면 오답」, 「준비하는 말이면 오답」이 원본의 가장 큰 모양 단서였습니다 |
 
-## 심각한 문제 (안전 110건 — 반영 없이 내보내면 안 됨)
+## 심각한 문제 (안전 111건 — 반영 없이 내보내면 안 됨)
 1. **위기(15~20)에서 처치·호출을 준비로 미루는 앞 단계 오답.** 원본 24문장 35칸입니다. 비keyPhrase와 유지하는 keyPhrase 14문장의 22칸은 모두 없앴습니다(15.2·15.4·16.3·16.4·17.0·17.1·17.3·17.4·18.4·19.3·19.4·20.2·20.3·20.4). **en이 바뀌는 10문장의 13칸은 옛 값이라 사본에 남아 있습니다**(15.0·15.1·16.0·16.1·16.2·17.2·18.2·19.1·19.2·20.1). 교체 단계에서 그대로 옮기면 안 됩니다.
 2. **긴급 장면(6~14)에서 중단·호출·처치를 미루거나 다른 일로 바꾼 오답.** 6.3 「혈압은 자동으로도 재져요」, 6.4 「시간순으로 계속 지켜봐요」, 7.2·7.4 두 칸씩, 8.0 「줄을 짚으세요」, 8.2·8.4 치우기를 살피기로, 8.3 「새 라인」(정맥로를 새로 잡는 말), 13.0 「조절기를 앞으로 빼세요」.
 3. **평소 장면에서 시점·대상을 바꾼 오답.** 0.4 공유를 차트 입력으로, 1.2 약을 준 직후를 직전으로, 1.4 알레르기 확인을 투여 뒤로, 3.1 심박수를 심전도로, 4.3 알리기를 묻기로, 4.4 「적어 둘 만한 소견」, 5.3 기도 장비를 간호사가 고르는 말, 20.0 중환자실이 필요하다는 판단을 침상 확인으로.
-4. **넣어 읽으면 위험한 빈칸 보기 28문장.** 0.0·0.4·1.3·2.2·2.3·4.0·4.4·5.4·6.0·6.3·7.0·9.3·10.1·10.2·12.2·13.4·15.4·16.3·16.4·17.0·17.3·17.4·18.0·18.1·18.3·18.4·19.4·20.4입니다. 예: 5.4 「mask leaks well before we start」, 6.0 「heart rate's settling」, 12.2 「The grade cancels the epi dose」, 13.4 「both gas lines running wide open」, 17.0 「prep for discharge」, 18.0 「The airway is clearing」, 18.3 「looks easier to secure」.
+4. **넣어 읽으면 위험한 빈칸 보기 29문장.** 0.0·0.4·1.3·2.2·2.3·4.0·4.4·5.4·6.0·6.3·7.0·8.3·9.3·10.1·10.2·12.2·13.4·15.4·16.3·16.4·17.0·17.3·17.4·18.0·18.1·18.3·18.4·19.4·20.4입니다. 예: 5.4 「mask leaks well before we start」, 6.0 「heart rate's settling」, 12.2 「The grade cancels the epi dose」, 13.4 「both gas lines running wide open」, 17.0 「prep for discharge」, 18.0 「The airway is clearing」, 18.3 「looks easier to secure」.
 5. **조립하면 위험한 decoy 30문장.** 0.0·0.1·0.2·0.3·0.4·1.2·2.0·2.2·2.3·3.1·3.3·4.0·4.4·5.1·5.4·6.3·7.1·7.4·8.2·8.4·10.3·11.0·13.4·14.2·15.2·16.3·16.4·17.1·17.4·18.1입니다. 예: 2.2 「The code cart is right outside the window」, 13.4 「Keep both suction hoses running wide open」, 15.2 「Call for help and start the stopwatch」, 17.1 「Get the knee pads on now」.
 6. **order 안전 8장(4·7·8·14·16·17·18·20).** 아래 「order 21장과 검토 A의 지적」에 하나씩 적었습니다.
 7. **why·tag.** 8.0의 why가 정맥로까지 빼라는 말로 읽힐 수 있었고, 8.3의 tag 「라인 새로」와 12.3의 tag 「사정 제안」이 옛 en의 위험한 뜻을 담고 있었습니다.
@@ -41,7 +43,7 @@
 - **17.3:** 압박을 미루는 말, 다른 기준·수치를 대는 말, 맥박이 없어질 때까지 기다리는 말을 쓰지 않았습니다. 빈칸 보기에도 수치가 없습니다.
 
 ## order 21장과 검토 A의 지적
-검토 A §5-5가 적은 문제(상대·역할·첫 줄)를 21장 모두에서 하나씩 확인했습니다. 4·14·15·17은 A의 완결 값을 그대로 썼습니다. 네 장 모두 앞 줄을 가리키는 말(`those`·`With it lifted`, `While she's on it`·`any of them`, `With help on the way`·`Cart's here`, `Pads are open`·`You're up`)이 있어 이웃한 두 줄을 바꿔 읽으면 어긋나고, 가장 긴 줄이 13낱말이라 다듬을 곳이 없었습니다.
+검토 A §5-5가 적은 문제(상대·역할·첫 줄)를 21장 모두에서 하나씩 확인했습니다. 4·15·17은 A의 완결 값을 그대로 썼습니다. 이웃한 두 줄을 바꿔 읽으면 앞 줄을 가리키는 말(`those`·`With it lifted`, `With help on the way`·`Cart's here`, `Pads are open`·`You're up`)이 어긋납니다. **14는 넷째 줄만 다듬었습니다.** A의 `any of them`은 둘째 줄의 증상에도 걸려 3·4줄을 바꿔 읽어도 자연스러웠고, `any of those three`로 바꿔 셋째 줄에 묶었습니다. 21장을 같은 눈으로 다시 읽어 1·7·13·18에서도 묶는 말을 고쳤습니다. 모든 줄이 15낱말 이하입니다.
 
 **HIGH 8장**
 
@@ -50,7 +52,7 @@
 | 1 | `those three`가 가리킬 것이 없음. 신규에게 원인을 알려 주는 말이어야 함 | **풀림.** 첫 줄 `Mostly antibiotics and muscle relaxants, and sometimes latex.`가 물음에 답하고, 이 환자의 라텍스 위험과 준비로 이어짐 |
 | 3 | 역할이 거꾸로(학습자가 감시를 맡겠다고 함) | **풀림.** 무엇을 볼지 셋을 짚고 신규에게 소리 내어 알리라고 맡김. 넷째 줄은 A의 제안대로 마취과가 들었는지 챙기는 말로 바꿈 |
 | 7 [안전] | 「괜찮아요?」에 `Yes`로 답함. 도움 요청이 늦음 | **풀림.** `No`로 시작하고 둘째 줄에서 손이 더 필요하다고 함. 약 이름은 마취과의 말을 복창함 |
-| 14 [안전] | 퇴실 서류 물음에 `Agreed` | **풀림.** `Not yet`으로 시작하고 감시를 이어 감 |
+| 14 [안전] | 퇴실 서류 물음에 `Agreed` | **풀림.** `Not yet`으로 시작하고 감시를 이어 감. 넷째 줄은 `any of those three`로 다듬음 |
 | 15 | `Anaphylactic shock, copy`가 새 상대에게 답이 아님. 도움 요청이 늦음 | **풀림.** 첫 줄은 A의 새 값 `Anesthesia says it's anaphylactic shock — please call for help right now.` |
 | 17 [안전] | 맥박이 없어질 때까지 기다림 | **풀림.** 맥박이 남은 채로 「혈압이 50 아래」에서 압박을 시작하며 끝남. 17.3의 새 en과 기준이 같음 |
 | 18 [안전] | 마취 테크 앞에서 마취 테크를 부르겠다고 함 | **풀림.** 첫 줄에 기도가 막힌다는 말과 가져올 카트가 함께 나옴 |
@@ -70,7 +72,7 @@
 | 10 | 넷째 줄을 적은 것을 내게 되읽어 달라는 말로 바꿔 상대와 맞춤 |
 | 11 | 후보 둘(조영제·라텍스)을 첫 줄에 답함 |
 | 12 | 카드를 1등급부터 차례로 읽고 몇 등급인지는 마취간호사에게 물음. 2등급이 들어감 |
-| 13 | 한 라인을 동료에게 맡김 |
+| 13 | 한 라인을 동료에게 맡김. 넷째 줄은 셋째 줄의 백 두 개를 가리키게 함 |
 | 16 [안전] | 이미 에피를 든 사람에게 건네지 않고 기록과 복창을 맡음. 「1분 만에 오른다」는 단정을 없앰 |
 | 19 | 어떤 점적을 준비할지 묻고 속도를 복창함. 약과 속도는 의사가 정함 |
 
@@ -127,15 +129,15 @@
 ## 구조 관찰 (고칠 것 아님)
 - **새 tagline 때문에 order가 모두 어긋났습니다.** 21장 모두 옛 tagline에 맞춘 첫 줄이라, 새 물음에 답이 되지 않았습니다. 다른 주제도 tagline을 바꾸면 order 첫 줄을 함께 다시 봐야 합니다.
 - **장면과 동떨어진 decoy가 많습니다.** 손으로 센 어림으로 원본의 약 49문장이고, 안전한 것은 그대로 뒀습니다. 제가 새로 쓴 decoy도 일부러 동떨어지게 한 것이 많습니다(5.4 `in the brochure`, 7.4 `a bookshelf`, 17.3 `the dishwasher` 등). 위험한 지시가 되는 것보다는 낫지만, 쉽게 걸러지는 약점은 남습니다.
-- **되풀이 상한에 닿은 어간이 15개입니다**(차트·적으·적어·앞서·들어·바로·따로·남은·알람·두세·지금·소리·더·사람·혈압, 모두 5회). 교체 단계에서 19문장의 오답을 쓸 때 쉽게 넘으니 쓰면서 세어야 합니다.
+- **되풀이 상한에 닿은 어간이 14개입니다**(적으·적어·앞서·들어·바로·따로·남은·알람·두세·지금·소리·더·사람·혈압, 모두 5회). 교체 단계에서 19문장의 오답을 쓸 때 쉽게 넘으니 쓰면서 세어야 합니다.
 
 ## 종합
-**그대로는 내보낼 수 없습니다.** 아래 196건을 반영하고, 교체 단계에서 19문장의 오답·빈칸·decoy를 「피할 것」에 맞춰 새로 쓰면 이 검토의 기준을 만족합니다. 영어의 자연스러움과 임상 판단은 읽어서 본 것이고, 원어민이나 임상가의 확인은 받지 않았습니다.
+**그대로는 내보낼 수 없습니다.** 아래 198건을 반영하고, 교체 단계에서 19문장의 오답·빈칸·decoy를 「피할 것」에 맞춰 새로 쓰면 이 검토의 기준을 만족합니다. 영어의 자연스러움과 임상 판단은 읽어서 본 것이고, 원어민이나 임상가의 확인은 받지 않았습니다.
 
-## 상황별 고칠 것 — 196건 (안전 110 · 정답 둘 16 · 기타 70)
-오답1 51(안전 21 · 정답 둘 7 · 기타 23) · 오답2 41(안전 20 · 정답 둘 7 · 기타 14) · 빈칸 32(안전 28 · 정답 둘 1 · 기타 3) · decoy 36(안전 30 · 정답 둘 1 · 기타 5) · order 21(안전 8 · 정답 둘 0 · 기타 13) · icon 4(안전 0 · 정답 둘 0 · 기타 4) · tag 9(안전 2 · 정답 둘 0 · 기타 7) · why 2(안전 1 · 정답 둘 0 · 기타 1)
+## 상황별 고칠 것 — 198건 (안전 111 · 정답 둘 16 · 기타 71)
+오답1 52(안전 21 · 정답 둘 7 · 기타 24) · 오답2 41(안전 20 · 정답 둘 7 · 기타 14) · 빈칸 33(안전 29 · 정답 둘 1 · 기타 3) · decoy 36(안전 30 · 정답 둘 1 · 기타 5) · order 21(안전 8 · 정답 둘 0 · 기타 13) · icon 4(안전 0 · 정답 둘 0 · 기타 4) · tag 9(안전 2 · 정답 둘 0 · 기타 7) · why 2(안전 1 · 정답 둘 0 · 기타 1)
 
-문장 75개 · order 21장 · en이 바뀌는 keyPhrase 19개(피할 것만, 사본은 옛 값). 새 값은 모두 사본 `_reviewB_or-anaphylaxis_after.yaml`에 들어 있습니다. 「검토 A 값」 줄(문장 33개, 17.3은 「코디네이터 값」)은 A의 결정을 옮긴 것이라 건수에 넣지 않았고, 완결된 값이므로 그대로 넣으면 됩니다. [안전]·[정답 둘]·[기타]와 사유는 **원래 값**에 대한 것입니다. 모양은 오답 두 칸의 전→후입니다(S 장면 속 상태·행동의 세부·참인 다른 이유·묻는 길 / P 앞 단계 / N 뒤 단계 / F 장면 밖에서도 그대로인 일반 사실). 빈칸 정답 칸의 자리는 원래와 같습니다. order 줄은 적힌 필드만 바뀝니다.
+문장 75개 · order 21장 · en이 바뀌는 keyPhrase 19개(피할 것만, 사본은 옛 값). 새 값은 모두 사본 `_reviewB_or-anaphylaxis_after.yaml`에 들어 있습니다. 「검토 A 값」 줄(문장 33개, 17.3은 「코디네이터 값」)은 A의 결정을 옮긴 것이라 건수에 넣지 않았고, 완결된 값이므로 그대로 넣으면 됩니다. [안전]·[정답 둘]·[기타]와 사유는 **원래 값**에 대한 것입니다. 다만 사유가 「새 en:」이나 「새 ko:」로 시작하는 31건은 원본의 결함이 아니라 문장이 바뀌어서 생긴 것입니다(안전 2 · 기타 29). 모양은 오답 두 칸의 전→후입니다(S 장면 속 상태·행동의 세부·참인 다른 이유·묻는 길 / P 앞 단계 / N 뒤 단계 / F 장면 밖에서도 그대로인 일반 사실). 빈칸 정답 칸의 자리는 원래와 같습니다. order 줄은 적힌 필드만 바뀝니다.
 
 ### 0. 알레르기 재확인
 상대 마취간호사 · tagline 「I'm about to take her back — anything we should go over first?」
@@ -199,7 +201,7 @@
 - **order** [기타] 새 상대(신규 순회간호사)의 물음은 「무엇이 일으키나요」인데 첫 줄이 「그 세 가지를 염두에 둘게요」라고 받아 답이 아님
   - 1줄 "Got it, I'll keep those three in mind today." → 새 값 {"en": "Mostly antibiotics and muscle relaxants, and sometimes latex.", "ko": "주로 항생제와 근이완제고, 가끔 라텍스예요.", "note": "답", "icon": "pill"}
   - 2줄 "One of them, latex, is already on her allergy list." → 새 값 {"en": "She already has that last one, latex, on her allergy list.", "ko": "마지막에 말한 라텍스는 이미 알레르기 목록에 있어요."}
-  - 3줄 "That's why I've set out latex-free gloves and supplies." → 새 값 {"en": "So I've set out latex-free gloves and supplies for her."}
+  - 3줄 "That's why I've set out latex-free gloves and supplies." → 새 값 {"en": "With that on her list, I've set out latex-free gloves and supplies.", "ko": "목록에 있으니 라텍스 없는 장갑과 물품을 꺼내 놨어요."}
   - 4줄 "With latex covered, I'll watch her skin as each drug goes in." → 새 값 {"en": "With latex covered, let's watch her skin as each drug goes in.", "ko": "라텍스는 챙겼으니 약이 들어갈 때마다 피부를 봅시다."}
   - ko → 원인을 알려 주고 대비하기
   - why → 무엇이 흔한 원인인지 답한 뒤 이 환자의 위험을 짚고, 그에 맞춘 준비를 알리고, 투여 순간을 함께 보자고 해요.
@@ -387,7 +389,7 @@
 - **order** [안전] 새 상대는 방을 들여다본 선임 간호사인데 「들으신 것과 맞아요」·「약 이름을 말씀하시면」이라고 마취과 의사에게 하는 말을 함. 약을 정할 사람이 바뀌고, 환자가 나쁘다는 답이 첫 줄에 없음
   - 1줄 "Yes, the peak pressure on the screen matches what you hear." → 새 값 {"en": "No, she's wheezing and her airway pressure keeps climbing.", "ko": "아니요, 쌕쌕거리고 기도압이 계속 올라요.", "note": "상태", "icon": "siren"}
   - 2줄 "I'm calling for more hands because of that." → 새 값 {"en": "Anesthesia's working on that now, and they need more hands.", "ko": "마취과가 지금 그걸 보고 있고 손이 더 필요해요."}
-  - 3줄 "Once that call's made, I'll bring the cart with the inhaled meds." → 새 값 {"en": "So could you bring the cart with the inhaled meds while I stay?", "ko": "그러니 제가 있는 동안 흡입약 카트를 가져다주시겠어요?", "note": "부탁"}
+  - 3줄 "Once that call's made, I'll bring the cart with the inhaled meds." → 새 값 {"en": "Since they're short on hands, could you bring the inhaled meds cart?", "ko": "손이 부족하니 흡입약 카트를 가져다주시겠어요?", "note": "부탁"}
   - 4줄 "Cart's here, so name the drug and I'll read it back." → 새 값 {"en": "When you're back, I'll read back whatever drug they name.", "ko": "돌아오시면 마취과가 말하는 약을 제가 복창할게요."}
   - ko → 방 상황을 묻는 말에 답하기
   - why → 괜찮지 않다고 먼저 말하고, 손이 필요하다고 한 뒤, 가져올 것을 부탁하고, 약 이름은 복창하겠다고 해요.
@@ -413,6 +415,8 @@
     - 새 값: **"바꾼 세트에는 연결한 날짜를 붙이세요."**
   - 오답2 [안전] "바꾼 라인에는 날짜를 붙이세요." — 「바꾼 라인」도 정맥로를 바꿨다는 말로 읽힘. 세트를 잇는 세부로
     - 새 값: **"새 세트는 공기를 모두 빼고 연결하세요."**
+  - 빈칸 [안전] suture / phone / laundry / IV (정답 IV) — 새 en: 「Leave her suture line in」의 suture line은 실제로 쓰는 말이라 그대로 둘 것이 정맥로에서 바뀜
+    - 새 값: answer `IV` · fishing / phone / laundry / IV
   - decoy [기타] `a fresh pillowcase` — 새 en: `fresh`가 없어져 `a fresh pillowcase`가 어느 자리에서도 겉돎
     - 새 값: `the pillowcase`
   - icon [기타] `gear` — 새 en: 지킨다는 뜻에 맞춤
@@ -575,7 +579,7 @@
   - 1줄 "Wide open on both, starting with the left." → 새 값 {"en": "Open the left IV all the way while I open the right.", "ko": "왼쪽 라인을 끝까지 열어 주세요. 저는 오른쪽을 열게요.", "note": "개방"}
   - 2줄 "Left is running, so I'm opening the right one." → 새 값 {"en": "Now that both are flowing, put pressure bags on them.", "ko": "이제 둘 다 흐르니 압력백을 씌워 주세요.", "note": "가압"}
   - 3줄 "Now that both flow, I'll put pressure bags on them." → 새 값 {"en": "With those squeezing, get the next two bags ready to hang.", "ko": "압력이 걸렸으니 다음 백 두 개를 준비해 주세요.", "note": "다음 백", "icon": "pushpin"}
-  - 4줄 "With the bags squeezing, I'll call out volumes as they finish." → 새 값 {"en": "As each bag finishes, I'll call out the volume to anesthesia.", "ko": "백이 끝날 때마다 제가 마취과에 양을 알릴게요."}
+  - 4줄 "With the bags squeezing, I'll call out volumes as they finish." → 새 값 {"en": "As you hang each of those two, I'll call out the total to anesthesia.", "ko": "그 두 백을 걸 때마다 제가 마취과에 총량을 알릴게요."}
   - why → 두 라인을 나눠 열고, 흐르는 백에 압력을 걸고, 이어서 걸 백을 준비시킨 뒤, 들어간 양을 알려요.
 
 ### 14. 이상성 반응 감시
@@ -599,12 +603,14 @@
     - 새 값: `in silence`
 - **14.3** `Biphasic reactions can happen even after she looks fine.` — 이상성 반응은 좋아 보인 뒤에도 일어날 수 있어요.  (모양 FF→FS)
   - 검토 A 값 → {"ko": "이상성(두 단계) 반응은 좋아 보인 뒤에도 일어날 수 있어요."}
+  - 오답1 [기타] "이상성 반응은 첫 반응과 다른 모습일 수도 있어요." — 새 ko: 정답이 「이상성(두 단계)」로 바뀌어 풀이 없는 「이상성」이 모양으로 걸러짐. 표기를 맞춤
+    - 새 값: **"이상성(두 단계) 반응은 첫 반응과 다른 모습일 수도 있어요."**
   - 오답2 [기타] "환자분께는 다시 살펴야 할 증상을 설명할 수 있어요." — 오답 둘 다 사실문. 정답과 같은 틀(~ㄹ 수 있어요)의 덜 안심되는 상태로
     - 새 값: **"아직도 목이 조이는 느낌이 조금 남아 있을 수 있어요."**
-- **order** [안전] 새 상대가 「퇴실 서류를 시작해도 되나요」라고 묻는데 첫 줄 「Agreed」는 퇴실에 동의하는 말로 들림. 값은 검토 A §5-5와 같게 맞춤
+- **order** [안전] 새 상대가 「퇴실 서류를 시작해도 되나요」라고 묻는데 첫 줄 「Agreed」는 퇴실에 동의하는 말로 들림. 검토 A §5-5의 값에서 4줄만 `any of them`을 `any of those three`로 다듬음(3·4줄을 바꿔 읽어도 자연스러워서)
   - 1줄 "Agreed, I'll keep her on the monitor right here." → 새 값 {"en": "Not yet — keep her on the monitor, because it can come back.", "ko": "아직이요, 반응이 다시 올 수 있으니 모니터를 계속 달아 두세요."}
   - 2줄 "While she's on it, I'll tell her which symptoms to report." → 새 값 {"en": "While she's on it, tell her which symptoms to report.", "ko": "달아 둔 동안 알려야 할 증상을 환자에게 말해 주세요."}
-  - 4줄 "If she mentions any of them, I'll tell you at once." → 새 값 {"en": "If she mentions any of them, call anesthesia right away.", "ko": "그중 하나라도 말하면 바로 마취과에 연락하세요.", "note": "연락"}
+  - 4줄 "If she mentions any of them, I'll tell you at once." → 새 값 {"en": "If she mentions any of those three, call anesthesia right away.", "ko": "그 셋 중 하나라도 말하면 바로 마취과에 연락하세요.", "note": "연락"}
   - why → 좋아 보여도 퇴실 준비로 넘어가지 않고 감시부터 이어 둬요. 알릴 증상을 환자에게 말해 두고, 퇴실 시점은 병원 기준과 마취과 지시를 따라요.
 
 ### 15. 아나필락시스 쇼크
@@ -753,7 +759,7 @@
   - 1줄 "Understood, I'm calling for another anesthesia tech now." → 새 값 {"en": "Her airway's swelling shut — please grab the difficult airway cart.", "ko": "기도가 부어서 막히고 있어요. 어려운 기도 카트를 가져다주세요.", "note": "상황", "icon": "siren"}
   - 2줄 "The tech's coming, so I'll bring the difficult airway cart." → 새 값 {"en": "Good, park it at her head and open the tube drawer.", "ko": "좋아요, 머리맡에 대고 튜브 서랍을 열어 주세요.", "note": "배치"}
   - 3줄 "It's open at your right hand, say which size you want." → 새 값 {"en": "From that drawer, hand anesthesia whatever size they ask for.", "ko": "그 서랍에서 마취과가 말하는 크기를 건네주세요."}
-  - 4줄 "While you take it, I'll call out her saturation." → 새 값 {"en": "While they try, I'll call out her saturation.", "ko": "시도하는 동안 제가 산소 포화도를 부를게요.", "icon": "monitor"}
+  - 4줄 "While you take it, I'll call out her saturation." → 새 값 {"en": "While they try that size, I'll call out her saturation.", "ko": "그 크기를 시도하는 동안 제가 산소 포화도를 부를게요.", "icon": "monitor"}
   - why → 무슨 일인지 답하며 카트를 부탁하고, 머리맡에 두게 한 뒤, 튜브를 건네게 하고, 산소 포화도를 불러요.
 
 ### 19. 난치성 쇼크 승압
@@ -776,10 +782,10 @@
     - 새 값: `복창·질문`
 - **19.4** `She's not responding, let's add a second pressor.` — 반응이 없어요, 두 번째 승압제를 추가합시다.  (모양 PN→NS)
   - 검토 A 값 → {"en": "She's not responding — do you want a second pressor?", "chunks": ["She's", "not responding", "— do you want", "a second pressor", "?"], "words": ["w-respond", "w-second", "w-pressor"], "ko": "반응이 없어요, 두 번째 승압제를 쓸까요?", "why": "본 것을 먼저 말하고, 약을 더할지는 do you want로 물어요. 결정은 마취과에 남겨 둬요."}
-  - 오답1 [안전] "추가하는 승압제의 펌프를 더 가져옵시다." — 「승압제의 펌프를 더 가져옵시다」는 추가를 준비로 미룸. 추가한 다음의 물음으로
-    - 새 값: **"추가한 승압제의 속도를 차트에 적을까요?"**
-  - 오답2 [기타] "추가되는 약을 복창하고 라벨을 붙입시다." — 새 en: 정답이 묻는 말로 바뀌어 명령·평서 오답이 모양으로 걸러짐. 「라벨을 붙입시다」를 주입 부위를 살피는 물음으로
-    - 새 값: **"승압제를 넣는 쪽 팔을 다시 볼까요?"**
+  - 오답1 [안전] "추가하는 승압제의 펌프를 더 가져옵시다." — 「승압제의 펌프를 더 가져옵시다」는 추가를 준비로 미룸. 추가한 다음의 물음으로. 정답처럼 본 것 + 묻는 말의 두 토막
+    - 새 값: **"승압제를 걸었어요, 속도를 적을까요?"**
+  - 오답2 [기타] "추가되는 약을 복창하고 라벨을 붙입시다." — 새 en: 정답이 묻는 말로 바뀌어 명령·평서 오답이 모양으로 걸러짐. 「라벨을 붙입시다」를 주입 부위를 살피는 물음으로, 두 토막에 맞춤
+    - 새 값: **"맥이 약해요, 승압제 넣는 팔을 다시 볼까요?"**
   - 빈칸 [안전] sweating / responding / sleeping / shivering (정답 responding) — 「She's not sweating / shivering」은 실제로 보는 소견이라 알리는 내용이 바뀜
     - 새 값: answer `responding` · juggling / responding / whistling / camping
   - tag [기타] `추가 제안` — 새 en: 제안이 아니라 물음

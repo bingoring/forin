@@ -32,3 +32,9 @@
 - **「정할 것」 후보:** pacu seed 13 goals 1, seed 7 goals 2(A §10) · anaphylaxis 8.1 `IV tubing`의 근거가 요청서에 적은 것보다 약함(NAP6 권고 20은 콜로이드 한정) · 17.0·4.2·15.2의 독립 리뷰 판정과 대안 문장.
 - **2026-12-22 21:49 멈춤 지점(중재자 지시: 21:50 체크포인트, 22:00 정지).** 검토 A 둘은 끝났고, 검토 B 둘은 새 문장 기준의 값을 거의 다 쓴 상태에서 마지막 대조를 하던 중이다. 지금 커밋한 `_reviewB_<주제>_after.yaml`·`fix-<주제>-B.md`는 **중간본**이다(정본 변경 목록을 합치지 않아 verify_one_theme에서 V16만 걸린다). 이 줄 아래에 「검토 B 끝」이 없으면, 이어받을 때 두 검토자의 최종 보고가 있는지부터 보고 없으면 새 Opus 검토자에게 마지막 대조(목록과 사본의 값, 세기, order 이웃 줄 바꿔 읽기)를 맡긴다.
 - **이어받는 순서:** ① 검토 B 결과를 읽고 `gen_fix.py`의 SPEC에 B 쪽 유의점을 더해 `python3 gen_fix.py` → ② Sonnet 수정 둘(`fix-<주제>.md`) → ③ 결과를 `wip/kp-2026-12-22b/or/base-*·in-*·changes-*`로 복사하고 Opus 교체 둘(BRIEF.md, 지시문은 `../batch14/kp-*.md`를 본떠 새로 씀) → ④ 정본 합침·검사 → ⑤ 독립 리뷰(Fable) → ⑥ 재확인(Opus)·재리뷰 → README·검토 요약 → 결과 검토 요청. 22:00 뒤의 질문과 결과 검토는 오너에게 간다.
+- **검토 B 끝: or-anaphylaxis**(198건, 안전 111·정답 둘 16. 원본 결함은 167건). 최종 파일은 `or/fix-or-anaphylaxis-B.md`와 `or/_reviewB_or-anaphylaxis_after.yaml`(7c5be030의 중간본을 대신함). 수정 지시문(`gen_fix.py`의 SPEC)에 더할 것:
+  - 사본 검사는 `or/_reviewB_or-anaphylaxis_verify.sh`로 한다. 변경 목록은 `_reviewB_or-anaphylaxis_changes-merged.yaml`(원래 36 + 43건)을 쓰고, 수정 단계가 43건을 `changes-or-anaphylaxis.yaml`에 더한다.
+  - 사본에는 A의 문장 값(13문장 en, 17문장 ko, 4.2·15.2·17.0 why)과 단어 카드 47개(예문·`w-disappear` 삭제)가 들어 있다. A의 나머지 why, 단어 §3, 뉘앙스 §4는 사본에 없으니 A 문서에서 넣는다.
+  - order 14의 넷째 줄은 B가 `any of those three`로 다듬었다(3·4줄을 바꿔 읽는 문제). B 값을 쓴다.
+  - 교체 단계: 옛 keyPhrase 10문장(15.0·15.1·16.0·16.1·16.2·17.2·18.2·19.1·19.2·20.1)의 오답에 위험한 앞 단계 말이 남아 있어 옮기면 안 된다. 어간 14개가 상한 5회에 닿아 있다. chunks를 다시 자르는 6.0·7.0·18.0은 decoy도 바꾼다(값은 B 문서).
+  - 독립 리뷰: 출처를 확인하지 못한 사실문 오답(14.0, 13.1, order 8, 17.x 등)은 B 문서 끝의 표에 있다.

@@ -93,7 +93,7 @@ ORD = {
   'c':('기타',"새 상대가 「수치가 어때요」라고 묻는데 첫 줄 「저도 보여요」는 수치를 말하지 않음")},
 '7': {'lines':{0:{'en':"No, she's wheezing and her airway pressure keeps climbing.",'ko':'아니요, 쌕쌕거리고 기도압이 계속 올라요.','note':'상태','icon':'siren'},
   1:{'en':"Anesthesia's working on that now, and they need more hands.",'ko':'마취과가 지금 그걸 보고 있고 손이 더 필요해요.'},
-  2:{'en':'So could you bring the cart with the inhaled meds while I stay?','ko':'그러니 제가 있는 동안 흡입약 카트를 가져다주시겠어요?','note':'부탁'},
+  2:{'en':"Since they're short on hands, could you bring the inhaled meds cart?",'ko':'손이 부족하니 흡입약 카트를 가져다주시겠어요?','note':'부탁'},
   3:{'en':"When you're back, I'll read back whatever drug they name.",'ko':'돌아오시면 마취과가 말하는 약을 제가 복창할게요.'}},
   'ko':'방 상황을 묻는 말에 답하기',
   'why':'괜찮지 않다고 먼저 말하고, 손이 필요하다고 한 뒤, 가져올 것을 부탁하고, 약 이름은 복창하겠다고 해요.',

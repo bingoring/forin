@@ -131,7 +131,7 @@ ORD = {
 '18': {'lines':{0:{'en':"Her airway's swelling shut — please grab the difficult airway cart.",'ko':'기도가 부어서 막히고 있어요. 어려운 기도 카트를 가져다주세요.','note':'상황','icon':'siren'},
   1:{'en':'Good, park it at her head and open the tube drawer.','ko':'좋아요, 머리맡에 대고 튜브 서랍을 열어 주세요.','note':'배치','icon':'run'},
   2:{'en':'From that drawer, hand anesthesia whatever size they ask for.','ko':'그 서랍에서 마취과가 말하는 크기를 건네주세요.'},
-  3:{'en':"While they try, I'll call out her saturation.",'ko':'시도하는 동안 제가 산소 포화도를 부를게요.','icon':'monitor'}},
+  3:{'en':"While they try that size, I'll call out her saturation.",'ko':'그 크기를 시도하는 동안 제가 산소 포화도를 부를게요.','icon':'monitor'}},
   'why':'무슨 일인지 답하며 카트를 부탁하고, 머리맡에 두게 한 뒤, 튜브를 건네게 하고, 산소 포화도를 불러요.',
   'c':('안전',"1줄이 마취 테크 앞에서 「마취 보조 인력을 더 부를게요」라고 해 기도가 막히는 상황을 알리지 않고, 가져올 수 있다는 상대 대신 간호사가 카트를 가지러 감")},
 '19': {'lines':{0:{'en':'Do you want an epi or norepi drip set up next?','ko':'다음으로 에피와 노르에피 중 어느 점적을 준비할까요?','note':'질문','icon':'speech'},
