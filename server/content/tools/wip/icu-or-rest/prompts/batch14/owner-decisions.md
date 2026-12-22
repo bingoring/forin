@@ -1,7 +1,21 @@
-# OR 묶음 14 — 오너 결정 요청 (2026-12-14)
+# OR 묶음 14 — 오너 결정 요청 (2026-12-14 초안, 2026-12-22 보완)
 
-근거 원문은 검토 A 결과에 있다: `../../or/fix-or-induction-airway-A.md` §0(원문 대조 표)·§9, `../../or/fix-or-regional-spinal-A.md` §0·§9. 사실 판정마다 조회일·출처 URL·확인 수준이 §0에 적혀 있다.
-결정끼리는 서로 독립이다. 같은 상황의 keyPhrase 대안과 seed 제안은 함께 받는다고 보고 썼지만, 한쪽만 받아도 대화가 이어지게 썼다.
+근거 원문은 검토 A 결과에 있다: `../../or/fix-or-induction-airway-A.md` §0(원문 대조 표)·§9, `../../or/fix-or-regional-spinal-A.md` §0·§9. 두 문서 모두 2026-12-22에 더한 §9-1-2가 앞 절보다 우선한다. 사실 판정마다 조회일·출처 URL·확인 수준이 §0에 적혀 있다.
+결정끼리는 서로 독립이다. 같은 상황의 keyPhrase 대안과 seed 제안은 함께 받는다고 보고 썼지만, 한쪽만 받아도 대화가 이어지게 썼다. 예외 셋은 표에 적었다(결정 1의 K9 ↔ seed 18, 결정 4의 K9 ↔ seed 14, 결정 4의 K8 ↔ 12 제목).
+
+**두 주제에 똑같이 적용한 선**
+1. 상대의 tagline이 말한 상황(혈압이 떨어졌다, 흡인됐다)을 학습자가 첫 문장이나 order 첫 줄에서 같은 뜻으로 되풀이하지 않는다(DECISIONS 2026-12-04).
+2. 상대가 일을 시키고 학습자가 「하고 있다·준비됐다」로 답하는 것은 되풀이로 보지 않는다.
+3. 마취과 몫의 약이나 처치를 「준비됐다」고 알리는 말은 상대가 요청했을 때만 둔다(묶음 9의 18.1 기준).
+4. 고치는 자리는 겹치는 학습자 문장이 무엇이냐에 따라 정한다. keyPhrase와 겹치면 tagline을 바꾼다. keyPhrase가 아닌 문장과 겹치고 그 내용이 진단이나 기도 실패 선언처럼 마취과의 말이면, tagline은 두고 학습자 문장을 바꾼다.
+
+## 초안(83bca828)에서 바뀐 곳
+
+- **결정 1:** 권고는 그대로다. K2·K9에서 (가)를 권하는 이유를 위의 선 2·3으로 다시 적었다.
+- **결정 2:** seed를 고치는 상황이 6 → 9로 늘었다. 초안은 9상황(8·9·10·14·15·16·17·19·20)의 되풀이를 문제로 보지 않아 regional과 기준이 달랐다. 다시 판정해 15·17·19의 tagline을 더 바꾸고, 8·9·14·16·18·20은 학습자 문장을 바꾼다.
+- **결정 4:** K11과 K13의 대안을 바꿨다. 초안의 `… are ready`·`Atropine is ready`는 요청받지 않은 약을 이미 준비해 두었다는 말로 읽힌다.
+- **결정 5:** 제안 tagline 12개 가운데 6개(6·9·11·15·17·18)를 바꿨다. 학습자의 첫 문장과 이어지지 않거나, 출처에서 확인되지 않은 표현(「팔이 무겁다」)이 있었다.
+- **결정 3·6:** 바뀐 것이 없다.
 
 ## 결정 1 — or-induction-airway keyPhrase en (fix-or-induction-airway-A.md §9-2)
 
@@ -23,7 +37,7 @@
   | K2 | 10.1 | Phenylephrine is drawn up and ready. | 결정 2의 새 tagline 10이 「have phenylephrine ready」를 요청한다 | `Do you want phenylephrine drawn up and ready?` | (가) |
   | K9 | 18.2 | Increasing oxygen to one hundred percent. | 결정 2의 새 tagline 18이 「a hundred percent oxygen」을 요청한다. 100% 산소는 후두경련의 첫 처치다(Gavel & Walker·OpenAnesthesia 원문) | `Should I increase oxygen to one hundred percent?` | (가)(약) |
 
-  - 지금 tagline은 둘 다 그 일을 요청하지 않아서, 요청 없이 간호사가 승압제를 고르고 산소 설정을 바꾸는 말로 읽힌다. (가)는 상대가 지시하고 학습자가 해낸 것을 알리는 흐름(closed loop)으로, 묶음 9가 18.1 「Succinylcholine is drawn up and ready.」를 유지한 기준과 같다. 다만 새 tagline 18은 18.0~18.2가 할 일을 상대가 한 번에 늘어놓는 말이 된다. DECISIONS 2026-12-04가 피하려던 것은 상대가 **학습자의 말**을 먼저 하는 것이고, 지시를 받아 해낸 것을 보고하는 것은 그와 다르다고 보아 (가)를 권한다.
+  - 지금 tagline은 둘 다 그 일을 요청하지 않아서, 요청 없이 간호사가 승압제를 고르고 산소 설정을 바꾸는 말로 읽힌다. (가)는 상대가 지시하고 학습자가 해낸 것을 알리는 흐름(closed loop)으로, 묶음 9가 18.1 「Succinylcholine is drawn up and ready.」를 유지한 기준과 같다. 다만 새 tagline 18은 18.0~18.2가 할 일을 상대가 한 번에 늘어놓는 말이 된다. 지시를 받아 해낸 것을 보고하는 것은 되풀이가 아니라고 보아(위의 선 2) (가)를 권한다. (나)를 고르면 seed 18은 지금 tagline을 그대로 둔다.
 - **유지를 권하는 나머지 11.**
   - 18.1 `Succinylcholine is drawn up and ready.`: 묶음 9 결정대로 유지하고, chunks는 결정 값 `["Succinylcholine", "is drawn up", "and ready", "."]`로 맞춘다.
   - 18.0 `Applying positive pressure with a tight seal.`: tagline 18이 양압을 요청한다(묶음 9 「요청 여부로 따로 판정」). 유지.
@@ -31,31 +45,47 @@
   - 17.0 `Stopping the suspected agent immediately.`: 의심 약 중단은 지침의 첫 단계이고(AAGBI·RCUK 원문) tagline이 요청한다. 유지. 대신 지금 swap 17이 이 일을 월권으로 가르치므로 결정과 상관없이 고친다(검토 A N3, [사실]).
   - 20.1 `The surgeon is at the head of the bed now.`(약): 머리맡은 마취과의 자리이고 윤상갑상막절개를 하는 사람은 목 옆에 선다. 「도착했다」는 뜻은 통한다. 유지. 바꾸려면 `The surgeon is here at the side of the bed now.`
   - 15.2·12.0·12.1·2.1·9.1·10.2: 유지(2.1은 결정 2의 seed 2, 10.2는 seed 10과 함께).
-- **결정과 상관없이 하는 것:** 비KP 문장 수정 17(★ 18.4 간호사가 석시닐콜린을 넣음, ★ 18.5 「포화도가 다시 오를 거예요」 결과 예측 [사실], ★ 17.5 간호사가 에피네프린을 넣음, 7.3 「위가 차 있으니 마스크를 건너뜀」 [사실], 12.3·13.4·15.4·16.5·17.4·20.4·10.4 마취과의 판단·선언 등), keyPhrase ko만 고치기 7, why 15곳에 새어 든 저작 메모(「…notes에 적음」이 앱 화면에 보임), 불쾌한 조각(decoy `chick`, 오답 `hemp`·`bang`), slider 16·swap 16·swap 17이 tagline·KP와 반대로 가르치는 것.
+- **결정과 상관없이 하는 것:** 비KP 문장 수정 23(결정 2의 여섯 문장 포함, ★ 18.4 간호사가 석시닐콜린을 넣음, ★ 18.5 「포화도가 다시 오를 거예요」 결과 예측 [사실], ★ 17.5 간호사가 에피네프린을 넣음, 7.3 「위가 차 있으니 마스크를 건너뜀」 [사실], 12.3·13.4·15.4·16.5·17.4·20.4·10.4 마취과의 판단·선언 등), keyPhrase ko만 고치기 7, why 15곳에 새어 든 저작 메모(「…notes에 적음」이 앱 화면에 보임), 불쾌한 조각(decoy `chick`, 오답 `hemp`·`bang`), slider 16·swap 16·swap 17이 tagline·KP와 반대로 가르치는 것.
 - **원문 확인의 한계:** 어려운 기도 지침 DAS 2015는 DAS 2025(BJA 2026;136:283–307)로 대체됐는데, 검토 A는 2025판 초록만 읽었다. 그래서 7.3(마스크 환기)·9.1(비디오 후두경)·seed 20 판정은 2015 원문 기준이다. K8은 ASA 2022 원문만으로도 판정이 선다.
 
 ## 결정 2 — or-induction-airway seed(tagline) (§9-1)
 
-- **사실:** 21상황 가운데 tagline을 고칠 곳이 6상황이다. keyPhrase가 상대의 목소리인 곳((가))과 tagline이 학습자의 다음 말을 먼저 하는 곳((다))은 없다. persona(말투·성격)도 21상황 모두 상대를 묘사한다.
+- **사실:** 21상황 가운데 tagline을 고칠 곳이 9상황이다. keyPhrase가 상대의 목소리인 곳은 없고, persona(말투·성격)도 21상황 모두 상대를 묘사한다.
   - 0·1(환자): tagline이 간호사가 환자에게 할 설명이다(`We're placing a few monitors on you…`, `Just breathe normally through the mask for me…`). KP 0.0·1.0·1.1과 내용이 겹친다.
   - 2: 뒷부분 `what size ET tube do you want for him?`은 마취과 의사가 간호사에게 튜브 크기를 묻는 꼴이라, 학습자의 질문 2.1과 방향이 뒤집혔다.
-  - 10: KP 10.1(페닐레프린)·10.2(매분 측정)를 아무도 요청하지 않았고, 뒷부분 `I may need a vasopressor`는 학습자 문장 10.4와 같은 문자열이다.
+  - 10: 혈압이 떨어졌다는 말을 학습자가 첫 줄에서 되풀이한다(10.3). KP 10.1(페닐레프린)·10.2(매분 측정)는 아무도 요청하지 않았다.
+  - 15·19: 산소포화도가 떨어진다는 말을 학습자가 첫 줄에서 되풀이한다(15.3·19.3). 산소포화도는 간호사가 먼저 알려도 되는 관찰이라 tagline에서 뺀다.
+  - 17: 약이 들어간 뒤 혈압이 급락했다는 말(17.3)과 아나필락시스라는 진단(17.4)을 학습자가 모두 되풀이한다. 진단은 마취과의 말이라 남기고, 혈압 급락은 뺀다.
   - 18: KP 18.2(산소 100%)를 요청하지 않았다.
   - 20(약): `the surgeon scrubbed in`은 손을 씻고 가운을 입을 시간을 기다리는 말이라 삽관도 환기도 안 되는 위기와 맞지 않는다.
-- **권고: persona·brief·goals는 그대로 두고 tagline 6개만 바꾼다.**
+- **권고: persona·brief·goals는 그대로 두고 tagline 9개만 바꾼다.** 다른 선택지는 지금 값을 두고 학습자 문장을 고치는 것이다(값은 검토 A §9-1-2의 비교 표).
 
-  | 상황 | 지금 tagline | 제안 tagline | 권고 |
+  | 상황 | 지금 tagline | 제안 tagline | 권고와 다른 선택지 |
   |---|---|---|---|
-  | 0 유도 전 모니터(환자) | We're placing a few monitors on you before you drift off — you'll just feel some little stickers. | What are all these stickers for? Is something wrong with my heart? | 중 |
-  | 1 사전 산소화(환자) | Just breathe normally through the mask for me — this oxygen keeps you safe while you fall asleep. | Do I really need this mask? It feels like I can't get enough air. | 중 |
-  | 2 삽관 기구 준비 | Let's have the blade, tube, and stylet ready — what size ET tube do you want for him? | Let's get the blade, tube, and stylet ready before we put him to sleep. | 중 |
-  | 10 유도 중 저혈압 | His pressure dropped after induction — let's give fluids and I may need a vasopressor. | Watch his pressure after induction — if it drops, open the fluids and have phenylephrine ready. | 중 |
-  | 18 후두경련 | He's laryngospasming — positive pressure and jaw thrust, and draw up succinylcholine now. | He's laryngospasming — a hundred percent oxygen, positive pressure, jaw thrust, and draw up succinylcholine. | 중(결정 1의 K9를 (나)로 고르면 바꾸지 않음) |
-  | 20 외과적 기도 | We can't intubate or ventilate — I need the cricothyrotomy kit open and the surgeon scrubbed in. | We can't intubate or ventilate — open the cricothyrotomy kit and get the surgeon here now. | 약 |
+  | 0 유도 전 모니터(환자) | We're placing a few monitors on you before you drift off — you'll just feel some little stickers. | What are all these stickers for? Is something wrong with my heart? | 중. 다른 길 없음(간호사의 말이라 상대의 말로 바꿔야 함) |
+  | 1 사전 산소화(환자) | Just breathe normally through the mask for me — this oxygen keeps you safe while you fall asleep. | Do I really need this mask? It feels like I can't get enough air. | 중. 다른 길 없음(0과 같음) |
+  | 2 삽관 기구 준비 | Let's have the blade, tube, and stylet ready — what size ET tube do you want for him? | Let's get the blade, tube, and stylet ready before we put him to sleep. | 중. 그대로 두면 2.1이 상대의 질문을 되묻는 말이 된다 |
+  | 10 유도 중 저혈압 | His pressure dropped after induction — let's give fluids and I may need a vasopressor. | Watch his pressure after induction — if it drops, open the fluids and have phenylephrine ready. | 중. 그대로 두려면 K2를 (나)로 고르고 10.3도 바꾼다 |
+  | 15 삽관 실패 저산소 | I can't intubate and his sats are dropping — go to the difficult airway algorithm and call for help. | I can't intubate — go to the difficult airway algorithm and call for help. | 중. 그대로 두고 15.3을 `Help is on the way — I'll call out his sats while they drop.`로 |
+  | 17 아나필락시스 | He's crashing right after the drugs — this looks like anaphylaxis, get epinephrine and stop the agent. | This looks like anaphylaxis — get epinephrine and stop the agent. | 중. 그대로 두고 17.3을 `Got it — his pressure crashed right after the drugs, so I'm calling for help.`로 |
+  | 18 후두경련 | He's laryngospasming — positive pressure and jaw thrust, and draw up succinylcholine now. | He's laryngospasming — a hundred percent oxygen, positive pressure, jaw thrust, and draw up succinylcholine. | 중. 결정 1의 K9를 (나)로 고르면 바꾸지 않는다 |
+  | 19 산소포화도 급강하 | His sats are dropping fast — bag him with a hundred percent oxygen and let's find the problem. | He doesn't look right — bag him with a hundred percent oxygen and let's find the problem. | 약. 그대로 두고 19.3을 `I'm still looking for why his oxygen is dropping.`로 |
+  | 20 외과적 기도 | We can't intubate or ventilate — I need the cricothyrotomy kit open and the surgeon scrubbed in. | We can't intubate or ventilate — open the cricothyrotomy kit and get the surgeon here now. | 약. 그대로 두어도 뜻은 통한다 |
 
+  - 19의 제안은 검토 A의 값(`Something's wrong — bag him…`)을 작업 세션이 바꾼 것이다. 검토 A의 값은 막연하고, 결정 5의 새 tagline 19(`Something's wrong — he just stopped answering me!`)와 첫마디가 같다.
   - 새 tagline에는 새 수치·새 임상 사실이 없다. 같은 상황의 빈칸 오답·swap·slider 오답·distractorsKo와 대조해, 새 tagline 때문에 오답이 맞는 말이 되는 곳은 없었다(10의 swap 오답 「승압제를 시작할게요」는 새 tagline이 준비만 요청하므로 여전히 틀리고, 18의 swap 오답 「석시닐콜린을 직접 줄게요」는 직접 투여가 틀린 이유로 남는다).
-  - X.3이 tagline과 같은 말로 시작하는 9상황(8·9·10·14·15·16·17·19·20)은 상대의 말을 받아 되풀이하는 확인(closed loop)이라 (다)로 보지 않았다.
-- **권고:** 6상황 모두 제안대로.
+- **결정과 상관없이 하는 것(keyPhrase가 아닌 문장):** 8·9·14·16·18·20은 되풀이하는 말이 환기 곤란·삽관 실패·흡인·후두경련처럼 마취과의 말이라, tagline은 두고 X.3과 order 첫 줄을 바꾼다. 여섯 문장의 v46 필드도 새로 쓴다. 7은 order 첫 줄의 `He's not empty, so`만 뺀다.
+
+  | 문장 | 지금 en | 새 en |
+  |---|---|---|
+  | 8.3 | You're having trouble ventilating — let me help with the seal. | Let me help with the seal — tell me if you still have trouble ventilating. |
+  | 9.3 | First attempt didn't work, so let's change something. | Got it — I'll change the setup so the next attempt works better. |
+  | 14.3 | If the tube can't pass, the LMA is our backup plan. | Which size LMA do you want if the tube can't pass? |
+  | 16.3 | He aspirated — I'm suctioning deep right now. | I'm suctioning deep right now to get out what he aspirated. |
+  | 18.3 | His airway is spasming, so I'm sealing tight. | I'm sealing tight — tell me when the airway spasm breaks. |
+  | 20.3 | We can't intubate and we can't ventilate him. | Can't intubate, can't ventilate — I'll tell the whole team now. |
+
+- **권고:** 9상황 모두 제안대로.
 
 ## 결정 3 — or-induction-airway keyPhrase chunks 다시 자르기 (§9-3)
 
@@ -73,8 +103,8 @@
 | K8 | 12.2 | Staying hydrated and resting can help. | If a headache starts, lying down and staying hydrated can ease it. | [사실] 두통이 생기기 전에 하는 말이라 예방으로 읽힌다. 침상안정·수액은 예방 근거가 없고(Cochrane, 2차), 예방 목적 침상안정은 비권고다(2023 국제 지침 원문, D). 수분 유지·눕기는 생긴 뒤 증상 완화로만 허용된다 | 바꾸기(★) |
 | K9 | 14.1 | The right shoulder, matching your surgical site? | Can you point to your surgical site for me? | [사실] 답을 넣어 묻는다. 지침은 환자가 부위를 직접 말하게 한다(VA 「state (NOT confirm)」, PA Patient Safety Advisory 「Which side is the surgery on?」, 원문) | 바꾸기(★) |
 | K10 | 14.2 | I'll mark it and verify with the team. | We'll check the mark and verify it with the team. | [사실·범위] 부위 표시는 시술에 책임지고 그 자리에 있을 licensed practitioner가 한다(Joint Commission Universal Protocol 원문 미러). 같은 상황 slider 14 why 「표시는 시술하는 사람이 해요」와 부딪힌다 | 바꾸기(★) |
-| K11 | 15.2 | Push fluids and pressors — I'll call for help. | I'm calling for help — fluids and pressors are ready. | [범위] 마취과 의사에게 승압제 투여를 지시한다 | 바꾸기(★) |
-| K13 | 17.1 | Let's give atropine now and get the crash cart. | Atropine is ready — I'm getting the crash cart now. | [범위] 아트로핀 투여를 간호사가 정한다. swap 17 오답과 같은 말이고, slider 17 why는 「아트로핀 투여는 마취과 의사가 정해요」라고 가르친다 | 바꾸기(★) |
+| K11 | 15.2 | Push fluids and pressors — I'll call for help. | I'm calling for help — I'll bring the fluids and pressors. | [범위] 마취과 의사에게 승압제 투여를 지시한다. 다른 선택지 `I'm calling for help — fluids and pressors are ready.`는 요청받지 않은 승압제를 이미 준비했다는 말로 읽힌다 | 바꾸기(★) |
+| K13 | 17.1 | Let's give atropine now and get the crash cart. | I'll grab the atropine and the crash cart right now. | [범위] 아트로핀 투여를 간호사가 정한다. swap 17 오답과 같은 말이고, slider 17 why는 「아트로핀 투여는 마취과 의사가 정해요」라고 가르친다. 다른 선택지 `Atropine is ready — I'm getting the crash cart now.`는 K11과 같은 이유로 권하지 않는다 | 바꾸기(★) |
 | K16 | 19.2 | I'll draw up a benzodiazepine — call for help. | I'm calling for help — want me to draw up a benzodiazepine? | [범위] 지시 없이 항경련제를 준비하고 의사에게 도움 요청을 시킨다. slider 19가 같은 말을 오답으로 두고, order 19 줄 4 「…on your order」와도 어긋난다 | 바꾸기(★) |
 | K17 | 20.1 | For your comfort and safety, we'll switch to general anesthesia. | The anesthesiologist will explain the switch — it's for your comfort and safety. | [범위] 전환 결정·설명·동의는 마취과 의사 몫인데 간호사가 환자에게 통보한다. slider 20 why·swap 20 정답이 「마취과 의사가 설명」을 가르친다 | 바꾸기(★) |
 | K1 | 0.0 | Round your back out toward me, like a shrimp. | Curl forward and round your back out, like a shrimp. | 「저를 향해」 등을 내밀라는 말은 등 뒤에서 바늘을 넣는 마취과의 말이다. 간호사는 환자 앞에서 어깨를 잡는다(0.2·0.5) | 바꾸기(중) |
@@ -88,7 +118,7 @@
 | K18 | 20.2 | You'll be fully asleep and won't feel anything. | You'll be fully asleep, and the team will watch you closely. | [약속] 결과를 장담한다. swap 20 오답과 같은 말이다 | 바꾸기(중) |
 | K3 | 1.2 | Try to stay still while I prep the area. | Try to stay still while we prep the area. | K2와 같은 이유로 `I` → `we` | 바꾸기(약) |
 
-- 대안이 쓰는 단어는 모두 이 주제의 단어 은행에 이미 있다(curl·anesthesiologist·check·headache·point·ready·atropine·team·watch·closely). 새 단어 카드는 생기지 않고, 문장에 붙는 단어 태그만 바뀐다.
+- 대안이 쓰는 단어는 모두 이 주제의 단어 은행에 이미 있다(curl·anesthesiologist·check·headache·point·grab·atropine·cart·pressor·team·watch·closely). 새 단어 카드는 생기지 않고, 문장에 붙는 단어 태그만 바뀐다.
 - **되풀이(약):** K11·K12·K16을 모두 받으면 세 문장이 `I'm calling for help —`로 시작한다. 위기에서 같은 행동을 같은 말로 배우는 셈이라 둘 만하다. 다만 셋을 모두 받을 때 K16을 `Help is on the way — want me to draw up a benzodiazepine?`로 바꿔 두는 것을 검토 A가 함께 제안했다. 권고는 검토 A 대안 그대로다.
 - **유지 45문장.** 그 가운데 다음은 유지하면서 함께 고칠 것이 있다.
   - 16.1 `Let's stop the injection and get the lipid emulsion.`은 위기에 누구나 하는 말(멈추기·가져오기)이라 유지한다. 대신 지금 slider 16·swap 16이 「주입을 멈추자」를 오답으로 가르치므로 그 두 장은 결정과 상관없이 고친다(검토 A N9·N12, [안전]).
@@ -105,19 +135,23 @@
   |---|---|---|
   | 2 블록 레벨(환자) | It feels cold up to about my belly button — is that where it's supposed to be? | They said you'd check how numb I am — what do I need to do? |
   | 5 국소마취제 확인 | Let's confirm the local — bupivacaine 0.5 percent, right dose and expiration? | Here's the local for the spinal — can you check it with me? |
-  | 6 레벨 상승(환자) | My chest feels a little tight now, and the numbness seems to be creeping up. | My hands feel kind of tingly — is that supposed to happen? |
+  | 6 레벨 상승(환자) | My chest feels a little tight now, and the numbness seems to be creeping up. | My chest feels a little tight — is that supposed to happen? |
   | 7 저혈압·서맥 | Her pressure and heart rate are both dropping — classic sympathetic block; let's treat it. | We're laying her back now — tell me how her numbers look. |
-  | 9 이상 감각(환자) | I felt a sharp zing shoot down my leg just now — is that normal? | Is the needle going in now? What if I feel something strange? |
-  | 11 항응고 | She's on a DOAC — before any neuraxial block, we need to confirm the timing for hematoma risk. | She's next for the spinal — anything I should know before we start? |
+  | 9 이상 감각(환자) | I felt a sharp zing shoot down my leg just now — is that normal? | Whoa, a weird feeling just went down my leg — is that normal? |
+  | 11 항응고 | She's on a DOAC — before any neuraxial block, we need to confirm the timing for hematoma risk. | I'm about to start her spinal — can you go over her meds with me? |
   | 14 부위 확인(환자) | You're numbing my right shoulder for the surgery, correct? | Is this where you double-check everything before the block? |
-  | 15 전척수마취 | The block's gone way too high — she can't breathe well and her pressure's crashing. | She just said her arms feel heavy — what are you seeing? |
+  | 15 전척수마취 | The block's gone way too high — she can't breathe well and her pressure's crashing. | She says her arms feel weak now — what are you seeing? |
   | 16 LAST | She's got ringing in her ears and twitching — I think this is local anesthetic toxicity. | I'm still injecting — how's she doing on your side? |
-  | 17 급성 서맥 | Her heart rate just dropped into the 30s — grab atropine, we can't let this stall. | I'm still working at her back — how's her heart rate? |
-  | 18 척추혈종(환자) | The numbness in my legs is getting worse and my back is really hurting now. | My legs still feel numb, and now my back really hurts. |
+  | 17 급성 서맥 | Her heart rate just dropped into the 30s — grab atropine, we can't let this stall. | The spinal's in — how's her heart rate doing? |
+  | 18 척추혈종(환자) | The numbness in my legs is getting worse and my back is really hurting now. | My legs feel weak, and now my back really hurts. |
   | 19 경련 | He's seizing — protect his head and get suction and airway ready now. | Something's wrong — he just stopped answering me! |
 
   - 함께 고치는 것: 5 speakingStyle → `확인을 청하고 함께 읽는다`(약). 17 goals[1] `atropine 투여` → `atropine과 응급 장비를 신속히 준비한다`. 4 goals[1] → `느낄 수 있는 감각을 미리 알리고 곁을 지킨다`(K6을 받을 때). 20 brief → `…환자의 걱정을 듣고 마취과 의사의 설명으로 이어 주세요.`, goals[0] → `블록이 충분하지 않았음을 알리고 전환 설명을 마취과 의사에게 잇는다`, goals[1] → `잠든 뒤에도 팀이 곁에 있음을 알려 안심시킨다`(K17·K18을 받을 때 — 지금 goals는 간호사가 전환 이유를 설명하고 동의를 확인한다). 1 brief는 K2·K3을 받을 때 `무균 준비 동안 환자에게 절차를 설명하고 안심시키세요.`로 바꾼다. 12 title `두통 예방 소통`과 brief의 「예방」은 K8을 받을 때 「안내」로 바꾼다(환자가 할 일로 예방할 근거가 없음).
-  - 제안 tagline은 같은 상황의 문장·빈칸 오답·order·slider·swap·context 보기와 모두 대조했다(가장 닮은 것 0.47, 새 수치 없음). 6의 손 저림은 레벨 상승 신호라 swap 6 오답(「정상이에요」)은 그대로 오답이다.
+  - 제안 tagline은 같은 상황의 문장·빈칸 오답·order·slider·swap·context 보기와 모두 대조했다(가장 닮은 것 0.49, 새 수치 없음). 12개 모두 학습자의 첫 keyPhrase와 order 첫 줄로 이어지는지 한 상황씩 다시 읽었다(검토 A §9-1-2).
+  - 새로 들어온 증상은 15의 「팔에 힘이 빠짐」 하나다. 척추마취가 너무 높이 올라갈 때의 징후로, NHS Borders와 NHS SJH의 지침 원문에서 해당 문장을 확인했다(조회일 2026-12-22, URL은 검토 A §9-1-2 F15). 나머지 11개에는 새 임상 사실이 없다.
+  - 14의 새 tagline은 결정 4의 K9를 받을 때만 쓴다. K9를 유지하면 환자가 말하지 않은 오른쪽 어깨를 학습자가 먼저 꺼내게 되어 지금 tagline을 둔다.
+  - 9는 앞으로 느끼면 말해 달라는 9.0이 조금 어색하게 남는다(약, keyPhrase라 그대로 둠).
+  - slider 2 cue는 옛 tagline에 기대고 있어 함께 고친다(값은 §9-1-2).
   - 나머지 9상황(0·1·3·4·8·10·12·13·20)은 tagline을 그대로 둔다. 0·1·20은 KP 쪽 결정(K1·K2·K3·K17·K18)으로 맞춘다.
 - **선택 A(상대 직군 바꾸기)는 권하지 않는다.** 동료 카드 세 장(slider cue·swap who·context 장면)이 모두 「투약·처치는 마취과가 정한다」를 축으로 쓰여 있어, 상대를 바꾸면 상황마다 세 장을 다시 써야 하고 KP 대부분의 청자도 어긋난다. 7·15·16·17·19는 tagline만 바꿔서는 KP가 여전히 지시로 남아, 결정 4의 K(질문·준비 알림 꼴)를 함께 받기를 권한다.
 - **권고:** 12상황 모두 제안대로.
@@ -131,4 +165,4 @@
 
 - 학습 카드: 바꾸는 keyPhrase 문장의 chunks·ko·v46 필드, 그 문장을 예문으로 쓰는 단어, 뉘앙스·order 줄이 따라 바뀐다. Opus가 교체하고, 결과 검토 전에 다른 모델(Fable)이 독립 리뷰로 확인한다.
 - 정본 seed: gencontent가 롤플레이 시나리오(`scenarios/gen-or.yaml`)의 persona·tagline을 다시 만든다. 새 sub 값은 들이지 않는다.
-- **tagline 대조의 범위:** 두 검토 A는 제안 tagline을 **검토 B 전의** 오답·빈칸·decoy와 대조했다. 검토 B와 수정 단계가 오답을 많이 바꾸므로, 교체 단계에서 새 tagline을 고친 뒤의 오답·빈칸·decoy와 다시 대조한다.
+- **tagline 대조의 범위:** 두 검토 A는 제안 tagline을 **검토 B 전의** 오답·빈칸·decoy와 대조했다. 검토 B와 수정 단계가 오답을 많이 바꾸므로, 교체 단계에서 새 tagline을 고친 뒤의 오답·빈칸·decoy, order 첫 줄, 뉘앙스 cue와 다시 대조한다.
