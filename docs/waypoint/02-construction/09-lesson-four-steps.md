@@ -10,41 +10,56 @@ stage: 09-lesson-four-steps
 
 - **정할 것:**
   1. OR 묶음 14(or-induction-airway·or-regional-spinal)를 담은 PR #52의 머지 여부. 머지 뒤 콘텐츠 배포 묶음은 OR 1~14가 된다(운영 배포는 쌓아서 한 번에). 남은 OR은 5주제다.
-  2. **결정 요청서에 없던 문장·seed 9곳.** 독립 리뷰와 재확인에서 나왔고, 오너 결정이 필요해 반영하지 않았다. **추천:** 아래 표의 추천대로 8곳을 이 PR에서 바꾸고, 바뀐 값만 작성자와 다른 모델로 다시 리뷰한 뒤 머지한다(묶음 12·13과 같은 흐름). 다른 선택: 이번에는 그대로 머지하고 다음 묶음 PR에서 반영한다. 급히 막아야 할 안전 결함은 아니다.
+  2. **독립 리뷰와 재확인이 고치자고 한 keyPhrase·seed 등 9곳.** 오너 결정이 필요해 반영하지 않았다. 여섯은 2026-12-22 결정에서 이미 정한 값을 다시 여는 것이고, 셋은 요청서가 다루지 않은 것이다.
+     **추천:** 7곳을 바꾸고 2곳(6·9)은 둔다. 7곳은 이 PR에서 바꾸고, 바뀐 값과 재확인 값 20칸을 작성자와 다른 모델로 다시 리뷰한 뒤 머지한다(묶음 12·13과 같은 흐름). 다른 선택: 이번에는 그대로 머지하고 다음 묶음 PR에서 반영한다. 급히 막아야 할 안전 결함은 아니다.
+     이미 정한 값을 다시 여는 이유: 서로 다른 모델인 독립 리뷰(Fable)와 재확인(Opus)이 같은 문장을 짚었고, 요청서에는 이 단점이 적혀 있지 않았거나(1~4) 약하게만 적혀 있었다(5·6).
+
+     **2026-12-22 결정 4로 바꾼 새 값을 다시 바꾸는 것**
 
      | # | 곳 | 지금 | 대안(ko는 초안) | 추천과 이유 |
      |---|---|---|---|---|
-     | 1 | regional 15.0(keyPhrase) | `The block level is too high — she's struggling to breathe.` | `She's struggling to breathe — I'm worried the block level is too high.` 「호흡하기 힘들어하고 있어요 — 블록 레벨이 너무 높은 것 같아 걱정돼요.」 | **바꾸기.** 간호사가 원인을 단정한다. 본 것을 먼저, 걱정을 뒤에 말한다. 15.3과 order 15 줄 1도 같은 단정이라 함께 바꾼다 |
-     | 2 | regional 17.2(keyPhrase) | `I'll set up for pacing if the atropine doesn't work.` | `I'll set up for pacing in case the atropine doesn't work.` 「아트로핀이 듣지 않을 때를 대비해 페이싱을 준비할게요.」 | **바꾸기.** `if`는 약이 듣지 않은 뒤에야 준비한다는 말로 들린다. 같은 상황의 17.4와 order 17은 이미 `in case`다. 미리 준비하라고 적은 지침 문구는 찾지 못했다 |
-     | 3 | regional 19.2(keyPhrase) ko | 「…벤조디아제핀을 준비할까요?」 | 「…벤조디아제핀을 뽑아 둘까요?」 | **바꾸기.** en은 `draw up`이고 단어 카드의 뜻도 「뽑다」다. order 19 줄 4 ko도 함께 바꾼다. 지금 ko를 두면 오답 19.2① 「…가져올까요?」가 정답과 가까워(LOW) 그 오답을 바꿔야 한다 |
-     | 4 | regional 상황 12 skills | 「예방 안내」 | 「두통 안내」 | **바꾸기.** 제목과 brief는 결정 4에서 이미 「안내」로 바꿨고, 예방법을 가르치는 상황이 아니다 |
-     | 5 | induction 5.3(keyPhrase 아님) | `Tube's in — let's keep our voices down now.` | `Let's keep our voices down while you confirm placement.` 「위치를 확인하시는 동안 목소리를 낮춰요.」 | **바꾸기.** 상대의 첫마디(`Tube's in`)를 되풀이하고, 위치를 확인하는 중에 들어갔다고 단정한다 |
-     | 6 | regional 12.2(keyPhrase) | `If a headache starts, lying down and staying hydrated can ease it.` | `If a headache starts, lying down can ease it — and stay hydrated.` 「두통이 생기면 누워 있는 게 덜어 줄 수 있어요 — 수분도 잘 유지하세요.」 | **바꾸기(약).** 2023 다학회 지침은 수분을 「유지」하라고만 하고, 두통을 덜어 준다고는 하지 않는다 |
-     | 7 | regional 20.0(keyPhrase) | `The spinal didn't give us enough coverage.` | `The anesthesiologist says the spinal didn't give us enough coverage.` 「마취과 선생님이 척추마취로는 범위가 충분하지 않다고 하세요.」 | **바꾸기(약).** 환자에게 실패를 간호사가 확정해 말한다. 재확인자는 `The spinal may not give you enough coverage.`도 냈지만, 「충분하지 않았음을 알린다」는 승인된 goal과 어긋나 앞의 값을 추천한다 |
-     | 8 | regional 9.0(keyPhrase) | `Tell me right away if you feel any shooting or electric feeling.` | `Tell me right away if that shooting or electric feeling returns.` 「찌릿하거나 전기가 흐르는 그 느낌이 다시 들면 바로 말씀해 주세요.」 | **바꾸기(약).** 환자가 방금 이상한 느낌을 말했는데 처음 듣는 것처럼 답한다. 다만 order 9 줄 3과 가까워진다 |
+     | 1 | regional 17.2(keyPhrase) | `I'll set up for pacing if the atropine doesn't work.` | `I'll set up for pacing in case the atropine doesn't work.` 「아트로핀이 듣지 않을 때를 대비해 페이싱을 준비할게요.」 | **바꾸기.** `if`는 약이 듣지 않은 뒤에야 준비한다는 말로 들린다. 같은 상황의 17.4와 order 17은 이미 `in case`다. 미리 준비하라고 적은 지침 문구는 찾지 못했다 |
+     | 2 | regional 19.2(keyPhrase) ko | 「…벤조디아제핀을 준비할까요?」 | 「…벤조디아제핀을 뽑아 둘까요?」 | **바꾸기.** en은 `draw up`이고 단어 카드의 뜻도 「뽑다」다. order 19 줄 4 ko도 함께 바꾼다. 지금 ko를 두기로 하면 오답 19.2① 「…가져올까요?」가 정답과 가까우므로(LOW) 「도움을 요청할게요 — 벤조디아제핀이 모자라요.」로 바꾼다 |
+     | 3 | regional 12.2(keyPhrase) | `If a headache starts, lying down and staying hydrated can ease it.` | `If a headache starts, lying down can ease it — and stay hydrated.` 「두통이 생기면 누워 있는 게 덜어 줄 수 있어요 — 수분도 잘 유지하세요.」 | **바꾸기(약).** 2023 다학회 지침은 수분을 「유지」하라고만 하고, 두통을 덜어 준다고는 하지 않는다 |
+
+     **유지로 정한 값을 다시 여는 것**
+
+     | # | 곳 | 지금 | 대안(ko는 초안) | 추천과 이유 |
+     |---|---|---|---|---|
+     | 4 | regional 15.0(keyPhrase) | `The block level is too high — she's struggling to breathe.` | `She's struggling to breathe — I'm worried the block level is too high.` 「호흡하기 힘들어하고 있어요 — 블록 레벨이 너무 높은 것 같아 걱정돼요.」 | **바꾸기.** 간호사가 원인을 먼저 단정한다. 새 tagline이 「무엇이 보이느냐」고 물으므로 본 것을 먼저, 걱정을 뒤에 말한다. 15.3과 order 15 줄 1도 같은 단정이라 함께 바꾼다(15.3의 새 값은 작업 세션이 쓰고 다시 리뷰한다) |
+     | 5 | regional 20.0(keyPhrase) | `The spinal didn't give us enough coverage.` | `The anesthesiologist says the spinal didn't give us enough coverage.` 「마취과 선생님이 척추마취로는 범위가 충분하지 않다고 하세요.」 | **바꾸기(약).** 환자에게 실패를 간호사가 확정해 말한다. 재확인자는 `The spinal may not give you enough coverage.`를 먼저 냈지만, 「충분하지 않았음을 알린다」는 승인된 goal과 어긋나 이 값을 추천한다 |
+     | 6 | regional 9.0(keyPhrase) | `Tell me right away if you feel any shooting or electric feeling.` | `Tell me right away if that shooting or electric feeling returns.` 「찌릿하거나 전기가 흐르는 그 느낌이 다시 들면 바로 말씀해 주세요.」 | **그대로(재확인자는 바꾸기(약)).** 방금 한 호소를 받지 않아 조금 어색하지만, 환자는 `weird feeling`이라고만 했다. 대안은 환자가 말하지 않은 「찌릿함」을 이미 말한 것으로 만들고, order 9 줄 3과도 거의 같아진다 |
+
+     **요청서가 다루지 않은 것**
+
+     | # | 곳 | 지금 | 대안(ko는 초안) | 추천과 이유 |
+     |---|---|---|---|---|
+     | 7 | regional 상황 12 skills(seed) | 「예방 안내」 | 「두통 안내」 | **바꾸기.** 제목과 brief는 2026-12-22 결정으로 이미 「안내」로 바꿨고, 예방법을 가르치는 상황이 아니다 |
+     | 8 | induction 5.3(keyPhrase 아님) | `Tube's in — let's keep our voices down now.` | `Let's keep our voices down while you confirm placement.` 「위치를 확인하시는 동안 목소리를 낮춰요.」 | **바꾸기.** 상대의 첫마디(`Tube's in`)를 되풀이하고, 위치를 확인하는 중에 들어갔다고 단정한다 |
      | 9 | induction 상황 10의 문장 순서 | 10.0(keyPhrase, 수액)이 10.3(혈압 보고)보다 앞 | 순서만 바꿈 | **그대로.** order 10이 이미 혈압 보고로 시작해 흐름을 가르친다 |
 
-     1·2·6·7·8의 조각 나누기는 `RECHECK-opus-b14.md` 4절에 있고, 검사 함수를 통과했으며 새 단어 카드가 필요 없다.
+     영어 대안(1·3·4·5·6·8)의 조각 나누기는 `RECHECK-opus-b14.md` 4절에 있고, 검사 함수를 통과했으며 새 단어 카드가 필요 없다.
   3. **이미 정한 값을 리뷰어가 약하게 다시 짚은 것.** 2026-12-22 결정에서 정한 값이라 그대로 두기를 추천한다. 다른 선택은 해당 값을 다시 여는 것이다.
      - regional 0.0·5.0: 상대의 새 tagline이 학습자의 첫 문장과 낱말이 겹친다(「시킨 일에 답하는 말」로 보았다).
      - regional 11.0: 약을 함께 훑어 달라는 의사에게 되묻는 꼴이다. 20.1·20.2: 전신마취 전환이 이미 정해졌다고 전제한다.
-     - induction order 20 줄 1: tagline의 앞 절을 되풀이한다(결정 2에서 고른 20.3과 같은 문장).
+     - induction order 20 줄 1: tagline의 앞 절을 되풀이한다. 20.3과 같은 문장이고, 20.3은 작업 세션이 정해 요청서에 표시한 값 다섯 가운데 하나다.
 - **이번 결과:** 두 주제를 Sonnet이 저작하고, Opus가 검토(A‖B)하고, Sonnet이 수정했다. 오너 결정(2026-12-22 「권고대로」, 결정 1~6)에 따라 다음을 했다(Opus).
   - keyPhrase en 23문장 교체(induction 5 — 5.2·8.2·9.2·15.1·19.2 / regional 18), chunks 50문장 다시 자르기(새 en 포함)
   - 정본 seed 30항목(induction tagline 9상황 / regional tagline 13상황과 딸린 제목·brief·goals)
   - 정본 합침, Fable 독립 리뷰 넷(주제마다 상황 0~10·11~20), Opus 재확인 반영, 정본 다시 합침. **독립 리뷰 뒤 바꾼 keyPhrase와 seed는 없다.**
-- **테스트(정본 다시 합침 42c59805 기준):** `verify_lesson_content.py --dept or --baseline origin/master --changes changes/or`(HEAD 기준도) → 위반 0(경고 21은 이전 주제, 새 두 주제 경고 0), `go test ./...` → 30개 패키지 통과, `npx jest src/theme/contentIcons.test.ts` → 9 passed, `kpcheck.py` → 63/63 ×2, `verify_one_theme.py` 두 주제 통과. OR 시나리오 735개의 id는 origin/master와 같다.
+- **테스트(정본 다시 합침 42c59805 기준):** `verify_lesson_content.py --dept or --baseline origin/master --changes changes/or`(HEAD 기준도) → 위반 0(경고 21은 이전 주제이고, 검사기 출력에서 새 두 주제의 경고는 0), `go test ./...` → 30개 패키지 통과, `npx jest src/theme/contentIcons.test.ts` → 9 passed, `kpcheck.py` → 63/63 ×2, `verify_one_theme.py` 두 주제 통과. OR 시나리오 735개의 id는 origin/master와 같다.
 - **독립 리뷰:** 검토 A 57·68건, 검토 B 207·159건을 반영했다. 결과 검토 전에, 검토 B를 거치지 않은 값과 바꾼 keyPhrase, seed가 바뀐 상황 전부, 작업 세션이 정한 값 다섯과 출처를 확인하지 않은 사실문 오답 13개(중재자 지시)를 작성자와 다른 모델(Fable)로 다시 리뷰했다(아래 「독립 리뷰」). CRITICAL은 없었고, 새 keyPhrase와 tagline 가운데 되돌리라는 판정도 없었다.
+  - **작업 세션이 정한 값 다섯의 판정:** 다섯 모두 그대로 써도 된다고 판정했다. induction tagline 19와 regional tagline 20은 상대가 할 수 있는 자연스러운 말이고, induction order 7 첫 줄과 regional 15.2(K11)는 간호사의 범위 안이다. induction 20.3은 역할은 맞지만, 같은 문장을 쓰는 order 20 줄 1이 tagline의 앞 절을 되풀이한다는 의견이 붙었다(「정할 것」 3).
   - HIGH 1건을 고쳤다. regional 9.4①은 이상 감각을 호소한 환자에게 하는 말에서 「마취과에 알리기」를 빼고 「또 느껴지면 말씀해 주세요」로 바꾼 오답이었다. 알리기를 남긴 값으로 바꿨다.
   - MEDIUM 29건도 모두 고쳤다. 정답이 둘이 되는 오답과 빈칸, 감시할 대상을 바꾼 오답(induction 18.3·18.5), 간호사가 진단이나 약을 정하는 오답(induction 17.4①, regional 15.4①), 앞뒤 줄을 바꿔도 자연스러운 order(induction 5·10, regional 3·15·16·17)가 중심이었다.
   - 사실문 오답 가운데 틀린 문장은 없었다. 두통이 시작되고 낫는 때를 말한 regional 12.3②·12.4①은 지침보다 좁게 적혀 있어 고쳤다. induction 6.0과 regional 6.2는 검색 요약까지만 확인했다.
-  - 리뷰어 제안과 다르게 넣거나 그대로 둔 값은 Opus로 재확인했다. induction은 통과했고, regional은 고칠 것 19칸(MEDIUM 4)이 나와 재확인자 값 그대로 반영했다(340b15c4). **재확인 값 20칸은 다시 리뷰하지 않았다.** 재확인자가 사본에 넣어 검사를 통과시켰고, 메인 세션이 한 칸씩 읽어 처치를 빼거나 늦추는 말이 없는지 확인했다.
+  - 리뷰어 제안과 다르게 넣거나 그대로 둔 값은 Opus로 재확인했다. induction은 통과했고, regional은 고칠 것 19칸(MEDIUM 4)이 나와 재확인자 값 그대로 반영했다(340b15c4). **재확인 값 20칸은 다시 리뷰하지 않았다.** 재확인자가 사본에 넣어 검사를 통과시켰고, 메인 세션은 처치를 빼거나 늦추는 말이 없는지만 한 칸씩 확인했다(정답이 둘로 읽히는지는 따로 보지 않음). 「정할 것」 2를 반영할 때 다시 리뷰하는 범위에 이 20칸도 넣기를 추천한다.
   - 리뷰와 재확인 모두 임상 사실 판정의 일부는 원문을 열지 못해 검색 요약이나 기억에 기댔다.
 - **결정 밖에서 바꾼 것(작업 세션 판단과 리뷰 반영):**
   - **판정 기준 하나(F-14):** 정답을 통째로 품고 하나를 더한 오답은 「정답 둘」로 봤다. 브리프의 문구이고 묶음 12·13의 재확인과 같은 선인데, 이번 검토 B는 이 꼴을 통과시켰다. 이 기준으로 regional의 오답을 다시 썼다.
   - 비keyPhrase en: induction 14.4 `I've got two backup sizes here just in case.`(새 14.3에서 `backup`이 빠져 검사기에 걸림), 새 tagline을 되풀이하거나 답이 되지 않던 order 첫 줄(induction 1, regional 1·2·9)과 독립 리뷰가 순서를 짚은 order 줄.
   - regional swap 20의 틀린 선택지, keyPhrase가 바뀌어 쓰임이 달라진 단어 카드 셋(w-right·w-mark·w-switch), 단어 w-twitch ko 「씰룩거리다」 → 「떨리다」.
-  - 검사기 V16에 상황 제목 변경(`kind: title`)을 더했다(40535327). regional 상황 12의 제목이 「두통 예방 소통」에서 「두통 안내 소통」으로 바뀌는데, 지금까지는 제목이 바뀌면 상황이 사라진 것으로 막혔다. 변경 목록에 옛 제목과 새 제목을 적은 상황만 통과한다.
+  - 검사기 V16에 상황 제목 변경(`kind: title`)을 더했다(40535327). regional 상황 12의 제목이 「두통 예방 소통」에서 「두통 안내 소통」으로 바뀌는데, 지금까지는 제목이 바뀌면 상황이 사라진 것으로 막혔다. 변경 목록에 옛 제목과 새 제목을 적은 상황만 통과한다. 제목 항목을 뺀 목록, 옛 제목이 틀린 목록, 새 제목이 틀린 목록을 사본으로 넣어 셋 다 V16 위반으로 막히는 것을 확인했다.
 - **가정(오너 확인):**
   - 오답 모양 단서는 이번 반영으로 늘지 않았고, 남은 것은 OR 일괄 정비로 넘겼다. 오답에만 있는 「~면」이 regional 6칸·induction 4칸이다.
   - 분야와 동떨어진 빈칸 보기, decoy 되풀이도 일괄 정비로 넘겼다.
@@ -277,4 +292,4 @@ stage: 09-lesson-four-steps
 - 2026-12-22 Opus 교체 두 주제 끝, 정본 합침(02e47474). keyPhrase en은 induction 5·regional 18, chunks는 24·26문장(새 en 포함), seed는 9·21항목으로 요청서와 정확히 맞음(메인 세션이 base와 직접 비교). 검사기는 HEAD와 origin/master 기준 모두 위반 0(남은 경고 21건은 다른 주제의 옛 값), kpcheck 63/63 ×2, `go test ./...` 통과, 아이콘 테스트 9/9(이 worktree에 node_modules가 없어 lock이 같은 메인 체크아웃 것을 잠시 연결), OR 시나리오 735개의 id 그대로. 요청서에 없던 값을 바꾼 곳: 새 tagline을 되풀이하거나 답이 되지 않던 order 1(induction), order 1·2·9와 swap 20 오답(regional), keyPhrase가 바뀌어 쓰임이 달라진 단어 카드 셋(w-right·w-mark·w-switch). keyPhrase·seed는 요청서 밖으로 바꾼 것 없음. 「정할 것」 후보: regional 15.0·20.0(진단·실패를 학습자가 먼저 말함), 9.0(새 tagline 뒤에 어색함), 상황 12 skills / 다음: Fable 독립 리뷰 넷(진행 중)
 - 2026-12-22 Fable 독립 리뷰 넷 끝: CRITICAL 0·HIGH 1·MEDIUM 29(induction 5+8, regional HIGH 1과 6+10)·나머지 LOW·NIT. 반영(efe8c57e): regional 51곳·induction 54곳을 고치고 두 주제 모두 `==> 통과`, kpcheck 63/63. keyPhrase·문장 en·chunks·ko·seed는 바꾸지 않음. 선 하나를 정함: 「정답을 통째로 품고 하나를 더한 오답」은 브리프대로 정답 둘로 봄(검토 B는 통과시켰음) → regional 7칸을 새로 쓰고, 리뷰어 제안 가운데 같은 꼴 7칸도 다르게 씀. 다르게 쓴 값과 그대로 둔 값은 Opus 재확인 중(`prompts/batch14/recheck-opus.md`). 「정할 것」에 더한 후보: regional 17.2 en(if ↔ in case)·12.2 en(수분)·19.2 ko, induction 5.3 en·10.0 순서 / 다음: 재확인 반영 → 정본 다시 합침 → README·검토 요약
 - 2026-12-22 Opus 재확인 반영(340b15c4): regional 19칸(MEDIUM 11.4②·16.2①·16.4①·19.0①, LOW 13, NIT 2)과 induction order 2 줄 4를 재확인자 값 그대로 넣음. induction은 그 밖에 통과. 메인 세션 값이 「안 ~」·「~는데」 꼴에 몰린 것도 줄임. 19.2①은 19.2 ko 결정에 달려 있어 「정할 것」 2의 3에 함께 적음. 오너 지시로 16:41에 멈췄다가(5시간 사용량 한도) 19:20에 이어 감.
-- 2026-12-22 정본 다시 합침(42c59805): 검사기 위반 0(HEAD·origin/master), `go test ./...` 30개 패키지, 아이콘 9/9, kpcheck 63/63 ×2, 시나리오 id 그대로. 직전 정본과 견줘 바뀐 것은 두 주제의 문장(오답·빈칸·decoy·why·tag)·order·nuance와 단어 w-twitch ko뿐이고, 문장 en·ko·chunks와 seed 변경은 0. README 묶음 14(남은 OR 5주제)와 검토 요약을 씀(「정할 것」: 머지, 요청서에 없던 9곳, 이미 정한 값) / 다음: 결과 검토
+- 2026-12-22 정본 다시 합침(42c59805): 검사기 위반 0(HEAD·origin/master), `go test ./...` 30개 패키지, 아이콘 9/9, kpcheck 63/63 ×2, 시나리오 id 그대로. 직전 정본과 견줘 바뀐 것은 두 주제의 문장(오답·빈칸·decoy·why·tag)·order·nuance와 단어 w-twitch ko뿐이고, 문장 en·ko·chunks와 seed 변경은 0. README 묶음 14(남은 OR 5주제)와 검토 요약을 씀(「정할 것」: 머지, 리뷰가 고치자고 한 9곳, 이미 정한 값) / 다음: 결과 검토
