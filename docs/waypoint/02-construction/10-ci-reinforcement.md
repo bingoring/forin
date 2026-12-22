@@ -120,6 +120,7 @@ stage: 10-ci-reinforcement
 - **R6 테스트 캐시를 쓰지 않는다.** Go의 테스트 캐시는 모듈 밖 파일의 변화를 보지 않는다. `avatar_keys_test.go`가 읽는 `mobile/src/data/nbAvatar.ts`를 틀리게 바꿨더니 `(cached)`로 통과했고, `-count=1`을 붙이면 실패했다. 관문의 `go test`에도 `-count=1`을 붙인다.
 - **R7 부르는 쪽의 환경을 물려받지 않는다.** `GOFLAGS=-run=X`나 `MAKEFLAGS=n`이 있으면 검사가 아무 일도 하지 않고 통과한다. 이런 변수를 지우고 시작한다.
 - **R8 jest 워커를 절반으로 줄인다.** 기본값은 코어마다 하나라서 둘이 동시에 돌면 5초 제한을 넘긴다. 코어 12개에서 둘을 돌리면 기본값은 각각 7건이 실패했고, 50%에서는 실패가 없었다.
+- **R9 `tsconfig.json`을 바꾼 채 끝나지 않는다.** Expo가 도는 동안 실패하거나 중단돼도 원본으로 되돌린다.
 
 **쓸 때 알 것**
 - 네트워크가 필요하다. 버전을 고정한 도구도 실행할 때마다 버전을 조회한다.
@@ -247,7 +248,7 @@ golangci-lint 지적 50건과 gofmt가 필요한 파일 6개는 그대로 둔다
 | 둘째 PR | PR에 일부러 깨진 커밋을 올려 `ci-ok`가 실패하는지 본 뒤 그 커밋을 없앤다 |
 | 둘째 PR | `gh pr checks`에서 `ci-ok`가 통과하고 Postgres·Redis 테스트의 건너뜀이 0이다 |
 
-**Build Spec:** `minimal`로 이 문서에 넣었다(규칙은 §2 R1~R5와 §3.1, 흐름은 §3.3). 새 데이터 구조와 화면이 없으므로 domain-entities와 frontend-components는 N/A다.
+**Build Spec:** `minimal`로 이 문서에 넣었다(규칙은 §2 R1~R9와 §3.1, 흐름은 §3.3). 새 데이터 구조와 화면이 없으므로 domain-entities와 frontend-components는 N/A다.
 
 ## 독립 리뷰
 
