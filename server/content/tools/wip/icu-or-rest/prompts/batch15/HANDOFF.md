@@ -12,3 +12,6 @@
 
 ## 진행
 - 2026-12-22 20:25 저작 지시문 넷을 씀. Sonnet 저작 A‖B 넷을 백그라운드로 시작(id는 아래).
+  - 저작 에이전트 id: A anaphylaxis `a8d5d20cc356c6501` · B anaphylaxis `aa690fa8866286593` · A pacu-emergence `a002891ec664aac9a` · B pacu-emergence `a1c457046be276dd0`. 끝나면 `python3 ROOT/combine_halves.py ROOT/wip/icu-or-rest/or <주제>` → `python3 ROOT/verify_one_theme.py or ROOT/wip/icu-or-rest/or/<주제>.yaml` → kpcheck → 사실문 둘·표지·길이 세기 → 커밋 → 검토 A(2단계)·B.
+- 2026-12-22 20:26 검토 A를 두 단계로 나눔(지시문 `gen_reviewA.py` → `reviewA-<주제>.md`). 1단계는 base와 seed만으로 §0(원문 대조)·§9(keyPhrase·seed 결정)를 쓰고, 2단계는 combine 뒤 같은 에이전트에 나머지를 이어 맡김. 저작과 나란히 돌려 결정 요청을 앞당기려는 것이고, 검토 A의 범위는 줄이지 않음. 1단계 id: anaphylaxis `aa5c43fd31186d247` · pacu-emergence `a93487f758776597c`(Opus, 결과 `or/fix-<주제>-A.md`).
+  - 1단계가 끝나면: 두 주제의 선이 같은지 대조 → `owner-decisions.md`(본보기 batch12·batch14) → 중재자에게 `[2-9 질문]`.
