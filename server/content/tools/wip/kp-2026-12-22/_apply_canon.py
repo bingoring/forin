@@ -89,6 +89,12 @@ def apply_seed(lines, data, expect):
                 assert [yaml.safe_load(lines[r][6:]) for r in rows] == old, (t, si, f)
                 assert len(new) == len(rows), (t, si, '목록 길이가 바뀌면 블록 경계가 어긋남')
                 lines[k + 1:k + 1 + len(rows)] = ['    - ' + q(g) for g in new]
+            elif f == 'skills':
+                # 정본 skills는 한 줄 목록([a, b, c])이다
+                k = find_key(lines, a, b, 'skills')
+                assert yaml.safe_load(lines[k][len('  skills: '):]) == old, (t, si, f, lines[k])
+                lines[k] = '  skills: [' + ', '.join(new) + ']'
+                assert yaml.safe_load(lines[k][len('  skills: '):]) == new, (t, si, f, lines[k])
             elif f.startswith('persona.'):
                 key = f.split('.', 1)[1]
                 k = find_key(lines, a, b, 'persona')

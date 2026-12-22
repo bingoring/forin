@@ -1030,9 +1030,9 @@ words:
   ipa: /vɔɪs/
   ko: 목소리
   icon: speaker
-  example: Tube's in — let's keep our voices down now.
+  example: Let's keep our voices down while you confirm placement.
   cue: 말할 때 목에서 나는 소리
-  exKo: 튜브 들어갔어요 — 이제 목소리를 낮춰요.
+  exKo: 위치를 확인하시는 동안 목소리를 낮춰요.
   tag: 환자 안내
   distractorsEn:
   - choice
@@ -4677,32 +4677,33 @@ situations:
       - en: dose
       - en: speed
       - en: volume
-  - en: Tube's in — let's keep our voices down now.
-    ko: 튜브 들어갔어요 — 이제 목소리를 낮춰요.
+  - en: Let's keep our voices down while you confirm placement.
+    ko: 위치를 확인하시는 동안 목소리를 낮춰요.
     chunks:
-    - Tube's in
-    - — let's keep
+    - Let's keep
     - our voices down
-    - now
+    - while you
+    - confirm placement
     - .
     words:
-    - w-tube
     - w-voice
+    - w-confirm
+    - w-placement
     goal: 2
     tag: 조용히 하기
     icon: speaker
-    why: keep our voices down으로 삽관 직후 목소리를 낮추자고 해요.
-    decoy: Line's in
+    why: Let's keep our voices down으로 조용히 하자고 함께 제안하고, while you로 위치를 확인하는 사람이 마취과 의사라는 것을 밝혀요. 조용해야 호흡음이 잘 들려요.
+    decoy: confirm the schedule
     distractorsKo:
-    - 튜브 들어갔어요 — 이제 의자를 낮춰요.
-    - 튜브 들어갔어요 — 이제 침대를 낮춰요.
+    - 위치를 확인하시는 동안 음악 소리를 낮춰요.
+    - 위치를 확인하시는 동안 의자를 낮춰요.
     blank:
       answer: voices
       options:
       - en: lights
       - en: voices
       - en: sleeves
-      - en: heads
+      - en: charts
   - en: I'll listen to both sides to help confirm placement.
     ko: 위치 확인을 도우려고 양쪽을 들어 볼게요.
     chunks:

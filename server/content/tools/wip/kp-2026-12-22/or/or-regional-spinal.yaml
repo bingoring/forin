@@ -2634,8 +2634,8 @@ words:
   ipa: /haɪˈdreɪtɪd/
   ko: 수분을 보충한
   icon: pill
-  example: If a headache starts, lying down and staying hydrated can ease it.
-  exKo: 두통이 생기면 누워 있고 수분을 잘 유지하는 게 덜어 줄 수 있어요.
+  example: If a headache starts, lying down can ease it — and stay hydrated.
+  exKo: 두통이 생기면 누워 있는 게 덜어 줄 수 있어요 — 수분도 잘 유지하세요.
   cue: 몸에 물기가 충분히 채워진 상태
   tag: 합병증
   distractorsEn:
@@ -2852,8 +2852,8 @@ words:
   ipa: /ˈstrʌɡəl/
   ko: 힘겨워하다
   icon: siren
-  example: The block level is too high — she's struggling to breathe.
-  exKo: 블록 레벨이 너무 높아요 — 호흡하기 힘들어하고 있어요.
+  example: She's struggling to breathe — I'm worried the block level is too high.
+  exKo: 호흡하기 힘들어하고 있어요 — 블록 레벨이 너무 높은 것 같아 걱정돼요.
   cue: 숨쉬기처럼 쉬운 일도 애를 써서 해야 할 때
   tag: 위기·응급
   distractorsEn:
@@ -3288,8 +3288,8 @@ words:
   ipa: /ˈpeɪsɪŋ/
   ko: 페이싱(심박 조율)
   icon: monitor
-  example: I'll set up for pacing if the atropine doesn't work.
-  exKo: 아트로핀이 듣지 않으면 페이싱을 준비할게요.
+  example: I'll set up for pacing in case the atropine doesn't work.
+  exKo: 아트로핀이 듣지 않을 때를 대비해 페이싱을 준비할게요.
   cue: 전기 자극으로 심장이 뛰는 박자를 대신 맞춰 줄 때
   tag: 위기·응급
   distractorsEn:
@@ -3507,7 +3507,7 @@ words:
   ko: 벤조디아제핀
   icon: pill
   example: I'm calling for help — want me to draw up a benzodiazepine?
-  exKo: 도움을 요청할게요 — 벤조디아제핀을 준비할까요?
+  exKo: 도움을 요청할게요 — 벤조디아제핀을 뽑아 둘까요?
   cue: 경련을 멈추거나 진정시키려고 쓰는 약의 계열
   tag: 위기·응급
   distractorsEn:
@@ -3529,8 +3529,8 @@ words:
   ipa: /ɪˈnʌf/
   ko: 충분한
   icon: check
-  example: The spinal didn't give us enough coverage.
-  exKo: 척추마취로는 충분한 범위를 주지 못했어요.
+  example: The anesthesiologist says the spinal didn't give us enough coverage.
+  exKo: 마취과 의사 말씀으로는 척추마취 범위가 충분하지 않았어요.
   cue: 모자라지 않고 필요한 만큼 되는
   tag: 마취·블록
   distractorsEn:
@@ -6407,13 +6407,13 @@ situations:
       - en: headache
       - en: stomachache
       - en: toothache
-  - en: If a headache starts, lying down and staying hydrated can ease it.
-    ko: 두통이 생기면 누워 있고 수분을 잘 유지하는 게 덜어 줄 수 있어요.
+  - en: If a headache starts, lying down can ease it — and stay hydrated.
+    ko: 두통이 생기면 누워 있는 게 덜어 줄 수 있어요 — 수분도 잘 유지하세요.
     chunks:
     - If a headache starts
     - ', lying down'
-    - and staying hydrated
     - can ease it
+    - — and stay hydrated
     - .
     words:
     - w-headache
@@ -6421,11 +6421,11 @@ situations:
     goal: 1
     tag: 완화 안내
     icon: coffee
-    why: If a headache starts로 두통이 생긴 뒤의 이야기라고 먼저 밝혀요. can ease it은 없애 준다는 약속이 아니라 덜어 줄 수 있다는 말이에요.
-    decoy: and staying awake
+    why: If a headache starts로 두통이 생긴 뒤의 이야기라고 먼저 밝혀요. can ease it은 없애 준다는 약속이 아니라 덜어 줄 수 있다는 말이고, 수분 이야기는 and stay hydrated로 따로 덧붙여요.
+    decoy: — and stay awake
     distractorsKo:
-    - 두통이 생기면 누워 있고 저희에게 알리는 게 좋아요.
-    - 두통이 생기면 누워 있고 물을 손 닿는 곳에 두는 게 좋아요.
+    - 두통이 생기면 누워 있는 게 덜어 줄 수 있어요 — 저희에게 알려 주세요.
+    - 두통이 생기면 누워 있는 게 덜어 줄 수 있어요 — 물을 손 닿는 곳에 두세요.
     blank:
       answer: hydrated
       options:
@@ -7006,13 +7006,14 @@ situations:
       note: 타임아웃
 - title: 전척수마취 호흡마비
   sentences:
-  - en: The block level is too high — she's struggling to breathe.
-    ko: 블록 레벨이 너무 높아요 — 호흡하기 힘들어하고 있어요.
+  - en: She's struggling to breathe — I'm worried the block level is too high.
+    ko: 호흡하기 힘들어하고 있어요 — 블록 레벨이 너무 높은 것 같아 걱정돼요.
     chunks:
-    - The block level
-    - is too high
-    - — she's struggling
+    - She's struggling
     - to breathe
+    - — I'm worried
+    - the block level
+    - is too high
     - .
     words:
     - w-block
@@ -7024,11 +7025,11 @@ situations:
     goal: 1
     tag: 상태 보고
     icon: siren
-    why: The block level is too high에서 too가 이미 한계를 넘었다는 뜻이에요. 대시 뒤에 she's struggling to breathe로 결과를 이어 상황이 급하다는 점을 전해요.
+    why: She's struggling to breathe로 눈에 보이는 상태를 먼저 말하고, I'm worried로 원인에 대한 걱정을 이어요. 원인을 판단하는 사람은 마취과라 단정하지 않아요.
     decoy: to the window
     distractorsKo:
-    - 블록 레벨이 너무 높아요 — 말하기도 힘들어하고 있어요.
-    - 블록 레벨이 너무 높아요 — 혈압도 떨어지고 있어요.
+    - 말하기도 힘들어하고 있어요 — 블록 레벨이 너무 높은 것 같아 걱정돼요.
+    - 호흡하기 힘들어하고 있어요 — 혈압도 떨어지는 것 같아 걱정돼요.
     blank:
       answer: breathe
       options:
@@ -7092,14 +7093,14 @@ situations:
       - en: pressors
       - en: clipboards
       - en: gowns
-  - en: Her breathing is struggling — the block went too high.
-    ko: 호흡이 힘겨워요 — 블록이 너무 높이 올라갔어요.
+  - en: Her breathing is struggling — could the block be too high?
+    ko: 호흡이 힘겨워요 — 블록이 너무 높은 걸까요?
     chunks:
     - Her breathing
     - is struggling
-    - — the block went
-    - too high
-    - .
+    - — could the block
+    - be too high
+    - '?'
     words:
     - w-breath
     - w-struggle
@@ -7109,17 +7110,17 @@ situations:
     goal: 1
     tag: 상태 보고
     icon: siren
-    why: is struggling과 the block went too high로 증상과 원인을 대시로 이어 말해요. went는 이미 올라갔다는 과거 표현이에요.
-    decoy: the monitor went
+    why: is struggling으로 증상을 먼저 말하고, could the block be too high?로 원인은 단정하지 않고 물어요. 판단은 마취과 의사가 해요.
+    decoy: — could the monitor
     distractorsKo:
-    - 호흡이 힘겨워요 — 블록이 가슴 위까지 올라갔어요.
-    - 호흡이 힘겨워요 — 혈압도 너무 낮아졌어요.
+    - 호흡이 힘겨워요 — 기도가 좁아진 걸까요?
+    - 목소리가 작아졌어요 — 블록이 너무 높은 걸까요?
     blank:
       answer: block
       options:
       - en: block
-      - en: pump
-      - en: line
+      - en: tray
+      - en: lamp
       - en: cuff
   - en: Let's support her airway while we push fluids.
     ko: 수액을 투여하는 동안 기도를 지지합시다.
@@ -7215,9 +7216,9 @@ situations:
     ko: 전척수마취 호흡마비 4문장 순서
     why: 상황을 보고하고, 바로 도움을 요청하고, 도움이 오는 동안 기도를 지지하며 백 마스크를 준비하고, 환기하는 동안 혈압과 맥박수를 알리는 순서예요.
     lines:
-    - en: The block level is too high — she's struggling to breathe.
+    - en: She's struggling to breathe — I'm worried the block level is too high.
       icon: siren
-      ko: 블록 레벨이 너무 높아요 — 호흡하기 힘들어하고 있어요
+      ko: 호흡하기 힘들어하고 있어요 — 블록 레벨이 너무 높은 것 같아 걱정돼요
       note: 보고
     - en: So I'm calling for help right now.
       icon: siren
@@ -7513,13 +7514,13 @@ situations:
       - en: laundry
       - en: crash
       - en: lab
-  - en: I'll set up for pacing if the atropine doesn't work.
-    ko: 아트로핀이 듣지 않으면 페이싱을 준비할게요.
+  - en: I'll set up for pacing in case the atropine doesn't work.
+    ko: 아트로핀이 듣지 않을 때를 대비해 페이싱을 준비할게요.
     chunks:
     - I'll set up
     - for pacing
-    - if the atropine
-    - doesn't work
+    - in case
+    - the atropine doesn't work
     - .
     words:
     - w-pacing
@@ -7527,11 +7528,11 @@ situations:
     goal: 2
     tag: 대비 보고
     icon: monitor
-    why: if the atropine doesn't work로 다음 단계로 가는 조건을 붙여요. set up은 준비한다는 말이고, 페이싱을 시작할지는 마취과가 정해요.
+    why: in case the atropine doesn't work로 약이 듣지 않을 때를 미리 대비한다는 뜻을 붙여요. set up은 준비한다는 말이고, 페이싱을 시작할지는 마취과가 정해요.
     decoy: for questions
     distractorsKo:
-    - 아트로핀이 듣지 않으면 바로 말씀드릴게요.
-    - 페이싱 패드가 피부에 잘 붙는지 눌러 볼게요.
+    - 아트로핀이 듣지 않을 때를 대비해 도움을 요청할게요.
+    - 페이싱 패드가 피부에 잘 붙어 있는지 눌러 볼게요.
     blank:
       answer: pacing
       options:
@@ -7957,7 +7958,7 @@ situations:
       - en: linen
       - en: suction
   - en: I'm calling for help — want me to draw up a benzodiazepine?
-    ko: 도움을 요청할게요 — 벤조디아제핀을 준비할까요?
+    ko: 도움을 요청할게요 — 벤조디아제핀을 뽑아 둘까요?
     chunks:
     - I'm calling
     - for help
@@ -7973,7 +7974,7 @@ situations:
     goal: 2
     tag: 대응 질문
     icon: siren
-    why: I'm calling for help로 도움 요청을 먼저 알리고 want me to로 약을 준비할지 물어요. 항경련제를 쓸지는 마취과가 정해서 간호사는 묻고 준비해요.
+    why: I'm calling for help로 도움 요청을 먼저 알리고 want me to draw up으로 약을 주사기에 뽑아 둘지 물어요. 항경련제를 쓸지는 마취과가 정해서 간호사는 먼저 물어요.
     decoy: a bath towel
     distractorsKo:
     - 도움을 요청할게요 — 벤조디아제핀을 가져올까요?
@@ -8102,7 +8103,7 @@ situations:
     tag: 대화 흐름
     icon: compass
     ko: 경련 발생 대응 4문장 순서
-    why: 경련을 알리며 머리와 기도를 보호하자고 하고, 상대가 머리를 잡는 동안 간호사가 도움을 요청하고, 도움이 오는 동안 흡인기와 산소를 준비한 뒤, 준비되면 지시에 따라 약을 준비하는 순서예요.
+    why: 경련을 알리며 머리와 기도를 보호하자고 하고, 상대가 머리를 잡는 동안 간호사가 도움을 요청하고, 도움이 오는 동안 흡인기와 산소를 준비한 뒤, 준비되면 지시에 따라 약을 뽑아 두는 순서예요.
     lines:
     - en: He's seizing — let's protect his head and airway.
       icon: siren
@@ -8118,16 +8119,17 @@ situations:
       note: 장비
     - en: With those ready, I'll draw up a benzodiazepine on your order.
       icon: pill
-      ko: 그게 준비되면 지시하시는 대로 벤조디아제핀을 준비할게요
+      ko: 그게 준비되면 지시하시는 대로 벤조디아제핀을 뽑아 둘게요
       note: 약 준비
 - title: 블록 실패 전신마취 전환
   sentences:
-  - en: The spinal didn't give us enough coverage.
-    ko: 척추마취로는 충분한 범위를 주지 못했어요.
+  - en: The anesthesiologist says the spinal didn't give us enough coverage.
+    ko: 마취과 의사 말씀으로는 척추마취 범위가 충분하지 않았어요.
     chunks:
-    - The spinal didn't give us
-    - enough
-    - coverage
+    - The anesthesiologist says
+    - the spinal
+    - didn't give us
+    - enough coverage
     - .
     words:
     - w-spinal
@@ -8137,18 +8139,18 @@ situations:
     goal: 1
     tag: 상황 설명
     icon: faceWorried
-    why: The spinal didn't give us enough coverage처럼 we를 쓰면 환자 탓이 아니라 우리 쪽 결과라는 느낌이 들어요. enough는 부족했다는 정도를 알려요.
-    decoy: relaxation
+    why: The anesthesiologist says로 누가 판단했는지 먼저 밝혀, 간호사가 실패를 정하는 말이 되지 않아요. didn't give us처럼 us를 쓰면 환자 탓이 아니라 우리 쪽 결과라는 느낌이 들어요.
+    decoy: enough relaxation
     distractorsKo:
-    - 척추마취로는 충분한 시간을 주지 못했어요.
-    - 척추마취로는 충분한 이완을 주지 못했어요.
+    - 마취과 의사 말씀으로는 척추마취 시간이 충분하지 않았어요.
+    - 마취과 의사 말씀으로는 근육 이완이 충분하지 않았어요.
     blank:
       answer: spinal
       options:
       - en: spinal
       - en: monitor
       - en: sedative
-      - en: catheter
+      - en: tourniquet
   - en: The anesthesiologist will explain the switch — it's for your comfort and safety.
     ko: 전환은 마취과 의사가 설명해 드릴 거예요 — 편안함과 안전을 위한 거예요.
     chunks:
@@ -8276,8 +8278,8 @@ situations:
     - I'll explain the whole general anesthesia plan to you myself.
     answerAt: 1
     why: 전신마취로 바꿀지는 마취과 의사가 결정하고 설명하고 동의를 받아요. 간호사는 환자의 질문을 듣고 곁에서 지지하며 마취과 의사가 설명하도록 이어 줘요. '잘 모르니 다른 사람에게 물어보세요'처럼 넘기거나 간호사가 직접 설명하는 것은 모두 맞지 않아요.
-    example: The spinal didn't give us enough coverage.
-    exKo: 척추마취로는 충분한 범위를 주지 못했어요.
+    example: The anesthesiologist says the spinal didn't give us enough coverage.
+    exKo: 마취과 의사 말씀으로는 척추마취 범위가 충분하지 않았어요.
   - kind: context
     words:
     - w-general
@@ -8324,15 +8326,15 @@ situations:
     tag: 대화 흐름
     icon: compass
     ko: 블록 실패 전신마취 전환 4문장 순서
-    why: 부족했다는 상황을 설명하고, 그래서 마취과 선생님이 전신마취를 설명할 거라고 알리고, 그 전에 궁금한 점을 묻고, 그 질문을 꼭 전하겠다고 하는 순서예요.
+    why: 범위가 부족했다는 마취과 선생님의 말을 전하고, 그래서 선생님이 전신마취를 설명할 거라고 알리고, 그 전에 궁금한 점을 묻고, 그 질문을 꼭 전하겠다고 하는 순서예요.
     lines:
-    - en: The spinal didn't give us enough coverage.
+    - en: The anesthesiologist says the spinal didn't give us enough coverage.
       icon: faceWorried
-      ko: 척추마취로는 충분한 범위를 주지 못했어요
+      ko: 마취과 선생님 말씀으로는 척추마취 범위가 충분하지 않았어요
       note: 설명
-    - en: So the anesthesiologist will talk with you about general anesthesia.
+    - en: So they'll talk with you about general anesthesia.
       icon: shield
-      ko: 그래서 마취과 선생님이 전신마취에 대해 말씀드릴 거예요
+      ko: 그래서 선생님이 전신마취에 대해 말씀드릴 거예요
       note: 전환
     - en: Before they do, what questions do you have about it?
       icon: speech
