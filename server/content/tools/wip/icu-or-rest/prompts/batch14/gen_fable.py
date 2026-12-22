@@ -70,7 +70,10 @@ KP_IND = """   - **오너 결정으로 en을 바꾼 keyPhrase 5문장**(5.2·8.2
    - keyPhrase chunks를 다시 자른 19문장(1.2·2.2·3.0·3.1·4.0·7.0·7.2·9.1·10.1·11.1·12.0·13.0·13.2·14.1·15.2·18.0·18.1·18.2·19.0). decoy를 고친 것은 2.2·3.0·4.0·7.0·7.2·9.1·12.0·15.2·18.0·18.2·19.0이고 나머지 8문장은 옛 decoy가 새 조각에 놓인다.
    - 교체 단계가 새 tagline 1(`Do I really need this mask? …`)에 답하도록 고친 order 1 줄 1 `It really helps — take slow, deep breaths through the mask.`·줄 2 `Breathing like that builds up your oxygen before we start.`
    - 메인 세션 값: 19.2 오답② 「심박수도 느려질 수 있으니 지금 도움을 부를게요.」"""
-KP_REG = """(교체 결과를 본 뒤 채운다)"""
+KP_REG = """   - **오너 결정으로 en을 바꾼 keyPhrase 18문장**(0.0·1.0·1.2·2.2·3.0·4.1·7.1·12.2·14.1·14.2·15.2·16.2·17.1·17.2·19.1·19.2·20.1·20.2)의 v46 필드 전부와 그 연쇄(order 0 줄 2, 1 줄 1, 7 줄 2, 14 줄 2, 17 줄 2와 why, 단어 예문 45, swap 7 words)
+   - keyPhrase chunks를 다시 자른 8문장(5.1·6.1·8.1·9.1·10.1·13.1·14.0·15.1). decoy를 고친 것은 5.1·8.1·10.1·13.1·14.0·15.1이다.
+   - 교체 단계가 새 tagline과 대조해 스스로 고친 곳(요청서에 없던 값): order 2 줄 1 `I'll touch you with something cold, starting low and moving up.`(옛 `I'm going to check how far the numbness goes.`가 새 tagline을 되풀이함), order 1 줄 2 `As we wipe it on, you'll feel cold and some pressure, but no cutting.`, order 9 줄 3 `…if that feeling returns.`, swap 20 오답 `Yes, we're switching you over now, and you won't feel a single thing.`, 15.1 빈칸 보기 knee(옛 arm), 20.0 빈칸 보기 monitor(옛 epidural)
+   - 메인 세션 값: 14.2 오답① 「표시를 확인하고 동의서와 함께 대조할게요.」, 19.1 오답① 「흡인기와 백 마스크를 준비할게요.」, 19.2 오답② 「도움을 요청할게요 — 벤조디아제핀 용량을 복창할까요?」, 단어 카드 셋(w-right ko 「바로」, w-mark 「표시」, w-switch 「전환」과 그 cue·distractorsKo — keyPhrase가 바뀌어 쓰임이 달라졌기 때문이다)"""
 
 IND = dict(
     t='or-induction-airway',
@@ -128,12 +131,23 @@ FOCUS = {
 - 12.4 빈칸 보기 scalpel·stylet·gauze, 15.4 Third·Fourth·Fifth, 17.4 dehydration·pneumonia·infection: ko 없이도 틀린 말인지.
 - 19.4 오답 둘의 모양 단서.""",
     ('or-regional-spinal', 1): """- 메인 세션 값: 2.4 오답① 「마취가 아직 고르지 않아 양쪽을 확인하고 있어요.」(2.4 정답과 둘로 읽히거나 환자를 불안하게 하는 말인지), 9.4 오답① 「가만히 계세요 — 또 느껴지면 바로 말씀해 주세요.」(증상 보고를 미루는 말인지), 10.3 오답① 「척추마취 후의 어지러운 느낌은 확인해 봐야 해요.」.
+- 새 keyPhrase 0.0(decoy `, like a snail` — 조립 「Curl forward and round your back out, like a snail.」이 같은 동작을 시키는 말이라 정답 둘인지, 오답① 「공처럼」도 같은 동작인지), 1.0(tagline 「what are you putting on me?」에 대한 답), 2.2(오답① 「…마취과 의사가 설명할 거예요.」, ② 「느끼신 곳을 마취과 의사에게 그대로 전할게요.」), 3.0(오답① 「모니터가 맥박을 세는 소리예요」가 참인 말이라 정답 둘인지, 빈칸·decoy pump), 4.1(오답① 「가끔 차가운 느낌만」, ② 「계속 눌리는 느낌만」), 7.1(오답 둘과 빈칸 draped·stapled·scrubbed).
+- 상황 7: 새 tagline은 약을 요청하지 않는데 7.4 `I'm keeping fluids and ephedrine ready for you.`·swap 7 정답·context 7·order 7 줄 4가 약이 「준비됐다」고 말한다. 7.1에서 물은 뒤의 말로 이어지는지, 공통 선 3에 걸리는지.
+- 상황 9: 9.0 `Tell me right away if you feel any shooting or electric feeling.`이 새 tagline(이미 이상한 느낌이 지나갔다고 말함)에 답하는 말로 자연스러운지. keyPhrase라 이번에 고치지 않았다(「오너 확인」으로 의견을 적는다).
+- 상황 2: order 2 줄 1을 교체 단계가 바꾼 것(위)이 맞는 판단인지. 검토 A §9-1-2는 옛 줄이 새 tagline에 바로 답이 된다고 보았다.
+- decoy 10.1 `a quick press`(조립 「Let me check your bladder with a quick press.」가 방광 촉진으로 읽히는지), 8.1 `for asking me`, 5.1 `what's cleaned up`.
+- 단어 카드 w-right(ko 「바로」, distractorsKo 「나중에」·「천천히」)가 다른 카드의 ko와 겹치지 않는지, 3.4·4.3의 right now(「지금」)와 맞는지.
 - order 3: 줄 2와 줄 3을 바꿔 읽어도 자연스러운지(줄 2는 검토 A가 지정한 값이다).
 - 단어 카드 ko와 문장 ko가 다른 곳: w-block, w-coverage(8.2 새 ko), w-draw 「뽑다」 ↔ 5.1 「준비된」, w-area 「구역」 ↔ 문장 「부위」. 학습자가 헷갈릴 만한지만 판정한다.
 - 5(동료)의 새 tagline과 speakingStyle `확인을 청하고 함께 읽는다`가 상대를 묘사하는지, 학습자를 묘사하는지.""",
     ('or-regional-spinal', 2): """- 작업 세션이 정한 값(오너 승인): 15.2 `I'm calling for help — I'll bring the fluids and pressors.`(요청받지 않은 약을 가져온다는 말이 범위 안인지), tagline 20.
 - 메인 세션이 쓴 order: 14 줄 2 `On that side, can you point to your surgical site for me?`·줄 3 `I'll check that spot against your consent and the site mark.`, 17 줄 3 `…in case she doesn't respond to the atropine.`
 - 메인 세션 값: 19.3 오답① 「경련하는 동안 바로 곁을 지키고 있어요.」(참인 말이라 정답 둘로 읽히는지), 12 context why의 문법 수정.
+- **상대가 할 진단·실패 선언을 학습자가 먼저 하는 keyPhrase 둘(고치지 않음):** 15.0 `The block level is too high — she's struggling to breathe.`(새 tagline `She says her arms feel weak now — what are you seeing?`), 20.0 `The spinal didn't give us enough coverage.`(새 tagline `I can still feel my legs — …`, 오너가 승인한 goals 20은 「블록이 충분하지 않았음을 알리고」다). 간호사가 말해도 되는 관찰·안내인지, 바꿔야 한다면 대안 en·chunks를 「오너 확인」으로 적는다.
+- 새 keyPhrase 12.2(오답① 「누워 있고 저희에게 알리는 게 좋아요」, ② 「누워 계시고 물을 손 닿는 곳에 두세요」, decoy `and staying warm`이 근거 없는 완화법으로 읽히는지), 14.1(오답① 「말로 알려 주시겠어요?」도 옳은 확인 방법이라 정답 둘인지), 15.2(오답① 승압제 대신 기도 카트), 16.2(오답① 「심정지 가능성에도」), 17.1(오답①이 정답을 품고 패드만 더함), 17.2(오답① 「페이싱과 CPR을」), 19.2(오답① 「가져올까요?」가 「준비할까요?」와 충분히 다른지), 20.1·20.2.
+- 새 decoy가 뜻이 서지 않아 너무 쉽게 걸러지는지: 15.1 `to pour it`, 15.2 `the fluids and numbness`, 16.2 `for possible pillows`, 19.1 `suction and gently`.
+- 상황 18: slider cue와 context가 옛 tagline 표현(감각이 나빠짐)을 뒤 장면으로 유지한다. 새 tagline(`My legs feel weak, and now my back really hurts.`)과 맞는지.
+- 단어 카드 w-mark(ko 「표시」, distractorsKo 「흉터」·「붕대」), w-switch(ko 「전환」, distractorsKo 「고정」·「복원」).
 - 19.0 오답①(검토 B 값, 「…지키고 시간을 잽시다」)이 정답 「…지키자」를 품고 있는지.
 - 상황 12: 새 제목 「두통 안내 소통」·brief와 문장·뉘앙스·order에 「예방」으로 읽히는 말이 남았는지. skills의 `예방 안내`는 이번에 바꾸지 않았다(보고만 해도 된다).
 - 단어 카드 ko와 문장 ko가 다른 곳: w-twitch 「씰룩거리다」 ↔ 16.0 「떨림」, w-prepare 「대비하다」 ↔ 16.4 「준비합시다」.""",
