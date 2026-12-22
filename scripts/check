@@ -2,9 +2,14 @@
 # scripts/check — the fast, service-free checks: format, lint, types, unit tests, build.
 #
 # Two agents may run this at the same time in two worktrees on one Mac, so nothing here
-# may start a service, bind a port, or write outside this checkout (and its own mktemp
-# directory). Postgres/Redis integration tests, image builds and the 90s lesson verifier
+# may start a service, bind a port, or write anywhere another run would notice: only this
+# checkout, a private mktemp directory, and the Go/npm/Jest caches, which are built to be
+# shared. Postgres/Redis integration tests, image builds and the 90s lesson verifier
 # belong to the CI gate, not here.
+#
+# Needs the network: `go run/install module@version` and npx look versions up even when
+# they are cached. Run it in a worktree. In a checkout that holds .claude/worktrees/,
+# deployConfig.test.ts also scans those copies and fails on its own text.
 #
 # CI does NOT call this file. The gate is spelled out in .github/workflows/ on purpose:
 # this file is not a protected path, so a PR could otherwise drop a check from the gate
@@ -12,6 +17,12 @@
 #
 # Plan and measurements: docs/waypoint/02-construction/10-ci-reinforcement.md §2.
 set -eu
+
+# The caller's environment must not decide the result. GOFLAGS=-run=X or MAKEFLAGS=n turn
+# checks into no-ops that pass, NODE_ENV=production breaks half the Jest suite, CDPATH can
+# send the `cd` below to another checkout. GOENV=off covers values saved by `go env -w`.
+unset CDPATH GOFLAGS MAKEFLAGS MFLAGS GNUMAKEFLAGS SQLC_VERSION NODE_ENV NODE_OPTIONS
+export GOENV=off
 
 cd "$(dirname "$0")/.."
 
@@ -90,23 +101,37 @@ contract() {
 
 # A fresh worktree has no node_modules, so install then. An existing one that disagrees
 # with the lockfile is reported, not wiped: Metro or a simulator build may be using it.
+# package.json is compared with the lockfile too, because `npm ci` in the gate refuses a
+# mismatch and an existing node_modules would hide it here.
 mobile_deps() {
   if [ ! -d mobile/node_modules ]; then
     (cd mobile && quiet npm ci --no-audit --no-fund) || return 1
     return 0
   fi
   node -e '
-    const fs = require("fs");
-    const read = (f) => JSON.parse(fs.readFileSync(f, "utf8")).packages;
-    const want = read("mobile/package-lock.json");
-    const have = read("mobile/node_modules/.package-lock.json");
+    const read = (f) => JSON.parse(require("fs").readFileSync(f, "utf8"));
+    const want = read("mobile/package-lock.json").packages;
+    const have = read("mobile/node_modules/.package-lock.json").packages;
+    const deps = (p) => JSON.stringify(["dependencies", "devDependencies", "optionalDependencies", "peerDependencies"]
+      .map((k) => Object.entries(p[k] || {}).sort()));
+    if (deps(read("mobile/package.json")) !== deps(want[""])) {
+      console.log("package.json 과 package-lock.json 의 의존성 목록이 다르다. (cd mobile && npm install) 로 잠금 파일을 맞춘다.");
+      process.exit(1);
+    }
     const bad = Object.keys(want).filter((k) => k && !want[k].link &&
       (have[k] ? have[k].version !== want[k].version : !want[k].optional));
     bad.push(...Object.keys(have).filter((k) => !want[k]));
-    if (bad.length) { console.log(bad.slice(0, 10).join("\n")); process.exit(1); }
+    if (bad.length) {
+      console.log(bad.slice(0, 10).join("\n"));
+      console.log("mobile/node_modules 가 package-lock.json 과 다르다. (cd mobile && npm ci) 를 실행한다.");
+      process.exit(1);
+    }
   ' 2> "$tmp/log" && return 0
-  tail -n 3 "$tmp/log"
-  echo "mobile/node_modules 가 package-lock.json 과 다르다. (cd mobile && npm ci) 를 실행한다."
+  # Only an unreadable file lands here with a log, e.g. an install that was cut short.
+  if [ -s "$tmp/log" ]; then
+    grep -m 1 'Error:' "$tmp/log"
+    echo "의존성 파일을 읽지 못했다. 설치가 중간에 끊겼다면 (cd mobile && npm ci) 를 실행한다."
+  fi
   return 1
 }
 
@@ -114,13 +139,21 @@ mobile_deps() {
 # CI gets the file from `expo start` on port 8090 and cleans up with pkill, which two
 # runs on one machine cannot share. `expo customize tsconfig.json` writes the same bytes
 # without a server. Delete first, so a leftover file cannot stand in for a failed run.
+# Expo also repairs tsconfig.json on the way; put the original back and fail, or tsc would
+# pass on settings that are not in the commit.
 route_types() {
   rm -f mobile/.expo/types/router.d.ts || return 1
+  cp mobile/tsconfig.json "$tmp/tsconfig.json" || return 1
   (
     cd mobile || exit 1
     export EXPO_OFFLINE=1 EXPO_NO_TELEMETRY=1
     quiet npx --no-install expo customize tsconfig.json
   ) || return 1
+  if ! diff "$tmp/tsconfig.json" mobile/tsconfig.json; then
+    cp "$tmp/tsconfig.json" mobile/tsconfig.json
+    echo "Expo 가 mobile/tsconfig.json 을 위와 같이 고치려 한다. 직접 반영하고 커밋한다."
+    return 1
+  fi
   [ -s mobile/.expo/types/router.d.ts ] && return 0
   cat "$tmp/log"
   echo "mobile/.expo/types/router.d.ts 가 만들어지지 않았다. 이대로면 tsc 가 라우트 오타를 놓친다."
@@ -139,8 +172,10 @@ go_tests() {
   quiet env -u TEST_DATABASE_URL REDIS_URL=redis://127.0.0.1:1/0 go -C server test -count=1 ./... || return 1
 }
 
+# Jest starts one worker per core by default. Two runs at once then starve each other and
+# tests hit the 5s timeout (measured on 12 cores: 7 failures each; none at 50%).
 mobile_tests() {
-  (cd mobile && quiet npm test) || return 1
+  (cd mobile && quiet npm test -- --maxWorkers=50%) || return 1
 }
 
 # >>> 검사 >>>
@@ -160,4 +195,8 @@ if [ "$passed" -eq 0 ]; then
   echo "scripts/check: 검사가 하나도 없다"
   exit 1
 fi
+# The checks read the working tree, but a PR is judged by its commit. Say which it was.
+dirty=
+[ -z "$(git status --porcelain)" ] || dirty=" + 커밋하지 않은 변경"
+echo "검사한 상태: $(git rev-parse --short HEAD)$dirty"
 echo "scripts/check: ${passed}단계 통과"
