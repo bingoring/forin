@@ -1,7 +1,7 @@
 # OR 묶음 15 — keyPhrase·seed 결정 요청 (2026-12-22)
 
 근거 원문은 검토 A 결과에 있다: `../../or/fix-or-anaphylaxis-A.md` §0(원문 대조 표)·§5-2·§9, `../../or/fix-or-pacu-emergence-A.md` §0·§5-2·§9. 사실 판정마다 조회일·출처 URL·확인 수준이 §0에 적혀 있다. 아래에서 「원문」은 본문을 직접 읽은 것, 「요약 경유」는 도구가 요약한 것을 읽은 것이다.
-이 요청서의 값이 두 검토 문서보다 우선한다. 번호는 anaphylaxis가 K, pacu-emergence가 P다.
+이 요청서의 값이 두 검토 문서보다 우선한다. 번호는 anaphylaxis가 K, pacu-emergence가 P다. K 번호는 검토 A와 같고, K4(7.2)는 유지로 내려서 결정 1에 없다. P1~P7은 pacu 검토 A의 K1~K7, P8은 K23(18.0), P9는 K19(16.0)다. 검토 A의 K8·K9는 다른 문장(0.0·5.0, 유지)이므로, 뒤의 지시문에서는 번호 대신 문장 번호로 부른다.
 
 **결정 여섯**
 
@@ -23,7 +23,7 @@
 **두 주제에 똑같이 적용한 선**
 1. 상대의 tagline이 말한 상황을 학습자가 첫 문장이나 order 첫 줄에서 같은 뜻으로 되풀이하지 않는다(DECISIONS 2026-12-04).
 2. 상대가 일을 시키고 학습자가 「하고 있다·준비됐다」로 답하는 것은 되풀이로 보지 않는다.
-3. 마취과 몫의 약이나 처치는 상대가 요청했거나 마취과의 오더·프로토콜이 장면이나 문장에 있을 때만 둔다. 마취 제공자가 앞에 있으면 묻는 말로 바꾼다. 마취간호사(CRNA)는 약을 스스로 골라 투여하는 사람이라 마취과 의사와 같게 본다(AANA 원문).
+3. 마취과 몫의 약이나 처치는 상대가 요청했거나 마취과의 오더·프로토콜이 장면이나 문장에 있을 때만 둔다. 마취 제공자가 앞에 있으면 묻는 말로 바꾼다. 마취간호사(CRNA)는 약을 스스로 골라 투여하는 사람이라 마취과 의사와 같게 본다(AANA 원문). 기도 기구나 카트를 준비해 두는 것은 간호사의 몫이라 요청이 없어도 둔다(묶음 14와 같음, pacu P4·17.1, anaphylaxis 18.1). 예외로, 위기의 첫 대응에 드는 약 뽑아 두기와 수액 열기(K10·P7)는 오더가 장면에 드러나지 않아도 두고 그 점을 단점으로 적었다.
 4. 되풀이를 없앨 때는 그 말을 누가 해야 하는지로 고칠 곳을 정한다. 간호사가 알려도 되는 관찰이면 tagline에서 뺀다. 겹치는 학습자 문장이 keyPhrase이면 문장은 두고 tagline을 바꾼다(DECISIONS 2026-12-03).
 5. 상대를 바꿀지는 keyPhrase가 정한다. `Let's …`·보고·질문·「내가 하겠다」면 상대를 두고(**선택 B**), 가르치거나 시키는 말이 셋 가운데 다수면 그 말을 들을 사람으로 바꾼다(**선택 A**). 위기의 짧은 지시를 받는 사람은 신규가 아니라 동료로 둔다. 다만 상대가 잘못 읽거나 당황해야 장면이 서는 곳(anaphylaxis 8, pacu 18·20)은 신규다.
 6. 원인·진단을 **단정**하는 말은 본 것을 먼저 말하거나 걱정·추정으로 바꾸고(묶음 14 결과 검토의 15.0·20.0 기준), 이미 **추정**하는 말(`may be`, `looks like`, `points to`)은 둔다.
@@ -47,7 +47,7 @@
 | K7 | 9.2 | Let's start the anaphylaxis pathway. | Should we start the anaphylaxis pathway? | [범위] 진단하고 대응 경로를 시작하는 것은 마취과의 결정이다 | 바로 시작해야 할 순간에 질문이 된다. 위기 매뉴얼을 쓰자고 묻는 것은 Stanford도 권한다(원문) | 바꾸기(중) |
 | K8 | 12.1 | She has hypotension, so this is at least grade three. | She has severe hypotension, so this is at least grade three. | [사실] 저혈압만으로는 2등급이고 **심한** 저혈압이 3등급이다(ANZCA·NAP6 원문) | 「심한」의 기준 수치가 문장에 없다. 다른 안 `…so this is at least grade two.`는 12.0이 1·3등급만 말해 갑작스럽다 | 바꾸기(강) |
 | K9 | 13.2 | Squeeze the bags and get pressure lines ready. | Squeeze the bags and get pressure bags ready. | 빠르게 넣는 도구는 `pressure bag`이다(Stanford 원문). `pressure lines`는 동맥관 감시 줄로도 읽힌다 | `bags`가 두 번 나온다. 지금 말이 틀렸다고 확인한 것은 아니다 | 바꾸기(약, 유지해도 됨) |
-| K10 | 15.0 | This is anaphylactic shock, get the epi drawn. | Anesthesia says it's anaphylactic shock — get the epi drawn. | [선 3·6] 간호사가 쇼크를 선언하고 약을 뽑으라고 지시한다. or-malignant-hyperthermia의 `Anesthesia has declared …`와 같은 처리다 | 길어져 위기의 힘이 약해진다. 용량과 농도가 없는 점은 남는다. **결정 2의 15와 함께** | 바꾸기(중) |
+| K10 | 15.0 | This is anaphylactic shock, get the epi drawn. | Anesthesia says it's anaphylactic shock — get the epi drawn. | [선 3·6] 간호사가 쇼크를 선언하고 약을 뽑으라고 지시한다. or-malignant-hyperthermia의 `Anesthesia has declared …`와 같은 처리다 | 길어져 위기의 힘이 약해진다. 용량과 농도가 없고, 에피네프린을 뽑으라는 마취과의 오더가 tagline이나 문장에 드러나지 않는다(선 3의 예외). **결정 2의 15와 함께** | 바꾸기(중) |
 | K11 | 15.1 | Stop all triggers and go 100 percent oxygen. | Stop all triggers while anesthesia goes to 100 percent oxygen. | [범위] 산소 농도는 마취 제공자가 마취기에서 정한다 | 길어진다. 동료가 멈출 수 있는 것은 간호사 쪽 약과 라텍스뿐이다. **결정 2의 15와 함께** | 바꾸기(중) |
 | K12 | 16.0 | Push epi and note the dose and time. | Tell me when you push epi, and I'll note the dose and time. | [범위·안전] 순회간호사가 마취 제공자에게 용량 없이 에피네프린을 넣으라고 시킨다. 누가 넣고 누가 적는지도 섞여 있다 | 투여를 배우려던 문장이 기록하는 문장이 된다. **결정 2의 16과 함께** | 바꾸기(강) |
 | K13 | 16.1 | Repeat every few minutes if she doesn't respond. | Do you want to repeat it every few minutes if she doesn't respond? | [범위] 반복 투여는 마취과가 정한다 | 길다. 지침의 간격은 1~2분이라 `every few minutes`는 느슨하다(지금도 같음) | 바꾸기(강) |
@@ -138,9 +138,9 @@
 | P4 | 9.2 | Get an oral airway ready if needed. | Get an oral airway ready in case he needs it. | [대비를 조건으로] 묶음 14 결과 검토에서 regional 17.2를 `in case`로 바꾼 기준과 같다 | 구역반사가 돌아오는 환자에게는 구강 기도기가 금기다(요약 경유). 문장은 준비만 말하므로 틀리지는 않지만 why에 이 조건을 적어야 한다(지금 문장도 같음) | 바꾸기(중) |
 | P5 | 11.2 | I'll notify anesthesia if it doesn't improve. | I'll notify anesthesia now in case it doesn't improve. | [보고를 조건으로] 심박수 48에 혈압도 낮은데 나아지는지 보고 알린다고 한다. Stanford 서맥 카드는 50 미만에 관류가 부족하면 팀에 알리는 것이 첫 줄이다(원문, 마취 제공자용). 간호사의 보고 수치를 정한 기준은 찾지 못해, 사실 오류가 아니라 「보고를 미루지 않는다」는 기준 위반으로 본다 | 원래 혈압이 낮고 증상이 없는 환자에게는 이르게 들릴 수 있다 | 바꾸기(강) |
 | P6 | 18.1 | Give naloxone and call the code team. | Call the code team and give naloxone per protocol. | [범위·순서] 날록손은 오더나 프로토콜로 주는 약인데 문장만 보면 간호사가 투여를 정한다(원문). 날록손 때문에 응급 호출을 늦추지 않는데(요약 경유) 약을 먼저 말한다 | 위기의 외침으로는 길다. ICU 정본은 같은 꼴 `He's barely breathing — bag him and give naloxone now.`를 두고 why와 order에만 프로토콜을 적어, 부서끼리 처리가 달라진다 | 바꾸기(중) |
-| P7 | 20.1 | Start fluids, call the code, and get help now. | Call the code, get help, and start fluids now. | [순서] Stanford 저혈압 카드와 UToledo 지침은 부르기가 먼저다(원문). 간호사가 오더 없이 수액을 먼저 열어도 되는지는 확인하지 못했다 | 순서만 바뀌고 수액을 누가 정하는지는 그대로 남는다. 실제로는 여러 사람이 동시에 하는 일이다 | 바꾸기(약, 유지해도 됨) |
+| P7 | 20.1 | Start fluids, call the code, and get help now. | Call the code, get help, and start fluids now. | [순서] Stanford 저혈압 카드와 UToledo 지침은 부르기가 먼저다(원문). 간호사가 오더 없이 수액을 먼저 열어도 되는지는 확인하지 못했다 | 순서만 바뀌고 수액을 누가 정하는지는 그대로 남는다(선 3의 예외). 실제로는 여러 사람이 동시에 하는 일이다 | 바꾸기(약, 유지해도 됨) |
 | P8 | 18.0 | Respiratory arrest from opioids — bag him now. | He's stopped breathing after the opioids — bag him now. | [원인 단정] 본 것을 말하기 전에 원인을 정한다. 묶음 14 결과 검토에서 같은 꼴인 regional 15.0을 「본 것 먼저」로 바꾼 결정을 따른다 | `respiratory arrest`라는 용어를 keyPhrase에서 배우지 못한다(비KP 18.3에 남음). 원인을 짧게 부르는 지금 문장이 날록손을 더 빨리 떠올리게 한다 | 바꾸기(약) |
-| P9 | 16.0 | She's in laryngospasm — apply positive pressure now. | I think she's in laryngospasm — apply positive pressure now. | [선 6] 본 것 없이 진단을 단정한다. 새 tagline 16이 「뭐가 문제냐」고 물으므로 추정으로 답하면 이어진다 | 검토 A는 유지를 권했다. 몇 초를 다투는 재발 장면에서 말이 한 박자 늦고 힘이 빠진다 | 바꾸기(약, 유지해도 됨) |
+| P9 | 16.0 | She's in laryngospasm — apply positive pressure now. | I think she's in laryngospasm — apply positive pressure now. | [선 6] 본 것 없이 진단을 단정한다. 새 tagline 16이 「뭐가 문제냐」고 물으므로 추정으로 답하면 이어진다 | 검토 A는 유지를 권했다. 몇 초를 다투는 재발 장면에서 말이 한 박자 늦고 힘이 빠진다. **결정 5의 16과 함께**(지금 tagline에서는 상대가 한 진단을 되풀이할 뿐이다) | 바꾸기(약, 유지해도 됨) |
 
 - chunks·words·ko는 A §9-2의 「대안」 값 그대로다(P9의 chunks는 `["I think", "she's in laryngospasm", "— apply positive pressure", "now", "."]`, words는 그대로, ko는 「후두경련 같아요 — 지금 양압을 걸어 주세요.」). 단어 태그가 빠지는 것은 P3(w-give)와 P8(w-respiratory·w-arrest, 대신 w-breathe)이고, 모두 다른 문장에 남아 단어 카드는 지우지 않는다.
 - **유지를 권하지만 단점이 있는 17문장.** 대안을 고르면 그 값으로 바꾼다. why에 넣을 조건은 A §9-2 표에 있다.
@@ -190,7 +190,7 @@
 | 19 각성 지연 원인 위기 | B 중 | 깰 때가 지났는데 반응이 없다, 빨리 찾자 | I just came on shift — how's he doing? | 급박함이 19.0에서야 드러난다 |
 | 20 순환 허탈 발생 | **A** 강 | 혈압이 급락했다, 순환 허탈이다, 코드를 불러라 | His monitor won't stop alarming — should I silence it? | 9·12·18·20 네 상황이 신규라 학습자가 늘 선배다. B로 하면 상대가 계속 지휘해 20.1을 할 자리가 없다 |
 
-- persona의 personality·speakingStyle·mood 새 값은 §9-1 상황별 항목 그대로다. name·gender·ageRange는 두고, sub는 9·12·18·20만 `신규 회복실간호사`, 17만 `PACU RN / Male`로 바꾼다(둘 다 정본에 있는 값).
+- persona의 personality·speakingStyle·mood 새 값은 §9-1 상황별 항목 그대로다. name·gender·ageRange는 두고, sub는 9·12·18·20만 `신규 회복실간호사`, 17만 `PACU RN / Male`로 바꾼다(둘 다 정본에 있는 값). 단점: 이 주제의 상대 표기는 `PACU RN / Female` 꼴이라 한 주제 안에서 한글 표기와 섞이고, 이 값은 대화 화면의 상대 정보에 그대로 보인다.
 - **17에서 함께 바꾸는 것(재삽관 결정은 마취과 몫이라 상대를 누구로 하든 고친다):** 제목 `재삽관 필요 판단` → `재삽관 대비`, brief → `재삽관이 필요할 수 있는 환자를 알아채고, 마취과를 부르며 준비하세요.`, goals → `재삽관이 필요할 수 있는 징후를 알린다` · `마취과를 부르고 기도 기구를 준비한다`, skills `재삽관 판단` → `재삽관 징후 인지`.
 - **17의 다른 선택지:** 마취과 의사를 두고 tagline을 `I came as soon as you called — how's she doing?`으로, 17.1을 `Should we prepare for reintubation?`으로, 17.2를 `I'm getting the intubation kit ready and calling for help.`로 바꾼다. 의사에게 직접 보고하는 연습이 남는 대신 keyPhrase 둘이 바뀐다.
 - **18에서 함께 바꾸는 것:** goals 2 `naloxone 투여와 환기로 대응한다` → `환기를 먼저 지원하고 프로토콜에 따라 naloxone을 투여한다`(P6을 받지 않아도 고침).
@@ -202,7 +202,7 @@
 - 11문장이 구 중간에서 잘렸다(1.2·2.1·4.2·5.0·5.1·7.1·8.1·9.0·14.2·15.2·16.2, 예: 16.2 `Perform a jaw / thrust`). 8.2·11.2·16.0은 P3·P5·P9를 받지 않을 때만 다시 자른다. en을 바꾸는 문장은 새 en의 chunks를 쓴다. 대안은 모두 V5·V8·V9 함수로 확인했다.
 - **권고:** 목록대로 모두 다시 자르기.
 
-**함께 정해야 하는 짝(pacu-emergence):** 결정 5의 17 ↔ 17.1·17.2 유지 · 0.0 ↔ 5.0 · 결정 5의 18 ↔ P8(둘 다 받지 않으면 근거 없는 원인 단정과 tagline 되풀이가 함께 남음). 나머지는 서로 독립이다.
+**함께 정해야 하는 짝(pacu-emergence):** 결정 5의 17 ↔ 17.1·17.2 유지 · 결정 5의 16 ↔ P9 · 0.0 ↔ 5.0 · 결정 5의 18 ↔ P8(둘 다 받지 않으면 근거 없는 원인 단정과 tagline 되풀이가 함께 남음). 나머지는 서로 독립이다.
 
 ## 영향
 
