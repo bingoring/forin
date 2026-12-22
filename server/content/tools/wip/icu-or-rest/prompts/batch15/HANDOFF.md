@@ -22,3 +22,4 @@
 - 2026-12-22 21:00 저작 B 둘 끝, combine·verify 통과, kpcheck 63/63 ×2(76e964ca). 이 다음에는 저작자 산출물을 다시 만들지 않는다(`build_*`·저작자 `run.sh`를 돌리면 옛 데이터로 덮어쓴다).
 - 2026-12-22 21:05 검토 넷 시작(권고 값 기준, 지시문 `reviewA-stage2.md`·`reviewB-<주제>.md`): A 2단계 anaphylaxis `aa5c43fd31186d247` · pacu `a93487f758776597c`, B anaphylaxis `a17065f902f76e119` · pacu `a64643773e452cc9c`. 결과는 `or/fix-<주제>-A.md`·`-B.md`와 `or/_reviewB_<주제>_after.yaml`.
   - 끝나면: 결정 답과 다른 값이 있는지 대조 → 수정 지시문(본보기 `../batch14/fix.md`) → Sonnet 수정 둘. en이 바뀌는 keyPhrase 28문장은 수정에서 건드리지 않고 교체 단계가 새로 쓴다.
+- 2026-12-22 21:0x 결정 답: 모두 권고 값(중재자(자동)). 요청서 머리에 적음. 독립 리뷰 지시문에 anaphylaxis 17.0·4.2·15.2 별도 판정을 넣을 것. 21:50이 되면 체크포인트 커밋·push 후 보고하고 멈춤.
