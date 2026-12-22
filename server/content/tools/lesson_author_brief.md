@@ -478,6 +478,9 @@ changes:
   - {kind: sentence, situation: "통증 척도 초기 사정", index: 2, fields: [words], why: "w-home 태그를 빼고 w-intensity 태그"}
 ```
 
+오너가 상황 제목을 바꾸기로 결정했을 때만 `{kind: title, situation: "<옛 제목>", to: "<새 제목>", why: …}`를 적습니다.
+같은 상황의 `sentence` 변경은 옛 제목으로 적습니다. 검사기가 옛 제목에서 새 제목을 찾아 비교합니다.
+
 `situation`은 상황 제목 그대로, `index`는 그 상황 `sentences`의 몇 번째인가(0부터)입니다. `fields`는 바꾼 필드 이름
 (단어는 `en · ko · ipa · icon · example`, 문장은 `en · ko · chunks · words`)입니다.
 
