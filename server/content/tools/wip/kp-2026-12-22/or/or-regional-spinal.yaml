@@ -4057,12 +4057,12 @@ situations:
     - 다음에 살짝 차가울 거예요, 그러니 가만히 계셔 주세요.
     - 다음에 살짝 눌릴 거예요, 그러니 가만히 계셔 주세요.
     blank:
-      answer: feel
+      answer: pinch
       options:
-      - en: feel
-      - en: see
-      - en: smell
-      - en: taste
+      - en: pinch
+      - en: stitch
+      - en: scrub
+      - en: clamp
   nuance:
   - kind: slider
     words:
@@ -4277,7 +4277,7 @@ situations:
     why: to see if를 붙여 확인하는 이유를 말해요. 양쪽을 비교해 마취가 고르게 됐는지 본다는 뜻이라 결과를 미리 말하지 않아요.
     decoy: for your comfort
     distractorsKo:
-    - 마취가 아직 고르지 않아 양쪽을 확인하고 있어요.
+    - 마취가 고르게 됐는지 보려고 위쪽부터 확인하고 있어요.
     - 양쪽을 확인한 결과는 마취과 의사에게 알릴게요.
     blank:
       answer: block
@@ -4348,9 +4348,9 @@ situations:
     ko: 블록 레벨 확인 4문장 순서
     why: 차가운 것을 어떻게 대 볼지 알리고, 차가운 느낌이 달라지는 곳을 묻고, 그 자리에서 양쪽을 비교해 묻고, 그 비교로 마취가 고르게 퍼졌는지 안다고 설명하며 날카로운 느낌을 알려 달라고 하는 순서예요.
     lines:
-    - en: I'll touch you with something cold, starting low and moving up.
+    - en: I'll touch you with something cold, starting at your legs.
       icon: stetho
-      ko: 차가운 것을 아래쪽에서 위로 올라가며 대 볼게요
+      ko: 차가운 것을 다리부터 대 볼게요
       note: 알림
     - en: Tell me where the cold feels different as I move up.
       icon: magnify
@@ -4386,7 +4386,7 @@ situations:
     why: That beeping is the monitor로 소리의 정체를 먼저 알려요. let me check를 붙여 설명으로 끝내지 않고 수치를 직접 보겠다고 말해요.
     decoy: is the pump
     distractorsKo:
-    - 그 삐 소리는 모니터가 맥박을 세는 소리예요 — 확인해 볼게요.
+    - 그 삐 소리는 혈압계가 수치를 재는 소리예요 — 확인해 볼게요.
     - 그 삐 소리가 왜 나는지 모니터와 전극을 함께 확인해 볼게요.
     blank:
       answer: monitor
@@ -4518,7 +4518,7 @@ situations:
     - That's just the monitor doing its job, nothing more.
     - Ignore that beeping — it's nothing at all.
     answerAt: 0
-    why: 왜 울리는지 확인하기 전에 '아무것도 아니에요'라고 하면 진짜 경보를 놓칠 수 있어요. 먼저 수치를 보고, 그다음 소리가 무슨 뜻인지 설명해요.
+    why: 왜 울리는지 확인하기 전에 '아무것도 아니에요'라고 하면 진짜 경보를 놓칠 수 있어요. 소리가 모니터에서 난다고 알려 주더라도, 괜찮은지는 수치를 본 뒤에 말해요.
     example: I'm watching everything closely the whole time.
     exKo: 내내 모든 걸 자세히 지켜보고 있어요.
   - kind: context
@@ -4577,9 +4577,9 @@ situations:
       icon: monitor
       ko: 모니터가 수치를 추적하는 소리예요 — 확인해 볼게요
       note: 설명
-    - en: I'm watching your blood pressure and heart rate closely.
+    - en: Those numbers are your blood pressure and heart rate, and I'm watching them closely.
       icon: magnify
-      ko: 혈압과 심박수를 자세히 지켜보고 있어요
+      ko: 그 수치는 혈압과 심박수이고, 제가 자세히 지켜보고 있어요
       note: 감시
     - en: Right now, both look good.
       icon: chartup
@@ -5066,7 +5066,7 @@ situations:
     tag: 호흡 확인
     icon: stetho
     why: Take a slow, easy breath for me처럼 for me를 붙이면 지시가 부탁처럼 들려요. how does that feel?로 환자가 느낀 점을 바로 물어요.
-    decoy: a quick look
+    decoy: a soft pillow
     distractorsKo:
     - 천천히 편하게 숨을 쉬어 보세요 — 말하기 편하세요?
     - 천천히 편하게 숨을 쉬어 보세요 — 같이 세어 드릴게요.
@@ -5286,7 +5286,7 @@ situations:
     why: Do you want fluids로 쓸지를 묻고 should I have ephedrine ready로 내가 준비할 일을 물어요. 수액과 약을 쓸지는 마취과가 정해요.
     decoy: have ephedrine folded
     distractorsKo:
-    - 수액 속도를 올릴까요, 에페드린도 준비해 둘까요?
+    - 수액을 쓸까요, 에페드린 유효기간도 볼까요?
     - 수액을 쓸까요, 에페드린 라벨도 읽을까요?
     blank:
       answer: ready
@@ -5316,7 +5316,7 @@ situations:
     decoy: since the rate keeps
     distractorsKo:
     - 아트로핀을 챙겨 오면 바로 손에 건네 드릴게요.
-    - 맥박수는 모니터 오른쪽 아래 숫자로 나와요.
+    - 맥박수는 모니터에 숫자로 계속 나오고 있어요.
     blank:
       answer: grab
       options:
@@ -5368,7 +5368,7 @@ situations:
     goal: 2
     tag: 준비 보고
     icon: pill
-    why: keeping ... ready는 약을 쓰자는 말이 아니라 준비해 둔 상태를 알리는 말이에요. 쓸지는 마취과가 정해요.
+    why: keeping ... ready는 약을 쓰자는 말이 아니라, 준비해 두라는 답을 들은 뒤 준비 상태를 알리는 말이에요. 쓸지는 마취과가 정해요.
     decoy: for the chart
     distractorsKo:
     - 수액과 에페드린 용량을 읽고 있어요.
@@ -5376,7 +5376,7 @@ situations:
     blank:
       answer: keeping
       options:
-      - en: clamping
+      - en: taping
       - en: tying
       - en: keeping
       - en: clipping
@@ -5421,7 +5421,7 @@ situations:
     - w-fluid
     - w-ephedrine
     - w-ready
-    who: 간호사 → 마취과 의사 · 저혈압을 보고한 뒤
+    who: 간호사 → 마취과 의사 · 준비해 두라는 답을 들은 뒤
     icon: speech
     before:
     - ''
@@ -5442,7 +5442,7 @@ situations:
     tag: 대화 흐름
     icon: compass
     ko: 교감차단 저혈압·서맥 4문장 순서
-    why: 수치 변화를 보고하고, 수액과 약을 쓸지 묻고, 에페드린에 더해 아트로핀을 챙기겠다고 한 뒤, 두 약을 준비해 둔 채 수치 변화를 알리겠다고 말하는 순서예요.
+    why: 수치 변화를 보고하고, 수액과 약을 쓸지 묻고, 어느 쪽으로 정하든 아트로핀을 챙기겠다고 한 뒤, 그것을 곁에 두고 수치 변화를 알리겠다고 말하는 순서예요.
     lines:
     - en: Her pressure and heart rate are both falling.
       icon: chartup
@@ -5452,13 +5452,13 @@ situations:
       icon: pill
       ko: 수액을 쓸까요, 에페드린도 준비해 둘까요
       note: 질문
-    - en: Besides the ephedrine, I'll grab atropine in case the rate keeps dropping.
+    - en: Whatever you decide on those, I'll grab atropine in case the rate keeps dropping.
       icon: pill
-      ko: 에페드린에 더해 맥박수가 계속 떨어질 때를 대비해 아트로핀도 챙길게요
+      ko: 어느 쪽으로 정하시든, 맥박수가 계속 떨어질 때를 대비해 아트로핀을 챙길게요
       note: 대비
-    - en: With both drugs ready, I'll watch the numbers and call out any change.
+    - en: With the atropine in reach, I'll watch the numbers and call out any change.
       icon: monitor
-      ko: 두 약을 준비해 둔 채 수치를 지켜보고 변화가 있으면 말씀드릴게요
+      ko: 아트로핀을 손 닿는 곳에 두고 수치를 지켜보며 변화가 있으면 말씀드릴게요
       note: 감시
 - title: 부위마취 실패 보완
   sentences:
@@ -5539,7 +5539,7 @@ situations:
     why: I'll let anesthesia know로 누구에게 알릴지 말하고 so we can으로 목적을 붙여요. 범위를 늘리는 결정과 시행은 마취과가 해요.
     decoy: go over
     distractorsKo:
-    - 마취 범위를 살필 수 있게 마취과에 알릴게요.
+    - 통증을 살필 수 있게 마취과에 알릴게요.
     - 마취과에 알리고 방법을 의논할게요.
     blank:
       answer: coverage
@@ -5816,7 +5816,7 @@ situations:
     why: Stay still을 먼저 말해 움직이지 않게 하고, I'm letting으로 지금 알리고 있다고 전해요. 환자 곁을 떠나지 않고 쓰는 말이에요.
     decoy: your gown
     distractorsKo:
-    - 가만히 계세요 — 또 느껴지면 바로 말씀해 주세요.
+    - 말씀 잘하셨어요 — 지금 바로 마취과에 알리고 있어요.
     - 곁에 있을게요 — 마취과에 어느 다리인지 알릴게요.
     blank:
       answer: anesthesia
@@ -5954,7 +5954,7 @@ situations:
     tag: 확인 제안
     icon: stetho
     why: Let me check는 허락을 구하는 말투라 환자가 거부감 없이 받아들여요. with a quick scan으로 방법과 짧은 시간을 함께 알려 줘요.
-    decoy: a quick press
+    decoy: a quick note
     distractorsKo:
     - 이불을 살짝 걷고 방광 스캐너를 가져올게요.
     - 아랫배를 만져 방광을 확인할게요.

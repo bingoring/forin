@@ -3750,8 +3750,8 @@ situations:
     goal: 2
     tag: 느낌 안내
     icon: faceWorried
-    why: 시간 약속 대신 once the medicine goes in으로 약이 들어간 때를 기준으로 말해 지킬 수 있는 안내가 돼요.
-    decoy: wears off
+    why: once the medicine goes in처럼 기준이 되는 때를 말하면, 몇 분 뒤라고 약속하지 않고도 언제 졸릴지 알려 줄 수 있어요.
+    decoy: is labeled
     distractorsKo:
     - 약이 들어가면 가벼운 느낌이 시작될 거예요.
     - 약이 들어가면 찬 느낌이 시작될 거예요.
@@ -3760,7 +3760,7 @@ situations:
       options:
       - en: hungry
       - en: sleepy
-      - en: cold
+      - en: thirsty
       - en: numb
   - en: When you wake up, it will all be over.
     ko: 깨어나시면 다 끝나 있을 거예요.
@@ -3883,9 +3883,9 @@ situations:
       icon: bulb
       ko: 그렇게 숨을 쉬면 시작하기 전에 산소가 채워져요
       note: 이유
-    - en: You'll start to feel sleepy once the medicine goes in.
+    - en: Once it's built up, the medicine goes in and you'll start to feel sleepy.
       icon: faceWorried
-      ko: 약이 들어가면 졸린 느낌이 시작될 거예요
+      ko: 산소가 채워지면 약이 들어가고, 졸린 느낌이 시작될 거예요
       note: 느낌
     - en: As you drift off, I'll stay right here with you.
       icon: handshake2
@@ -4040,7 +4040,7 @@ situations:
     tag: 대비 보고
     icon: bell
     why: in case you need it fast로 빨리 필요할 때를 미리 대비했다는 이유를 알려요.
-    decoy: twice
+    decoy: you need it twice
     distractorsKo:
     - 빨리 필요할 때를 대비해 다 닦아 놓았어요.
     - 빨리 필요할 때를 대비해 다 두 벌 놓았어요.
@@ -4112,19 +4112,19 @@ situations:
     tag: 대화 흐름
     icon: compass
     ko: 삽관 기구 준비 4문장 순서
-    why: 점검된 기구를 보고한 뒤 그 튜브의 크기를 묻고, 고른 크기에 맞춰 스타일렛을 넣고, 그렇게 마친 뒤 다 펼쳐 놓았다고 알려요.
+    why: 튜브 크기와 블레이드를 먼저 묻고, 그 크기로 점검된 기구를 보고한 뒤, 튜브에 스타일렛을 넣고, 그렇게 마친 뒤 다 펼쳐 놓았다고 알려요.
     lines:
-    - en: The laryngoscope and tube are ready and checked.
-      icon: check
-      ko: 후두경과 튜브는 준비되고 확인됐어요
-      note: 보고
-    - en: Which size and blade would you like for that tube?
+    - en: Which tube size and blade would you like?
       icon: speech
-      ko: 그 튜브는 사이즈와 블레이드를 어떤 걸로 하시겠어요?
+      ko: 튜브 사이즈와 블레이드는 어떤 걸로 하시겠어요?
       note: 질문
-    - en: I'll set the stylet inside the tube for that size now.
+    - en: For that size, the laryngoscope and tube are ready and checked.
+      icon: check
+      ko: 그 사이즈로 후두경과 튜브가 준비되고 확인됐어요
+      note: 보고
+    - en: With those checked, I'll set the stylet inside the tube now.
       icon: scalpel
-      ko: 그 사이즈에 맞는 튜브에 지금 스타일렛을 넣어 둘게요
+      ko: 그것들을 확인했으니 지금 튜브 안에 스타일렛을 넣어 둘게요
       note: 준비
     - en: With that done, everything's laid out in case you need it fast.
       icon: bell
@@ -4272,7 +4272,7 @@ situations:
     tag: 준비 마무리
     icon: star
     why: smooth induction으로 준비의 목적이 매끄러운 유도임을 밝혀 마무리해요.
-    decoy: a short case
+    decoy: for a short case
     distractorsKo:
     - 순조로운 유도를 위해 거의 준비됐어요.
     - 빠른 유도를 위해 다 준비됐어요.
@@ -4720,7 +4720,7 @@ situations:
     why: to help confirm으로 위치를 판정하는 사람은 마취과이고 나는 확인을 돕는다는 것을 밝혀요.
     decoy: to both nurses
     distractorsKo:
-    - 위치 확인을 도우려고 양쪽을 살펴볼게요.
+    - 기록을 도우려고 양쪽을 들어 볼게요.
     - 위치 확인을 도우려고 청진기를 가져올게요.
     blank:
       answer: sides
@@ -4816,23 +4816,23 @@ situations:
     tag: 대화 흐름
     icon: compass
     ko: 삽관 후 위치 확인 4문장 순서
-    why: 위치 확인을 돕겠다고 알리고, 파형과 함께 양쪽 호흡음을 보고한 뒤, 확인이 끝났으니 이 깊이에서 고정할지 물어요.
+    why: 파형을 먼저 알리고, 위치 확인을 도우려고 양쪽을 들어 보겠다고 한 뒤, 호흡음을 보고하고, 이 깊이에서 고정할지 물어요.
     lines:
-    - en: I'll listen to both sides to help confirm placement.
-      icon: stetho
-      ko: 위치 확인을 도우려고 양쪽을 들어 볼게요
-      note: 예고
     - en: I see a good end-tidal CO2 waveform.
       icon: monitor
       ko: 이산화탄소 파형이 좋게 나오고 있어요
       note: 파형
-    - en: Along with it, breath sounds are equal on both sides.
+    - en: Along with it, I'll listen to both sides to help confirm placement.
       icon: stetho
-      ko: 그것과 함께 호흡음이 양쪽 다 동일해요
+      ko: 그것과 함께 위치 확인을 도우려고 양쪽을 들어 볼게요
+      note: 예고
+    - en: Those breath sounds are equal on both sides.
+      icon: stetho
+      ko: 그 호흡음이 양쪽 다 동일해요
       note: 호흡음
-    - en: With that confirmed, do you want the tube secured at this depth?
+    - en: With both checked, do you want the tube secured at this depth?
       icon: lock
-      ko: 그게 확인됐으니 이 깊이에서 튜브를 고정할까요?
+      ko: 둘 다 확인했으니 이 깊이에서 튜브를 고정할까요?
       note: 고정
 - title: RSI 윤상연골 압박
   sentences:
@@ -5169,7 +5169,7 @@ situations:
     goal: 1
     tag: 방법 질문
     icon: compass
-    why: He's not empty로 위험 요인을 먼저 알리고 will you로 물어, 마스크 환기를 건너뛸지는 마취과가 정하게 해요.
+    why: He's not empty로 위험 요인을 짚고 will you로 물어, 마스크 환기를 건너뛸지는 마취과가 정하게 해요.
     decoy: and stay calm
     distractorsKo:
     - 위가 비어 있지 않은데, 기도기 없이 바로 튜브로 가실 건가요?
@@ -5349,7 +5349,7 @@ situations:
     - w-open
     - w-airway
     goal: 1
-    tag: 턱 들기
+    tag: 턱 밀어 올리기
     icon: run
     why: jaw thrust는 아래턱을 앞으로 밀어 올리는 기도 확보 방법이라 I'll do로 직접 한다고 말해요.
     decoy: to check
@@ -5407,7 +5407,7 @@ situations:
     tag: 도움 제안
     icon: handshake2
     why: let me help로 먼저 돕겠다고 한 뒤 if you still have로 밀착 뒤에도 안 되는지 알려 달라고 해, 환기 판단을 마취과에 남겨요.
-    decoy: with the strap
+    decoy: with the drape
     distractorsKo:
     - 자세를 도와드릴게요 — 그래도 환기가 잘 안 되면 말씀해 주세요.
     - 밀착을 도와드릴게요 — 그래도 삽관이 잘 안 되면 말씀해 주세요.
@@ -5463,7 +5463,7 @@ situations:
     why: so the airway stays open으로 턱을 드는 이유가 기도 개방 유지임을 밝혀요.
     decoy: so the mask
     distractorsKo:
-    - 턱을 들어 올리면 혀가 앞으로 나와요.
+    - 턱을 들어 올리면 혀가 앞으로 딸려 올라가요.
     - 밀착이 유지되도록 턱을 계속 들어 올릴게요.
     blank:
       answer: lifted
@@ -5533,12 +5533,12 @@ situations:
     tag: 대화 흐름
     icon: compass
     ko: 마스크 환기 보조 4문장 순서
-    why: 밀착을 돕겠다며 그래도 안 되면 말해 달라고 하고, 양손 밀착을 알린 뒤, 그 양손으로 턱을 앞으로 밀어 올려 기도를 열고, 그래도 빡빡하면 구강 기도기를 넣을지 물어요.
+    why: 바로 하겠다며 그래도 안 되면 말해 달라고 하고, 양손 밀착을 알린 뒤, 그 양손으로 턱을 앞으로 밀어 올려 기도를 열고, 그래도 빡빡하면 구강 기도기를 넣을지 물어요.
     lines:
-    - en: Let me help with the seal — tell me if you still have trouble ventilating.
+    - en: On it — tell me if you still have trouble ventilating.
       icon: handshake2
-      ko: 밀착을 도와드릴게요 — 그래도 환기가 잘 안 되면 말씀해 주세요
-      note: 도움
+      ko: 바로 할게요 — 그래도 환기가 잘 안 되면 말씀해 주세요
+      note: 응답
     - en: I've got a two-handed seal on the mask now.
       icon: handshake2
       ko: 지금 양손으로 마스크를 밀착시켰어요
@@ -5594,7 +5594,7 @@ situations:
     tag: 기구 전달
     icon: scalpel
     why: Here's로 장비를 건네며 for the next attempt로 용도를 알려요.
-    decoy: for the last attempt
+    decoy: for the next case
     distractorsKo:
     - 비디오 후두경 날엔 카메라가 달렸어요.
     - 다음 시도를 위한 비디오 후두경을 켜 둘게요.
@@ -5650,7 +5650,7 @@ situations:
     decoy: sounds better
     distractorsKo:
     - 알겠습니다 — 다음 시도가 더 잘되게 조명을 바꿀게요.
-    - 알겠습니다 — 다음 시도가 더 잘되게 장갑을 바꿀게요.
+    - 알겠습니다 — 다음 시도가 더 잘되게 자리를 바꿀게요.
     blank:
       answer: change
       options:
@@ -5697,7 +5697,7 @@ situations:
     goal: 2
     tag: 마음 가다듬기
     icon: me
-    why: Let's take a breath로 함께 숨을 고르고 I'll reset으로 내 몫을 맡아, 시간이 얼마나 있는지는 단정하지 않아요.
+    why: Let's take a breath로 함께 숨을 고르고, I'll reset으로 다시 준비하는 일은 내가 맡겠다고 바로 밝혀요.
     decoy: — I'll label
     distractorsKo:
     - 숨 한 번 돌려요 — 다음 시도를 위해 제가 다 다시 닦을게요.
@@ -5884,7 +5884,7 @@ situations:
     why: right after induction으로 혈압이 떨어진 시점이 유도 직후임을 알려 원인 단서를 줘요.
     decoy: The room went quiet
     distractorsKo:
-    - 유도 직후 혈압이 많이 떨어졌어요.
+    - 삽관 직후 혈압이 떨어졌어요.
     - 유도 직후 맥박도 떨어졌어요.
     blank:
       answer: induction
@@ -6014,9 +6014,9 @@ situations:
       icon: siren
       ko: 유도 직후 혈압이 떨어졌어요
       note: 보고
-    - en: Since then, I'm cycling the blood pressure every minute.
+    - en: Since that drop, I'm cycling the blood pressure every minute.
       icon: monitor
-      ko: 그때부터 혈압을 매분 주기적으로 재고 있어요
+      ko: 떨어진 뒤로 혈압을 매분 주기적으로 재고 있어요
       note: 감시
     - en: Between readings, fluids are running wide open as you ordered.
       icon: bell
