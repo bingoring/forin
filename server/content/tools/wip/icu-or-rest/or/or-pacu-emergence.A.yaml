@@ -1,0 +1,5486 @@
+theme: or-pacu-emergence
+words:
+- id: w-recovery-room
+  en: recovery room
+  ipa: /rɪˈkʌvəri ruːm/
+  ko: 회복실
+  icon: hospital
+  example: You're in the recovery room and your surgery went well.
+  exKo: 회복실에 계시고, 수술은 잘 끝났어요.
+  cue: 수술을 마친 환자에게 지금 있는 곳을 알려 줄 때
+  tag: 각성 사정
+  distractorsEn:
+  - operating room
+  - waiting room
+  distractorsKo:
+  - 수술실
+  - 대기실
+  chips:
+  - - re
+    - cov
+    - ery
+  - - room
+  decoyChips:
+  - dis
+- id: w-surgery
+  en: surgery
+  ipa: /ˈsɜːrdʒəri/
+  ko: 수술
+  icon: scalpel
+  example: Your surgery is all done and it went well.
+  exKo: 수술은 다 끝났고 잘 되었어요.
+  cue: 깨어난 환자가 「끝났어요?」 하고 물을 때 말하는 그 일
+  tag: 각성 사정
+  distractorsEn:
+  - surgeon
+  - injury
+  distractorsKo:
+  - 외과의
+  - 손상
+  chips:
+  - - sur
+    - ger
+    - y
+  decoyChips:
+  - surge
+- id: w-open
+  en: open
+  ipa: /ˈoʊpən/
+  ko: (눈을) 뜨다
+  icon: board
+  example: Can you open your eyes for me?
+  exKo: 눈을 떠 보시겠어요?
+  cue: 감겨 있는 눈을 떠 보라고 부탁할 때
+  tag: 각성 사정
+  distractorsEn:
+  - close
+  - rub
+  distractorsKo:
+  - (눈을) 감다
+  - (눈을) 비비다
+  chips:
+  - - o
+    - pen
+  decoyChips:
+  - a
+- id: w-safe
+  en: safe
+  ipa: /seɪf/
+  ko: 안전한
+  icon: shield
+  example: You're safe — I'm right here with you.
+  exKo: 안전해요 — 제가 바로 옆에 있어요.
+  cue: 겁먹은 환자에게 위험하지 않다고 알릴 때
+  tag: 안심·안내
+  distractorsEn:
+  - sore
+  - sleepy
+  distractorsKo:
+  - 아픈
+  - 졸린
+  chips:
+  - - safe
+  decoyChips:
+  - save
+- id: w-here
+  en: here
+  ipa: /hɪr/
+  ko: 여기
+  icon: pushpin
+  example: You're safe — I'm right here with you.
+  exKo: 안전해요 — 제가 바로 옆에 있어요.
+  cue: 곁을 지키고 있다고 환자에게 알릴 때
+  tag: 안심·안내
+  distractorsEn:
+  - there
+  - where
+  distractorsKo:
+  - 거기
+  - 어디
+  chips:
+  - - here
+  decoyChips:
+  - hair
+- id: w-hear
+  en: hear
+  ipa: /hɪr/
+  ko: 듣다
+  icon: speaker
+  example: Can you hear my voice?
+  exKo: 제 목소리 들리세요?
+  cue: 환자가 내 말소리를 알아차리는지 물을 때
+  tag: 각성 사정
+  distractorsEn:
+  - heal
+  - see
+  distractorsKo:
+  - 낫다
+  - 보다
+  chips:
+  - - hear
+  decoyChips:
+  - heal
+- id: w-voice
+  en: voice
+  ipa: /vɔɪs/
+  ko: 목소리
+  icon: mic
+  example: Can you hear my voice?
+  exKo: 제 목소리 들리세요?
+  cue: 마취에서 덜 깬 환자가 귀로 알아차리는 내 말소리
+  tag: 각성 사정
+  distractorsEn:
+  - noise
+  - vision
+  distractorsKo:
+  - 소음
+  - 시야
+  chips:
+  - - voice
+  decoyChips:
+  - vice
+- id: w-squeeze
+  en: squeeze
+  ipa: /skwiːz/
+  ko: 꽉 쥐다
+  icon: gear
+  example: Squeeze my hand if you can.
+  exKo: 할 수 있으면 제 손을 꽉 쥐어 보세요.
+  cue: 지시를 따르는지 보려고 내 손가락을 힘주어 잡아 보라고 할 때
+  tag: 근력·신경
+  distractorsEn:
+  - release
+  - scratch
+  distractorsKo:
+  - 손을 놓다
+  - 긁다
+  chips:
+  - - squeeze
+  decoyChips:
+  - sneeze
+- id: w-confirm
+  en: confirm
+  ipa: /kənˈfɜːrm/
+  ko: 확실히 확인하다
+  icon: check
+  example: Let's confirm his airway is patent.
+  exKo: 기도가 개방되어 있는지 확인해 봅시다.
+  cue: 맞다고 여기는 것을 한 번 더 짚어 확실히 할 때
+  tag: 팀 소통
+  distractorsEn:
+  - conform
+  - confine
+  distractorsKo:
+  - 규정에 따르다
+  - 단단히 가두다
+  chips:
+  - - con
+    - firm
+  decoyChips:
+  - form
+- id: w-airway
+  en: airway
+  ipa: /ˈɛrweɪ/
+  ko: 기도
+  icon: cross
+  example: Let's confirm his airway is patent.
+  exKo: 기도가 개방되어 있는지 확인해 봅시다.
+  cue: 숨이 드나드는 길
+  tag: 기도·호흡
+  distractorsEn:
+  - airflow
+  - alveoli
+  distractorsKo:
+  - 기류
+  - 폐포
+  chips:
+  - - air
+    - way
+  decoyChips:
+  - ary
+- id: w-patent
+  en: patent
+  ipa: /ˈpætnt/
+  ko: 개방된
+  icon: check
+  example: Let's confirm his airway is patent.
+  exKo: 기도가 개방되어 있는지 확인해 봅시다.
+  cue: 막힘 없이 열려 있는 상태를 의료진끼리 말할 때
+  tag: 기도·호흡
+  distractorsEn:
+  - blocked
+  - swollen
+  distractorsKo:
+  - 막힌
+  - 부은
+  chips:
+  - - pa
+    - tent
+  decoyChips:
+  - tient
+- id: w-clear
+  en: clear
+  ipa: /klɪr/
+  ko: 깨끗한
+  icon: check
+  example: I hear clear, unobstructed breath sounds.
+  exKo: 깨끗하고 막히지 않은 호흡음이 들려요.
+  cue: 청진했을 때 잡음 없이 들리는 상태
+  tag: 기도·호흡
+  distractorsEn:
+  - coarse
+  - muffled
+  distractorsKo:
+  - 거친
+  - 먹먹한
+  chips:
+  - - clear
+  decoyChips:
+  - cleat
+- id: w-unobstructed
+  en: unobstructed
+  ipa: /ˌʌnəbˈstrʌktɪd/
+  ko: 막히지 않은
+  icon: check
+  example: I hear clear, unobstructed breath sounds.
+  exKo: 깨끗하고 막히지 않은 호흡음이 들려요.
+  cue: 숨길에 걸리는 것이 하나도 없다고 할 때
+  tag: 기도·호흡
+  distractorsEn:
+  - unprotected
+  - unresponsive
+  distractorsKo:
+  - 보호되지 않는
+  - 반응이 없는
+  chips:
+  - - un
+    - ob
+    - struct
+    - ed
+  decoyChips:
+  - in
+- id: w-breathe
+  en: breathe
+  ipa: /briːð/
+  ko: 숨쉬다
+  icon: stetho
+  example: I'm giving you some oxygen to help you breathe easier.
+  exKo: 숨쉬기 편하시라고 산소를 좀 드릴게요.
+  cue: 환자에게 공기를 들이마시고 내쉬라고 할 때의 동사
+  tag: 기도·호흡
+  distractorsEn:
+  - cough
+  - swallow
+  distractorsKo:
+  - 기침하다
+  - 삼키다
+  chips:
+  - - breathe
+  decoyChips:
+  - breath
+- id: w-sound
+  en: sound
+  ipa: /saʊnd/
+  ko: 소리
+  icon: speaker
+  example: I hear clear, unobstructed breath sounds.
+  exKo: 깨끗하고 막히지 않은 호흡음이 들려요.
+  cue: 청진기로 귀에 들어오는 것
+  tag: 기도·호흡
+  distractorsEn:
+  - smell
+  - sight
+  distractorsKo:
+  - 냄새
+  - 모습
+  chips:
+  - - sound
+  decoyChips:
+  - sand
+- id: w-reposition
+  en: reposition
+  ipa: /ˌriːpəˈzɪʃn/
+  ko: 자세를 바꾸다
+  icon: gear
+  example: Let's reposition his head to keep it open.
+  exKo: 기도를 열어 두게 머리 자세를 바꿔 봅시다.
+  cue: 머리를 다시 가누어 숨길을 여는 일
+  tag: 기도·호흡
+  distractorsEn:
+  - restrain
+  - recline
+  distractorsKo:
+  - 억제하다
+  - 뒤로 젖히다
+  chips:
+  - - re
+    - posi
+    - tion
+  decoyChips:
+  - pre
+- id: w-keep
+  en: keep
+  ipa: /kiːp/
+  ko: 유지하다
+  icon: check
+  example: Let's reposition his head to keep it open.
+  exKo: 기도를 열어 두게 머리 자세를 바꿔 봅시다.
+  cue: 열린 상태가 계속되게 두는 것
+  tag: 기도·호흡
+  distractorsEn:
+  - lose
+  - move
+  distractorsKo:
+  - 잃다
+  - 옮기다
+  chips:
+  - - keep
+  decoyChips:
+  - keen
+- id: w-equal
+  en: equal
+  ipa: /ˈiːkwəl/
+  ko: 동등한
+  icon: check
+  example: Breath sounds are equal on both sides.
+  exKo: 양쪽 호흡음이 동일해요.
+  cue: 왼쪽과 오른쪽을 비교해 차이가 없을 때
+  tag: 기도·호흡
+  distractorsEn:
+  - absent
+  - uneven
+  distractorsKo:
+  - 없는
+  - 고르지 않은
+  chips:
+  - - e
+    - qual
+  decoyChips:
+  - quel
+- id: w-watch
+  en: watch
+  ipa: /wɑːtʃ/
+  ko: 지켜보다
+  icon: magnify
+  example: Let's watch him closely for the next few minutes.
+  exKo: 앞으로 몇 분간 면밀히 지켜봅시다.
+  cue: 환자에게서 눈을 떼지 않고 살필 때
+  tag: 팀 소통
+  distractorsEn:
+  - wake
+  - wash
+  distractorsKo:
+  - 깨우다
+  - 씻기다
+  chips:
+  - - watch
+  decoyChips:
+  - wash
+- id: w-close
+  en: closely
+  ipa: /ˈkloʊsli/
+  ko: 면밀히
+  icon: magnify
+  example: Let's watch him closely for the next few minutes.
+  exKo: 앞으로 몇 분간 면밀히 지켜봅시다.
+  cue: 대충 보지 않고 빈틈없이 살피는 모양
+  tag: 팀 소통
+  distractorsEn:
+  - loosely
+  - briefly
+  distractorsKo:
+  - 느슨하게
+  - 잠깐
+  chips:
+  - - close
+    - ly
+  decoyChips:
+  - ness
+- id: w-give
+  en: give
+  ipa: /ɡɪv/
+  ko: 주다
+  icon: pill
+  example: I'm giving you some oxygen to help you breathe easier.
+  exKo: 숨쉬기 편하시라고 산소를 좀 드릴게요.
+  cue: 산소나 약을 환자에게 해 줄 때 가장 흔히 쓰는 동사
+  tag: 약물
+  distractorsEn:
+  - get
+  - gain
+  distractorsKo:
+  - 받다
+  - 얻다
+  chips:
+  - - give
+  decoyChips:
+  - gave
+- id: w-oxygen
+  en: oxygen
+  ipa: /ˈɑːksɪdʒən/
+  ko: 산소
+  icon: cross
+  example: I'm giving you some oxygen to help you breathe easier.
+  exKo: 숨쉬기 편하시라고 산소를 좀 드릴게요.
+  cue: 산소포화도가 낮을 때 마스크로 더해 주는 것
+  tag: 산소
+  distractorsEn:
+  - nitrogen
+  - helium
+  distractorsKo:
+  - 질소
+  - 헬륨
+  chips:
+  - - ox
+    - y
+    - gen
+  decoyChips:
+  - gyn
+- id: w-help
+  en: help
+  ipa: /hɛlp/
+  ko: 돕다
+  icon: shield
+  example: I'm giving you some oxygen to help you breathe easier.
+  exKo: 숨쉬기 편하시라고 산소를 좀 드릴게요.
+  cue: 환자 곁에서 힘을 보태겠다고 할 때
+  tag: 안심·안내
+  distractorsEn:
+  - hold
+  - halt
+  distractorsKo:
+  - 붙잡다
+  - 멈추다
+  chips:
+  - - help
+  decoyChips:
+  - held
+- id: w-easy
+  en: easy
+  ipa: /ˈiːzi/
+  ko: 쉬운
+  icon: check
+  example: I'm giving you some oxygen to help you breathe easier.
+  exKo: 숨쉬기 편하시라고 산소를 좀 드릴게요.
+  cue: 숨이 덜 힘들게 되는 상태
+  tag: 기도·호흡
+  distractorsEn:
+  - early
+  - heavy
+  distractorsKo:
+  - 이른
+  - 무거운
+  chips:
+  - - ea
+    - sy
+  decoyChips:
+  - zy
+- id: w-slow
+  en: slow
+  ipa: /sloʊ/
+  ko: 느린
+  icon: compass
+  example: Take slow, deep breaths for me.
+  exKo: 천천히 깊게 숨을 쉬어 보세요.
+  cue: 급하지 않은 속도로 숨 쉬라고 할 때
+  tag: 기도·호흡
+  distractorsEn:
+  - fast
+  - shallow
+  distractorsKo:
+  - 빠른
+  - 얕은
+  chips:
+  - - slow
+  decoyChips:
+  - slaw
+- id: w-deep
+  en: deep
+  ipa: /diːp/
+  ko: 깊은
+  icon: stetho
+  example: Take slow, deep breaths for me.
+  exKo: 천천히 깊게 숨을 쉬어 보세요.
+  cue: 가슴 아래까지 들이마시는 숨을 말할 때
+  tag: 기도·호흡
+  distractorsEn:
+  - dry
+  - thin
+  distractorsKo:
+  - 마른
+  - 얇은
+  chips:
+  - - deep
+  decoyChips:
+  - dip
+- id: w-fine
+  en: fine
+  ipa: /faɪn/
+  ko: 괜찮은
+  icon: check
+  example: Your breathing is doing just fine.
+  exKo: 호흡은 아주 잘 하고 계세요.
+  cue: 별문제가 없는 상태를 가볍게 말할 때
+  tag: 안심·안내
+  distractorsEn:
+  - fair
+  - faint
+  distractorsKo:
+  - 그저 그런
+  - 어지러운
+  chips:
+  - - fine
+  decoyChips:
+  - fin
+- id: w-mask
+  en: mask
+  ipa: /mæsk/
+  ko: 마스크
+  icon: bandage
+  example: This mask will give you extra oxygen.
+  exKo: 이 마스크가 산소를 더 드릴 거예요.
+  cue: 코와 입을 덮어 산소를 주는 도구
+  tag: 산소
+  distractorsEn:
+  - cannula
+  - hood
+  distractorsKo:
+  - 콧줄
+  - 산소 후드
+  chips:
+  - - mask
+  decoyChips:
+  - mass
+- id: w-feel
+  en: feel
+  ipa: /fiːl/
+  ko: 느끼다
+  icon: bulb
+  example: Let me know if you feel short of breath.
+  exKo: 숨이 차게 느껴지면 알려 주세요.
+  cue: 몸에서 일어나는 느낌을 환자에게 물을 때
+  tag: 통증·오심
+  distractorsEn:
+  - fill
+  - fall
+  distractorsKo:
+  - 채우다
+  - 넘어지다
+  chips:
+  - - feel
+  decoyChips:
+  - fell
+- id: w-check
+  en: check
+  ipa: /tʃɛk/
+  ko: 확인하다
+  icon: check
+  example: Let's check her vitals every five minutes.
+  exKo: 5분마다 활력징후를 확인합시다.
+  cue: 활력이나 혈당을 직접 재거나 살펴볼 때
+  tag: 활력·순환
+  distractorsEn:
+  - chart
+  - change
+  distractorsKo:
+  - 기록하다
+  - 바꾸다
+  chips:
+  - - check
+  decoyChips:
+  - chick
+- id: w-vital
+  en: vital
+  ipa: /ˈvaɪtl/
+  ko: 활력징후
+  icon: monitor
+  example: Let's check her vitals every five minutes.
+  exKo: 5분마다 활력징후를 확인합시다.
+  cue: 맥박·혈압·호흡·체온을 묶어 부르는 말
+  tag: 활력·순환
+  distractorsEn:
+  - vessel
+  - labs
+  distractorsKo:
+  - 혈관
+  - 검사 결과
+  chips:
+  - - vi
+    - tal
+  decoyChips:
+  - tle
+- id: w-pressure
+  en: pressure
+  ipa: /ˈprɛʃər/
+  ko: 혈압
+  icon: monitor
+  example: Her pressure and heart rate look stable.
+  exKo: 혈압과 심박수가 안정적으로 보여요.
+  cue: 커프를 감아 재는 수치
+  tag: 활력·순환
+  distractorsEn:
+  - pulse
+  - temperature
+  distractorsKo:
+  - 맥박
+  - 체온
+  chips:
+  - - pres
+    - sure
+  decoyChips:
+  - sher
+- id: w-heart
+  en: heart
+  ipa: /hɑːrt/
+  ko: 심장
+  icon: monitor
+  example: Her pressure and heart rate look stable.
+  exKo: 혈압과 심박수가 안정적으로 보여요.
+  cue: 맥박수를 말할 때 앞에 붙는 장기
+  tag: 활력·순환
+  distractorsEn:
+  - lung
+  - liver
+  distractorsKo:
+  - 폐
+  - 간
+  chips:
+  - - heart
+  decoyChips:
+  - hart
+- id: w-rate
+  en: rate
+  ipa: /reɪt/
+  ko: 수치
+  icon: monitor
+  example: Her pressure and heart rate look stable.
+  exKo: 혈압과 심박수가 안정적으로 보여요.
+  cue: 일 분에 몇 번인지를 가리키는 말
+  tag: 활력·순환
+  distractorsEn:
+  - rhythm
+  - rash
+  distractorsKo:
+  - 리듬
+  - 발진
+  chips:
+  - - rate
+  decoyChips:
+  - rat
+- id: w-stable
+  en: stable
+  ipa: /ˈsteɪbl/
+  ko: 안정된
+  icon: chartup
+  example: Her pressure and heart rate look stable.
+  exKo: 혈압과 심박수가 안정적으로 보여요.
+  cue: 크게 오르내리지 않고 버티는 상태
+  tag: 활력·순환
+  distractorsEn:
+  - labile
+  - critical
+  distractorsKo:
+  - 불안정한
+  - 위중한
+  chips:
+  - - sta
+    - ble
+  decoyChips:
+  - bel
+- id: w-flag
+  en: flag
+  ipa: /flæɡ/
+  ko: 표시하다
+  icon: bell
+  example: I'll flag any change right away.
+  exKo: 변화가 있으면 바로 표시할게요.
+  cue: 이상이 보이면 눈에 띄게 짚어 두겠다고 할 때
+  tag: 팀 소통
+  distractorsEn:
+  - chart
+  - page
+  distractorsKo:
+  - 기록하다
+  - 호출하다
+  chips:
+  - - flag
+  decoyChips:
+  - flak
+- id: w-change
+  en: change
+  ipa: /tʃeɪndʒ/
+  ko: 변화
+  icon: chartup
+  example: I'll flag any change right away.
+  exKo: 변화가 있으면 바로 표시할게요.
+  cue: 아까와 달라진 점
+  tag: 활력·순환
+  distractorsEn:
+  - chance
+  - charge
+  distractorsKo:
+  - 기회
+  - 요금
+  chips:
+  - - change
+  decoyChips:
+  - chance
+- id: w-scale
+  en: scale
+  ipa: /skeɪl/
+  ko: 척도
+  icon: board
+  example: On a scale of zero to ten, how bad is your pain?
+  exKo: 0부터 10까지 중에 통증이 얼마나 심하세요?
+  cue: 통증을 숫자로 물을 때 쓰는 잣대
+  tag: 통증·오심
+  distractorsEn:
+  - scan
+  - chart
+  distractorsKo:
+  - 촬영
+  - 차트
+  chips:
+  - - scale
+  decoyChips:
+  - scald
+- id: w-pain
+  en: pain
+  ipa: /peɪn/
+  ko: 통증
+  icon: siren
+  example: On a scale of zero to ten, how bad is your pain?
+  exKo: 0부터 10까지 중에 통증이 얼마나 심하세요?
+  cue: 환자에게 얼마나 심한지 숫자로 묻는 불편
+  tag: 통증·오심
+  distractorsEn:
+  - itch
+  - cramp
+  distractorsKo:
+  - 가려움
+  - 쥐
+  chips:
+  - - pain
+  decoyChips:
+  - pane
+- id: w-nausea
+  en: nausea
+  ipa: /ˈnɔːziə/
+  ko: 메스꺼움
+  icon: pill
+  example: I can give you something for the nausea right now.
+  exKo: 메스꺼움에 지금 바로 약을 드릴 수 있어요.
+  cue: 토할 것 같은 느낌
+  tag: 통증·오심
+  distractorsEn:
+  - vomiting
+  - dizziness
+  distractorsKo:
+  - 구토
+  - 어지럼
+  chips:
+  - - nau
+    - sea
+  decoyChips:
+  - zea
+- id: w-hurt
+  en: hurt
+  ipa: /hɜːrt/
+  ko: 아프다
+  icon: siren
+  example: Can you point to where it hurts most?
+  exKo: 어디가 가장 아픈지 짚어 주시겠어요?
+  cue: 어디가 쑤시는지 쉬운 말로 물을 때
+  tag: 통증·오심
+  distractorsEn:
+  - itch
+  - bleed
+  distractorsKo:
+  - 가렵다
+  - 피가 나다
+  chips:
+  - - hurt
+  decoyChips:
+  - hurl
+- id: w-point
+  en: point
+  ipa: /pɔɪnt/
+  ko: (손가락으로) 짚다
+  icon: board
+  example: Can you point to where it hurts most?
+  exKo: 어디가 가장 아픈지 짚어 주시겠어요?
+  cue: 아픈 곳을 손가락으로 가리켜 달라고 할 때
+  tag: 통증·오심
+  distractorsEn:
+  - pinch
+  - press
+  distractorsKo:
+  - (손으로) 꼬집다
+  - (손바닥으로) 누르다
+  chips:
+  - - point
+  decoyChips:
+  - paint
+- id: w-medicine
+  en: medicine
+  ipa: /ˈmɛdɪsn/
+  ko: 약
+  icon: pill
+  example: I'll get you medicine for the nausea now.
+  exKo: 메스꺼움에 지금 약을 갖다 드릴게요.
+  cue: 환자에게 쉬운 말로 갖다 주겠다고 하는 것
+  tag: 약물
+  distractorsEn:
+  - machine
+  - equipment
+  distractorsKo:
+  - 기계
+  - 장비
+  chips:
+  - - med
+    - i
+    - cine
+  decoyChips:
+  - sine
+- id: w-done
+  en: done
+  ipa: /dʌn/
+  ko: 다 마친
+  icon: check
+  example: Your surgery is all done and it went well.
+  exKo: 수술은 다 끝났고 잘 되었어요.
+  cue: 모두 마쳤다고 환자에게 알릴 때
+  tag: 안심·안내
+  distractorsEn:
+  - due
+  - gone
+  distractorsKo:
+  - 예정된
+  - 사라진
+  chips:
+  - - done
+  decoyChips:
+  - dune
+- id: w-normal
+  en: normal
+  ipa: /ˈnɔːrml/
+  ko: 정상적인
+  icon: check
+  example: It's normal to feel foggy as the anesthesia wears off.
+  exKo: 마취가 풀리면서 몽롱한 건 정상이에요.
+  cue: 이상하게 여길 일이 아니라고 말할 때 쓰는 형용사
+  tag: 안심·안내
+  distractorsEn:
+  - rare
+  - formal
+  distractorsKo:
+  - 드문
+  - 격식 있는
+  chips:
+  - - nor
+    - mal
+  decoyChips:
+  - mel
+- id: w-foggy
+  en: foggy
+  ipa: /ˈfɔːɡi/
+  ko: 몽롱한
+  icon: bulb
+  example: It's normal to feel foggy as the anesthesia wears off.
+  exKo: 마취가 풀리면서 몽롱한 건 정상이에요.
+  cue: 머리가 맑지 않고 멍한 느낌
+  tag: 각성 사정
+  distractorsEn:
+  - dizzy
+  - itchy
+  distractorsKo:
+  - 어지러운
+  - 가려운
+  chips:
+  - - fog
+    - gy
+  decoyChips:
+  - ge
+- id: w-anesthesia
+  en: anesthesia
+  ipa: /ˌænəsˈθiːʒə/
+  ko: 마취
+  icon: pill
+  example: It's normal to feel foggy as the anesthesia wears off.
+  exKo: 마취가 풀리면서 몽롱한 건 정상이에요.
+  cue: 수술 동안 잠들게 하는 것, 또는 그 담당 팀
+  tag: 약물
+  distractorsEn:
+  - analgesia
+  - amnesia
+  distractorsKo:
+  - 진통
+  - 기억상실
+  chips:
+  - - an
+    - es
+    - the
+    - sia
+  decoyChips:
+  - al
+- id: w-wear-off
+  en: wear off
+  ipa: /wɛr ɔːf/
+  ko: (마취가) 풀리다
+  icon: gear
+  example: It's normal to feel foggy as the anesthesia wears off.
+  exKo: 마취가 풀리면서 몽롱한 건 정상이에요.
+  cue: 약 기운이 서서히 사라질 때
+  tag: 약물
+  distractorsEn:
+  - wear out
+  - work up
+  distractorsKo:
+  - (옷이) 닳아 버리다
+  - (환자를) 검사하다
+  chips:
+  - - we
+    - ar
+  - - 'off'
+  decoyChips:
+  - 'on'
+- id: w-confused
+  en: confused
+  ipa: /kənˈfjuːzd/
+  ko: 혼란스러운
+  icon: bulb
+  example: It's normal to feel confused right after surgery.
+  exKo: 수술 직후에 혼란스러운 건 정상이에요.
+  cue: 여기가 어딘지 몰라 헷갈려 하는 상태
+  tag: 각성 사정
+  distractorsEn:
+  - refused
+  - relaxed
+  distractorsKo:
+  - 거부한
+  - 느긋한
+  chips:
+  - - con
+    - fus
+    - ed
+  decoyChips:
+  - fess
+- id: w-remind
+  en: remind
+  ipa: /rɪˈmaɪnd/
+  ko: 다시 알려주다
+  icon: bell
+  example: I'll remind you where you are as often as you need.
+  exKo: 필요하신 만큼 자주 어디 계신지 알려 드릴게요.
+  cue: 잊어버리면 몇 번이고 알려 주겠다고 할 때
+  tag: 안심·안내
+  distractorsEn:
+  - reassure
+  - report
+  distractorsKo:
+  - 안심시키다
+  - 보고하다
+  chips:
+  - - re
+    - mind
+  decoyChips:
+  - de
+- id: w-respiratory
+  en: respiratory
+  ipa: /ˈrɛspərətɔːri/
+  ko: 호흡의
+  icon: stetho
+  example: His respiratory rate is dropping — now eight.
+  exKo: 호흡수가 떨어지고 있어요 — 지금 여덟이에요.
+  cue: 숨 쉬는 일과 관련된
+  tag: 기도·호흡
+  distractorsEn:
+  - circulatory
+  - digestive
+  distractorsKo:
+  - 순환의
+  - 소화의
+  chips:
+  - - res
+    - pir
+    - a
+    - tory
+  decoyChips:
+  - ex
+- id: w-drop
+  en: drop
+  ipa: /drɑːp/
+  ko: 떨어지다
+  icon: chartup
+  example: His respiratory rate is dropping — now eight.
+  exKo: 호흡수가 떨어지고 있어요 — 지금 여덟이에요.
+  cue: 수치가 아래로 내려갈 때
+  tag: 활력·순환
+  distractorsEn:
+  - rise
+  - hold
+  distractorsKo:
+  - 올라가다
+  - 유지되다
+  chips:
+  - - drop
+  decoyChips:
+  - drip
+- id: w-eight
+  en: eight
+  ipa: /eɪt/
+  ko: 여덟
+  icon: board
+  example: His respiratory rate is dropping — now eight.
+  exKo: 호흡수가 떨어지고 있어요 — 지금 여덟이에요.
+  cue: 일곱 다음의 수
+  tag: 활력·순환
+  distractorsEn:
+  - eighteen
+  - eleven
+  distractorsKo:
+  - 열여덟
+  - 열하나
+  chips:
+  - - eight
+  decoyChips:
+  - eighth
+- id: w-stimulate
+  en: stimulate
+  ipa: /ˈstɪmjuleɪt/
+  ko: 자극하다
+  icon: gear
+  example: Let's stimulate him and encourage deep breaths.
+  exKo: 자극을 주고 깊게 숨쉬도록 격려합시다.
+  cue: 처져 있는 환자를 부르고 건드려 깨울 때
+  tag: 각성 사정
+  distractorsEn:
+  - simulate
+  - sedate
+  distractorsKo:
+  - 흉내 내다
+  - 진정시키다
+  chips:
+  - - stim
+    - u
+    - late
+  decoyChips:
+  - sim
+- id: w-encourage
+  en: encourage
+  ipa: /ɪnˈkɜːrɪdʒ/
+  ko: 격려하다
+  icon: speech
+  example: Let's stimulate him and encourage deep breaths.
+  exKo: 자극을 주고 깊게 숨쉬도록 격려합시다.
+  cue: 더 해 보라고 옆에서 북돋울 때
+  tag: 안심·안내
+  distractorsEn:
+  - discourage
+  - endanger
+  distractorsKo:
+  - 말리다
+  - 위험하게 하다
+  chips:
+  - - en
+    - cour
+    - age
+  decoyChips:
+  - dis
+- id: w-naloxone
+  en: naloxone
+  ipa: /nəˈlɑːksoʊn/
+  ko: 날록손
+  icon: pill
+  example: I'll have naloxone ready if it worsens.
+  exKo: 악화되면 대비해 날록손을 준비해 둘게요.
+  cue: 마약성 진통제의 작용을 되돌리는 길항제
+  tag: 약물
+  distractorsEn:
+  - neostigmine
+  - flumazenil
+  distractorsKo:
+  - 네오스티그민
+  - 플루마제닐
+  chips:
+  - - nal
+    - ox
+    - one
+  decoyChips:
+  - ol
+- id: w-ready
+  en: ready
+  ipa: /ˈrɛdi/
+  ko: 준비된
+  icon: check
+  example: I'll have naloxone ready if it worsens.
+  exKo: 악화되면 대비해 날록손을 준비해 둘게요.
+  cue: 바로 쓸 수 있게 해 둔 상태
+  tag: 위기 대응
+  distractorsEn:
+  - early
+  - empty
+  distractorsKo:
+  - 이른
+  - 비어 있는
+  chips:
+  - - rea
+    - dy
+  decoyChips:
+  - ly
+- id: w-worsen
+  en: worsen
+  ipa: /ˈwɜːrsn/
+  ko: 악화되다
+  icon: siren
+  example: I'll have naloxone ready if it worsens.
+  exKo: 악화되면 대비해 날록손을 준비해 둘게요.
+  cue: 상태가 더 나쁜 쪽으로 갈 때
+  tag: 활력·순환
+  distractorsEn:
+  - lessen
+  - loosen
+  distractorsKo:
+  - 줄어들다
+  - 느슨해지다
+  chips:
+  - - wors
+    - en
+  decoyChips:
+  - an
+- id: w-grip
+  en: grip
+  ipa: /ɡrɪp/
+  ko: 쥐는 힘
+  icon: board
+  example: Her grip strength is weak and head lift is poor.
+  exKo: 쥐는 힘이 약하고 머리 들기도 좋지 않아요.
+  cue: 내 손가락을 잡는 악력
+  tag: 근력·신경
+  distractorsEn:
+  - gait
+  - reflex
+  distractorsKo:
+  - 걸음걸이
+  - 반사
+  chips:
+  - - grip
+  decoyChips:
+  - gripe
+- id: w-strength
+  en: strength
+  ipa: /strɛŋkθ/
+  ko: 힘
+  icon: board
+  example: Her grip strength is weak and head lift is poor.
+  exKo: 쥐는 힘이 약하고 머리 들기도 좋지 않아요.
+  cue: 근육이 낼 수 있는 힘의 정도
+  tag: 근력·신경
+  distractorsEn:
+  - sensation
+  - stiffness
+  distractorsKo:
+  - 감각
+  - 뻣뻣함
+  chips:
+  - - strength
+  decoyChips:
+  - length
+- id: w-weak
+  en: weak
+  ipa: /wiːk/
+  ko: 약한
+  icon: board
+  example: Her grip strength is weak and head lift is poor.
+  exKo: 쥐는 힘이 약하고 머리 들기도 좋지 않아요.
+  cue: 힘이 충분히 들어가지 않는 상태
+  tag: 근력·신경
+  distractorsEn:
+  - stiff
+  - numb
+  distractorsKo:
+  - 뻣뻣한
+  - 저린
+  chips:
+  - - weak
+  decoyChips:
+  - week
+- id: w-lift
+  en: lift
+  ipa: /lɪft/
+  ko: 들다
+  icon: board
+  example: Her grip strength is weak and head lift is poor.
+  exKo: 쥐는 힘이 약하고 머리 들기도 좋지 않아요.
+  cue: 베개에서 머리를 떼어 올리는 동작
+  tag: 근력·신경
+  distractorsEn:
+  - turn
+  - nod
+  distractorsKo:
+  - 돌리다
+  - 끄덕이다
+  chips:
+  - - lift
+  decoyChips:
+  - left
+- id: w-poor
+  en: poor
+  ipa: /pʊr/
+  ko: 좋지 않은
+  icon: board
+  example: Her grip strength is weak and head lift is poor.
+  exKo: 쥐는 힘이 약하고 머리 들기도 좋지 않아요.
+  cue: 기대에 한참 못 미칠 때
+  tag: 근력·신경
+  distractorsEn:
+  - full
+  - firm
+  distractorsKo:
+  - 충분한
+  - 단단한
+  chips:
+  - - poor
+  decoyChips:
+  - pour
+- id: w-residual
+  en: residual
+  ipa: /rɪˈzɪdʒuəl/
+  ko: 잔류의
+  icon: board
+  example: This may be residual neuromuscular blockade.
+  exKo: 잔류 신경근 차단일 수 있어요.
+  cue: 약 기운이 아직 몸에 남아 있는 상태를 말할 때
+  tag: 약물
+  distractorsEn:
+  - initial
+  - regional
+  distractorsKo:
+  - 처음의
+  - 부위의
+  chips:
+  - - re
+    - sid
+    - ual
+  decoyChips:
+  - de
+- id: w-neuromuscular
+  en: neuromuscular
+  ipa: /ˌnʊroʊˈmʌskjələr/
+  ko: 신경근의
+  icon: board
+  example: This may be residual neuromuscular blockade.
+  exKo: 잔류 신경근 차단일 수 있어요.
+  cue: 신경과 근육이 만나는 곳과 관련된
+  tag: 근력·신경
+  distractorsEn:
+  - musculoskeletal
+  - cardiovascular
+  distractorsKo:
+  - 근골격의
+  - 심혈관의
+  chips:
+  - - neu
+    - ro
+    - mus
+    - cular
+  decoyChips:
+  - myo
+- id: w-blockade
+  en: blockade
+  ipa: /blɑːˈkeɪd/
+  ko: 차단
+  icon: board
+  example: This may be residual neuromuscular blockade.
+  exKo: 잔류 신경근 차단일 수 있어요.
+  cue: 신호가 지나가지 못하게 막힌 상태
+  tag: 근력·신경
+  distractorsEn:
+  - blockage
+  - backflow
+  distractorsKo:
+  - 막힘
+  - 역류
+  chips:
+  - - block
+    - ade
+  decoyChips:
+  - aid
+- id: w-notify
+  en: notify
+  ipa: /ˈnoʊtɪfaɪ/
+  ko: 알리다
+  icon: bell
+  example: Let's notify anesthesia and monitor her closely.
+  exKo: 마취팀에 알리고 면밀히 관찰합시다.
+  cue: 담당 팀에 정식으로 소식을 전할 때
+  tag: 팀 소통
+  distractorsEn:
+  - clarify
+  - consult
+  distractorsKo:
+  - 명확히 하다
+  - 자문을 구하다
+  chips:
+  - - 'no'
+    - ti
+    - fy
+  decoyChips:
+  - te
+- id: w-monitor
+  en: monitor
+  ipa: /ˈmɑːnɪtər/
+  ko: 관찰하다
+  icon: monitor
+  example: Let's notify anesthesia and monitor her closely.
+  exKo: 마취팀에 알리고 면밀히 관찰합시다.
+  cue: 화면과 환자를 계속 살피는 일
+  tag: 팀 소통
+  distractorsEn:
+  - mentor
+  - manage
+  distractorsKo:
+  - 지도하다
+  - 관리하다
+  chips:
+  - - mon
+    - i
+    - tor
+  decoyChips:
+  - ter
+- id: w-bring
+  en: bring
+  ipa: /brɪŋ/
+  ko: 가져다주다
+  icon: board
+  example: I'm bringing you warm blankets right now.
+  exKo: 지금 바로 따뜻한 담요를 갖다 드릴게요.
+  cue: 담요나 카트를 이쪽으로 가져올 때
+  tag: 팀 소통
+  distractorsEn:
+  - take away
+  - throw
+  distractorsKo:
+  - 치우다
+  - 던지다
+  chips:
+  - - bring
+  decoyChips:
+  - brink
+- id: w-warm
+  en: warm
+  ipa: /wɔːrm/
+  ko: 따뜻한
+  icon: coffee
+  example: I'm bringing you warm blankets right now.
+  exKo: 지금 바로 따뜻한 담요를 갖다 드릴게요.
+  cue: 몸을 덥혀 주는 온기가 있는
+  tag: 체온
+  distractorsEn:
+  - cool
+  - damp
+  distractorsKo:
+  - 서늘한
+  - 축축한
+  chips:
+  - - warm
+  decoyChips:
+  - worm
+- id: w-blanket
+  en: blanket
+  ipa: /ˈblæŋkɪt/
+  ko: 담요
+  icon: bandage
+  example: I'm bringing you warm blankets right now.
+  exKo: 지금 바로 따뜻한 담요를 갖다 드릴게요.
+  cue: 떠는 환자 몸에 덮어 주는 것
+  tag: 체온
+  distractorsEn:
+  - bandage
+  - basket
+  distractorsKo:
+  - 붕대
+  - 바구니
+  chips:
+  - - blan
+    - ket
+  decoyChips:
+  - quet
+- id: w-shiver
+  en: shiver
+  ipa: /ˈʃɪvər/
+  ko: 떨림
+  icon: board
+  example: The shivering is common as you wake up.
+  exKo: 깨어나면서 떨리는 건 흔한 일이에요.
+  cue: 추워서 몸이 덜덜 떨리는 것
+  tag: 체온
+  distractorsEn:
+  - sweat
+  - seizure
+  distractorsKo:
+  - 땀
+  - 발작
+  chips:
+  - - shiv
+    - er
+  decoyChips:
+  - ar
+- id: w-common
+  en: common
+  ipa: /ˈkɑːmən/
+  ko: 흔한
+  icon: check
+  example: The shivering is common as you wake up.
+  exKo: 깨어나면서 떨리는 건 흔한 일이에요.
+  cue: 자주 볼 수 있는 일이라고 할 때
+  tag: 안심·안내
+  distractorsEn:
+  - sudden
+  - serious
+  distractorsKo:
+  - 갑작스러운
+  - 심각한
+  chips:
+  - - com
+    - mon
+  decoyChips:
+  - men
+- id: w-wake
+  en: wake
+  ipa: /weɪk/
+  ko: 깨어나다
+  icon: bulb
+  example: The shivering is common as you wake up.
+  exKo: 깨어나면서 떨리는 건 흔한 일이에요.
+  cue: 마취에서 정신이 돌아오는 것
+  tag: 각성 사정
+  distractorsEn:
+  - doze
+  - rest
+  distractorsKo:
+  - 졸다
+  - 쉬다
+  chips:
+  - - wake
+  decoyChips:
+  - woke
+- id: w-medication
+  en: medication
+  ipa: /ˌmɛdɪˈkeɪʃn/
+  ko: 처방 약
+  icon: pill
+  example: I can give you medication to help it settle.
+  exKo: 가라앉게 도와줄 약을 드릴 수 있어요.
+  cue: 처방에 따라 주는 약을 조금 격식 있게 부를 때
+  tag: 약물
+  distractorsEn:
+  - meditation
+  - mediation
+  distractorsKo:
+  - 명상
+  - 중재
+  chips:
+  - - med
+    - i
+    - ca
+    - tion
+  decoyChips:
+  - ta
+- id: w-settle
+  en: settle
+  ipa: /ˈsɛtl/
+  ko: 가라앉다
+  icon: check
+  example: I can give you medication to help it settle.
+  exKo: 가라앉게 도와줄 약을 드릴 수 있어요.
+  cue: 흥분이나 떨림이 잦아드는 것
+  tag: 안심·안내
+  distractorsEn:
+  - startle
+  - rattle
+  distractorsKo:
+  - 깜짝 놀라다
+  - 덜컹거리다
+  chips:
+  - - set
+    - tle
+  decoyChips:
+  - al
+- id: w-temperature
+  en: temperature
+  ipa: /ˈtɛmprətʃər/
+  ko: 체온
+  icon: monitor
+  example: Let's warm you up and check your temperature.
+  exKo: 몸을 데우고 체온을 확인합시다.
+  cue: 떨거나 차가울 때 재는 수치
+  tag: 체온
+  distractorsEn:
+  - tendency
+  - humidity
+  distractorsKo:
+  - 경향
+  - 습도
+  chips:
+  - - tem
+    - per
+    - a
+    - ture
+  decoyChips:
+  - tor
+- id: w-snore
+  en: snore
+  ipa: /snɔːr/
+  ko: 코를 골다
+  icon: speaker
+  example: I hear snoring — his airway is partially obstructed.
+  exKo: 코골이가 들려요 — 기도가 부분적으로 막혔어요.
+  cue: 자면서 목에서 드르렁 소리를 내는 것
+  tag: 기도·호흡
+  distractorsEn:
+  - sneeze
+  - snort
+  distractorsKo:
+  - 재채기하다
+  - 콧방귀 뀌다
+  chips:
+  - - snore
+  decoyChips:
+  - snort
+- id: w-partial
+  en: partially
+  ipa: /ˈpɑːrʃəli/
+  ko: 부분적으로
+  icon: board
+  example: I hear snoring — his airway is partially obstructed.
+  exKo: 코골이가 들려요 — 기도가 부분적으로 막혔어요.
+  cue: 전부가 아니라 일부만 그런 모양
+  tag: 기도·호흡
+  distractorsEn:
+  - totally
+  - rarely
+  distractorsKo:
+  - 완전히
+  - 드물게
+  chips:
+  - - par
+    - tial
+    - ly
+  decoyChips:
+  - cial
+- id: w-obstruct
+  en: obstruct
+  ipa: /əbˈstrʌkt/
+  ko: 막다
+  icon: board
+  example: I hear snoring — his airway is partially obstructed.
+  exKo: 코골이가 들려요 — 기도가 부분적으로 막혔어요.
+  cue: 길을 가로막아 지나가지 못하게 하다
+  tag: 기도·호흡
+  distractorsEn:
+  - instruct
+  - construct
+  distractorsKo:
+  - 가르치다
+  - 세우다
+  chips:
+  - - ob
+    - struct
+  decoyChips:
+  - in
+- id: w-jaw
+  en: jaw
+  ipa: /dʒɔː/
+  ko: 턱
+  icon: board
+  example: Let's do a jaw thrust and reposition his head.
+  exKo: 턱을 밀어 올리고 머리 자세를 바꿔 봅시다.
+  cue: 기도를 열 때 앞으로 밀어 올리는 뼈
+  tag: 기도·호흡
+  distractorsEn:
+  - gum
+  - cheek
+  distractorsKo:
+  - 잇몸
+  - 뺨
+  chips:
+  - - jaw
+  decoyChips:
+  - paw
+- id: w-thrust
+  en: thrust
+  ipa: /θrʌst/
+  ko: 밀어 올리기
+  icon: gear
+  example: Let's do a jaw thrust and reposition his head.
+  exKo: 턱을 밀어 올리고 머리 자세를 바꿔 봅시다.
+  cue: 뒤에서 힘주어 앞으로 내미는 손동작
+  tag: 기도·호흡
+  distractorsEn:
+  - tilt
+  - twist
+  distractorsKo:
+  - 기울이기
+  - 비틀기
+  chips:
+  - - thrust
+  decoyChips:
+  - trust
+- id: w-oral
+  en: oral
+  ipa: /ˈɔːrəl/
+  ko: 구강의
+  icon: board
+  example: Get an oral airway ready if needed.
+  exKo: 필요하면 구강 기도기를 준비해 주세요.
+  cue: 입을 통해서 하는
+  tag: 기도·호흡
+  distractorsEn:
+  - nasal
+  - aural
+  distractorsKo:
+  - 코의
+  - 귀의
+  chips:
+  - - or
+    - al
+  decoyChips:
+  - el
+- id: w-need
+  en: need
+  ipa: /niːd/
+  ko: 필요하다
+  icon: board
+  example: Get an oral airway ready if needed.
+  exKo: 필요하면 구강 기도기를 준비해 주세요.
+  cue: 없으면 안 될 때
+  tag: 팀 소통
+  distractorsEn:
+  - want
+  - have
+  distractorsKo:
+  - 원하다
+  - 가지다
+  chips:
+  - - need
+  decoyChips:
+  - knead
+- id: w-call
+  en: call
+  ipa: /kɔːl/
+  ko: 부르다
+  icon: bell
+  example: Let's call for help if the obstruction doesn't clear.
+  exKo: 폐쇄가 풀리지 않으면 도움을 요청합시다.
+  cue: 사람을 부르거나 연락할 때
+  tag: 위기 대응
+  distractorsEn:
+  - chart
+  - clamp
+  distractorsKo:
+  - 기록하다
+  - 잠그다
+  chips:
+  - - call
+  decoyChips:
+  - cull
+- id: w-obstruction
+  en: obstruction
+  ipa: /əbˈstrʌkʃn/
+  ko: 폐쇄
+  icon: board
+  example: Let's call for help if the obstruction doesn't clear.
+  exKo: 폐쇄가 풀리지 않으면 도움을 요청합시다.
+  cue: 숨길 따위가 막혀 있는 것 자체
+  tag: 기도·호흡
+  distractorsEn:
+  - instruction
+  - aspiration
+  distractorsKo:
+  - 지시
+  - 흡인
+  chips:
+  - - ob
+    - struc
+    - tion
+  decoyChips:
+  - in
+- id: w-saturation
+  en: saturation
+  ipa: /ˌsætʃəˈreɪʃn/
+  ko: 산소포화도
+  icon: monitor
+  example: Her oxygen saturation is drifting down to 90.
+  exKo: 산소포화도가 90까지 서서히 내려가고 있어요.
+  cue: 손끝 센서가 알려 주는 산소의 정도
+  tag: 산소
+  distractorsEn:
+  - sedation
+  - hydration
+  distractorsKo:
+  - 진정
+  - 수분 상태
+  chips:
+  - - sat
+    - u
+    - ra
+    - tion
+  decoyChips:
+  - sit
+- id: w-drift
+  en: drift
+  ipa: /drɪft/
+  ko: 서서히 내려가다
+  icon: chartup
+  example: Her oxygen saturation is drifting down to 90.
+  exKo: 산소포화도가 90까지 서서히 내려가고 있어요.
+  cue: 수치가 조금씩 아래로 흘러갈 때
+  tag: 산소
+  distractorsEn:
+  - spike
+  - swing
+  distractorsKo:
+  - 갑자기 치솟다
+  - 크게 출렁이다
+  chips:
+  - - drift
+  decoyChips:
+  - draft
+- id: w-increase
+  en: increase
+  ipa: /ɪnˈkriːs/
+  ko: 늘리다
+  icon: chartup
+  example: Let's increase her oxygen and stimulate her.
+  exKo: 산소를 늘리고 자극을 줍시다.
+  cue: 산소 유량 같은 것을 더 올릴 때
+  tag: 산소
+  distractorsEn:
+  - decrease
+  - release
+  distractorsKo:
+  - 줄이다
+  - 풀어 주다
+  chips:
+  - - in
+    - crease
+  decoyChips:
+  - de
+- id: w-trend
+  en: trend
+  ipa: /trɛnd/
+  ko: 추세
+  icon: chartup
+  example: Encourage deep breaths and watch the trend.
+  exKo: 깊게 숨쉬도록 격려하고 추세를 지켜보세요.
+  cue: 한 번의 값이 아니라 흐름이 가는 방향
+  tag: 활력·순환
+  distractorsEn:
+  - peak
+  - target
+  distractorsKo:
+  - 최고치
+  - 목표치
+  chips:
+  - - trend
+  decoyChips:
+  - tend
+- id: w-low
+  en: low
+  ipa: /loʊ/
+  ko: 낮은
+  icon: chartup
+  example: His heart rate is down to 48 and pressure is low.
+  exKo: 심박수가 48까지 떨어졌고 혈압도 낮아요.
+  cue: 기대하는 범위 아래에 있는
+  tag: 활력·순환
+  distractorsEn:
+  - high
+  - flat
+  distractorsKo:
+  - 높은
+  - 평평한
+  chips:
+  - - low
+  decoyChips:
+  - law
+- id: w-recheck
+  en: recheck
+  ipa: /ˌriːˈtʃɛk/
+  ko: 다시 확인하다
+  icon: check
+  example: Let's recheck and look for a cause.
+  exKo: 다시 확인하고 원인을 찾아봅시다.
+  cue: 방금 잰 값을 한 번 더 살필 때
+  tag: 활력·순환
+  distractorsEn:
+  - record
+  - retract
+  distractorsKo:
+  - 기록하다
+  - 당겨 벌리다
+  chips:
+  - - re
+    - check
+  decoyChips:
+  - de
+- id: w-cause
+  en: cause
+  ipa: /kɔːz/
+  ko: 원인
+  icon: board
+  example: Let's recheck and look for a cause.
+  exKo: 다시 확인하고 원인을 찾아봅시다.
+  cue: 왜 그런 일이 생겼는지의 이유
+  tag: 위기 대응
+  distractorsEn:
+  - course
+  - result
+  distractorsKo:
+  - 경과
+  - 결과
+  chips:
+  - - cause
+  decoyChips:
+  - case
+- id: w-improve
+  en: improve
+  ipa: /ɪmˈpruːv/
+  ko: 나아지다
+  icon: chartup
+  example: I'll notify anesthesia if it doesn't improve.
+  exKo: 나아지지 않으면 마취팀에 알릴게요.
+  cue: 상태가 더 나아지다
+  tag: 활력·순환
+  distractorsEn:
+  - impair
+  - approve
+  distractorsKo:
+  - 손상시키다
+  - 승인하다
+  chips:
+  - - im
+    - prove
+  decoyChips:
+  - ap
+- id: w-calculate
+  en: calculate
+  ipa: /ˈkælkjuleɪt/
+  ko: 계산하다
+  icon: board
+  example: Let's calculate her Aldrete score together.
+  exKo: 함께 Aldrete 점수를 계산해 봅시다.
+  cue: 항목 점수를 더해 총점을 낼 때
+  tag: 퇴실 평가
+  distractorsEn:
+  - estimate
+  - compare
+  distractorsKo:
+  - 어림하다
+  - 비교하다
+  chips:
+  - - cal
+    - cu
+    - late
+  decoyChips:
+  - cir
+- id: w-aldrete
+  en: Aldrete
+  ipa: /ælˈdreɪti/
+  ko: 알드레테
+  icon: chartup
+  example: Let's calculate her Aldrete score together.
+  exKo: 함께 Aldrete 점수를 계산해 봅시다.
+  cue: 마취 뒤 회복 정도를 점수로 매기는 평가 도구의 이름
+  tag: 퇴실 평가
+  distractorsEn:
+  - Apgar
+  - Braden
+  distractorsKo:
+  - 아프가
+  - 브레이든
+  chips:
+  - - Al
+    - drete
+  decoyChips:
+  - ta
+- id: w-score
+  en: score
+  ipa: /skɔːr/
+  ko: 점수
+  icon: chartup
+  example: Let's calculate her Aldrete score together.
+  exKo: 함께 Aldrete 점수를 계산해 봅시다.
+  cue: 항목마다 매겨 합한 수
+  tag: 퇴실 평가
+  distractorsEn:
+  - scale
+  - stage
+  distractorsKo:
+  - 척도
+  - 단계
+  chips:
+  - - score
+  decoyChips:
+  - scare
+- id: w-meet
+  en: meet
+  ipa: /miːt/
+  ko: 충족하다
+  icon: check
+  example: She needs to meet discharge criteria first.
+  exKo: 먼저 퇴실 기준을 충족해야 해요.
+  cue: 정해진 조건에 다다를 때
+  tag: 퇴실 평가
+  distractorsEn:
+  - miss
+  - waive
+  distractorsKo:
+  - 놓치다
+  - 면제하다
+  chips:
+  - - meet
+  decoyChips:
+  - meat
+- id: w-discharge
+  en: discharge
+  ipa: /ˈdɪstʃɑːrdʒ/
+  ko: 퇴실
+  icon: home
+  example: She needs to meet discharge criteria first.
+  exKo: 먼저 퇴실 기준을 충족해야 해요.
+  cue: 회복실에서 다음 곳으로 내보내는 것
+  tag: 퇴실 평가
+  distractorsEn:
+  - disconnect
+  - disclose
+  distractorsKo:
+  - 분리하다
+  - 공개하다
+  chips:
+  - - dis
+    - charge
+  decoyChips:
+  - de
+- id: w-criteria
+  en: criteria
+  ipa: /kraɪˈtɪriə/
+  ko: 기준
+  icon: board
+  example: She needs to meet discharge criteria first.
+  exKo: 먼저 퇴실 기준을 충족해야 해요.
+  cue: 충족해야 내보낼 수 있는 조건들
+  tag: 퇴실 평가
+  distractorsEn:
+  - crisis
+  - critique
+  distractorsKo:
+  - 위기
+  - 비평
+  chips:
+  - - cri
+    - te
+    - ria
+  decoyChips:
+  - tar
+- id: w-document
+  en: document
+  ipa: /ˈdɑːkjumɛnt/
+  ko: 기록하다
+  icon: pencil
+  example: Let's document her activity, breathing, and circulation.
+  exKo: 활동, 호흡, 순환을 기록합시다.
+  cue: 살핀 것을 차트에 남길 때
+  tag: 퇴실 평가
+  distractorsEn:
+  - dictate
+  - delegate
+  distractorsKo:
+  - 받아쓰게 하다
+  - 위임하다
+  chips:
+  - - doc
+    - u
+    - ment
+  decoyChips:
+  - a
+- id: w-activity
+  en: activity
+  ipa: /ækˈtɪvəti/
+  ko: 활동
+  icon: board
+  example: Let's document her activity, breathing, and circulation.
+  exKo: 활동, 호흡, 순환을 기록합시다.
+  cue: 팔다리를 스스로 움직이는 정도를 보는 항목
+  tag: 퇴실 평가
+  distractorsEn:
+  - acuity
+  - agility
+  distractorsKo:
+  - 중증도
+  - 민첩성
+  chips:
+  - - ac
+    - tiv
+    - ity
+  decoyChips:
+  - at
+- id: w-circulation
+  en: circulation
+  ipa: /ˌsɜːrkjəˈleɪʃn/
+  ko: 순환
+  icon: monitor
+  example: Let's document her activity, breathing, and circulation.
+  exKo: 활동, 호흡, 순환을 기록합시다.
+  cue: 피가 몸을 도는 일
+  tag: 활력·순환
+  distractorsEn:
+  - respiration
+  - ventilation
+  distractorsKo:
+  - 호흡
+  - 환기
+  chips:
+  - - cir
+    - cu
+    - la
+    - tion
+  decoyChips:
+  - cal
+- id: w-over
+  en: over
+  ipa: /ˈoʊvər/
+  ko: 끝난
+  icon: check
+  example: You're safe — your surgery is over.
+  exKo: 안전해요 — 수술은 끝났어요.
+  cue: 수술 시간이 다 지나가 마쳐진
+  tag: 안심·안내
+  distractorsEn:
+  - ahead
+  - due
+  distractorsKo:
+  - 남아 있는
+  - 예정된
+  chips:
+  - - o
+    - ver
+  decoyChips:
+  - vr
+- id: w-try
+  en: try
+  ipa: /traɪ/
+  ko: 시도하다
+  icon: board
+  example: Try to relax and take a slow breath with me.
+  exKo: 긴장을 풀고 저와 함께 천천히 숨을 쉬어 봐요.
+  cue: 한번 해 보라고 부드럽게 권할 때
+  tag: 안심·안내
+  distractorsEn:
+  - cry
+  - rest
+  distractorsKo:
+  - 울다
+  - 쉬다
+  chips:
+  - - try
+  decoyChips:
+  - tray
+- id: w-relax
+  en: relax
+  ipa: /rɪˈlæks/
+  ko: 긴장을 풀다
+  icon: bulb
+  example: Try to relax and take a slow breath with me.
+  exKo: 긴장을 풀고 저와 함께 천천히 숨을 쉬어 봐요.
+  cue: 몸의 힘을 빼라고 할 때
+  tag: 안심·안내
+  distractorsEn:
+  - react
+  - relay
+  distractorsKo:
+  - 반응하다
+  - 전달하다
+  chips:
+  - - re
+    - lax
+  decoyChips:
+  - de
+- id: w-take
+  en: take
+  ipa: /teɪk/
+  ko: 취하다
+  icon: board
+  example: Try to relax and take a slow breath with me.
+  exKo: 긴장을 풀고 저와 함께 천천히 숨을 쉬어 봐요.
+  cue: 숨을 한 번 쉬라고 할 때 숨 앞에 붙는 동사
+  tag: 안심·안내
+  distractorsEn:
+  - make
+  - talk
+  distractorsKo:
+  - 만들다
+  - 이야기하다
+  chips:
+  - - take
+  decoyChips:
+  - tack
+- id: w-scared
+  en: scared
+  ipa: /skɛrd/
+  ko: 무서운
+  icon: siren
+  example: I know you're scared, but you're safe now.
+  exKo: 무서우신 거 알아요, 하지만 이제 안전해요.
+  cue: 겁에 질린 환자의 마음
+  tag: 안심·안내
+  distractorsEn:
+  - scarred
+  - scanned
+  distractorsKo:
+  - 흉터가 남은
+  - 촬영한
+  chips:
+  - - sca
+    - red
+  decoyChips:
+  - rr
+- id: w-emergence
+  en: emergence
+  ipa: /ɪˈmɜːrdʒəns/
+  ko: 각성
+  icon: board
+  example: Her emergence is slower than we'd expect.
+  exKo: 각성이 예상보다 느려요.
+  cue: 마취에서 깨어나는 과정을 의료진끼리 부르는 말
+  tag: 각성 사정
+  distractorsEn:
+  - emergency
+  - induction
+  distractorsKo:
+  - 응급 상황
+  - 마취 유도
+  chips:
+  - - e
+    - mer
+    - gence
+  decoyChips:
+  - ency
+- id: w-expect
+  en: expect
+  ipa: /ɪkˈspɛkt/
+  ko: 예상하다
+  icon: board
+  example: Her emergence is slower than we'd expect.
+  exKo: 각성이 예상보다 느려요.
+  cue: 보통 이 정도면 되리라 내다보는 것
+  tag: 팀 소통
+  distractorsEn:
+  - inspect
+  - accept
+  distractorsKo:
+  - 검사하다
+  - 받아들이다
+  chips:
+  - - ex
+    - pect
+  decoyChips:
+  - in
+- id: w-anesthetic
+  en: anesthetic
+  ipa: /ˌænəsˈθɛtɪk/
+  ko: 마취제
+  icon: pill
+  example: Let's check for residual anesthetic or other causes.
+  exKo: 잔류 마취제나 다른 원인이 있는지 확인합시다.
+  cue: 잠들게 하거나 감각을 없애는 약 자체
+  tag: 약물
+  distractorsEn:
+  - analgesic
+  - antiseptic
+  distractorsKo:
+  - 진통제
+  - 소독제
+  chips:
+  - - an
+    - es
+    - thet
+    - ic
+  decoyChips:
+  - al
+- id: w-sugar
+  en: sugar
+  ipa: /ˈʃʊɡər/
+  ko: 혈당
+  icon: board
+  example: Let's rule out low sugar or leftover anesthetic.
+  exKo: 저혈당이나 남은 마취제를 배제해 봅시다.
+  cue: 저혈당을 확인할 때 흔히 줄여 부르는 혈액 속 당
+  tag: 위기 대응
+  distractorsEn:
+  - sodium
+  - saline
+  distractorsKo:
+  - 나트륨
+  - 식염수
+  chips:
+  - - su
+    - gar
+  decoyChips:
+  - ger
+- id: w-update
+  en: update
+  ipa: /ˌʌpˈdeɪt/
+  ko: 알려주다
+  icon: chartup
+  example: I'll update the team if she doesn't wake soon.
+  exKo: 곧 깨어나지 않으면 팀에 알릴게요.
+  cue: 바뀐 소식을 다시 전해 줄 때
+  tag: 팀 소통
+  distractorsEn:
+  - upgrade
+  - upload
+  distractorsKo:
+  - 등급을 올리다
+  - 업로드하다
+  chips:
+  - - up
+    - date
+  decoyChips:
+  - de
+- id: w-team
+  en: team
+  ipa: /tiːm/
+  ko: 팀
+  icon: board
+  example: I'll update the team if she doesn't wake soon.
+  exKo: 곧 깨어나지 않으면 팀에 알릴게요.
+  cue: 함께 움직이는 의료진 묶음
+  tag: 팀 소통
+  distractorsEn:
+  - shift
+  - unit
+  distractorsKo:
+  - 근무조
+  - 병동
+  chips:
+  - - team
+  decoyChips:
+  - teem
+- id: w-effort
+  en: effort
+  ipa: /ˈɛfərt/
+  ko: 노력
+  icon: board
+  example: No respiratory effort — I'm starting bag-mask ventilation.
+  exKo: 호흡 노력이 없어요 — 백마스크 환기를 시작할게요.
+  cue: 환자 스스로 숨 쉬려는 몸짓
+  tag: 기도·호흡
+  distractorsEn:
+  - effect
+  - effusion
+  distractorsKo:
+  - 효과
+  - 삼출
+  chips:
+  - - ef
+    - fort
+  decoyChips:
+  - fect
+- id: w-start
+  en: start
+  ipa: /stɑːrt/
+  ko: 시작하다
+  icon: gear
+  example: No respiratory effort — I'm starting bag-mask ventilation.
+  exKo: 호흡 노력이 없어요 — 백마스크 환기를 시작할게요.
+  cue: 하던 것이 없던 처치에 손을 댈 때
+  tag: 위기 대응
+  distractorsEn:
+  - stop
+  - stall
+  distractorsKo:
+  - 멈추다
+  - 지연시키다
+  chips:
+  - - start
+  decoyChips:
+  - stark
+- id: w-bagmask
+  en: bag-mask
+  ipa: /bæg mæsk/
+  ko: 백마스크
+  icon: bandage
+  example: No respiratory effort — I'm starting bag-mask ventilation.
+  exKo: 호흡 노력이 없어요 — 백마스크 환기를 시작할게요.
+  cue: 손으로 주머니를 짜 숨을 넣어 주는 도구 방식
+  tag: 위기 대응
+  distractorsEn:
+  - face tent
+  - nasal prong
+  distractorsKo:
+  - 안면 텐트
+  - 비강 캐뉼라
+  chips:
+  - - bag-
+    - mask
+  decoyChips:
+  - musk
+- id: w-ventilation
+  en: ventilation
+  ipa: /ˌvɛntɪˈleɪʃn/
+  ko: 환기
+  icon: gear
+  example: No respiratory effort — I'm starting bag-mask ventilation.
+  exKo: 호흡 노력이 없어요 — 백마스크 환기를 시작할게요.
+  cue: 폐에 공기가 드나들게 하는 일
+  tag: 위기 대응
+  distractorsEn:
+  - vaccination
+  - vasodilation
+  distractorsKo:
+  - 예방접종
+  - 혈관 확장
+  chips:
+  - - ven
+    - ti
+    - la
+    - tion
+  decoyChips:
+  - tri
+- id: w-cart
+  en: cart
+  ipa: /kɑːrt/
+  ko: 카트
+  icon: board
+  example: Call anesthesia and get the airway cart.
+  exKo: 마취팀을 부르고 기도 카트를 가져오세요.
+  cue: 장비를 실어 바퀴로 끌고 오는 것
+  tag: 위기 대응
+  distractorsEn:
+  - card
+  - chart
+  distractorsKo:
+  - 카드
+  - 차트
+  chips:
+  - - cart
+  decoyChips:
+  - card
+- id: w-reversible
+  en: reversible
+  ipa: /rɪˈvɜːrsəbl/
+  ko: 되돌릴 수 있는
+  icon: board
+  example: Let's check for a reversible cause.
+  exKo: 되돌릴 수 있는 원인이 있는지 확인합시다.
+  cue: 바로잡으면 원래대로 돌아올 수 있는
+  tag: 위기 대응
+  distractorsEn:
+  - irregular
+  - refractory
+  distractorsKo:
+  - 불규칙한
+  - 잘 낫지 않는
+  chips:
+  - - re
+    - vers
+    - ible
+  decoyChips:
+  - in
+- id: w-code
+  en: code
+  ipa: /koʊd/
+  ko: 코드(응급 소집)
+  icon: siren
+  example: Someone call anesthesia and bring the code cart.
+  exKo: 누군가 마취팀을 부르고 코드 카트를 가져오세요.
+  cue: 병원에서 긴급 소집을 알리는 말
+  tag: 위기 대응
+  distractorsEn:
+  - cart
+  - chime
+  distractorsKo:
+  - 장비 이동 카트
+  - 알림 차임벨
+  chips:
+  - - code
+  decoyChips:
+  - cod
+- id: w-laryngospasm
+  en: laryngospasm
+  ipa: /ləˈrɪŋɡoʊspæzəm/
+  ko: 후두경련
+  icon: siren
+  example: She's in laryngospasm — apply positive pressure now.
+  exKo: 후두경련이에요 — 지금 양압을 적용하세요.
+  cue: 성대 주변이 갑자기 조여 공기가 막히는 것
+  tag: 기도·호흡
+  distractorsEn:
+  - bronchospasm
+  - aspiration
+  distractorsKo:
+  - 기관지 경련
+  - 흡인
+  chips:
+  - - la
+    - ryn
+    - go
+    - spasm
+  decoyChips:
+  - bron
+- id: w-apply
+  en: apply
+  ipa: /əˈplaɪ/
+  ko: 적용하다
+  icon: gear
+  example: She's in laryngospasm — apply positive pressure now.
+  exKo: 후두경련이에요 — 지금 양압을 적용하세요.
+  cue: 압력이나 처치를 가해 줄 때
+  tag: 위기 대응
+  distractorsEn:
+  - release
+  - remove
+  distractorsKo:
+  - 해제하다
+  - 제거하다
+  chips:
+  - - ap
+    - ply
+  decoyChips:
+  - sup
+- id: w-positive
+  en: positive
+  ipa: /ˈpɑːzətɪv/
+  ko: 양압의
+  icon: check
+  example: She's in laryngospasm — apply positive pressure now.
+  exKo: 후두경련이에요 — 지금 양압을 적용하세요.
+  cue: 바깥에서 밀어 넣는 방향의 압력을 가리키는 말
+  tag: 위기 대응
+  distractorsEn:
+  - negative
+  - passive
+  distractorsKo:
+  - 음압의
+  - 수동의
+  chips:
+  - - pos
+    - i
+    - tive
+  decoyChips:
+  - neg
+- id: w-prep
+  en: prep
+  ipa: /prɛp/
+  ko: 미리 채비하다
+  icon: gear
+  example: Call anesthesia and prep for medication.
+  exKo: 마취팀을 부르고 투약을 준비하세요.
+  cue: 곧 쓸 것을 미리 손봐 놓는 것
+  tag: 위기 대응
+  distractorsEn:
+  - prime
+  - flush
+  distractorsKo:
+  - 튜브를 채우다
+  - 씻어 내리다
+  chips:
+  - - prep
+  decoyChips:
+  - prop
+- id: w-perform
+  en: perform
+  ipa: /pərˈfɔːrm/
+  ko: 시행하다
+  icon: gear
+  example: Perform a jaw thrust and get the airway open.
+  exKo: 턱을 밀어 올리고 기도를 여세요.
+  cue: 손기술을 직접 해낼 때
+  tag: 위기 대응
+  distractorsEn:
+  - observe
+  - prevent
+  distractorsKo:
+  - 관찰하다
+  - 예방하다
+  chips:
+  - - per
+    - form
+  decoyChips:
+  - pre
+- id: w-protect
+  en: protect
+  ipa: /prəˈtɛkt/
+  ko: 보호하다
+  icon: shield
+  example: She can't protect her airway and is desaturating.
+  exKo: 기도를 보호하지 못하고 산소포화도가 떨어지고 있어요.
+  cue: 흡인물이 넘어가지 않게 지키는 것
+  tag: 기도·호흡
+  distractorsEn:
+  - prevent
+  - support
+  distractorsKo:
+  - 예방하다
+  - 지지하다
+  chips:
+  - - pro
+    - tect
+  decoyChips:
+  - ject
+- id: w-desaturate
+  en: desaturate
+  ipa: /ˌdiːˈsætʃəreɪt/
+  ko: 산소포화도가 떨어지다
+  icon: chartup
+  example: She can't protect her airway and is desaturating.
+  exKo: 기도를 보호하지 못하고 산소포화도가 떨어지고 있어요.
+  cue: 산소 수치가 내려갈 때 의료진끼리 쓰는 동사
+  tag: 산소
+  distractorsEn:
+  - dehydrate
+  - decompensate
+  distractorsKo:
+  - 몸의 수분이 빠지다
+  - 보상 기전이 무너지다
+  chips:
+  - - de
+    - sat
+    - u
+    - rate
+  decoyChips:
+  - hy
+- id: w-prepare
+  en: prepare
+  ipa: /prɪˈpɛr/
+  ko: 준비하다
+  icon: gear
+  example: Let's prepare for reintubation.
+  exKo: 재삽관을 준비합시다.
+  cue: 일이 닥치기 전에 갖춰 두다
+  tag: 위기 대응
+  distractorsEn:
+  - repair
+  - postpone
+  distractorsKo:
+  - 수리하다
+  - 미루다
+  chips:
+  - - pre
+    - pare
+  decoyChips:
+  - pair
+- id: w-reintubation
+  en: reintubation
+  ipa: /ˌriːˌɪntuˈbeɪʃn/
+  ko: 재삽관
+  icon: board
+  example: Let's prepare for reintubation.
+  exKo: 재삽관을 준비합시다.
+  cue: 관을 다시 넣는 일
+  tag: 기도·호흡
+  distractorsEn:
+  - extubation
+  - resuscitation
+  distractorsKo:
+  - 발관
+  - 소생술
+  chips:
+  - - re
+    - in
+    - tuba
+    - tion
+  decoyChips:
+  - ex
+- id: w-intubation
+  en: intubation
+  ipa: /ˌɪntuˈbeɪʃn/
+  ko: 삽관
+  icon: board
+  example: Call anesthesia and get the intubation kit ready.
+  exKo: 마취팀을 부르고 삽관 키트를 준비하세요.
+  cue: 숨길에 관을 넣는 일
+  tag: 기도·호흡
+  distractorsEn:
+  - incubation
+  - infusion
+  distractorsKo:
+  - 배양
+  - 주입
+  chips:
+  - - in
+    - tu
+    - ba
+    - tion
+  decoyChips:
+  - ex
+- id: w-kit
+  en: kit
+  ipa: /kɪt/
+  ko: 키트
+  icon: board
+  example: Call anesthesia and get the intubation kit ready.
+  exKo: 마취팀을 부르고 삽관 키트를 준비하세요.
+  cue: 필요한 도구를 한데 모아 둔 묶음
+  tag: 위기 대응
+  distractorsEn:
+  - bin
+  - tray
+  distractorsKo:
+  - 수거통
+  - 쟁반
+  chips:
+  - - kit
+  decoyChips:
+  - kid
+- id: w-arrest
+  en: arrest
+  ipa: /əˈrɛst/
+  ko: 정지
+  icon: siren
+  example: Respiratory arrest from opioids — bag him now.
+  exKo: 마약성 진통제로 인한 호흡정지예요 — 지금 백을 짜세요.
+  cue: 하던 작용이 갑자기 멎는 것
+  tag: 위기 대응
+  distractorsEn:
+  - attack
+  - distress
+  distractorsKo:
+  - 발작
+  - 곤란
+  chips:
+  - - ar
+    - rest
+  decoyChips:
+  - al
+- id: w-opioid
+  en: opioid
+  ipa: /ˈoʊpiɔɪd/
+  ko: 마약성 진통제
+  icon: pill
+  example: Respiratory arrest from opioids — bag him now.
+  exKo: 마약성 진통제로 인한 호흡정지예요 — 지금 백을 짜세요.
+  cue: 모르핀 계열의 강한 통증약
+  tag: 약물
+  distractorsEn:
+  - NSAID
+  - sedative
+  distractorsKo:
+  - 소염진통제
+  - 진정제
+  chips:
+  - - o
+    - pi
+    - oid
+  decoyChips:
+  - oil
+- id: w-bag
+  en: bag
+  ipa: /bæɡ/
+  ko: 백을 짜다
+  icon: bandage
+  example: Respiratory arrest from opioids — bag him now.
+  exKo: 마약성 진통제로 인한 호흡정지예요 — 지금 백을 짜세요.
+  cue: 주머니를 손으로 눌러 숨을 넣어 주는 것
+  tag: 위기 대응
+  distractorsEn:
+  - tap
+  - pump
+  distractorsKo:
+  - 두드리다
+  - 펌프로 밀다
+  chips:
+  - - bag
+  decoyChips:
+  - beg
+- id: w-ventilate
+  en: ventilate
+  ipa: /ˈvɛntɪleɪt/
+  ko: 환기시키다
+  icon: gear
+  example: Keep ventilating until he responds.
+  exKo: 반응할 때까지 계속 환기하세요.
+  cue: 환자 대신 폐에 공기를 드나들게 하다
+  tag: 위기 대응
+  distractorsEn:
+  - vaccinate
+  - visualize
+  distractorsKo:
+  - 예방접종하다
+  - 눈으로 확인하다
+  chips:
+  - - ven
+    - ti
+    - late
+  decoyChips:
+  - tri
+- id: w-respond
+  en: respond
+  ipa: /rɪˈspɑːnd/
+  ko: 반응하다
+  icon: board
+  example: Keep ventilating until he responds.
+  exKo: 반응할 때까지 계속 환기하세요.
+  cue: 부름이나 자극에 대답이 돌아오다
+  tag: 각성 사정
+  distractorsEn:
+  - resist
+  - rest
+  distractorsKo:
+  - 저항하다
+  - 쉬다
+  chips:
+  - - re
+    - spond
+  decoyChips:
+  - de
+- id: w-unresponsive
+  en: unresponsive
+  ipa: /ˌʌnrɪˈspɑːnsɪv/
+  ko: 반응이 없는
+  icon: siren
+  example: He's unresponsive well past expected emergence.
+  exKo: 예상 각성 시점을 훨씬 지났는데 반응이 없어요.
+  cue: 불러도 흔들어도 아무 대답이 없는
+  tag: 각성 사정
+  distractorsEn:
+  - uncooperative
+  - undisturbed
+  distractorsKo:
+  - 협조하지 않는
+  - 방해받지 않은
+  chips:
+  - - un
+    - re
+    - spon
+    - sive
+  decoyChips:
+  - in
+- id: w-past
+  en: past
+  ipa: /pæst/
+  ko: 지난
+  icon: board
+  example: He's unresponsive well past expected emergence.
+  exKo: 예상 각성 시점을 훨씬 지났는데 반응이 없어요.
+  cue: 예상한 시점을 이미 넘어선
+  tag: 팀 소통
+  distractorsEn:
+  - prior
+  - fast
+  distractorsKo:
+  - 이전의
+  - 빠른
+  chips:
+  - - past
+  decoyChips:
+  - pass
+- id: w-glucose
+  en: glucose
+  ipa: /ˈɡluːkoʊs/
+  ko: 포도당
+  icon: lab
+  example: Let's check glucose, oxygen, and residual drugs.
+  exKo: 혈당, 산소, 잔류 약물을 확인합시다.
+  cue: 손끝에서 재는 혈액 속 당의 정식 이름
+  tag: 위기 대응
+  distractorsEn:
+  - glycogen
+  - lactate
+  distractorsKo:
+  - 글리코겐
+  - 젖산
+  chips:
+  - - glu
+    - cose
+  decoyChips:
+  - cos
+- id: w-drug
+  en: drug
+  ipa: /drʌɡ/
+  ko: 약물
+  icon: pill
+  example: Let's check glucose, oxygen, and residual drugs.
+  exKo: 혈당, 산소, 잔류 약물을 확인합시다.
+  cue: 몸에 작용을 일으키는 약을 넓게 부르는 말
+  tag: 약물
+  distractorsEn:
+  - drip
+  - drain
+  distractorsKo:
+  - 점적
+  - 배액관
+  chips:
+  - - drug
+  decoyChips:
+  - drag
+- id: w-escalate
+  en: escalate
+  ipa: /ˈɛskəleɪt/
+  ko: 상황을 격상하다
+  icon: siren
+  example: Call anesthesia and escalate immediately.
+  exKo: 마취팀을 부르고 즉시 상황을 격상하세요.
+  cue: 더 높은 도움 단계로 올려 알리다
+  tag: 위기 대응
+  distractorsEn:
+  - estimate
+  - evacuate
+  distractorsKo:
+  - 어림하다
+  - 대피시키다
+  chips:
+  - - es
+    - ca
+    - late
+  decoyChips:
+  - ex
+- id: w-immediate
+  en: immediately
+  ipa: /ɪˈmiːdiətli/
+  ko: 즉시
+  icon: siren
+  example: Call anesthesia and escalate immediately.
+  exKo: 마취팀을 부르고 즉시 상황을 격상하세요.
+  cue: 미루지 않고 바로 그 자리에서 하는 모양
+  tag: 위기 대응
+  distractorsEn:
+  - eventually
+  - intermittently
+  distractorsKo:
+  - 결국에는
+  - 간헐적으로
+  chips:
+  - - im
+    - medi
+    - ate
+    - ly
+  decoyChips:
+  - in
+- id: w-crash
+  en: crash
+  ipa: /kræʃ/
+  ko: 급격히 떨어지다
+  icon: siren
+  example: His pressure has crashed — he's collapsing.
+  exKo: 혈압이 급격히 떨어졌어요 — 허탈에 빠지고 있어요.
+  cue: 수치가 순식간에 곤두박질칠 때
+  tag: 위기 대응
+  distractorsEn:
+  - crush
+  - creep
+  distractorsKo:
+  - 눌러 부수다
+  - 서서히 오르다
+  chips:
+  - - crash
+  decoyChips:
+  - crush
+- id: w-collapse
+  en: collapse
+  ipa: /kəˈlæps/
+  ko: 허탈에 빠지다
+  icon: siren
+  example: His pressure has crashed — he's collapsing.
+  exKo: 혈압이 급격히 떨어졌어요 — 허탈에 빠지고 있어요.
+  cue: 몸의 순환이 버티지 못하고 무너지다
+  tag: 위기 대응
+  distractorsEn:
+  - recover
+  - relapse
+  distractorsKo:
+  - 회복하다
+  - 재발하다
+  chips:
+  - - col
+    - lapse
+  decoyChips:
+  - lect
+- id: w-fluid
+  en: fluid
+  ipa: /ˈfluːɪd/
+  ko: 수액
+  icon: pill
+  example: Start fluids, call the code, and get help now.
+  exKo: 수액을 시작하고, 코드를 부르고, 지금 도움을 요청하세요.
+  cue: 혈관으로 주는 생리식염수 같은 것
+  tag: 활력·순환
+  distractorsEn:
+  - feed
+  - fuel
+  distractorsKo:
+  - 영양액
+  - 연료
+  chips:
+  - - flu
+    - id
+  decoyChips:
+  - ed
+- id: w-find
+  en: find
+  ipa: /faɪnd/
+  ko: 찾다
+  icon: magnify
+  example: Let's find the cause while we resuscitate.
+  exKo: 소생시키면서 원인을 찾읍시다.
+  cue: 숨은 이유를 알아내다
+  tag: 위기 대응
+  distractorsEn:
+  - fix
+  - rule out
+  distractorsKo:
+  - 고치다
+  - 배제하다
+  chips:
+  - - find
+  decoyChips:
+  - fine
+- id: w-resuscitate
+  en: resuscitate
+  ipa: /rɪˈsʌsɪteɪt/
+  ko: 소생시키다
+  icon: siren
+  example: Let's find the cause while we resuscitate.
+  exKo: 소생시키면서 원인을 찾읍시다.
+  cue: 멎어 가는 생명 작용을 되살리다
+  tag: 위기 대응
+  distractorsEn:
+  - reassess
+  - recuperate
+  distractorsKo:
+  - 다시 사정하다
+  - 회복하다
+  chips:
+  - - re
+    - sus
+    - ci
+    - tate
+  decoyChips:
+  - as
+- id: w-backup
+  en: backup
+  ipa: /ˈbækʌp/
+  ko: 지원 인력
+  icon: board
+  example: Let's start fluids and call for backup right away.
+  exKo: 수액을 시작하고 바로 지원을 요청합시다.
+  cue: 더 와서 손을 보태 줄 사람들
+  tag: 위기 대응
+  distractorsEn:
+  - bedrest
+  - break
+  distractorsKo:
+  - 침상 안정
+  - 휴식
+  chips:
+  - - back
+    - up
+  decoyChips:
+  - og
+situations:
+- title: 각성 의식 사정
+  sentences:
+  - en: You're in the recovery room and your surgery went well.
+    ko: 회복실에 계시고, 수술은 잘 끝났어요.
+    chunks:
+    - You're in
+    - the recovery room
+    - and your surgery
+    - went well
+    - .
+    words:
+    - w-recovery-room
+    - w-surgery
+    goal: 2
+  - en: Can you open your eyes for me?
+    ko: 눈을 떠 보시겠어요?
+    chunks:
+    - Can you open
+    - your eyes
+    - for me
+    - '?'
+    words:
+    - w-open
+    goal: 1
+  - en: You're safe — I'm right here with you.
+    ko: 안전해요 — 제가 바로 옆에 있어요.
+    chunks:
+    - You're safe
+    - — I'm right here
+    - with you
+    - .
+    words:
+    - w-safe
+    - w-here
+    goal: 2
+  - en: Can you hear my voice?
+    ko: 제 목소리 들리세요?
+    chunks:
+    - Can you
+    - hear
+    - my voice
+    - '?'
+    words:
+    - w-hear
+    - w-voice
+    goal: 1
+  - en: Squeeze my hand if you can.
+    ko: 할 수 있으면 제 손을 꽉 쥐어 보세요.
+    chunks:
+    - Squeeze
+    - my hand
+    - if you can
+    - .
+    words:
+    - w-squeeze
+    goal: 1
+  nuance:
+  - kind: slider
+    words:
+    - w-open
+    cue: 환자가 눈을 반쯤 뜨고 말을 걸기 시작했어요. 재촉할 일이 없어요.
+    scale:
+    - Could you open your eyes when you're ready?
+    - Can you open your eyes for me?
+    - Open your eyes. Open them now.
+    answerAt: 0
+    why: 이미 반응이 있는 환자에게는 여유를 주는 부탁으로 충분해요. 뒤로 갈수록 재촉과 명령에 가까워져요.
+    example: Could you open your eyes when you're ready?
+    exKo: 준비되시면 눈을 떠 보시겠어요?
+  - kind: context
+    words:
+    - w-recovery-room
+    word: recovery room
+    ko: 회복실
+    scenes:
+    - who: 환자에게
+      icon: me
+      en: You're in the recovery room. I'm your nurse.
+      ok: true
+    - who: 환자에게
+      icon: me
+      en: You've been transferred to the recovery room following emergence from general anesthesia.
+      ok: false
+      fix: Your surgery is finished. You're in the recovery room.
+    - who: 동료 간호사에게
+      icon: speech
+      en: He's in the recovery room, drowsy but waking to voice.
+      ok: true
+    why: recovery room은 누구에게나 쓸 수 있지만, 덜 깬 환자에게 긴 의학 표현을 붙이면 알아듣기 어려워요. 짧게 말해요.
+  - kind: swap
+    words:
+    - w-squeeze
+    who: 환자에게 · 지시 따르기 확인
+    icon: me
+    before:
+    - 'Can you '
+    - demonstrate your grip
+    - ' for me?'
+    options:
+    - squeeze my hand
+    - demonstrate your grip
+    - perform a motor command
+    answer: squeeze my hand
+    notes:
+      squeeze my hand: 덜 깬 환자도 바로 따라 할 수 있는 쉬운 말이에요.
+      demonstrate your grip: 평가자의 말투라 환자는 무엇을 하라는지 알기 어려워요.
+      perform a motor command: 차트나 동료끼리 쓸 말이에요.
+    ko: 제 손을 꽉 쥐어 보시겠어요?
+    why: 지시 따르기를 볼 때는 손을 쥐라는 식의 한 동작짜리 쉬운 말이 잘 통해요.
+- title: 기도 개방 확인
+  sentences:
+  - en: Let's confirm his airway is patent.
+    ko: 기도가 개방되어 있는지 확인해 봅시다.
+    chunks:
+    - Let's confirm
+    - his airway
+    - is patent
+    - .
+    words:
+    - w-confirm
+    - w-airway
+    - w-patent
+    goal: 1
+  - en: I hear clear, unobstructed breath sounds.
+    ko: 깨끗하고 막히지 않은 호흡음이 들려요.
+    chunks:
+    - I hear
+    - clear
+    - ', unobstructed'
+    - breath sounds
+    - .
+    words:
+    - w-hear
+    - w-clear
+    - w-unobstructed
+    - w-breathe
+    - w-sound
+    goal: 2
+  - en: Let's reposition his head to keep it open.
+    ko: 기도를 열어 두게 머리 자세를 바꿔 봅시다.
+    chunks:
+    - Let's reposition
+    - his head
+    - to keep it
+    - open
+    - .
+    words:
+    - w-reposition
+    - w-keep
+    goal: 1
+  - en: Breath sounds are equal on both sides.
+    ko: 양쪽 호흡음이 동일해요.
+    chunks:
+    - Breath sounds
+    - are equal
+    - on both sides
+    - .
+    words:
+    - w-breathe
+    - w-sound
+    - w-equal
+    goal: 2
+  - en: Let's watch him closely for the next few minutes.
+    ko: 앞으로 몇 분간 면밀히 지켜봅시다.
+    chunks:
+    - Let's watch him
+    - closely
+    - for the next
+    - few minutes
+    - .
+    words:
+    - w-watch
+    - w-close
+    goal: 2
+  nuance:
+  - kind: pair
+    words:
+    - w-reposition
+    pairs:
+    - - listen to
+      - both lungs
+    - - reposition
+      - his head
+    - - for the next
+      - few minutes
+    decoys:
+    - patent on
+    why: listen to는 청진 대상(both lungs), reposition은 자세를 바꿀 부위(his head), for the next는 앞으로의 시간을 여는 말이에요.
+  - kind: context
+    words:
+    - w-patent
+    - w-airway
+    word: patent
+    ko: 개방된
+    scenes:
+    - who: 동료 간호사에게
+      icon: speech
+      en: Airway's patent — I just checked.
+      ok: true
+    - who: 차트 기록
+      icon: pencil
+      en: Airway patent, breath sounds clear bilaterally.
+      ok: true
+    - who: 보호자에게
+      icon: me
+      en: Your husband's airway is patent.
+      ok: false
+      fix: He's breathing on his own, and his airway is open. We're watching him closely.
+    why: patent는 의료진끼리는 정확한 말이지만, 가족은 '특허'로 떠올리거나 못 알아들을 수 있어요. 가족에게는 open이라고 해요.
+  - kind: swap
+    words:
+    - w-equal
+    - w-clear
+    who: 동료에게 · 청진 결과
+    icon: speech
+    before:
+    - 'Breath sounds '
+    - are fine I guess
+    - .
+    options:
+    - are fine I guess
+    - are clear and equal
+    - sound like nothing's wrong
+    answer: are clear and equal
+    notes:
+      are fine I guess: 추측처럼 들려서 확인했는지 알 수 없어요.
+      are clear and equal: 들은 것을 그대로 말해서 동료가 바로 판단에 쓸 수 있어요.
+      sound like nothing's wrong: 무엇을 들었는지 빠지고 결론만 남아요.
+    ko: 호흡음이 깨끗하고 양쪽이 같아요.
+    why: 청진 결과는 '괜찮다'보다 들은 성질(clear, equal)로 전해요.
+- title: 산소 투여
+  sentences:
+  - en: I'm giving you some oxygen to help you breathe easier.
+    ko: 숨쉬기 편하시라고 산소를 좀 드릴게요.
+    chunks:
+    - I'm giving you
+    - some oxygen
+    - to help you
+    - breathe easier
+    - .
+    words:
+    - w-give
+    - w-oxygen
+    - w-help
+    - w-breathe
+    - w-easy
+    goal: 1
+  - en: Take slow, deep breaths for me.
+    ko: 천천히 깊게 숨을 쉬어 보세요.
+    chunks:
+    - Take slow
+    - ', deep breaths'
+    - for me
+    - .
+    words:
+    - w-slow
+    - w-deep
+    - w-breathe
+    goal: 2
+  - en: Your breathing is doing just fine.
+    ko: 호흡은 아주 잘 하고 계세요.
+    chunks:
+    - Your breathing
+    - is doing
+    - just fine
+    - .
+    words:
+    - w-breathe
+    - w-fine
+    goal: 2
+  - en: This mask will give you extra oxygen.
+    ko: 이 마스크가 산소를 더 드릴 거예요.
+    chunks:
+    - This mask
+    - will give you
+    - extra oxygen
+    - .
+    words:
+    - w-mask
+    - w-give
+    - w-oxygen
+    goal: 1
+  - en: Let me know if you feel short of breath.
+    ko: 숨이 차게 느껴지면 알려 주세요.
+    chunks:
+    - Let me
+    - know
+    - if you feel
+    - short of breath
+    - .
+    words:
+    - w-feel
+    - w-breathe
+    goal: 2
+  nuance:
+  - kind: slider
+    words:
+    - w-breathe
+    cue: 숨이 다 안 쉬어진다며 불안해하는 환자에게, 지금 해 달라고 분명하면서도 차분하게 말해요.
+    scale:
+    - You could breathe a bit deeper if you like.
+    - Take slow, deep breaths for me.
+    - Big breath! Come on, breathe!
+    answerAt: 1
+    why: 첫 문장은 해도 되고 안 해도 되는 것처럼 들리고, 마지막은 다급해서 불안을 키워요. 가운데가 분명하고 차분해요.
+    example: Take slow, deep breaths for me.
+    exKo: 천천히 깊게 숨을 쉬어 보세요.
+  - kind: context
+    words:
+    - w-oxygen
+    word: oxygen
+    ko: 산소
+    scenes:
+    - who: 환자에게
+      icon: me
+      en: Supplemental oxygen is being initiated for desaturation.
+      ok: false
+      fix: I'm putting some oxygen on you to help you breathe.
+    - who: 동료 간호사에게
+      icon: speech
+      en: She's on oxygen by mask now.
+      ok: true
+    - who: 환자에게
+      icon: me
+      en: This mask gives you extra oxygen. Keep it on for me.
+      ok: true
+    why: 첫 장면은 차트 문장 같아서 숨이 찬 환자에게 더 겁을 줄 수 있어요. 무엇을 왜 하는지 쉬운 말로 해요.
+  - kind: swap
+    words:
+    - w-oxygen
+    who: 환자에게 · 숨이 안 쉬어진다는 호소
+    icon: me
+    before:
+    - 'I hear you. '
+    - Try not to think about it
+    - .
+    options:
+    - Try not to think about it
+    - Let's wait and see for now
+    - Let me check your oxygen
+    answer: Let me check your oxygen
+    notes:
+      Try not to think about it: 호소를 다른 데로 돌리려는 말이라 확인이 빠져요.
+      Let's wait and see for now: 숨이 차다는 호소를 지켜보기로 미뤄요.
+      Let me check your oxygen: 호소를 받고 바로 확인하겠다고 말해요.
+    ko: 말씀 들었어요. 산소 수치를 확인해 볼게요.
+    why: 숨이 차다는 호소에는 미루지 않고 사정해요.
+- title: 회복 활력 감시
+  sentences:
+  - en: Let's check her vitals every five minutes.
+    ko: 5분마다 활력징후를 확인합시다.
+    chunks:
+    - Let's check
+    - her vitals
+    - every five minutes
+    - .
+    words:
+    - w-check
+    - w-vital
+    goal: 1
+  - en: Her pressure and heart rate look stable.
+    ko: 혈압과 심박수가 안정적으로 보여요.
+    chunks:
+    - Her pressure
+    - and heart rate
+    - look stable
+    - .
+    words:
+    - w-pressure
+    - w-heart
+    - w-rate
+    - w-stable
+    goal: 1
+  - en: I'll flag any change right away.
+    ko: 변화가 있으면 바로 표시할게요.
+    chunks:
+    - I'll flag
+    - any change
+    - right away
+    - .
+    words:
+    - w-flag
+    - w-change
+    goal: 2
+  - en: We'll check her pressure again in five minutes.
+    ko: 5분 후에 혈압을 다시 확인할게요.
+    chunks:
+    - We'll check
+    - her pressure
+    - again
+    - in five minutes
+    - .
+    words:
+    - w-check
+    - w-pressure
+    goal: 1
+  - en: I'll let you know the moment anything changes.
+    ko: 무엇이든 바뀌는 순간 바로 알려 드릴게요.
+    chunks:
+    - I'll let you know
+    - the moment
+    - anything changes
+    - .
+    words:
+    - w-change
+    goal: 2
+  nuance:
+  - kind: slider
+    words:
+    - w-pressure
+    cue: 방금 잰 혈압이 뚝 떨어졌고 계속 내려가요. 동료의 손이 당장 필요해요.
+    scale:
+    - Her pressure might be a little different.
+    - Her pressure is a bit lower than the last reading.
+    - Her pressure is dropping fast — I need you now.
+    answerAt: 2
+    why: 급한 정도에 맞춰 '얼마나 변했는지'와 '무엇이 필요한지'를 함께 말해요. 급할 때 에두르면 동료가 늦게 움직여요.
+    example: Her pressure is dropping fast — I need you now.
+    exKo: 혈압이 빠르게 떨어지고 있어요 — 지금 도와주세요.
+  - kind: context
+    words:
+    - w-stable
+    word: stable
+    ko: 안정된
+    scenes:
+    - who: 동료 간호사에게
+      icon: speech
+      en: Her vitals have been stable since she arrived.
+      ok: true
+    - who: 차트 기록
+      icon: pencil
+      en: Hemodynamically stable on reassessment.
+      ok: true
+    - who: 보호자에게
+      icon: me
+      en: She is hemodynamically stable.
+      ok: false
+      fix: Her blood pressure and heart rate are steady right now. We're still watching her closely.
+    why: hemodynamically stable은 의료진끼리의 말이에요. 가족에게는 무엇이 안정적인지 풀어 말해요.
+  - kind: swap
+    words:
+    - w-change
+    who: 동료에게 · 보고 약속
+    icon: speech
+    before:
+    - 'I''ll '
+    - tell you at some point
+    - ' if anything changes.'
+    options:
+    - let you know right away
+    - tell you at some point
+    - mention it at shift change
+    answer: let you know right away
+    notes:
+      let you know right away: 변화를 미루지 않고 알리겠다는 말이라 동료가 믿고 맡길 수 있어요.
+      tell you at some point: 언제 알릴지 흐려요.
+      mention it at shift change: 교대 때까지 미루겠다는 말이 돼요.
+    ko: 바뀌는 게 있으면 바로 알려 드릴게요.
+    why: 활력 변화는 본 때 바로 알리는 말로 약속해요.
+- title: 통증·오심 초기 사정
+  sentences:
+  - en: On a scale of zero to ten, how bad is your pain?
+    ko: 0부터 10까지 중에 통증이 얼마나 심하세요?
+    chunks:
+    - On a scale
+    - of zero to ten
+    - ', how bad'
+    - is your pain
+    - '?'
+    words:
+    - w-scale
+    - w-pain
+    goal: 1
+  - en: I can give you something for the nausea right now.
+    ko: 메스꺼움에 지금 바로 약을 드릴 수 있어요.
+    chunks:
+    - I can give you
+    - something
+    - for the nausea
+    - right now
+    - .
+    words:
+    - w-give
+    - w-nausea
+    goal: 1
+  - en: Let me know if it gets worse and I'll help.
+    ko: 더 심해지면 알려 주세요, 도와드릴게요.
+    chunks:
+    - Let me
+    - know if it
+    - gets worse
+    - and I'll help
+    - .
+    words:
+    - w-help
+    goal: 2
+  - en: Can you point to where it hurts most?
+    ko: 어디가 가장 아픈지 짚어 주시겠어요?
+    chunks:
+    - Can you point
+    - to where
+    - it hurts most
+    - '?'
+    words:
+    - w-hurt
+    - w-point
+    goal: 1
+  - en: I'll get you medicine for the nausea now.
+    ko: 메스꺼움에 지금 약을 갖다 드릴게요.
+    chunks:
+    - I'll get you
+    - medicine
+    - for the nausea
+    - now
+    - .
+    words:
+    - w-medicine
+    - w-nausea
+    goal: 2
+  nuance:
+  - kind: pair
+    words:
+    - w-point
+    - w-scale
+    pairs:
+    - - point to
+      - the sore spot
+    - - on a scale of
+      - zero to ten
+    - - I might
+      - be sick
+    decoys:
+    - the nausea up
+    why: point to는 아픈 곳을 가리키는 말, on a scale of는 숫자 범위를 여는 말, be sick은 여기서 '토하다'예요.
+  - kind: context
+    words:
+    - w-nausea
+    word: nausea
+    ko: 메스꺼움
+    scenes:
+    - who: 환자에게
+      icon: me
+      en: Are you experiencing postoperative nausea and emesis?
+      ok: false
+      fix: Do you feel sick to your stomach?
+    - who: 동료 간호사에게
+      icon: speech
+      en: She's reporting nausea and a lot of pain.
+      ok: true
+    - who: 차트 기록
+      icon: pencil
+      en: Pt c/o pain and nausea on arrival.
+      ok: true
+    why: emesis 같은 말이 겹치면 아프고 덜 깬 환자는 무엇을 묻는지 놓쳐요. 환자에게는 feel sick이 쉬워요.
+  - kind: swap
+    words:
+    - w-point
+    - w-pain
+    - w-hurt
+    who: 환자에게 · 통증 위치 사정
+    icon: me
+    before:
+    - 'Can you '
+    - localize the pain
+    - '?'
+    options:
+    - localize the pain
+    - point to where it hurts
+    - describe the etiology
+    answer: point to where it hurts
+    notes:
+      localize the pain: 의료진의 말이라 환자가 못 알아들을 수 있어요.
+      point to where it hurts: 손으로 바로 할 수 있는 쉬운 부탁이에요.
+      describe the etiology: 원인을 설명하라는 말이라 환자에게 물을 것이 아니에요.
+    ko: 어디가 아픈지 짚어 주시겠어요?
+    why: 덜 깬 환자에게는 말보다 손으로 짚게 하는 부탁이 쉬워요.
+- title: 지남력 확인
+  sentences:
+  - en: Your surgery is all done and it went well.
+    ko: 수술은 다 끝났고 잘 되었어요.
+    chunks:
+    - Your surgery
+    - is all done
+    - and it
+    - went well
+    - .
+    words:
+    - w-surgery
+    - w-done
+    goal: 1
+  - en: You're in the recovery room — it's Thursday afternoon.
+    ko: 회복실에 계시고, 지금은 목요일 오후예요.
+    chunks:
+    - You're in
+    - the recovery room
+    - — it's Thursday
+    - afternoon
+    - .
+    words:
+    - w-recovery-room
+    goal: 1
+  - en: It's normal to feel foggy as the anesthesia wears off.
+    ko: 마취가 풀리면서 몽롱한 건 정상이에요.
+    chunks:
+    - It's normal
+    - to feel foggy
+    - as the anesthesia
+    - wears off
+    - .
+    words:
+    - w-normal
+    - w-feel
+    - w-foggy
+    - w-anesthesia
+    - w-wear-off
+    goal: 2
+  - en: It's normal to feel confused right after surgery.
+    ko: 수술 직후에 혼란스러운 건 정상이에요.
+    chunks:
+    - It's normal
+    - to feel confused
+    - right after
+    - surgery
+    - .
+    words:
+    - w-normal
+    - w-feel
+    - w-confused
+    - w-surgery
+    goal: 2
+  - en: I'll remind you where you are as often as you need.
+    ko: 필요하신 만큼 자주 어디 계신지 알려 드릴게요.
+    chunks:
+    - I'll remind you
+    - where you are
+    - as often as
+    - you need
+    - .
+    words:
+    - w-remind
+    goal: 2
+  nuance:
+  - kind: slider
+    words:
+    - w-surgery
+    - w-done
+    cue: 「수술 했어요?」를 세 번째 묻는 어르신. 짜증 없이 다시 알려 드려야 해요.
+    scale:
+    - Sure, I'll tell you again — your surgery is done.
+    - I told you, your surgery is done.
+    - Stop asking me. It's done.
+    answerAt: 0
+    why: 마취에서 깨는 동안 같은 질문을 되풀이할 수 있어요. 처음처럼 다시 알려 주는 말이 가장 부드럽고, 뒤로 갈수록 핀잔이 돼요.
+    example: Sure, I'll tell you again — your surgery is done.
+    exKo: 그럼요, 다시 말씀드릴게요 — 수술은 끝났어요.
+  - kind: context
+    words:
+    - w-confused
+    word: confused
+    ko: 혼란스러운
+    scenes:
+    - who: 동료 간호사에게
+      icon: speech
+      en: He's still a bit confused about where he is.
+      ok: true
+    - who: 보호자에게
+      icon: me
+      en: He's acutely confused and disoriented to place and time.
+      ok: false
+      fix: He's still a little confused about where he is. We keep reminding him, and we're watching him.
+    - who: 차트 기록
+      icon: pencil
+      en: Pt confused on arrival; reoriented to place.
+      ok: true
+    why: disoriented to place and time은 사정 기록의 말이라 가족에게는 심각하게만 들려요. 가족에게는 일상어로 말하고 지켜보고 있다고 덧붙여요.
+  - kind: swap
+    words:
+    - w-surgery
+    who: 환자에게 · 재지남
+    icon: me
+    before:
+    - 'You''re '
+    - emerging from general anesthesia
+    - ', so I''ll help you get your bearings.'
+    options:
+    - emerging from general anesthesia
+    - in a post-anesthetic state
+    - still waking up from surgery
+    answer: still waking up from surgery
+    notes:
+      emerging from general anesthesia: 임상 용어라 덜 깬 환자에게는 어려워요.
+      in a post-anesthetic state: 차트 말투라 무슨 상태인지 와닿지 않아요.
+      still waking up from surgery: 지금 상태를 쉬운 말로 알려 줘요.
+    ko: 수술 뒤 아직 깨어나는 중이시니, 정신 차리시게 도와드릴게요.
+    why: 환자에게는 emergence 대신 waking up이라고 해요.
+- title: 호흡 억제 감시
+  sentences:
+  - en: His respiratory rate is dropping — now eight.
+    ko: 호흡수가 떨어지고 있어요 — 지금 여덟이에요.
+    chunks:
+    - His respiratory rate
+    - is dropping
+    - — now eight
+    - .
+    words:
+    - w-respiratory
+    - w-rate
+    - w-drop
+    - w-eight
+    goal: 1
+  - en: Let's stimulate him and encourage deep breaths.
+    ko: 자극을 주고 깊게 숨쉬도록 격려합시다.
+    chunks:
+    - Let's stimulate him
+    - and encourage
+    - deep breaths
+    - .
+    words:
+    - w-stimulate
+    - w-encourage
+    - w-deep
+    - w-breathe
+    goal: 2
+  - en: I'll have naloxone ready if it worsens.
+    ko: 악화되면 대비해 날록손을 준비해 둘게요.
+    chunks:
+    - I'll have naloxone
+    - ready
+    - if it worsens
+    - .
+    words:
+    - w-naloxone
+    - w-ready
+    - w-worsen
+    goal: 2
+  - en: Let's give him a moment and reassess his breathing.
+    ko: 잠시 지켜본 뒤 호흡을 다시 사정합시다.
+    chunks:
+    - Let's give him
+    - a moment
+    - and reassess
+    - his breathing
+    - .
+    words:
+    - w-give
+    - w-breathe
+    goal: 1
+  - en: Call me right away if his rate drops below eight.
+    ko: 수치가 여덟 아래로 떨어지면 바로 불러 주세요.
+    chunks:
+    - Call me right away
+    - if his rate
+    - drops below
+    - eight
+    - .
+    words:
+    - w-rate
+    - w-drop
+    - w-eight
+    goal: 2
+  nuance:
+  - kind: slider
+    words:
+    - w-breathe
+    cue: 숨이 느리고 얕아졌지만 아직 스스로 쉬고 있어요. 곁의 동료에게 함께 보자고 해요.
+    scale:
+    - His breathing seems a bit quiet, maybe.
+    - His breathing is slow and shallow — look at him.
+    - He's not breathing — bag him, call a code!
+    answerAt: 1
+    why: 본 것(느림·얕음)을 말하고 봐 달라고 해야 상황에 맞아요. 첫 말은 흐리고, 마지막은 숨이 멎었을 때의 말이에요.
+    example: His breathing is slow and shallow — look at him.
+    exKo: 숨이 느리고 얕아요 — 좀 보세요.
+  - kind: context
+    words:
+    - w-respiratory
+    word: respiratory
+    ko: 호흡의
+    scenes:
+    - who: 보호자에게
+      icon: me
+      en: He has opioid-induced respiratory depression.
+      ok: false
+      fix: His breathing has slowed down. We're waking him up, watching closely, and calling the anesthesia team.
+    - who: 동료 간호사에게
+      icon: speech
+      en: His respiratory rate has slowed since arrival.
+      ok: true
+    - who: 차트 기록
+      icon: pencil
+      en: Respiratory rate decreasing; pt stimulated.
+      ok: true
+    why: respiratory depression은 가족에게 '우울증'처럼 들리거나 뜻이 안 닿을 수 있어요. 숨이 느려졌다고 말하고 무엇을 하는지 알려요.
+  - kind: swap
+    words:
+    - w-breathe
+    who: 마취과에 전화 · 상태 보고
+    icon: speech
+    before:
+    - 'His breathing is slow — '
+    - maybe swing by later
+    - '?'
+    options:
+    - can you come now
+    - maybe swing by later
+    - do you want a note
+    answer: can you come now
+    notes:
+      can you come now: 급한 정도와 필요한 것이 분명해요.
+      maybe swing by later: 급한 일이 아닌 것처럼 들려요.
+      do you want a note: 직접 와서 보라는 요청이 빠져요.
+    ko: 환자 호흡이 느려요 — 지금 와 주실 수 있어요?
+    why: 호흡이 느려졌을 때는 와 달라는 요청을 분명하게 말해요.
+- title: 잔류 근이완 감시
+  sentences:
+  - en: Her grip strength is weak and head lift is poor.
+    ko: 쥐는 힘이 약하고 머리 들기도 좋지 않아요.
+    chunks:
+    - Her grip strength
+    - is weak
+    - and head lift
+    - is poor
+    - .
+    words:
+    - w-grip
+    - w-strength
+    - w-weak
+    - w-lift
+    - w-poor
+    goal: 2
+  - en: This may be residual neuromuscular blockade.
+    ko: 잔류 신경근 차단일 수 있어요.
+    chunks:
+    - This may be
+    - residual neuromuscular
+    - blockade
+    - .
+    words:
+    - w-residual
+    - w-neuromuscular
+    - w-blockade
+    goal: 1
+  - en: Let's notify anesthesia and monitor her closely.
+    ko: 마취팀에 알리고 면밀히 관찰합시다.
+    chunks:
+    - Let's notify anesthesia
+    - and monitor her
+    - closely
+    - .
+    words:
+    - w-notify
+    - w-anesthesia
+    - w-monitor
+    - w-close
+    goal: 2
+  - en: Can you squeeze my hand and lift your head for me?
+    ko: 제 손을 쥐고 머리를 들어 보시겠어요?
+    chunks:
+    - Can you squeeze
+    - my hand
+    - and lift
+    - your head
+    - for me
+    - '?'
+    words:
+    - w-squeeze
+    - w-lift
+    goal: 1
+  - en: I'll keep monitoring her strength until it returns.
+    ko: 힘이 돌아올 때까지 계속 관찰할게요.
+    chunks:
+    - I'll keep monitoring
+    - her strength
+    - until it returns
+    - .
+    words:
+    - w-monitor
+    - w-strength
+    goal: 1
+  nuance:
+  - kind: slider
+    words:
+    - w-grip
+    - w-lift
+    cue: 지시에 따라 손을 쥐려 하지만 힘이 거의 안 들어가고 베개에서 머리를 못 뗍니다.
+    scale:
+    - Her grip is strong and her head stays up.
+    - Her grip is a little weaker than before.
+    - Her grip is barely there and she can't lift her head.
+    answerAt: 2
+    why: 본 것을 정도에 맞게 말해요. 쥐는 힘과 머리 들기를 함께 말하면 근력 상태가 분명해져요.
+    example: Her grip is barely there and she can't lift her head.
+    exKo: 손에 힘이 거의 없고 머리를 못 들어요.
+  - kind: context
+    words:
+    - w-weak
+    word: weak
+    ko: 약한
+    scenes:
+    - who: 환자에게
+      icon: me
+      en: Your hand still feels weak. Squeeze as hard as you can.
+      ok: true
+    - who: 환자에게
+      icon: me
+      en: You're weak due to residual neuromuscular blockade.
+      ok: false
+      fix: Your muscles are still weak. We're watching you, and I'm letting the anesthesia team know.
+    - who: 동료 간호사에게
+      icon: speech
+      en: Her grip feels weaker on this check.
+      ok: true
+    why: 덜 깬 채 힘이 안 들어가는 환자에게 전문어로 원인을 말하면 겁만 커져요. 확인 전 원인을 단정하지 말고 지켜보고 알린다고 말해요.
+  - kind: swap
+    words:
+    - w-blockade
+    who: 동료에게 · 걱정 전하기
+    icon: speech
+    before:
+    - 'She can''t lift her head. '
+    - It's probably nothing
+    - .
+    options:
+    - It's probably nothing
+    - I'm worried the block hasn't worn off
+    - She just wants to sleep
+    answer: I'm worried the block hasn't worn off
+    notes:
+      It's probably nothing: 근거 없이 안심해서 확인이 늦어져요.
+      I'm worried the block hasn't worn off: 본 것 다음에 걱정을 I'm worried로 이어 원인을 단정하지 않아요.
+      She just wants to sleep: 힘 빠짐을 잠 탓으로 돌려요.
+    ko: 머리를 못 들어요. 근이완이 덜 풀렸을까 걱정돼요.
+    why: 원인은 단정하지 않고 걱정으로 전해요.
+- title: shivering 대응
+  sentences:
+  - en: I'm bringing you warm blankets right now.
+    ko: 지금 바로 따뜻한 담요를 갖다 드릴게요.
+    chunks:
+    - I'm bringing you
+    - warm blankets
+    - right now
+    - .
+    words:
+    - w-bring
+    - w-warm
+    - w-blanket
+    goal: 1
+  - en: The shivering is common as you wake up.
+    ko: 깨어나면서 떨리는 건 흔한 일이에요.
+    chunks:
+    - The shivering
+    - is common
+    - as you
+    - wake up
+    - .
+    words:
+    - w-shiver
+    - w-common
+    - w-wake
+    goal: 2
+  - en: I can give you medication to help it settle.
+    ko: 가라앉게 도와줄 약을 드릴 수 있어요.
+    chunks:
+    - I can give you
+    - medication
+    - to help it
+    - settle
+    - .
+    words:
+    - w-give
+    - w-medication
+    - w-help
+    - w-settle
+    goal: 1
+  - en: I know it's uncomfortable, but the shivering will pass.
+    ko: 불편하신 거 알아요, 하지만 떨림은 지나갈 거예요.
+    chunks:
+    - I know
+    - it's uncomfortable
+    - ', but the shivering'
+    - will pass
+    - .
+    words:
+    - w-shiver
+    goal: 2
+  - en: Let's warm you up and check your temperature.
+    ko: 몸을 데우고 체온을 확인합시다.
+    chunks:
+    - Let's warm you up
+    - and check
+    - your temperature
+    - .
+    words:
+    - w-warm
+    - w-check
+    - w-temperature
+    goal: 1
+  nuance:
+  - kind: pair
+    words:
+    - w-bring
+    - w-warm
+    - w-temperature
+    pairs:
+    - - check
+      - your temperature
+    - - bring you
+      - a warm blanket
+    - - as you
+      - wake up
+    decoys:
+    - with shiver
+    why: check는 재 보는 대상(temperature), bring you는 가져다줄 물건, as you … 는 '깨어나면서'라는 때를 나타내요.
+  - kind: context
+    words:
+    - w-warm
+    word: warm
+    ko: 따뜻한
+    scenes:
+    - who: 환자에게
+      icon: me
+      en: Here's a warm blanket. Let's get you warm.
+      ok: true
+    - who: 동료 간호사에게
+      icon: speech
+      en: She's shivering, so I'm getting her warm.
+      ok: true
+    - who: 환자에게
+      icon: me
+      en: We're initiating active warming for perioperative hypothermia.
+      ok: false
+      fix: I'm going to warm you up with a heated blanket.
+    why: 떨고 있는 환자에게 warming·hypothermia 같은 말은 낯설어요. 무엇을 해 주는지 쉬운 말로 해요.
+  - kind: swap
+    words:
+    - w-shiver
+    - w-warm
+    who: 환자에게 · 떨림 대응
+    icon: me
+    before:
+    - 'You''re '
+    - exhibiting rigors
+    - .
+    options:
+    - exhibiting rigors
+    - thermally dysregulated
+    - shivering, so I'll warm you up
+    answer: shivering, so I'll warm you up
+    notes:
+      exhibiting rigors: 의료진 말이라 환자가 못 알아들어요.
+      thermally dysregulated: 체온 조절 설명이라 겁이 날 수 있어요.
+      shivering, so I'll warm you up: 보이는 것을 말하고 바로 도울 일을 말해요.
+    ko: 떨고 계시네요, 따뜻하게 해 드릴게요.
+    why: 환자에게는 rigors보다 shivering이 쉽고, 해 줄 일을 붙이면 안심이 돼요.
+- title: 기도 폐쇄 조기 인지
+  sentences:
+  - en: I hear snoring — his airway is partially obstructed.
+    ko: 코골이가 들려요 — 기도가 부분적으로 막혔어요.
+    chunks:
+    - I hear snoring
+    - — his airway
+    - is partially
+    - obstructed
+    - .
+    words:
+    - w-hear
+    - w-snore
+    - w-airway
+    - w-partial
+    - w-obstruct
+    goal: 1
+  - en: Let's do a jaw thrust and reposition his head.
+    ko: 턱을 밀어 올리고 머리 자세를 바꿔 봅시다.
+    chunks:
+    - Let's do
+    - a jaw thrust
+    - and reposition
+    - his head
+    - .
+    words:
+    - w-jaw
+    - w-thrust
+    - w-reposition
+    goal: 2
+  - en: Get an oral airway ready if needed.
+    ko: 필요하면 구강 기도기를 준비해 주세요.
+    chunks:
+    - Get an oral airway
+    - ready
+    - if needed
+    - .
+    words:
+    - w-oral
+    - w-airway
+    - w-ready
+    - w-need
+    goal: 2
+  - en: I can hear him snoring from the doorway.
+    ko: 문가에서도 코고는 소리가 들려요.
+    chunks:
+    - I can hear him
+    - snoring
+    - from the doorway
+    - .
+    words:
+    - w-hear
+    - w-snore
+    goal: 1
+  - en: Let's call for help if the obstruction doesn't clear.
+    ko: 폐쇄가 풀리지 않으면 도움을 요청합시다.
+    chunks:
+    - Let's call
+    - for help
+    - if the obstruction
+    - doesn't clear
+    - .
+    words:
+    - w-call
+    - w-help
+    - w-obstruction
+    goal: 2
+  nuance:
+  - kind: slider
+    words:
+    - w-snore
+    - w-airway
+    cue: 환자가 드르렁거리며 숨 쉬고 있고 가슴은 오르내려요.
+    scale:
+    - He's breathing quietly and evenly.
+    - There's some snoring, so I'm opening his airway.
+    - I can't move any air at all!
+    answerAt: 1
+    why: 코골이 같은 소리는 기도가 일부 막혔을 때 날 수 있어요. 공기가 전혀 안 통하면 소리가 없을 수 있어 훨씬 급해요.
+    example: There's some snoring, so I'm opening his airway.
+    exKo: 코골이가 있어서 기도를 열고 있어요.
+  - kind: context
+    words:
+    - w-snore
+    word: snoring
+    ko: 코골이
+    scenes:
+    - who: 보호자에게
+      icon: me
+      en: He's snoring because his airway is a bit blocked. We're repositioning him now.
+      ok: true
+    - who: 동료 간호사에게
+      icon: speech
+      en: His airway, the passage he breathes through, is partly blocked, and that's causing the snoring noise.
+      ok: false
+      fix: He's snoring — help me with a jaw thrust.
+    - who: 차트 기록
+      icon: pencil
+      en: Snoring respirations noted; head repositioned.
+      ok: true
+    why: 같은 풀이가 보호자에게는 친절하지만, 급한 순간의 동료에게는 길고 늦어요. 동료에게는 본 것과 할 일만 짧게 말해요.
+  - kind: swap
+    words:
+    - w-jaw
+    - w-thrust
+    who: 동료에게 · 기도 열기
+    icon: speech
+    before:
+    - 'Can you '
+    - do that jaw thingy
+    - ' while I reposition his head?'
+    options:
+    - do a jaw thrust
+    - do that jaw thingy
+    - open up his face
+    answer: do a jaw thrust
+    notes:
+      do a jaw thrust: 동작 이름이 정확해서 바로 알아들어요.
+      do that jaw thingy: 급할 때 흐린 말은 다시 묻게 만들어요.
+      open up his face: 무슨 동작인지 알 수 없는 말이에요.
+    ko: 제가 머리 자세를 바꾸는 동안 턱 밀어 올리기를 해 주실래요?
+    why: 동료끼리는 동작 이름(jaw thrust)으로 말해요.
+- title: 저산소 조기 감시
+  sentences:
+  - en: Her oxygen saturation is drifting down to 90.
+    ko: 산소포화도가 90까지 서서히 내려가고 있어요.
+    chunks:
+    - Her oxygen saturation
+    - is drifting down
+    - to 90
+    - .
+    words:
+    - w-oxygen
+    - w-saturation
+    - w-drift
+    goal: 1
+  - en: Let's increase her oxygen and stimulate her.
+    ko: 산소를 늘리고 자극을 줍시다.
+    chunks:
+    - Let's increase
+    - her oxygen
+    - and stimulate her
+    - .
+    words:
+    - w-increase
+    - w-oxygen
+    - w-stimulate
+    goal: 2
+  - en: Encourage deep breaths and watch the trend.
+    ko: 깊게 숨쉬도록 격려하고 추세를 지켜보세요.
+    chunks:
+    - Encourage deep breaths
+    - and watch
+    - the trend
+    - .
+    words:
+    - w-encourage
+    - w-deep
+    - w-breathe
+    - w-watch
+    - w-trend
+    goal: 2
+  - en: Her saturation was 96 just a few minutes ago.
+    ko: 몇 분 전만 해도 산소포화도가 96이었어요.
+    chunks:
+    - Her saturation
+    - was 96
+    - just a few
+    - minutes ago
+    - .
+    words:
+    - w-saturation
+    goal: 1
+  - en: Let's recheck the reading and stay close.
+    ko: 수치를 다시 확인하고 가까이 있읍시다.
+    chunks:
+    - Let's recheck
+    - the reading
+    - and stay close
+    - .
+    words:
+    - w-recheck
+    goal: 1
+  nuance:
+  - kind: slider
+    words:
+    - w-drift
+    cue: 수치가 딱 한 번 살짝 내려갔다가 곧 돌아왔고 환자 호흡과 피부색은 괜찮아 보여요. 지나간 일을 전해요.
+    scale:
+    - It dipped once and came right back.
+    - It's drifting down — please watch with me.
+    - It's falling fast — I need help now.
+    answerAt: 0
+    why: 본 추세에 맞는 세기로 말해요. 한 번 내려갔다 돌아온 것과 계속 내려가는 것은 다르게 전해요.
+    example: It dipped once and came right back.
+    exKo: 한 번 내려갔다가 바로 돌아왔어요.
+  - kind: context
+    words:
+    - w-oxygen
+    word: oxygen
+    ko: 산소
+    scenes:
+    - who: 환자에게
+      icon: me
+      en: Your oxygen is a bit low. Take a big breath for me.
+      ok: true
+    - who: 차트 기록
+      icon: pencil
+      en: Oxygen increased for downward saturation trend.
+      ok: true
+    - who: 동료 간호사에게
+      icon: speech
+      en: Her oxygen, the gas her body needs, is getting lower in her blood than we'd like.
+      ok: false
+      fix: Her sat's drifting down — help me get her oxygen up.
+    why: 동료에게 oxygen이 무엇인지까지 풀어 말하면 급한 내용이 뒤로 밀려요. 동료끼리는 sat과 방향을 바로 말해요.
+  - kind: swap
+    words:
+    - w-saturation
+    who: 동료에게 · 추세 보고
+    icon: speech
+    before:
+    - 'Her sat '
+    - looks kind of off
+    - .
+    options:
+    - looks kind of off
+    - has been falling since earlier
+    - is probably just the probe
+    answer: has been falling since earlier
+    notes:
+      looks kind of off: 어느 쪽으로 어떻게 이상한지 알 수 없어요.
+      has been falling since earlier: 방향과 비교 시점이 들어 있어 바로 쓸 수 있는 보고예요.
+      is probably just the probe: 확인 전에 기계 탓으로 돌려요.
+    ko: 산소포화도가 아까부터 계속 내려가고 있어요.
+    why: '''이상해요'' 대신 방향과 언제와 비교한 것인지를 말해요.'
+- title: 서맥·저혈압 관찰
+  sentences:
+  - en: His heart rate is down to 48 and pressure is low.
+    ko: 심박수가 48까지 떨어졌고 혈압도 낮아요.
+    chunks:
+    - His heart rate
+    - is down to 48
+    - and pressure
+    - is low
+    - .
+    words:
+    - w-heart
+    - w-rate
+    - w-pressure
+    - w-low
+    goal: 1
+  - en: Let's recheck and look for a cause.
+    ko: 다시 확인하고 원인을 찾아봅시다.
+    chunks:
+    - Let's recheck
+    - and look
+    - for a cause
+    - .
+    words:
+    - w-recheck
+    - w-cause
+    goal: 2
+  - en: I'll notify anesthesia if it doesn't improve.
+    ko: 나아지지 않으면 마취팀에 알릴게요.
+    chunks:
+    - I'll notify anesthesia
+    - if it doesn't
+    - improve
+    - .
+    words:
+    - w-notify
+    - w-anesthesia
+    - w-improve
+    goal: 2
+  - en: His pressure has been trending low for the last hour.
+    ko: 지난 한 시간 동안 혈압이 계속 낮았어요.
+    chunks:
+    - His pressure
+    - has been
+    - trending low
+    - for the last hour
+    - .
+    words:
+    - w-pressure
+    - w-low
+    goal: 1
+  - en: Let's find the cause before it gets worse.
+    ko: 더 나빠지기 전에 원인을 찾읍시다.
+    chunks:
+    - Let's find
+    - the cause
+    - before it gets worse
+    - .
+    words:
+    - w-find
+    - w-cause
+    goal: 2
+  nuance:
+  - kind: slider
+    words:
+    - w-pressure
+    - w-low
+    cue: 혈압이 낮고 불러도 겨우 눈을 뜹니다. 동료에게 본 그대로 전해요.
+    scale:
+    - His pressure is close to what it was earlier.
+    - His pressure is lower than it was earlier.
+    - His pressure is low and he's hard to rouse.
+    answerAt: 2
+    why: 수치의 변화에 환자 상태까지 붙이면 얼마나 급한지가 함께 전해져요.
+    example: His pressure is low and he's hard to rouse.
+    exKo: 혈압이 낮고 잘 깨지 않아요.
+  - kind: context
+    words:
+    - w-pressure
+    word: pressure
+    ko: 혈압
+    scenes:
+    - who: 환자에게
+      icon: me
+      en: Your pressure is soft and you're bradycardic.
+      ok: false
+      fix: Your blood pressure is a little low. I'm checking it again.
+    - who: 동료 간호사에게
+      icon: speech
+      en: His pressure has been low for a while.
+      ok: true
+    - who: 차트 기록
+      icon: pencil
+      en: Pressure trending low; anesthesia notified.
+      ok: true
+    why: soft, bradycardic은 의료진끼리의 말이에요. 환자에게는 blood pressure is low처럼 말하고 확인 중이라고 알려요.
+  - kind: swap
+    words:
+    - w-cause
+    who: 동료에게 · 저혈압 상의
+    icon: speech
+    before:
+    - 'His pressure is low, and '
+    - it's definitely the anesthetic
+    - .
+    options:
+    - it's definitely the anesthetic
+    - it's surely nothing serious
+    - I'm worried about the cause
+    answer: I'm worried about the cause
+    notes:
+      it's definitely the anesthetic: 원인을 확인하기 전에 단정해요.
+      it's surely nothing serious: 근거 없이 안심해서 원인 찾기가 늦어져요.
+      I'm worried about the cause: 본 것 다음에 걱정을 말해 함께 찾자는 뜻이 전해져요.
+    ko: 혈압이 낮아서 원인이 걱정돼요.
+    why: 원인은 단정하지 않고 걱정으로 이어요.
+- title: Aldrete 점수 평가
+  sentences:
+  - en: Let's calculate her Aldrete score together.
+    ko: 함께 Aldrete 점수를 계산해 봅시다.
+    chunks:
+    - Let's calculate
+    - her Aldrete score
+    - together
+    - .
+    words:
+    - w-calculate
+    - w-aldrete
+    - w-score
+    goal: 1
+  - en: She needs to meet discharge criteria first.
+    ko: 먼저 퇴실 기준을 충족해야 해요.
+    chunks:
+    - She needs
+    - to meet
+    - discharge criteria
+    - first
+    - .
+    words:
+    - w-need
+    - w-meet
+    - w-discharge
+    - w-criteria
+    goal: 2
+  - en: Let's document her activity, breathing, and circulation.
+    ko: 활동, 호흡, 순환을 기록합시다.
+    chunks:
+    - Let's document
+    - her activity
+    - ', breathing'
+    - ', and circulation'
+    - .
+    words:
+    - w-document
+    - w-activity
+    - w-breathe
+    - w-circulation
+    goal: 1
+  - en: Her Aldrete score meets discharge criteria today.
+    ko: 오늘 Aldrete 점수가 퇴실 기준을 충족해요.
+    chunks:
+    - Her Aldrete score
+    - meets discharge
+    - criteria today
+    - .
+    words:
+    - w-aldrete
+    - w-score
+    - w-meet
+    - w-discharge
+    - w-criteria
+    goal: 2
+  - en: Let's check her activity level together.
+    ko: 함께 활동 수준을 확인합시다.
+    chunks:
+    - Let's check
+    - her activity level
+    - together
+    - .
+    words:
+    - w-check
+    - w-activity
+    goal: 1
+  nuance:
+  - kind: pair
+    words:
+    - w-meet
+    - w-discharge
+    - w-criteria
+    pairs:
+    - - meet
+      - discharge criteria
+    - - move
+      - her arms and legs
+    - - take
+      - a deep breath
+    decoys:
+    - of circulation
+    why: meet는 기준을 '충족하다', move는 팔다리를 움직이는지, take는 숨을 쉬는 것과 붙어요.
+  - kind: context
+    words:
+    - w-discharge
+    - w-criteria
+    word: discharge
+    ko: 퇴실
+    scenes:
+    - who: 동료 간호사에게
+      icon: speech
+      en: She met discharge criteria on my last check.
+      ok: true
+    - who: 차트 기록
+      icon: pencil
+      en: Aldrete scored; discharge criteria reviewed.
+      ok: true
+    - who: 보호자에게
+      icon: me
+      en: She hasn't met PACU discharge criteria per Aldrete.
+      ok: false
+      fix: She isn't ready for discharge from the recovery room yet. We're still checking a few things.
+    why: Aldrete, criteria 같은 말은 가족에게 어려워요. 아직 나갈 준비가 덜 됐고 확인 중이라고 말해요.
+  - kind: swap
+    words:
+    - w-score
+    - w-criteria
+    who: 동료에게 · 퇴실 전 평가
+    icon: speech
+    before:
+    - 'Let''s '
+    - eyeball her and send her
+    - ' before we call the floor.'
+    options:
+    - score her against the criteria
+    - eyeball her and send her
+    - jump to the transfer form
+    answer: score her against the criteria
+    notes:
+      score her against the criteria: 정해진 기준으로 점수를 매긴 뒤 연락하자는 말이에요.
+      eyeball her and send her: 눈대중으로 보내자는 말이라 기준을 건너뛰어요.
+      jump to the transfer form: 평가 전에 서류부터 쓰자는 말이에요.
+    ko: 병동에 연락하기 전에 기준에 맞춰 점수를 매겨 봅시다.
+    why: 퇴실은 눈대중이 아니라 평가 기준과 오더·기관 절차에 따라 정해요.
+- title: 각성 흥분 관찰
+  sentences:
+  - en: You're safe — your surgery is over.
+    ko: 안전해요 — 수술은 끝났어요.
+    chunks:
+    - You're safe
+    - — your surgery
+    - is over
+    - .
+    words:
+    - w-safe
+    - w-surgery
+    - w-over
+    goal: 1
+  - en: I'm right here, let me help you settle.
+    ko: 제가 바로 여기 있어요, 진정하시게 도와드릴게요.
+    chunks:
+    - I'm right here
+    - ', let me'
+    - help you settle
+    - .
+    words:
+    - w-here
+    - w-help
+    - w-settle
+    goal: 2
+  - en: Try to relax and take a slow breath with me.
+    ko: 긴장을 풀고 저와 함께 천천히 숨을 쉬어 봐요.
+    chunks:
+    - Try to relax
+    - and take
+    - a slow breath
+    - with me
+    - .
+    words:
+    - w-try
+    - w-relax
+    - w-take
+    - w-slow
+    - w-breathe
+    goal: 2
+  - en: I know you're scared, but you're safe now.
+    ko: 무서우신 거 알아요, 하지만 이제 안전해요.
+    chunks:
+    - I know you're scared
+    - ', but you''re'
+    - safe now
+    - .
+    words:
+    - w-scared
+    - w-safe
+    goal: 1
+  - en: Let's take this one slow breath at a time.
+    ko: 천천히 한 호흡씩 해 봅시다.
+    chunks:
+    - Let's take
+    - this one
+    - slow breath
+    - at a time
+    - .
+    words:
+    - w-take
+    - w-slow
+    - w-breathe
+    goal: 2
+  nuance:
+  - kind: slider
+    words:
+    - w-try
+    - w-breathe
+    cue: 막 깨어 몸부림치는 청년에게 목소리를 낮추고 함께 하자고 해요.
+    scale:
+    - Try to take a slow breath with me.
+    - You have to calm down right now.
+    - Stop moving. Calm down now!
+    answerAt: 0
+    why: 흥분한 환자에게는 함께 해 보자는 부드러운 말이 덜 자극적이에요. 뒤로 갈수록 명령이 세져요.
+    example: Try to take a slow breath with me.
+    exKo: 저랑 천천히 숨 한 번 쉬어 봐요.
+  - kind: context
+    words:
+    - w-settle
+    word: settle
+    ko: 진정하다
+    scenes:
+    - who: 환자에게
+      icon: me
+      en: You're exhibiting emergence agitation and need to settle.
+      ok: false
+      fix: I'm right here. Let's help you settle.
+    - who: 동료 간호사에게
+      icon: speech
+      en: He's not settling — can you help me keep him safe?
+      ok: true
+    - who: 차트 기록
+      icon: pencil
+      en: Unable to settle on emergence; nurse at bedside.
+      ok: true
+    why: 몸부림치는 환자에게 진단명을 말해도 알아듣지 못해요. 곁에 있다고 말하고 함께 해 보자고 해요.
+  - kind: swap
+    words:
+    - w-here
+    - w-help
+    who: 환자에게 · 흥분 진정
+    icon: me
+    before:
+    - 'I know it''s a lot. '
+    - Lie still or else
+    - .
+    options:
+    - Lie still or else
+    - I'm right here to help you
+    - You need to behave now
+    answer: I'm right here to help you
+    notes:
+      Lie still or else: 으름장처럼 들려 흥분을 키워요.
+      I'm right here to help you: 곁에 있고 돕겠다는 말이라 덜 위협적이에요.
+      You need to behave now: 야단치는 말투라 흥분한 환자를 자극해요.
+    ko: 힘드시죠. 제가 바로 여기서 도와드릴게요.
+    why: 각성 흥분에는 원인(저산소·통증·방광 팽만 등)을 살피면서 곁에 있다고 말해요.
+- title: 각성 지연 회복
+  sentences:
+  - en: Her emergence is slower than we'd expect.
+    ko: 각성이 예상보다 느려요.
+    chunks:
+    - Her emergence
+    - is slower
+    - than we'd expect
+    - .
+    words:
+    - w-emergence
+    - w-slow
+    - w-expect
+    goal: 1
+  - en: Let's check for residual anesthetic or other causes.
+    ko: 잔류 마취제나 다른 원인이 있는지 확인합시다.
+    chunks:
+    - Let's check
+    - for residual anesthetic
+    - or other causes
+    - .
+    words:
+    - w-check
+    - w-residual
+    - w-anesthetic
+    - w-cause
+    goal: 2
+  - en: I'll keep stimulating her and watching closely.
+    ko: 계속 자극을 주고 면밀히 지켜볼게요.
+    chunks:
+    - I'll keep stimulating
+    - her
+    - and watching closely
+    - .
+    words:
+    - w-keep
+    - w-stimulate
+    - w-watch
+    - w-close
+    goal: 1
+  - en: Let's rule out low sugar or leftover anesthetic.
+    ko: 저혈당이나 남은 마취제를 배제해 봅시다.
+    chunks:
+    - Let's rule out
+    - low sugar
+    - or leftover anesthetic
+    - .
+    words:
+    - w-low
+    - w-sugar
+    - w-anesthetic
+    goal: 2
+  - en: I'll update the team if she doesn't wake soon.
+    ko: 곧 깨어나지 않으면 팀에 알릴게요.
+    chunks:
+    - I'll update
+    - the team
+    - if she doesn't
+    - wake soon
+    - .
+    words:
+    - w-update
+    - w-team
+    - w-wake
+    goal: 2
+  nuance:
+  - kind: slider
+    words:
+    - w-wake
+    cue: 이름을 불러서는 반응이 없고 어깨를 흔들면 잠깐 눈을 뜹니다.
+    scale:
+    - She wakes and answers when I call her.
+    - She only wakes when I shake her shoulder.
+    - She doesn't respond to voice or touch at all.
+    answerAt: 1
+    why: 어떤 자극에 어떻게 반응하는지를 말하면 각성 정도가 분명해져요. 가운데 말이 지금 본 모습이에요.
+    example: She only wakes when I shake her shoulder.
+    exKo: 어깨를 흔들어야만 깨요.
+  - kind: context
+    words:
+    - w-emergence
+    word: emergence
+    ko: 각성
+    scenes:
+    - who: 동료 간호사에게
+      icon: speech
+      en: Emergence is taking longer than usual for her.
+      ok: true
+    - who: 보호자에게
+      icon: me
+      en: Her emergence from anesthesia is delayed.
+      ok: false
+      fix: She's taking longer than usual to wake up. We're watching her and letting the anesthesia team know.
+    - who: 차트 기록
+      icon: pencil
+      en: Delayed emergence; anesthesia updated.
+      ok: true
+    why: emergence는 가족에게 '응급'처럼 들릴 수 있어요. 가족에게는 wake up으로 풀어 말해요.
+  - kind: swap
+    words:
+    - w-check
+    - w-sugar
+    who: 동료에게 · 다음 할 일
+    icon: speech
+    before:
+    - 'I''ll '
+    - wait it out quietly
+    - ' and watch her closely.'
+    options:
+    - wait it out quietly
+    - keep it to myself
+    - check her blood sugar
+    answer: check her blood sugar
+    notes:
+      wait it out quietly: 확인 없이 기다리기만 하는 말이에요.
+      keep it to myself: 알리지 않고 혼자 두면 도움이 늦어져요.
+      check her blood sugar: 원인 가운데 하나를 직접 확인하겠다는 말이에요.
+    ko: 혈당을 확인하고 면밀히 지켜볼게요.
+    why: 깨는 게 느릴 때는 기다리기만 하지 않고 확인할 것을 확인해요(오더·기관 지침에 따라).
+- title: 무호흡 발생
+  sentences:
+  - en: No respiratory effort — I'm starting bag-mask ventilation.
+    ko: 호흡 노력이 없어요 — 백마스크 환기를 시작할게요.
+    chunks:
+    - No respiratory effort
+    - — I'm starting
+    - bag-mask ventilation
+    - .
+    words:
+    - w-respiratory
+    - w-effort
+    - w-start
+    - w-bagmask
+    - w-ventilation
+    goal: 1
+  - en: Call anesthesia and get the airway cart.
+    ko: 마취팀을 부르고 기도 카트를 가져오세요.
+    chunks:
+    - Call anesthesia
+    - and get
+    - the airway cart
+    - .
+    words:
+    - w-call
+    - w-anesthesia
+    - w-airway
+    - w-cart
+    goal: 2
+  - en: Let's check for a reversible cause.
+    ko: 되돌릴 수 있는 원인이 있는지 확인합시다.
+    chunks:
+    - Let's check
+    - for a reversible
+    - cause
+    - .
+    words:
+    - w-check
+    - w-reversible
+    - w-cause
+    goal: 2
+  - en: She's not breathing — start bagging her now.
+    ko: 숨을 안 쉬어요 — 지금 백을 짜기 시작하세요.
+    chunks:
+    - She's not breathing
+    - — start bagging her
+    - now
+    - .
+    words:
+    - w-breathe
+    - w-start
+    goal: 1
+  - en: Someone call anesthesia and bring the code cart.
+    ko: 누군가 마취팀을 부르고 코드 카트를 가져오세요.
+    chunks:
+    - Someone call anesthesia
+    - and bring
+    - the code cart
+    - .
+    words:
+    - w-call
+    - w-anesthesia
+    - w-bring
+    - w-cart
+    - w-code
+    goal: 2
+  nuance:
+  - kind: pair
+    words:
+    - w-call
+    - w-bring
+    - w-cart
+    - w-code
+    - w-start
+    pairs:
+    - - someone call
+      - for help
+    - - bring
+      - the code cart
+    - - start
+      - bagging
+    decoys:
+    - to effort
+    why: for help는 누군가를 부를 때, bring은 물건을 가져올 때, start는 처치를 시작할 때 붙어요.
+  - kind: context
+    words:
+    - w-breathe
+    word: breathing
+    ko: 숨쉬기
+    scenes:
+    - who: 동료 간호사에게
+      icon: speech
+      en: She isn't breathing, which means no air is going in or out of her lungs right now.
+      ok: false
+      fix: She's not breathing — start bagging!
+    - who: 보호자에게
+      icon: me
+      en: She isn't breathing on her own right now, so we're breathing for her. We've called for help.
+      ok: true
+    - who: 차트 기록
+      icon: pencil
+      en: Not breathing; bag-mask ventilation started.
+      ok: true
+    why: 보호자에게는 풀어 말하는 게 맞지만, 동료는 not breathing만으로 바로 알아들어요. 위기에는 설명보다 할 일을 붙여요.
+  - kind: swap
+    words:
+    - w-bring
+    - w-cart
+    - w-code
+    who: 동료에게 · 위기 분담
+    icon: speech
+    before:
+    - ''
+    - Maybe someone could get
+    - ' the code cart — now!'
+    options:
+    - Jin, bring
+    - Maybe someone could get
+    - Maybe we should find
+    answer: Jin, bring
+    notes:
+      Jin, bring: 이름을 불러 맡기면 누가 할지 분명해요.
+      Maybe someone could get: maybe가 붙으면 안 해도 되는 말처럼 들려요.
+      Maybe we should find: 요청이 아니라 의논처럼 들려요.
+    ko: 진 선생님, 응급 카트 가져오세요 — 지금요!
+    why: 위기에는 한 사람을 지목해 분명하게 맡겨요.
+- title: 후두경련 재발
+  sentences:
+  - en: She's in laryngospasm — apply positive pressure now.
+    ko: 후두경련이에요 — 지금 양압을 적용하세요.
+    chunks:
+    - She's in laryngospasm
+    - — apply positive
+    - pressure now
+    - .
+    words:
+    - w-laryngospasm
+    - w-apply
+    - w-positive
+    goal: 1
+  - en: Call anesthesia and prep for medication.
+    ko: 마취팀을 부르고 투약을 준비하세요.
+    chunks:
+    - Call anesthesia
+    - and prep
+    - for medication
+    - .
+    words:
+    - w-call
+    - w-anesthesia
+    - w-prep
+    - w-medication
+    goal: 2
+  - en: Perform a jaw thrust and get the airway open.
+    ko: 턱을 밀어 올리고 기도를 여세요.
+    chunks:
+    - Perform a jaw
+    - thrust
+    - and get
+    - the airway open
+    - .
+    words:
+    - w-perform
+    - w-jaw
+    - w-thrust
+    - w-airway
+    goal: 2
+  - en: I can't move air — let's apply positive pressure.
+    ko: 공기가 안 통해요 — 양압을 적용합시다.
+    chunks:
+    - I can't move
+    - air
+    - — let's apply
+    - positive pressure
+    - .
+    words:
+    - w-apply
+    - w-positive
+    goal: 1
+  - en: Let's call the team and get ready for medication.
+    ko: 팀을 부르고 투약을 준비합시다.
+    chunks:
+    - Let's call
+    - the team
+    - and get ready
+    - for medication
+    - .
+    words:
+    - w-call
+    - w-team
+    - w-ready
+    - w-medication
+    goal: 2
+  nuance:
+  - kind: slider
+    words:
+    - w-airway
+    cue: 백을 짜도 가슴이 전혀 올라오지 않아요. 도움이 당장 필요해요.
+    scale:
+    - She sounds a little hoarse.
+    - I hear a high-pitched sound when she breathes in.
+    - I can't move any air — I need help now!
+    answerAt: 2
+    why: 높은 소리가 나면 일부 막힘일 수 있지만, 공기가 전혀 안 통하면 소리도 사라질 수 있어 가장 급해요.
+    example: I can't move any air — I need help now!
+    exKo: 공기가 전혀 안 통해요 — 지금 도움이 필요해요!
+  - kind: context
+    words:
+    - w-laryngospasm
+    word: laryngospasm
+    ko: 후두경련
+    scenes:
+    - who: 보호자에게
+      icon: me
+      en: Her vocal cords have tightened. It's called laryngospasm, and the team is treating it now.
+      ok: true
+    - who: 동료 간호사에게
+      icon: speech
+      en: She has a laryngospasm, which is when the vocal cords clamp shut and keep air from getting in.
+      ok: false
+      fix: Laryngospasm — I need hands in here!
+    - who: 차트 기록
+      icon: pencil
+      en: Laryngospasm on emergence; positive pressure applied.
+      ok: true
+    why: 뜻풀이는 가족에게 필요한 것이에요. 동료에게는 상태 이름과 필요한 것만 말해야 빨라요.
+  - kind: swap
+    words:
+    - w-call
+    - w-anesthesia
+    who: 도움을 외치는 동료에게 · 대답
+    icon: speech
+    before:
+    - ''
+    - I'll see what I can do
+    - .
+    options:
+    - I'll see what I can do
+    - I'm calling anesthesia now
+    - Should I maybe call someone
+    answer: I'm calling anesthesia now
+    notes:
+      I'll see what I can do: 무엇을 하겠다는 것인지 알 수 없어요.
+      I'm calling anesthesia now: 맡은 일을 지금 한다고 분명히 되받아요.
+      Should I maybe call someone: 급한 순간에 되묻는 말이라 호출이 늦어져요.
+    ko: 지금 마취과를 부를게요.
+    why: 도움을 외치면 무엇을 지금 하는지 소리 내어 답해요.
+- title: 재삽관 필요 판단
+  sentences:
+  - en: She can't protect her airway and is desaturating.
+    ko: 기도를 보호하지 못하고 산소포화도가 떨어지고 있어요.
+    chunks:
+    - She can't protect
+    - her airway
+    - and is desaturating
+    - .
+    words:
+    - w-protect
+    - w-airway
+    - w-desaturate
+    goal: 1
+  - en: Let's prepare for reintubation.
+    ko: 재삽관을 준비합시다.
+    chunks:
+    - Let's prepare
+    - for reintubation
+    - .
+    words:
+    - w-prepare
+    - w-reintubation
+    goal: 2
+  - en: Call anesthesia and get the intubation kit ready.
+    ko: 마취팀을 부르고 삽관 키트를 준비하세요.
+    chunks:
+    - Call anesthesia
+    - and get
+    - the intubation kit
+    - ready
+    - .
+    words:
+    - w-call
+    - w-anesthesia
+    - w-intubation
+    - w-kit
+    - w-ready
+    goal: 2
+  - en: Her oxygen levels keep dropping despite the mask.
+    ko: 마스크를 써도 산소 수치가 계속 떨어져요.
+    chunks:
+    - Her oxygen levels
+    - keep dropping
+    - despite the mask
+    - .
+    words:
+    - w-oxygen
+    - w-drop
+    - w-mask
+    goal: 1
+  - en: Let's protect her airway before she gets worse.
+    ko: 더 나빠지기 전에 기도를 보호합시다.
+    chunks:
+    - Let's protect
+    - her airway
+    - before she gets worse
+    - .
+    words:
+    - w-protect
+    - w-airway
+    goal: 2
+  nuance:
+  - kind: slider
+    words:
+    - w-oxygen
+    cue: 마취과 선생님께 전해요. 산소포화도가 아까 잠깐 낮아졌다가 지금은 돌아왔고 환자는 기도를 잘 지키고 있어요.
+    scale:
+    - Her sats dipped briefly earlier.
+    - Her sats are lower — can you look soon?
+    - Her sats keep falling — I need you now.
+    answerAt: 0
+    why: 지난 일을 지금 급한 것처럼 말하지 않아요. 계속 떨어지고 있을 때는 마지막 말처럼 바로 와 달라고 해요.
+    example: Her sats dipped briefly earlier.
+    exKo: 아까 산소포화도가 잠깐 떨어졌어요.
+  - kind: context
+    words:
+    - w-airway
+    word: airway
+    ko: 기도
+    scenes:
+    - who: 보호자에게
+      icon: me
+      en: She's having trouble keeping her airway open. The anesthesia doctor is being called.
+      ok: true
+    - who: 차트 기록
+      icon: pencil
+      en: Not protecting airway; anesthesia called.
+      ok: true
+    - who: 동료 간호사에게
+      icon: speech
+      en: Her airway, meaning the passage that carries air down to her lungs, isn't staying open by itself.
+      ok: false
+      fix: She's not protecting her airway — get the kit!
+    why: airway가 무엇인지 동료에게 풀어 말하면 급한 말이 길어져요. 풀이는 가족에게, 동료에게는 임상 표현 그대로 말해요.
+  - kind: swap
+    words:
+    - w-kit
+    - w-ready
+    who: 마취과 의사에게 · 삽관 준비
+    icon: speech
+    before:
+    - 'I have the kit ready. '
+    - I'll put the tube in
+    - '?'
+    options:
+    - I'll put the tube in
+    - Shall I just start
+    - What else do you need
+    answer: What else do you need
+    notes:
+      I'll put the tube in: 삽관은 간호사가 맡는 일이 아니에요.
+      Shall I just start: 무엇을 시작하겠다는 것인지 흐리고 지시 없이 나서는 말이에요.
+      What else do you need: 준비를 알리고 다음 지시를 구해요.
+    ko: 키트는 준비됐어요. 더 필요하신 게 있나요?
+    why: 간호사는 장비를 갖추고 필요한 것을 물어 손을 보태요.
+- title: 마약 과다 호흡정지
+  sentences:
+  - en: Respiratory arrest from opioids — bag him now.
+    ko: 마약성 진통제로 인한 호흡정지예요 — 지금 백을 짜세요.
+    chunks:
+    - Respiratory arrest
+    - from opioids
+    - — bag him now
+    - .
+    words:
+    - w-respiratory
+    - w-arrest
+    - w-opioid
+    - w-bag
+    goal: 1
+  - en: Give naloxone and call the code team.
+    ko: 날록손을 주고 코드팀을 부르세요.
+    chunks:
+    - Give naloxone
+    - and call
+    - the code team
+    - .
+    words:
+    - w-give
+    - w-naloxone
+    - w-call
+    - w-code
+    - w-team
+    goal: 2
+  - en: Keep ventilating until he responds.
+    ko: 반응할 때까지 계속 환기하세요.
+    chunks:
+    - Keep
+    - ventilating
+    - until he responds
+    - .
+    words:
+    - w-keep
+    - w-ventilate
+    - w-respond
+    goal: 2
+  - en: This is a respiratory arrest — call the code now.
+    ko: 호흡정지예요 — 지금 코드를 부르세요.
+    chunks:
+    - This is
+    - a respiratory arrest
+    - — call the code
+    - now
+    - .
+    words:
+    - w-arrest
+    - w-call
+    - w-code
+    goal: 1
+  - en: Let's give the naloxone and keep bagging him.
+    ko: 날록손을 주고 계속 백을 짭시다.
+    chunks:
+    - Let's give
+    - the naloxone
+    - and keep bagging
+    - him
+    - .
+    words:
+    - w-give
+    - w-naloxone
+    - w-keep
+    - w-bag
+    goal: 2
+  nuance:
+  - kind: pair
+    words:
+    - w-call
+    - w-code
+    - w-keep
+    - w-bag
+    - w-arrest
+    pairs:
+    - - call
+      - the code team
+    - - keep
+      - bagging him
+    - - respiratory
+      - arrest
+    decoys:
+    - arrested by
+    why: call은 부를 팀, keep은 이어 갈 동작(-ing), respiratory arrest는 '호흡정지'라는 한 덩어리예요.
+  - kind: context
+    words:
+    - w-respiratory
+    - w-arrest
+    word: respiratory
+    ko: 호흡의
+    scenes:
+    - who: 동료 간호사에게
+      icon: speech
+      en: This is a respiratory arrest — I need the code team.
+      ok: true
+    - who: 보호자에게
+      icon: me
+      en: He's in respiratory arrest secondary to opioids.
+      ok: false
+      fix: He stopped breathing, so we're breathing for him, and the emergency team is here.
+    - who: 차트 기록
+      icon: pencil
+      en: Respiratory arrest; bag-mask ventilation; code called.
+      ok: true
+    why: 가족에게 respiratory arrest secondary to…는 알아듣기 어려워요. 숨이 멎어 대신 숨을 넣어 주고 있다고 말해요.
+  - kind: swap
+    words:
+    - w-opioid
+    who: 도착한 코드팀에게 · 상황 보고
+    icon: speech
+    before:
+    - ''
+    - He kind of dozed off
+    - ' after the pain medicine.'
+    options:
+    - He stopped breathing
+    - He kind of dozed off
+    - He's been sleepy-ish
+    answer: He stopped breathing
+    notes:
+      He stopped breathing: 가장 중요한 일을 첫마디에 분명히 말해요.
+      He kind of dozed off: 잠든 것처럼 들려 급함이 안 전해져요.
+      He's been sleepy-ish: 숨이 멎은 것을 말하지 않아요.
+    ko: 진통제를 맞은 뒤 숨을 멈췄어요.
+    why: 보고는 가장 위험한 사실을 먼저, 그다음 앞서 있었던 일을 말해요.
+- title: 각성 지연 원인 위기
+  sentences:
+  - en: He's unresponsive well past expected emergence.
+    ko: 예상 각성 시점을 훨씬 지났는데 반응이 없어요.
+    chunks:
+    - He's unresponsive
+    - well past
+    - expected emergence
+    - .
+    words:
+    - w-unresponsive
+    - w-past
+    - w-expect
+    - w-emergence
+    goal: 1
+  - en: Let's check glucose, oxygen, and residual drugs.
+    ko: 혈당, 산소, 잔류 약물을 확인합시다.
+    chunks:
+    - Let's check
+    - glucose
+    - ', oxygen'
+    - ', and residual drugs'
+    - .
+    words:
+    - w-check
+    - w-glucose
+    - w-oxygen
+    - w-residual
+    - w-drug
+    goal: 2
+  - en: Call anesthesia and escalate immediately.
+    ko: 마취팀을 부르고 즉시 상황을 격상하세요.
+    chunks:
+    - Call anesthesia
+    - and escalate
+    - immediately
+    - .
+    words:
+    - w-call
+    - w-anesthesia
+    - w-escalate
+    - w-immediate
+    goal: 2
+  - en: His glucose and oxygen levels both look normal.
+    ko: 혈당과 산소 수치 모두 정상으로 보여요.
+    chunks:
+    - His glucose
+    - and oxygen levels
+    - both look normal
+    - .
+    words:
+    - w-glucose
+    - w-oxygen
+    - w-normal
+    goal: 2
+  - en: Let's escalate now and call for backup.
+    ko: 지금 상황을 격상하고 지원을 요청합시다.
+    chunks:
+    - Let's escalate now
+    - and call
+    - for backup
+    - .
+    words:
+    - w-escalate
+    - w-call
+    - w-backup
+    goal: 1
+  nuance:
+  - kind: slider
+    words:
+    - w-unresponsive
+    cue: 예상 시점이 지났는데 불러도 건드려도 반응이 없어요.
+    scale:
+    - Let's give him a bit more time and see.
+    - Let's recheck him again in a little while.
+    - He's still unresponsive — I need anesthesia now.
+    answerAt: 2
+    why: 깨어날 때가 지났는데 반응이 없으면 더 기다리지 않고 바로 알려요.
+    example: He's still unresponsive — I need anesthesia now.
+    exKo: 아직 반응이 없어요 — 지금 마취과가 필요해요.
+  - kind: context
+    words:
+    - w-unresponsive
+    word: unresponsive
+    ko: 반응이 없는
+    scenes:
+    - who: 보호자에게
+      icon: me
+      en: He's unresponsive right now, which means he isn't waking when we call him. We're getting the doctor.
+      ok: true
+    - who: 차트 기록
+      icon: pencil
+      en: Pt unresponsive to voice; anesthesia called.
+      ok: true
+    - who: 동료 간호사에게
+      icon: speech
+      en: He's unresponsive, by which I mean he doesn't wake up or react when I talk to him or touch him.
+      ok: false
+      fix: He's still unresponsive — get anesthesia now!
+    why: 가족에게는 unresponsive의 뜻을 붙여 주지만, 동료에게 뜻풀이를 하면 호출이 늦어져요.
+  - kind: swap
+    words:
+    - w-glucose
+    who: 동료에게 · 확인 결과 전하기
+    icon: speech
+    before:
+    - 'Glucose and oxygen look normal, '
+    - so he's fine
+    - .
+    options:
+    - so he's fine
+    - but he's still not responding
+    - so we can relax
+    answer: but he's still not responding
+    notes:
+      so he's fine: 두 수치가 정상이어도 반응이 없는 문제는 남아요.
+      but he's still not responding: 정상 수치와 남은 문제를 함께 전해요.
+      so we can relax: 원인을 모르는데 긴장을 늦추자는 말이에요.
+    ko: 혈당과 산소는 정상인데 아직 반응이 없어요.
+    why: 수치가 정상이어도 반응이 없으면 다른 원인을 계속 찾아야 해요.
+- title: 순환 허탈 발생
+  sentences:
+  - en: His pressure has crashed — he's collapsing.
+    ko: 혈압이 급격히 떨어졌어요 — 허탈에 빠지고 있어요.
+    chunks:
+    - His pressure
+    - has crashed
+    - — he's collapsing
+    - .
+    words:
+    - w-pressure
+    - w-crash
+    - w-collapse
+    goal: 1
+  - en: Start fluids, call the code, and get help now.
+    ko: 수액을 시작하고, 코드를 부르고, 지금 도움을 요청하세요.
+    chunks:
+    - Start fluids
+    - ', call the code'
+    - ', and get help'
+    - now
+    - .
+    words:
+    - w-fluid
+    - w-call
+    - w-code
+    - w-help
+    goal: 2
+  - en: Let's find the cause while we resuscitate.
+    ko: 소생시키면서 원인을 찾읍시다.
+    chunks:
+    - Let's find
+    - the cause
+    - while we resuscitate
+    - .
+    words:
+    - w-find
+    - w-cause
+    - w-resuscitate
+    goal: 2
+  - en: His pressure is crashing — I need help in here now.
+    ko: 혈압이 급격히 떨어지고 있어요 — 지금 여기 도움이 필요해요.
+    chunks:
+    - His pressure
+    - is crashing
+    - — I need help
+    - in here now
+    - .
+    words:
+    - w-pressure
+    - w-crash
+    - w-need
+    - w-help
+    - w-here
+    goal: 1
+  - en: Let's start fluids and call for backup right away.
+    ko: 수액을 시작하고 바로 지원을 요청합시다.
+    chunks:
+    - Let's start fluids
+    - and call
+    - for backup
+    - right away
+    - .
+    words:
+    - w-start
+    - w-fluid
+    - w-call
+    - w-backup
+    goal: 2
+  nuance:
+  - kind: slider
+    words:
+    - w-crash
+    - w-help
+    cue: 혈압이 순식간에 떨어졌지만 맥박은 아직 잡혀요.
+    scale:
+    - His pressure's a bit on the low side.
+    - His pressure is crashing — I need help now!
+    - We've lost his pulse — start compressions!
+    answerAt: 1
+    why: 맥박이 있는 급격한 저혈압과 맥박이 없는 상황은 말이 달라요. 지금은 급락을 알리고 도움을 불러요.
+    example: His pressure is crashing — I need help now!
+    exKo: 혈압이 급격히 떨어져요 — 지금 도와주세요!
+  - kind: context
+    words:
+    - w-pressure
+    word: pressure
+    ko: 혈압
+    scenes:
+    - who: 동료 간호사에게
+      icon: speech
+      en: His blood pressure, the force that pushes blood around his body, has dropped a great deal.
+      ok: false
+      fix: His pressure is crashing — get in here!
+    - who: 보호자에게
+      icon: me
+      en: His blood pressure dropped suddenly. The team is working on him right now.
+      ok: true
+    - who: 차트 기록
+      icon: pencil
+      en: Pressure dropped acutely; code team called.
+      ok: true
+    why: 보호자에게는 쉬운 말이 맞지만, 동료에게 blood pressure의 뜻까지 말할 시간은 없어요. 급락과 필요한 것을 바로 말해요.
+  - kind: swap
+    words:
+    - w-fluid
+    - w-start
+    who: 동료에게 · 지시 분담
+    icon: speech
+    before:
+    - ''
+    - Could somebody maybe
+    - ' start the fluids the doctor ordered?'
+    options:
+    - Could somebody maybe
+    - Is anyone free to
+    - Min, can you
+    answer: Min, can you
+    notes:
+      Could somebody maybe: 누가 할지 정해지지 않아요.
+      Is anyone free to: 여유 있는 사람을 찾는 말이라 늦어질 수 있어요.
+      Min, can you: 이름을 불러 맡겨 누가 하는지 분명해요.
+    ko: 민 선생님, 처방된 수액 시작해 주실래요?
+    why: 위기에는 이름을 불러 맡기고, 시작했다는 대답을 받아요.
