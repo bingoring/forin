@@ -1,9 +1,10 @@
-# or-pacu-emergence — A 검토 (1단계: §0·§5-2·§9)
+# or-pacu-emergence — A 검토
 
-- 2026-12-22, 저작 전 원본(`base-or-pacu-emergence.yaml` 105문장, `in-or-pacu-emergence.json`)과 정본 seed(`nurse/topics/or.yaml`, 읽기만)를 보고 썼다. 저작 중인 `*.A.yaml`·`*.B.yaml`은 읽지 않았다.
-- 2단계가 나머지 절을 채운다. 1단계에서 할 수 없어 넘긴 것은 §9 끝의 「2단계로 넘김」에 있다.
+- **1단계**(§0·§5-2·§9)는 2026-12-22에 저작 전 원본(`base-or-pacu-emergence.yaml` 105문장, `in-or-pacu-emergence.json`)과 정본 seed(`nurse/topics/or.yaml`, 읽기만)를 보고 썼다. 그때는 저작 중인 `*.A.yaml`·`*.B.yaml`을 읽지 않았다.
+- **2단계**(나머지 절)는 같은 날 저작 결과 `or-pacu-emergence.yaml`(단어 149, 상황 21, 문장 105, 뉘앙스 63, order 21)을 읽고 썼다. keyPhrase와 seed는 `prompts/batch15/owner-decisions.md`의 권고 값을 전제로 했다. 그 문서가 이 문서의 §9보다 우선한다. 다른 곳은 16.0 하나다(§10).
+- 고칠 값은 모두 그대로 붙여 넣을 수 있는 값이다. 심각도는 CRITICAL·HIGH·MEDIUM·LOW로 적는다. 대상 파일과 정본은 고치지 않았다.
 - **선택 이름:** A = seed에서 상대의 직군·경력을 바꾼다(sub와 tagline) · B = 상대(sub)는 두고 tagline을 바꾼다(필요하면 말투·성격도) · C = keyPhrase en을 바꾼다 · ✓ = 그대로 둔다.
-- 함수 확인: `_reviewA_or-pacu-emergence_alt.py` → `.txt`(FAIL 0).
+- 함수 확인: 1단계 `_reviewA_or-pacu-emergence_alt.py`, 2단계 `_reviewA_or-pacu-emergence_s2.py`(제안 값을 메모리 사본에 모두 적용해 검사). 출력은 같은 이름의 `.txt`에 있다(둘 다 FAIL 0).
 
 ## 0. 판정 기준과 원문 대조(조회일 2026-12-22)
 
@@ -34,6 +35,16 @@ UToledo와 Houston Methodist는 **한 병원의 예**이지 전국 기준이 아
 | F15 | 무호흡·정지의 순서(15·18·20) | UToledo PACU: 마취과 호출 버튼을 누르고 → 응급 카트와 제세동기를 침대 곁으로 → CPR. 순환 허탈의 수액은 F8. **오더 없이 간호사가 먼저 수액을 여는 것이 되는지는 확인하지 못했다.** | F5의 UToledo URL · F7의 Stanford URL | 원문 확인 / 수액 주체는 확인 못 함 |
 | F16 | 「수술이 잘 끝났다」는 말(0.0·5.0) | 간호사가 이 말을 해도 되는지 정한 규정은 찾지 못했다. 오리건 의사면허위원회는 수술 환자의 설명과 관리 책임을 집도의에게 둔다. ASA 기준 III은 수술·마취 경과를 PACU 간호사에게 인계하게 하므로, 간호사가 경과를 알 근거는 있다. | https://www.oregon.gov/omb/board/philosophy/pages/care-of-the-surgical-patient.aspx · F9의 ASA URL | 오리건은 검색 요약 / ASA는 원문 확인 / 표현 자체는 확인 못 함 |
 
+**2단계에서 이은 사실(조회일 2026-12-22)**
+
+| 번호 | 물음 | 내용(요약) | 출처 | 확인 수준 |
+|---|---|---|---|---|
+| F17 | AHA 2025의 마약성 호흡정지(18) | 호흡정지가 의심되면 날록손 같은 길항제를 준다. 맥박이 있고 숨을 쉬지 않는 성인은 6초에 한 번 환기한다. 심정지에서는 가슴 압박을 끊지 않는 한에서 쓴다. AHA 본문에서 환기와 날록손의 앞뒤를 적은 문장은 확인하지 못했다. 적십자의 성인 카드(2025-12)는 기도와 환기를 앞에 두고 날록손을 되도록 빨리 주며, 맥박이 없으면 가슴 압박을 우선한다. 「환기 먼저」라는 판정은 F3과 이 카드에 기댄다 | https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation · https://guidelines.redcross.org/wp-content/uploads/2025/12/ALS-Code-Cards-ADULT-SUSPECTED-OR-KNOWN-OPIOID-Emergency-FINAL-PRINT.pdf | 둘 다 검색 요약(AHA 본문은 403) |
+| F18 | 성인 각성 흥분에서 먼저 볼 것(13) | 저산소를 먼저 의심하고 통증과 방광 팽만을 보라는 회복실 교육 자료가 검색 요약에 나온다. 성인 연구 하나(PMC7403114)는 저산소와 방광을 다루지 않고, 통증 점수와 흥분의 관련도 뚜렷하지 않았다. 소아 중심 종설(PMC7394591)은 환기와 산소화를 살피라고 하고 저산소·통증을 원인에 넣는다 | https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7403114/fullTextXML · https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7394591/fullTextXML · 교육 자료 https://clasi.edvance360.com/upload/bson/media/dropbox/75608-pacuoutline2024.pdf 와 https://clasi.edvance360.com/upload/bson/media/dropbox/64948-PACUOutline2022.pdf | 두 논문은 원문 확인(요약 경유), 교육 자료는 검색 요약(두 판이 함께 나와 어느 판의 문구인지 확인 못 함). **성인에서 방광 팽만을 확인하라는 지침은 확인 못 함** |
+| F19 | 간호사의 보고 수치와 수액(11·20) | 한 교육 자료는 수축기 90 미만이나 맥박 60 미만이면 알리게 한다. 한 병원의 회복실 정책은 수액을 처방된 속도로 준다고 적는다. 전국 기준은 찾지 못했다 | 교육 자료는 F18의 두 판 · https://anesthesia.bidmc.harvard.edu/Policies/Clinical/Peri/SOP/Post%20Anesthesia%20Assessment.pdf | 둘 다 검색 요약(교육 자료는 어느 판인지 확인 못 함, BIDMC 본문은 404). **오더 없이 간호사가 수액을 여는 근거는 확인 못 함** |
+| F20 | 토할 것 같은 환자를 옆으로 눕히기(order 4) | 회복실 지침에서 직접 다룬 곳은 찾지 못했다. 진정된 성인을 옆으로 눕히면 저산소가 줄었다는 2025년 시험이 검색 요약에 있다. AHRQ의 사례 해설은 토한 환자를 바로 눕혔다가 나빠진 일을 다룬다. OpenStax의 수술 후 단원은 옆으로 눕히라고 쓰지 않는다 | https://openstax.org/books/fundamentals-nursing/pages/31-4-postoperative-phase · https://eprints.soton.ac.uk/505539/1/bmj-2025-084539.full.pdf · https://psnet.ahrq.gov/node/863308/psn-pdf | OpenStax는 원문 확인(요약 경유), 시험(403)과 AHRQ는 검색 요약. **틀렸다고 볼 근거도, 회복실 기준이라고 볼 근거도 확인 못 함** |
+| F21 | ASPAN 기준 본문, ASA 2023 근이완 지침 본문, 머리 중립 자세(order 1) | 2단계에서 더 찾지 않았다 | — | 확인 못 함 |
+
 **판정 기준(이 주제)**
 - **A와 B를 가르는 선.** A는 상대의 직군이나 경력을 바꾸는 것이고, B는 상대(sub)를 두고 tagline을 바꾸는 것이다. B에서도 personality·speakingStyle이 학습자 몫(보고·지시)을 묘사하면 함께 고친다(묶음 12의 선택 B와 같은 뜻).
   - keyPhrase가 `Let's …`·보고·「내가 하겠다」이면 같은 회복실 간호사에게 자연스럽다 → **B**.
@@ -46,24 +57,470 @@ UToledo와 Houston Methodist는 **한 병원의 예**이지 전국 기준이 아
 
 ---
 
-## 5-2. keyPhrase 문장의 ko만
+## 1. 점수
+
+| 항목 | 점수(5점) | 근거 |
+|---|---|---|
+| 1 distractorsEn | 4 | 품사가 다른 것은 w-discharge 하나, 소리가 같은 것은 w-oral 하나다 |
+| 2 distractorsKo·뜻 | 3 | 카드 ko 가운데 여섯(rate·take·flag·escalate·collapse·update)이 틀리거나 옆 카드와 갈리지 않는다. 완전히 같은 ko는 없다 |
+| 3 cue | 4 | 정답 영어가 보이는 cue는 없다. ko를 되풀이하는 cue가 남아 있다 |
+| 4 chips·decoyChips | 4 | 속어 하나(w-check), 어색한 자르기 하나(w-wear-off) |
+| 5 뉘앙스 사실 | 5 | 틀린 사실을 찾지 못했다 |
+| 6 뉘앙스 설계 | 4 | 정답은 모두 하나다. 새 상대와 맞지 않는 who·why가 넷이다 |
+| 7 결정 11(변경 목록) | 5 | 46건이 base와 모두 맞는다 |
+| 비keyPhrase 문장 | 2 | 42문장 가운데 18문장의 en을 고친다. 도움이나 보고를 미루는 말이 다섯이다 |
+| order | 2 | 새 tagline과 부딪히는 카드가 많다. 셋(12·15·17)은 그대로 쓰면 안 된다 |
+
+## 2. 사실 오류·심각한 문제
+
+1. **[안전] 도움 요청이나 보고를 미루는 비keyPhrase 다섯.** 6.3·6.4·9.4·14.4는 HIGH, 10.4는 MEDIUM이다. 6.4는 호흡수가 이미 8인데 「8 아래로 떨어지면 불러 달라」고 한다. → §5-1
+2. **[안전] order 12.** 새 tagline 「지금 병동에 올려도 되나요?」에 첫 줄이 `Sure`로 답한다. → O 표
+3. **[역할] order 15·17.** 15는 환기하는 사람과 부르는 사람이 거꾸로이고, 17은 동료 간호사에게 삽관하라고 한다. 네 줄을 모두 다시 쓴다. → O 표
+4. **[원인 확인] 상황 13.** 흥분한 환자에게 산소와 통증을 살피는 말이 문장에도 order에도 없다(F12·F18). 13.3·13.4와 order 13을 함께 고친다.
+5. **[사실] why 12.2·19.1.** Aldrete 항목이 셋인 것처럼, 각성 지연의 원인이 셋이면 빠짐없는 것처럼 적혀 있다. → §5-4
+6. **[범위] 18.4·20.4.** 날록손과 수액에 처방·프로토콜 근거가 없고, 부르기나 환기보다 먼저 나온다.
+7. **[교체 때 생기는 문제] 정답이 둘이 되는 distractorsKo.** 새 2.2와 새 8.2의 ko가 지금 오답과 같은 뜻이 된다. → §8-2
+8. **[교체 때 생기는 문제] V15 실패.** 새 18.0에서 `w-respiratory`가 빠지므로 18.3에 더해야 한다(C1).
+
+---
+
+## 3. 고칠 것 — 단어
+
+카드 149장을 모두 읽었다. 값은 `_reviewA_or-pacu-emergence_s2.py`가 사본에 적용해 `check_word_v45`로 확인했다(실패 0). 표에 없는 필드는 그대로 둔다.
+
+| 번호 | 심각도 | 카드 | 필드 | 지금 | 고칠 값 | 까닭 |
+|---|---|---|---|---|---|---|
+| W1 | MEDIUM | w-check | decoyChips | ["chick"] | ["cheek"] | `chick`은 여성을 낮잡아 부르는 속어다(묶음 14 W1과 같다) |
+| W2 | MEDIUM | w-vital | en | vital | vitals | 문장은 `vitals`인데 헤드워드가 `vital`(형용사)이고 ko는 명사다. 정본도 `vitals`가 많다(OR 5, ICU 11). id는 그대로 둔다 |
+|  |  |  | ipa | /ˈvaɪtl/ | /ˈvaɪtlz/ |  |
+|  |  |  | chips | [["vi", "tal"]] | [["vi", "tals"]] |  |
+|  |  |  | decoyChips | ["tle"] | ["tles"] |  |
+| W3 | MEDIUM | w-rate | ko | 수치 | 횟수 | 「수치」는 `rate`가 아니다. 카드의 cue도 「일 분에 몇 번」이다 |
+| W4 | MEDIUM | w-flag | ko | 표시하다 | 짚어 알리다 | 저작자가 물은 것. 3.2에서는 표를 남기는 것이 아니라 바로 말하는 것이다. 정본에 「짚어 알리다」가 이미 있다(OR 2, ICU 3). `page`(호출하다)는 알리는 일이라 정답과 가까워 바꿨다 |
+|  |  |  | cue | 이상이 보이면 눈에 띄게 짚어 두겠다고 할 때 | 달라진 것이 보이면 묻어 두지 않고 바로 말하겠다고 할 때 |  |
+|  |  |  | distractorsEn | ["chart", "page"] | ["chart", "mute"] |  |
+|  |  |  | distractorsKo | ["기록하다", "호출하다"] | ["기록하다", "소리를 끄다"] |  |
+|  |  |  | exKo | 변화가 있으면 바로 표시할게요. | 변화가 있으면 바로 알릴게요. |  |
+| W5 | MEDIUM | w-anesthesia | ko | 마취 | 마취(과) | 이 단어를 태그한 문장은 5.2만 빼고 모두 부서를 가리킨다. or-anaphylaxis와 같은 값이다 |
+| W6 | MEDIUM | w-oral | distractorsEn | ["nasal", "aural"] | ["nasal", "renal"] | `aural`은 `oral`과 발음이 같아, 듣고 뜻을 고르면 「구강의」와 「귀의」가 둘 다 맞는다 |
+|  |  |  | distractorsKo | ["코의", "귀의"] | ["코의", "신장의"] |  |
+| W7 | MEDIUM | w-take | ko | 취하다 | (숨을) 들이쉬다 | 「취하다」로는 `take a slow breath`를 알 수 없다. cue도 「숨을 쉬라」가 보여 바꿨다. `make`·`talk`의 ko는 정답과 꼴을 맞췄다 |
+|  |  |  | cue | 숨을 한 번 쉬라고 할 때 숨 앞에 붙는 동사 | a deep breath 앞에 붙는 동사 |  |
+|  |  |  | distractorsKo | ["만들다", "이야기하다"] | ["(자리를) 만들다", "(말을) 건네다"] |  |
+| W8 | MEDIUM | w-update | ko | 알려주다 | 경과를 알리다 | 「알려주다」가 w-notify 「알리다」와 갈리지 않는다. ICU 정본에 「경과를 알리다」가 있다(5) |
+| W9 | MEDIUM | w-escalate | ko | 상황을 격상하다 | 상급자에게 알리다 | 「상황을 격상하다」는 병원에서 쓰지 않는 말이다(§5-2 19.2). 오답 ko는 길이를 맞춰 다시 썼다. or-anaphylaxis는 「단계를 높이다」인데, 그쪽 문장(`let's escalate`)의 뜻은 검토 A(anaphylaxis)와 맞춘다 |
+|  |  |  | distractorsKo | ["어림하다", "대피시키다"] | ["어림잡아 계산하다", "밖으로 대피시키다"] |  |
+|  |  |  | cue | 더 높은 도움 단계로 올려 알리다 | 더 높은 사람을 불러 도움을 넓힐 때 |  |
+| W10 | MEDIUM | w-collapse | ko | 허탈에 빠지다 | 순환 허탈이 오다 | 「허탈에 빠지다」는 기운이 빠진 마음으로 읽힌다. §5-2 20.0과 맞춘다. cue의 「순환」은 새 ko를 되풀이해 바꿨다 |
+|  |  |  | cue | 몸의 순환이 버티지 못하고 무너지다 | 피가 제대로 돌지 못해 몸이 더 버티지 못하다 |  |
+| W11 | LOW | w-open | cue | 감겨 있는 눈을 떠 보라고 부탁할 때 | 감긴 눈꺼풀을 올려 보라고 부탁할 때 | cue가 ko 「(눈을) 뜨다」를 되풀이한다 |
+| W12 | LOW | w-confirm | cue | 맞다고 여기는 것을 한 번 더 짚어 확실히 할 때 | 맞는 것 같아도 한 번 더 짚어 틀림없게 할 때 | cue가 ko 「확실히」를 되풀이한다 |
+| W13 | LOW | w-keep | cue | 열린 상태가 계속되게 두는 것 | 하던 일이나 상태가 끊기지 않게 할 때 | `keep it open`(유지)과 `keep bagging`(계속)을 한 카드가 맡는데 cue는 앞의 뜻만 말한다 |
+| W14 | LOW | w-equal | ko | 동등한 | 서로 같은 | 「동등한」은 사람의 지위에 쓰는 말로 들린다 |
+| W15 | LOW | w-pain | distractorsKo | ["가려움", "쥐"] | ["가려움", "근육 경련"] | `cramp` 「쥐」는 동물로도 읽힌다 |
+| W16 | LOW | w-wear-off | chips | [["we", "ar"], ["off"]] | [["wear"], ["off"]] | 한 음절 낱말 `wear`를 `we/ar`로 쪼갰다 |
+| W17 | LOW | w-remind | cue | 잊어버리면 몇 번이고 알려 주겠다고 할 때 | 잊어버린 환자에게 몇 번이고 일러 줄 때 | cue가 ko 「알려 주다」를 되풀이한다 |
+| W18 | LOW | w-strength | cue | 근육이 낼 수 있는 힘의 정도 | 손을 쥐거나 머리를 들 때 근육이 내는 정도 | cue가 ko 「힘」을 그대로 쓴다 |
+| W19 | LOW | w-bring | cue | 담요나 카트를 이쪽으로 가져올 때 | 담요나 카트를 들고 이쪽으로 올 때 | cue가 ko 「가져다주다」를 되풀이한다 |
+| W20 | LOW | w-shiver | cue | 추워서 몸이 덜덜 떨리는 것 | 추울 때 몸이 저절로 덜덜거리는 것 | cue가 ko 「떨림」을 되풀이한다 |
+| W21 | LOW | w-medication | cue | 처방에 따라 주는 약을 조금 격식 있게 부를 때 | 의사가 정해 준 대로 시간 맞춰 환자에게 주는 것 | cue가 ko 「처방 약」을 되풀이한다 |
+| W22 | LOW | w-call | cue | 사람을 부르거나 연락할 때 | 전화나 호출 버튼으로 사람을 오게 할 때 | cue가 ko 「부르다」를 되풀이한다 |
+| W23 | LOW | w-improve | cue | 상태가 더 나아지다 | 상태가 전보다 좋은 쪽으로 갈 때 | cue가 ko 「나아지다」를 그대로 쓴다 |
+| W24 | LOW | w-discharge | distractorsEn | ["disconnect", "disclose"] | ["discomfort", "disposal"] | 정답은 명사인데 오답 둘이 동사다 |
+|  |  |  | distractorsKo | ["분리하다", "공개하다"] | ["불편감", "폐기"] |  |
+| W25 | LOW | w-over | cue | 수술 시간이 다 지나가 마쳐진 | 더 할 것이 남지 않고 마무리된 | cue가 어색하다 |
+| W26 | LOW | w-sugar | cue | 저혈당을 확인할 때 흔히 줄여 부르는 혈액 속 당 | glucose를 짧고 쉽게 부르는 말 | cue의 「저혈당」이 ko 「혈당」을 보여 준다 |
+| W27 | LOW | w-start | cue | 하던 것이 없던 처치에 손을 댈 때 | 아직 하지 않던 처치에 들어갈 때 | cue 「하던 것이 없던 처치에」가 비문이다 |
+| W28 | LOW | w-bagmask | ipa | /bæg mæsk/ | /bæɡ mæsk/ | ipa에 보통 글자 `g`가 섞였다(다른 카드는 `ɡ`) |
+| W29 | LOW | w-apply | ko | 적용하다 | (압력을) 걸다 | 「양압을 적용하다」는 번역 투다(§5-2 16.0과 맞춤) |
+|  |  |  | cue | 압력이나 처치를 가해 줄 때 | 마스크로 공기를 밀어 넣는 힘을 실어 줄 때 |  |
+| W30 | LOW | w-eight | 카드 삭제 | 6.0·6.4가 태그 | 6.0 words `[w-respiratory, w-rate, w-drop]`, 새 6.4는 태그하지 않음, 카드 삭제 | 저작 A가 `zero`·`ten`을 쉬운 말로 뺐는데 `eight`만 남았다. 빼도 상황 6의 단어는 13개다. **이 항목을 받지 않으면** 6.0의 words는 그대로 두고 새 6.4의 words에 `w-eight`를 더한다. 뉘앙스도 이 단어를 쓰지 않는다 |
+
+**저작자가 물은 것의 답**
+- **`flag`:** 「표시하다」가 아니라 「짚어 알리다」로 한다(위 표의 w-flag).
+- **태그를 뺀 `eye`·`thursday`·`together`·`side`:** 동의한다. 모두 쉬운 말이고, 상황마다 다른 단어가 8개 이상 남는다. 함께 지운 `go`·`hand`·`head`·`minute`·`zero`·`ten`·`bad`·`afternoon`도 같다.
+- **부사로 바꾼 `closely`·`immediately`·`partially`:** 동의한다. 문장에 나온 꼴이 모두 부사이고, id·ko·ipa·chips가 부사에 맞다. 정본에도 `closely` 「면밀히」, `immediately` 「즉시」가 있다.
+
+**그대로 두는 것**
+- `scared`의 오답 `scarred`, `emergence`의 오답 `emergency`: 검사기가 「같은 말의 다른 꼴일 수 있다」고 알리지만 뜻이 다른 말이다.
+- `open`(뜨다)·`pressure`(혈압)·`bag`(백을 짜다)·`help`(돕다)·`drop`(떨어지다): or-anaphylaxis와 ko가 다르지만 문장의 뜻과 품사가 달라서다.
+- `Aldrete`의 ipa는 맞는지 **확인하지 못했다**.
+
+### 3-2. 예문을 갈아야 하는 카드
+
+en이 바뀌는 문장을 예문으로 쓰는 카드다. `example`은 새 en, `exKo`는 그 문장의 새 ko로 한다.
+
+| 카드 | 지금 예문 자리 | 새 예문 자리 | 새 example | 새 exKo |
+|---|---|---|---|---|
+| w-fine | 2.2 | 2.2 | Let me make sure your breathing is fine. | 호흡이 괜찮은지 제가 확인해 볼게요. |
+| w-feel | 2.4 | 2.4 | Let me know if you still feel short of breath. | 그래도 숨이 차면 알려 주세요. |
+| w-confused | 5.3 | 5.3 | Feeling confused can happen after surgery — I'll keep checking on you. | 수술 뒤에는 혼란스러울 수 있어요 — 제가 계속 살펴볼게요. |
+| w-naloxone | 6.2 | 6.2 | I'll have naloxone ready in case it worsens. | 악화될 수 있으니 날록손을 준비해 둘게요. |
+| w-ready | 6.2 | 6.2 | I'll have naloxone ready in case it worsens. | 악화될 수 있으니 날록손을 준비해 둘게요. |
+| w-worsen | 6.2 | 6.2 | I'll have naloxone ready in case it worsens. | 악화될 수 있으니 날록손을 준비해 둘게요. |
+| w-medication | 8.2 | 8.2 | I can ask the doctor about medication to help it settle. | 가라앉게 도와줄 약이 있는지 의사 선생님께 여쭤볼게요. |
+| w-settle | 8.2 | 8.2 | I can ask the doctor about medication to help it settle. | 가라앉게 도와줄 약이 있는지 의사 선생님께 여쭤볼게요. |
+| w-oral | 9.2 | 9.2 | Get an oral airway ready in case he needs it. | 필요할 수 있으니 구강 기도기를 준비해 주세요. |
+| w-need | 9.2 | 9.2 | Get an oral airway ready in case he needs it. | 필요할 수 있으니 구강 기도기를 준비해 주세요. |
+| w-call | 9.4 | 9.4 | Let's call for help while we clear the obstruction. | 폐쇄를 풀면서 도움을 요청합시다. |
+| w-obstruction | 9.4 | 9.4 | Let's call for help while we clear the obstruction. | 폐쇄를 풀면서 도움을 요청합시다. |
+| w-improve | 11.2 | 11.2 | I'll notify anesthesia now in case it doesn't improve. | 나아지지 않을 수 있으니 지금 마취과에 알릴게요. |
+| w-scared | 13.3 | 13.3 | I know you're scared — let me check your oxygen. | 무서우신 거 알아요 — 산소 수치부터 볼게요. |
+| w-update | 14.4 | 14.4 | I'll update anesthesia now — she's not waking up. | 지금 마취과에 알릴게요 — 깨어나지 않고 있어요. |
+| w-team | 14.4 | 16.4 | Let's call the team and get ready for medication. | 팀을 부르고 투약을 준비합시다. |
+| w-code | 15.4 | 15.4 | Can you call anesthesia and bring the code cart? | 마취과를 부르고 응급 카트를 가져와 주시겠어요? |
+| w-laryngospasm | 16.0 | 16.0 | I think she's in laryngospasm — apply positive pressure now. | 후두경련 같아요 — 지금 양압을 걸어 주세요. |
+| w-apply | 16.0 | 16.0 | I think she's in laryngospasm — apply positive pressure now. | 후두경련 같아요 — 지금 양압을 걸어 주세요. |
+| w-positive | 16.0 | 16.0 | I think she's in laryngospasm — apply positive pressure now. | 후두경련 같아요 — 지금 양압을 걸어 주세요. |
+| w-arrest | 18.0 | 18.3 | This is a respiratory arrest — call the code now. | 호흡정지예요 — 지금 코드를 부르세요. |
+| w-opioid | 18.0 | 18.0 | He's stopped breathing after the opioids — bag him now. | 마약성 진통제를 맞은 뒤 숨이 멈췄어요 — 지금 백을 짜 주세요. |
+| w-bag | 18.0 | 18.0 | He's stopped breathing after the opioids — bag him now. | 마약성 진통제를 맞은 뒤 숨이 멈췄어요 — 지금 백을 짜 주세요. |
+| w-fluid | 20.1 | 20.1 | Call the code, get help, and start fluids now. | 코드를 부르고, 도움을 요청하고, 지금 수액을 시작하세요. |
+| w-backup | 20.4 | 20.4 | Let's call for backup and start the ordered fluids. | 지원을 요청하고 처방된 수액을 시작합시다. |
+
+예문의 en은 그대로이고 **exKo만** 바뀌는 카드(새 ko를 그대로 쓴다):
+
+- 1.2 「기도가 계속 열려 있게 머리 자세를 바꿔 봅시다.」: w-reposition, w-keep
+- 1.3 「양쪽 호흡음이 같아요.」: w-equal
+- 3.2 「변화가 있으면 바로 알릴게요.」: w-flag, w-change
+- 6.0 「호흡수가 떨어지고 있어요 — 지금 분당 8회예요.」: w-respiratory, w-drop
+- 7.2 「마취과에 알리고 면밀히 관찰합시다.」: w-notify, w-monitor
+- 15.1 「마취과를 부르고 기도 카트를 가져오세요.」: w-cart
+- 16.1 「마취과를 부르고 투약을 준비하세요.」: w-prep
+- 17.2 「마취과를 부르고 삽관 키트를 준비하세요.」: w-intubation, w-kit
+- 19.2 「마취과를 부르고 바로 상급자에게도 알리세요.」: w-escalate, w-immediate
+- 20.0 「혈압이 급격히 떨어졌어요 — 순환 허탈이 오고 있어요.」: w-crash, w-collapse
+
+---
+
+## 4. 고칠 것 — 뉘앙스
+
+카드 63장(slider·pair 21, context 21, swap 21)과 order 21장을 모두 읽었다. 고친 값을 사본에 적용해 `check_nuance`·`check_order`로 확인했다(실패 0).
+
+### 4-1. slider·swap·pair
+
+| 번호 | 심각도 | 카드 | 필드 | 지금 | 고칠 값 | 까닭 |
+|---|---|---|---|---|---|---|
+| N1 | MEDIUM | swap 18 | words | ["w-opioid"] | ["w-breathe"] | 새 18.0은 `w-opioid`를 태그하지만, 이 카드의 정답 `He stopped breathing`에는 없다. 카드가 연습시키는 말로 맞춘다 |
+| N2 | MEDIUM | swap 16 | who | 도움을 외치는 동료에게 · 대답 | 마스크를 잡은 동료에게 · 할 일 알리기 | 새 tagline에서 상대는 도움을 외치지 않고 마스크를 잡고 무엇이 문제인지 묻는다. 지금 who와 why는 옛 tagline에 기대고 있다 |
+|  |  |  | why | 도움을 외치면 무엇을 지금 하는지 소리 내어 답해요. | 급할 때는 지금 무엇을 하는지 소리 내어 분명하게 말해요. |  |
+|  |  |  | notes `I'm calling anesthesia now` | 맡은 일을 지금 한다고 분명히 되받아요. | 누가 부르는지 분명해서 동료는 마스크에만 집중할 수 있어요. |  |
+| N3 | MEDIUM | swap 9 | who | 동료에게 · 기도 열기 | 신규 간호사에게 · 기도 열기 | 상대가 신규 간호사로 바뀌어 why 「동료끼리는」이 맞지 않는다 |
+|  |  |  | why | 동료끼리는 동작 이름(jaw thrust)으로 말해요. | 급할 때는 신규에게도 동작 이름(jaw thrust)으로 정확하게 부탁해요. |  |
+| N4 | MEDIUM | swap 12 | who | 동료에게 · 퇴실 전 평가 | 신규 간호사에게 · 퇴실 전 평가 | 상대가 신규 간호사로 바뀐다. 오답 「눈대중으로 보내자」가 새 tagline의 서두름과 맞물려 더 좋은 카드가 된다 |
+| N5 | LOW | swap 17 | who | 마취과 의사에게 · 삽관 준비 | 도착한 마취과 의사에게 · 삽관 준비 | 상대는 PACU RN이 된다. 이 카드는 나중에 도착한 마취과 의사에게 하는 말로 남겨, 의사에게 말하는 연습을 하나 지킨다 |
+| N6 | LOW | swap 7 | words | ["w-blockade"] | ["w-lift"] | 정답에는 `blockade`가 아니라 `block`이 나온다. 앞 절의 `lift`를 연습 단어로 둔다 |
+
+**읽고 그대로 두는 것**
+- 정답은 모두 하나로 정해진다. slider의 축도 한 가지로 읽힌다(정답 위치는 처음 5, 가운데 5, 끝 5). swap 정답 위치는 7·7·7이다.
+- pair 1·4·8·12·15·18의 다른 짝을 모두 이어 봤다. 자연스러운 다른 짝은 없다.
+- 새 en과 같은 방향으로 가르치는 카드: swap 2(산소부터 확인), swap 7(걱정으로 말하기), slider 19(더 기다리지 않기), slider 20(급락이면 바로 도움).
+- slider 17의 cue 「마취과 선생님께 전해요」는 상대가 바뀌어도 혼자 서는 장면이라 둔다.
+- slider 16의 정답 `I can't move any air`는 백을 쥔 사람의 말이다. 새 tagline 16에서는 상대가 백을 쥐지만, 카드의 cue가 따로 장면을 세우므로 둔다.
+- 새 tagline 15개를 slider·swap·context·order의 모든 문장과 견줬다. 가장 닮은 값이 0.47이고, tagline 때문에 정답이 둘이 되는 오답은 없다.
+
+### 4-2. context
+
+| 번호 | 심각도 | 카드 | 필드 | 지금 | 고칠 값 | 까닭 |
+|---|---|---|---|---|---|---|
+| C1 | MEDIUM | context 18 | (문장 18.3의 words) | `[w-arrest, w-call, w-code]` | `[w-respiratory, w-arrest, w-call, w-code]` | 카드는 `w-respiratory`를 쓰는데, 새 18.0에서 이 태그가 빠진다. **18.3에 더하지 않으면 V15에서 실패한다.** 18.3에는 `respiratory`가 원래 나온다 |
+| C2 | LOW | context 15 장면 1 | fix | She's not breathing — start bagging! | She's not breathing — call anesthesia! | 새 tagline에서 백을 짜는 사람은 학습자다 |
+| C3 | LOW | context 9 장면 2 | who | 동료 간호사에게 | 도우러 온 동료에게 | 상대가 신규라, 뜻풀이가 신규에게 하는 친절한 설명으로 읽힐 수 있다 |
+| C4 | LOW | context 20 장면 1 | who | 동료 간호사에게 | 도우러 온 동료에게 | C3과 같다 |
+
+- `word`는 21장 모두 세 장면에 다 나온다. 저작 메모가 새어 든 why·fix·notes는 없다.
+- (참고) 어색한 장면이 「동료에게 뜻풀이하기」인 카드가 9·10·15·16·17·19·20으로 일곱이라 뒤로 갈수록 쉽게 골라진다. 이번에는 고치지 않는다.
+
+### 4-3. swap ko
+
+21개가 모두 정답 문장의 뜻과 맞다. 고칠 것 없음.
+
+### 4-4. order와 새 tagline의 대조
+
+order의 최종 값은 검토 B가 정한다. 아래는 상대·역할·사실이 어긋난 곳과 제안 값이다. 제안 값은 `check_order`를 통과했고, 바꾸지 않는 줄까지 이어 읽었다. 상황 0·2·8은 고칠 것이 없다. O1의 3줄과 O4는 상대나 사실의 문제가 아니라 문체다. O5의 `shallow`는 새로 만든 관찰이 아니라 지금 tagline 6에 있던 것이다. 새 tagline에서 빠져 학습자가 말하게 된다.
+
+| 번호 | 심각도 | 상황 | 줄 | 지금 | 제안 en | 제안 ko(note) | 문제 |
+|---|---|---|---|---|---|---|---|
+| O1 | LOW | 1 | 1 | Sure, I'll listen to both sides of his chest now. | While you do that, I'll listen to both sides of his chest. | 그동안 제가 양쪽 가슴을 들어 볼게요(청진) | 새 tagline(모니터를 붙이는 중)에 `Sure`로 답한다. 3줄 `in neutral`은 덜 쓰는 말이다 |
+|  |  |  | 3 | To keep it that way, let's hold his head in neutral. | To keep it that way, let's set his head in a neutral position. | 그대로 유지되게 머리를 바로 둡시다(자세) |  |
+| O2 | MEDIUM | 3 | 1 | Got it — I'll set the monitor to cycle every five minutes. | Every five minutes for now — I'll set the monitor to that. | 우선 5분마다요, 모니터를 그렇게 맞출게요(설정) | 「얼마나 자주」라고 묻는데 `Got it`으로 답한다 |
+| O3 | LOW | 4 | why | 토할 수 있어 먼저 옆으로 눕히고, 위치와 점수를 물은 뒤 약을 알아봐요. | — | 토할 수 있어 자세 제한이 없으면 먼저 옆으로 눕히고, 위치와 점수를 물은 뒤 약을 알아봐요. | 수술에 따라 옆으로 눕힐 수 없는 환자가 있다(F20). why만 고친다 |
+| O4 | LOW | 5 | 4 | So whenever that fog hides where you are, just ask me. | So whenever you lose track of where you are, just ask me. | 그러니 어디인지 헷갈리면 언제든 물어보세요(약속) | 안개가 장소를 숨긴다는 비유가 어색하다 |
+| O5 | MEDIUM | 6 | 1 | I see it too — I'm calling anesthesia right now. | His breathing is slow and shallow — I'm calling anesthesia right now. | 숨이 느리고 얕아요, 지금 마취과를 부를게요(호출) | 「지금은 어때요?」라는 물음에 `I see it too`로 답한다 |
+| O6 | MEDIUM | 7 | 1 | I'm worried too, so I'm notifying anesthesia about that weakness. | Yes, and it's weak — I'm notifying anesthesia right now. | 네, 힘이 약해요, 지금 마취과에 알릴게요(알림) | 상대는 걱정을 말한 적이 없는데 `I'm worried too`라고 한다 |
+|  |  |  | why | 걱정에 동의하고 바로 알린 뒤, 호흡을 보고 힘의 회복을 이어서 지켜봐요. | — | 물은 것에 답하며 바로 알리고, 호흡을 본 뒤 힘이 돌아오는지 이어서 지켜봐요. |  |
+| O7 | MEDIUM | 9 | 1 | On it — I'm calling for help and doing a jaw thrust. | No — he's snoring, so I'm calling for help and doing a jaw thrust. | 아니요, 코를 골아요, 도움을 부르고 턱을 밀어 올릴게요(처치) | 「쉬게 둘까요?」에 `On it`으로 답해 그러자는 말로 들린다. 3줄은 `With that airflow in mind`가 어색하다 |
+|  |  |  | 3 | With that airflow in mind, I'll keep an oral airway handy. | Even with that air moving, I'll keep an oral airway handy. | 공기가 통해도 구강 기도기를 곁에 둘게요(대비) |  |
+| O8 | MEDIUM | 10 | 1 | Agreed — I'm raising her oxygen and calling anesthesia. | Yes — her sat's dropping, so I'm raising her oxygen and calling anesthesia. | 네, 산소포화도가 떨어져서 산소를 올리고 마취과를 부를게요(처치) | 「도와줄까요?」에 `Agreed`로 답하고, 무슨 일인지 말하지 않는다 |
+| O9 | MEDIUM | 11 | 1 | I'm rechecking both of those and calling anesthesia now. | His heart rate and pressure are low — I'm calling anesthesia now. | 심박수와 혈압이 낮아요, 지금 마취과를 부를게요(호출) | `both of those`가 가리키는 것이 새 tagline에 없다 |
+|  |  |  | why | 다시 재며 바로 알리고, 원인을 살핀 결과를 도착한 마취과에 넘겨요. | — | 바로 알리고 원인을 살핀 뒤, 다시 잰 활력과 함께 도착한 마취과에 넘겨요. |  |
+| O10 | HIGH | 12 | 1 | Sure, let's score her Aldrete together at the bedside. | Not yet — let's score her Aldrete together first. | 아직요, 먼저 함께 Aldrete 점수를 매겨요(시작) | **[안전]** 「지금 올려 보내도 되나요?」에 `Sure`로 답한다 |
+| O11 | MEDIUM | 13 | 2 | I'm staying right with you while you wake up from that. | While you wake up from that, this finger clip checks your oxygen. | 깨어나시는 동안 손가락 집게로 산소를 볼게요(산소) | 저산소와 통증을 살피는 말이 없다(F12·F18) |
+|  |  |  | 3 | With me beside you, try one slow breath. | With that clip on, try one slow breath with me. | 집게를 끼운 채 저와 천천히 숨 쉬어요(호흡) |  |
+|  |  |  | 4 | As you breathe like that, I'll explain what each line does. | As you breathe like that, point to anywhere that hurts. | 그렇게 숨 쉬면서 아픈 곳을 짚어 주세요(통증) |  |
+|  |  |  | why | 어디인지 먼저 알리고, 곁에 있겠다고 한 뒤 호흡을 함께하고 줄을 설명해요. | — | 어디인지 먼저 알리고 산소부터 확인해요. 그다음 숨을 함께 고르며 아픈 곳을 물어요. |  |
+| O12 | MEDIUM | 14 | 1 | I'll keep watching, and I'm letting anesthesia know right now. | Not yet — I'm letting anesthesia know right now. | 아직요, 지금 마취과에 알릴게요(알림) | 「깼어요?」에 답하지 않고 `I'll keep watching`부터 말한다 |
+|  |  |  | why | 지켜보면서 바로 알리고, 호흡과 산소를 먼저 본 뒤 혈당을 확인해 전해요. | — | 바로 알리고 깨워 보면서, 호흡을 먼저 본 뒤 혈당을 확인해 전해요. |  |
+| O13 | HIGH | 15 | 1 | Calling anesthesia for you right now. | She's not breathing — I'm bagging her now. | 숨을 안 쉬어요, 지금 제가 백을 짤게요(환기) | **[역할]** 새 tagline에서는 학습자가 백을 짜고 상대가 부르고 가져온다. 네 줄이 모두 거꾸로다 |
+|  |  |  | 2 | With that call made, I'm bringing the airway cart over. | While I bag her, call anesthesia and get the airway cart. | 제가 백을 짜는 동안 마취과를 부르고 기도 카트를 가져와 주세요(호출) |  |
+|  |  |  | 3 | From that cart, I'll set up suction and an oral airway. | From that cart, hand me suction and an oral airway. | 그 카트에서 흡인기와 구강 기도기를 건네주세요(준비) |  |
+|  |  |  | 4 | With those ready, I'll watch her chest rise and saturation. | With those ready, watch her chest rise and saturation with me. | 갖춰지면 가슴 움직임과 산소포화도를 함께 봐 주세요(확인) |  |
+|  |  |  | why | 호출을 바로 하고 카트를 가져온 뒤, 흡인과 기도기를 갖추고 환기 효과를 살펴요. | — | 혼자 숨을 넣으며 호출과 카트를 맡기고, 도구를 갖춘 뒤 환기가 되는지 함께 봐요. |  |
+| O14 | LOW | 16 | 1 | Calling for help now, so keep that mask sealed. | I think it's laryngospasm — I'm calling for help, keep that mask sealed. | 후두경련 같아요, 도움을 부를 테니 마스크를 밀착해 주세요(호출) | 「무엇이 문제예요?」에 답하지 않는다 |
+| O15 | HIGH | 17 | 1 | Agreed, I'm getting the intubation kit and suction now. | Her sats keep dropping, and she can't protect her airway. | 산소포화도가 계속 떨어지고 기도를 못 지켜요(상황) | **[역할]** 동료 간호사에게 `Agreed`와 `while you intubate`라고 한다. 네 줄이 모두 마취과 의사에게 하는 말이다 |
+|  |  |  | 2 | With those beside you, I'll keep bag-mask ventilating her. | Call anesthesia about that, then get the intubation kit. | 그 일로 마취과를 부르고, 삽관 키트를 가져와 주세요(호출) |  |
+|  |  |  | 3 | As I ventilate, I'm watching her saturation and chest rise. | While you get it, I'll keep ventilating her with the bag-mask. | 가져오시는 동안 제가 백마스크 환기를 이어 갈게요(환기) |  |
+|  |  |  | 4 | I'll call out both of those while you intubate. | When anesthesia arrives, I'll report her saturation and what we've done. | 마취과가 오면 산소포화도와 한 일을 알릴게요(보고) |  |
+|  |  |  | why | 동의하고 장비를 가져온 뒤, 그 곁에서 환기를 하며 수치를 알려요. | — | 무슨 일인지 먼저 알리고 호출과 장비를 맡긴 뒤, 그동안 환기하고 도착한 마취과에 전해요. |  |
+| O16 | MEDIUM | 18 | 1 | I'm bagging him now and calling the code. | He's not breathing — bag him while I call the code. | 숨을 안 쉬어요, 제가 코드를 부르는 동안 백을 짜 주세요(환기) | 한 사람이 백을 짜면서 코드도 부른다. 새 18.0(상대가 백을 짠다)과 역할이 어긋난다 |
+|  |  |  | 2 | While I do that, please get the ordered naloxone. | With the code called, I'll get the ordered naloxone. | 코드를 불렀으니 처방된 날록손을 가져올게요(약) |  |
+|  |  |  | 3 | Once it's given, I'll keep ventilating until he breathes well. | Once that's given, keep ventilating until he breathes well. | 약이 들어가면 잘 숨쉴 때까지 환기를 이어 가 주세요(지속) |  |
+|  |  |  | 4 | After he does, I'll watch for that sedation coming back. | After he does, we'll watch for that sedation coming back. | 숨을 쉬면 진정이 다시 오는지 지켜봐요(감시) |  |
+| O17 | MEDIUM | 19 | 1 | I'm calling anesthesia now and staying on his airway. | He's still unresponsive — I'm calling anesthesia and holding his airway. | 아직 반응이 없어요, 마취과를 부르고 기도를 지킬게요(호출) | 「어때요?」에 상태를 말하지 않고 `I'm calling`부터 말한다 |
+| O18 | MEDIUM | 20 | 1 | Calling the code now, so help is coming to us. | Don't silence it — his pressure crashed, so call the code. | 끄지 마세요, 혈압이 급락했으니 코드를 불러 주세요(호출) | 「알람을 끌까요?」에 답하지 않는다 |
+
+**바뀌는 seed 값과의 대조(9·12·17·18·20)**
+- **17:** 새 제목·brief·goals·skills와 다섯 문장, 위 O15의 order가 맞는다. 17.0·17.3은 새 목표 1(징후를 알린다), 17.1·17.2·17.4는 새 목표 2(마취과를 부르고 기구를 준비한다)에 들어가 goal 번호를 바꿀 것이 없다. 재삽관을 결정하는 말은 카드에도 없다. slider·swap 두 장만 의사에게 하는 말로 남는다(§4-1).
+- **18:** 새 목표 2(환기 먼저, 날록손은 프로토콜에 따라)는 18.2·18.4·O16과 맞는다.
+- **9·12·20:** seed에서 상대와 tagline만 바뀐다. goal 번호는 그대로 맞고, 새 상대에 맞추는 카드는 N3·N4·C3·C4다.
+
+---
+
+## 5. 고칠 것 — 문장
+
+### 5-1. 비keyPhrase 문장
+
+42문장(X.3·X.4)을 모두 읽었다. chunks는 V5·V8·V9 함수로, words는 `word_appears`로 확인했다. 고친 문장은 `distractorsKo`·`blank`·`decoy`·`tag`를 검토 B가 새로 쓴다.
+
+- **S1 · 2.4 · MEDIUM** · 지금 `Let me know if you feel short of breath.`
+  - 문제: 환자가 이미 숨이 안 쉬어진다고 호소했는데, 숨이 차면 말하라고 한다
+  - en `Let me know if you still feel short of breath.`
+  - ko 「그래도 숨이 차면 알려 주세요.」
+  - chunks `["Let me know", "if you", "still feel", "short of breath", "."]` · words `[w-feel, w-breathe]` · goal 2
+  - why 「산소를 드린 뒤에도 답답함이 남으면 말해 달라는 뜻이에요. "still"이 앞의 호소를 들었다는 표시가 돼요.」
+- **S2 · 5.3 · MEDIUM** · 지금 `It's normal to feel confused right after surgery.`
+  - 문제: 74세 환자의 혼란을 확인 없이 「정상」이라고 한다
+  - en `Feeling confused can happen after surgery — I'll keep checking on you.`
+  - ko 「수술 뒤에는 혼란스러울 수 있어요 — 제가 계속 살펴볼게요.」
+  - chunks `["Feeling confused", "can happen", "after surgery", "— I'll keep checking on you", "."]` · words `[w-feel, w-confused, w-surgery, w-keep, w-check]` · goal 2
+  - why 「흔히 있는 일이라고 하되 정상이라고 단정하지 않고, 계속 살펴보겠다고 말해요.」
+- **S3 · 6.3 · HIGH** · 지금 `Let's give him a moment and reassess his breathing.`
+  - 문제: [안전] 호흡수가 8인데 잠시 두고 본다. 새 문장의 기도 열기는 지금 order 6의 3줄(턱 들기)에 이미 있는 처치다. 숨이 멈춘 환자에게는 기도를 여는 것이 먼저다(F3). 숨은 쉬지만 느린 환자에게 맞춘 근거는 따로 확인하지 못했다
+  - en `Let's open his airway and reassess his breathing.`
+  - ko 「기도를 열어 주고 호흡을 다시 사정합시다.」
+  - chunks `["Let's open", "his airway", "and reassess", "his breathing", "."]` · words `[w-airway, w-breathe]` · goal 1
+  - why 「느린 숨은 기다려 보지 않고 기도부터 열어 준 뒤 바로 다시 봐요.」
+- **S4 · 6.4 · HIGH** · 지금 `Call me right away if his rate drops below eight.`
+  - 문제: [안전] 이미 8인데 8 아래로 떨어지면 부르라고 한다
+  - en `Call anesthesia now — his rate is down to eight.`
+  - ko 「지금 마취과를 불러 주세요 — 호흡수가 분당 8회까지 떨어졌어요.」
+  - chunks `["Call anesthesia", "now", "— his rate", "is down to eight", "."]` · words `[w-call, w-anesthesia, w-rate]` · goal 2
+  - why 「이미 낮은 호흡수는 더 떨어지기를 기다리지 않고 지금 불러요. 부르는 까닭을 한마디로 붙여요.」
+- **S5 · 7.3 · MEDIUM** · 지금 `Can you squeeze my hand and lift your head for me?`
+  - 문제: 상대가 동료인데 환자에게 하는 말이다
+  - en `I asked her to squeeze my hand and lift her head.`
+  - ko 「제 손을 쥐고 머리를 들어 보시라고 했어요.」
+  - chunks `["I asked her", "to squeeze my hand", "and lift", "her head", "."]` · words `[w-squeeze, w-lift]` · goal 1
+  - why 「무엇을 해 보게 했는지 말하면, 기록하는 동료가 근력을 어떻게 확인했는지 바로 알아요.」
+- **S6 · 8.3 · MEDIUM** · 지금 `I know it's uncomfortable, but the shivering will pass.`
+  - 문제: 체온을 재기 전에 지나갈 것이라고 예측한다
+  - en `I know it's uncomfortable, but we're working on the shivering.`
+  - ko 「불편하신 거 알아요, 떨림이 덜하도록 돕고 있어요.」
+  - chunks `["I know", "it's uncomfortable", ", but we're working", "on the shivering", "."]` · words `[w-shiver]` · goal 2
+  - why 「불편을 먼저 인정하고, 지나갈 거라는 예측 대신 지금 하고 있는 일을 말해요.」
+- **S7 · 9.4 · HIGH** · 지금 `Let's call for help if the obstruction doesn't clear.`
+  - 문제: [안전] 도움 요청을 「풀리지 않으면」으로 미룬다(F5)
+  - en `Let's call for help while we clear the obstruction.`
+  - ko 「폐쇄를 풀면서 도움을 요청합시다.」
+  - chunks `["Let's call", "for help", "while we clear", "the obstruction", "."]` · words `[w-call, w-help, w-obstruction]` · goal 2
+  - why 「"while"로 부르는 일과 기도를 여는 일을 함께 해요. 풀리는지 보고 나서 부르면 늦어요.」
+- **S8 · 10.4 · MEDIUM** · 지금 `Let's recheck the reading and stay close.`
+  - 문제: [안전] 90까지 떨어졌는데 다섯 문장 어디에도 알리는 말이 없다
+  - en `Let's recheck the reading and let anesthesia know now.`
+  - ko 「수치를 다시 확인하고 지금 마취과에 알립시다.」
+  - chunks `["Let's recheck", "the reading", "and let anesthesia know", "now", "."]` · words `[w-recheck, w-anesthesia]` · goal 1
+  - why 「다시 재는 동안에도 알리는 일은 미루지 않아요.」
+- **S9 · 11.3 · LOW** · 지금 `His pressure has been trending low for the last hour.`
+  - 문제: 한 시간 동안 낮았는데 이제야 알린다는 말로도 들린다
+  - en `His pressure has been trending low since I last checked.`
+  - ko 「지난번 확인한 뒤로 혈압이 계속 낮아지고 있어요.」
+  - chunks `["His pressure", "has been", "trending low", "since I last checked", "."]` · words `[w-pressure, w-low, w-check]` · goal 1
+  - why 「"since I last checked"로 언제부터 낮아졌는지 알려요. 한 번의 값이 아니라 흐름이에요.」
+- **S10 · 12.3 · LOW** · 지금 `Her Aldrete score meets discharge criteria today.`
+  - 문제: 점수는 몇 분 사이에 바뀌므로 `today`가 어색하고, 새 tagline 뒤에서 12.1(아직 채워야 한다)과 부딪힌다. chunks도 `meets discharge / criteria today`로 끊겼다
+  - en `Her Aldrete score meets discharge criteria now.`
+  - ko 「이제 Aldrete 점수가 퇴실 기준을 충족해요.」
+  - chunks `["Her Aldrete score", "meets", "discharge criteria", "now", "."]` · words `[w-aldrete, w-score, w-meet, w-discharge, w-criteria]` · goal 2
+  - why 「점수가 지금 기준에 닿았다는 사실만 말해요. 퇴실 결정은 따로예요.」
+- **S11 · 13.3 · MEDIUM** · 지금 `I know you're scared, but you're safe now.`
+  - 문제: 원인을 보지 않고 안전하다고만 되풀이한다(13.0과 겹침)
+  - en `I know you're scared — let me check your oxygen.`
+  - ko 「무서우신 거 알아요 — 산소 수치부터 볼게요.」
+  - chunks `["I know", "you're scared", "— let me check", "your oxygen", "."]` · words `[w-scared, w-check, w-oxygen]` · goal 1
+  - why 「흥분은 산소가 모자라서 올 수도 있어요. 두려움을 알아준 뒤 산소부터 확인해요.」
+- **S12 · 13.4 · MEDIUM** · 지금 `Let's take this one slow breath at a time.`
+  - 문제: 13.2와 거의 같은 말이고, 통증을 묻는 말이 상황에 없다
+  - en `Breathe slowly, and tell me if anything hurts.`
+  - ko 「천천히 숨 쉬면서, 아픈 데가 있으면 말해 주세요.」
+  - chunks `["Breathe slowly", ", and tell me", "if anything hurts", "."]` · words `[w-breathe, w-slow, w-hurt]` · goal 2
+  - why 「통증도 흥분의 원인일 수 있어요. 함께 숨을 고르면서 짧게 물어요.」
+- **S13 · 14.4 · HIGH** · 지금 `I'll update the team if she doesn't wake soon.`
+  - 문제: [안전] 이미 예상보다 늦은데 「곧 깨지 않으면」으로 미룬다
+  - en `I'll update anesthesia now — she's not waking up.`
+  - ko 「지금 마취과에 알릴게요 — 깨어나지 않고 있어요.」
+  - chunks `["I'll update", "anesthesia", "now", "— she's not waking up", "."]` · words `[w-update, w-anesthesia, w-wake]` · goal 2
+  - why 「더 지켜보다 알리지 않고 지금 알려요. 본 것을 뒤에 한마디로 붙여요.」
+- **S14 · 15.3 · MEDIUM** · 지금 `She's not breathing — start bagging her now.`
+  - 문제: 15.0에서 학습자가 백을 짜기 시작했는데 상대에게 「시작하라」고 한다
+  - en `She's still not breathing — I'll keep bagging her.`
+  - ko 「아직 숨을 안 쉬어요 — 제가 계속 백을 짤게요.」
+  - chunks `["She's still not breathing", "— I'll keep", "bagging her", "."]` · words `[w-breathe, w-keep, w-bag]` · goal 1
+  - why 「환자 상태와 내가 맡은 일을 말하면, 동료는 나머지 일을 맡으면 된다는 걸 알아요.」
+- **S15 · 15.4 · MEDIUM** · 지금 `Someone call anesthesia and bring the code cart.`
+  - 문제: 달려온 동료가 한 명인데 `Someone`으로 부르고, 이름을 불러 맡기라는 swap과 반대로 가르친다
+  - en `Can you call anesthesia and bring the code cart?`
+  - ko 「마취과를 부르고 응급 카트를 가져와 주시겠어요?」
+  - chunks `["Can you call", "anesthesia", "and bring", "the code cart", "?"]` · words `[w-call, w-anesthesia, w-bring, w-cart, w-code]` · goal 2
+  - why 「앞에 있는 사람에게 바로 부탁하면 누가 할지 분명해요. 여럿이면 이름을 불러요.」
+- **S16 · 16.3 · MEDIUM** · 지금 `I can't move air — let's apply positive pressure.`
+  - 문제: 새 tagline에서 백과 마스크를 든 사람은 상대인데 `I can't move air`라고 한다
+  - en `She's not moving any air — let's apply positive pressure.`
+  - ko 「공기가 전혀 안 통해요 — 양압을 걸어 봅시다.」
+  - chunks `["She's not moving", "any air", "— let's apply", "positive pressure", "."]` · words `[w-apply, w-positive]` · goal 1
+  - why 「공기가 안 통한다는 것을 먼저 말하고, 마스크를 든 동료와 함께 할 일을 말해요.」
+- **S17 · 18.4 · MEDIUM** · 지금 `Let's give the naloxone and keep bagging him.`
+  - 문제: [범위] 날록손의 근거(처방·프로토콜)가 없고, 환기보다 약을 먼저 말한다(F2·F3)
+  - en `Keep bagging him while we give the ordered naloxone.`
+  - ko 「처방된 날록손을 주는 동안 계속 백을 짜 주세요.」
+  - chunks `["Keep bagging him", "while", "we give", "the ordered naloxone", "."]` · words `[w-keep, w-bag, w-give, w-naloxone]` · goal 2
+  - why 「약을 주는 동안에도 환기를 멈추지 않아요. 날록손은 처방된 것을 줘요.」
+- **S18 · 20.4 · MEDIUM** · 지금 `Let's start fluids and call for backup right away.`
+  - 문제: 수액을 호출보다 먼저 말하고 처방 근거가 없다(새 20.1과 순서가 반대)
+  - en `Let's call for backup and start the ordered fluids.`
+  - ko 「지원을 요청하고 처방된 수액을 시작합시다.」
+  - chunks `["Let's call", "for backup", "and start", "the ordered fluids", "."]` · words `[w-start, w-fluid, w-call, w-backup]` · goal 2
+  - why 「부르기를 먼저 말해요. 수액은 처방된 것을 시작해요.」
+
+**en은 두고 ko나 words만 고치는 문장**
+
+| 번호 | 심각도 | 문장 | 필드 | 지금 | 고칠 값 | 까닭 |
+|---|---|---|---|---|---|---|
+| S19 | LOW | 1.3 | ko | 양쪽 호흡음이 동일해요. | 양쪽 호흡음이 같아요. | 「동일」은 입말로 딱딱하다 |
+| S20 | MEDIUM | 19.4 | ko | 지금 상황을 격상하고 지원을 요청합시다. | 지금 상급자에게도 알리고 지원을 요청합시다. | 19.2와 같은 말로 맞춘다 |
+
+18.3은 words만 바뀐다(C1). 20.1의 words에는 `w-start`를 더한다(§8-1).
+
+**읽고 그대로 두는 문장:** 0.3·0.4·1.4·2.3·3.3·3.4·4.3·4.4·5.4·7.4·8.4·9.3·10.3·11.4·12.4·14.3·16.4·17.3·17.4·18.3·19.3·20.3. 이 가운데 3.4(↔3.2)·4.4(↔4.1)·14.3(↔14.1)·16.4(↔16.1)·17.3(↔17.0)·20.3(↔20.0)은 keyPhrase와 비슷하지만 틀린 말은 아니어서 둔다.
+
+### 5-2. keyPhrase 문장의 ko만
 
 en은 그대로 두고 ko만 고친다(결정 없이 가능). 고치면 그 문장의 `distractorsKo` 둘을 새 ko에 맞춰 다시 쓴다.
 
 | 문장 | 지금 ko | 고칠 ko | 까닭 |
 |---|---|---|---|
-| 3.2 | 변화가 있으면 바로 표시할게요. | 변화가 있으면 바로 알릴게요. | 여기서 `flag`는 표를 남기는 것이 아니라 바로 알리는 것이다. 단어 w-flag의 ko 「표시하다」도 2단계에서 함께 본다 |
+| 3.2 | 변화가 있으면 바로 표시할게요. | 변화가 있으면 바로 알릴게요. | 여기서 `flag`는 표를 남기는 것이 아니라 바로 알리는 것이다. 단어 w-flag의 ko도 함께 고친다(§3) |
 | 6.0 | 호흡수가 떨어지고 있어요 — 지금 여덟이에요. | 호흡수가 떨어지고 있어요 — 지금 분당 8회예요. | 수치에 단위가 없어 어색하다 |
-| 19.2 | 마취팀을 부르고 즉시 상황을 격상하세요. | 마취팀을 부르고 바로 상급자에게도 알리세요. | `escalate`는 윗선에 올려 도움을 넓히는 일이다. 「상황을 격상」은 병원에서 쓰지 않는 말이다 |
+| 19.2 | 마취팀을 부르고 즉시 상황을 격상하세요. | 마취과를 부르고 바로 상급자에게도 알리세요. | `escalate`는 윗선에 올려 도움을 넓히는 일이다. 「상황을 격상」은 병원에서 쓰지 않는 말이다 |
 | 20.0 | 혈압이 급격히 떨어졌어요 — 허탈에 빠지고 있어요. | 혈압이 급격히 떨어졌어요 — 순환 허탈이 오고 있어요. | 「허탈에 빠지다」는 기운이 빠진 마음으로 읽힌다 |
 | 1.2(약) | 기도를 열어 두게 머리 자세를 바꿔 봅시다. | 기도가 계속 열려 있게 머리 자세를 바꿔 봅시다. | `keep it open`의 뜻을 살린다 |
-| 16.0(약) | 후두경련이에요 — 지금 양압을 적용하세요. | 후두경련이에요 — 지금 양압을 걸어 주세요. | 「적용하세요」는 번역 투다 |
+| 7.2 | 마취팀에 알리고 면밀히 관찰합시다. | 마취과에 알리고 면밀히 관찰합시다. | `anesthesia`가 부서를 가리키므로 「마취과」로 맞춘다(2단계에서 더함) |
+| 15.1 | 마취팀을 부르고 기도 카트를 가져오세요. | 마취과를 부르고 기도 카트를 가져오세요. | `anesthesia`가 부서를 가리키므로 「마취과」로 맞춘다(2단계에서 더함) |
+| 16.1 | 마취팀을 부르고 투약을 준비하세요. | 마취과를 부르고 투약을 준비하세요. | `anesthesia`가 부서를 가리키므로 「마취과」로 맞춘다(2단계에서 더함) |
+| 17.2 | 마취팀을 부르고 삽관 키트를 준비하세요. | 마취과를 부르고 삽관 키트를 준비하세요. | `anesthesia`가 부서를 가리키므로 「마취과」로 맞춘다(2단계에서 더함) |
 
-바꾸기를 권하는 8문장의 새 ko는 §9-2에 있다. keyPhrase에는 `draw up`과 `code cart`가 없다(비keyPhrase 15.4의 「코드 카트」는 2단계에서 「응급 카트」로).
+en을 바꾸는 9문장의 새 ko는 §9-2에 있다. 다만 **11.2의 새 ko는 「나아지지 않을 수 있으니 지금 마취과에 알릴게요.」**로 한다(§9-2에는 「마취팀」으로 적혀 있다). 16.0은 en이 바뀌므로 이 표에서 뺐다. 새 ko는 「후두경련 같아요 — 지금 양압을 걸어 주세요.」다. keyPhrase에는 `draw up`과 `code cart`가 없다.
+
+### 5-3. 변경 목록(`changes-or-pacu-emergence.yaml`) 판정
+
+46건(sentence 24, word-remove 12, word 9, word-add 1)을 base와 대조했다. 목록에 빠진 변경도, 목록에만 있고 실제로는 없는 변경도 0건이다. 모두 타당하다. 저작자가 함께 고친 ko 가운데 w-collapse만 다시 고친다(§3).
+
+### 5-4. why — 넣을 문구
+
+keyPhrase 가운데 why를 고치는 문장이다. 「새 en」은 요청서의 값으로 바꾸면 반드시 함께 바꾼다. 비keyPhrase의 why는 §5-1에 있다. 15.2·17.1·5.2는 지금 why에 조건이 이미 있어 그대로 둔다.
+
+| 번호 | 심각도 | 문장 | 고칠 why | 까닭 |
+|---|---|---|---|---|
+| Y1 | LOW | 0.0 | 장소를 먼저, 수술 소식을 뒤에 둬요. "went well"은 인계에서 문제가 없었다고 들었을 때 하는 말이에요. | 조건을 보탬(§9-2 K8) |
+| Y2 | MEDIUM | 2.2 | 숨이 안 쉬어진다는 말에는 괜찮다고 하기 전에 먼저 확인하겠다고 답해요. | 새 en |
+| Y3 | LOW | 3.0 | 간격을 정해 말해야 팀이 같은 박자로 봐요. 5분은 막 도착했을 때의 예이고, 그 뒤는 기관 기준을 따라요. | 조건을 보탬(K10) |
+| Y4 | LOW | 3.2 | "flag"는 표시만 남기는 게 아니라 짚어서 알린다는 말이에요. "right away"로 모아 두지 않겠다고 약속해요. | ko·카드와 맞춘다 |
+| Y5 | MEDIUM | 4.1 | 오심 약이 이미 처방돼 있을 때 하는 말이에요. 처방과 앞서 준 약을 먼저 확인해요. | why는 「확인 뒤 도와드리겠다」인데 문장은 「지금 바로 드릴 수 있다」이다 |
+| Y6 | LOW | 5.0 | "all done"을 먼저 말하면 끝났는지부터 궁금한 환자에게 바로 답이 돼요. "went well"은 인계에서 들은 대로 말해요. | 조건을 보탬(K9) |
+| Y7 | LOW | 5.1 | 장소와 요일을 함께 말하면 흐릿한 시간 감각을 잡아 줘요. 요일과 시간은 그날에 맞춰 바꿔 말해요. | 조건을 보탬(K12) |
+| Y8 | MEDIUM | 6.2 | "in case"는 나빠지기 전에 갖춰 둔다는 말이에요. 쓸지와 용량은 오더나 프로토콜을 따르고, 마취과는 지금 불러요. | 새 en |
+| Y9 | LOW | 7.1 | "may be"는 진단을 단정하지 않고 가능성을 전하는 말이에요. 확인과 처치는 마취과가 정해요. | 조건을 보탬(K14) |
+| Y10 | MEDIUM | 8.2 | 떨림에 약을 쓸지는 오더를 따르는 일이라, 환자에게는 여쭤보겠다고 말해요. | 새 en |
+| Y11 | MEDIUM | 9.2 | 필요해지기 전에 손 닿는 곳에 두자는 말이에요. 구역반사가 있으면 넣지 않으니 반사부터 확인해요. | 새 en |
+| Y12 | LOW | 10.2 | "the trend"는 한 번의 값보다 방향을 보라는 말이에요. 계속 내려가면 지켜보기만 하지 않고 바로 알려요. | 알린다는 말이 없다 |
+| Y13 | MEDIUM | 11.2 | 낮은 심박수와 혈압은 나아지는지 보고 나서가 아니라 지금 알려요. | 새 en |
+| Y14 | MEDIUM | 12.2 | 다섯 항목 가운데 셋이에요. 의식과 산소포화도까지 매겨야 점수가 완성돼요. | [사실] 「평가한 세 영역… 빠지는 게 없게」는 틀리다. 항목은 다섯이다(F9) |
+| Y15 | LOW | 14.1 | "or other causes"로 가능성을 열어 둬요. 남은 마취제는 투약 기록을 보고 마취과에 물어요. | 조건을 보탬(K17) |
+| Y16 | MEDIUM | 16.0 | "I think"로 짐작임을 밝히고 할 일을 바로 말해요. 꼭 맞는 마스크로 산소를 주며 압을 걸고, 세게 짜지는 않아요. | 새 en |
+| Y17 | LOW | 16.1 | 약과 용량은 마취과가 정해요. "prep for"는 오면 바로 줄 수 있게 물품을 갖춰 두라는 말이에요. | 조건을 보탬(K20) |
+| Y18 | MEDIUM | 17.0 | 기도를 못 지키는 것과 산소 저하를 함께 말하면, 왜 마취과를 불러야 하는지 바로 전해져요. | 상대가 의사일 때의 말(「판단의 근거를 건네요」)이다 |
+| Y19 | MEDIUM | 18.0 | 본 것("stopped breathing")을 먼저 말하고, 언제부터인지를 뒤에 붙여요. | 새 en |
+| Y20 | MEDIUM | 18.1 | 호출을 먼저 말해 약 때문에 도움이 늦어지지 않게 해요. 날록손은 오더나 프로토콜에 따라 줘요. | 새 en |
+| Y21 | LOW | 18.2 | "until he responds"로 멈추는 때를 정해 둬요. 여기서는 스스로 충분히 숨 쉬는 것을 말해요. | 조건을 보탬(K24) |
+| Y22 | MEDIUM | 19.1 | 흔한 원인 셋이에요. 산소부터 확인하고, 남은 약은 투약 기록을 보고 마취과에 물어요. | [사실] 「빠지는 원인이 없게」는 지나치다. 원인은 이보다 많고(F13), 남은 약은 간호사가 재는 것이 아니다 |
+| Y23 | MEDIUM | 20.1 | 부르기가 먼저예요. "call the code"는 병원 응급팀을 부르는 말이고, 수액은 오더나 프로토콜을 따라요. | 새 en |
+
+---
+
+## 6. 저작자 메모 판정
+
+| 메모 | 판정 |
+|---|---|
+| A·B: 상대에게 내리는 지시이거나 상대가 이미 하는 일(9.2·10.2·15.0·15.1·16.x·17.2·18.x·19.2·20.1) | 요청서의 seed 값(결정 5)으로 풀린다 |
+| A·B: X.0이 tagline을 되풀이 | 새 tagline으로 풀린다. order 첫 줄에 남은 어긋남은 §4-4 |
+| A·B: 도움·보고를 조건이나 시간으로 미룸 | 6.2·11.2는 요청서, 6.3·6.4·9.4·14.4는 §5-1. 10.4도 더했다 |
+| A·B: 확인 전 안심 | 2.2는 요청서, 5.3·8.3·13.3은 §5-1, 0.0·5.0은 why(Y 표). 0.2·13.0의 `You're safe`는 겁먹은 환자에게 장소와 함께 알리는 말이라 둔다 |
+| A·B: 약을 간호사가 정하는 말 | 8.2·18.1은 요청서, 18.4는 §5-1. 4.1은 why로 보완하고, 4.4는 지금 why에 「오더를 확인한 뒤」가 있어 둔다 |
+| A: `flag`의 ko, 15.4의 「코드 카트」 | 동의. §3과 §5-1에서 고친다 |
+| B: 오답 둘이 모두 사실문인 23문장, 모양 단서 | 검토 B의 몫이다. 고친 문장은 오답을 새로 쓰므로 수가 달라진다 |
+
+## 7. 표 — 품사가 다른 오답, 정답으로도 맞는 오답
+
+| 갈래 | 자리 | 고칠 곳 |
+|---|---|---|
+| distractorsEn의 품사가 다름 | w-discharge(`disconnect`·`disclose`는 동사) | §3 |
+| 소리가 같아 정답이 둘 | w-oral(`aural`) | §3 |
+| 뜻이 가까움 | w-flag(`page`) | §3 |
+| 새 ko와 같은 뜻이 되는 distractorsKo | 2.2 「호흡이 어떤지 살필게요.」, 8.2 「떨림에 쓸 약이 있는지 물어볼게요.」·「약을 써도 되는지 마취과에 물을게요.」 | §8-2(검토 B) |
+| 앞 절이 새 정답과 같은 distractorsKo | 16.0 「후두경련이에요 — 양압 마스크를 맞추세요.」, 18.0 「마약성 진통제로 숨이 멈췄어요 — 마스크를 잡으세요.」 | §8-2(검토 B) |
+
+## 8. 기계적 전수 확인 결과
+
+### 8-1. 지금 상태와 교체 뒤 상태
+
+| 확인 | 지금 | 고칠 값을 모두 적용한 사본 |
+|---|---|---|
+| 변경 목록과 base의 차이 | 불일치 0 | 새 변경을 목록에 더해야 한다(아래) |
+| 쓰임이 0인 단어, 은행에 없는 태그 | 0 | 0 |
+| 상황마다 다른 단어 8개 이상(V3) | 통과 | 통과 |
+| goal 1·2가 모두 있음 | 통과 | 통과(13.4가 2, 13.3이 1로 그대로) |
+| chunks(V5·V8·V9), 단어·뉘앙스·order 검사 | 통과 | 실패 0 |
+| 같은 ko를 쓰는 카드 | 0쌍 | 0쌍 |
+| 문장에 나오지만 태그하지 않은 은행 단어 | 18.3의 `respiratory`(C1), 20.1의 `start` | 0. 검사 함수가 짚는 나머지는 뜻이 다르다: 6.3 `open`(카드는 눈을 뜨다), 9.4 `clear`(카드는 형용사), 11.3 `trending`(카드는 명사 `trend`), 16.0·16.3 `pressure`(카드는 혈압). 7.3·12.3·15.3의 `here`와 10.4의 `ready`는 다른 낱말을 잘못 짚은 것이다 |
+
+**단어를 지우거나 더하기:** 지울 카드는 w-eight 하나(LOW)이고, 더할 카드는 없다. 저작 A가 이미 지운 w-go는 0.0·5.0을 유지하므로 그대로 지운 채 둔다.
+
+**교체 데이터(`wip/kp-2026-12-22b/or/`)와의 대조:** keyPhrase 20문장의 en·ko·chunks·words와 새 tagline 15개를 기계로 견줬다. 다른 것은 셋이다. ① 11.2의 ko는 데이터에 「마취팀」으로 있다. 「마취과」로 고친다. ② keyPhrase ko 아홉(§5-2)은 데이터에 없다. ③ 20.1의 words에 `w-start`를 더한다(LOW, 문장에 `start`가 나온다).
+
+**변경 목록에 더할 것:** 요청서의 keyPhrase en 9문장과 chunks 11문장, §5-1의 18문장과 ko 2문장, §5-2의 ko, 18.3·6.0·20.1의 words, 카드 w-rate, w-take, w-flag, w-update, w-escalate, w-collapse, w-anesthesia, w-vital, w-equal, w-apply, w-bagmask의 en·ko·ipa, §3-2의 example 25장, w-eight 삭제.
+
+### 8-2. 검토 B에 넘김
+
+- **정답이 둘이 되는 오답(HIGH):** 2.2 하나, 8.2 둘(§7). 교체할 때 반드시 새로 쓴다.
+- **검사기가 멈추는 칸:** 1.2(오답 길이), 2.2(오답 길이), 5.3(오답 길이), 6.4(오답 길이), 8.2(오답 길이), 9.2(오답 길이), 9.4(오답 길이), 10.4(오답 길이), 11.2(오답 길이), 11.3(오답 길이), 13.4(빈칸·오답 길이), 14.4(빈칸·오답 길이), 16.3(오답 길이), 18.0(오답 길이), 18.1(오답 길이), 18.4(오답 길이).
+- **「마취팀」이 남은 distractorsKo:** 7.2 둘, 15.1, 15.4, 16.1, 17.2, 19.2. 정답만 「마취과」로 바꾸면 낱말만 보고 고를 수 있다.
+- **tag를 다시 볼 문장:** 3.2 「변화 표시」, 13.3 「두려움 인정」, 13.4 「한 호흡씩」, 14.4 「팀 보고」, 15.3 「백 환기 지시」(이제 학습자가 짠다), 15.4 「코드 카트 요청」(응급 카트), 19.2 「즉시 격상」.
+- **chunks를 다시 자른 keyPhrase 11문장:** decoy가 새 조각과 꼴이 맞는지 본다. 검사기 지적은 없다.
 
 ---
 
 ## 9. 사용자 결정 필요 — keyPhrase 문장 (en은 고치지 않음)
+
+> 1단계에서 쓴 절이다. 결정 값은 `prompts/batch15/owner-decisions.md`가 우선한다. 2단계에서 달라진 것: ① 16.0(K19)은 유지가 아니라 **바꾸기**다(§10). ② 「K8과 K9를 둘 다 바꾸면 w-go를 지운다」는 낡았다. 저작 A가 w-go를 쉬운 말로 이미 지웠다. ③ §9-6에 넘긴 것은 모두 판정했다(§4-4·§5-1·§8-2). ④ 11.2의 새 ko는 아래 표가 아니라 §5-2 끝의 값(「마취과」)을 쓴다.
 
 ### 9-1. keyPhrase 화자·tagline·persona 점검 — seed 결정
 
@@ -389,3 +846,32 @@ en은 그대로 두고 ko만 고친다(결정 없이 가능). 고치면 그 문�
 - ASA 2023 근이완 지침과 AHA 2025 마약 응급 지침의 본문.
 - 성인 각성 흥분에서 방광 팽만을 확인하는 근거.
 - 간호사가 오더 없이 수액을 여는 것(20.1·20.4).
+
+---
+
+## 10. 요청서에 없는 keyPhrase·seed 제안
+
+**16.0은 요청서의 값에 동의한다.** 1단계에서는 유지를 권했지만(§9-2 K19), 요청서가 우선이다. 새 tagline이 「무엇이 문제냐」고 물어 `I think`가 답으로 이어지고, 할 일을 같은 문장에서 바로 말하므로 늦어지지 않는다. chunks와 words는 함수를 통과했고, ko 「후두경련 같아요 — 지금 양압을 걸어 주세요.」도 맞다. order 16 첫 줄도 같은 말투로 맞췄다(O 표).
+
+아래 둘은 **반영하지 않았다.** 결과 검토의 「정할 것」에 올릴지 고르면 된다. 받지 않아도 이 문서의 다른 값은 그대로 쓸 수 있다.
+
+| 자리 | 지금 값 | 제안 값 | 이유 | 단점 |
+|---|---|---|---|---|
+| seed 13 goals 1(약) | 각성 흥분을 인지하고 안전을 확보한다 | 각성 흥분을 인지하고 산소와 통증부터 확인한다 | 새 13.3·13.4와 order가 산소와 통증을 묻는데 목표에는 없다(F12·F18) | keyPhrase 셋은 모두 안심시키는 말이라 목표와 덜 맞는다. 「안전」이 목표에서 빠진다 |
+| seed 7 goals 2(약) | 근력을 사정하고 마취팀에 보고한다 | 근력을 사정하고 마취과에 보고한다 | 문장과 카드가 모두 「마취과」로 바뀌어 이 한 곳만 남는다 | 정본 다른 주제의 seed에도 「마취팀」이 많아, 여기만 고치면 전체가 맞춰지지는 않는다 |
+
+## 11. 종합
+
+요청서의 권고 값을 모두 받은 상태로 읽었다. 단어와 뉘앙스는 대체로 좋고, 고칠 것은 **비keyPhrase 문장**과 **새 tagline에 맞지 않는 order**에 몰려 있다. HIGH를 고치고 검토 B가 새 오답을 쓴 뒤 검사기를 다시 돌리면 교체할 수 있다.
+
+| 갈래 | HIGH | MEDIUM | LOW | 합계 |
+|---|---|---|---|---|
+| 단어(§3) | 0 | 10 | 20 | 30 |
+| 뉘앙스(§4-1) | 0 | 4 | 2 | 6 |
+| context(§4-2) | 0 | 1 | 3 | 4 |
+| order(§4-4) | 3 | 11 | 4 | 18 |
+| 문장(§5-1) | 4 | 13 | 3 | 20 |
+| why(§5-4) | 0 | 13 | 10 | 23 |
+| **합계** | 7 | 52 | 42 | 101 |
+
+CRITICAL은 없다. keyPhrase ko 9(§5-2), 예문을 가는 카드(§3-2), 검토 B에 넘긴 것(§8-2), §10의 제안 둘은 이 표에 넣지 않았다.
