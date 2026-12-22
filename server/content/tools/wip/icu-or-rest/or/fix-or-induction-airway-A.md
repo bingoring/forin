@@ -75,13 +75,13 @@
 **문장·seed 요약.**
 - 비KP 문장 가운데 [범위]·[사실]인 것은 11문장이다(§5-1 S1~S11). 투여 2문장(17.5·18.4)과 결과 예측 1문장(18.5)은 ★다. 그 밖에 자기모순 1문장(S12 19.4, 중)과 (약) 5문장(S13~S17)이 있다.
 - keyPhrase 63개 가운데 결정이 필요한 것은 18개다. 바꾸기를 권하는 것이 5개(5.2·8.2·9.2·15.1·19.2), 유지를 권하는 것이 13개다(§9-2).
-- **seed는 21상황 가운데 6상황을 고친다**(§9-1).
+- **seed는 21상황 가운데 6상황을 고친다**(§9-1). **「§9-1-2에서 바뀜」**
   - 0·1: tagline이 간호사가 환자에게 하는 말이다((나)).
   - 2: tagline 뒷부분이 학습자의 질문 2.1을 상대가 거꾸로 하는 말이다((나)).
   - 10: KP 10.1 페닐레프린·10.2 매분 측정이 요청되지 않았다. 비KP 10.4는 tagline의 일부(상대의 말)다.
   - 18: KP 18.2(산소 100%)가 요청되지 않았다.
   - 20: (약) tagline의 `surgeon scrubbed in`이 위기 시간과 맞지 않는다.
-- (가)·(다)는 없다.
+- (가)·(다)는 없다. **「§9-1-2에서 바뀜」**
 
 ---
 
@@ -222,7 +222,7 @@ swap 21장의 `ko`는 정답 영어의 뜻과 맞는다. 바꾼 카드(N2·N3·N
 | S4 | (중) [범위] 13.4 | `It's okay for his mom to stay right beside him.` | 보호자 동석을 간호사가 허락한다. 결정은 마취과 의사와 기관 정책이 한다(F10). order 13 첫 줄이다 | `Is it okay for his mom to stay right beside him?` · `Is it okay / for his mom / to stay / right beside him / ?` · 「엄마가 바로 옆에 있어도 될까요?」 | w-beside example. order 13 줄 1, why 「곁에 있어도 된다고 알리고」 → 「곁에 있어도 되는지 묻고」 |
 | S5 | (중) [범위] 15.4 | `Second attempt failed, so we move to plan B.` | 기도 계획을 간호사가 선언한다. 정본 or-difficult-airway도 같은 자리를 `Should we switch to the failed airway algorithm now?`로 바꿨다(F12) | `Second attempt failed — are we moving to plan B?` · `Second attempt / failed / — are we moving / to plan B / ?` · 「두 번째 시도도 실패했어요 — 계획 B로 넘어갈까요?」 | w-fail·w-move example |
 | S6 | (중) [범위] 16.5 | `The airway looks clear, so let's secure it.` | 기도를 고정(삽관)할 때를 간호사가 정한다. order 16 끝 줄이다 | `The airway looks clear now — it's your call when to secure it.` · `The airway / looks clear now / — it's your call / when to secure it / .` · 「이제 기도가 깨끗해 보여요 — 고정할 때는 정해 주세요」 | order 16 줄 4도 이 문장으로, why 「깨끗해 보이면 고정해요」 → 「깨끗해 보이면 고정할 때를 마취과에 맡겨요」. KP 16.2 `Ready to secure the airway as soon as it's clear.`와 겹치지 않게 `ready`를 쓰지 않았다 |
-| S7 | (중) [범위] 17.4 | `This looks like anaphylaxis to me.` | 진단을 간호사의 판단(`to me`)으로 말한다. tagline이 이미 진단했으니 받아서 복창하는 꼴이 맞다(정본 or-difficult-airway의 `Understood — …` 꼴). order 17 첫 줄이다 | `Understood — we're treating this as anaphylaxis.` · `Understood / — we're treating this / as anaphylaxis / .` · 「알겠습니다 — 아나필락시스로 대응할게요」 | w-anaphylaxis example. order 17 줄 1·why 「아나필락시스로 보인다고 알리고」 → 「아나필락시스라는 판단을 받아 복창하고」 |
+| S7 | (중) [범위] 17.4 | `This looks like anaphylaxis to me.` | 진단을 간호사의 판단(`to me`)으로 말한다. tagline이 이미 진단했으니 받아서 복창하는 꼴이 맞다(정본 or-difficult-airway의 `Understood — …` 꼴). order 17 첫 줄이다 | `Understood — we're treating this as anaphylaxis.` · `Understood / — we're treating this / as anaphylaxis / .` · 「알겠습니다 — 아나필락시스로 대응할게요」 | w-anaphylaxis example. order 17 줄 1·why 「아나필락시스로 보인다고 알리고」 → 「아나필락시스라는 판단을 받아 복창하고」 **「§9-1-2에서 바뀜」** |
 | S8 | ★ [범위] 17.5 | `Epinephrine is going in now.` | 간호사가 에피네프린을 넣는다(F9). order 17 끝 줄이고 why도 「에피네프린을 넣어요」다. swap 17(N3) 정답과도 부딪힌다 | `Here's the epinephrine you asked for.` · `Here's / the epinephrine / you asked for / .` · 「요청하신 에피네프린 여기 있어요」 | order 17 줄 4·why → 「에피네프린을 건네요」. blank 새로 |
 | S9 | (중) [범위] 20.4 | `Everyone, this is a surgical airway now.` | CICO를 선언하고 외과적 기도로 가는 것은 마취과 몫이다(F4·F5). 간호사가 팀 전체에 선언한다 | `Understood — surgical airway now, I'll clear space at the neck.` · `Understood / — surgical airway now, / I'll clear space / at the neck / .` · 「알겠습니다 — 외과적 기도요, 목 주변을 비울게요」 | decoy `Team,`도 B가 새로 |
 | S10 | ★ [범위][안전] 18.4 | `Give me a second and the succinylcholine will be in.` | 간호사가 석시닐콜린을 넣는다(F7·F8). swap 18 정답(`…while you give the succinylcholine`)·why(「직접 약을 주겠다고 하면 월권」)와 정면으로 부딪힌다. order 18 끝 줄이다 | `Give me a second and the succinylcholine will be in your hand.` · `Give me a second / and the succinylcholine / will be / in your hand / .` · 「잠깐만요, 석시닐콜린을 곧 손에 건네 드릴게요」 | 넣는 사람을 마취과로 돌리는 최소 수정이다. w-second의 뜻(잠깐)과 blank `Give`가 그대로 남는다. order 18 줄 4도 이 문장으로, why 「곧 들어간다고 알려요」 → 「곧 손에 건넨다고 알려요」. KP 18.1(준비됨)과는 하는 일(건넴)이 다르다 |
@@ -246,7 +246,7 @@ swap 21장의 `ko`는 정답 영어의 뜻과 맞는다. 바꾼 카드(N2·N3·N
 
 1.4 `When you / wake up, / …`와 7.5 `We already / know / …`는 구를 지키면 V8(9낱말 이상은 4조각)을 맞출 수 없어 그대로 둔다.
 
-**X.3 판정.** 21상황의 X.3은 모두 학습자의 말이다. 8.3·9.3·14.3·15.3·16.3·17.3·19.3·20.3은 tagline을 받아 되풀이하는 확인 말(closed loop)이고, 10.3은 학습자의 관찰 보고다. 그래서 X.3을 상대 말로 보고 고칠 것은 없다. 7.3(S1)과 12.3(S3)은 내용 때문에 고친다.
+**X.3 판정.** 21상황의 X.3은 모두 학습자의 말이다. 8.3·9.3·14.3·15.3·16.3·17.3·19.3·20.3은 tagline을 받아 되풀이하는 확인 말(closed loop)이고, 10.3은 학습자의 관찰 보고다. 그래서 X.3을 상대 말로 보고 고칠 것은 없다. 7.3(S1)과 12.3(S3)은 내용 때문에 고친다. **「§9-1-2에서 바뀜」**
 
 **그대로 둔 비KP.**
 - 1.4 `When you wake up, it will all be over.` — 깨어나면 수술이 끝나 있는 것은 사실이다.
@@ -291,7 +291,7 @@ order 9 줄 3 ko 「그를 위해 머리를 더 나은 스니핑 자세로 다�
 
 | 메모 | 지적 | 판정 |
 |---|---|---|
-| A | tagline 0·1(간호사가 환자에게 하는 말), 2(방향이 뒤집힘), 8·10·15·16·17·19·20(학습자 문장과 같음) | **0·1·2는 맞다** → §9-1. 10도 seed를 고치지만 이유는 요청 없음과 10.4(상대의 말)다. 8·9·10·14·15·16·17·19·20에서 tagline과 같은 것은 비KP X.3이다(학습자가 받아서 되풀이하는 말). keyPhrase는 tagline을 되풀이하지 않고, 요청을 받아 보고하는 꼴이다. 그래서 seed를 고치지 않는다(§5-1 X.3 판정) |
+| A | tagline 0·1(간호사가 환자에게 하는 말), 2(방향이 뒤집힘), 8·10·15·16·17·19·20(학습자 문장과 같음) | **0·1·2는 맞다** → §9-1. 10도 seed를 고치지만 이유는 요청 없음과 10.4(상대의 말)다. 8·9·10·14·15·16·17·19·20에서 tagline과 같은 것은 비KP X.3이다(학습자가 받아서 되풀이하는 말). keyPhrase는 tagline을 되풀이하지 않고, 요청을 받아 보고하는 꼴이다. 그래서 seed를 고치지 않는다(§5-1 X.3 판정) **「§9-1-2에서 바뀜」** |
 | A | `drawn up` 4.0·10.1·18.1 | 요청 여부로 판정했다(F7·F11). **4.0 유지**: tagline 4가 프로포폴 복창을 요청하는 장면의 수동 보고다. **10.1 유지 + seed 10에서 요청을 만든다.** **18.1 유지**(오너 결정). ko 셋은 고친다(KO1~KO3) → K1~K3 |
 | A | 간호사가 정하거나 투여하는 말: 17.0·17.5·18.4·18.2·15.4·20.4·12.3·7.3·13.4 | **17.0은 유지한다.** tagline이 요청했고 지침의 첫 단계이며(F9), 위기에서 누구나 하는 「멈추기」다(K11). 오히려 swap 17이 틀렸다(N3). 17.5·18.4는 ★로 바꾼다(S8·S10). 18.2는 seed에서 요청을 만든다(K9). 15.4·20.4·12.3·7.3·13.4는 바꾼다(S1·S3·S4·S5·S9) |
 | A | 마취과에게 처치 방향을 말하는 말: 5.2·8.2·9.2·10.5·15.1 | 5.2·8.2·9.2·15.1은 keyPhrase라 바꾸기를 권한다(K4~K7). 10.5는 새 tagline 10이 수액을 요청하므로 그대로 둔다 |
@@ -479,23 +479,23 @@ personality·speakingStyle은 21상황 모두 상대를 묘사한다(환자는 �
 | 5 삽관 후 위치 확인 | 마취과 의사 · `단계별로 확인한다` | 확인 방법 지시 → 5.0·5.1 결과 보고 | 5.2는 K4 | 5.4 | ✓ |
 | 6 RSI 윤상연골 압박 | 마취과 의사 · `타이밍을 짚어 지시한다` | 지시 → 신호에 따른 압박 | ✓ | 6.0 | ✓ |
 | 7 흡인 위험 환자 유도 | 마취과 의사 · `위험을 짚어 지시한다` | 지시 → 흡인기·압박·튜브 준비 | ✓ (7.3은 S1) | 7.3 변형 | ✓ |
-| 8 마스크 환기 보조 | 마취과 의사 · `도움을 구체적으로 요청한다` | 요청 → 8.0 양손 밀착 | 8.2는 K5 · 8.3은 받아서 되풀이 | 8.3 | ✓ |
-| 9 삽관 재시도 준비 | 마취과 의사 · `다음 단계를 지시한다` | 지시 → 9.0 자세. 9.1 비디오 후두경은 tagline에 없지만, slider 9가 「건네며 준비됐다고 알림」을 정답으로 가르치는 꼴이다(K16) | 9.2는 K6 | 9.3 | ✓ |
-| 10 유도 중 저혈압 대응 | 마취과 의사 · `대응을 지시한다` | 앞부분은 10.3이 받아 되풀이하는 관찰이다. 뒷부분 `I may need a vasopressor`는 비KP 10.4와 같은 상대의 말이다. 10.1 페닐레프린·10.2 매분 측정은 요청되지 않았다 | 10.1(K2) · 10.2(K17) | 10.3 | **요청 없음** |
+| 8 마스크 환기 보조 | 마취과 의사 · `도움을 구체적으로 요청한다` | 요청 → 8.0 양손 밀착 | 8.2는 K5 · 8.3은 받아서 되풀이 | 8.3 | ✓ **「§9-1-2에서 바뀜」** |
+| 9 삽관 재시도 준비 | 마취과 의사 · `다음 단계를 지시한다` | 지시 → 9.0 자세. 9.1 비디오 후두경은 tagline에 없지만, slider 9가 「건네며 준비됐다고 알림」을 정답으로 가르치는 꼴이다(K16) | 9.2는 K6 | 9.3 | ✓ **「§9-1-2에서 바뀜」** |
+| 10 유도 중 저혈압 대응 | 마취과 의사 · `대응을 지시한다` | 앞부분은 10.3이 받아 되풀이하는 관찰이다. 뒷부분 `I may need a vasopressor`는 비KP 10.4와 같은 상대의 말이다. 10.1 페닐레프린·10.2 매분 측정은 요청되지 않았다 | 10.1(K2) · 10.2(K17) | 10.3 | **요청 없음** **「§9-1-2에서 바뀜」** |
 | 11 기도 확보 자세 보조 | CRNA · `자세를 함께 맞춘다` | 요청 → 패드·높이 보고 | ✓ | 11.0 | ✓ |
 | 12 튜브 고정·커프 확인 | CRNA · `수치로 확인한다` | 지시(22) → 12.0 복창 · 12.1 커프 보고 | ✓ (12.3은 S3) | 12.3 | ✓ |
 | 13 소아 유도 보조 | 마취과 의사 · `차분하게 협응한다` | 요청 → 13.0 부드럽게 잡기 | ✓ (13.4는 S4) | 13.4 | ✓ |
-| 14 후두마스크 대안 준비 | 마취과 의사 · `백업 계획을 지시한다` | 지시 → LMA 준비 보고(14.3은 받아서 되풀이) | ✓ | 14.3 | ✓ |
-| 15 삽관 실패 저산소 | 마취과 의사 · `긴박하게 지시한다` | 지시(`call for help`) → 15.0 호출 | 15.1은 K7 · 15.2는 K12 | 15.3 | ✓ |
-| 16 흡인 발생 대응 | 마취과 의사 · `짧게 지시한다` | 지시 → 16.0 흡인 · 16.1 고개 돌리기 | ✓ (뉘앙스 N1·N4) | 16.3 | ✓ |
-| 17 유도 중 아나필락시스 | 마취과 의사 · `긴박하게 지시한다` | 지시(`get epinephrine and stop the agent`) → 17.0·17.1 | 17.0은 K11 | 17.4 | ✓ |
-| 18 후두경련 발생 | 마취과 의사 · `긴박하게 지시한다` | 지시(`positive pressure and jaw thrust, and draw up succinylcholine`) → 18.0·18.1. **18.2 산소 100%는 요청되지 않았다** | 18.0(K10) · 18.1(K3) · 18.2(K9) | 18.3 | **요청 없음** |
-| 19 산소포화도 급강하 | 마취과 의사 · `긴박하게 지시한다` | 지시 → 19.0 백 환기 · 19.1 확인 | 19.2는 K8 | 19.3 | ✓ |
-| 20 외과적 기도 준비 | 마취과 의사 · `위기 지시를 내린다` | 지시 → 20.0 키트 · 20.1 외과의 · 20.2 호출. `the surgeon scrubbed in`은 손을 씻고 가운을 입을 시간을 기다리는 말이라 CICO 장면과 맞지 않는다(F5: 외과의가 바로 오지 못할 수 있어 마취과 의사가 할 수 있어야 함) | 20.1은 K13 | 20.3 | **(약)** |
+| 14 후두마스크 대안 준비 | 마취과 의사 · `백업 계획을 지시한다` | 지시 → LMA 준비 보고(14.3은 받아서 되풀이) | ✓ | 14.3 | ✓ **「§9-1-2에서 바뀜」** |
+| 15 삽관 실패 저산소 | 마취과 의사 · `긴박하게 지시한다` | 지시(`call for help`) → 15.0 호출 | 15.1은 K7 · 15.2는 K12 | 15.3 | ✓ **「§9-1-2에서 바뀜」** |
+| 16 흡인 발생 대응 | 마취과 의사 · `짧게 지시한다` | 지시 → 16.0 흡인 · 16.1 고개 돌리기 | ✓ (뉘앙스 N1·N4) | 16.3 | ✓ **「§9-1-2에서 바뀜」** |
+| 17 유도 중 아나필락시스 | 마취과 의사 · `긴박하게 지시한다` | 지시(`get epinephrine and stop the agent`) → 17.0·17.1 | 17.0은 K11 | 17.4 | ✓ **「§9-1-2에서 바뀜」** |
+| 18 후두경련 발생 | 마취과 의사 · `긴박하게 지시한다` | 지시(`positive pressure and jaw thrust, and draw up succinylcholine`) → 18.0·18.1. **18.2 산소 100%는 요청되지 않았다** | 18.0(K10) · 18.1(K3) · 18.2(K9) | 18.3 | **요청 없음** **「§9-1-2에서 바뀜」** |
+| 19 산소포화도 급강하 | 마취과 의사 · `긴박하게 지시한다` | 지시 → 19.0 백 환기 · 19.1 확인 | 19.2는 K8 | 19.3 | ✓ **「§9-1-2에서 바뀜」** |
+| 20 외과적 기도 준비 | 마취과 의사 · `위기 지시를 내린다` | 지시 → 20.0 키트 · 20.1 외과의 · 20.2 호출. `the surgeon scrubbed in`은 손을 씻고 가운을 입을 시간을 기다리는 말이라 CICO 장면과 맞지 않는다(F5: 외과의가 바로 오지 못할 수 있어 마취과 의사가 할 수 있어야 함) | 20.1은 K13 | 20.3 | **(약)** **「§9-1-2에서 바뀜」** |
 
-**(다) 판정의 기준.** X.3이 tagline과 같은 말로 시작하는 상황은 9곳이다(8·9·10·14·15·16·17·19·20).
+**(다) 판정의 기준.** X.3이 tagline과 같은 말로 시작하는 상황은 9곳이다(8·9·10·14·15·16·17·19·20). **「§9-1-2에서 바뀜」**
 - 이 X.3은 모두 상대가 방금 한 말을 받아 되풀이하는 확인 말(closed loop)로 짜였다. 위기에서 상황을 복창하는 것은 맞는 말이다. 그래서 이것만으로는 (다)로 보지 않았다. 저작 메모 A는 이 상황들을 한 묶음으로 지적했다. 이 검토는 9곳 모두에 같은 기준을 적용했다.
-- 이 기준으로 (다)인 상황은 없다.
+- 이 기준으로 (다)인 상황은 없다. **「§9-1-2에서 바뀜」**
 - 10을 고치는 이유는 둘이다. 첫째, keyPhrase 10.1(페닐레프린)·10.2(매분 측정)를 아무도 요청하지 않았다. 둘째, tagline 뒷부분 `I may need a vasopressor`가 비KP 10.4와 같은 문자열이라 학습자 문장이 상대의 목소리가 된다(S2).
 
 **새 tagline의 원칙:**
@@ -519,6 +519,87 @@ personality·speakingStyle은 21상황 모두 상대를 묘사한다(환자는 �
 | 20 | `We can't intubate or ventilate — I need the cricothyrotomy kit open and the surgeon scrubbed in.` | `scrubbed in`은 위기 시간과 맞지 않는다. 20.1 `at the head of the bed`와도 어긋난다 | `We can't intubate or ventilate — open the cricothyrotomy kit and get the surgeon here now.` | 약 | 20.0(키트) → 20.2(호출) → 20.1(도착)로 이어진다 |
 
 brief·goals·skills는 고칠 곳이 없다. 18 goals 「양압 환기를 지원한다」와 10 brief 「수액과 승압제를 준비해」는 새 tagline과 맞는다. persona는 바꾸지 않는다.
+
+### 9-1-2. tagline과 order 첫 줄의 이어짐 — 다시 판정 (2026-12-22)
+
+기준은 DECISIONS 2026-12-04의 문구다. 「tagline은 학습자의 첫 keyPhrase와 order 첫 줄로 이어져야 한다. 학습자가 이어서 묻거나 확인할 내용을 상대가 먼저 말하지 않는다.」 §9-1은 X.3을 「받아 되풀이하는 말」로 보고 ✓로 두었다. 그런데 order 첫 줄이 바로 그 X.3이라, 대화가 방금 들은 말을 되풀이하며 시작된다. 이 문구로는 결함이 맞다. **9상황 모두 (다)로 바꾼다. 같은 꼴인 18도 (다)다.**
+
+가르는 선은 다음과 같다.
+- **상황 서술**(혈압이 떨어졌다, 흡인됐다)을 상대가 먼저 하고 학습자가 같은 말을 하면 (다)다.
+- **지시**(흡인해라, 키트를 열어라)에 학습자가 「하고 있다·준비됐다」로 답하면 (다)가 아니다. 상대 몫의 일은 요청이 있어야 보고할 수 있다(묶음 9, F11).
+
+길은 둘이다. **(i)** tagline에서 상황 서술을 빼고 요청은 남긴다(seed라 오너 결정). **(ii)** tagline은 두고 X.3과 order 첫 줄을 다시 쓴다(keyPhrase가 아니라 바로 고칠 수 있다). 고르는 기준은 「그 상황 서술을 간호사가 말해도 되는가」다. 관찰(혈압·산소포화도)이면 (i), 진단·기도 실패 선언·상대만 아는 사정이면 (ii)를 권한다.
+
+**판정**
+
+| 상황 | tagline(지금) | X.0 / X.1 / X.2 | X.3 | order 첫 줄 | §9-1 → 새 판정 | 권고 |
+|---|---|---|---|---|---|---|
+| 8 | `I'm having trouble ventilating — give me a two-handed mask seal while I bag him.` | 양손 밀착 / jaw thrust / 구강 기도기 | `You're having trouble ventilating — let me help with the seal.` | X.3 | ✓ → **(다)** | (ii) |
+| 9 | `First attempt failed — let's reposition, switch blades, and I'll try again on the next pass.` | 자세 / 비디오 후두경 / 백 환기 | `First attempt didn't work, so let's change something.` | X.3 | ✓ → **(다)** | (ii) |
+| 10 | `His pressure dropped after induction — let's give fluids and I may need a vasopressor.` | 수액 / 페닐레프린 / 매분 측정 | `His pressure dropped right after induction.` | X.3 | 요청 없음 → **(다)+요청 없음** | (i) |
+| 14 | `If the tube won't pass, I want an LMA ready as a backup — pull the right size for me.` | LMA 준비 / 커프 / 손에 건넴 | `If the tube can't pass, the LMA is our backup plan.` | X.3 | ✓ → **(다)** | (ii) |
+| 15 | `I can't intubate and his sats are dropping — go to the difficult airway algorithm and call for help.` | 카트·지원 호출 / LMA / 외과의 | `Sats are dropping fast — we need help now.` | X.3 | ✓ → **(다)** | (i) |
+| 16 | `He aspirated — turn him to the side, deep suction now, and let's protect that airway.` | 흡인 / 고개 돌림 / 고정 준비 | `He aspirated — I'm suctioning deep right now.` | X.3 | ✓ → **(다)** | (ii) |
+| 17 | `He's crashing right after the drugs — this looks like anaphylaxis, get epinephrine and stop the agent.` | 약 중단 / 에피네프린·수액 / 호출 | `His pressure crashed right after the drugs.` | 17.4 `This looks like anaphylaxis to me.` | ✓ → **(다)** | (i)+order 첫 줄 |
+| 18 | `He's laryngospasming — positive pressure and jaw thrust, and draw up succinylcholine now.` | 양압 / 석시닐콜린 / 산소 100% | `His airway is spasming, so I'm sealing tight.` | X.3 | 요청 없음 → **(다)+요청 없음** | (ii)+seed 18 |
+| 19 | `His sats are dropping fast — bag him with a hundred percent oxygen and let's find the problem.` | 백 환기 / 확인 / 도움 요청 | `His oxygen is dropping and I don't know why yet.` | X.3 | ✓ → **(다)** | (i) |
+| 20 | `We can't intubate or ventilate — I need the cricothyrotomy kit open and the surgeon scrubbed in.` | 키트 / 외과의 / 호출 | `We can't intubate and we can't ventilate him.` | X.3 | (약) → **(다)+(약)** | (ii)+seed 20 |
+
+**두 길의 비교**
+
+| 상황 | (i) tagline | (ii) X.3 = order 첫 줄 | 권하는 까닭 |
+|---|---|---|---|
+| 8 | `Give me a two-handed mask seal while I bag him.` | **`Let me help with the seal — tell me if you still have trouble ventilating.`** 「밀착을 도와드릴게요 — 그래도 환기가 잘 안 되면 말씀해 주세요.」 | **(ii).** 환기가 안 된다는 것은 백을 짜는 사람이 아는 일이다. slider 8 cue도 마취과 의사가 그렇게 말하는 장면이라 (i)이면 cue까지 고쳐야 한다 |
+| 9 | `Let's reposition and switch blades — I'll try again on the next pass.` | **`Got it — I'll change the setup so the next attempt works better.`** 「알겠습니다 — 다음 시도가 더 잘되게 준비를 바꿀게요.」 | **(ii).** (i)로 실패를 빼도 `let's change something`이 「자세와 블레이드를 바꾸자」는 지시를 되풀이한다 |
+| 10 | **`Watch his pressure after induction — if it drops, open the fluids and have phenylephrine ready.`**(§9-1 제안 그대로) | `I'm watching how far his pressure drops after induction.` | **(i).** 요청이 없던 10.1·10.2를 (ii)로는 풀 수 없다 |
+| 14 | `Pull the right size LMA for me before we start.` | **`Which size LMA do you want if the tube can't pass?`** 「튜브가 안 들어가면 어떤 사이즈의 후두마스크를 쓰시겠어요?」 | **(ii).** (i)이면 예비 계획을 간호사가 정하는 말이 된다. 질문은 14.0과 slider 14 정답 `The LMA size you asked for…`로 이어진다 |
+| 15 | **`I can't intubate — go to the difficult airway algorithm and call for help.`** | `Help is on the way — I'll call out his sats while they drop.` | **(i).** 산소포화도 하락은 간호사가 알릴 관찰이다. 요청 둘은 남아 15.0이 답이 된다. 15.3과 order는 그대로다 |
+| 16 | `Turn him to the side, deep suction now, and let's protect that airway.` | **`I'm suctioning deep right now to get out what he aspirated.`** 「기도로 넘어간 걸 빼내려고 지금 깊이 흡인하고 있어요.」 | **(ii).** (i)이면 이유 없는 지시가 되고, 흡인이 일어났다는 판단을 간호사가 먼저 한다 |
+| 17 | **`This looks like anaphylaxis — get epinephrine and stop the agent.`** | `Got it — his pressure crashed right after the drugs, so I'm calling for help.` | **(i).** 진단은 마취과에 남기고, 혈압 급락은 17.3이 근거로 보탠다. **order 첫 줄은 17.4에서 17.3으로 바꾼다** |
+| 18 | `A hundred percent oxygen, positive pressure, jaw thrust — and draw up succinylcholine.` | **`I'm sealing tight — tell me when the airway spasm breaks.`** 「꽉 밀착시키고 있어요 — 기도 경련이 풀리면 말씀해 주세요.」 | **(ii).** (i)이면 간호사가 후두경련을 진단한다. slider 18 why가 월권이라고 가르치는 일이다 |
+| 19 | **`Something's wrong — bag him with a hundred percent oxygen and let's find the problem.`** | `I'm still looking for why his oxygen is dropping.` | **(i).** 산소가 떨어진다는 첫 보고를 19.3이 하게 된다. 요청은 남아 19.0·19.1이 답이 된다. 19.3과 order는 그대로다 |
+| 20 | `Open the cricothyrotomy kit and get the surgeon here now.` | **`Can't intubate, can't ventilate — I'll tell the whole team now.`** 「삽관 불가, 환기 불가 — 지금 팀 전체에 알릴게요.」 | **(ii).** (i)이면 삽관·환기 실패를 간호사가 선언한다(F4·F5). 짧게 복창하고 다음 행동(팀에 알림)을 보탠다. order 줄 2 호출로 이어진다 |
+
+굵은 값이 권하는 값이다. 굵지 않은 (ii) 값(10·15·17·19)은 비교용이고 chunks를 확인하지 않았다.
+
+**새 X.3의 chunks와 words**(V5·V8·V9, words가 문장에 나오는지, 고아 단어 0 확인)
+
+| 문장 | chunks | words | B가 다시 볼 것 |
+|---|---|---|---|
+| 8.3 | `Let me help / with the seal / — tell me / if you still have / trouble ventilating / .` | 그대로 | 빈칸 `seal` 유지 가능. w-trouble·w-ventilate example |
+| 9.3 | `Got it / — I'll change the setup / so the next attempt / works better / .` | 그대로 | 빈칸 `change` 오답 `finish`는 정답으로도 읽힌다 → 바꾼다. decoy `was close,`가 맞지 않는다. w-work·w-change example |
+| 14.3 | `Which size LMA / do you want / if the tube / can't pass / ?` | w-tube·w-pass·w-lma·w-size(w-backup·w-plan 빠짐, 다른 문장에 남음) | decoy `usual size` 새로. 빈칸 `LMA` 유지 가능(오답 `bag`은 §7대로 `tray`). w-pass example |
+| 16.3 | `I'm suctioning deep / right now / to get out / what he aspirated / .` | 그대로 | 빈칸 `suctioning` 유지 가능. w-aspirate example |
+| 18.3 | `I'm sealing tight / — tell me / when the airway spasm / breaks / .` | 그대로 | 빈칸 정답 `spasming`이 사라져 새로. decoy `so I'm labeling` 새로. w-spasm example |
+| 20.3 | `Can't intubate, / can't ventilate / — I'll tell / the whole team / now / .` | 그대로 | 빈칸 `intubate` 유지 가능. decoy `and we must` 새로. w-intubate example |
+
+여섯 문장 모두 tag·icon·why·decoy·distractorsKo 둘을 새 문장에 맞춰 다시 쓴다. order는 줄 1의 en·ko·note와 why를 맞춘다. 8.3·9.3·14.3·16.3·18.3·20.3이 모두 줄 1이다.
+
+**tagline을 바꾸는 상황에서 다시 볼 곳**
+
+| 상황 | 문장·빈칸·오답 | order | 뉘앙스 |
+|---|---|---|---|
+| 10 | 10.4는 S2대로 바꾼다. 나머지는 그대로 | 줄 1 그대로. 줄 4는 §10대로 | slider·swap·context 그대로. swap 오답(승압제를 직접 시작)은 「준비」만 요청받았으므로 여전히 틀리다 |
+| 15 | 그대로 | 그대로 | 그대로. slider cue 「산소포화도가 떨어지는 위기」는 장면 설명이라 부딪히지 않는다 |
+| 17 | 17.4는 S7 그대로 쓸 수 있다(진단이 tagline에 남음). 17.4 빈칸 오답은 진단명이라 여전히 틀리다 | **줄 1을 17.3 `His pressure crashed right after the drugs.`로**(§10의 S7 문장 대신). why 「혈압이 급락했다고 알리고, 도움과 카트를 부르고, 에피네프린과 수액을 준비한 뒤, 요청받은 에피네프린을 건네요.」 | slider cue 「마취과 의사가 아나필락시스를 의심한다」와 맞다. swap은 N3대로 |
+| 18 | 18.2·18.0·18.1 그대로 | 줄 1을 새 18.3으로. 줄 2 `With the seal tight, …`와 이어진다 | slider는 N8대로 cue만 |
+| 19 | 그대로 | 그대로 | slider 오답 `Everything is probably fine…`은 새 tagline 뒤에도 틀리다 |
+| 20 | 그대로 | 줄 1을 새 20.3으로 | 그대로 |
+
+**이미 제안한 tagline 10·18·20 재확인**
+- **10: 그대로 권한다.** `if it drops`는 조건이지 보고가 아니다. 떨어졌다는 첫 보고는 10.3이 한다.
+- **18: tagline은 그대로 권하고 18.3을 바꾼다.** 처치를 한 번에 늘어놓는 것은 (다)가 아니다. 학습자가 묻거나 확인할 내용이 아니라 지시이고, 18.0~18.2는 그 지시에 「하고 있다·준비됐다」로 답한다. 산소와 약은 마취과 몫이라 요청을 빼면 묶음 9 기준에 걸린다. (다)인 부분은 `He's laryngospasming`과 옛 18.3의 겹침뿐이다.
+- **20: tagline은 그대로 권하고 20.3을 바꾼다.** 앞부분의 실패 선언은 마취과가 할 말이라 남긴다.
+
+**오답 대조**(`_reviewA_or-induction-airway_912.py` → `.txt`): 새 값을 같은 상황의 swap·slider·context 오답, 빈칸 오답과 스크립트로 대 봤고, 새 문장의 decoy 겹침은 스크립트로, distractorsKo는 눈으로 봤다. tagline 때문에 정답이 둘이 되는 곳은 없다. 9.3 빈칸 `finish` 하나만 바꿔야 한다. 새 수치와 새 임상 사실은 넣지 않았다.
+
+**확신이 낮은 것**
+- 19 (i): `Something's wrong`은 막연하다. 모니터를 보는 마취과 의사가 산소포화도를 말하지 않는 것이 조금 어색하다.
+- 17 (i): 17.4(S7)는 여전히 tagline의 진단을 받아 말한다. 첫 줄이 아니고 짧은 복창이라 두었다.
+- 18: tagline 하나에 지시가 넷이라 길다. K9를 질문 꼴로 고르면 `a hundred percent oxygen`을 뺄 수 있다.
+- 20.3: 짧은 복창이 남는다. 되풀이를 아주 없애려면 `I'll tell the whole team we can't intubate or ventilate.`로 쓸 수 있다.
+
+**개수 변화:** seed를 고치는 상황은 6 → **9**(0·1·2·10·15·17·18·19·20)다. (다)는 0 → **10**이고, ✓는 15 → **8**(3·4·5·6·7·11·12·13)이다. 비keyPhrase 문장이 (중) 6건(8.3·9.3·14.3·16.3·18.3·20.3) 늘어 고칠 것은 51 → **57건**, (중)은 22 → **28건**이다.
 
 ### 9-2. keyPhrase 문장 결정
 
@@ -621,8 +702,8 @@ chunks를 바꾸면 decoy가 새 조각과 겹치지 않는지 B가 다시 본�
 - **order 줄:**
   - **★ 18 줄 4** `Give me a second and the succinylcholine will be in.` → S10 새 문장 `Give me a second and the succinylcholine will be in your hand.` · ko 「잠깐만요, 석시닐콜린을 곧 손에 건네 드릴게요」 · why 「…부족할 때를 대비한 약을 준비한 뒤, 곧 손에 건넨다고 알려요」. 줄 3 ko는 KO3대로 「…석시닐콜린은 뽑아 두었고 바로 쓸 수 있어요」.
   - **★ 17 줄 4** `Epinephrine is going in now.` → S8 문장 `Here's the epinephrine you asked for.` · ko 「요청하신 에피네프린 여기 있어요」.
-    - 줄 1 `This looks like anaphylaxis to me.` → S7 문장 `Understood — we're treating this as anaphylaxis.`
-    - why 「아나필락시스라는 판단을 받아 복창하고, 도움과 카트를 부르고, 에피네프린과 수액을 준비한 뒤, 요청받은 에피네프린을 건네요.」
+    - 줄 1 `This looks like anaphylaxis to me.` → S7 문장 `Understood — we're treating this as anaphylaxis.` **「§9-1-2에서 바뀜」**
+    - why 「아나필락시스라는 판단을 받아 복창하고, 도움과 카트를 부르고, 에피네프린과 수액을 준비한 뒤, 요청받은 에피네프린을 건네요.」 **「§9-1-2에서 바뀜」**
   - (중) 12 줄 1 → S3 문장. 줄 2 `So I'm securing…` → `With that confirmed, I'm securing the tube at twenty-two centimeters.` · ko 「확인됐으니 튜브를 22센티미터에서 고정하고 있어요」. why 「눈금을 알리고 맞는지 확인받은 뒤 그 깊이에서 고정하고…」.
   - (중) 13 줄 1 → S4 문장 · ko 「엄마가 바로 옆에 있어도 될까요?」. why 「엄마가 곁에 있어도 되는지 묻고…」.
   - (중) 10 줄 4 → S2 문장. 줄 3 ko는 KO5대로. why 「…회복되지 않을 때를 대비해 승압제를 쓸지 물어요」.
@@ -659,7 +740,7 @@ chunks를 바꾸면 decoy가 새 조각과 겹치지 않는지 B가 다시 본�
 - **뉘앙스가 KP·tagline과 반대로 가르친다.** swap 17은 요청받은 의심 약 중단을 월권으로 가르치고([사실]), slider 16·swap 16은 요청받은 체위 변경을 월권이나 되묻기로 가르친다(★).
 - **학습자에게 보이는 why 15곳에 저작 메모가 새어 있다.**
 - **도움 요청을 조건부로 미루는 KP 19.2**([사실], 사용자 결정 K8).
-- **seed 6상황**: 0·1은 tagline이 간호사의 말이고, 2는 질문의 방향이 뒤집혔다. 10은 요청이 없고 비KP 10.4가 상대의 말이다. 18은 요청이 없고, 20은 (약) 시간이 맞지 않는다.
+- **seed 6상황**: 0·1은 tagline이 간호사의 말이고, 2는 질문의 방향이 뒤집혔다. 10은 요청이 없고 비KP 10.4가 상대의 말이다. 18은 요청이 없고, 20은 (약) 시간이 맞지 않는다. **「§9-1-2에서 바뀜」**
 
 그 밖에 고칠 것은 다음과 같다.
 - 불쾌한 조각·오답 4개(chick, 중 hemp·bang, 약 steamy).
@@ -667,12 +748,12 @@ chunks를 바꾸면 decoy가 새 조각과 겹치지 않는지 B가 다시 본�
 - ko를 되풀이한 cue 16개.
 - (약) context 3장의 어색한 장면이 위기에 낱말 정의를 늘어놓는 말이라 너무 쉽게 골라진다.
 
-★ 항목과 [안전]·[사실]·[범위] 항목을 고치고, §9의 사용자 결정(K4~K8, seed 0·1·2·10·18·20, chunks)을 반영한다. 그다음 다시 검사를 통과하면 내보내도 된다.
+★ 항목과 [안전]·[사실]·[범위] 항목을 고치고, §9의 사용자 결정(K4~K8, seed 0·1·2·10·18·20, chunks)을 반영한다. 그다음 다시 검사를 통과하면 내보내도 된다. **「§9-1-2에서 바뀜」**
 
-**개수:** 고칠 것 **51건** = 단어 14(W1~W14) · 뉘앙스 7(N1~N5·N7·N8) · context 4(C1~C4) · swap ko 2(SK1·SK2) · 문장 17(S1~S17) · KP ko 7(KO1~KO7).
+**개수:** 고칠 것 **51건** = 단어 14(W1~W14) · 뉘앙스 7(N1~N5·N7·N8) · context 4(C1~C4) · swap ko 2(SK1·SK2) · 문장 17(S1~S17) · KP ko 7(KO1~KO7). **「§9-1-2에서 바뀜」**
 - **★ 9건:** W1 · W5 · N1 · N2 · N3 · N4 · S8 · S10 · S11.
 - **안전·사실 5건:** [안전] 1(S10) · [사실] 4(N3 · C4 · S1 · S11). [범위]까지 넣으면 13건이다([범위] 10: S1~S10).
-- **(중) 22건:** W2 · W3 · W6 · W7 · W8 · W9 · W10 · W14 · N5 · S1~S7 · S9 · S12 · KO2~KO5.
+- **(중) 22건:** W2 · W3 · W6 · W7 · W8 · W9 · W10 · W14 · N5 · S1~S7 · S9 · S12 · KO2~KO5. **「§9-1-2에서 바뀜」**
 - **(약) 20건:** W4 · W11 · W12 · W13 · N7 · N8 · C1~C4 · SK1 · SK2 · S13~S17 · KO1 · KO6 · KO7.
 - 딸린 것 2건(개수에 넣지 않음): W15(example 갱신) · N6(swap 19, K8에 딸림).
 - B에게 넘길 것은 개수에 넣지 않았다(§10). order 줄(★ 2, 중 5, 약 5), why 누출 15곳, 빈칸 오답 17문장, 비KP chunks 5문장이 그렇다.
@@ -681,8 +762,8 @@ chunks를 바꾸면 decoy가 새 조각과 겹치지 않는지 B가 다시 본�
 - **KP 63문장:** 결정이 필요한 것은 18문장이다. 나머지 45문장은 ✓다.
   - 바꾸기 5건(모두 중): K4 5.2 · K5 8.2 · K6 9.2 · K7 15.1 · K8 19.2([사실]).
   - 유지 13건: K1 4.0(약) · K2 10.1(seed 10 조건) · K3 18.1(결정됨) · K9 18.2(약, seed 18 조건) · K10 18.0 · K11 17.0 · K12 15.2 · K13 20.1(약) · K14 12.0 · K15 2.1(seed 2 필요) · K16 9.1(약) · K17 10.2(seed 10과 함께) · K18 12.1.
-- **seed 21상황:** 6상황을 고친다.
+- **seed 21상황:** 6상황을 고친다. **「§9-1-2에서 바뀜」**
   - 0·1·2는 (나)다. 10·18은 요청이 없다(10은 비KP 10.4가 tagline의 일부이기도 하다). 20은 (약)이다.
-  - (가)·(다)는 없다. 15상황은 ✓다.
+  - (가)·(다)는 없다. 15상황은 ✓다. **「§9-1-2에서 바뀜」**
   - persona는 바꾸지 않는다. brief·goals도 바꾸지 않는다.
 - **KP chunks 구 경계 20건**(§9-3, 그중 18.1은 결정 값). 구를 지키면 V8을 맞출 수 없어 그대로 두는 KP는 6건이다.
