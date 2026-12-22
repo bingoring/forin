@@ -22,7 +22,7 @@ stage: 09-lesson-four-steps
      | 6 | regional 12.2(keyPhrase) | `If a headache starts, lying down and staying hydrated can ease it.` | `If a headache starts, lying down can ease it — and stay hydrated.` 「두통이 생기면 누워 있는 게 덜어 줄 수 있어요 — 수분도 잘 유지하세요.」 | **바꾸기(약).** 2023 다학회 지침은 수분을 「유지」하라고만 하고, 두통을 덜어 준다고는 하지 않는다 |
      | 7 | regional 20.0(keyPhrase) | `The spinal didn't give us enough coverage.` | `The anesthesiologist says the spinal didn't give us enough coverage.` 「마취과 선생님이 척추마취로는 범위가 충분하지 않다고 하세요.」 | **바꾸기(약).** 환자에게 실패를 간호사가 확정해 말한다. 재확인자는 `The spinal may not give you enough coverage.`도 냈지만, 「충분하지 않았음을 알린다」는 승인된 goal과 어긋나 앞의 값을 추천한다 |
      | 8 | regional 9.0(keyPhrase) | `Tell me right away if you feel any shooting or electric feeling.` | `Tell me right away if that shooting or electric feeling returns.` 「찌릿하거나 전기가 흐르는 그 느낌이 다시 들면 바로 말씀해 주세요.」 | **바꾸기(약).** 환자가 방금 이상한 느낌을 말했는데 처음 듣는 것처럼 답한다. 다만 order 9 줄 3과 가까워진다 |
-     | 9 | induction 상황 10의 keyPhrase 순서 | 10.0(수액)이 10.3(혈압 보고)보다 앞 | 순서만 바꿈 | **그대로.** order 10이 이미 혈압 보고로 시작해 흐름을 가르친다 |
+     | 9 | induction 상황 10의 문장 순서 | 10.0(keyPhrase, 수액)이 10.3(혈압 보고)보다 앞 | 순서만 바꿈 | **그대로.** order 10이 이미 혈압 보고로 시작해 흐름을 가르친다 |
 
      1·2·6·7·8의 조각 나누기는 `RECHECK-opus-b14.md` 4절에 있고, 검사 함수를 통과했으며 새 단어 카드가 필요 없다.
   3. **이미 정한 값을 리뷰어가 약하게 다시 짚은 것.** 2026-12-22 결정에서 정한 값이라 그대로 두기를 추천한다. 다른 선택은 해당 값을 다시 여는 것이다.
