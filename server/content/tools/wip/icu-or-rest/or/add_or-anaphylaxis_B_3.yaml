@@ -1,0 +1,316 @@
+# row: [tag, icon, why, decoy, [form, ko], [form, ko], [answer, wrong x3]]
+- title: 이상성 반응 감시
+  s:
+  - - 재발 경고
+    - bell
+    - can hit으로 반드시는 아니지만 대비해야 한다는 뜻을 전해요.
+    - A second mattress
+    - [U, 두 번째 파동은 회복실에서도 올 수 있어요.]
+    - [F, 회복실에서는 환자가 직접 증상을 말해요.]
+    - [wave, bandage, shift, visitor]
+  - - 퇴실 신중
+    - lock
+    - don't rush를 뒤에 붙여 좋아 보여도 서둘러 보내지 말자고 해요.
+    - the cleaning
+    - [O, 계속 감시하며 새 증상은 말씀하게 하세요.]
+    - [O, 계속 감시한 값은 시간순으로 남기세요.]
+    - [discharge, paperwork, cleaning, dressing]
+  - - 곁에 두기
+    - pushpin
+    - at the bedside로 어디에 둘지까지 말해 찾는 시간을 없애요.
+    - and linens stay
+    - [P, 곁에 둔 수액의 기간을 보세요.]
+    - [O, 곁에 두는 에피 농도를 읽으세요.]
+    - [fluids, linens, slippers, forms]
+  - - 호전 뒤 주의
+    - faceWorried
+    - even after she looks fine으로 겉모습만 보고 안심하지 말자고 해요.
+    - Biopsy results
+    - [U, 이상성 반응은 첫 반응과 다른 모습일 수도 있어요.]
+    - [F, 환자분께는 다시 살펴야 할 증상을 설명할 수 있어요.]
+    - [Biphasic, Dental, Motion, Sunburn]
+  - - 감시 연장
+    - monitor
+    - several more hours로 지금까지에 더해 이어 가자는 뜻을 분명히 해요.
+    - Let's keep shaving her
+    - [P, 감시용 알람을 켭시다.]
+    - [O, 감시할 간격을 정합시다.]
+    - [monitoring, weighing, bathing, feeding]
+  order:
+    ko: 재발 살피는 회복실 순서
+    why: 지켜보겠다고 답한 뒤 감시를 이어 두고, 알릴 증상을 환자에게 말해 주고, 팀에 약속해요.
+    lines:
+    - ['Agreed, I''ll keep her on the monitor right here.', monitor, '동의해요, 여기서 모니터를 계속 달아 둘게요.', 유지]
+    - ['While she''s on it, I''ll tell her which symptoms to report.', speech, 다는 동안 알려야 할 증상을 말씀드릴게요., 교육]
+    - ['Those include itching, tight breathing, or feeling faint again.', faceWorried, '가려움, 숨 답답함, 다시 어지러움 같은 거예요.', 증상]
+    - ['If she mentions any of them, I''ll tell you at once.', pager, 그중 하나라도 말하면 바로 알릴게요., 보고]
+- title: 아나필락시스 쇼크
+  s:
+  - - 쇼크 선언
+    - siren
+    - 진단명을 먼저 분명히 말하면 방 안의 모두가 같은 상황으로 움직여요.
+    - an allergy poster
+    - [P, 에피를 뽑는 주사기와 라벨을 꺼내 두세요.]
+    - [P, 뽑아 둔 에피에는 이름과 농도를 표시해 두세요.]
+    - [shock, label, poster, survey]
+  - - 유발 중단
+    - cross
+    - Stop을 앞에 두어 원인을 끊는 일과 산소를 한 흐름으로 말해요.
+    - 100 percent cotton
+    - [P, 중단하기 쉽도록 달린 주입을 하나씩 손으로 따라가세요.]
+    - [P, 산소로 가면서 회로에 빠진 데가 없는지 살펴 주세요.]
+    - [oxygen, cotton, silk, wool]
+  - - 지원 요청
+    - pager
+    - Call for help를 첫머리에 두어 사람을 부르는 일이 밀리지 않게 해요.
+    - the stopwatch
+    - [P, 도움 요청 버튼 앞의 물건을 치우세요.]
+    - [O, 시작하는 알고리즘의 지침 카드를 펼치세요.]
+    - [algorithm, inventory, lecture, brochure]
+  - - 속도 요청
+    - run
+    - Everyone과 right now로 누가 언제인지를 한꺼번에 말해요.
+    - to park fast
+    - [O, 모두 지금 서로의 역할을 알아야 해요.]
+    - [F, 약은 한 사람이 적어야 해요.]
+    - [Everyone, Furniture, Paperwork, Linen]
+  - - 단계 준수
+    - board
+    - step by step은 빠르게 하되 건너뛰지 말자는 뜻이에요.
+    - page by page
+    - [O, 따라갈 알고리즘 카드를 뗍시다.]
+    - [P, 알고리즘을 따라갈 기록지를 꺼냅시다.]
+    - [follow, print, mail, frame]
+  order:
+    ko: 쇼크 선언에 답하기
+    why: 선언을 받아 도움을 부르고, 카트를 가져와, 지시를 복창한 뒤 투여 시각을 알려요.
+    lines:
+    - ['Anaphylactic shock, copy, I''m calling for help now.', pager, '아나필락시스 쇼크, 알겠어요, 지금 도움을 불러요.', 호출]
+    - ['Help''s called, and the code cart is coming to your side.', run, '불렀고, 응급 카트를 옆으로 가져가요.', 준비]
+    - ['Cart''s beside you, tell me what to hand you first.', handshake2, '카트가 옆에 있어요, 먼저 드릴 것을 말씀하세요.', 지원]
+    - ['Handing it over, and I''ll call out the time it goes in.', speech, '건넬게요, 들어가는 시각은 제가 부를게요.', 시각]
+- title: epinephrine 투여
+  s:
+  - - 투여·기록
+    - pill
+    - note the dose and time은 용량과 시각을 남긴다는 뜻의 굳은 표현이에요.
+    - the ward and time
+    - [O, 급속 투여하는 에피의 라벨을 소리 내어 읽으세요.]
+    - [P, 투여한 에피의 빈 주사기는 따로 모으세요.]
+    - [dose, gown, bed, chair]
+  - - 반복 조건
+    - redo
+    - if she doesn't respond는 반응이 없는 경우라는 조건을 나타내요.
+    - if the printer
+    - [O, 반복에 쓰는 다음 주사기를 챙기세요.]
+    - [P, 반복한 때마다 들어간 시각을 부르세요.]
+    - [respond, sneeze, smile, snore]
+  - - 복창 확인
+    - speech
+    - closed-loop는 말한 것을 되짚어 맞다는 답까지 받는 방식을 가리켜요.
+    - double-gloved
+    - [O, 읽을 약 이름표를 손으로 꼭 짚으세요.]
+    - [P, 되짚어 읽은 용량은 종이에도 옮겨 적으세요.]
+    - [back, aside, ahead, alone]
+  - - 추가 조건
+    - bell
+    - if she's still의 still은 앞선 일이 있은 뒤에도 계속이라는 뜻을 더해요.
+    - sneezing
+    - [O, 한 번 더 투여하는 팔 라인을 비워 두세요.]
+    - [P, 다음 투여분을 손 앞에 미리 대 두세요.]
+    - [reacting, sneezing, hiccuping, yawning]
+  - - 경로 확인
+    - check
+    - before every dose로 처음만이 아니라 매번이라고 못 박아요.
+    - the brand
+    - [P, 경로를 확인하게 라인 끝을 비추세요.]
+    - [O, 투여가 끝난 주사기는 모아 두세요.]
+    - [route, color, price, brand]
+  order:
+    ko: 에피 지시를 복창하기
+    why: 지시를 받아 복창하고, 주사기를 건넨 뒤 들어간 시각을 부르고, 반응을 알려요.
+    lines:
+    - ['Epinephrine, copy, say the dose so I can repeat it.', speech, '에피네프린, 알겠어요, 용량을 말씀하시면 복창할게요.', 복창]
+    - ['Repeated and matched, so here''s your labeled syringe.', handshake2, 복창이 맞았으니 라벨 붙은 주사기 드릴게요., 전달]
+    - ['As you push it, I''m marking the time.', pencil, 넣으시는 동안 시각을 적어요., 기록]
+    - ['One minute past that mark, her pressure is coming up.', monitor, '그 시각에서 1분, 혈압이 올라오고 있어요.', 반응]
+- title: 순환 허탈 CPR 준비
+  s:
+  - - 압박 대비
+    - siren
+    - 관찰한 소견을 먼저 말하고 요청을 뒤에 붙여 이유가 바로 들려요.
+    - Battery
+    - [P, 압박을 준비하도록 가슴의 수술포를 걷으세요.]
+    - [P, 압박 때 딛고 설 발판을 수술대 옆에 두세요.]
+    - [compressions, discharge, dressings, photos]
+  - - 패드 부착
+    - bandage
+    - now를 끝에 두어 다른 일보다 앞선다는 걸 알려요.
+    - Get the knee pads
+    - [P, 패드를 붙이는 가슴의 물기를 닦으세요.]
+    - [P, 붙인 패드 선을 지금 꽂으세요.]
+    - [pads, gowns, caps, boots]
+  - - 역할 배정
+    - me
+    - someone owns로 기도에 주인이 한 사람 있어야 한다는 뜻을 전해요.
+    - the door
+    - [P, 역할을 배정하기 앞서 들어온 사람을 불러야 해요.]
+    - [O, 배정받은 역할은 각자 소리 내어 되말해야 해요.]
+    - [airway, linen, trash, inventory]
+  - - 압박 조건
+    - run
+    - if the pulse disappears로 시작 기준을 소견에 묶어 말해요.
+    - if the cuff
+    - [P, 압박을 시작할 손 위치를 가슴뼈에서 찾으세요.]
+    - [P, 시작한 압박의 깊이와 속도를 유지하세요.]
+    - [pulse, cuff, screen, cushion]
+  - - 코드 호출
+    - pager
+    - Call과 get을 이어 사람과 장비를 함께 챙기게 해요.
+    - the linen ready
+    - [O, 코드를 요청한 인력의 길을 여세요.]
+    - [P, 준비하는 카트의 길을 치우세요.]
+    - [cart, linen, chart, poster]
+  order:
+    ko: 맥박 약화에 움직이기
+    why: 지시를 받아 코드를 알리고, 카트를 가져와 패드를 붙인 뒤, 압박을 맡을 준비를 알려요.
+    lines:
+    - [Calling the code now and bringing the cart., pager, 지금 코드를 요청하고 카트를 가져와요., 호출]
+    - ['Cart''s here, so I''m putting the pads on her.', bandage, 카트가 왔으니 패드를 붙일게요., 부착]
+    - ['With the pads on, I''ll move the step stool in beside her.', run, 패드를 붙였으니 발판을 옆에 둘게요., 배치]
+    - ['I''m up on it, ready to compress if her pulse goes.', handshake2, '올라섰어요, 맥박이 없어지면 압박할게요.', 대기]
+- title: 기도 부종 폐쇄
+  s:
+  - - 부종 보고
+    - faceWorried
+    - edematous는 부었다는 임상어라 의료진끼리 짧고 정확하게 통해요.
+    - sterile
+    - [F, 부은 혀는 겉으로 보여요.]
+    - [O, 부종은 목소리도 바꿔요.]
+    - [closing, clearing, healing, resting]
+  - - 장비 요청
+    - gear
+    - a smaller tube까지 말해 부은 기도에 맞는 것을 함께 챙기게 해요.
+    - a smaller bandage
+    - [P, 가져온 어려운 기도 카트는 머리맡에 대 주세요.]
+    - [P, 가져오는 작은 튜브의 크기를 소리 내어 말해 주세요.]
+    - [smaller, longer, warmer, older]
+  - - 대비 요청
+    - scalpel
+    - if we can't intubate로 언제 쓰게 될 대비인지 조건을 밝혀요.
+    - for a surgical count
+    - [P, 외과적 기도 준비에 앞서 목 주변을 비우세요.]
+    - [O, 외과적 기도를 여는 목에 조명을 맞추세요.]
+    - [surgical, dental, visual, verbal]
+  - - 난이도 보고
+    - monitor
+    - looks harder … now로 조금 전과 달라졌다는 변화를 알려요.
+    - to photograph
+    - [F, 부은 기도에는 평소보다 가는 튜브도 쓰여요.]
+    - [F, 어려운 기도 카트에는 여러 크기의 도구가 실려요.]
+    - [harder, easier, cheaper, neater]
+  - - 대안 준비
+    - compass
+    - in case로 첫 방법이 안 될 때를 미리 생각해 두자고 해요.
+    - Have a backup pen
+    - [P, 대안 계획에 쓰는 기구를 하나씩 복창하세요.]
+    - [M, 계획을 준비하도록 머리맡 공간을 넓히세요.]
+    - [backup, seating, discharge, parking]
+  order:
+    ko: 기도 부종에 대비하기
+    why: 말을 받아 도움을 부르고, 카트를 가져와, 지시를 기다리며 산소 수치를 알려요.
+    lines:
+    - ['Understood, I''m calling for another anesthesia tech now.', pager, '알겠어요, 마취 보조 인력을 더 부를게요.', 호출]
+    - ['The tech''s coming, so I''ll bring the difficult airway cart.', run, 보조가 오니 어려운 기도 카트를 가져올게요., 장비]
+    - ['It''s open at your right hand, say which size you want.', handshake2, '오른손 옆에 열어 뒀어요, 크기를 말씀하세요.', 전달]
+    - ['While you take it, I''ll call out her saturation.', speech, 잡으시는 동안 산소 포화도를 부를게요., 감시]
+- title: 난치성 쇼크 승압
+  s:
+  - - 난치 보고
+    - chartup
+    - refractory는 앞선 치료에 반응이 부족하다는 뜻을 한 낱말로 전해요.
+    - hungry
+    - [F, 지속 점적은 주입 펌프로 속도를 맞춰 넣는 방식이에요.]
+    - [F, 아나필락시스에서는 혈관이 넓어져 혈압이 낮아져요.]
+    - [refractory, stable, sterile, fasting]
+  - - 고려 제안
+    - bulb
+    - Consider는 결정을 받는 사람에게 남겨 두는 동사예요.
+    - on the stretcher
+    - [P, 글루카곤을 고려하기 앞서 복용 목록을 여세요.]
+    - [O, 글루카곤은 구토를 부를 수 있으니 흡인기를 두세요.]
+    - [beta, nerve, sun, road]
+  - - 병행 유지
+    - run
+    - alongside로 하나를 다른 것으로 바꾸는 게 아니라 함께 간다는 뜻을 전해요.
+    - underneath
+    - [P, 계속 흘려보낼 다음 수액 백을 걸어 두세요.]
+    - [O, 수액을 흘려보내는 팔의 삽입 부위도 살피세요.]
+    - [pressor, laxative, antacid, vitamin]
+  - - 점적 시작
+    - pill
+    - at a low dose는 '낮은 용량으로'라는 표현이에요.
+    - at a low table
+    - [P, 점적을 시작하는 펌프의 전원을 지금 켜세요.]
+    - [P, 점적을 시작하기 전에 라인의 흐름을 확인하세요.]
+    - [drip, mask, drape, splint]
+  - - 추가 제안
+    - siren
+    - let's add는 '추가하자'라는 제안 꼴이에요.
+    - a second clipboard
+    - [P, 추가하는 승압제의 펌프를 더 가져옵시다.]
+    - [M, 추가되는 약을 복창하고 라벨을 붙입시다.]
+    - [responding, sweating, sleeping, shivering]
+  order:
+    ko: 승압제 지시를 돕는 순서
+    why: 반응이 없는 것을 본 값으로 확인해 주고, 펌프를 가져와, 지시를 복창한 뒤 혈압을 알려요.
+    lines:
+    - ['Agreed, her pressure hasn''t moved since the last dose.', monitor, '맞아요, 마지막 투여부터 혈압이 그대로예요.', 확인]
+    - ['Since it''s stuck, I''m getting two infusion pumps.', run, 그대로니까 주입 펌프 두 대를 가져올게요., 장비]
+    - ['Pumps are here, so tell me the drug and rate.', speech, '펌프 왔어요, 약과 속도를 말씀해 주세요.', 지시]
+    - ['Copy, I''ll read those back and watch the arterial line.', check, '알겠어요, 복창하고 동맥압을 지켜볼게요.', 복창]
+- title: 위기 후 중환자 이송
+  s:
+  - - 이송 필요
+    - hospital
+    - ICU-level monitoring처럼 필요한 수준을 말해 어디로 가야 하는지 드러내요.
+    - ICU-level billing
+    - [O, 이후 중환자실에도 알레르기를 전해야 해요.]
+    - [F, 받는 쪽 침상이 준비됐는지 물어야 해요.]
+    - [monitoring, parking, feeding, laundry]
+  - - 유지 당부
+    - lock
+    - Keep … secured로 옮기는 동안에도 지금 상태가 이어져야 한다고 말해요.
+    - and the blinds
+    - [P, 유지하는 지속 점적의 남은 양을 봐 두세요.]
+    - [P, 확보한 기도 튜브의 고정 상태를 봐 두세요.]
+    - [airway, locker, window, curtain]
+  - - 이송 장비
+    - stetho
+    - for the trip으로 도착해서가 아니라 가는 길에 쓸 것임을 밝혀요.
+    - for the locker
+    - [P, 가져가는 이송용 모니터의 배터리를 보고 오세요.]
+    - [P, 가져온 에피와 모니터를 걸 거치대를 비우세요.]
+    - [transport, weighing, teaching, imaging]
+  - - 인계 제안
+    - speech
+    - before we leave로 보고를 마치는 시점을 출발 전으로 잡아요.
+    - a full tour
+    - [P, 보고할 투여 내용을 모읍시다.]
+    - [P, 보고를 받을 전화를 가져옵시다.]
+    - [report, tour, bill, lecture]
+  - - 출발 확인
+    - check
+    - Make sure … is ready는 챙겼는지만이 아니라 바로 쓸 수 있는지를 봐 달라는 말이에요.
+    - for the audit
+    - [P, 이송에 쓰는 에피 주사기의 농도를 읽으세요.]
+    - [P, 에피를 확인하도록 이송 가방을 여세요.]
+    - [transport, inventory, storage, cleaning]
+  order:
+    ko: 중환자실 이송 준비 순서
+    why: 준비를 맡겠다고 답한 뒤 받을 쪽을 확인하고, 장비를 챙겨, 출발해도 되는지 물어요.
+    lines:
+    - ['Sure, I''ll call the ICU charge nurse first.', pager, '네, 중환자실 책임간호사에게 먼저 전화할게요.', 연락]
+    - ['They have a bed ready, so I''m packing transport gear.', hospital, '침상이 준비됐대요, 이송 장비를 챙길게요.', 준비]
+    - ['Gear''s packed, and the pumps are clipped to the bed.', check, 장비를 챙겼고 펌프는 침상에 걸었어요., 점검]
+    - ['Everything''s on board, shall we go when you''re happy?', speech, '다 실었어요, 괜찮으시면 출발할까요?', 확인]
