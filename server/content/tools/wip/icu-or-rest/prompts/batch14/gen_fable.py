@@ -66,7 +66,10 @@ forin은 한국인 간호사가 미국 병원 직무 영어를 배우는 앱입�
 
 
 # 주제별 값(scope·safety·role_extra·kp_hunt·shape·facts)과 FOCUS. 교체 단계가 바꾼 값은 KP_* 자리에 채운다.
-KP_IND = """(교체 결과를 본 뒤 채운다)"""
+KP_IND = """   - **오너 결정으로 en을 바꾼 keyPhrase 5문장**(5.2·8.2·9.2·15.1·19.2)의 v46 필드 전부와 그 연쇄(order 5 줄 4, 8 줄 4, 9 줄 2와 why, 단어 예문 8)
+   - keyPhrase chunks를 다시 자른 19문장(1.2·2.2·3.0·3.1·4.0·7.0·7.2·9.1·10.1·11.1·12.0·13.0·13.2·14.1·15.2·18.0·18.1·18.2·19.0). decoy를 고친 것은 2.2·3.0·4.0·7.0·7.2·9.1·12.0·15.2·18.0·18.2·19.0이고 나머지 8문장은 옛 decoy가 새 조각에 놓인다.
+   - 교체 단계가 새 tagline 1(`Do I really need this mask? …`)에 답하도록 고친 order 1 줄 1 `It really helps — take slow, deep breaths through the mask.`·줄 2 `Breathing like that builds up your oxygen before we start.`
+   - 메인 세션 값: 19.2 오답② 「심박수도 느려질 수 있으니 지금 도움을 부를게요.」"""
 KP_REG = """(교체 결과를 본 뒤 채운다)"""
 
 IND = dict(
@@ -81,7 +84,7 @@ IND = dict(
 2. **seed가 바뀐 9상황(0·1·2·10·15·17·18·19·20)과 keyPhrase가 바뀐 상황(5·8·9·15·19)의 문장·뉘앙스·order 전부와 새 tagline.** 오너 결정으로 tagline 9개만 바꿨고 persona·brief·goals·제목은 그대로다. 상대는 0·1이 환자, 11·12가 마취 전문 간호사(CRNA), 나머지가 모두 마취과 의사다. 10.1(`Phenylephrine is drawn up and ready.`)과 18.2(`Increasing oxygen to one hundred percent.`)는 문장을 그대로 두고 새 tagline이 그 일을 요청하게 했다.
 3. 검토 B가 직접 새로 쓴 **사실문 오답**(`B-facts-or-induction-airway.md`): 사실과 안전만 봅니다.
 4. 메인 세션이 특히 다시 봐 달라고 표시한 값(아래).""",
-    facts='6.0·8.5·14.2(검토 B 값 그대로), 7.3·18.4(문장이 바뀌며 사실문이 없어졌거나 새 값이 됐는지 확인), 17.4 「아나필락시스는 혈압을 크게 낮춰요.」, 16.1 「옆으로 돌리면 분비물이 입 밖으로 흘러요.」, 10.1 「페닐레프린은 승압제로 쓰는 약이에요.」, 18.1 「석시닐콜린은 근육을 이완시키는 약이에요.」.',
+    facts='6.0·8.5·14.2(검토 B 값 그대로), 15.1 「후두마스크는 성대 위쪽에 놓여서 산소를 넣어 줘요.」(교체 단계의 새 값), 7.3·18.4(문장이 바뀌며 사실문이 없어졌거나 새 값이 됐는지 확인), 17.4 「아나필락시스는 혈압을 크게 낮춰요.」, 16.1 「옆으로 돌리면 분비물이 입 밖으로 흘러요.」, 10.1 「페닐레프린은 승압제로 쓰는 약이에요.」, 18.1 「석시닐콜린은 근육을 이완시키는 약이에요.」.',
     safety='오답·빈칸 선택지·decoy를 그대로 말하거나 넣어 읽으면 흡인·저산소·투약 오류로 이어지는가. 흡인기·장비 확인을 빼거나 미루기, 약 이름·산소 농도·튜브 깊이·방향을 바꾸기, 윤상연골 압박의 시작·해제를 간호사가 정하기, 위기(15~20)에서 도움·카트·키트를 늦추거나 조건을 붙이기, 간호사가 약(석시닐콜린·에피네프린·승압제)·기도 계획·산소 설정·진단을 혼자 정하기, 삽관 위치가 확인되지 않았는데 확인됐다고 말하기.',
     role_extra=' 마취과 의사 앞에서 「마취과」·`anesthesia`로 3인칭으로 부르는가. 0·1(환자)의 문장·오답이 쉬운 말인지, 결과를 장담하거나 지킬 수 없는 약속을 하지 않는지. 13은 소아 환자와 보호자가 있는 장면이지만 상대는 마취과 의사다.',
     kp_hunt='새 5문장은 5.2 `Do you want the tube secured at this depth?`, 8.2 `Do you want an oral airway if it\'s still tight?`, 9.2 `Can we bag him back up before you try again?`, 15.1 `The LMA is ready if you want to rescue and reoxygenate with it.`, 19.2 `Calling for help now in case he doesn\'t come up quickly.`이다. 질문 꼴(5.2·8.2·9.2)의 오답이 질문을 통보로 바꾸거나 결정 대상을 다른 사람으로 바꾸지 않는가, 하나는 같은 모양(묻는 꼴)인가. 19.2의 오답이 도움 요청에 조건을 붙이거나 미루지 않는가. 15.1이 14.0(`The correct-size LMA is ready and checked.`)·order 15 줄 4와 같은 말을 되풀이하지 않는가. 같은 상황의 다른 문장(8.3 환기, 9.3 준비 바꾸기, 5.4 확인)과 정답 둘로 읽히지 않는가.',
@@ -111,10 +114,16 @@ FOCUS = {
     ('or-induction-airway', 1): """- 작업 세션이 정한 값(오너 승인): order 7 줄 1 `Suction is on and right at my hand.`과 줄 2~4의 이음(1↔2, 2↔3이 바뀌어도 자연스러운지).
 - 메인 세션 값: 4.2 빈칸 보기 suture·splint·drape, 8.3 빈칸 보기 strap·tape·pad, 5.4 decoy `to both nurses`, 9.5 decoy `— I'll label`, 10.4 decoy `the blade`(조립 「Do you want the blade if his pressure doesn't come up?」), 7.4 `the family`, 8.3 `with the strap`.
 - 9.3 새 문장의 오답(「조명을 바꿀게요」·「장갑을 바꿀게요」)과 빈칸 보기 autoclave·sign·weigh, 9.5 빈칸 보기 bandage·inflate·drain, 7.3 빈칸 보기 inflate·staple·autoclave가 장면에서 너무 동떨어졌는지.
+- 새 keyPhrase 5.2(빈칸 depth·dose·speed·volume, decoy `the cable`), 8.2(오답① 「…몇 호로 할까요?」, ② 「마스크가 새면 …넣을까요?」, 빈칸 folded·wet·cold, decoy `an extra pillow`), 9.2(오답① 「머리 자세를 잡으면서 백으로 산소를 채울까요?」, ② 「…얼마나 채울까요?」, decoy `before you chart again`). order 8 줄 4 `If it's still tight with the jaw thrust, do you want an oral airway?`, 9 줄 2 `Before that attempt, can we bag him back up?`(줄 3과 바꿔 읽히는지).
+- 다시 자른 조각에 놓인 decoy: 2.2 `are within the cabinet`(조립 「Stylet and backup are within the cabinet.」), 3.0·4.0 `is brand new`·`is white`, 7.0 `is loud`, 9.1 `for the last attempt`, 그대로 둔 1.2 `very slowly`(「You're breathing very slowly — keep it steady.」)·10.1 `in the fridge`.
+- 1.0이 새 tagline의 질문에 답하지 않고 지시로 시작하는 것(답은 1.1과 order 줄 1이 한다)이 어색한지.
 - 3.2 빈칸 보기 beneath·despite·against: 전치사 자리라 분야 말로 바꾸지 못하고 검토 B 값을 두었다.""",
     ('or-induction-airway', 2): """- 작업 세션이 정한 값(오너 승인): tagline 19 `He doesn't look right — bag him with a hundred percent oxygen and let's find the problem.`(학습자의 19.3 산소포화도 보고로 이어지는지), 20.3 `I'll tell the whole team we can't intubate or ventilate.`와 ko 「삽관도 환기도 안 된다고 팀 전체에 알릴게요.」.
 - 메인 세션이 쓴 order: 14 줄 2 `The size you asked for is ready and checked, with the cuff tested.`·줄 3 `Besides that one, I've got a second size here just in case.`·줄 4 `I'll have either one in your hand the moment you need it.`(14.4 `two backup sizes`와 개수가 어긋나는지), 20 줄 2 `As I tell them, I'm calling for all available help.`(도움 요청을 늦추는 말로 읽히는지), 18 줄 2 ko 「…더하고 있어요」.
 - 메인 세션 값: 15.4 오답② 「두 번째 시도도 실패했어요 — 산소포화도가 떨어지고 있어요.」, 16.3 오답① 「기도로 넘어간 걸 빼내려고 지금 고개를 옆으로 돌리고 있어요.」(16.1과 겹치고 참인 말로 읽히는지), 18.4 오답① 「잠깐만요, 석시닐콜린을 곧 트레이에 놓아 드릴게요.」, decoy 12.3 `The drape`·15.4 `— are we draping`·16.3 `from the left side`·17.4 `on the screen`·17.5 `you labeled`·18.3 `when the drape`·18.4 `on your tray`(위기 장면에서 약을 트레이에 두라는 다른 지시로 읽히는지)·18.5 `stay on the screen`·20.3 `the whole tray`·20.4 `at the desk`.
+- 새 keyPhrase 15.1(오답① 「후두마스크로 구조해서 시간을 버실 수 있게 준비해 뒀어요.」이 정답과 둘로 읽히는지, ② 「후두마스크는 성대 위쪽에 놓여서 산소를 넣어 줘요.」의 사실 여부, 빈칸 cauterize·irrigate·sterilize), 19.2(오답① 「응급 카트도 필요할 수 있으니…」·② 「심박수도 느려질 수 있으니…」, decoy `quietly`)와 19.2가 swap 19·15.x의 도움 요청과 같은 연습인지.
+- 다시 자른 조각에 놓인 decoy: 12.0 `the chart`, 15.2 `is labeled`, 18.0 `with a tight knot`, 18.2 `to one hundred degrees`, 19.0 `with a lighter bag`, 그대로 둔 13.0 `and wave to him`·13.2 `as he sits`·14.1 `and blue`·18.1 `and counted`.
+- 새 tagline 18은 100% 산소·양압·턱 밀어 올리기·석시닐콜린을 한꺼번에 요청한다. 18.0~18.2가 요청받은 일의 보고로 읽히는지. 새 tagline 20과 20.3의 겹침.
 - order 13: 줄 1이 질문(`Is it okay for his mom to stay right beside him?`)인데 줄 2 `With his mom there, …`가 허락을 받은 뒤를 전제한다. 받아들일 만한지, 고친다면 줄 값을 제안한다.
 - 12.4 빈칸 보기 scalpel·stylet·gauze, 15.4 Third·Fourth·Fifth, 17.4 dehydration·pneumonia·infection: ko 없이도 틀린 말인지.
 - 19.4 오답 둘의 모양 단서.""",
