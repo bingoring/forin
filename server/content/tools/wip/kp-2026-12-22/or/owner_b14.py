@@ -8,7 +8,8 @@
   7 regional 상황 12 skills(seed r2)       8 induction 5.3
 그대로 둠: 6 regional 9.0, 9 induction 상황 10의 문장 순서, 정할 것 3 여섯 곳.
 15.3의 앞 절은 중재자의 지적과 오너의 답(2026-12-22 「추천대로 바꾸기」, 이 세션에서 직접)으로 다시 바꿨다.
-en·chunks는 표와 RECHECK-opus-b14.md 4절의 값이다. 15.3 en과 아래의 why·오답·decoy·빈칸·order·예문은 작업 세션(Opus)이 썼고, 모두 Fable이 다시 리뷰한다.
+en·chunks는 표와 RECHECK-opus-b14.md 4절의 값이다. 15.3 en과 아래의 why·오답·decoy·빈칸·order·예문은 작업 세션(Opus)이 썼고, 모두 Fable이 다시 리뷰했다(REVIEW-fable-owner-b14.md: CRITICAL·HIGH·MEDIUM 0, LOW 4·NIT 4).
+재리뷰 반영(리뷰어 값 그대로): LOW 4(12.2 ko 「통증을」, 12.2②, 15.0①, context 15 장면 2), 7.0①의 대안, NIT 1(20.0 ko 「마취과 선생님 말씀으로는」). 그대로 둔 NIT 3: 16.4①, induction 5.3 ko, 15.3①.
 """
 import io, json, os
 import yaml
@@ -52,18 +53,18 @@ D.line(19, 4, "With those ready, I'll draw up a benzodiazepine on your order.", 
 D.why(19, '지시에 따라 약을 준비하는 순서예요', '지시에 따라 약을 뽑아 두는 순서예요')
 # 3 — 12.2
 put(D, '12.2', 'If a headache starts, lying down and staying hydrated can ease it.', ['en', 'ko', 'chunks'], '2023 다학회 지침은 수분을 유지하라고만 하고 두통을 덜어 준다고 하지 않아, 덜어 주는 일은 눕기에만 붙임',
-    en='If a headache starts, lying down can ease it — and stay hydrated.', ko='두통이 생기면 누워 있는 게 덜어 줄 수 있어요 — 수분도 잘 유지하세요.',
+    en='If a headache starts, lying down can ease it — and stay hydrated.', ko='두통이 생기면 누워 있는 게 통증을 덜어 줄 수 있어요 — 수분도 잘 유지하세요.',
     chunks=['If a headache starts', ', lying down', 'can ease it', '— and stay hydrated', '.'],
     why='If a headache starts로 두통이 생긴 뒤의 이야기라고 먼저 밝혀요. can ease it은 없애 준다는 약속이 아니라 덜어 줄 수 있다는 말이고, 수분 이야기는 and stay hydrated로 따로 덧붙여요.',
     decoy='— and stay awake',
-    distractorsKo=['두통이 생기면 누워 있는 게 덜어 줄 수 있어요 — 저희에게 알려 주세요.', '두통이 생기면 누워 있는 게 덜어 줄 수 있어요 — 물을 손 닿는 곳에 두세요.'])
+    distractorsKo=['두통이 생기면 누워 있는 게 통증을 덜어 줄 수 있어요 — 저희에게 알려 주세요.', '두통이 생기면 누워 있는 게 통증을 덜어 줄 수 있어요 — 편히 쉬고 계세요.'])
 ex(D, 'w-hydrated', '12.2')
 # 4 — 15.0·15.3·order 15 줄 1
 put(D, '15.0', "The block level is too high — she's struggling to breathe.", ['en', 'ko', 'chunks'], '간호사가 원인을 먼저 단정하던 말 → 본 것을 먼저, 원인에 대한 걱정을 뒤에(새 tagline의 what are you seeing?에 답함)',
     en="She's struggling to breathe — I'm worried the block level is too high.", ko='호흡하기 힘들어하고 있어요 — 블록 레벨이 너무 높은 것 같아 걱정돼요.',
     chunks=["She's struggling", 'to breathe', "— I'm worried", 'the block level', 'is too high', '.'],
     why="She's struggling to breathe로 눈에 보이는 상태를 먼저 말하고, I'm worried로 원인에 대한 걱정을 이어요. 원인을 판단하는 사람은 마취과라 단정하지 않아요.",
-    distractorsKo=['말하기도 힘들어하고 있어요 — 블록 레벨이 너무 높은 것 같아 걱정돼요.', '호흡하기 힘들어하고 있어요 — 혈압도 떨어지는 것 같아 걱정돼요.'])
+    distractorsKo=['말하기 힘들어하고 있어요 — 블록 레벨이 너무 높은 것 같아 걱정돼요.', '호흡하기 힘들어하고 있어요 — 혈압도 떨어지는 것 같아 걱정돼요.'])
 ex(D, 'w-struggle', '15.0', log=True)
 put(D, '15.3', 'Her breathing is struggling — the block went too high.', ['en', 'ko', 'chunks', 'words'], '15.0과 같은 원인 단정 → 증상을 말하고 원인은 마취과에 묻는 말로. 앞 절은 breathing에 struggle을 써서 어색해 labored로(오너 2026-12-22 「추천대로 바꾸기」); −w-struggle',
     en='Her breathing looks labored — could the block be too high?', ko='호흡이 힘겨워 보여요 — 블록이 너무 높은 걸까요?',
@@ -75,11 +76,11 @@ put(D, '15.3', 'Her breathing is struggling — the block went too high.', ['en'
 D.line(15, 1, "The block level is too high — she's struggling to breathe.", en=D.s('15.0')['en'], ko=D.s('15.0')['ko'].rstrip('.'))
 # 5 — 20.0·order 20 줄 1·2·slider 20
 put(D, '20.0', "The spinal didn't give us enough coverage.", ['en', 'ko', 'chunks'], '환자에게 실패를 간호사가 확정해 말하던 것 → 마취과 의사의 말로 전함(goal 1 「충분하지 않았음을 알리고」는 그대로)',
-    en="The anesthesiologist says the spinal didn't give us enough coverage.", ko='마취과 의사 말씀으로는 척추마취 범위가 충분하지 않았어요.',
+    en="The anesthesiologist says the spinal didn't give us enough coverage.", ko='마취과 선생님 말씀으로는 척추마취 범위가 충분하지 않았어요.',
     chunks=['The anesthesiologist says', 'the spinal', "didn't give us", 'enough coverage', '.'],
     why="The anesthesiologist says로 누가 판단했는지 먼저 밝혀, 간호사가 실패를 정하는 말이 되지 않아요. didn't give us처럼 us를 쓰면 환자 탓이 아니라 우리 쪽 결과라는 느낌이 들어요.",
     decoy='enough relaxation',
-    distractorsKo=['마취과 의사 말씀으로는 척추마취 시간이 충분하지 않았어요.', '마취과 의사 말씀으로는 근육 이완이 충분하지 않았어요.'],
+    distractorsKo=['마취과 선생님 말씀으로는 척추마취 시간이 충분하지 않았어요.', '마취과 선생님 말씀으로는 근육 이완이 충분하지 않았어요.'],
     blank={'answer': 'spinal', 'options': [{'en': 'spinal'}, {'en': 'monitor'}, {'en': 'sedative'}, {'en': 'tourniquet'}]})
 ex(D, 'w-enough', '20.0', log=True)
 D.line(20, 1, "The spinal didn't give us enough coverage.", en=D.s('20.0')['en'], ko='마취과 선생님 말씀으로는 척추마취 범위가 충분하지 않았어요')
@@ -87,6 +88,10 @@ D.line(20, 2, 'So the anesthesiologist will talk with you about general anesthes
 D.why(20, '부족했다는 상황을 설명하고, 그래서 마취과 선생님이 전신마취를 설명할 거라고 알리고', '범위가 부족했다는 마취과 선생님의 말을 전하고, 그래서 선생님이 전신마취를 설명할 거라고 알리고')
 s = D.nu(20, 'slider')
 if (s['example'], s['exKo']) != (D.s('20.0')['en'], D.s('20.0')['ko']): s['example'], s['exKo'] = D.s('20.0')['en'], D.s('20.0')['ko']; D.n += 1
+# 재리뷰(Fable, REVIEW-fable-owner-b14.md) 반영 — 옆 값 둘. 12.2·15.0①·20.0 ko는 위의 값에 바로 넣었다
+D.dk('7.0', 0, '혈압과 심박수가 둘 다 너무 낮아요.', '혈압과 심박수가 둘 다 낮고 안색이 창백해요.')  # 「낮아요」는 떨어지는 중임을 가림(검토 B·묶음 13의 선)
+c = D.nu(15, 'context')['scenes'][1]  # 차트 기록이 원인을 단정해 새 15.0·15.3과 어긋남(L4)
+D._set(c, 'en', 'Help called when the block rose too high; airway support is in progress now.', 'Help called when her breathing became labored; airway support is in progress now.', 'context 15')
 D.save()
 
 I = Doc('or-induction-airway')
