@@ -1,0 +1,53 @@
+# or-induction-airway seed 변경 목록 — 메인 세션이 정본 nurse/topics/or.yaml(theme: or-induction-airway)에 적용한다(결정 2, tagline 9개뿐).
+# situation은 0부터, old는 지금 정본 값 그대로(kp 스크립트가 대조). title은 참고용. persona·brief·goals·title·role·skills는 그대로.
+# keyPhrases 5줄(같은 자리에서 옛 → 새, in-json과 같음)은 _apply_canon.py kp가 in-json에서 읽는다:
+#   5: Let's secure the tube at this depth.  →  Do you want the tube secured at this depth?
+#   8: Let's add an oral airway if it's still tight.  →  Do you want an oral airway if it's still tight?
+#   9: Let's bag him back up before you try again.  →  Can we bag him back up before you try again?
+#   15: Let's rescue with an LMA while you reoxygenate.  →  The LMA is ready if you want to rescue and reoxygenate with it.
+#   19: Calling for help if he doesn't come up quickly.  →  Calling for help now in case he doesn't come up quickly.
+- situation: 0
+  title: 유도 전 모니터 부착
+  field: tagline
+  old: We're placing a few monitors on you before you drift off — you'll just feel some little stickers.
+  new: What are all these stickers for? Is something wrong with my heart?
+- situation: 1
+  title: 사전 산소화 보조
+  field: tagline
+  old: Just breathe normally through the mask for me — this oxygen keeps you safe while you fall asleep.
+  new: Do I really need this mask? It feels like I can't get enough air.
+- situation: 2
+  title: 삽관 기구 준비
+  field: tagline
+  old: Let's have the blade, tube, and stylet ready — what size ET tube do you want for him?
+  new: Let's get the blade, tube, and stylet ready before we put him to sleep.
+- situation: 10
+  title: 유도 중 저혈압 대응
+  field: tagline
+  old: His pressure dropped after induction — let's give fluids and I may need a vasopressor.
+  new: Watch his pressure after induction — if it drops, open the fluids and have phenylephrine ready.
+- situation: 15
+  title: 삽관 실패 저산소
+  field: tagline
+  old: I can't intubate and his sats are dropping — go to the difficult airway algorithm and call for help.
+  new: I can't intubate — go to the difficult airway algorithm and call for help.
+- situation: 17
+  title: 유도 중 아나필락시스
+  field: tagline
+  old: He's crashing right after the drugs — this looks like anaphylaxis, get epinephrine and stop the agent.
+  new: This looks like anaphylaxis — get epinephrine and stop the agent.
+- situation: 18
+  title: 후두경련 발생
+  field: tagline
+  old: He's laryngospasming — positive pressure and jaw thrust, and draw up succinylcholine now.
+  new: He's laryngospasming — a hundred percent oxygen, positive pressure, jaw thrust, and draw up succinylcholine.
+- situation: 19
+  title: 산소포화도 급강하
+  field: tagline
+  old: His sats are dropping fast — bag him with a hundred percent oxygen and let's find the problem.
+  new: He doesn't look right — bag him with a hundred percent oxygen and let's find the problem.
+- situation: 20
+  title: 외과적 기도 준비
+  field: tagline
+  old: We can't intubate or ventilate — I need the cricothyrotomy kit open and the surgeon scrubbed in.
+  new: We can't intubate or ventilate — open the cricothyrotomy kit and get the surgeon here now.
