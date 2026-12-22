@@ -1,0 +1,163 @@
+#!/bin/sh
+# scripts/check — the fast, service-free checks: format, lint, types, unit tests, build.
+#
+# Two agents may run this at the same time in two worktrees on one Mac, so nothing here
+# may start a service, bind a port, or write outside this checkout (and its own mktemp
+# directory). Postgres/Redis integration tests, image builds and the 90s lesson verifier
+# belong to the CI gate, not here.
+#
+# CI does NOT call this file. The gate is spelled out in .github/workflows/ on purpose:
+# this file is not a protected path, so a PR could otherwise drop a check from the gate
+# by editing it. Removing a check from here waits for the owner.
+#
+# Plan and measurements: docs/waypoint/02-construction/10-ci-reinforcement.md §2.
+set -eu
+
+cd "$(dirname "$0")/.."
+
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+trap 'exit 130' INT
+trap 'exit 143' TERM
+
+passed=0
+
+# step <name> <command...>: print the name, run the command, stop at the first failure.
+step() {
+  name=$1
+  shift
+  echo "==> $name"
+  if "$@"; then
+    passed=$((passed + 1))
+  else
+    echo "scripts/check: $name 실패 (${passed}단계 통과 뒤)"
+    exit 1
+  fi
+}
+
+# NOTE: `step` calls these functions inside an `if`, which switches `set -e` off for
+# their whole body. Every command that can fail must therefore end in `|| return 1`.
+
+# quiet <command...>: keep the log out of the way unless the command fails.
+quiet() {
+  if "$@" > "$tmp/log" 2>&1; then return 0; fi
+  cat "$tmp/log"
+  return 1
+}
+
+# Only .go files this branch touches (committed, uncommitted or untracked): six older
+# files are not gofmt-clean, and they get cleaned when someone edits them.
+go_format() {
+  base=$(git merge-base origin/master HEAD) || {
+    echo "origin/master 와의 merge-base 를 찾지 못했다. git fetch origin 을 먼저 실행한다."
+    return 1
+  }
+  git diff --name-only -z --diff-filter=d "$base" -- 'server/*.go' > "$tmp/go-files" || return 1
+  git ls-files -z --others --exclude-standard -- 'server/*.go' >> "$tmp/go-files" || return 1
+  # gofmt with no arguments waits on stdin.
+  [ -s "$tmp/go-files" ] || return 0
+  gofmt="$(go env GOROOT)/bin/gofmt"
+  xargs -0 "$gofmt" -l < "$tmp/go-files" > "$tmp/unformatted" || return 1
+  [ -s "$tmp/unformatted" ] || return 0
+  cat "$tmp/unformatted"
+  echo "위 파일에 gofmt -w 를 실행한다."
+  return 1
+}
+
+# in_sync <dir> <command...>: regenerate <dir> and fail if that changed anything.
+# Compares against the working tree as it was, not against git: `make sqlc-diff` uses
+# `git diff`, which reports correctly regenerated but uncommitted code as stale. On a
+# mismatch the regenerated files are left in place, ready to commit.
+in_sync() {
+  dir=$1
+  shift
+  rm -rf "$tmp/before"
+  cp -R "$dir" "$tmp/before" || return 1
+  quiet "$@" || return 1
+  if diff -r "$tmp/before" "$dir" > "$tmp/drift" 2>&1; then return 0; fi
+  head -n 40 "$tmp/drift"
+  echo "$dir 의 생성물이 낡았다. 다시 만들어 두었으니 확인하고 커밋한다."
+  return 1
+}
+
+# swag is installed into $tmp so the run neither depends on nor replaces the one on PATH.
+# The version matches server/Makefile, contract.yml and deploy.yml; a bump that misses
+# this line shows up as drift.
+contract() {
+  GOBIN="$tmp/bin" go install github.com/swaggo/swag/v2/cmd/swag@v2.0.0-rc5 || return 1
+  PATH="$tmp/bin:$PATH" make -C server contract || return 1
+}
+
+# A fresh worktree has no node_modules, so install then. An existing one that disagrees
+# with the lockfile is reported, not wiped: Metro or a simulator build may be using it.
+mobile_deps() {
+  if [ ! -d mobile/node_modules ]; then
+    (cd mobile && quiet npm ci --no-audit --no-fund) || return 1
+    return 0
+  fi
+  node -e '
+    const fs = require("fs");
+    const read = (f) => JSON.parse(fs.readFileSync(f, "utf8")).packages;
+    const want = read("mobile/package-lock.json");
+    const have = read("mobile/node_modules/.package-lock.json");
+    const bad = Object.keys(want).filter((k) => k && !want[k].link &&
+      (have[k] ? have[k].version !== want[k].version : !want[k].optional));
+    bad.push(...Object.keys(have).filter((k) => !want[k]));
+    if (bad.length) { console.log(bad.slice(0, 10).join("\n")); process.exit(1); }
+  ' 2> "$tmp/log" && return 0
+  tail -n 3 "$tmp/log"
+  echo "mobile/node_modules 가 package-lock.json 과 다르다. (cd mobile && npm ci) 를 실행한다."
+  return 1
+}
+
+# Without .expo/types/router.d.ts a route typo type-checks clean (01-deployment.md §12.2).
+# CI gets the file from `expo start` on port 8090 and cleans up with pkill, which two
+# runs on one machine cannot share. `expo customize tsconfig.json` writes the same bytes
+# without a server. Delete first, so a leftover file cannot stand in for a failed run.
+route_types() {
+  rm -f mobile/.expo/types/router.d.ts || return 1
+  (
+    cd mobile || exit 1
+    export EXPO_OFFLINE=1 EXPO_NO_TELEMETRY=1
+    quiet npx --no-install expo customize tsconfig.json
+  ) || return 1
+  [ -s mobile/.expo/types/router.d.ts ] && return 0
+  cat "$tmp/log"
+  echo "mobile/.expo/types/router.d.ts 가 만들어지지 않았다. 이대로면 tsc 가 라우트 오타를 놓친다."
+  return 1
+}
+
+mobile_types() {
+  (cd mobile && npx --no-install tsc --noEmit) || return 1
+}
+
+# No services: Postgres tests skip without TEST_DATABASE_URL, and Redis tests skip when
+# REDIS_URL is unreachable — set explicitly, because they default to localhost:6379.
+# -count=1: Go's test cache does not track files outside the module, and
+# avatar_keys_test.go reads mobile/src/data/nbAvatar.ts. A cached "ok" hides that drift.
+go_tests() {
+  quiet env -u TEST_DATABASE_URL REDIS_URL=redis://127.0.0.1:1/0 go -C server test -count=1 ./... || return 1
+}
+
+mobile_tests() {
+  (cd mobile && quiet npm test) || return 1
+}
+
+# >>> 검사 >>>
+step "서버 포맷" go_format
+step "서버 vet" go -C server vet ./...
+step "서버 빌드" go -C server build -o /dev/null ./cmd/...
+step "sqlc 생성물" in_sync server/internal/adapters/postgres/sqlc make -C server sqlc
+step "계약 생성물" in_sync packages/contract contract
+step "모바일 의존성" mobile_deps
+step "라우트 타입" route_types
+step "모바일 타입" mobile_types
+step "서버 테스트" go_tests
+step "모바일 테스트" mobile_tests
+# <<< 검사 <<<
+
+if [ "$passed" -eq 0 ]; then
+  echo "scripts/check: 검사가 하나도 없다"
+  exit 1
+fi
+echo "scripts/check: ${passed}단계 통과"
