@@ -1,0 +1,23 @@
+# or-regional-spinal — 검토 B가 새로 쓴 사실문 오답(최종에 그대로 남은 것)
+
+- 0.0 [척추마취 체위 보조] `Curl forward and round your back out, like a shrimp.` / ko 앞으로 숙여 새우처럼 등을 둥글게 말아 보세요.
+  - 침대 끝에 앉아 발을 받침대에 올려 보세요.
+- 6.2 [블록 레벨 상승 감시] `I'm letting anesthesia know right away.` / ko 마취과에 바로 알리고 있어요.
+  - 모니터는 호흡 수도 보여 줘요.
+- 7.0 [교감차단 저혈압·서맥] `Her pressure and heart rate are both falling.` / ko 혈압과 심박수가 둘 다 떨어지고 있어요.
+  - 혈압이 떨어지고 맥도 고르지 않아요.
+- 7.2 [교감차단 저혈압·서맥] `I'll grab atropine in case the rate keeps dropping.` / ko 맥박수가 계속 떨어지면 대비해 아트로핀을 챙길게요.
+  - 아트로핀을 챙겨 오면 바로 손에 건네 드릴게요.
+- 9.2 [이상 감각 신경 자극] `I'm letting the anesthesiologist know immediately.` / ko 마취과 의사에게 즉시 알리고 있어요.
+  - 척추마취는 허리 아래쪽에 놓아요.
+  - 마취약은 척수를 둘러싼 액체에 들어가요.
+- 10.1 [배뇨 지연 감시] `Let me check your bladder with a quick scan.` / ko 빠른 스캔으로 방광을 확인해 볼게요.
+  - 이불을 살짝 걷고 방광 스캐너를 가져올게요.
+- 11.0 [항응고 척추혈종 위험] `When did she last take her anticoagulant?` / ko 마지막으로 항응고제를 언제 복용했나요?
+  - 마지막 복용 시각을 보호자께도 물어볼까요?
+- 12.4 [두통 안내 소통] `Sitting up can make the headache worse.` / ko 앉아 있으면 두통이 더 심해질 수 있어요.
+  - 그런 두통은 대개 며칠 안에 나아져요.
+- 15.1 [전척수마취 호흡마비] `Let's support her airway and get ready to bag her.` / ko 기도를 지지하고 백 마스크 준비를 합시다.
+  - 환기를 시작하면 혈압과 맥박을 잽시다.
+- 16.1 [국소마취제 전신독성] `Let's stop the injection and get the lipid emulsion.` / ko 주입을 멈추고 지질 유제를 가져옵시다.
+  - 지질 유제가 오면 용량을 계산합시다.

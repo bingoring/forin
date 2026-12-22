@@ -1,0 +1,37 @@
+# or-induction-airway — 검토 B가 새로 쓴 사실문 오답(최종에 그대로 남은 것)
+
+- 1.0 [사전 산소화 보조] `Take slow, deep breaths through the mask.` / ko 마스크로 천천히 깊게 숨을 쉬세요.
+  - 마스크는 코와 입을 함께 덮어요.
+- 1.1 [사전 산소화 보조] `This builds up your oxygen before we start.` / ko 시작하기 전에 이게 산소를 채워 줘요.
+  - 산소를 채우기 전에 마스크를 얼굴에 맞춰요.
+- 6.0 [RSI 윤상연골 압박] `I'm ready to apply cricoid pressure on your cue.` / ko 신호 주시면 윤상연골 압박을 가할 준비 됐어요.
+  - 윤상연골 압박은 신속 유도 때 함께 해요.
+- 6.1 [RSI 윤상연골 압박] `I'll hold steady until you tell me to release.` / ko 놓으라고 하실 때까지 계속 안정적으로 유지할게요.
+  - 놓으라고 하시면 그때 손을 천천히 떼고 알려 드릴게요.
+- 6.4 [RSI 윤상연골 압박] `I'll press the moment you say go.` / ko 시작하라고 하시는 순간 바로 누를게요.
+  - 윤상연골 압박은 목 앞에서 뒤로 눌러요.
+- 7.1 [흡인 위험 환자 유도] `I'm ready for cricoid pressure on your cue.` / ko 신호 주시면 윤상연골 압박할 준비 됐어요.
+  - 위가 찬 환자는 유도 때 토하기 쉬워요.
+  - 윤상연골 누를 손이 아직 흡인기로 바빠요.
+- 8.5 [마스크 환기 보조] `I'll keep his chin lifted so the airway stays open.` / ko 기도가 열려 있도록 턱을 계속 들어 올릴게요.
+  - 턱을 들어 올리면 혀가 앞으로 나와요.
+- 9.0 [삽관 재시도 준비] `I'll reposition his head into a better sniffing position.` / ko 머리를 더 나은 스니핑 자세로 다시 잡아 볼게요.
+  - 머리를 다시 잡기 전에 베개를 하나 가져올게요.
+- 9.1 [삽관 재시도 준비] `Here's the video laryngoscope for the next attempt.` / ko 다음 시도를 위한 비디오 후두경이에요.
+  - 비디오 후두경 날엔 카메라가 달렸어요.
+- 14.1 [후두마스크 대안 준비] `Cuff is tested and lubricated.` / ko 커프는 확인했고 윤활제도 발랐어요.
+  - 윤활제는 커프 뒷면에 발라요.
+- 14.2 [후두마스크 대안 준비] `I'll have it in your hand the moment you need it.` / ko 필요한 순간에 바로 손에 쥐어 드릴게요.
+  - 윤활제는 삽입 직전에 발라 둬요.
+- 14.5 [후두마스크 대안 준비] `It's within reach the second you call for it.` / ko 부르는 순간 바로 손 닿는 곳에 있을 거예요.
+  - 부르시기 전에 포장을 미리 뜯어 둘게요.
+- 15.2 [삽관 실패 저산소] `Surgeon is alerted for a possible surgical airway.` / ko 외과적 기도 가능성 때문에 외과의에게 알렸어요.
+  - 외과의에게 미리 알렸는데 답이 늦어요.
+- 15.3 [삽관 실패 저산소] `Sats are dropping fast — we need help now.` / ko 산소포화도가 빠르게 떨어져요 — 지금 도움이 필요해요.
+  - 산소포화도가 낮으면 입술색이 파랗게 변해요.
+- 15.5 [삽관 실패 저산소] `I'm getting the crash cart just in case.` / ko 만약을 대비해 응급 카트를 가져올게요.
+  - 응급 카트엔 제세동기와 약이 들었어요.
+- 16.1 [흡인 발생 대응] `Turning his head to the side to clear it.` / ko 기도가 비워지도록 고개를 옆으로 돌리고 있어요.
+  - 옆으로 돌리면 분비물이 입 밖으로 흘러요.
+- 19.0 [산소포화도 급강하] `Bagging with one hundred percent oxygen now.` / ko 지금 100퍼센트 산소로 백 환기하고 있어요.
+  - 백 환기는 손으로 백을 짜서 숨을 넣어요.
