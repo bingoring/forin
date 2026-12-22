@@ -1,0 +1,297 @@
+15:
+  slider:
+    words:
+    - w-help
+    - w-call
+    cue: '순회간호사 → 방 밖 동료: 아나필락시스 쇼크가 선언됐고 손이 더 필요해요.'
+    scale:
+    - Someone might want to stop by here.
+    - I need more help in here right now!
+    - Every single person in the building, come!
+    answerAt: 1
+    why: 누가 무엇이 필요한지 짧고 크게 말해야 사람이 와요. 지나치게 약하거나 과장된 말은 둘 다 움직임을 흐려요.
+    example: I need more help in here right now!
+    exKo: 지금 여기 도움이 더 필요해요!
+  swap:
+    who: 동료에게 · 호출 맡기기
+    icon: speech
+    before:
+    - ''
+    - ', call for more help, please!'
+    options:
+    - Jenny
+    - Somebody
+    - Anybody
+    notes:
+    - 이름을 불러 맡기면 그 사람이 자기 일로 받아요.
+    - 서로 다른 사람이 하겠거니 하고 빠질 수 있어요.
+    - 누구에게 하는 말인지 없어요.
+    why: 위기에는 한 사람을 지목해 맡겨야 일이 빠지지 않아요.
+    ko: Jenny 선생님, 도움을 더 불러 주세요!
+    words:
+    - w-help
+    - w-call
+  context:
+    words:
+    - w-algorithm
+    word: algorithm
+    ko: 알고리즘
+    scenes:
+    - who: 쇼크 대응 중 동료 간호사에게
+      icon: handshake2
+      en: Grab the algorithm card, the step-by-step chart that tells us what comes next.
+      fix: Grab the algorithm card!
+    - who: 팀에게
+      icon: speech
+      en: The anaphylaxis algorithm is up on the screen.
+    - who: 수술 기록
+      icon: board
+      en: Anaphylaxis algorithm started; time recorded.
+    why: 동료는 algorithm이 무엇인지 알아요. 위기 중에 뜻을 풀어 말하면 요청이 묻혀요.
+16:
+  slider:
+    words:
+    - w-epi
+    - w-note
+    cue: '순회간호사 → 마취간호사: 마지막 에피가 언제 들어갔는지 물어요. 기록을 맡은 사람으로서 어떻게 답할까요?'
+    scale:
+    - It was a little while ago.
+    - I think it was just now.
+    - It's on the record — reading it now.
+    answerAt: 2
+    why: 반복 투여를 따지는 시각은 기억이나 짐작이 아니라 기록에서 읽어 줘요.
+    example: It's on the record — reading it now.
+    exKo: 기록에 있어요. 지금 읽어 드릴게요.
+  swap:
+    who: 에피가 들어갔다는 말을 받아 · 기록 담당
+    icon: speech
+    before:
+    - ''
+    - ''
+    options:
+    - Copy, epi is in — I'm timing it.
+    - Okay, sure.
+    - I think something just went in.
+    notes:
+    - 들은 내용과 내가 할 일을 함께 되말해요.
+    - 무엇을 들었는지 확인되지 않아요.
+    - 무엇이 들어갔는지 모른다는 말이라 바로 되물어 확인해야 해요.
+    why: 들은 약 이름을 되말하고 시각을 잡아야 틀린 점이 바로 드러나요.
+    ko: 알겠어요, 에피 들어갔고 시각 재고 있어요.
+    words:
+    - w-epi
+  context:
+    words:
+    - w-closedloop
+    word: closed-loop
+    ko: 폐쇄루프의
+    scenes:
+    - who: 투여 순간 마취간호사에게
+      icon: speech
+      en: Let's be closed-loop, which means I say your order back and you confirm it.
+      fix: 'Closed-loop: I heard epi.'
+    - who: 시작 전 팀에게
+      icon: pushpin
+      en: Let's keep it closed-loop today.
+    - who: 신규 간호사 교육
+      icon: handshake2
+      en: Closed-loop means you repeat the order back.
+    why: 뜻풀이는 신규 교육에는 맞지만, 투여 순간 함께 일하는 사람에게는 되말할 내용만 짧게 말해요.
+17:
+  slider:
+    words:
+    - w-pulse
+    cue: '순회간호사 → 마취과 의사: 손끝에 맥이 약하게 잡히는 것 같아요. 느낀 만큼 말하려면?'
+    scale:
+    - The pulse feels very weak to me.
+    - I can't feel any pulse here now.
+    - She has had no pulse for a while.
+    answerAt: 0
+    why: 약하게 잡히는 것과 안 잡히는 것은 대응이 달라져요. 느낀 그대로 말하고 계속 확인해요.
+    example: The pulse feels very weak to me.
+    exKo: 맥이 아주 약하게 느껴져요.
+  swap:
+    who: 마취과 의사에게 · 패드 상태 알리기
+    icon: speech
+    before:
+    - 'The defibrillator pads are '
+    - .
+    options:
+    - on and connected
+    - somewhere on her
+    - ready in the cart
+    notes:
+    - 붙였고 연결까지 됐으니 바로 쓸 수 있어요.
+    - 제대로 붙고 연결됐는지 알 수 없어요.
+    - 아직 붙이지 않았다는 뜻이에요.
+    why: 제세동기는 바로 쓸 수 있는 상태인지가 중요해요.
+    ko: 제세동기 패드를 붙이고 연결했어요.
+    words:
+    - w-defibrillator
+    - w-pad
+  context:
+    words:
+    - w-compression
+    word: compressions
+    ko: 흉부 압박
+    scenes:
+    - who: 압박 직전 마취과 의사에게
+      icon: speech
+      en: I'm ready for compressions, meaning I'll push on her chest to move the blood.
+      fix: I've got compressions.
+    - who: 동료 간호사에게
+      icon: handshake2
+      en: You're second on compressions.
+    - who: 수술 기록
+      icon: board
+      en: Staff member assigned to compressions.
+    why: 의사에게 흉부 압박이 무엇인지 설명할 필요가 없어요. 맡았다는 말만 짧게 해요.
+18:
+  slider:
+    words:
+    - w-airway
+    - w-close
+    cue: '순회간호사 → 마취과 의사: 입술과 혀가 빠르게 붓고 목소리가 거의 안 나와요.'
+    scale:
+    - Her lips may look slightly puffy.
+    - Her lips do seem more swollen now.
+    - Her airway's closing — voice almost gone.
+    answerAt: 2
+    why: 기도가 막혀 가는 소견은 가장 급한 말로 알려야 해요. 본 것(목소리가 사라짐)을 붙이면 더 분명해요.
+    example: Her airway's closing — voice almost gone.
+    exKo: 기도가 닫히고 있어요. 목소리가 거의 안 나와요.
+  swap:
+    who: 마취과 의사에게 · 장비 상태 알리기
+    icon: speech
+    before:
+    - 'The difficult airway cart is '
+    - .
+    options:
+    - here at the door
+    - coming sometime
+    - probably coming
+    notes:
+    - 지금 쓸 수 있는 위치를 알려요.
+    - 언제 올지 몰라 계획을 세울 수 없어요.
+    - 요청이 된 것인지조차 확실하지 않아요.
+    why: 기도 장비는 어디까지 왔는지가 다음 결정에 영향을 줘요.
+    ko: 어려운 기도 카트가 문 앞에 와 있어요.
+    words:
+    - w-difficult
+    - w-airway
+    - w-cart
+  context:
+    words:
+    - w-edematous
+    word: edematous
+    ko: 부어오른
+    scenes:
+    - who: 기도 응급 중 마취과 의사에게
+      icon: speech
+      en: Her tongue is edematous, which means fluid is making it puffy.
+      fix: Tongue's edematous and getting worse.
+    - who: 동료 간호사에게
+      icon: handshake2
+      en: Tongue's edematous — bring the airway cart.
+    - who: 수술 기록
+      icon: board
+      en: Tongue edematous; cart brought to the room.
+    why: edematous는 의료진끼리 바로 통하는 말이에요. 급할 때 뜻을 덧붙이면 정작 알릴 내용이 늦어져요.
+19:
+  slider:
+    words:
+    - w-epi
+    cue: '순회간호사 → 마취과 의사: 에피가 여러 번 들어갔는데 혈압이 여전히 낮아요. 내가 본 것을 말하려면?'
+    scale:
+    - She's doing somewhat better now.
+    - Her pressure's still low after the epi.
+    - Her pressure is completely gone now.
+    answerAt: 1
+    why: 본 것보다 좋게도 나쁘게도 말하지 않아요. 무엇이 그대로인지를 말하면 다음 약은 의사가 정해요.
+    example: Her pressure's still low after the epi.
+    exKo: 에피 후에도 혈압이 아직 낮아요.
+  swap:
+    who: 마취과 의사에게 · 에피 뒤 상태
+    icon: speech
+    before:
+    - 'She''s '
+    - ' after the epi.'
+    options:
+    - still hypotensive
+    - stable enough
+    - in septic shock
+    notes:
+    - 무엇이 나아지지 않았는지 분명해요.
+    - 회복된 것처럼 들려 사실과 다르게 안심시켜요.
+    - 확인되지 않은 다른 진단을 말해요.
+    why: 에피 뒤의 상태는 어떤 지표가 그대로인지로 말해요.
+    ko: 에피 후에도 아직 저혈압이에요.
+    words:
+    - w-epi
+  context:
+    words:
+    - w-refractory
+    word: refractory
+    ko: 난치성의
+    scenes:
+    - who: 쇼크 대응 중 동료 간호사에게
+      icon: handshake2
+      en: The doctor said it's refractory, meaning the usual medicine isn't making her better.
+      fix: The doctor said it's refractory — get the drip supplies.
+    - who: 중환자실 간호사에게
+      icon: hospital
+      en: Her hypotension was refractory to epi.
+    - who: 인계 기록
+      icon: board
+      en: Refractory shock per the physician; drip started.
+    why: 동료 간호사에게는 refractory 한 마디면 돼요. 위기 중의 뜻풀이는 다음 행동을 늦춰요.
+20:
+  slider:
+    words:
+    - w-transport
+    - w-ready
+    cue: '순회간호사 → 마취간호사: 이송 모니터 배터리를 아직 확인하지 못했어요. 준비 상태를 맞게 말하려면?'
+    scale:
+    - We're still getting set up to go.
+    - We're just about all set to go.
+    - We're fully ready, let's roll.
+    answerAt: 0
+    why: 확인이 끝나지 않았으면 아직 준비 중이라고 말해요. 앞당겨 말하면 빠진 채로 출발할 수 있어요.
+    example: We're still getting set up to go.
+    exKo: 아직 출발 준비를 하는 중이에요.
+  swap:
+    who: 마취간호사에게 · 이송 전 확인
+    icon: speech
+    before:
+    - 'In the ICU she''ll '
+    - .
+    options:
+    - need close monitoring
+    - be out of danger
+    - need routine checks
+    notes:
+    - 필요한 감시 수준이 분명히 전해져요.
+    - 결과를 보장하는 말이에요.
+    - 평소 수준이면 된다는 뜻이라 감시가 낮게 전해져요.
+    why: 이송 계획에서는 필요한 감시 수준을 분명하고 정중한 말로 해요.
+    ko: 중환자실에서 면밀한 감시가 필요해요.
+    words:
+    - w-icu
+    - w-monitor
+  context:
+    words:
+    - w-transport
+    word: transport
+    ko: 이송
+    scenes:
+    - who: 이송 직전 동료 간호사에게
+      icon: handshake2
+      en: Grab the transport monitor, the small portable screen we use while moving people.
+      fix: Grab the transport monitor, please.
+    - who: 보호자에게
+      icon: me
+      en: We're getting her ready for transport to the ICU.
+    - who: 마취간호사에게
+      icon: speech
+      en: The transport monitor is on.
+    why: transport는 보호자에게도 쓸 수 있어요. 다만 동료에게 이송용 모니터가 무엇인지 풀어 말할 필요는 없어요.

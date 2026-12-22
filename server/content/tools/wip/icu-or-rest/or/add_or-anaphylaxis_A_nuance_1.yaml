@@ -1,0 +1,246 @@
+0:
+  slider:
+    words:
+    - w-allergy
+    - w-wristband
+    - w-chart
+    cue: '순회간호사 → 마취간호사: 유도 직전, 손목밴드에는 페니실린 알레르기가 있는데 차트에는 ''알레르기 없음''이에요. 얼마나 구체적으로 말할까요?'
+    scale:
+    - Something's off with this chart.
+    - There's an allergy question here.
+    - Band says penicillin; chart says none.
+    answerAt: 2
+    why: 무엇과 무엇이 어긋나는지를 말해야 상대가 바로 확인할 수 있어요. '뭔가 이상하다'만으로는 어디를 볼지 알 수 없어요.
+    example: Band says penicillin; chart says none.
+    exKo: 밴드에는 페니실린, 차트에는 없음이에요.
+  swap:
+    who: 환자에게 · 유도 전 확인
+    icon: me
+    before:
+    - 'Do you have any '
+    - ' we should know about?'
+    options:
+    - allergies
+    - hypersensitivities
+    - contraindications
+    notes:
+    - 환자가 바로 알아듣는 일상적인 말이에요.
+    - 의료진이 쓰는 긴 용어라 환자가 되묻기 쉬워요.
+    - '''금기 사항''이라는 임상 용어라 환자에게 묻는 말로는 맞지 않아요.'
+    why: 환자에게는 쉬운 말로 물어야 빠짐없는 대답을 들을 수 있어요.
+    ko: 저희가 알아야 할 알레르기가 있으세요?
+    words:
+    - w-allergy
+  context:
+    words:
+    - w-induction
+    word: induction
+    ko: 마취 유도
+    scenes:
+    - who: 환자에게
+      icon: me
+      en: We'll reconfirm your allergy status prior to induction.
+      fix: We'll go over your allergies once more before you go to sleep.
+    - who: 마취간호사에게
+      icon: speech
+      en: Can we recheck her allergies before induction?
+    - who: 수술 기록
+      icon: board
+      en: Allergy band checked before induction.
+    why: induction은 의료진끼리 쓰는 말이에요. 환자에게는 'before you go to sleep'처럼 풀어 말해요.
+1:
+  slider:
+    words:
+    - w-trigger
+    - w-reaction
+    cue: '순회간호사 → 마취간호사: 아직 아무 반응이 없어요. 방금 준 약이 반응을 일으킬 가능성을 말할 때, 얼마나 단정할까요?'
+    scale:
+    - It could still trigger a reaction.
+    - It's probably going to trigger a reaction.
+    - It's definitely going to trigger a reaction.
+    answerAt: 0
+    why: 아직 일어나지 않은 일은 'could'처럼 가능성으로 말해야 해요. 흔한 원인 약이라고 해서 반응이 난다고 단정할 수는 없어요.
+    example: It could still trigger a reaction.
+    exKo: 아직 반응을 일으킬 수 있어요.
+  swap:
+    who: 마취간호사에게 · 약이 들어가는 순간
+    icon: speech
+    before:
+    - ''
+    - ''
+    options:
+    - Antibiotic's going in now — I'm watching her.
+    - Something's going in, I guess.
+    - The antibiotic is all in already.
+    notes:
+    - 무엇이 언제 들어가는지와 지켜보고 있다는 것이 전해져요.
+    - 어떤 약인지 알 수 없어 시간 관계를 따지기 어려워요.
+    - 아직 들어가는 중인데 끝났다고 하면 시간 기록이 틀어져요.
+    why: 투여 직후를 지켜보려면 무슨 약이 지금 들어가는지를 말해야 해요.
+    ko: 항생제가 지금 들어가요. 지켜보고 있어요.
+    words:
+    - w-antibiotic
+    - w-watch
+  context:
+    words:
+    - w-trigger
+    word: trigger
+    ko: 유발 요인
+    scenes:
+    - who: 보호자에게
+      icon: me
+      en: We are eliminating every identified trigger.
+      fix: We're keeping anything she has reacted to before away from her.
+    - who: 마취간호사에게
+      icon: speech
+      en: Latex is a possible trigger for her.
+    - who: 수술 기록
+      icon: board
+      en: Suspected trigger and time of exposure recorded.
+    why: trigger는 팀 안에서는 짧고 정확하지만, 보호자에게는 딱딱하고 무엇을 한다는 건지 잘 안 들려요.
+2:
+  slider:
+    words:
+    - w-epi
+    cue: '순회간호사 → 마취간호사: 유도 전인데 에피가 카트 어느 칸에 있는지 아직 확인하지 못했어요. 얼마나 급하게 말할까요?'
+    scale:
+    - I'll track down the epi after induction.
+    - Let me find the epi before we start.
+    - Nobody moves until I've seen that epi!
+    answerAt: 1
+    why: 위치 확인은 유도 전에 끝내야 하지만 아직 위기는 아니에요. 시점을 분명히 하되 팀을 몰아세우지는 않아요.
+    example: Let me find the epi before we start.
+    exKo: 시작하기 전에 에피를 찾아 둘게요.
+  swap:
+    who: 마취간호사에게 · 에피 위치 알리기
+    icon: speech
+    before:
+    - 'The epi is '
+    - .
+    options:
+    - in the top drawer of the cart
+    - around here somewhere
+    - probably close by
+    notes:
+    - 누구든 바로 손이 갈 수 있는 정확한 위치예요.
+    - 어디인지 다시 찾아야 해요.
+    - 짐작이라 급할 때 믿고 움직일 수 없어요.
+    why: 응급약 위치는 찾아보지 않아도 되게 칸까지 말해야 해요.
+    ko: 에피는 카트 맨 위 서랍에 있어요.
+    words:
+    - w-epi
+    - w-cart
+  context:
+    words:
+    - w-epi
+    word: epi
+    ko: 에피네프린
+    scenes:
+    - who: 마취간호사에게
+      icon: speech
+      en: Is the epi labeled?
+    - who: 팀에게
+      icon: pushpin
+      en: The epi is on the anesthesia cart.
+    - who: 환자에게
+      icon: me
+      en: Your epi's drawn up and labeled in case you crash.
+      fix: We keep emergency medicine close by for every patient, just in case.
+    why: epi와 'crash'는 의료진끼리의 말이에요. 잠들기 전 환자에게 그대로 쓰면 겁을 줘요.
+3:
+  slider:
+    words:
+    - w-pressure
+    - w-drop
+    cue: '순회간호사 → 마취간호사: 마취 중 혈압이 방금 뚝 떨어졌어요. 얼마나 분명하게 알릴까요?'
+    scale:
+    - The numbers look a bit different.
+    - Her pressure's a little lower.
+    - Her pressure just dropped sharply.
+    answerAt: 2
+    why: 갑자기 크게 떨어진 것은 무엇이 어떻게 변했는지 바로 알 수 있게 말해야 해요. 흐릿한 말은 급함이 전해지지 않아요.
+    example: Her pressure just dropped sharply.
+    exKo: 혈압이 방금 뚝 떨어졌어요.
+  swap:
+    who: 마취간호사에게 · 모니터를 보고
+    icon: speech
+    before:
+    - 'Her end-tidal CO2 '
+    - .
+    options:
+    - just fell
+    - looks different
+    - shows she's crashing
+    notes:
+    - 무엇이 어느 쪽으로 변했는지 바로 전해져요.
+    - 올랐는지 내렸는지 알 수 없어요.
+    - 본 변화를 넘어 상태를 단정하는 말이에요.
+    why: 이상 소견은 지표 이름과 변화 방향을 함께 말해야 상대가 바로 확인할 수 있어요.
+    ko: 호기말 이산화탄소가 방금 떨어졌어요.
+    words:
+    - w-etco2
+  context:
+    words:
+    - w-saturation
+    word: saturation
+    ko: 포화도
+    scenes:
+    - who: 보호자에게
+      icon: me
+      en: Her saturation is being trended.
+      fix: We're watching her oxygen level the whole time.
+    - who: 마취간호사에게
+      icon: speech
+      en: Her saturation is starting to drop.
+    - who: 수술 기록
+      icon: board
+      en: Oxygen saturation monitored throughout.
+    why: saturation과 'trended'는 보호자가 알아듣기 어려워요. 보호자에게는 'oxygen level'로 말해요.
+4:
+  slider:
+    words:
+    - w-rash
+    cue: '순회간호사 → 마취간호사: 목에 옅은 붉은 기가 조금 보일 뿐, 두드러기인지는 아직 몰라요. 본 만큼 말하려면?'
+    scale:
+    - I see a little redness on her neck.
+    - I see a clear rash across her neck.
+    - I see hives all over her whole body.
+    answerAt: 0
+    why: 본 것보다 크게 말하면 상대의 판단이 달라져요. 옅은 붉은 기는 그대로 말하고, 바로 더 살펴요.
+    example: I see a little redness on her neck.
+    exKo: 목에 붉은 기가 조금 보여요.
+  swap:
+    who: 마취간호사에게 · 수술포 밑을 보고
+    icon: speech
+    before:
+    - 'Under the drape I see '
+    - ' on her thigh.'
+    options:
+    - raised red welts
+    - a little something
+    - an allergic reaction
+    notes:
+    - 모양과 색을 그대로 전해서 상대가 바로 그려 볼 수 있어요.
+    - 무엇이 보이는지 전해지지 않아요.
+    - 본 것이 아니라 진단을 말해요.
+    why: 간호사는 본 모양을 말하고, 무엇 때문인지는 팀이 판단해요.
+    ko: 수술포 밑 허벅지에 붉게 솟은 자국이 보여요.
+    words:
+    - w-drape
+  context:
+    words:
+    - w-wheal
+    word: wheals
+    ko: 팽진
+    scenes:
+    - who: 마취간호사에게
+      icon: speech
+      en: I'm seeing wheals on her trunk.
+    - who: 보호자에게
+      icon: me
+      en: She developed wheals on her trunk.
+      fix: She broke out in raised red bumps on her chest and belly.
+    - who: 수술 기록
+      icon: board
+      en: Wheals noted on both thighs.
+    why: wheals와 trunk는 차트와 의료진의 말이에요. 보호자에게는 'raised red bumps'처럼 눈에 그려지게 말해요.

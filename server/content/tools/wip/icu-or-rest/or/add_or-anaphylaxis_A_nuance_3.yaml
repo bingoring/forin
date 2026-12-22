@@ -1,0 +1,246 @@
+10:
+  slider:
+    words:
+    - w-relaxant
+    - w-fit
+    cue: '순회간호사 → 마취과 의사: 로쿠로늄 직후에 반응이 시작됐지만 검사로 확인한 것은 없어요. 어느 정도로 말할까요?'
+    scale:
+    - The relaxant has nothing to do with it.
+    - The timing does fit the relaxant.
+    - The relaxant is proven to be the cause.
+    answerAt: 1
+    why: 시간이 맞는다는 것과 원인이 증명됐다는 것은 달라요. 원인 확정은 뒤의 평가에서 해요.
+    example: The timing does fit the relaxant.
+    exKo: 시간상으로는 이완제와 맞아요.
+  swap:
+    who: 마취과 의사에게 · 투여 약 확인
+    icon: speech
+    before:
+    - 'The relaxant she got '
+    - .
+    options:
+    - was rocuronium
+    - was the usual one
+    - was some relaxant
+    notes:
+    - 약 이름을 말해 기록과 평가에 바로 쓸 수 있어요.
+    - '''평소 것''은 사람마다 다르게 알아들어요.'
+    - 어느 약인지 전해지지 않아요.
+    why: 원인을 따지려면 약 이름이 그대로 남아야 해요.
+    ko: 환자에게 들어간 이완제는 로쿠로늄이었어요.
+    words:
+    - w-relaxant
+  context:
+    words:
+    - w-onset
+    - w-induction
+    word: onset
+    ko: 발현 시점
+    scenes:
+    - who: 보호자에게
+      icon: me
+      en: Symptom onset was immediately post-induction.
+      fix: It started just after she went to sleep.
+    - who: 마취과 의사에게
+      icon: speech
+      en: Onset was right after induction.
+    - who: 수술 기록
+      icon: board
+      en: Onset time recorded after rocuronium.
+    why: onset, post-induction은 의료진의 시간 표현이에요. 보호자에게는 '잠든 직후'라고 풀어요.
+11:
+  slider:
+    words:
+    - w-latex
+    cue: '순회간호사 → 수술 팀원: 라텍스 반응이 의심되는데 한 팀원이 아직 라텍스 장갑을 끼고 수술 부위 곁에 있어요.'
+    scale:
+    - Gloves might be an issue somewhere.
+    - Some gloves here could be latex.
+    - Your gloves are latex — please change.
+    answerAt: 2
+    why: 누구의 무엇이 문제이고 어떻게 해 달라는지까지 말해야 그 사람이 바로 움직여요.
+    example: Your gloves are latex — please change.
+    exKo: 장갑이 라텍스예요. 바꿔 주세요.
+  swap:
+    who: 마취과 의사에게 · 원인 이야기
+    icon: speech
+    before:
+    - 'Latex '
+    - ' this — there was some on the field.'
+    options:
+    - may have caused
+    - definitely caused
+    - couldn't have caused
+    notes:
+    - 본 노출을 알리면서 원인은 가능성으로 남겨요.
+    - 조영제 같은 다른 노출을 닫아 버려요.
+    - 노출이 있었는데 원인에서 빼 버려요.
+    why: 노출 사실은 분명히, 원인은 가능성으로 말해요.
+    ko: 수술 부위에 라텍스가 있었으니 그게 원인일 수 있어요.
+    words:
+    - w-latex
+  context:
+    words:
+    - w-exposure
+    word: exposure
+    ko: 노출
+    scenes:
+    - who: 마취과 의사에게
+      icon: speech
+      en: I'm checking for any other latex exposure.
+    - who: 수술 기록
+      icon: board
+      en: Contrast exposure time recorded.
+    - who: 보호자에게
+      icon: me
+      en: We are still isolating the causative exposure.
+      fix: We're still trying to find out what caused her reaction.
+    why: causative exposure는 평가 보고서의 말이에요. 보호자에게는 무엇 때문인지 알아보는 중이라고 말해요.
+12:
+  slider:
+    words:
+    - w-grade
+    - w-hypotension
+    cue: '순회간호사 → 마취간호사: 등급을 매기려 해요. 근거가 될 소견을 얼마나 구체적으로 말할까요?'
+    scale:
+    - She just seems a bit unwell to me.
+    - She has some changes on her skin.
+    - She has hives and her pressure is down.
+    answerAt: 2
+    why: 어떤 소견이 어디에 있는지를 말해야 팀이 중증도를 판단할 수 있어요. 피부와 혈압은 함께 말해요.
+    example: She has hives and her pressure is down.
+    exKo: 두드러기가 있고 혈압이 떨어졌어요.
+  swap:
+    who: 마취간호사에게 · 등급을 매길 때
+    icon: speech
+    before:
+    - 'For the grading: skin changes and '
+    - .
+    options:
+    - low blood pressure
+    - a pressure change
+    - shock for sure
+    notes:
+    - 어떤 소견인지 분명해요.
+    - 올랐는지 내렸는지 알 수 없어요.
+    - 소견이 아니라 판단을 단정해요.
+    why: 중증도는 어떤 계통에 어떤 소견이 있는지로 따지기 때문에 이름을 붙여 말해요.
+    ko: 등급 판단에는 피부 변화와 저혈압이 있어요.
+    words:
+    - w-grade
+    - w-skin
+  context:
+    words:
+    - w-hypotension
+    word: hypotension
+    ko: 저혈압
+    scenes:
+    - who: 마취간호사에게
+      icon: speech
+      en: She has hypotension along with the hives.
+    - who: 수술 기록
+      icon: board
+      en: Hypotension noted after the antibiotic.
+    - who: 회복한 환자에게
+      icon: me
+      en: You experienced intraoperative hypotension.
+      fix: Your blood pressure dropped during the surgery.
+    why: intraoperative hypotension은 환자에게 어려운 말이에요. 수술 중에 혈압이 떨어졌다고 말해요.
+13:
+  slider:
+    words:
+    - w-bag
+    cue: '순회간호사 → 마취간호사: 다음 수액 백을 지금 가지러 가는 중이고 아직 걸지 않았어요. 진행 상태를 맞게 말하려면?'
+    scale:
+    - I'm getting the next bag now.
+    - The next bag is hanging now.
+    - The next bag has all gone in.
+    answerAt: 0
+    why: 가져오는 중, 걸었음, 다 들어갔음은 서로 다른 상태예요. 앞서 말하면 들어간 양을 잘못 셀 수 있어요.
+    example: I'm getting the next bag now.
+    exKo: 지금 다음 백을 가져오고 있어요.
+  swap:
+    who: 마취간호사의 수액 요청을 받아
+    icon: speech
+    before:
+    - ''
+    - ''
+    options:
+    - Second bag's going up on the left.
+    - Yeah, I'm on it.
+    - The fluids are all taken care of.
+    notes:
+    - 무엇을 어디에 하고 있는지 되말해 상대가 확인할 수 있어요.
+    - 무슨 요청을 들었는지 확인되지 않아요.
+    - 다 끝났다는 말로 들려 남은 양을 놓칠 수 있어요.
+    why: 요청을 받으면 지금 무엇을 어디에 하는지 되말해요.
+    ko: 왼쪽에 두 번째 백을 걸고 있어요.
+    words:
+    - w-bag
+    - w-second
+  context:
+    words:
+    - w-largebore
+    - w-line
+    word: large-bore
+    ko: 굵은 관의
+    scenes:
+    - who: 보호자에게
+      icon: me
+      en: We've established large-bore IV access.
+      fix: She has a second, bigger IV so fluids can go in faster.
+    - who: 마취간호사에게
+      icon: speech
+      en: We have a large-bore line in her left arm.
+    - who: 동료 간호사에게
+      icon: handshake2
+      en: Can you bring another large-bore catheter?
+    why: large-bore access는 의료진의 말이에요. 보호자에게는 더 큰 정맥 주사를 넣었고 왜 필요한지 말해요.
+14:
+  slider:
+    words:
+    - w-reaction
+    cue: '순회간호사 → PACU 간호사: 환자는 지금 좋아 보여요. 수술실에서 있었던 일을 얼마나 구체적으로 넘길까요?'
+    scale:
+    - Something went on in there.
+    - She had some kind of reaction.
+    - She had anaphylaxis; here are the times.
+    answerAt: 2
+    why: 지금 좋아 보여도 증상이 다시 올 수 있어요. 사건의 이름과 시각을 넘겨야 받는 쪽이 언제까지 무엇을 볼지 정할 수 있어요.
+    example: She had anaphylaxis; here are the times.
+    exKo: 아나필락시스가 있었어요. 시각을 알려 드릴게요.
+  swap:
+    who: PACU 간호사에게 · 수술실 일 인계
+    icon: speech
+    before:
+    - 'She '
+    - ' in the OR, so this needs follow-up.'
+    options:
+    - had anaphylaxis
+    - had a reaction
+    - felt unwell
+    notes:
+    - 사건의 이름을 그대로 넘겨 받는 쪽이 무엇을 볼지 알 수 있어요.
+    - 어떤 반응이었는지, 얼마나 심했는지 알 수 없어요.
+    - 가벼운 불편처럼 들려 감시가 느슨해져요.
+    why: 인계에서는 사건의 이름을 그대로 넘겨요.
+    ko: 수술실에서 아나필락시스가 있었으니 이어서 봐야 해요.
+    words:
+    - w-reaction
+  context:
+    words:
+    - w-biphasic
+    word: biphasic
+    ko: 이상성의
+    scenes:
+    - who: PACU 간호사에게
+      icon: speech
+      en: I'm flagging a biphasic risk in my handoff.
+    - who: 보호자에게
+      icon: me
+      en: She's under observation for a biphasic reaction.
+      fix: Symptoms can come back later, so we're keeping a close eye on her.
+    - who: 인계 기록
+      icon: board
+      en: Monitoring continued due to biphasic risk.
+    why: biphasic은 보호자에게 뜻이 전해지지 않아요. 증상이 나중에 다시 올 수 있다고 풀어요.
