@@ -21,13 +21,18 @@ set -eu
 # The caller's environment must not decide the result. GOFLAGS=-run=X or MAKEFLAGS=n turn
 # checks into no-ops that pass, NODE_ENV=production breaks half the Jest suite, CDPATH can
 # send the `cd` below to another checkout. GOENV=off covers values saved by `go env -w`.
-unset CDPATH GOFLAGS MAKEFLAGS MFLAGS GNUMAKEFLAGS SQLC_VERSION NODE_ENV NODE_OPTIONS
+unset CDPATH GOFLAGS GOOS GOARCH GOWORK MAKEFLAGS MFLAGS GNUMAKEFLAGS SQLC_VERSION NODE_ENV NODE_OPTIONS
 export GOENV=off
 
 cd "$(dirname "$0")/.."
 
 tmp=$(mktemp -d)
-trap 'rm -rf "$tmp"' EXIT
+cleanup() {
+  # Present only while route_types has Expo running: put the original back on any exit.
+  if [ -f "$tmp/tsconfig.json" ]; then cp "$tmp/tsconfig.json" mobile/tsconfig.json; fi
+  rm -rf "$tmp"
+}
+trap cleanup EXIT
 trap 'exit 130' INT
 trap 'exit 143' TERM
 
@@ -102,7 +107,8 @@ contract() {
 # A fresh worktree has no node_modules, so install then. An existing one that disagrees
 # with the lockfile is reported, not wiped: Metro or a simulator build may be using it.
 # package.json is compared with the lockfile too, because `npm ci` in the gate refuses a
-# mismatch and an existing node_modules would hide it here.
+# mismatch and an existing node_modules would hide it here. Not covered: an `overrides`
+# block that contradicts a direct dependency (there is none today; the gate catches it).
 mobile_deps() {
   if [ ! -d mobile/node_modules ]; then
     (cd mobile && quiet npm ci --no-audit --no-fund) || return 1
@@ -139,8 +145,8 @@ mobile_deps() {
 # CI gets the file from `expo start` on port 8090 and cleans up with pkill, which two
 # runs on one machine cannot share. `expo customize tsconfig.json` writes the same bytes
 # without a server. Delete first, so a leftover file cannot stand in for a failed run.
-# Expo also repairs tsconfig.json on the way; put the original back and fail, or tsc would
-# pass on settings that are not in the commit.
+# Expo also repairs tsconfig.json on the way; fail then (cleanup restores the original),
+# or tsc would pass on settings that are not in the commit.
 route_types() {
   rm -f mobile/.expo/types/router.d.ts || return 1
   cp mobile/tsconfig.json "$tmp/tsconfig.json" || return 1
@@ -150,10 +156,10 @@ route_types() {
     quiet npx --no-install expo customize tsconfig.json
   ) || return 1
   if ! diff "$tmp/tsconfig.json" mobile/tsconfig.json; then
-    cp "$tmp/tsconfig.json" mobile/tsconfig.json
     echo "Expo 가 mobile/tsconfig.json 을 위와 같이 고치려 한다. 직접 반영하고 커밋한다."
     return 1
   fi
+  rm "$tmp/tsconfig.json" || return 1
   [ -s mobile/.expo/types/router.d.ts ] && return 0
   cat "$tmp/log"
   echo "mobile/.expo/types/router.d.ts 가 만들어지지 않았다. 이대로면 tsc 가 라우트 오타를 놓친다."
@@ -197,6 +203,6 @@ if [ "$passed" -eq 0 ]; then
 fi
 # The checks read the working tree, but a PR is judged by its commit. Say which it was.
 dirty=
-[ -z "$(git status --porcelain)" ] || dirty=" + 커밋하지 않은 변경"
+[ -z "$(git status --porcelain --untracked-files=normal)" ] || dirty=" + 커밋하지 않은 변경"
 echo "검사한 상태: $(git rev-parse --short HEAD)$dirty"
 echo "scripts/check: ${passed}단계 통과"
