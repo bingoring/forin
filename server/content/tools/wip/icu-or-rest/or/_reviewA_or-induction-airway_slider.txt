@@ -1,0 +1,147 @@
+[0] words=['w-cuff', 'w-squeeze', 'w-arm'] ans=2
+  cue: 긴장한 환자가 팔에 감긴 커프가 아프냐고 묻는다. 어떻게 안내할까?
+    0 It's nothing at all, so there's no need to worry.
+    1 It's a cuff on your arm, and it stays there for a while.
+   *2 It squeezes for a moment and then lets go again.
+  why: 환자가 알고 싶은 건 무엇을 느끼느냐예요. 대수롭지 않다고만 하면 질문이 무시된 느낌이 들고, 팔에 있다고만 하면 정보가 없어요. 조였다가 풀리는 느낌을 미리 말해 주면 놀라지 않아요.
+  ex: It squeezes for a moment and then lets go again. / 잠깐 조였다가 다시 풀려요.
+[1] words=['w-slow', 'w-deep', 'w-breathe'] ans=0
+  cue: 마스크를 쓴 환자가 긴장해서 숨을 얕고 급하게 쉰다. 호흡을 어떻게 이끌까?
+   *0 Nice and slow through the mask — you're doing well.
+    1 Deeper breaths now, you need to do more than that.
+    2 Breathe deep and fast — you're not doing it right!
+  why: 사전 산소화는 환자가 편하게 협조해야 잘돼요. 천천히 깊게 쉬도록 격려하며 이끌고, 다그치면 긴장해서 숨이 더 흐트러져요. 산소 농도 같은 설정은 마취과가 정해요.
+  ex: Nice and slow through the mask — you're doing well. / 마스크로 천천히 쉬세요 — 잘하고 계세요.
+[2] words=['w-confirm', 'w-blade', 'w-size'] ans=1
+  cue: 삽관 직전이다. 마취과 의사에게 블레이드 규격을 어떻게 물을까?
+    0 Is the blade okay, or maybe something different?
+   *1 Which blade size would you like me to have ready?
+    2 Tell me the blade size right now — I'm waiting.
+  why: 삽관 규격은 마취과 의사가 정해요. 간호사는 어떤 것을 준비할지 정중하고 분명하게 묻고, 막연하게 물으면 답이 안 되며, 재촉하면 유도 직전에 분위기만 급해져요.
+  ex: Which blade size would you like me to have ready? / 어떤 블레이드 사이즈를 준비해 둘까요?
+[3] words=['w-suction', 'w-test', 'w-ready'] ans=2
+  cue: 유도 직전, 흡인기가 준비됐는지 마취과 의사가 묻는다. 어떻게 답할까?
+    0 Suction is around here somewhere, I think.
+    1 Suction is on, but I haven't tested it yet.
+   *2 Suction is on, tested, and right at my hand.
+  why: 흡인기는 켜져 있다는 말만으로는 부족해요. 켜고, 작동을 확인하고, 손 닿는 곳에 둔 것까지 말해야 토해도 바로 써요.
+  ex: Suction is on, tested, and right at my hand. / 흡인기는 켜져 있고, 확인했고, 바로 제 손에 있어요.
+[4] words=['w-readback', 'w-paralytic', 'w-dose'] ans=1
+  cue: 마취과 의사가 근이완제 용량을 불러 준다. 간호사가 어떻게 이중 확인할까?
+    0 Okay, I heard you, that sounds right to me.
+   *1 I'll read the drug and dose back, and you confirm it.
+    2 I'll keep reading it back until we're both sure.
+  why: 이중 확인은 상대가 말한 약과 용량을 되받아 읽고 맞는지 확인받는 거예요. 알겠다고만 하면 확인이 안 되고, 끝없이 되풀이하면 유도가 늦어져요. 약과 용량을 정하는 건 마취과예요.
+  ex: I'll read the drug and dose back, and you confirm it. / 약과 용량을 복창해 드릴 테니 맞는지 확인해 주세요.
+[5] words=['w-waveform', 'w-confirm', 'w-placement'] ans=2
+  cue: 삽관 직후 이산화탄소 파형이 모니터에 뜬다. 마취과 의사에게 무엇을 보고할까?
+    0 Something is showing on the monitor, but I'm not sure.
+    1 The monitor looks the way it should, as far as I can tell.
+   *2 I see a waveform with each breath, and the chest rises evenly.
+  why: 위치 확인은 파형, 가슴 오름, 호흡음을 함께 보는 일이에요. 막연하게 보인다고만 하면 정보가 없고, 호흡마다 파형이 있고 가슴이 고르게 오른다고 구체적으로 말해야 마취과가 판단해요. 위치를 확정하는 건 마취과예요.
+  ex: I see a waveform with each breath, and the chest rises evenly. / 호흡마다 파형이 보이고 가슴이 고르게 올라와요.
+[6] words=['w-cue', 'w-press', 'w-ready'] ans=0
+  cue: RSI 유도 직전, 마취과 의사가 아직 신호를 주기 전이다. 윤상연골 압박을 언제 시작할까?
+   *0 I'm ready, and I'll press only when you say go.
+    1 I'll press as soon as I see you pick up the syringe.
+    2 I'll start pressing early so we don't lose any time.
+  why: 윤상연골 압박은 마취과 의사의 신호에 맞춰 시작해요. 미리 누르면 깨어 있는 환자가 불편하고 구역감을 느낄 수 있고, 신호를 앞질러 움직이면 팀의 순서가 흐트러져요.
+  ex: I'm ready, and I'll press only when you say go. / 준비됐고, 말씀하시면 그때 누를게요.
+[7] words=['w-suction', 'w-ready', 'w-backup'] ans=2
+  cue: 위가 찬 환자의 유도 직전이다. 마취과 의사에게 준비 상태를 어떻게 알릴까?
+    0 Suction is on, and it's ready if you need it.
+    1 Suction is on, and the backup tube is within reach.
+   *2 Suction, backup tube, and cricoid are all set on your cue.
+  why: 위가 찬 환자는 유도 중 토할 위험이 있어요. 흡인기, 예비 튜브, 윤상연골 압박 준비를 한꺼번에 알려야 마취과가 안심하고 시작해요. 하나만 말하면 나머지가 준비됐는지 다시 물어야 해요.
+  ex: Suction, backup tube, and cricoid are all set on your cue. / 흡인기, 예비 튜브, 윤상연골 압박까지 신호만 주시면 돼요.
+[8] words=['w-seal', 'w-mask', 'w-help'] ans=1
+  cue: 마취과 의사가 마스크 환기가 잘 안 된다고 말한다. 간호사가 도울 방법을 어떻게 말할까?
+    0 Let me know if you ever want a hand.
+   *1 I'll hold both hands on the mask while you bag.
+    2 Step aside and I'll bag him for you myself.
+  why: 마스크 밀착을 양손으로 돕는 건 간호사가 할 수 있는 일이에요. 막연히 도울 수 있다고만 하면 지금 필요한 도움이 안 되고, 환기를 대신 맡겠다고 하면 마취과의 일을 가로채요.
+  ex: I'll hold both hands on the mask while you bag. / 백으로 환기하시는 동안 제가 양손으로 마스크를 잡을게요.
+[9] words=['w-attempt', 'w-video', 'w-laryngoscope'] ans=0
+  cue: 첫 삽관 시도가 실패했다. 다음 장비를 어떻게 건넬까?
+   *0 Here's the video laryngoscope for your next attempt.
+    1 You should use the video laryngoscope this time.
+    2 I'm putting the video laryngoscope in your hand — use it.
+  why: 재시도에 쓸 장비는 마취과가 고르니 간호사는 건네면서 준비됐다고 알려요. 이번엔 이걸 쓰라고 권하거나 손에 쥐여 주며 재촉하면 판단을 대신하는 거예요.
+  ex: Here's the video laryngoscope for your next attempt. / 다음 시도에 쓰실 비디오 후두경이에요.
+[10] words=['w-cycle', 'w-bloodpressure', 'w-recheck'] ans=2
+  cue: 유도 직후 혈압이 떨어졌다. 간호사가 측정값을 어떻게 알릴까?
+    0 I'll keep an eye on the pressure myself.
+    1 I'll tell you if the pressure changes much.
+   *2 I'll call out every reading as the cuff cycles.
+  why: 혈압이 떨어질 때 대응은 마취과가 정해요. 간호사는 측정값이 나올 때마다 소리 내어 알려야 팀이 같은 숫자를 보고 판단해요. 혼자 지켜보거나 많이 변할 때만 말하면 중요한 변화가 늦게 전해져요.
+  ex: I'll call out every reading as the cuff cycles. / 커프가 돌 때마다 측정값을 불러 드릴게요.
+[11] words=['w-raise', 'w-pad', 'w-adjust'] ans=0
+  cue: CRNA가 머리를 조금 더 높여 달라고 한다. 패드를 어떻게 올릴까?
+   *0 Tell me when, and I'll raise it a little at a time.
+    1 I'll raise it a good bit so we're sure to be high enough.
+    2 I'll raise it as far as it goes in one move.
+  why: 자세는 CRNA가 귀와 흉골절흔의 높이를 보고 판단해요. 간호사는 말씀하시는 대로 조금씩 올리며 확인받아요. 한 번에 많이 올리면 정렬이 지나쳐 다시 내려야 하고 목 정렬도 틀어질 수 있어요.
+  ex: Tell me when, and I'll raise it a little at a time. / 말씀하시면 조금씩 올릴게요.
+[12] words=['w-tape', 'w-secure', 'w-drape'] ans=2
+  cue: 튜브를 테이프로 고정했고 소독포를 덮기 전이다. CRNA에게 어떻게 알릴까?
+    0 I think the tape is on, but I haven't looked closely.
+    1 The tape is on, so it should hold for the whole case.
+   *2 Tape is holding well — I'm ready to drape when you are.
+  why: 소독포를 덮으면 튜브와 테이프를 다시 보기 어려워요. 덮기 전에 직접 본 고정 상태를 알리고 덮는 시점은 CRNA에게 맞춰요. 자세히 안 봤다고 하거나 끝까지 괜찮을 거라고 보장하면 믿고 덮을 수 없어요.
+  ex: Tape is holding well — I'm ready to drape when you are. / 테이프가 잘 붙어 있어요 — 말씀하시면 소독포를 덮을게요.
+[13] words=['w-gentle', 'w-mask', 'w-calm'] ans=0
+  cue: 겁먹은 아이의 얼굴에 마스크를 대야 한다. 마취과 의사가 흡입 유도를 시작한다. 어떻게 잡을까?
+   *0 I'll hold the mask gently on his face and keep him calm.
+    1 I'll hold the mask firmly so he can't turn his head away.
+    2 I'll pin his head so he can't pull the mask off.
+  why: 소아 흡입 유도에서는 마스크를 부드럽게 대고 아이를 안심시켜요. 세게 눌러 못 움직이게 하거나 머리를 붙잡으면 아이가 더 무서워하고 버티게 돼요. 유도 방법은 마취과가 정해요.
+  ex: I'll hold the mask gently on his face and keep him calm. / 마스크를 아이 얼굴에 부드럽게 대고 차분하게 해 줄게요.
+[14] words=['w-size', 'w-lma', 'w-incase'] ans=1
+  cue: 삽관이 안 될 때를 대비해 후두마스크를 준비해 달라는 말을 들었다. 어떻게 알릴까?
+    0 I'll go find an LMA once you say you need one.
+   *1 The LMA size you asked for is ready and checked.
+    2 I've opened every LMA on the cart just in case.
+  why: 후두마스크는 마취과가 정한 규격을 준비해 확인해 두면 돼요. 필요하다고 한 뒤에 찾으면 늦고, 카트에 있는 것을 전부 열어 두면 낭비돼요.
+  ex: The LMA size you asked for is ready and checked. / 말씀하신 사이즈의 후두마스크를 준비해서 확인했어요.
+[15] words=['w-call', 'w-help', 'w-cart'] ans=2
+  cue: 삽관이 실패하고 산소포화도가 떨어지는 위기다. 도움과 카트를 어떻게 부를까?
+    0 Does anyone have a spare moment to help us in here?
+    1 I need some help in here whenever someone is free.
+   *2 I need the difficult airway cart and extra hands in here now.
+  why: 위기에서는 필요한 것과 급함을 짧고 분명하게 불러요. 머뭇거리는 말로는 사람이 오지 않고, 한가할 때 오라는 말로는 무엇이 급한지 전해지지 않아요.
+  ex: I need the difficult airway cart and extra hands in here now. / 어려운 기도 카트와 일손이 지금 필요해요.
+[16] words=['w-suction', 'w-deep', 'w-airway'] ans=0
+  cue: 유도 중 환자가 토해서 기도로 넘어갔다. 마취과 의사가 흡인을 요청한다. 간호사는 어떻게 답할까?
+   *0 I'm suctioning now and I'll tell you what comes up.
+    1 I'm suctioning and I'll turn him onto his side myself.
+    2 I'm suctioning and treating his lungs at the same time.
+  why: 위기에서도 무엇을 하는지와 보이는 것을 짧게 알려야 팀이 같은 그림을 봐요. 체위 변경이나 폐 치료까지 스스로 맡겠다고 하면 마취과의 판단을 넘어요.
+  ex: I'm suctioning now and I'll tell you what comes up. / 지금 흡인하고 있고, 올라오는 것을 알려 드릴게요.
+[17] words=['w-epinephrine', 'w-ready', 'w-cart'] ans=1
+  cue: 마취과 의사가 아나필락시스를 의심한다. 간호사가 에피네프린 준비를 어떻게 알릴까?
+    0 I'll look for epinephrine if you ask for it.
+   *1 Epinephrine and fluids are at your side, ready for you.
+    2 I'm giving the epinephrine now, since he's crashing.
+  why: 에피네프린 투여는 마취과가 결정하고 해요. 간호사는 약과 수액을 바로 쓸 수 있게 옆에 두고 말로 알려요. 요청을 기다렸다가 찾으면 늦고, 알아서 주입하면 월권이에요.
+  ex: Epinephrine and fluids are at your side, ready for you. / 에피네프린과 수액이 옆에 준비돼 있어요.
+[18] words=['w-spasm', 'w-seal', 'w-airway'] ans=0
+  cue: 후두경련으로 환기가 안 된다. 마취과 의사에게 무엇을 어떻게 보고할까?
+   *0 The bag is stiff and I hear no air moving.
+    1 This is laryngospasm, I'm sure of it.
+    2 This is laryngospasm, so give him succinylcholine now.
+  why: 후두경련인지 판단하고 약을 정하는 건 마취과의 몫이에요. 간호사는 백이 뻣뻣하고 공기 소리가 안 난다는 식으로 본 것을 알려요. 진단을 단정하거나 약까지 말하면 월권이에요.
+  ex: The bag is stiff and I hear no air moving. / 백이 뻣뻣하고 공기가 움직이는 소리가 안 들려요.
+[19] words=['w-circuit', 'w-check', 'w-breathsound'] ans=1
+  cue: 산소포화도가 급하게 떨어진다. 마취과 의사가 원인을 찾는 동안 간호사는 무엇을 알릴까?
+    0 Everything is probably fine with the circuit, I think.
+   *1 I'm checking the circuit and I'll tell you what I find.
+    2 I found it — the circuit is the problem, so swap it now.
+  why: 원인을 진단하는 건 마취과의 몫이에요. 간호사는 회로 연결처럼 확인할 수 있는 곳을 살피고 본 것을 알려요. 괜찮을 거라고 가정하면 놓치고, 원인을 단정해 교체를 지시하면 월권이에요.
+  ex: I'm checking the circuit and I'll tell you what I find. / 회로를 확인하고 찾은 것을 말씀드릴게요.
+[20] words=['w-cricothyrotomy', 'w-kit', 'w-ready'] ans=1
+  cue: 삽관도 환기도 안 되는 상황이다. 외과적 기도 키트를 어떻게 알릴까?
+    0 I'll look for the kit if we end up needing it.
+   *1 The cricothyrotomy kit is open on the tray and ready for you.
+    2 I'll start the cricothyrotomy myself while you keep trying.
+  why: 외과적 기도는 마취과나 외과의가 결정하고 시행해요. 간호사는 키트를 열어 손 닿는 곳에 두고 알려요. 필요할 때 찾으면 늦고, 직접 시작하면 월권이에요.
+  ex: The cricothyrotomy kit is open on the tray and ready for you. / 윤상갑상막절개술 키트가 쟁반 위에 열려 있고 준비됐어요.

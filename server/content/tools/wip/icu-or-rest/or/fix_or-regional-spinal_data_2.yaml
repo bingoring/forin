@@ -1,0 +1,51 @@
+# 뉘앙스 (검토 A §4, §9-1-2)와 order 예외. 키: "상황번호"
+slider:
+  0: {ids: [N1], set: {scale: ["I'll hold your shoulders, so you can lean on me.", "Just breathe, and try to relax your shoulders.", "Stay still, and don't say a word."], answerAt: 0}}
+  2: {ids: [cue2, N16], set: {cue: 'Patient: "I only start to feel the cold around my belly button — is that where it''s supposed to be?" You are not the one who judges the block level.'}, example: [2, 4]}
+  3: {ids: [N2], set: {scale: ["Let me look at your numbers, then I'll explain the beeping.", "That's just the monitor doing its job, nothing more.", "Ignore that beeping — it's nothing at all."], answerAt: 0}}
+  5: {ids: [N3], set: {scale: ["I'll trust that it's right and stay out of the way.", "It looks right from here, so go ahead.", "Let's read the label together and match it to the order."], answerAt: 2, why: "약 확인은 한 사람을 믿고 넘어가거나 멀리서 훑어보는 게 아니라, 두 사람이 라벨을 함께 읽고 처방과 맞춰 보는 이중 확인이에요. 정확한 절차는 기관 정책을 따라요."}}
+  9: {ids: [N4], set: {scale: ["Let's wait and see if it happens a second time.", "He may have felt a little something in his leg.", "Doctor, he just felt a sharp shock in his leg."]}}
+  12: {ids: [N5], set: {scale: ["I can't really say anything about headaches.", "It can happen, so tell us if sitting up makes it worse.", "You definitely won't get a headache, I promise."], answerAt: 1, why: "'절대 안 생겨요'는 지킬 수 없는 약속이고, '말씀드릴 수 없어요'는 걱정을 그대로 두는 말이에요. 드물어도 생길 수 있다는 사실과, 앉으면 심해질 때 알려 달라는 구체적인 행동을 알려 줘요."}}
+  13: {ids: [N6], replace: {cue: ["she is responsive", "he is responsive"]}}
+  14: {ids: [N7], set: {scale: ["Yes, the right shoulder — that's what I have in my notes too.", "I'll look at your chart on my own in a bit.", "Let's check that together against your chart and the mark."], answerAt: 2, why: "환자가 말한 부위에 그냥 동의하거나 나중에 혼자 차트만 보는 건 확인이 아니에요. 환자·동의서·수술 부위 표시를 팀과 함께 맞춰 보는 게 Universal Protocol의 취지예요. 표시는 시술하는 사람이 해요."}}
+  15: {ids: [N8, N15], set: {scale: ["I'll keep watching and wait until you tell me what to do.", "I'm calling for help and bringing the airway cart.", "I'll take over her airway myself until help arrives."], answerAt: 1, why: "블록이 너무 올라가 호흡이 힘들면 기도와 호흡은 마취과 의사가 관리해요. 간호사는 지시만 기다리지 않고 도움을 부르고 기도 장비를 곁에 가져다 둬요. 기도를 혼자 맡거나 승압제를 쓸지 정하는 건 마취과 몫이에요."}, example: [15, 1]}
+  16: {ids: [N9, N15], set: {scale: ["She seems a bit uneasy, but it's probably nothing serious.", "She mentioned her ears feel a little funny right now.", "Ringing ears and twitching — I'm worried this is LAST."], answerAt: 2, why: "이명과 근육 떨림은 국소마취제 독성의 초기 징후일 수 있어요. 흐리게 말하거나 '별일 아닐 거예요'라고 줄이지 말고, 본 징후와 걱정을 분명히 말해요. 주입을 멈추자는 말과 도움 요청은 누구나 할 수 있고, 지질 유제를 쓸지는 마취과가 정해요. 정확한 절차는 기관 정책을 따라요."}, example: [16, 0]}
+  17: {ids: [N15], example: [17, 3]}
+  19: {ids: [N10, N15], set: {scale: ["Um, should I go and find someone?", "He's shaking a lot — is there anything I can do?", "Suction and oxygen are ready — what do you need?"], answerAt: 2, why: "경련이 오면 간호사는 곁에서 다치지 않게 보호하고, 흡인기와 산소를 준비하고, 도움을 불러요. 자리를 뜨거나 막연히 묻기만 하지 않아요. 항경련제는 마취과 의사가 정하니 준비한 것을 말하고 '무엇이 필요하세요?'라고 물어요."}, example: [19, 4]}
+  20: {ids: [N11, N15, cue20], set: {scale: ["I'm not sure — you'll have to ask someone else.", "The anesthesiologist will explain the switch and your options.", "I'll explain the whole general anesthesia plan to you myself."], answerAt: 1, cue: 'Patient: "I can still feel my legs — does that mean you''ll put me all the way to sleep now?"'}, replace: {why: ["'이미 정해졌어요'나 ", "'잘 모르니 다른 사람에게 물어보세요'처럼 넘기거나 "]}, example: [20, 0]}
+swap:
+  1: {ids: [N30], set: {ko: "차가운 소독제라서 차갑게 느껴지는 게 정상이에요"}}
+  4: {ids: [N31], set: {ko: "긴장되는 게 당연해요, 계속 말씀드리며 함께할게요"}}
+  9: {ids: [N32], set: {ko: "최대한 가만히 계세요, 지금 마취과 의사에게 알리고 있어요"}}
+  15: {ids: [N33], replace: {ko: ["석션과", "흡인기와"]}}
+  16: {ids: [N12], option: {old: "Let's stop the injection and give the lipid emulsion.", new: "I'll push the lipid emulsion myself right now.", note: "지질 유제를 쓸지는 마취과 의사가 정하는데 간호사가 혼자 주겠다는 말이다."}}
+  20: {ids: [N13], option: {old: "I hear you — the anesthesiologist will explain, and I'm right here.", new: "I hear you — the anesthesiologist will explain the switch, and I'm right here."}, set: {ko: "걱정되시죠, 전환은 마취과 의사가 설명해 드릴 거고 저는 바로 곁에 있어요"}}
+# context: 장면은 지금 en으로 찾는다. 괄호 라벨(N20·N25)은 ok: false 장면 전부에 적용
+context:
+  1: {ids: [N21], scenes: {"She says the prep felt cold on her back, and otherwise she's comfortable.": {en: "He says the prep felt cold on his back, and otherwise he's comfortable."}}}
+  2: {ids: [quote2.4], scenes: {"We're checking both sides so the block feels even.": {en: "We're checking both sides to see if the block feels even."}}}
+  3: {ids: [N21, N26], scenes: {"I'm watching the monitor — her numbers are steady so far.": {en: "I'm watching the monitor — his numbers are steady so far."}}, why: [["설정 기준을 벗어난 텔레메트리 알람", "설정 기준을 벗어난 수치 알람"]]}
+  4: {ids: [N22], scenes: {"You're nervous? Everyone is nervous. Just lie still.": {who: "환자에게", en: "Being nervous is a common anxiety response to neuraxial procedures."}}, whySet: "뜻은 셋 다 '긴장된다'예요. 차트와 팀 사이에서는 짧게 적고 말하지만, 깨어 있는 환자에게 '신경축 시술에 대한 흔한 불안 반응'처럼 전문어로 말하면 위로가 되지 않아요. 긴장이 정상이라고 쉬운 말로 인정하고 곁에 있다고 말해요."}
+  5: {ids: [N23], scenes: {"Let me explain what we confirm and why it matters, okay?": {who: "환자에게", en: "We confirm the local anesthetic concentration against the order.", fix: "We always confirm your medicine with a second person.", icon: me}, "We always confirm the medicine with a second person before we start.": {who: "간호사 → 마취과 의사", en: "Can we confirm the drug, concentration, and expiration together?", icon: speech}}, whySet: "뜻은 셋 다 '확인하다'예요. 마취과 의사와는 항목을 짧게 맞추고 차트에는 결과를 적지만, 환자에게 '국소마취제 농도를 처방과 대조 확인한다'고 하면 무슨 말인지 몰라요. 두 사람이 약을 확인한다고 쉽게 말해요."}
+  6: {ids: [N21], scenes: {"She says her chest feels tight, and her breath looks shallow to me.": {en: "He says his chest feels tight, and his breath looks shallow to me."}}}
+  7: {ids: [N24], scenes: {"Don't worry, we'll get everything ready for you, okay? Just relax.": {en: "Don't worry, we'll get everything ready for you."}}, why: [["'걱정 마세요, 편하게 계세요'", "'걱정 마세요, 다 준비해 드릴게요'"]]}
+  9: {ids: [N21], scenes: {"She felt a sharp zing down her leg just now.": {en: "He felt a sharp zing down his leg just now."}}}
+  10: {ids: [N26], why: [["경복부 초음파로 용적을 정량화해 요저류를 배제한다", "초음파로 방광 용적을 정량화해 요저류를 배제한다"]]}
+  12: {ids: [N26], why: [["'경막 천자 후 두통 발생률, 기립성 두통'", "'경막 천자 후 두통은 드물다, 있으면 보고하라'"]]}
+  13: {ids: [N21], scenes: {"She's sleepy but wakes when I say her name, and her breathing looks steady.": {en: "He's sleepy but wakes when I say his name, and his breathing looks steady."}}}
+  14: {ids: [N26], why: [["'수술 부위 좌우 구분의 독립적 검증이 요구된다'", "'수술 부위 좌우 확인이 요구된다'"]]}
+  16: {ids: [N24], scenes: {"Lipid is a kind of fat, doctor — it goes in the vein for this, okay?": {en: "Lipid is a kind of fat, doctor — it goes in the vein for this."}}, why: [[", 알겠죠?'", "'"]]}
+  18: {ids: [N26], why: [["상행 감각 수준, 에스컬레이션", "상행 감각 수준"]]}
+  19: {ids: [N24], scenes: {"Suction, the machine that pulls fluid from the mouth, is here, okay?": {en: "Suction, the machine that pulls fluid from the mouth, is here."}}, why: [[", 알겠죠?'", "'"]]}
+  20: {ids: [N21], scenes: {"She's asking about general anesthesia, so she'd like to hear the plan from you.": {en: "He's asking about general anesthesia, so he'd like to hear the plan from you."}}}
+# order 예외: B 사본 위에 덮는다. 줄 번호는 0부터
+order:
+  1: {ids: [KO7-order], koReplace: [["절개는 아니에요", "칼로 자르는 건 없어요"]]}
+  3: {ids: [O4], lines: {1: {en: "It's the monitor tracking your numbers — let me check them.", ko: "모니터가 수치를 추적하는 소리예요 — 확인해 볼게요"}}, why: [["소리의 정체를 설명하고", "소리의 정체를 설명하며 확인하겠다고 하고"]]}
+  14: {ids: [ord14.3], lines: {2: {en: "I'll check that spot against your consent and the site mark.", ko: "그 자리를 동의서와 부위 표시에 대조해 볼게요"}}, why: [["그 어깨를", "그 자리를"]]}
+  16: {ids: [ord16.ko], koReplace: [["씰룩거림", "떨림"]], why: []}
+  17: {ids: [ord17.3], lines: {2: {en: "I'll put pacing pads on in case she doesn't respond to the atropine.", ko: "아트로핀에 반응이 없을 때를 대비해 페이싱 패드를 붙여 둘게요"}}, why: [["그것에 반응이 없을 때를", "아트로핀에 반응이 없을 때를"]]}
+slots:
+  swap: "220121010120012002112"
+  context: "010110122012021220102"
+  slider: "001002201201102121221"

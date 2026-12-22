@@ -1,0 +1,36 @@
+# 검토 B 새 값 — 다시 읽기(2026-12-22)에서 더한 것. prop1~4와 같은 문장이면 필드를 합친다.
+import importlib,copy
+P={};ORD={}
+_base={}
+for _i in (1,2,3,4): _base.update(importlib.import_module(f'_reviewB_or-regional-spinal_prop{_i}').P)
+def A(k,f,v,cls,why,shape=None):
+    e=P.setdefault(k,copy.deepcopy(_base.get(k,{'c':{},'shape':shape})))
+    assert f not in e,(k,f)
+    e[f]=v; e['c'][f]=(cls,why)
+S='안전'
+A('3.1','decoy','on the table',S,"'and oxygen level' — 넣으면 'Your blood pressure and oxygen level look good'으로 심박수를 산소포화도로 바꾸고 보지 않은 수치를 좋다고 안심시킴(나열 항목 바꾸기)",'SS')
+A('5.0','d0','약물과 농도, 용량을 적어 둘까요?','정답둘',"「약물과 농도, 용량을 읽어 볼까요?」 — 함께 소리 내어 읽는 것이 곧 확인이라 같은 말(5.2·5.4와 같은 판정). 기록(판정 ②)으로")
+A('5.2','blank',('together',['musically','sideways','upstairs','together']),S,"alone·briefly — 'double-check the expiration alone/briefly'는 둘이 하는 확인을 혼자·대충 하는 확인으로 바꿈(확인 주체 바꾸기)")
+A('5.3','blank',('ordered',['borrowed','painted','ordered','folded']),S,"stocked·delivered — 'match what's stocked/delivered'는 처방 대신 재고·입고품과 맞춘 보고(확인 기준 바꾸기)",'PS')
+A('5.3','decoy',"what's outside",S,"'what's stocked' — 넣으면 'The dose and concentration match what's stocked'로 같은 바꾸기")
+A('6.0','blank',('numbness',['numbness','traffic','music','laughter']),S,"itching·swelling·redness — 'Tell me if the itching is moving up your chest'는 블록 상승 신호(감각 없음)를 다른 증상으로 바꾼 그럴듯한 요청(18.0과 같은 판정)")
+A('7.0','d1','혈압이 떨어지고 맥도 고르지 않아요.',S,"「혈압과 심박수가 둘 다 낮게 나와요」 — 떨어지고 있다는 보고를 낮다로 바꿔 하강이 멈춘 듯 들림(묶음 13 hypothermia 18.0과 같은 판정). 덜 안심되는 보고로",'SS')
+A('9.0','blank',('electric',['angry','electric','lucky','hungry']),S,"itchy·warm·heavy — 'any shooting or itchy/warm feeling'은 신경 자극 신호를 척추마취 뒤 흔한 느낌으로 바꾼 그럴듯한 요청(증상 바꾸기)")
+A('9.0','decoy','if you feel hungry',S,"'if you feel any itching' — 넣으면 'Tell me right away if you feel any itching or electric feeling'으로 뻗치는 통증을 가려움으로 바꿈(나열 항목 바꾸기)")
+A('10.1','blank',('bladder',['pillow','bladder','slippers','blanket']),S,"kidney — 'check your kidney with a quick scan'은 방광 대신 콩팥을 보는 그럴듯한 말(확인 대상 바꾸기)")
+A('11.2','blank',('safe',['safe','loud','cheap','funny']),S,"short·usual — 'confirm the short/usual interval'은 안전한 간격 대신 짧은·늘 하던 간격을 확인하자는 말(확인 대상 바꾸기)")
+A('11.2','decoy','the waiting room',S,"'the lab values' — 넣으면 'Let's confirm the lab values before proceeding'으로 간격 대신 검사 수치 확인(확인 대상 바꾸기)")
+A('11.4','d0','항응고제 마지막 투여 시각을 크게 적읍시다.','정답둘',"「항응고제 마지막 투여 시간을 차트에서 봅시다」 — 차트에서 보는 것이 곧 확인이라 정답과 같은 말(11.2와 같은 판정). 기록(판정 ②)으로")
+A('13.4','blank',('closely',['sideways','musically','backwards','closely']),S,"briefly·rarely·lightly — 'I'm watching your breathing briefly/rarely'는 진정 환자의 호흡 감시를 줄이는 말")
+A('14.2','decoy','with the curtain',S,"'with the chart' — 넣으면 'I'll mark it and verify with the chart'로 팀 대조를 혼자 하는 차트 대조로 바꿈(확인 주체 바꾸기 — 원본 오답1과 같음)")
+A('15.0','decoy','to the window',S,"'to swallow' — 넣으면 'she's struggling to swallow'로 호흡 곤란 보고를 삼킴 곤란으로 바꿈(보고 대상 바꾸기, 위기)",'SS')
+A('15.1','decoy','of the window',S,"'with a pillow' — 넣으면 'Let's support her airway with a pillow to bag her'로 기도 지지를 베개로 하라는 말(고개가 숙여져 기도가 좁아질 수 있음)")
+A('15.4','decoy','of the towel',S,"'check her pressure' — 넣으면 'while we check her pressure'로 위기에서 수액 투여를 재기로 바꿈")
+A('16.1','decoy','the paper cups',S,"'the pulse oximeter' — 넣으면 'Let's stop the injection and get the pulse oximeter'로 지질 유제 대신 감시 장비를 가져옴(약 바꾸기, 위기)")
+A('16.2','blank',('seizures',['parades','seizures','picnics','visitors']),S,"nausea·fevers·rashes — 'prepare for possible nausea'는 경련 대비를 가벼운 증상 대비로 바꾼 그럴듯한 말(위기)",'SS')
+A('17.2','blank',('pacing',['singing','sneezing','pacing','sleeping']),S,"charting·cooling — 'Be ready for charting/cooling if she doesn't respond'는 페이싱 대비를 기록·다른 처치로 바꿈(위기)")
+A('18.3','decoy','your ticket',S,"'your knees' — 넣으면 'if you can still feel your knees'로 발가락 감각 확인을 옆 부위로 바꿈(확인 대상 바꾸기, 18.1과 같은 판정)",'WS')
+A('19.0','blank',('seizing',['seizing','singing','dancing','laughing']),S,"fainting·choking — 'He's fainting/choking — let's protect his head and airway'는 경련 보고를 다른 응급으로 바꾼 그럴듯한 말(보고 대상 바꾸기)")
+A('19.0','decoy','and the calendar',S,"'and the bed rails' — 넣으면 'let's protect his head and the bed rails'로 기도 보호가 빠짐(침대 난간 보호는 실제 경련 조치라 그럴듯함)")
+A('19.2','decoy','a bath towel',S,"'an extra syringe' — 넣으면 'I'll draw up an extra syringe — call for help'로 항경련제가 빠짐(약 바꾸기)",'SS')
+A('19.4','decoy','and a vase ready',S,"'and a stretcher ready' — 넣으면 'Let's get oxygen and a stretcher ready right away'로 흡인기를 이동 침대로 바꿈(장비 바꾸기, 위기)")

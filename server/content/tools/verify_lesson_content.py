@@ -1355,9 +1355,17 @@ def _allowances(changes: list[dict]) -> tuple[dict, set, set, dict, list[str]]:
             removed.add(c.get("id"))
         elif kind == "sentence":
             sent_fields[(c.get("situation"), c.get("index"))].update(c.get("fields") or [])
+        elif kind == "title":
+            if not _filled(c.get("situation")) or not _filled(c.get("to")):
+                bad.append(f"change {c!r} needs situation (old title) and to (new title)")
         else:
             bad.append(f"change has unknown kind {kind!r}")
     return word_fields, added, removed, sent_fields, bad
+
+
+def _renames(changes: list[dict]) -> dict[str, str]:
+    """옛 상황 제목 → 새 제목(`kind: title`). 같은 상황의 `sentence` 변경은 옛 제목으로 적는다."""
+    return {c["situation"]: c["to"] for c in changes if c.get("kind") == "title" and c.get("situation") and c.get("to")}
 
 
 def check_backfill(dept: str, base_banks: dict[str, list[dict]], base_seeds: list[dict],
@@ -1394,7 +1402,7 @@ def check_backfill(dept: str, base_banks: dict[str, list[dict]], base_seeds: lis
             continue
         key = (bs.get("theme"), bs.get("title"))
         sf = _allowances(changes.get(key[0], []))[3]
-        sd = now_seeds.get(key)
+        sd = now_seeds.get(key) or now_seeds.get((key[0], _renames(changes.get(key[0], [])).get(key[1])))
         if sd is None:
             out.append(Violation(dept, key[0], key[1], "V16", "situation disappeared"))
             continue

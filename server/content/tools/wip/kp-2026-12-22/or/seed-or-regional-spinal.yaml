@@ -1,0 +1,139 @@
+# or-regional-spinal seed 변경 목록 — 메인 세션이 정본 nurse/topics/or.yaml(theme: or-regional-spinal)에 적용한다.
+# situation은 0부터(정본의 이 주제 항목 순서), old는 지금 정본 값 그대로(kp 스크립트가 정본에서 읽음), goals는 목록 전체.
+# title은 참고용(지금 정본 제목). 값은 요청서 결정 5와 BRIEF 그대로 — 더하거나 바꾼 값 없음.
+# keyPhrases 18줄(같은 상황의 keyPhrases 목록에서 옛 → 새, 순서 그대로 — in-json과 같음):
+#   0: Round your back out toward me, like a shrimp.  →  Curl forward and round your back out, like a shrimp.
+#   1: I'm cleaning your back with a cold antiseptic.  →  That's a cold antiseptic to clean your back.
+#   1: Try to stay still while I prep the area.  →  Try to stay still while we prep the area.
+#   2: That level looks just right for your surgery.  →  The anesthesiologist will check that level for your surgery.
+#   3: The beeping is just the monitor tracking your numbers.  →  That beeping is the monitor tracking your numbers — let me check.
+#   4: You won't feel pain, just some pressure at times.  →  You shouldn't feel pain, just some pressure at times.
+#   7: Let's give fluids and have ephedrine ready.  →  Do you want fluids, and should I have ephedrine ready?
+#   12: Staying hydrated and resting can help.  →  If a headache starts, lying down and staying hydrated can ease it.
+#   14: The right shoulder, matching your surgical site?  →  Can you point to your surgical site for me?
+#   14: I'll mark it and verify with the team.  →  We'll check the mark and verify it with the team.
+#   15: Push fluids and pressors — I'll call for help.  →  I'm calling for help — I'll bring the fluids and pressors.
+#   16: Call for help and prepare for possible seizures.  →  I'm calling for help — let's prepare for possible seizures.
+#   17: Let's give atropine now and get the crash cart.  →  I'll grab the atropine and the crash cart right now.
+#   17: Be ready for pacing if she doesn't respond.  →  I'll set up for pacing if the atropine doesn't work.
+#   19: Get suction and oxygen ready.  →  I'm getting suction and oxygen ready.
+#   19: I'll draw up a benzodiazepine — call for help.  →  I'm calling for help — want me to draw up a benzodiazepine?
+#   20: For your comfort and safety, we'll switch to general anesthesia.  →  The anesthesiologist will explain the switch — it's for your comfort and safety.
+#   20: You'll be fully asleep and won't feel anything.  →  You'll be fully asleep, and the team will watch you closely.
+- situation: 1
+  title: 무균 준비 보조
+  field: brief
+  old: 무균 준비를 진행하며 환자에게 절차를 설명하고 안심시키세요.
+  new: 무균 준비 동안 환자에게 절차를 설명하고 안심시키세요.
+- situation: 2
+  title: 블록 레벨 확인
+  field: tagline
+  old: It feels cold up to about my belly button — is that where it's supposed to be?
+  new: They said you'd check how numb I am — what do I need to do?
+- situation: 4
+  title: 환자 안심 소통
+  field: goals
+  old:
+  - 깨어 있는 수술에 대한 불안을 정서적으로 지지한다
+  - 통증 없이 진행됨을 설명하고 곁을 지킨다
+  new:
+  - 깨어 있는 수술에 대한 불안을 정서적으로 지지한다
+  - 느낄 수 있는 감각을 미리 알리고 곁을 지킨다
+- situation: 5
+  title: 국소마취제 확인
+  field: persona.speakingStyle
+  old: 항목을 소리내어 확인한다
+  new: 확인을 청하고 함께 읽는다
+- situation: 5
+  title: 국소마취제 확인
+  field: tagline
+  old: Let's confirm the local — bupivacaine 0.5 percent, right dose and expiration?
+  new: Here's the local for the spinal — can you check it with me?
+- situation: 6
+  title: 블록 레벨 상승 감시
+  field: tagline
+  old: My chest feels a little tight now, and the numbness seems to be creeping up.
+  new: My chest feels a little tight — is that supposed to happen?
+- situation: 7
+  title: 교감차단 저혈압·서맥
+  field: tagline
+  old: Her pressure and heart rate are both dropping — classic sympathetic block; let's treat it.
+  new: We're laying her back now — tell me how her numbers look.
+- situation: 9
+  title: 이상 감각 신경 자극
+  field: tagline
+  old: I felt a sharp zing shoot down my leg just now — is that normal?
+  new: Whoa, a weird feeling just went down my leg — is that normal?
+- situation: 11
+  title: 항응고 척추혈종 위험
+  field: tagline
+  old: She's on a DOAC — before any neuraxial block, we need to confirm the timing for hematoma risk.
+  new: I'm about to start her spinal — can you go over her meds with me?
+- situation: 12
+  title: 두통 예방 소통
+  field: title
+  old: 두통 예방 소통
+  new: 두통 안내 소통
+- situation: 12
+  title: 두통 예방 소통
+  field: brief
+  old: 척추마취 후 두통 예방과 대처를 환자에게 설명하세요.
+  new: 척추마취 후 두통 안내와 대처를 환자에게 설명하세요.
+- situation: 14
+  title: 말초신경블록 부위 확인
+  field: tagline
+  old: You're numbing my right shoulder for the surgery, correct?
+  new: Is this where you double-check everything before the block?
+- situation: 15
+  title: 전척수마취 호흡마비
+  field: tagline
+  old: The block's gone way too high — she can't breathe well and her pressure's crashing.
+  new: She says her arms feel weak now — what are you seeing?
+- situation: 16
+  title: 국소마취제 전신독성
+  field: tagline
+  old: She's got ringing in her ears and twitching — I think this is local anesthetic toxicity.
+  new: I'm still injecting — how's she doing on your side?
+- situation: 17
+  title: 급성 서맥 심정지 위험
+  field: tagline
+  old: Her heart rate just dropped into the 30s — grab atropine, we can't let this stall.
+  new: The spinal's in — how's her heart rate doing?
+- situation: 17
+  title: 급성 서맥 심정지 위험
+  field: goals
+  old:
+  - 급성 서맥을 심정지 위험으로 인지한다
+  - atropine 투여와 응급 장비를 신속히 준비한다
+  new:
+  - 급성 서맥을 심정지 위험으로 인지한다
+  - atropine과 응급 장비를 신속히 준비한다
+- situation: 18
+  title: 척추혈종 신경 악화
+  field: tagline
+  old: The numbness in my legs is getting worse and my back is really hurting now.
+  new: My legs feel weak, and now my back really hurts.
+- situation: 19
+  title: 경련 발생 대응
+  field: tagline
+  old: He's seizing — protect his head and get suction and airway ready now.
+  new: Something's wrong — he just stopped answering me!
+- situation: 20
+  title: 블록 실패 전신마취 전환
+  field: tagline
+  old: So the spinal isn't working — does that mean you'll put me all the way to sleep now?
+  new: I can still feel my legs — does that mean you'll put me all the way to sleep now?
+- situation: 20
+  title: 블록 실패 전신마취 전환
+  field: brief
+  old: 부위마취 실패로 전신마취 전환이 필요한 환자에게 설명하세요.
+  new: 부위마취 실패로 전신마취 전환이 필요한 환자의 걱정을 듣고 마취과 의사의 설명으로 이어 주세요.
+- situation: 20
+  title: 블록 실패 전신마취 전환
+  field: goals
+  old:
+  - 부위마취 실패와 전신마취 전환의 이유를 설명한다
+  - 환자를 안심시키고 전환에 동의를 확인한다
+  new:
+  - 블록이 충분하지 않았음을 알리고 전환 설명을 마취과 의사에게 잇는다
+  - 잠든 뒤에도 팀이 곁에 있음을 알려 안심시킨다

@@ -1,0 +1,238 @@
+## A. 단어
+  CUE-KO w-block: ko '마취' in cue: 신경 가까이에 약을 넣어 그 구역 감각을 막는 마취
+  CUE-KO w-while: ko '동안' in cue: 어떤 일이 이어지는 사이 또는 한동안
+  dEn-WORD w-full: 'fool'
+  CUE-KO w-side: ko '쪽' in cue: 몸이나 물건의 왼쪽·오른쪽 같은 한 방향
+
+## B. 문장 chunks·blank
+0.0 KP Round your back out / toward me / , like / a shrimp / .  
+0.1 KP Rest your arms / on the pillow / and / stay still / .  
+0.2 KP I'll hold your shoulders / so you feel / steady / .  
+0.3    Curl your back / like a cat / would / .  ['blankLEN:shoulders']
+0.4    Try not to move / , but tell me / if you need / to / .  
+0.5    I've got you / — lean into / my arms / .  
+1.0 KP I'm cleaning / your back / with a cold antiseptic / .  ['blankLEN:lotion', 'blankLEN:gel']
+1.1 KP You'll feel / cold / and some pressure / , but no cutting / .  
+1.2 KP Try to stay still / while I / prep / the area / .  
+1.3    This antiseptic / will feel cold / on your skin / .  
+1.4    I need you / to hold still / while I clean / the area / .  
+2.0 KP Tell me / where the cold / feels different / as I move up / .  
+2.1 KP Can you feel / this / the same / on both sides / ?  
+2.2 KP That level looks / just right / for your surgery / .  
+2.3    Let me know / if you feel anything / sharp / instead of cold / .  
+2.4    We're checking / both sides / so the block / feels even / .  
+3.0 KP The beeping / is just / the monitor / tracking your numbers / .  ['blankLEN:bed']
+3.1 KP Your blood pressure / and heart rate / look good / .  
+3.2 KP I'm watching everything / closely / the whole time / .  
+3.3    That beeping sound / just means / the monitor / is working / .  
+3.4    Your numbers / still look good / right now / .  
+4.0 KP It's normal / to feel nervous / being awake / for this / .  
+4.1 KP You won't feel / pain / , just some pressure / at times / .  
+4.2 KP I'll be right here / talking you / through it / .  
+4.3    It's normal / to feel / a little scared / right now / .  
+4.4    I'll talk you / through every / step / .  
+5.0 KP Can we confirm / the drug / , concentration, and dose / ?  
+5.1 KP Bupivacaine 0.5 percent / — is that / what's drawn / up / ?  
+5.2 KP Let's double-check / the expiration / together / .  
+5.3    The dose / and concentration match / what's ordered / .  
+5.4    Let's confirm / the expiration date / before we draw / it up / .  
+6.0 KP Tell me / if the numbness / is moving up / your chest / .  
+6.1 KP Take a slow, easy breath / for me / — how does that / feel / ?  
+6.2 KP I'm letting / anesthesia know / right away / .  
+6.3    Let me know / the moment / it feels different / .  
+6.4    I'll check / your breathing / and tell the team / .  ['blankLEN:mood']
+7.0 KP Her pressure / and heart rate / are both falling / .  
+7.1 KP Let's give fluids / and have / ephedrine ready / .  
+7.2 KP I'll grab atropine / in case / the rate keeps / dropping / .  
+7.3    Both her pressure / and rate / keep falling / .  
+7.4    I'm giving fluids / now and / keeping ephedrine ready / .  
+8.0 KP Show me / exactly where / you still feel / sharp pain / .  
+8.1 KP You shouldn't feel anything sharp / — thank you / for telling / me / .  
+8.2 KP I'll let anesthesia know / so we can / add more / coverage / .  
+8.3    Point to exactly / where it / still hurts / .  
+8.4    Thank you / for telling me / — I'll add / more coverage now / .  
+9.0 KP Tell me / right away / if you feel any shooting / or electric feeling / .  ['blankLEN:warm']
+9.1 KP Which leg / , and how far / down did it / go / ?  
+9.2 KP I'm letting / the anesthesiologist / know immediately / .  ['blankLEN:radiologist', 'blankLEN:cardiologist']
+9.3    Tell me / which leg / it's in / .  
+9.4    I'll go / let anesthesia know / right away / .  
+10.0 KP It can be hard / to void / for a while / after a spinal / .  
+10.1 KP Let me check / your bladder / with a quick / scan / .  
+10.2 KP We can help / empty it / if it's / too full / .  
+10.3    It's normal / to feel full / after a spinal / .  
+10.4    Let's scan / your bladder / and see / how full it is / .  
+11.0 KP When did she / last take / her anticoagulant / ?  ['blankLEN:antacid', 'blankLEN:vitamin']
+11.1 KP Neuraxial anesthesia raises / the risk / of spinal hematoma / .  
+11.2 KP Let's confirm / the safe interval / before proceeding / .  
+11.3    The risk / of hematoma / is higher with anticoagulants / .  ['blankLEN:antacids', 'blankLEN:laxatives']
+11.4    Let's confirm / when the anticoagulant / was last given / .  
+12.0 KP Post-spinal headaches / are uncommon / but can happen / .  
+12.1 KP Tell us / if you get a headache / that's worse / when you sit up / .  
+12.2 KP Staying hydrated / and resting / can help / .  
+12.3    It's uncommon / , but let us / know / if it happens / .  
+12.4    Sitting up / can make / the headache worse / .  ['blankLEN:itch', 'blankLEN:rash']
+13.0 KP It's okay / to feel sleepy / — I'm watching / your breathing / .  
+13.1 KP Take a nice deep breath / for me / now / and then / .  
+13.2 KP I'll wake you / gently / if I need you / .  
+13.3    It's okay / if you drift / off a little / .  
+13.4    I'm watching / your breathing closely / while you rest / .  
+14.0 KP Let's confirm together / — which side / are we / blocking / ?  
+14.1 KP The right shoulder / , matching your / surgical site / ?  
+14.2 KP I'll mark it / and verify / with the team / .  
+14.3    Let's verify / the surgical site / matches the mark / .  
+14.4    Which side / and site / are we confirming together / ?  
+15.0 KP The block level / is too high / — she's struggling / to breathe / .  
+15.1 KP Let's support her airway / and get ready / to bag / her / .  
+15.2 KP Push fluids / and pressors / — I'll call / for help / .  ['blankLEN:bags', 'blankLEN:pads']
+15.3    Her breathing / is struggling / — the block went / too high / .  
+15.4    Let's support her airway / while we / push fluids / .  
+16.0 KP She has tinnitus / and muscle twitching / — I'm worried / about LAST / .  
+16.1 KP Let's stop / the injection / and get / the lipid emulsion / .  
+16.2 KP Call for help / and prepare / for possible seizures / .  
+16.3    I'm worried / this could be / LAST / from the local / .  
+16.4    Let's stop / and prepare / the lipid emulsion / now / .  
+17.0 KP Her heart rate / is in / the 30s / and dropping / .  
+17.1 KP Let's give atropine / now and / get the crash / cart / .  
+17.2 KP Be ready / for pacing / if she doesn't respond / .  
+17.3    Her rate keeps / dropping / into the 30s / .  ['blankLEN:appetite']
+17.4    Get the crash cart / ready / in case / she doesn't respond / .  
+18.0 KP Tell me / if the weakness / is getting worse / or spreading / .  
+18.1 KP Can you still move / your toes / and feel me / touch here / ?  
+18.2 KP I'm calling anesthesia / right now / — this needs / quick attention / .  
+18.3    Tell me / if you can / still feel / your toes / .  
+18.4    This needs quick attention / — I'm calling / anesthesia / now / .  
+19.0 KP He's seizing / — let's protect / his head / and airway / .  
+19.1 KP Get suction / and oxygen / ready / .  
+19.2 KP I'll draw up / a benzodiazepine / — call / for help / .  
+19.3    Protect his head / while he's / seizing / .  
+19.4    Let's get oxygen / and suction ready / right away / .  
+20.0 KP The spinal didn't give us / enough / coverage / .  
+20.1 KP For your comfort / and safety / , we'll switch / to general anesthesia / .  
+20.2 KP You'll be fully asleep / and won't feel / anything / .  
+20.3    We'll switch / to general anesthesia / for your safety / .  ['blankLEN:convenience']
+20.4    You won't feel anything / once / you're fully asleep / .  
+
+## C. 뉘앙스 분포·context word·자기모순
+  slider[16] WRONG[2] 'Stop the injection now and give her the lipid emulsion.' ~ [('16.1', 0.84, "Let's stop the injection and get the lipid emulsion.")]
+  swap[16] WRONG "Let's stop the injection and give the lipid emulsion." ~ [('16.1', 0.97, "Let's stop the injection and get the lipid emulsion."), ('16.4', 0.73, "Let's stop and prepare the lipid emulsion now.")]
+  swap[17] WRONG "Let's give atropine now and get ready to start pacing." ~ [('17.1', 0.77, "Let's give atropine now and get the crash cart.")]
+  swap[20] WRONG "Yes, you'll be completely asleep, and you won't feel a single thing." ~ [('20.2', 0.77, "You'll be fully asleep and won't feel anything.")]
+  swap[20] answer has none of its words
+  slider answerAt: {0: 7, 1: 7, 2: 7}  context bad-scene idx: {0: 7, 1: 7, 2: 7}  swap answer idx: {0: 7, 1: 7, 2: 7}
+
+## D. 단어 쓰임(상황별 개수·고아)
+  0: 16 words
+  1: 13 words
+  2: 15 words
+  3: 16 words
+  4: 11 words
+  5: 13 words
+  6: 15 words
+  7: 13 words
+  8: 14 words
+  9: 13 words
+  10: 15 words
+  11: 16 words
+  12: 12 words
+  13: 12 words
+  14: 12 words
+  15: 16 words
+  16: 15 words
+  17: 11 words
+  18: 14 words
+  19: 12 words
+  20: 12 words
+  orphan: []
+
+## E. swap before+option 이어 읽기
+  swap[0] ANS I've got you — lean into my arms.
+  swap[0]     Don't move! You must not move now!
+  swap[0]     You'll be fine, it's an easy position.
+  swap[1]     It's nothing to worry about, it's just a quick little wipe.
+  swap[1] ANS It's a cold antiseptic, so feeling the cold is expected.
+  swap[1]     It's just a quick spray, so it'll be over in no time.
+  swap[2]     You're all set — that's exactly where it should be.
+  swap[2]     Your dermatomes appear symmetric to cold on both of your sides.
+  swap[2] ANS Thank you — I'll tell the anesthesiologist what you feel.
+  swap[3] ANS Let me check your numbers — I'll tell you what I see.
+  swap[3]     It's just the machine being noisy, so just ignore it.
+  swap[3]     That's the alarm going off, so something must be wrong.
+  swap[4]     Try not to be so nervous — it's really not that hard at all.
+  swap[4] ANS It's normal to feel nervous — I'll talk you through it.
+  swap[4]     You won't feel a single thing, I promise you that.
+  swap[5]     Great, I trust it's right, so let's get started.
+  swap[5]     I'll check the expiration date later, after you draw it up.
+  swap[5] ANS Let's read the label together before we draw it up.
+  swap[6] ANS I'm checking your breathing and telling the anesthesiologist now.
+  swap[6]     That's perfectly normal after a spinal, so don't worry about it.
+  swap[6]     Try to relax now, and I'll come back to check on you in a minute.
+  swap[7]     We should go ahead and give her some ephedrine.
+  swap[7] ANS Fluids and ephedrine are ready if you want them.
+  swap[7]     I'll give her ephedrine now so you don't have to.
+  swap[8]     It's probably just pressure, so it's most likely nothing.
+  swap[8]     The numbing will kick in soon, so just wait a little bit.
+  swap[8] ANS Thank you — I'll let the anesthesiologist know right now.
+  swap[9] ANS Stay as still as you can — I'm telling the anesthesiologist.
+  swap[9]     That's a totally normal feeling with a spinal, so relax.
+  swap[9]     Hold on, I'll go off and find the anesthesiologist for you.
+  swap[10]     It's just the spinal wearing off, so it'll go away soon.
+  swap[10] ANS Let me scan your bladder to see how full it is.
+  swap[10]     You're going to need a catheter right away, I think.
+  swap[11]     She's fine, her last dose was a good while ago, I believe.
+  swap[11]     The hematoma risk is high, so I don't think we can proceed.
+  swap[11] ANS Her last anticoagulant dose is charted — want me to read it?
+  swap[12] ANS A headache is uncommon, but tell us if you get one.
+  swap[12]     You definitely won't get a headache after a spinal.
+  swap[12]     Headaches only happen to people who don't drink much.
+  swap[13]     Go ahead and sleep, I'm stepping away for a minute.
+  swap[13] ANS It's okay to be sleepy — I'm watching your breathing.
+  swap[13]     Don't fall asleep now, you really have to stay awake.
+  swap[14]     Yes, that's right, so there's no need to check it again.
+  swap[14]     Surgical site laterality is verified per Universal Protocol.
+  swap[14] ANS Thanks — let's check it together against the chart and mark.
+  swap[15] ANS I'm calling for help and getting suction and the bag ready.
+  swap[15]     Let's push the pressors and start bagging her right now.
+  swap[15]     I'll step out for a moment to go and find her family now.
+  swap[16]     I think she's just anxious, so let's keep going.
+  swap[16] ANS I'll get the lipid emulsion and call for help.
+  swap[16]     Let's stop the injection and give the lipid emulsion.
+  swap[17]     I'm sure her rate will come back up on its own in a little while.
+  swap[17]     Let's give atropine now and get ready to start pacing.
+  swap[17] ANS Her rate is still dropping — I'm bringing the crash cart.
+  swap[18] ANS I'm checking your legs and calling anesthesia right now.
+  swap[18]     That's probably just the spinal wearing off, nothing serious.
+  swap[18]     Try to rest now, and I'll check on you again in the morning.
+  swap[19]     I'll step back for now and wait until it stops on its own.
+  swap[19] ANS I'm protecting his head and I'm calling for help now.
+  swap[19]     Hold him down firmly so that he can't move at all.
+  swap[20]     Yes, you'll be completely asleep, and you won't feel a single thing.
+  swap[20]     I can't discuss that with you, because it isn't part of my job here.
+  swap[20] ANS I hear you — the anesthesiologist will explain, and I'm right here.
+
+## F. 위기·역할 단어가 든 문장(count/anesthesia/fluid/legs/supine/brace/strap/finger/palm)
+  6.2 KP I'm letting anesthesia know right away.
+  order[6] I'm letting anesthesia know about this right away.
+  7.1 KP Let's give fluids and have ephedrine ready.
+  7.4    I'm giving fluids now and keeping ephedrine ready.
+  order[7] Let's give fluids and have ephedrine ready.
+  8.2 KP I'll let anesthesia know so we can add more coverage.
+  order[8] Thank you for telling me — I'll let anesthesia know right away.
+  9.1 KP Which leg, and how far down did it go?
+  9.3    Tell me which leg it's in.
+  9.4    I'll go let anesthesia know right away.
+  order[9] Which leg, and how far down did it go?
+  11.1 KP Neuraxial anesthesia raises the risk of spinal hematoma.
+  order[11] That's because neuraxial anesthesia raises the risk of spinal hematoma.
+  15.1 KP Let's support her airway and get ready to bag her.
+  15.2 KP Push fluids and pressors — I'll call for help.
+  15.4    Let's support her airway while we push fluids.
+  order[15] While help comes, let's support her airway and get ready to bag her.
+  18.2 KP I'm calling anesthesia right now — this needs quick attention.
+  18.4    This needs quick attention — I'm calling anesthesia now.
+  order[18] This needs quick attention — I'm calling anesthesia now.
+  order[18] I'm right here beside you, watching your legs.
+  19.0 KP He's seizing — let's protect his head and airway.
+  order[19] He's seizing — let's protect his head and airway.
+  20.1 KP For your comfort and safety, we'll switch to general anesthesia.
+  20.3    We'll switch to general anesthesia for your safety.
+  order[20] So for your comfort and safety, we'll switch to general anesthesia.

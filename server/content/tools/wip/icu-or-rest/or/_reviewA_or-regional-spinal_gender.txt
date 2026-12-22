@@ -1,0 +1,97 @@
+=== 0 척추마취 체위 보조 persona=Katherine Ellis 43y / Female gender=female  F-lines=2 M-lines=0
+   F  slider[0].cue: Patient: "I'm scared I'll move at the wrong time." She is curled forward on the bed.
+   F  context[0].scene[2]: She's sitting steady and well supported, with her back curled.
+=== 1 무균 준비 보조 persona=Roy Sanders 54y / Male gender=male  F-lines=1 M-lines=0
+   F  context[1].scene[1]: She says the prep felt cold on her back, and otherwise she's comfortable.
+=== 2 블록 레벨 확인 persona=Brenda Pace 51y / Female gender=female  F-lines=1 M-lines=0
+   F  context[2].scene[2]: She says the cold feels even on both sides, and she's comfortable right now.
+=== 3 시술 중 활력 감시 persona=Alan Whitfield 62y / Male gender=male  F-lines=1 M-lines=0
+   F  context[3].scene[2]: I'm watching the monitor — her numbers are steady so far.
+=== 4 환자 안심 소통 persona=Melissa Grant 36y / Female gender=female  F-lines=1 M-lines=0
+   F  context[4].scene[1]: She's nervous about being awake, so I'll keep talking her through it.
+=== 5 국소마취제 확인 persona=Dr. Julia Novak 마취과 의사 gender=female  F-lines=0 M-lines=0
+=== 6 블록 레벨 상승 감시 persona=Gary Lambert 57y / Male gender=male  F-lines=1 M-lines=0
+   F  context[6].scene[2]: She says her chest feels tight, and her breath looks shallow to me.
+=== 7 교감차단 저혈압·서맥 persona=Dr. Paul Vega 마취과 의사 gender=male  F-lines=10 M-lines=0
+   F  7.0 en: Her pressure and heart rate are both falling.
+   F  7.3 en: Both her pressure and rate keep falling.
+   F  slider[7].cue: You are at the bedside and the anesthesiologist is at the head of the bed. You see her numbers drop.
+   F  slider[7].scale[0]: I'm seeing her pressure and heart rate drop.
+   F  slider[7].scale[1]: I think we should go ahead and give her ephedrine.
+   F  slider[7].scale[2]: Give her ephedrine now, she's crashing on us.
+   F  swap[7].opt[0]: We should go ahead and give her some ephedrine.
+   F  swap[7].opt[2]: I'll give her ephedrine now so you don't have to.
+   F  swap[7].before[1]: We should go ahead and give her some ephedrine.
+   F  tagline[7]: Her pressure and heart rate are both dropping — classic sympathetic block; let's treat it.
+=== 8 부위마취 실패 보완 persona=Cynthia Ross 45y / Female gender=female  F-lines=1 M-lines=0
+   F  context[8].scene[2]: She's reporting sharp pain over the surgical site, even with the block.
+=== 9 이상 감각 신경 자극 persona=Derek Hollis 38y / Male gender=male  F-lines=3 M-lines=0
+   F  slider[9].scale[1]: She may have felt a little something in her leg.
+   F  slider[9].scale[2]: Doctor, she just felt a sharp shock in her leg.
+   F  context[9].scene[2]: She felt a sharp zing down her leg just now.
+=== 10 배뇨 지연 감시 persona=Helen Mercer 63y / Female gender=female  F-lines=0 M-lines=0
+=== 11 항응고 척추혈종 위험 persona=Dr. Sofia Marin 마취과 의사 gender=female  F-lines=10 M-lines=0
+   F  11.0 en: When did she last take her anticoagulant?
+   F  slider[11].cue: The anesthesiologist asks about the patient before a neuraxial block. Her chart lists an anticoagulant.
+   F  slider[11].scale[0]: She's on some kind of blood thinner, but I'm not sure which one.
+   F  slider[11].scale[1]: Her anticoagulant is charted; I'll read you the last dose time.
+   F  slider[11].scale[2]: Her last anticoagulant dose was long enough ago, so it's safe.
+   F  context[11].scene[1]: She takes an anticoagulant, and her last dose is in the chart.
+   F  swap[11].opt[0]: She's fine, her last dose was a good while ago, I believe.
+   F  swap[11].opt[2]: Her last anticoagulant dose is charted — want me to read it?
+   F  swap[11].before[1]: She's fine, her last dose was a good while ago, I believe.
+   F  tagline[11]: She's on a DOAC — before any neuraxial block, we need to confirm the timing for hematoma risk.
+=== 12 두통 예방 소통 persona=Tara Nguyen 32y / Female gender=female  F-lines=3 M-lines=0
+   F  slider[12].cue: Patient: "My friend got a terrible headache after her spinal — will that happen to me?"
+   F  context[12].scene[2]: She's worried about getting a headache after the spinal, doctor.
+   F  tagline[12]: My friend got a terrible headache after her spinal — will that happen to me?
+=== 13 진정 병용 감시 persona=Louis Barrett 56y / Male gender=male  F-lines=2 M-lines=0
+   F  slider[13].cue: Patient (sedated): "I feel really drowsy now... may I just drift off?" You want to check she is responsive and breathing well.
+   F  context[13].scene[1]: She's sleepy but wakes when I say her name, and her breathing looks steady.
+=== 14 말초신경블록 부위 확인 persona=George Pratt 64y / Male gender=male  F-lines=0 M-lines=0
+=== 15 전척수마취 호흡마비 persona=Dr. Tom Rhodes 마취과 의사 gender=male  F-lines=9 M-lines=0
+   F  15.0 en: The block level is too high — she's struggling to breathe.
+   F  15.1 en: Let's support her airway and get ready to bag her.
+   F  15.3 en: Her breathing is struggling — the block went too high.
+   F  15.4 en: Let's support her airway while we push fluids.
+   F  slider[15].scale[0]: I'm watching her breathing and her pressure closely.
+   F  swap[15].opt[1]: Let's push the pressors and start bagging her right now.
+   F  swap[15].opt[2]: I'll step out for a moment to go and find her family now.
+   F  swap[15].before[1]: Let's push the pressors and start bagging her right now.
+   F  tagline[15]: The block's gone way too high — she can't breathe well and her pressure's crashing.
+=== 16 국소마취제 전신독성 persona=Dr. Angela Storm 마취과 의사 gender=female  F-lines=8 M-lines=0
+   F  16.0 en: She has tinnitus and muscle twitching — I'm worried about LAST.
+   F  slider[16].cue: You are the nurse. The patient says her ears are ringing, and you see her muscles twitch. The anesthesiologist is beside you.
+   F  slider[16].scale[0]: She says her ears are ringing and she's twitching.
+   F  slider[16].scale[1]: Her ears are ringing, so we should stop the injection now.
+   F  slider[16].scale[2]: Stop the injection now and give her the lipid emulsion.
+   F  swap[16].opt[0]: I think she's just anxious, so let's keep going.
+   F  swap[16].before[1]: I think she's just anxious, so let's keep going.
+   F  tagline[16]: She's got ringing in her ears and twitching — I think this is local anesthetic toxicity.
+=== 17 급성 서맥 심정지 위험 persona=Dr. Brian Alcott 마취과 의사 gender=male  F-lines=14 M-lines=0
+   F  17.0 en: Her heart rate is in the 30s and dropping.
+   F  17.2 en: Be ready for pacing if she doesn't respond.
+   F  17.3 en: Her rate keeps dropping into the 30s.
+   F  17.4 en: Get the crash cart ready in case she doesn't respond.
+   F  slider[17].cue: You are at the bedside with the anesthesiologist. Her heart rate keeps dropping.
+   F  slider[17].scale[0]: Her heart rate seems a little slow, but I think it's probably fine.
+   F  slider[17].scale[1]: Her heart rate keeps dropping — I'm bringing the crash cart.
+   F  slider[17].scale[2]: Her heart rate is low, so start pacing her right now.
+   F  context[17].scene[0].fix: Her rate keeps dropping.
+   F  context[17].scene[1]: Her rate keeps dropping — I'm getting the crash cart right now.
+   F  swap[17].opt[0]: I'm sure her rate will come back up on its own in a little while.
+   F  swap[17].opt[2]: Her rate is still dropping — I'm bringing the crash cart.
+   F  swap[17].before[1]: I'm sure her rate will come back up on its own in a little while.
+   F  tagline[17]: Her heart rate just dropped into the 30s — grab atropine, we can't let this stall.
+=== 18 척추혈종 신경 악화 persona=Susan Blythe 53y / Female gender=female  F-lines=1 M-lines=0
+   F  context[18].scene[2]: She reports new leg weakness and worsening back pain — please come see her now.
+=== 19 경련 발생 대응 persona=Dr. Nina Patel 마취과 의사 gender=female  F-lines=0 M-lines=7
+   M 19.0 en: He's seizing — let's protect his head and airway.
+   M 19.3 en: Protect his head while he's seizing.
+   M slider[19].cue: The patient has a seizure on the table. The anesthesiologist is managing him, and you are beside them.
+   M slider[19].scale[2]: Give him a benzodiazepine now before it gets worse.
+   M swap[19].opt[1]: I'm protecting his head and I'm calling for help now.
+   M swap[19].opt[2]: Hold him down firmly so that he can't move at all.
+   M tagline[19]: He's seizing — protect his head and get suction and airway ready now.
+=== 20 블록 실패 전신마취 전환 persona=Kevin Ashford 41y / Male gender=male  F-lines=1 M-lines=0
+   F  context[20].scene[2]: She's asking about general anesthesia, so she'd like to hear the plan from you.
