@@ -17,3 +17,4 @@
   - 1단계가 끝나면: 두 주제의 선이 같은지 대조 → `owner-decisions.md`(본보기 batch12·batch14) → 중재자에게 `[2-9 질문]`.
 - 2026-12-22 20:38 저작 A pacu-emergence 끝(`or/or-pacu-emergence.A.yaml`, 단어 149·뉘앙스 63, verify 통과). 저작 B 모양은 `_stats_b.py <파일>`로 센다. 검토 B 지시문은 `gen_reviewB.py`(STATS는 저작 B가 끝난 뒤 채우고 다시 돌림).
 - 2026-12-22 20:40 저작 A anaphylaxis 끝(`or/or-anaphylaxis.A.yaml`, 단어 187·뉘앙스 63, verify 통과). 검토 A 2단계에서 볼 것: slider 8·11·14의 축(구체성·진행 정도)이 하나로 읽히는지, 태그를 뺀 door·small·arm.
+- 2026-12-22 20:50 검토 A 1단계 pacu-emergence 끝(`or/fix-or-pacu-emergence-A.md` §0·§5-2·§9). 결정 요청서의 이 주제 몫을 `_od_pacu.md`에 씀(결정 4~6). anaphylaxis 판정이 오면 결정 1~3과 「두 주제에 똑같이 적용한 선」을 더해 `owner-decisions.md`로 합치고 `_od_pacu.md`는 지운다. 2단계는 같은 에이전트(`a93487f758776597c`)에 저작 B가 끝난 뒤 맡긴다.
