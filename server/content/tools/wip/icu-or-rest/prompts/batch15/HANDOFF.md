@@ -17,4 +17,8 @@
   - 1단계가 끝나면: 두 주제의 선이 같은지 대조 → `owner-decisions.md`(본보기 batch12·batch14) → 중재자에게 `[2-9 질문]`.
 - 2026-12-22 20:38 저작 A pacu-emergence 끝(`or/or-pacu-emergence.A.yaml`, 단어 149·뉘앙스 63, verify 통과). 저작 B 모양은 `_stats_b.py <파일>`로 센다. 검토 B 지시문은 `gen_reviewB.py`(STATS는 저작 B가 끝난 뒤 채우고 다시 돌림).
 - 2026-12-22 20:40 저작 A anaphylaxis 끝(`or/or-anaphylaxis.A.yaml`, 단어 187·뉘앙스 63, verify 통과). 검토 A 2단계에서 볼 것: slider 8·11·14의 축(구체성·진행 정도)이 하나로 읽히는지, 태그를 뺀 door·small·arm.
-- 2026-12-22 20:50 검토 A 1단계 pacu-emergence 끝(`or/fix-or-pacu-emergence-A.md` §0·§5-2·§9). 결정 요청서의 이 주제 몫을 `_od_pacu.md`에 씀(결정 4~6). anaphylaxis 판정이 오면 결정 1~3과 「두 주제에 똑같이 적용한 선」을 더해 `owner-decisions.md`로 합치고 `_od_pacu.md`는 지운다. 2단계는 같은 에이전트(`a93487f758776597c`)에 저작 B가 끝난 뒤 맡긴다.
+- 2026-12-22 20:50 검토 A 1단계 pacu-emergence 끝(`or/fix-or-pacu-emergence-A.md` §0·§5-2·§9). 결정 요청서의 결정 4~6.
+- 2026-12-22 20:52 검토 A 1단계 anaphylaxis 끝. `owner-decisions.md`(f6d17353)를 21:00에 중재자에게 `[2-9 질문]`으로 보냄. **답이 오면** 요청서 머리와 진행 기록에 결정자(22:00 전이면 「중재자(자동)」)와 함께 적는다.
+- 2026-12-22 21:00 저작 B 둘 끝, combine·verify 통과, kpcheck 63/63 ×2(76e964ca). 이 다음에는 저작자 산출물을 다시 만들지 않는다(`build_*`·저작자 `run.sh`를 돌리면 옛 데이터로 덮어쓴다).
+- 2026-12-22 21:05 검토 넷 시작(권고 값 기준, 지시문 `reviewA-stage2.md`·`reviewB-<주제>.md`): A 2단계 anaphylaxis `aa5c43fd31186d247` · pacu `a93487f758776597c`, B anaphylaxis `a17065f902f76e119` · pacu `a64643773e452cc9c`. 결과는 `or/fix-<주제>-A.md`·`-B.md`와 `or/_reviewB_<주제>_after.yaml`.
+  - 끝나면: 결정 답과 다른 값이 있는지 대조 → 수정 지시문(본보기 `../batch14/fix.md`) → Sonnet 수정 둘. en이 바뀌는 keyPhrase 28문장은 수정에서 건드리지 않고 교체 단계가 새로 쓴다.
