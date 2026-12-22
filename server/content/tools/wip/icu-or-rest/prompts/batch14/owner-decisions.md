@@ -1,21 +1,28 @@
 # OR 묶음 14 — 오너 결정 요청 (2026-12-14 초안, 2026-12-22 보완)
 
 근거 원문은 검토 A 결과에 있다: `../../or/fix-or-induction-airway-A.md` §0(원문 대조 표)·§9, `../../or/fix-or-regional-spinal-A.md` §0·§9. 두 문서 모두 2026-12-22에 더한 §9-1-2가 앞 절보다 우선한다. 사실 판정마다 조회일·출처 URL·확인 수준이 §0에 적혀 있다.
-결정끼리는 서로 독립이다. 같은 상황의 keyPhrase 대안과 seed 제안은 함께 받는다고 보고 썼지만, 한쪽만 받아도 대화가 이어지게 썼다. 예외 셋은 표에 적었다(결정 1의 K9 ↔ seed 18, 결정 4의 K9 ↔ seed 14, 결정 4의 K8 ↔ 12 제목).
+결정끼리는 서로 독립이다. 같은 상황의 keyPhrase 대안과 seed 제안은 함께 받는다고 보고 썼지만, 한쪽만 받아도 대화가 이어지게 썼다. 함께 정해야 하는 넷은 해당 자리에 적었다(결정 1의 K2 ↔ seed 10, 결정 1의 K9 ↔ seed 18, 결정 4의 K9 ↔ seed 14, 결정 4의 K8 ↔ 12 제목). K 번호는 주제마다 따로 매겼으므로 「induction K9」, 「regional K9」처럼 주제와 함께 부른다.
 
 **두 주제에 똑같이 적용한 선**
 1. 상대의 tagline이 말한 상황(혈압이 떨어졌다, 흡인됐다)을 학습자가 첫 문장이나 order 첫 줄에서 같은 뜻으로 되풀이하지 않는다(DECISIONS 2026-12-04).
 2. 상대가 일을 시키고 학습자가 「하고 있다·준비됐다」로 답하는 것은 되풀이로 보지 않는다.
-3. 마취과 몫의 약이나 처치를 「준비됐다」고 알리는 말은 상대가 요청했을 때만 둔다(묶음 9의 18.1 기준).
-4. 고치는 자리는 겹치는 학습자 문장이 무엇이냐에 따라 정한다. keyPhrase와 겹치면 tagline을 바꾼다. keyPhrase가 아닌 문장과 겹치고 그 내용이 진단이나 기도 실패 선언처럼 마취과의 말이면, tagline은 두고 학습자 문장을 바꾼다.
+3. 마취과 몫의 약이나 처치를 「준비됐다」고 알리는 말은 상대가 요청했을 때만 둔다(묶음 9의 18.1 기준). 후두마스크 같은 기구를 준비해 두는 것은 간호사의 몫이라 요청이 없어도 둔다(induction K7).
+4. 되풀이를 없앨 때는 그 말을 누가 해야 하는지로 고칠 곳을 정한다. 간호사가 알려도 되는 관찰(혈압, 산소포화도, 보이는 증상)이면 상대의 tagline에서 뺀다. 진단·삽관 실패·환기 곤란처럼 마취과의 말이면 tagline에 남기고 학습자 문장을 바꾼다. 다만 겹치는 학습자 문장이 keyPhrase이면 문장은 두고 tagline을 바꾼다(regional 동료 7상황이 모두 여기에 든다).
 
 ## 초안(83bca828)에서 바뀐 곳
 
 - **결정 1:** 권고는 그대로다. K2·K9에서 (가)를 권하는 이유를 위의 선 2·3으로 다시 적었다.
-- **결정 2:** seed를 고치는 상황이 6 → 9로 늘었다. 초안은 9상황(8·9·10·14·15·16·17·19·20)의 되풀이를 문제로 보지 않아 regional과 기준이 달랐다. 다시 판정해 15·17·19의 tagline을 더 바꾸고, 8·9·14·16·18·20은 학습자 문장을 바꾼다.
+- **결정 2:** seed를 고치는 상황이 6 → 9로 늘었다. 초안은 9상황(8·9·10·14·15·16·17·19·20)의 되풀이를 문제로 보지 않아 regional과 기준이 달랐다. 다시 판정해 15·17·19의 tagline을 더 바꾸고, 8·9·14·16·18·20은 학습자 문장을 바꾼다. 7과 17은 order 첫 줄도 고친다.
 - **결정 4:** K11과 K13의 대안을 바꿨다. 초안의 `… are ready`·`Atropine is ready`는 요청받지 않은 약을 이미 준비해 두었다는 말로 읽힌다.
-- **결정 5:** 제안 tagline 12개 가운데 6개(6·9·11·15·17·18)를 바꿨다. 학습자의 첫 문장과 이어지지 않거나, 출처에서 확인되지 않은 표현(「팔이 무겁다」)이 있었다.
+- **결정 5:** 제안 tagline 12개 가운데 6개(6·9·11·15·17·18)를 바꿨다. 학습자의 첫 문장과 이어지지 않거나, 출처에서 확인되지 않은 표현(「팔이 무겁다」)이 있었다. 20(약)을 더해 바꾸는 tagline은 13개가 됐다.
 - **결정 3·6:** 바뀐 것이 없다.
+
+**검토 A의 권고와 다르거나 검토 A가 보지 않은 값(작업 세션의 판단).** 모두 독립 리뷰 범위에 넣는다.
+- induction tagline 19: 검토 A의 값은 `Something's wrong — bag him with a hundred percent oxygen and let's find the problem.`이다.
+- induction 20.3: 검토 A의 권고는 `Can't intubate, can't ventilate — I'll tell the whole team now.`이다. tagline의 첫마디를 그대로 되풀이해서, 검토 A가 함께 적은 대안으로 바꾸고 chunks 검사를 통과시켰다.
+- induction order 7 첫 줄: `He's not empty, so`를 뺀다. 검토 A는 문제로 적지 않았다.
+- regional K11: 검토 A는 선택지로만 적었는데, K13과 기준을 맞추려고 권고로 올렸다.
+- regional tagline 20: 검토 A는 그대로 두었는데, 선 1에 걸려 새로 제안한다.
 
 ## 결정 1 — or-induction-airway keyPhrase en (fix-or-induction-airway-A.md §9-2)
 
@@ -67,14 +74,14 @@
   | 2 삽관 기구 준비 | Let's have the blade, tube, and stylet ready — what size ET tube do you want for him? | Let's get the blade, tube, and stylet ready before we put him to sleep. | 중. 그대로 두면 2.1이 상대의 질문을 되묻는 말이 된다 |
   | 10 유도 중 저혈압 | His pressure dropped after induction — let's give fluids and I may need a vasopressor. | Watch his pressure after induction — if it drops, open the fluids and have phenylephrine ready. | 중. 그대로 두려면 K2를 (나)로 고르고 10.3도 바꾼다 |
   | 15 삽관 실패 저산소 | I can't intubate and his sats are dropping — go to the difficult airway algorithm and call for help. | I can't intubate — go to the difficult airway algorithm and call for help. | 중. 그대로 두고 15.3을 `Help is on the way — I'll call out his sats while they drop.`로 |
-  | 17 아나필락시스 | He's crashing right after the drugs — this looks like anaphylaxis, get epinephrine and stop the agent. | This looks like anaphylaxis — get epinephrine and stop the agent. | 중. 그대로 두고 17.3을 `Got it — his pressure crashed right after the drugs, so I'm calling for help.`로 |
+  | 17 아나필락시스 | He's crashing right after the drugs — this looks like anaphylaxis, get epinephrine and stop the agent. | This looks like anaphylaxis — get epinephrine and stop the agent. | 중. 그대로 두고 17.3을 `Got it — his pressure crashed right after the drugs, so I'm calling for help.`로. 제안을 받으면 order 첫 줄도 17.4 `This looks like anaphylaxis to me.`에서 17.3 `His pressure crashed right after the drugs.`로 바꾼다 |
   | 18 후두경련 | He's laryngospasming — positive pressure and jaw thrust, and draw up succinylcholine now. | He's laryngospasming — a hundred percent oxygen, positive pressure, jaw thrust, and draw up succinylcholine. | 중. 결정 1의 K9를 (나)로 고르면 바꾸지 않는다 |
-  | 19 산소포화도 급강하 | His sats are dropping fast — bag him with a hundred percent oxygen and let's find the problem. | He doesn't look right — bag him with a hundred percent oxygen and let's find the problem. | 약. 그대로 두고 19.3을 `I'm still looking for why his oxygen is dropping.`로 |
+  | 19 산소포화도 급강하 | His sats are dropping fast — bag him with a hundred percent oxygen and let's find the problem. | He doesn't look right — bag him with a hundred percent oxygen and let's find the problem. | 약. 검토 A의 값 `Something's wrong — bag him…`, 또는 그대로 두고 19.3을 `I'm still looking for why his oxygen is dropping.`로 |
   | 20 외과적 기도 | We can't intubate or ventilate — I need the cricothyrotomy kit open and the surgeon scrubbed in. | We can't intubate or ventilate — open the cricothyrotomy kit and get the surgeon here now. | 약. 그대로 두어도 뜻은 통한다 |
 
   - 19의 제안은 검토 A의 값(`Something's wrong — bag him…`)을 작업 세션이 바꾼 것이다. 검토 A의 값은 막연하고, 결정 5의 새 tagline 19(`Something's wrong — he just stopped answering me!`)와 첫마디가 같다.
   - 새 tagline에는 새 수치·새 임상 사실이 없다. 같은 상황의 빈칸 오답·swap·slider 오답·distractorsKo와 대조해, 새 tagline 때문에 오답이 맞는 말이 되는 곳은 없었다(10의 swap 오답 「승압제를 시작할게요」는 새 tagline이 준비만 요청하므로 여전히 틀리고, 18의 swap 오답 「석시닐콜린을 직접 줄게요」는 직접 투여가 틀린 이유로 남는다).
-- **결정과 상관없이 하는 것(keyPhrase가 아닌 문장):** 8·9·14·16·18·20은 되풀이하는 말이 환기 곤란·삽관 실패·흡인·후두경련처럼 마취과의 말이라, tagline은 두고 X.3과 order 첫 줄을 바꾼다. 여섯 문장의 v46 필드도 새로 쓴다. 7은 order 첫 줄의 `He's not empty, so`만 뺀다.
+- **결정과 상관없이 하는 것(keyPhrase가 아닌 문장):** 8·9·14·16·18·20은 되풀이하는 말이 환기 곤란·삽관 실패·흡인·후두경련처럼 마취과의 말이라, tagline은 두고 X.3과 order 첫 줄을 바꾼다. 여섯 문장의 v46 필드도 새로 쓴다. order 7은 첫 줄에서 `He's not empty, so`만 뺀다.
 
   | 문장 | 지금 en | 새 en |
   |---|---|---|
@@ -83,7 +90,7 @@
   | 14.3 | If the tube can't pass, the LMA is our backup plan. | Which size LMA do you want if the tube can't pass? |
   | 16.3 | He aspirated — I'm suctioning deep right now. | I'm suctioning deep right now to get out what he aspirated. |
   | 18.3 | His airway is spasming, so I'm sealing tight. | I'm sealing tight — tell me when the airway spasm breaks. |
-  | 20.3 | We can't intubate and we can't ventilate him. | Can't intubate, can't ventilate — I'll tell the whole team now. |
+  | 20.3 | We can't intubate and we can't ventilate him. | I'll tell the whole team we can't intubate or ventilate. |
 
 - **권고:** 9상황 모두 제안대로.
 
@@ -91,7 +98,7 @@
 
 - 20문장이 구 경계가 아닌 곳에서 잘렸다(예: 3.0 `Suction is / on`, 12.0 `at twenty-two / centimeters`, 18.2 `to one hundred / percent`). 18.1은 묶음 9의 결정 값이고, 같은 꼴인 4.0·10.1·3.0·3.1·14.1도 같은 방식(주어 / 동사구 / 보어)으로 맞춘다. 19.2는 K8을 받으면 K8의 chunks를 쓴다. 대안 chunks는 모두 V5·V8·V9 함수로 확인했다.
 - 구를 지키면 V8(조각 수)을 맞출 수 없는 6문장(5.0·6.1·9.0·15.0·20.1·20.2)은 그대로 둔다.
-- **권고:** 목록대로 모두 다시 자르기.
+- **권고:** 목록대로 모두 다시 자르기. 다른 선택지는 지금 자르기를 그대로 두는 것이고, 학습자가 구 중간에서 끊긴 조각을 맞추게 된다.
 
 ## 결정 4 — or-regional-spinal keyPhrase en (fix-or-regional-spinal-A.md §9-2)
 
@@ -118,6 +125,7 @@
 | K18 | 20.2 | You'll be fully asleep and won't feel anything. | You'll be fully asleep, and the team will watch you closely. | [약속] 결과를 장담한다. swap 20 오답과 같은 말이다 | 바꾸기(중) |
 | K3 | 1.2 | Try to stay still while I prep the area. | Try to stay still while we prep the area. | K2와 같은 이유로 `I` → `we` | 바꾸기(약) |
 
+- **다른 선택지:** 문장마다 지금 en을 유지할 수 있다. 그러면 같은 말을 오답으로 가르치는 slider·swap을 §9-2 「유지할 때 고칠 것」대로 고친다.
 - 대안이 쓰는 단어는 모두 이 주제의 단어 은행에 이미 있다(curl·anesthesiologist·check·headache·point·grab·atropine·cart·pressor·team·watch·closely). 새 단어 카드는 생기지 않고, 문장에 붙는 단어 태그만 바뀐다.
 - **되풀이(약):** K11·K12·K16을 모두 받으면 세 문장이 `I'm calling for help —`로 시작한다. 위기에서 같은 행동을 같은 말로 배우는 셈이라 둘 만하다. 다만 셋을 모두 받을 때 K16을 `Help is on the way — want me to draw up a benzodiazepine?`로 바꿔 두는 것을 검토 A가 함께 제안했다. 권고는 검토 A 대안 그대로다.
 - **유지 45문장.** 그 가운데 다음은 유지하면서 함께 고칠 것이 있다.
@@ -129,7 +137,7 @@
 ## 결정 5 — or-regional-spinal seed(persona·tagline·brief·goals) (§9-1)
 
 - **사실:** 동료 7상황(5·7·11·15·16·17·19)은 모두 마취과 의사의 tagline이 학습자의 첫 보고(X.0)를 먼저 말한다. 17·19는 tagline이 약·장비까지 지시해서(`grab atropine`, `get suction and airway ready`), 학습자 KP가 그 지시를 되풀이하는 꼴이 된다. 환자 4상황(2·6·9·18)은 tagline에서 이미 말한 증상을 학습자가 다시 묻는다. 14는 환자가 먼저 부위를 말해 열린 질문(14.0)이 뜻을 잃는다. persona 말투가 학습자를 묘사하는 곳은 5의 `항목을 소리내어 확인한다` 하나다(약).
-- **권고: persona.sub·name·gender·mood는 그대로 두고(선택 B), tagline 12개를 상대의 말로 바꾼다.** 동료 상황은 상대가 상황을 묻거나 알리고, 학습자의 첫 keyPhrase가 그 응답이 되게 썼다.
+- **권고: persona.sub·name·gender·mood는 그대로 두고(선택 B), tagline 13개를 상대의 말로 바꾼다.** 동료 상황은 상대가 상황을 묻거나 알리고, 학습자의 첫 keyPhrase가 그 응답이 되게 썼다.
 
   | 상황 | 지금 tagline | 제안 tagline |
   |---|---|---|
@@ -145,24 +153,27 @@
   | 17 급성 서맥 | Her heart rate just dropped into the 30s — grab atropine, we can't let this stall. | The spinal's in — how's her heart rate doing? |
   | 18 척추혈종(환자) | The numbness in my legs is getting worse and my back is really hurting now. | My legs feel weak, and now my back really hurts. |
   | 19 경련 | He's seizing — protect his head and get suction and airway ready now. | Something's wrong — he just stopped answering me! |
+  | 20 전신마취 전환(환자, 약) | So the spinal isn't working — does that mean you'll put me all the way to sleep now? | I can still feel my legs — does that mean you'll put me all the way to sleep now? |
 
   - 함께 고치는 것: 5 speakingStyle → `확인을 청하고 함께 읽는다`(약). 17 goals[1] `atropine 투여` → `atropine과 응급 장비를 신속히 준비한다`. 4 goals[1] → `느낄 수 있는 감각을 미리 알리고 곁을 지킨다`(K6을 받을 때). 20 brief → `…환자의 걱정을 듣고 마취과 의사의 설명으로 이어 주세요.`, goals[0] → `블록이 충분하지 않았음을 알리고 전환 설명을 마취과 의사에게 잇는다`, goals[1] → `잠든 뒤에도 팀이 곁에 있음을 알려 안심시킨다`(K17·K18을 받을 때 — 지금 goals는 간호사가 전환 이유를 설명하고 동의를 확인한다). 1 brief는 K2·K3을 받을 때 `무균 준비 동안 환자에게 절차를 설명하고 안심시키세요.`로 바꾼다. 12 title `두통 예방 소통`과 brief의 「예방」은 K8을 받을 때 「안내」로 바꾼다(환자가 할 일로 예방할 근거가 없음).
-  - 제안 tagline은 같은 상황의 문장·빈칸 오답·order·slider·swap·context 보기와 모두 대조했다(가장 닮은 것 0.49, 새 수치 없음). 12개 모두 학습자의 첫 keyPhrase와 order 첫 줄로 이어지는지 한 상황씩 다시 읽었다(검토 A §9-1-2).
-  - 새로 들어온 증상은 15의 「팔에 힘이 빠짐」 하나다. 척추마취가 너무 높이 올라갈 때의 징후로, NHS Borders와 NHS SJH의 지침 원문에서 해당 문장을 확인했다(조회일 2026-12-22, URL은 검토 A §9-1-2 F15). 나머지 11개에는 새 임상 사실이 없다.
+  - 제안 tagline은 같은 상황의 문장·빈칸 오답·order·slider·swap·context 보기와 모두 대조했다(가장 닮은 것 0.49, 새 수치 없음). 검토 B가 distractorsKo와도 대조해, 15가 15.0의 오답 「팔에 힘이 빠지고 있어요」와 겹치는 것을 찾았다. 받으면 그 오답을 바꾼다. 20을 뺀 12개는 학습자의 첫 keyPhrase와 order 첫 줄로 이어지는지 한 상황씩 다시 읽었다(검토 A §9-1-2).
+  - 새로 들어온 증상은 15의 「팔에 힘이 빠짐」 하나다. 척추마취가 너무 높이 올라갈 때의 징후로, NHS Borders와 NHS SJH의 지침 원문에서 해당 문장을 확인했다(조회일 2026-12-22, URL은 검토 A §9-1-2 F15). 나머지에는 새 임상 사실이 없다.
   - 14의 새 tagline은 결정 4의 K9를 받을 때만 쓴다. K9를 유지하면 환자가 말하지 않은 오른쪽 어깨를 학습자가 먼저 꺼내게 되어 지금 tagline을 둔다.
   - 9는 앞으로 느끼면 말해 달라는 9.0이 조금 어색하게 남는다(약, keyPhrase라 그대로 둠).
   - slider 2 cue는 옛 tagline에 기대고 있어 함께 고친다(값은 §9-1-2).
-  - 나머지 9상황(0·1·3·4·8·10·12·13·20)은 tagline을 그대로 둔다. 0·1·20은 KP 쪽 결정(K1·K2·K3·K17·K18)으로 맞춘다.
+  - 20은 환자가 `the spinal isn't working`이라고 먼저 말하고 20.0 `The spinal didn't give us enough coverage.`가 되풀이한다. 환자의 짐작을 간호사가 확인해 주는 대답으로 읽을 수도 있어 (약)으로 적었고, 그대로 두는 것이 다른 선택지다. 받으면 slider 20 cue의 환자 말도 같이 고친다. 20.1은 K17·K18로 맞춘다.
+  - 나머지 8상황(0·1·3·4·8·10·12·13)은 tagline을 그대로 둔다. 환자가 걱정이나 증상을 말하고 학습자가 설명하거나 더 묻는 꼴이라 되풀이가 아니다. 0·1은 KP 쪽 결정(K1·K2·K3)으로 맞춘다.
 - **선택 A(상대 직군 바꾸기)는 권하지 않는다.** 동료 카드 세 장(slider cue·swap who·context 장면)이 모두 「투약·처치는 마취과가 정한다」를 축으로 쓰여 있어, 상대를 바꾸면 상황마다 세 장을 다시 써야 하고 KP 대부분의 청자도 어긋난다. 7·15·16·17·19는 tagline만 바꿔서는 KP가 여전히 지시로 남아, 결정 4의 K(질문·준비 알림 꼴)를 함께 받기를 권한다.
-- **권고:** 12상황 모두 제안대로.
+- **다른 선택지:** 상황마다 지금 tagline을 그대로 둘 수 있다. 그러면 학습자의 첫 keyPhrase가 상대가 방금 한 말을 되풀이한다.
+- **권고:** 13상황 모두 제안대로.
 
 ## 결정 6 — or-regional-spinal keyPhrase chunks 다시 자르기 (§9-3)
 
 - 11문장이 구 경계가 아닌 곳에서 잘렸다(예: 5.1 `what's drawn / up`, 9.1 `down did it / go`, 15.1 `to bag / her`). 0.0·1.2·17.1은 K1·K3·K13을 유지할 때만 쓰고, 받으면 대안 en의 chunks가 대신한다. 대안 chunks는 모두 V5·V8·V9 함수로 확인했다.
-- **권고:** 목록대로 모두 다시 자르기.
+- **권고:** 목록대로 모두 다시 자르기. 다른 선택지는 지금 자르기를 그대로 두는 것이고, 학습자가 구 중간에서 끊긴 조각을 맞추게 된다.
 
 ## 영향
 
 - 학습 카드: 바꾸는 keyPhrase 문장의 chunks·ko·v46 필드, 그 문장을 예문으로 쓰는 단어, 뉘앙스·order 줄이 따라 바뀐다. Opus가 교체하고, 결과 검토 전에 다른 모델(Fable)이 독립 리뷰로 확인한다.
 - 정본 seed: gencontent가 롤플레이 시나리오(`scenarios/gen-or.yaml`)의 persona·tagline을 다시 만든다. 새 sub 값은 들이지 않는다.
-- **tagline 대조의 범위:** 두 검토 A는 제안 tagline을 **검토 B 전의** 오답·빈칸·decoy와 대조했다. 검토 B와 수정 단계가 오답을 많이 바꾸므로, 교체 단계에서 새 tagline을 고친 뒤의 오답·빈칸·decoy, order 첫 줄, 뉘앙스 cue와 다시 대조한다.
+- **tagline 대조의 범위:** 두 검토 A는 제안 tagline을 **검토 B 전의** 오답·빈칸·decoy와 대조했다. 검토 B(induction 207건, regional 159건)와 수정 단계가 오답을 많이 바꾸므로, 교체 단계에서 새 tagline을 고친 뒤의 오답·빈칸·decoy, order 첫 줄, 뉘앙스 cue와 다시 대조한다.
