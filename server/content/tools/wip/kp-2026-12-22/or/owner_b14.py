@@ -7,6 +7,7 @@
   5 regional 20.0 마취과의 말로 전함(+ order 20 줄 1·2, slider 20 example)
   7 regional 상황 12 skills(seed r2)       8 induction 5.3
 그대로 둠: 6 regional 9.0, 9 induction 상황 10의 문장 순서, 정할 것 3 여섯 곳.
+15.3의 앞 절은 중재자의 지적과 오너의 답(2026-12-22 「추천대로 바꾸기」, 이 세션에서 직접)으로 다시 바꿨다.
 en·chunks는 표와 RECHECK-opus-b14.md 4절의 값이다. 15.3 en과 아래의 why·오답·decoy·빈칸·order·예문은 작업 세션(Opus)이 썼고, 모두 Fable이 다시 리뷰한다.
 """
 import io, json, os
@@ -14,11 +15,12 @@ import yaml
 from _fable_lib import Doc, HERE
 
 CH = {'or-regional-spinal': [], 'or-induction-airway': []}
+EARLIER = {'15.3': 'Her breathing is struggling — could the block be too high?'}  # 이 스크립트가 처음 넣었던 값(04615208)
 
 
 def put(D, ref, old_en, fields, reason, /, **new):
     """문장 하나를 통째로 새 값으로 바꾼다. 이미 새 값이면 지나간다."""
-    x = D.s(ref); assert x['en'] in (old_en, new.get('en', old_en)), (ref, x['en'])
+    x = D.s(ref); assert x['en'] in (old_en, new.get('en', old_en), EARLIER.get(ref)), (ref, x['en'])
     for k, v in new.items():
         if x[k] != v: x[k] = v; D.n += 1
     b = x['blank']; assert b['answer'] in [o['en'] for o in b['options']] and len({o['en'] for o in b['options']}) == 4, ref
@@ -63,12 +65,12 @@ put(D, '15.0', "The block level is too high — she's struggling to breathe.", [
     why="She's struggling to breathe로 눈에 보이는 상태를 먼저 말하고, I'm worried로 원인에 대한 걱정을 이어요. 원인을 판단하는 사람은 마취과라 단정하지 않아요.",
     distractorsKo=['말하기도 힘들어하고 있어요 — 블록 레벨이 너무 높은 것 같아 걱정돼요.', '호흡하기 힘들어하고 있어요 — 혈압도 떨어지는 것 같아 걱정돼요.'])
 ex(D, 'w-struggle', '15.0', log=True)
-put(D, '15.3', 'Her breathing is struggling — the block went too high.', ['en', 'ko', 'chunks'], '15.0과 같은 원인 단정 → 증상을 말하고 원인은 마취과에 묻는 말로',
-    en='Her breathing is struggling — could the block be too high?', ko='호흡이 힘겨워요 — 블록이 너무 높은 걸까요?',
-    chunks=['Her breathing', 'is struggling', '— could the block', 'be too high', '?'],
-    why='is struggling으로 증상을 먼저 말하고, could the block be too high?로 원인은 단정하지 않고 물어요. 판단은 마취과 의사가 해요.',
+put(D, '15.3', 'Her breathing is struggling — the block went too high.', ['en', 'ko', 'chunks', 'words'], '15.0과 같은 원인 단정 → 증상을 말하고 원인은 마취과에 묻는 말로. 앞 절은 breathing에 struggle을 써서 어색해 labored로(오너 2026-12-22 「추천대로 바꾸기」); −w-struggle',
+    en='Her breathing looks labored — could the block be too high?', ko='호흡이 힘겨워 보여요 — 블록이 너무 높은 걸까요?',
+    chunks=['Her breathing', 'looks labored', '— could the block', 'be too high', '?'], words=['w-breath', 'w-block', 'w-too', 'w-high'],
+    why='looks labored로 숨을 힘들게 쉬는 모습을 본 대로 말하고, could the block be too high?로 원인은 단정하지 않고 물어요. 판단은 마취과 의사가 해요.',
     decoy='— could the monitor',
-    distractorsKo=['호흡이 힘겨워요 — 기도가 좁아진 걸까요?', '목소리가 작아졌어요 — 블록이 너무 높은 걸까요?'],
+    distractorsKo=['호흡이 힘겨워 보여요 — 기도가 좁아진 걸까요?', '목소리가 작아졌어요 — 블록이 너무 높은 걸까요?'],
     blank={'answer': 'block', 'options': [{'en': 'block'}, {'en': 'tray'}, {'en': 'lamp'}, {'en': 'cuff'}]})
 D.line(15, 1, "The block level is too high — she's struggling to breathe.", en=D.s('15.0')['en'], ko=D.s('15.0')['ko'].rstrip('.'))
 # 5 — 20.0·order 20 줄 1·2·slider 20
