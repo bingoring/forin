@@ -36,13 +36,14 @@ stage: 10-ci-reinforcement
 - [x] 계획 승인
 
 첫 PR (`ci/2-10-check`)
-- [ ] `scripts/check` 작성, 실행 권한
-- [ ] 새 worktree에서 1회, 두 worktree에서 동시 1회 실행
-- [ ] 단계마다 일부러 깨뜨려 실패하는지 확인
+- [x] `scripts/check` 작성, 실행 권한
+- [x] 새 worktree에서 1회, 두 worktree에서 동시 실행
+- [x] 단계마다 일부러 깨뜨려 실패하는지 확인
 - [ ] 독립 리뷰, 결과 검토, 중간 PR 머지
 
 둘째 PR (`ci/2-10-gate`, 오너 머지)
 - [ ] `ci.yml` 작성(`changes`·`rebase`·`secrets`·`deps-vuln`·블록 잡·`ci-ok`), 옛 워크플로 세 개 제거
+- [ ] 첫 PR에서 알게 된 것 반영: `go test -count=1`, 라우트 타입 생성이 `tsconfig.json`을 고치면 실패, 새로 생긴 sqlc 파일도 잡기(`git diff`는 추적되지 않은 파일을 보지 않는다)
 - [ ] `periodic.yml`(주간 취약점 스캔)
 - [ ] `content-verify`에 필요한 Python 의존성(PyYAML)을 버전을 고정해 설치
 - [ ] 3-1 문서 §3에 2-10을 가리키는 한 줄
@@ -104,19 +105,27 @@ stage: 10-ci-reinforcement
 | 3 | 서버 빌드 | `go build` (`cmd/` 전체) | 1초 |
 | 4 | sqlc 생성물 | `make -C server sqlc` 뒤 실행 전과 비교 | 첫 실행 18초 |
 | 5 | 계약 생성물 | `make -C server contract` 뒤 실행 전과 비교 | 4초 |
-| 6 | 모바일 의존성 | `node_modules`가 없으면 `npm ci`, 잠금 파일보다 낡았으면 실패하고 고치는 법을 알림 | 없을 때 84초 |
-| 7 | 라우트 타입 | `router.d.ts`를 지우고 `npx expo customize tsconfig.json`, 파일이 생겼는지 확인 | 2초 |
+| 6 | 모바일 의존성 | `node_modules`가 없으면 `npm ci`. 있으면 `package.json`·잠금 파일·설치된 버전을 비교하고, 다르면 고치는 법을 알리며 실패 | 없을 때 5~84초(npm 캐시에 따라) |
+| 7 | 라우트 타입 | `router.d.ts`를 지우고 `npx expo customize tsconfig.json`, 파일이 생겼고 `tsconfig.json`이 그대로인지 확인 | 2초 |
 | 8 | 모바일 타입 | `npx tsc --noEmit` | 5초 |
 | 9 | 서버 테스트 | `go test -count=1 ./...` | 16초 |
-| 10 | 모바일 테스트 | `npm test` | 36초 |
+| 10 | 모바일 테스트 | `npm test -- --maxWorkers=50%` | 10초 |
 
 규칙:
-- **R1 서비스에 기대지 않는다.** 서버 테스트는 `TEST_DATABASE_URL`을 지우고 `REDIS_URL`을 닿지 않는 주소로 두고 돌린다. 그래야 로컬 DB나 Redis가 떠 있는지에 따라 결과가 달라지지 않는다. 이때 Postgres 테스트 54개와 Redis 테스트 2개는 건너뛴다. 이 테스트는 관문이 맡는다.
+- **R1 서비스에 기대지 않는다.** 서버 테스트는 `TEST_DATABASE_URL`을 지우고 `REDIS_URL`을 닿지 않는 주소로 두고 돌린다. 그래야 로컬 DB나 Redis가 떠 있는지에 따라 결과가 달라지지 않는다. 이때 Postgres 테스트 54개와 Redis 테스트 2개는 건너뛴다. 이 테스트는 관문이 맡는다. `cmd/gencontent`의 테스트 1개는 코드에서 꺼져 있어 어디서나 건너뛴다.
 - **R2 포트를 열지 않는다.** 관문의 라우트 타입 단계는 포트 8090에 `expo start`를 띄우고 `pkill`로 끝낸다. 같은 Mac에서 둘이 돌면 서로의 프로세스를 죽인다. 그래서 여기서는 `expo customize`를 쓴다.
 - **R3 커밋하지 않은 변경에 속지 않는다.** `make sqlc-diff`는 `git diff`로 비교하므로, 생성물을 맞게 고쳤어도 커밋 전이면 실패한다. 여기서는 실행 전 파일과 비교한다. 다르면 새로 만든 파일을 남기고 실패하므로 그대로 커밋하면 된다.
 - **R4 도구 버전을 고정한다.** swag는 임시 폴더에 `v2.0.0-rc5`를 설치해 쓰고, 끝나면 지운다. 오너의 PATH에 있는 swag를 쓰거나 바꾸지 않는다.
 - **R5 `set -e`를 믿지 않는다.** 함수가 `if` 안에서 불리면 `set -e`가 꺼진다. 단계로 쓰는 함수는 실패를 직접 돌려준다.
 - **R6 테스트 캐시를 쓰지 않는다.** Go의 테스트 캐시는 모듈 밖 파일의 변화를 보지 않는다. `avatar_keys_test.go`가 읽는 `mobile/src/data/nbAvatar.ts`를 틀리게 바꿨더니 `(cached)`로 통과했고, `-count=1`을 붙이면 실패했다. 관문의 `go test`에도 `-count=1`을 붙인다.
+- **R7 부르는 쪽의 환경을 물려받지 않는다.** `GOFLAGS=-run=X`나 `MAKEFLAGS=n`이 있으면 검사가 아무 일도 하지 않고 통과한다. 이런 변수를 지우고 시작한다.
+- **R8 jest 워커를 절반으로 줄인다.** 기본값은 코어마다 하나라서 둘이 동시에 돌면 5초 제한을 넘긴다. 코어 12개에서 둘을 돌리면 기본값은 각각 7건이 실패했고, 50%에서는 실패가 없었다.
+
+**쓸 때 알 것**
+- 네트워크가 필요하다. 버전을 고정한 도구도 실행할 때마다 버전을 조회한다.
+- worktree에서 돌린다. `.claude/worktrees/`가 있는 체크아웃(메인 체크아웃)에서는 `deployConfig.test.ts`가 그 사본까지 훑다가 실패한다. 이 PR 전부터 `npm test`가 그랬다.
+- 마지막 줄 바로 앞에 검사한 커밋과, 커밋하지 않은 변경이 섞였는지를 찍는다. 검수자는 이 줄을 PR의 head와 대조한다.
+- sqlc가 더는 만들지 않는 옛 파일은 잡지 못한다. 관문의 `sqlc-diff`도 같다.
 
 **`expo customize`에 대한 실측:** 3-1 §12.2는 이 명령이 `.expo/types`를 만들지 않는다고 적었다. 지금 버전(expo CLI 56.1.16, macOS, Node 24)에서는 네 번 모두 만들었고, `expo start`가 만든 파일과 바이트까지 같았다. 이 파일이 있는 상태에서 `/review`를 `/typoo`로 바꾸면 `tsc`가 `TS2345`로 실패하는 것도 확인했다. Linux와 Node 20에서는 확인하지 않았으므로 관문은 지금의 `expo start` 방식을 그대로 옮긴다.
 
