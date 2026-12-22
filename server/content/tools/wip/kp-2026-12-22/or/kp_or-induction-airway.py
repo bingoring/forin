@@ -278,7 +278,7 @@ new_kp(19, 2, "Calling for help if he doesn't come up quickly.", 'quickly', {
     'tag': '지금 호출', 'icon': 'siren',
     'why': 'Calling for help now를 앞에 두어 기다리지 않고 부른다는 것을 먼저 알리고, in case로 미리 부르는 이유를 붙여요.',
     'decoy': 'quietly',  # base 'calm down'은 새 조각 모양과 맞지 않음 → 같은 자리(부사). 도움 호출은 그대로 남음
-    'distractorsKo': ['응급 카트도 필요할 수 있으니 지금 도움을 부를게요.', '혈압도 떨어질 수 있으니 지금 도움을 부를게요.'],
+    'distractorsKo': ['응급 카트도 필요할 수 있으니 지금 도움을 부를게요.', '심박수도 느려질 수 있으니 지금 도움을 부를게요.'],
     'blank': ('quickly', ['slowly', 'loudly', 'politely']),  # base 그대로 — 새 문장에 넣어도 틀림
 }, "Calling for help if he doesn't come up quickly → Calling for help now in case he doesn't come up quickly([사실] 급히 떨어지는 장면에서 도움 요청에 조건을 붙이지 않음; 검토 A K8); words 그대로")
 assert len(KP) == 5
