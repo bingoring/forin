@@ -330,6 +330,7 @@ jobs:
       # Lints both sides and compares, instead of --new-from-rev: that only looks at changed lines,
       # so it misses a call left unchecked when the function it calls starts returning an error.
       - name: golangci-lint, new issues only
+        id: lint
         run: |
           set -o pipefail
           name="golangci-lint-$GOLANGCI_VERSION-linux-amd64"
@@ -338,17 +339,28 @@ jobs:
           echo "$GOLANGCI_SHA256  $RUNNER_TEMP/lint.tar.gz" | sha256sum -c -
           tar -xzf "$RUNNER_TEMP/lint.tar.gz" -C "$RUNNER_TEMP"
           root=$PWD
-          # lint <checkout> <out>: "file linter message" per issue. No line numbers, they shift.
+          # lint <checkout> <out>: "file<TAB>linter: message" per issue. No line numbers, they shift.
           # Not `sort -u`: a second identical issue in the same file is a new one.
           lint() {
             (cd "$1/server" && "$RUNNER_TEMP/$name/golangci-lint" run --config "$root/.github/golangci.yml" \
               --path-mode abs --issues-exit-code 0 --show-stats=false --output.json.path stdout ./...) > "$2.json"
-            jq -er --arg root "$1/" 'if has("Issues") then .Issues[]? | "\(.Pos.Filename | ltrimstr($root)) \(.FromLinter): \(.Text)" else error("no Issues in the lint output") end' "$2.json" > "$2.raw" || [ $? -eq 4 ]
+            jq -er --arg root "$1/" 'if has("Issues") then .Issues[]? | "\(.Pos.Filename | ltrimstr($root))\t\(.FromLinter): \(.Text)" else error("no Issues in the lint output") end' "$2.json" > "$2.raw" || [ $? -eq 4 ]
             LC_ALL=C sort "$2.raw" > "$2"
           }
           lint "$RUNNER_TEMP/base" "$RUNNER_TEMP/lint-base"
           lint "$PWD" "$RUNNER_TEMP/lint-head"
-          new=$(LC_ALL=C comm -13 "$RUNNER_TEMP/lint-base" "$RUNNER_TEMP/lint-head")
+          # On code that does not compile only `typecheck` reports, so there is nothing to compare
+          # with. The PR that repairs a broken base must still be able to pass.
+          if grep -q "$(printf '\ttypecheck: ')" "$RUNNER_TEMP/lint-base" && ! grep -q "$(printf '\ttypecheck: ')" "$RUNNER_TEMP/lint-head"; then
+            echo "::warning::base의 서버 코드가 컴파일되지 않아 린트와 취약점을 비교하지 않았다"
+            echo "base=broken" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          # A moved file keeps its old issues: put them under the new path.
+          git -c core.quotePath=false diff -M --diff-filter=R --name-status 'HEAD^1' HEAD -- server > "$RUNNER_TEMP/renames"
+          awk -F'\t' -v OFS='\t' 'FILENAME == ARGV[1] { to[$2] = $3; next } { if ($1 in to) $1 = to[$1]; print }' \
+            "$RUNNER_TEMP/renames" "$RUNNER_TEMP/lint-base" | LC_ALL=C sort > "$RUNNER_TEMP/lint-base-moved"
+          new=$(LC_ALL=C comm -13 "$RUNNER_TEMP/lint-base-moved" "$RUNNER_TEMP/lint-head")
           if [ -n "$new" ]; then
             echo "$new"
             echo "::error::이 PR 때문에 새로 생긴 린트 지적이 있다"
@@ -356,6 +368,7 @@ jobs:
           fi
           echo "새로 생긴 린트 지적 없음(base $(wc -l < "$RUNNER_TEMP/lint-base")건, PR $(wc -l < "$RUNNER_TEMP/lint-head")건)"
       - name: govulncheck, newly reachable vulnerabilities only
+        if: steps.lint.outputs.base != 'broken'
         run: |
           set -o pipefail
           go install golang.org/x/vuln/cmd/govulncheck@v1.11.0

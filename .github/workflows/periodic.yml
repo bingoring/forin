@@ -70,7 +70,7 @@ jobs:
           # only the last command would decide the result.
           set +e
           (
-            set -e
+            set -eo pipefail
             echo "::error::이 단계는 자리 표시다. 전체 스위트를 적는다" # replace
             exit 1                                                     # replace
           )
