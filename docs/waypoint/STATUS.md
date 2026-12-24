@@ -17,7 +17,7 @@
 | 2-6 | 화면·플로우 | MERGED | | | | [문서](02-construction/06-screens-flows.md) |
 | 2-7 | 성장·경제·복습·이벤트 전달 | MERGED | | | | [문서](02-construction/07-growth-economy-review.md) |
 | 2-8 | 통합·E2E | MERGED | | | | [문서](02-construction/08-integration-e2e.md) |
-| 2-9 | 상황 학습 4단계 | IN_PROGRESS | 콘텐츠 | 구현: OR 묶음 15 중단, anaphylaxis 독립 리뷰·pacu 교체 도중, 재개는 오너가 정함 | 오너 할 일 | [#50](https://github.com/bingoring/forin/pull/50) · [#51](https://github.com/bingoring/forin/pull/51) · [#52](https://github.com/bingoring/forin/pull/52) · [#54](https://github.com/bingoring/forin/pull/54) · [문서](02-construction/09-lesson-four-steps.md) |
+| 2-9 | 상황 학습 4단계 | IN_PROGRESS | 콘텐츠 | 구현: OR 묶음 15 중단, 두 주제 수정·교체 끝, 독립 리뷰 도중, 재개는 오너가 정함 | 오너 할 일 | [#50](https://github.com/bingoring/forin/pull/50) · [#51](https://github.com/bingoring/forin/pull/51) · [#52](https://github.com/bingoring/forin/pull/52) · [#54](https://github.com/bingoring/forin/pull/54) · [문서](02-construction/09-lesson-four-steps.md) |
 | 2-10 | CI 보강 | MERGED | 출시 | | | [문서](02-construction/10-ci-reinforcement.md) · [#55](https://github.com/bingoring/forin/pull/55) · [#56](https://github.com/bingoring/forin/pull/56) |
 | R-1 | 독립 코드 리뷰: 맵 엔진 🔍 | MERGED | | | | [문서](0R-review/01-independent-review.md) |
 | R-2 | 독립 코드 리뷰: 런타임·성장 🔍 | MERGED | | | | [문서](0R-review/02-independent-review.md) |
