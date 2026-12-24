@@ -1,0 +1,547 @@
+# waypoint-ci: 블록=mobile,server,content,contract 단계=성장 판정=2026-12-22 근거=iOS TestFlight 내부 테스터 2명, 스토어 정식 출시 전
+#
+# The PR gate. Every check a PR must pass is a job here, and `ci-ok` is the one result to look at.
+# Plan and measurements: docs/waypoint/02-construction/10-ci-reinforcement.md §3.
+#
+# - No workflow-level paths:. A workflow that never starts reports nothing, so a docs-only PR
+#   used to have no result at all. `changes` decides which jobs run; a skipped job counts as passed.
+# - Every gate job is listed in the needs of `ci-ok`, including `changes` itself.
+# - scripts/check is not called. It is not a protected path, so a PR could drop a check from the
+#   gate by editing it. The same checks are written out below.
+# - On push to master every block job runs, whatever changed. That catches a cross-block read the
+#   `changes` patterns missed, and it is where release checks look for `ci-ok`. The jobs that
+#   compare a PR with its base (rebase, secrets, deps-vuln, server-lint) run on PRs only.
+# - secrets and deps-vuln take their ignore files from the base branch, so a PR cannot silence its
+#   own findings there. A //nolint comment does work, and is left to whoever reviews the diff.
+#
+# Replaces server.yml (server-test), contract.yml (contract-drift) and mobile.yml (mobile-test).
+# Comments elsewhere that still name those files mean the jobs here.
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  changes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      deps: ${{ steps.filter.outputs.deps }}
+      server: ${{ steps.filter.outputs.server }}
+      contract: ${{ steps.filter.outputs.contract }}
+      mobile: ${{ steps.filter.outputs.mobile }}
+      content: ${{ steps.filter.outputs.content }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
+      - name: Decide which jobs run
+        id: filter
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          # A pull_request run checks out refs/pull/N/merge: HEAD^1 = base, HEAD^2 = PR head.
+          set -o pipefail
+          changed=$(mktemp)
+          all=false
+          if [ "$EVENT" = pull_request ]; then
+            if ! git rev-parse --verify --quiet 'HEAD^2^{commit}' > /dev/null; then
+              echo "::error::HEAD가 PR 머지 커밋이 아니라서 바뀐 파일을 알 수 없다"
+              exit 1
+            fi
+            # --no-renames: a file moved out of a block must still count as a change to that block.
+            # -z: otherwise git quotes a non-ASCII name ("server/\355...") and ^server/ misses it.
+            git diff --no-renames --name-only -z 'HEAD^1' HEAD | tr '\0' '\n' > "$changed"
+            # A change to the gate itself runs everything.
+            if grep -q '^\.github/' "$changed"; then all=true; fi
+          else
+            all=true
+          fi
+          # emit <name> <ERE>: true when a changed file matches, or when everything runs.
+          # A bad pattern (grep exit 2) fails instead of reading as "nothing changed".
+          emit() {
+            rc=0
+            grep -Eq -- "$2" "$changed" || rc=$?
+            if [ "$rc" -gt 1 ]; then
+              echo "::error::emit $1 의 경로 정규식이 잘못되었다: $2"
+              exit 1
+            fi
+            if [ "$all" = true ] || [ "$rc" -eq 0 ]; then v=true; else v=false; fi
+            echo "$1=$v" >> "$GITHUB_OUTPUT"
+            echo "$1=$v"
+          }
+          # Some tests read files owned by another block, so the patterns are wider than the
+          # folders. Which test reads what: 10-ci-reinforcement.md §3.3.
+          # deps includes go.mod because that is the file osv-scanner reads, not go.sum.
+          emit deps '(^|/)(package-lock\.json|go\.mod|go\.sum|requirements[^/]*\.txt)$'
+          # avatar_keys_test.go compares the avatar keys with nbAvatar.ts.
+          emit server '^server/|^mobile/src/data/nbAvatar\.ts$'
+          emit contract '^(server|packages/contract)/'
+          # The extensions are here because deployConfig.test.ts scans every such file in the
+          # repo for a stray `eas update`. The folders hold content and design handoffs that
+          # tests read.
+          emit mobile '^(mobile|packages|server/content|server/cmd/gencontent|docs/waypoint/inputs)/|\.(mjs|cjs|js|ts|tsx|sh|ya?ml|json)$'
+          # The verifier checks icon names against NbIcon.tsx.
+          emit content '^server/(content|internal/domain/content)/|^mobile/src/components/nb/NbIcon\.tsx$'
+
+  rebase:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - name: No merge commit in the PR
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          if ! git rev-parse --verify --quiet 'HEAD^2^{commit}' > /dev/null; then
+            echo "::error::HEAD가 PR 머지 커밋이 아니라서 PR head(HEAD^2)를 찾을 수 없다"
+            exit 1
+          fi
+          if ! git rev-parse --verify --quiet "refs/remotes/origin/$BASE_REF^{commit}" > /dev/null; then
+            echo "::error::base 브랜치 origin/$BASE_REF 를 받지 못했다"
+            exit 1
+          fi
+          merges=$(git log --merges --oneline "refs/remotes/origin/$BASE_REF..HEAD^2")
+          if [ -n "$merges" ]; then
+            echo "$merges"
+            echo "::error::base를 머지하지 말고 rebase한다"
+            exit 1
+          fi
+
+  secrets:
+    # Scans the commits of this PR only. The full history has 16 known false positives, and
+    # listing them in .gitleaksignore waits for the owner (10-ci-reinforcement.md §5).
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - name: No secrets in the commits of this PR
+        run: |
+          set -o pipefail
+          log="$RUNNER_TEMP/gitleaks.log"
+          # gitleaks obeys .gitleaks.toml, .gitleaksignore and gitleaks:allow comments it finds in
+          # the checkout, and those may come from this very PR. Scan a clone without a work tree,
+          # with the base's files put next to it.
+          scan="$RUNNER_TEMP/scan.git"
+          git clone -q --bare . "$scan"
+          for f in .gitleaks.toml .gitleaksignore; do
+            if git cat-file -e "HEAD^1:$f" 2> /dev/null; then git show "HEAD^1:$f" > "$scan/$f"; fi
+          done
+          docker run --rm -v "$scan:/repo" zricethezav/gitleaks:v8.30.1 git /repo --ignore-gitleaks-allow \
+            --log-opts='HEAD^1..HEAD^2' --no-banner --no-color --redact --verbose --exit-code 1 2>&1 | tee "$log"
+          # When git fails inside gitleaks (bad range, unreadable repo) it logs ERR, scans
+          # 0 commits and still exits 0 with "no leaks found".
+          if grep -q ' ERR ' "$log" || ! grep -q 'commits scanned' "$log"; then
+            echo "::error::gitleaks가 커밋을 읽지 못했다. 찾지 못한 것이 아니라 스캔하지 못한 것이다"
+            exit 1
+          fi
+
+  deps-vuln:
+    # Blocks only vulnerabilities this PR brings in. Existing ones are reported by the weekly
+    # scan in periodic.yml, so a new advisory cannot block unrelated PRs.
+    needs: changes
+    if: github.event_name == 'pull_request' && needs.changes.outputs.deps != 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
+      - name: No new vulnerable dependency
+        run: |
+          # Scan the base (HEAD^1) and the merge result (HEAD); fail on "package id" pairs only
+          # the merge result has. osv-scanner exits 0 = none, 1 = found, 128 = no packages. This
+          # repo always has lockfiles, so 128 means they were not read, and that is an error too.
+          set -o pipefail
+          git worktree add -q --detach "$RUNNER_TEMP/base" 'HEAD^1'
+          # --config and --no-ignore: do not obey an osv-scanner.toml or .gitignore from this PR.
+          conf="$RUNNER_TEMP/osv-scanner.toml"
+          : > "$conf"
+          if git cat-file -e 'HEAD^1:osv-scanner.toml' 2> /dev/null; then git show 'HEAD^1:osv-scanner.toml' > "$conf"; fi
+          ids() {
+            jq -r '.results[]?.packages[]? | .package.name as $n | .vulnerabilities[]? | "\($n) \(.id)"' "$1" | LC_ALL=C sort -u
+          }
+          scan() {
+            code=0
+            docker run --rm -v "$1:/src" -v "$conf:/osv-scanner.toml" ghcr.io/google/osv-scanner:v2.7.1 \
+              scan source -r --no-ignore --config /osv-scanner.toml --format json /src > "$2" || code=$?
+            case $code in
+              0|1) ;;
+              *) echo "::error::osv-scanner 실패(종료 코드 $code)"; exit 1 ;;
+            esac
+            # Found something but no id is readable: the output format changed.
+            if [ "$code" -eq 1 ] && [ -z "$(ids "$2" 2>/dev/null)" ]; then
+              echo "::error::osv-scanner 가 취약점을 찾았다는데 결과에서 id를 읽지 못했다(출력 형식 확인)"
+              exit 1
+            fi
+          }
+          scan "$RUNNER_TEMP/base" "$RUNNER_TEMP/base.json"
+          scan "$PWD" "$RUNNER_TEMP/head.json"
+          ids "$RUNNER_TEMP/base.json" > "$RUNNER_TEMP/base.txt"
+          ids "$RUNNER_TEMP/head.json" > "$RUNNER_TEMP/head.txt"
+          new=$(LC_ALL=C comm -13 "$RUNNER_TEMP/base.txt" "$RUNNER_TEMP/head.txt")
+          if [ -n "$new" ]; then
+            echo "$new"
+            echo "::error::이 PR이 들여온 취약점이 있다"
+            exit 1
+          fi
+          echo "이 PR이 들여온 취약점 없음(base $(wc -l < "$RUNNER_TEMP/base.txt")건, PR $(wc -l < "$RUNNER_TEMP/head.txt")건)"
+
+  server-test:
+    needs: changes
+    if: needs.changes.outputs.server != 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    # Postgres-backed tests (adapters/postgres) skip without TEST_DATABASE_URL, and before this
+    # service they never ran in CI ("a skipped test is not a test"). The Redis tests skipped here
+    # until 2026-12 for the same reason. The step after the tests fails if either skips again.
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: forin
+          POSTGRES_PASSWORD: forin
+          POSTGRES_DB: forin_test
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U forin -d forin_test"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+      redis:
+        image: redis:7-alpine
+        ports: ['6379:6379']
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      TEST_DATABASE_URL: postgres://forin:forin@localhost:5432/forin_test?sslmode=disable
+      REDIS_URL: redis://localhost:6379/0
+    defaults:
+      run:
+        working-directory: server
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-go@v7
+        with:
+          go-version: '1.26'
+          cache-dependency-path: server/go.sum
+      # Catches sqlc-generated code drifting from db/queries + migrations (it
+      # already happened once: a migration dropped columns a query still
+      # SELECTed, and nobody re-ran `sqlc generate` to notice).
+      - name: sqlc output is current
+        run: |
+          make sqlc-diff
+          # git diff does not see untracked files: a new query file generates a new .go file.
+          new=$(git status --porcelain --untracked-files=all -- internal/adapters/postgres/sqlc)
+          if [ -n "$new" ]; then
+            echo "$new"
+            echo "::error::커밋하지 않은 sqlc 생성물이 있다. make sqlc 를 돌리고 커밋한다"
+            exit 1
+          fi
+      - run: go vet ./...
+      # The embedded runner — the same code path as prod.
+      - name: Migrate an empty database
+        run: go run ./cmd/migrate up
+        env:
+          DATABASE_URL: ${{ env.TEST_DATABASE_URL }}
+      # -count=1: Go's test cache does not track files outside the module, and
+      # avatar_keys_test.go reads mobile/src/data/nbAvatar.ts. A cached "ok" hides that drift.
+      - name: Test
+        run: |
+          out="$RUNNER_TEMP/test.json"
+          code=0
+          go test -count=1 -json -coverprofile="$RUNNER_TEMP/cover.out" ./... > "$out" || code=$?
+          # Package lines and build errors always; the log of a test only when it failed.
+          jq -rj 'select(.Action == "build-output" or (.Action == "output" and .Test == null)) | .Output' "$out"
+          if [ "$code" -ne 0 ]; then
+            jq -rjs '([.[] | select(.Action == "fail" and .Test != null) | .Package + " " + .Test]) as $failed
+              | .[] | select(.Action == "output" and .Test != null and (.Package + " " + .Test | IN($failed[]))) | .Output' "$out"
+            exit "$code"
+          fi
+      - name: No database or Redis test was skipped
+        run: |
+          out="$RUNNER_TEMP/test.json"
+          count() { jq -s --arg p "$1" --arg a "$2" '[.[] | select(.Test != null and .Action == $a and (.Package | test($p)))] | length' "$out"; }
+          bad=0
+          for pkg in postgres redis; do
+            pass=$(count "/internal/adapters/$pkg(/|\$)" pass)
+            skip=$(count "/internal/adapters/$pkg(/|\$)" skip)
+            echo "$pkg: 통과 $pass, 건너뜀 $skip"
+            # pass = 0 means the package moved and this check is looking at nothing.
+            if [ "$skip" -ne 0 ] || [ "$pass" -eq 0 ]; then bad=1; fi
+          done
+          {
+            echo "### 서버 테스트"
+            echo "- 통과 $(count . pass), 건너뜀 $(count . skip)"
+            jq -r 'select(.Action == "skip" and .Test != null) | "  - 건너뜀: \(.Package | sub(".*/server/"; "")) \(.Test)"' "$out"
+            echo "- 커버리지(표시만): $(go tool cover -func="$RUNNER_TEMP/cover.out" | tail -n 1 | awk '{print $NF}')"
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [ "$bad" -ne 0 ]; then
+            echo "::error::Postgres나 Redis 테스트가 돌지 않았다. 건너뛴 테스트는 통과한 테스트가 아니다"
+            exit 1
+          fi
+      - run: go build ./cmd/api
+
+  server-lint:
+    # New findings only: 6 files that are not gofmt-clean, 50 lint issues and the known
+    # vulnerabilities existed before this gate.
+    needs: changes
+    if: github.event_name == 'pull_request' && needs.changes.outputs.server != 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      # Same version as scripts/check.
+      GOLANGCI_VERSION: 2.16.0
+      GOLANGCI_SHA256: 9bb2f6f4a1d527a30f4dbf185efcb6435e86578f3bef62eb0a476467ca15e758
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-go@v7
+        with:
+          go-version: '1.26'
+          cache-dependency-path: server/go.sum
+      - name: gofmt on changed files
+        run: |
+          git diff --name-only -z --diff-filter=d 'HEAD^1' HEAD -- 'server/*.go' > "$RUNNER_TEMP/files"
+          if [ ! -s "$RUNNER_TEMP/files" ]; then echo "바뀐 .go 파일 없음"; exit 0; fi
+          xargs -0 gofmt -l < "$RUNNER_TEMP/files" > "$RUNNER_TEMP/unformatted"
+          if [ -s "$RUNNER_TEMP/unformatted" ]; then
+            cat "$RUNNER_TEMP/unformatted"
+            echo "::error::위 파일에 gofmt -w 를 실행한다"
+            exit 1
+          fi
+      - name: Check out the base to compare with
+        run: git worktree add -q --detach "$RUNNER_TEMP/base" 'HEAD^1'
+      # Lints both sides and compares, instead of --new-from-rev: that only looks at changed lines,
+      # so it misses a call left unchecked when the function it calls starts returning an error.
+      - name: golangci-lint, new issues only
+        id: lint
+        run: |
+          set -o pipefail
+          name="golangci-lint-$GOLANGCI_VERSION-linux-amd64"
+          curl -sSfL -o "$RUNNER_TEMP/lint.tar.gz" \
+            "https://github.com/golangci/golangci-lint/releases/download/v$GOLANGCI_VERSION/$name.tar.gz"
+          echo "$GOLANGCI_SHA256  $RUNNER_TEMP/lint.tar.gz" | sha256sum -c -
+          tar -xzf "$RUNNER_TEMP/lint.tar.gz" -C "$RUNNER_TEMP"
+          root=$PWD
+          # lint <checkout> <out>: "file<TAB>linter: message" per issue. No line numbers, they shift.
+          # Not `sort -u`: a second identical issue in the same file is a new one.
+          lint() {
+            (cd "$1/server" && "$RUNNER_TEMP/$name/golangci-lint" run --config "$root/.github/golangci.yml" \
+              --path-mode abs --issues-exit-code 0 --show-stats=false --output.json.path stdout ./...) > "$2.json"
+            jq -er --arg root "$1/" 'if has("Issues") then .Issues[]? | "\(.Pos.Filename | ltrimstr($root))\t\(.FromLinter): \(.Text)" else error("no Issues in the lint output") end' "$2.json" > "$2.raw" || [ $? -eq 4 ]
+            LC_ALL=C sort "$2.raw" > "$2"
+          }
+          lint "$RUNNER_TEMP/base" "$RUNNER_TEMP/lint-base"
+          lint "$PWD" "$RUNNER_TEMP/lint-head"
+          # On code that does not compile only `typecheck` reports, so there is nothing to compare
+          # with. The PR that repairs a broken base must still be able to pass.
+          if grep -q "$(printf '\ttypecheck: ')" "$RUNNER_TEMP/lint-base" && ! grep -q "$(printf '\ttypecheck: ')" "$RUNNER_TEMP/lint-head"; then
+            echo "::warning::base의 서버 코드가 컴파일되지 않아 린트와 취약점을 비교하지 않았다"
+            echo "base=broken" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          # A moved file keeps its old issues: put them under the new path.
+          git -c core.quotePath=false diff -M --diff-filter=R --name-status 'HEAD^1' HEAD -- server > "$RUNNER_TEMP/renames"
+          awk -F'\t' -v OFS='\t' 'FILENAME == ARGV[1] { to[$2] = $3; next } { if ($1 in to) $1 = to[$1]; print }' \
+            "$RUNNER_TEMP/renames" "$RUNNER_TEMP/lint-base" | LC_ALL=C sort > "$RUNNER_TEMP/lint-base-moved"
+          new=$(LC_ALL=C comm -13 "$RUNNER_TEMP/lint-base-moved" "$RUNNER_TEMP/lint-head")
+          if [ -n "$new" ]; then
+            echo "$new"
+            echo "::error::이 PR 때문에 새로 생긴 린트 지적이 있다"
+            exit 1
+          fi
+          echo "새로 생긴 린트 지적 없음(base $(wc -l < "$RUNNER_TEMP/lint-base")건, PR $(wc -l < "$RUNNER_TEMP/lint-head")건)"
+      - name: govulncheck, newly reachable vulnerabilities only
+        if: steps.lint.outputs.base != 'broken'
+        run: |
+          set -o pipefail
+          go install golang.org/x/vuln/cmd/govulncheck@v1.11.0
+          # Only findings whose trace reaches a function: the code really calls it.
+          ids() {
+            jq -r 'select(.finding) | .finding | select(.trace[0].function) | "\(.trace[0].module) \(.osv)"' "$1" | LC_ALL=C sort -u
+          }
+          scan() {
+            (cd "$1/server" && govulncheck -format json ./...) > "$2"
+            if [ "$(jq -r 'select(.config) | .config.scan_level' "$2")" != symbol ]; then
+              echo "::error::govulncheck 결과를 읽지 못했다(출력 형식 확인)"
+              exit 1
+            fi
+          }
+          scan "$RUNNER_TEMP/base" "$RUNNER_TEMP/base.json"
+          scan "$PWD" "$RUNNER_TEMP/head.json"
+          ids "$RUNNER_TEMP/base.json" > "$RUNNER_TEMP/base.txt"
+          ids "$RUNNER_TEMP/head.json" > "$RUNNER_TEMP/head.txt"
+          new=$(LC_ALL=C comm -13 "$RUNNER_TEMP/base.txt" "$RUNNER_TEMP/head.txt")
+          if [ -n "$new" ]; then
+            echo "$new"
+            echo "::error::이 PR 때문에 새로 닿게 된 취약점이 있다"
+            exit 1
+          fi
+          echo "새로 닿는 취약점 없음(base $(wc -l < "$RUNNER_TEMP/base.txt")건, PR $(wc -l < "$RUNNER_TEMP/head.txt")건)"
+
+  server-image:
+    # The image deploy.yml builds after the merge. Nothing is pushed.
+    needs: changes
+    if: needs.changes.outputs.server != 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: docker build server
+
+  contract-drift:
+    # Regenerate the API contract from Go and fail if the committed packages/contract files are
+    # out of sync with the server code.
+    needs: changes
+    if: needs.changes.outputs.contract != 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-go@v7
+        with:
+          go-version: '1.26'
+          cache-dependency-path: server/go.sum
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '20'
+      # Pinned to match server/Makefile — @latest let swag rc6 change the generated contract.
+      - run: go install github.com/swaggo/swag/v2/cmd/swag@v2.0.0-rc5
+      # swag --parseDependency runs `go list` over cmd/api's imports; without the modules in the
+      # cache it fails with "cannot find all dependencies" (first seen on PR #14).
+      - name: Download modules
+        working-directory: server
+        run: go mod download
+      - name: Regenerate contract
+        working-directory: server
+        run: make contract
+      - name: Fail on drift
+        run: git diff --exit-code packages/contract
+
+  mobile-test:
+    needs: changes
+    if: needs.changes.outputs.mobile != 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: mobile
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '20'
+          cache: npm
+          cache-dependency-path: mobile/package-lock.json
+
+      # `npm ci` (not install): the lockfile is the contract, and a CI run that
+      # silently resolves different versions than the developer had is not a gate.
+      - run: npm ci
+
+      # `.expo/types/router.d.ts` is what narrows expo-router's `Href` type to a
+      # literal union of real routes — without it `Href` degrades to
+      # `string | HrefObject` and a typo'd `router.push('/typoo')` type-checks
+      # clean. The directory is gitignored (`.expo/`), so the tsc step below
+      # would otherwise run without it. `expo start` never exits on its own, so
+      # this backgrounds it, polls for the file, then kills it. See
+      # 01-deployment.md §12.2 for the full trail, including a direct
+      # before/after repro of a route typo passing tsc without this file and
+      # failing with it. scripts/check uses `expo customize tsconfig.json`
+      # instead, which is confirmed only on macOS with Node 24.
+      - name: Generate typed-routes declarations (for tsc)
+        run: |
+          npx expo start --port 8090 --offline > /tmp/expo-start.log 2>&1 &
+          EXPO_PID=$!
+          FOUND=0
+          for _ in $(seq 1 30); do
+            if [ -f .expo/types/router.d.ts ]; then FOUND=1; break; fi
+            sleep 1
+          done
+          kill "$EXPO_PID" 2>/dev/null || true
+          sleep 1
+          pkill -f "expo start --port 8090" 2>/dev/null || true
+          if [ "$FOUND" != "1" ]; then
+            echo "::error::.expo/types/router.d.ts was not generated within 30s — tsc below would run without typed routes."
+            cat /tmp/expo-start.log
+            exit 1
+          fi
+      # Expo repairs tsconfig.json on the way. tsc would then pass on settings that are not in
+      # the commit.
+      - name: Expo left tsconfig.json alone
+        run: git diff --exit-code -- tsconfig.json
+
+      - name: Type-check
+        run: npx tsc --noEmit
+
+      - name: Test
+        run: |
+          npm test -- --coverage --coverageDirectory="$RUNNER_TEMP/coverage" --coverageReporters=json-summary
+          {
+            echo "### 모바일 테스트"
+            jq -r '.total | "- 커버리지(표시만): 구문 \(.statements.pct)%, 분기 \(.branches.pct)%, 함수 \(.functions.pct)%"' "$RUNNER_TEMP/coverage/coverage-summary.json"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  content-verify:
+    needs: changes
+    if: needs.changes.outputs.content != 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - run: pip install PyYAML==6.0.3
+      # The verifier first proves it still catches its own broken samples.
+      - run: python3 server/content/tools/verify_lesson_content.py --selftest
+      - run: python3 server/content/tools/verify_lesson_content.py
+
+  ci-ok:
+    name: ci-ok
+    if: always()
+    needs:
+      - changes
+      - rebase
+      - secrets
+      - deps-vuln
+      - server-test
+      - server-lint
+      - server-image
+      - contract-drift
+      - mobile-test
+      - content-verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Every gate job passed or was skipped
+        env:
+          NEEDS: ${{ toJSON(needs) }}
+        run: |
+          # Judged here, not in an if: expression. success and skipped pass; failure and
+          # cancelled do not.
+          printf '%s\n' "$NEEDS" | jq -r 'to_entries[] | "\(.key): \(.value.result)"'
+          if [ "$(printf '%s\n' "$NEEDS" | jq 'length')" -eq 0 ]; then
+            echo "::error::needs 가 비어 있다"
+            exit 1
+          fi
+          bad=$(printf '%s\n' "$NEEDS" | jq -r 'to_entries[] | select(.value.result != "success" and .value.result != "skipped") | .key' | tr '\n' ' ')
+          if [ -n "$bad" ]; then
+            echo "::error::통과하지 못한 관문 잡: $bad"
+            exit 1
+          fi

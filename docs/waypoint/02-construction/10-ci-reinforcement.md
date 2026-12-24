@@ -8,13 +8,15 @@ stage: 10-ci-reinforcement
 
 ## 검토 요약
 
-- **중간 PR이다.** 스테이지의 첫 PR(#55)만 검토한다. 관문 워크플로와 `ci-ok`는 둘째 PR에서 만들고, 그 PR은 오너가 머지한다.
-- 이번 결과: 로컬 검사 명령 `scripts/check` 추가(서버·생성물·모바일 10단계), 스테이지 문서(계획과 테스트 기록) 추가
-- 테스트: `scripts/check` → 10단계 통과. 스크립트의 마지막 커밋은 `2e29ddb4`이고 그 뒤 커밋은 문서만 바꿨다. 일부러 깨뜨린 17건은 모두 맞는 단계에서 실패했고, 두 worktree에서 동시에 돌려도 통과했다(§7).
-- 독립 리뷰: 결함 19건 가운데 수정 14건, 반박 5건. 남은 CRITICAL·HIGH는 없다.
-- **정해야 할 것:** 없다. 이 PR을 머지해도 되는지만 판단하면 된다. `server/**`와 `.github/**`를 바꾸지 않아 머지해도 배포가 돌지 않는다.
-- **알아 둘 것:** 이 PR에는 CI 검사가 보고되지 않는다(옛 경로 필터 밖). `scripts/check`는 worktree에서 돌려야 하며, `.claude/worktrees/`가 있는 메인 체크아웃에서는 기존 테스트 때문에 실패한다(사본으로 재현, §2 「쓸 때 알 것」).
-- 근거: §2(단계와 규칙), §7(테스트 기록), 「독립 리뷰」, [DECISIONS](../DECISIONS.md) 2026-12-22
+- 스테이지의 마지막 PR(#56)이다. 머지하면 모든 PR에 `ci-ok`가 보고된다.
+- 이번 결과: 관문 워크플로 `ci.yml`과 집계 잡 `ci-ok` 추가, 옛 `server.yml`·`contract.yml`·`mobile.yml`의 검사를 모두 옮기고 삭제, 주간 취약점 스캔 `periodic.yml`과 린트 설정 `.github/golangci.yml` 추가, `scripts/check`에 「서버 린트」 추가, 옛 이름을 가리키던 계약 README와 3-1 문서 §3 수정
+- 테스트: `scripts/check` → 11단계 통과. PR의 CI는 잡 11개가 모두 통과했고(중앙값 206초, 최대 217초), 일부러 깨뜨린 커밋 두 개에서는 `ci-ok`가 실패했다(§8).
+- 독립 리뷰(이 PR, 「둘째 PR」 표): 마지막 3회차는 결함 1건 가운데 수정 1건, 반박 0건. 세 회차 누계는 13건 가운데 수정 12건, 반박 1건이다. CRITICAL·HIGH는 없었다.
+- **정해야 할 것:** 이 PR을 머지할지. `server/**`를 바꾸지 않아 머지해도 배포가 돌지 않는다.
+- **골라도 되는 것:** `ci-ok`를 master의 필수 검사로 거는 레포 설정. 추천은 지금은 걸지 않는 것이다. STATUS를 master에 바로 push하는 흐름이 막힐 수 있다.
+- **확인할 가정:** 린트는 PR이 고친 줄이 아니라 base와의 차이로 판정한다. PR이 더한 취약점·비밀 정보 무시 설정은 그 PR에서는 효력이 없다. master의 서버 코드가 컴파일되지 않는 동안 그것을 고치는 PR은 린트와 Go 취약점 비교를 건너뛰므로, 그 PR에 섞인 새 지적은 통과한다(§3.5).
+- **머지 뒤:** 열려 있는 PR #54는 rebase해서 push해야 `ci-ok`가 붙는다. 첫 주간 스캔은 이미 알려진 취약점 때문에 이슈를 하나 연다.
+- 근거: §3.2(옛 검사 대조표), §3.5(계획과 달라진 것), §8(테스트 기록과 확인하지 않은 것), 「독립 리뷰」의 둘째 PR
 
 ## 목적
 
@@ -41,19 +43,22 @@ stage: 10-ci-reinforcement
 - [x] 단계마다 일부러 깨뜨려 실패하는지 확인
 - [x] 독립 리뷰
 - [x] 결과 검토(2026-12-24 오너 승인)
-- [ ] 중간 PR 머지
+- [x] 중간 PR 머지(2026-12-24, `36b33175`)
 
 둘째 PR (`ci/2-10-gate`, 오너 머지)
-- [ ] `ci.yml` 작성(`changes`·`rebase`·`secrets`·`deps-vuln`·블록 잡·`ci-ok`), 옛 워크플로 세 개 제거
-- [ ] 첫 PR에서 알게 된 것 반영: `go test -count=1`, 라우트 타입 생성이 `tsconfig.json`을 고치면 실패, 새로 생긴 sqlc 파일도 잡기(`git diff`는 추적되지 않은 파일을 보지 않는다)
-- [ ] `periodic.yml`(주간 취약점 스캔)
-- [ ] `content-verify`에 필요한 Python 의존성(PyYAML)을 버전을 고정해 설치
-- [ ] 3-1 문서 §3에 2-10을 가리키는 한 줄
-- [ ] `scripts/check`에 golangci-lint 단계 추가
-- [ ] actionlint, 경로 판정과 `ci-ok` 판정의 로컬 시험, PR에서 실패·성공 확인
-- [ ] 시간 예산 측정
-- [ ] PR 브랜치에 base merge 커밋 없음
-- [ ] 독립 리뷰, 결과 검토, 오너 머지
+- [x] `ci.yml` 작성(`changes`·`rebase`·`secrets`·`deps-vuln`·블록 잡·`ci-ok`), 옛 워크플로 세 개 제거
+- [x] 옛 검사를 하나씩 대조(§3.2)
+- [x] 첫 PR에서 알게 된 것 반영: `go test -count=1`, 라우트 타입 생성이 `tsconfig.json`을 고치면 실패, 새로 생긴 sqlc 파일도 잡기(`git diff`는 추적되지 않은 파일을 보지 않는다)
+- [x] `periodic.yml`(주간 취약점 스캔)
+- [x] `content-verify`에 필요한 Python 의존성(PyYAML)을 버전을 고정해 설치
+- [x] 3-1 문서 §3에 2-10을 가리키는 한 줄
+- [x] `scripts/check`에 golangci-lint 단계 추가
+- [x] actionlint, 경로 판정과 `ci-ok` 판정의 로컬 시험, PR에서 실패·성공 확인
+- [x] 시간 예산 측정
+- [x] PR 브랜치에 base merge 커밋 없음
+- [x] 독립 리뷰
+- [x] 결과 검토(2026-12-24 오너 승인)
+- [ ] 머지(머지한 뒤에만 참이 되는 항목이라 여기서는 비워 둔다. 머지 여부는 중재자가 STATUS로 관리한다)
 
 ## AI 제안 (AI Proposal)
 
@@ -113,6 +118,8 @@ stage: 10-ci-reinforcement
 | 9 | 서버 테스트 | `go test -count=1 ./...` | 16초 |
 | 10 | 모바일 테스트 | `npm test -- --maxWorkers=50%` | 10초 |
 
+둘째 PR에서 「서버 vet」 다음에 「서버 린트」(golangci-lint, 이 브랜치가 바꾼 줄의 지적만)를 더해 지금은 11단계다. 첫 실행 7초, 그 뒤 2초다.
+
 규칙:
 - **R1 서비스에 기대지 않는다.** 서버 테스트는 `TEST_DATABASE_URL`을 지우고 `REDIS_URL`을 닿지 않는 주소로 두고 돌린다. 그래야 로컬 DB나 Redis가 떠 있는지에 따라 결과가 달라지지 않는다. 이때 Postgres 테스트 54개와 Redis 테스트 2개는 건너뛴다. 이 테스트는 관문이 맡는다. `cmd/gencontent`의 테스트 1개는 코드에서 꺼져 있어 어디서나 건너뛴다.
 - **R2 포트를 열지 않는다.** 관문의 라우트 타입 단계는 포트 8090에 `expo start`를 띄우고 `pkill`로 끝낸다. 같은 Mac에서 둘이 돌면 서로의 프로세스를 죽인다. 그래서 여기서는 `expo customize`를 쓴다.
@@ -140,7 +147,7 @@ stage: 10-ci-reinforcement
 
 #### 3.1 잡 구성
 
-`.github/workflows/ci.yml`을 템플릿으로 만들고 `server.yml`·`contract.yml`·`mobile.yml`을 지운다. 트리거는 `pull_request`와 master `push`이고 `paths:`를 쓰지 않는다. push 실행은 모든 블록 잡을 돌린다.
+`.github/workflows/ci.yml`을 템플릿으로 만들고 `server.yml`·`contract.yml`·`mobile.yml`을 지운다. 트리거는 `pull_request`와 master `push`이고 `paths:`를 쓰지 않는다. push 실행은 모든 블록 잡을 돌린다. PR과 base를 비교하는 잡(`rebase`·`secrets`·`deps-vuln`·`server-lint`)은 비교할 대상이 있는 PR에서만 돈다.
 
 | 잡 | 하는 일 | 도는 때 |
 |---|---|---|
@@ -164,18 +171,37 @@ stage: 10-ci-reinforcement
 
 #### 3.2 옮기는 검사
 
-| 지금 | 옮긴 곳 | 바뀌는 것 |
-|---|---|---|
-| `server.yml` `make sqlc-diff` | `server-test` | 없음 |
-| `server.yml` `go vet ./...` | `server-test` | 없음 |
-| `server.yml` 빈 DB에 `cmd/migrate up` | `server-test` | 없음 |
-| `server.yml` `go test ./...`(Postgres 16) | `server-test` | Redis 추가, 커버리지와 건너뜀 확인 추가 |
-| `server.yml` `go build ./cmd/api` | `server-test` | 없음 |
-| `contract.yml` 계약 재생성과 `git diff` | `contract-drift` | 없음 |
-| `mobile.yml` `npm ci`, 라우트 타입 생성, `tsc`, `npm test` | `mobile-test` | 커버리지 추가 |
-| 세 워크플로의 master push 실행 | `ci.yml`의 push 실행 | 경로와 상관없이 모두 돈다 |
+옛 워크플로 세 개의 단계를 하나씩 `ci.yml`과 대조했다(2026-12-24). 「같음」은 명령, 작업 폴더, 환경변수가 글자까지 같다는 뜻이고 스크립트로 비교했다.
 
-관문에서 머지 뒤나 야간으로 내리는 검사는 없다.
+| 옛 워크플로의 단계 | 옮긴 잡 | 대조 |
+|---|---|---|
+| `server.yml` Postgres 16 서비스, `TEST_DATABASE_URL` | `server-test` | 같음. Redis 7 서비스와 `REDIS_URL`을 더함 |
+| `server.yml` `make sqlc-diff` | `server-test` | 같음. 커밋하지 않은 새 생성 파일도 잡는 확인을 더함 |
+| `server.yml` `go vet ./...` | `server-test` | 같음 |
+| `server.yml` 빈 DB에 `go run ./cmd/migrate up` | `server-test` | 같음 |
+| `server.yml` `go test ./...` | `server-test` | `-count=1 -json -coverprofile`을 더함. 도는 패키지는 옛 실행과 같은 30개다. Postgres·Redis 테스트가 건너뛰어지면 실패한다 |
+| `server.yml` `go build ./cmd/api` | `server-test` | 같음 |
+| `contract.yml` swag `v2.0.0-rc5` 설치, `go mod download`, `make contract`, `git diff --exit-code packages/contract` | `contract-drift` | 네 단계 모두 같음 |
+| `mobile.yml` `npm ci` | `mobile-test` | 같음 |
+| `mobile.yml` `expo start`로 라우트 타입 생성 | `mobile-test` | 반복 변수의 이름만 다름(actionlint 지적). `tsconfig.json`이 바뀌면 실패하는 확인을 더함 |
+| `mobile.yml` `npx tsc --noEmit` | `mobile-test` | 같음 |
+| `mobile.yml` `npm test` | `mobile-test` | 커버리지 옵션을 더함. 옛 실행과 같은 177개 파일, 1364건이 통과한다 |
+| 세 워크플로의 PR 트리거(`paths:`) | `changes`의 경로 판정 | 옛 경로를 모두 포함하고 더 넓다(§3.3) |
+| 세 워크플로의 master push 트리거(`paths:`) | `ci.yml`의 push 실행 | 경로와 상관없이 모든 블록 잡이 돈다 |
+| 액션 `checkout@v4`, `setup-go@v5`, `setup-node@v4` | 모든 잡 | `checkout` v7.0.1(SHA 고정), `setup-go@v7`, `setup-node@v7`. 입력 값(Go 1.26, Node 20, 캐시 경로)은 같음 |
+
+빠지거나 약해진 검사는 없다. 관문에서 머지 뒤나 야간으로 내리는 검사도 없다.
+
+**옛 이름을 가리키는 곳**
+
+| 곳 | 처리 |
+|---|---|
+| `scripts/check` 주석, `packages/contract/README.md` | 이 PR에서 `ci.yml`로 고침 |
+| 3-1 문서 §3 | 이 문서를 가리키는 한 줄을 덧붙임. 나머지 본문은 그때의 기록이라 둠 |
+| `build.yml`(127·150행), `ota.yml`(120·124·146행), `deploy.yml`(24행), `server/Makefile`(44행)의 주석 | 두기로 함(§3.4). 옮긴 곳은 `ci.yml` 머리 주석에 적음 |
+| `DECISIONS.md`, `HISTORY.md`, `docs/superpowers/plans/`, 2-2 문서, `pronunciation/` | 과거 기록이라 둠 |
+
+이 이름으로 워크플로를 부르거나 결과를 기다리는 코드는 없다. 모두 주석이나 문서다. 브랜치 보호와 룰셋도 없어서 옛 잡 이름을 필수 검사로 거는 곳도 없다.
 
 #### 3.3 경로 판정
 
@@ -184,13 +210,15 @@ stage: 10-ci-reinforcement
 | 읽는 테스트 | 읽는 것 | 옛 필터에 있었나 |
 |---|---|---|
 | 서버 `avatar_keys_test.go` | `mobile/src/data/nbAvatar.ts` | 없음 |
-| 모바일 `contentIcons.test.ts` | `server/content/`, `server/cmd/gencontent/main.go` | `main.go`는 없음 |
+| 모바일 `contentIcons.test.ts` | `server/content/`(검사기 포함), `server/cmd/gencontent/main.go` | `main.go`는 없음 |
+| 모바일 `campus.test.ts` | `server/content/nurse/scenarios/` | 있음 |
 | 모바일 `ficons.test.ts`, `nbMotion.test.tsx` | `docs/waypoint/inputs/`의 핸드오프 v25·v46·v49 | 없음 |
 | 콘텐츠 검사기 `verify_lesson_content.py` | `mobile/src/components/nb/NbIcon.tsx` | CI에서 돌지 않았음 |
 | 모바일 `deployConfig.test.ts` | 레포 전체의 `.js`·`.ts`·`.sh`·`.yml`·`.json` 등과 `build.yml` | 없음 |
 
 | 출력 | 정규식 |
 |---|---|
+| `deps` | `(^\|/)(package-lock\.json\|go\.mod\|go\.sum\|requirements[^/]*\.txt)$` |
 | `server` | `^server/\|^mobile/src/data/nbAvatar\.ts$` |
 | `contract` | `^(server\|packages/contract)/` |
 | `mobile` | `^(mobile\|packages\|server/content\|server/cmd/gencontent\|docs/waypoint/inputs)/\|\.(mjs\|cjs\|js\|ts\|tsx\|sh\|ya?ml\|json)$` |
@@ -204,6 +232,20 @@ stage: 10-ci-reinforcement
 - 머지할 때 열려 있는 PR은 옛 검사만 보고된 상태다. rebase해서 push하면 `ci-ok`가 붙는다.
 - `deploy.yml`·`ota.yml`·`build.yml`과 `server/Makefile`의 주석이 지워진 파일 이름을 가리킨 채 남는다. `deploy.yml`과 `server/**`는 고치면 staging 배포가 돌므로 이번에는 두고, 다음에 그 파일을 고칠 때 함께 바꾼다. 옮긴 곳은 `ci.yml` 머리 주석에 적는다.
 - 3-1 문서 §3의 「PR 게이트(경로 필터 유지)」가 낡게 되므로, 둘째 PR에서 이 문서를 가리키는 한 줄을 그 절에 덧붙인다.
+
+#### 3.5 계획과 달라진 것
+
+검사의 범위나 기준을 줄인 것은 없다.
+
+| 계획 | 구현 | 이유 |
+|---|---|---|
+| golangci-lint는 새 지적만 막는다(방법은 정하지 않음) | base와 PR을 각각 전체 린트해 비교한다 | `--new-from-rev`는 바뀐 줄만 본다. 함수가 오류를 돌려주게 바뀌었는데 호출부를 고치지 않은 경우를 놓친다. git이 이름 변경으로 판정한 파일의 기존 지적은 새 경로로 바꿔 비교한다. 파일을 나누거나 절반 넘게 고치며 옮기면 기존 지적도 새것으로 보여 막힌다. `scripts/check`는 빠른 쪽(바뀐 줄)을 쓴다 |
+| 정하지 않음 | base의 서버 코드가 컴파일되지 않고 PR은 컴파일되면, 린트와 취약점 비교를 건너뛰고 경고를 남긴다 | 비교할 기준이 없다. 막으면 깨진 master를 고치는 PR이 통과할 수 없다. 컴파일과 테스트는 `server-test`가 그대로 확인한다 |
+| 템플릿의 `secrets` 잡을 그대로 쓴다 | 로그에 오류가 있거나 스캔한 커밋 수가 없으면 실패한다 | gitleaks는 git 오류가 나도 `no leaks found`와 종료 코드 0으로 끝난다 |
+| 같음 | 억제 설정(`.gitleaks.toml`, `.gitleaksignore`, `osv-scanner.toml`)은 base에 있는 것만 따르고, 인라인 `gitleaks:allow`는 무시한다 | PR이 자기 지적을 스스로 끌 수 있었다 |
+| 템플릿은 osv-scanner의 128(읽을 파일 없음)을 통과로 본다 | 실패로 본다 | 이 레포에는 잠금 파일이 늘 있으므로 128은 읽지 못했다는 뜻이다 |
+| `deps-vuln`은 잠금 파일이 바뀌면 돈다 | `go.mod`가 바뀌어도 돈다 | osv-scanner는 `go.mod`를 읽는다 |
+| 템플릿의 야간 잡은 `continue-on-error`를 쓴다 | 종료 코드를 받아 적는다. 꺼져 있다 | 이 레포에서는 `continue-on-error`를 쓰지 않는다 |
 
 ### 4. 표준과의 차이 가운데 이번에 넣지 않는 것
 
@@ -295,6 +337,50 @@ golangci-lint 지적 50건과 gofmt가 필요한 파일 6개는 그대로 둔다
 
 확인하지 않은 것: Linux, 셋 이상 동시 실행, 부하가 큰 상태(1분 평균 13 초과)에서 고친 스크립트의 동시 실행.
 
+### 8. 둘째 PR의 테스트 기록 (2026-12-24)
+
+이 절과 「독립 리뷰」, 「진행 기록」의 커밋 번호는 머지 준비에서 rebase하기 전의 것이다. rebase한 뒤에는 커밋 제목으로 찾는다. CI 실행 링크는 그대로 열린다.
+
+**실제 CI 실행.** `.github/`가 바뀌어 모든 잡이 돌았다.
+
+| 커밋 | 결과 | 실패한 잡과 단계 |
+|---|---|---|
+| `bb409159` | [성공](https://github.com/bingoring/forin/actions/runs/51516149746) | 없음 |
+| `22c58401`(일부러 깨뜨림, 없앰) | [실패](https://github.com/bingoring/forin/actions/runs/51517176517) | `server-test`(서버 아바타 키), `server-lint`(gofmt), `contract-drift`(핸들러 주석), `mobile-test`(라우트 오타를 `tsc`가 잡음), `ci-ok` |
+| `59478901`(일부러 깨뜨림, 없앰) | [실패](https://github.com/bingoring/forin/actions/runs/51517815477) | `content-verify`(은행에 없는 단어), `rebase`(PR 안의 머지 커밋), `ci-ok` |
+| `bb409159`(깨진 커밋을 없앤 뒤) | [성공](https://github.com/bingoring/forin/actions/runs/51518448202) | 없음 |
+| `0a750345`(독립 리뷰 반영) | [성공](https://github.com/bingoring/forin/actions/runs/51521280337) | 없음 |
+| `7ba770fd`(리뷰 2회차 반영, 코드의 마지막 상태) | [성공](https://github.com/bingoring/forin/actions/runs/51523597321) | 없음 |
+
+깨진 커밋은 이 작업 브랜치에서만 `--force-with-lease`로 없앴다.
+
+`7ba770fd` 실행의 로그에서 잡마다 실제로 처리한 양을 확인했다: Postgres 테스트 통과 64·건너뜀 0, Redis 통과 4·건너뜀 0, 모바일 177개 파일 1364건 통과, 콘텐츠 29개 부서 위반 0, gitleaks 커밋 7개, 의존성 취약점 base 120건·PR 120건, 린트 지적 base 50건·PR 50건, 도달 가능한 Go 취약점 base 5건·PR 5건. 로컬에서 같은 스크립트를 Postgres·Redis와 함께 돌리면 서버 전체에서 통과 710, 건너뜀 1이다. 건너뛴 하나는 코드에서 꺼 둔 `cmd/gencontent`의 테스트다.
+
+**시간 예산:** `7ba770fd`까지 끝난 7회의 중앙값 206초, 최댓값 217초다(목표 600초, 상한 900초). 모든 잡이 돈 실행이므로 보통 PR은 이보다 짧다. 10회가 쌓이면 다시 잰다.
+
+**로컬에서 `ci.yml`의 스크립트를 꺼내 돌린 시험.** 실제 CI에서 실패를 보지 않은 단계는 여기에서 실패를 확인했다. CI와 같이 `bash -e`로 돌렸고, golangci-lint만 같은 버전의 macOS용 실행 파일을 썼다.
+
+| 대상 | 확인한 것 | 결과 |
+|---|---|---|
+| `changes` | 문서만, STATUS만, 콘텐츠만, `nbAvatar.ts`만, `NbIcon.tsx`만, 핸드오프만, `go.mod`, 파일 이동, 한글 파일 이름, push, 머지 커밋이 아닌 체크아웃 | 기대한 잡만 켜짐. 한글 이름은 처음에 놓쳐서 고침 |
+| `ci-ok` | `success`, `skipped`, `failure`, `cancelled`, 빈 목록, 모르는 값, JSON 아님, `changes`가 실패해 나머지가 건너뛰어짐 | 앞의 둘만 통과 |
+| `secrets` | 키가 든 커밋, git 오류, PR이 더한 `.gitleaks.toml`·`.gitleaksignore`·인라인 허용 | 모두 실패. base에 있던 설정은 따름 |
+| `deps-vuln` | 취약한 의존성 추가, 같은 PR에 무시 설정이나 `.gitignore` 추가, 스캐너 오류, 잠금 파일을 읽지 못함 | 모두 실패. 원래 있던 취약점은 통과 |
+| `server-test` | DB 없음, Redis 없음, 커밋하지 않은 sqlc 파일, 실패한 테스트, 빌드 오류 | 모두 실패하고 원인이 출력에 보임 |
+| `server-lint` | 포맷, 버린 오류값, 오류를 돌려주게 바뀐 함수의 옛 호출부, 안 쓰게 된 함수, 컴파일 오류, 린터 오류, 취약한 `x/text` 호출, 이름을 바꾼 파일에 더한 새 지적 | 모두 실패. 원래 있던 지적의 줄만 밀리거나, 파일 이름만 바뀌거나, 깨진 base를 고치는 PR이면 통과 |
+| `periodic.yml` | 이 레포 스캔, 읽을 파일 없음, 야간 자리 표시, 이슈가 있을 때와 없을 때(`gh`는 가짜로 대신함), 목록 조회 실패 | 기대대로 |
+
+**정적 검사와 `scripts/check`**
+- `actionlint`: `ci.yml` 지적 없음. `periodic.yml`은 일부러 꺼 둔 야간 잡의 `if: false` 하나다. `continue-on-error`는 한 곳도 없다. `shellcheck scripts/check` 지적 없음
+- `scripts/check`(`7ba770fd`): `scripts/check: 11단계 통과`. 스크립트의 마지막 커밋은 `0a750345`다
+- 깨뜨린 시험: §7의 17건에 린트 2건(새 파일의 버린 오류값, 고친 파일의 안 쓰는 함수)을 더한 19건이 모두 맞는 단계에서 실패
+
+**확인하지 않은 것**
+- 건너뛴 잡이 있는 상태에서 `ci-ok`가 통과하는 것을 실제 GitHub에서는 보지 못했다. 이 PR은 `.github/`를 바꿔 늘 모든 잡이 돌기 때문이고, 스크립트로만 확인했다. 머지 직후의 master push 실행에서 PR 전용 잡 네 개가 건너뛰어지므로 거기서 처음 확인된다.
+- 린트의 이름 변경 처리와 깨진 base 처리는 로컬에서만 돌렸다(macOS용 golangci-lint). 경로를 바꾸는 `awk`만 Ubuntu 컨테이너에서 확인했다.
+- master push 실행과 주간 스캔은 머지한 뒤에야 돈다. 주간 스캔이 실제로 이슈를 여는 것도 확인하지 않았다.
+- 포크에서 온 PR은 시험하지 않았다. 쓰는 비밀값이 없고 권한은 읽기뿐이다.
+
 ## 독립 리뷰
 
 | 회차(head) | # | 심각도 | 지적 | 처리(수정·반박) | 근거·커밋 |
@@ -320,6 +406,28 @@ golangci-lint 지적 50건과 gofmt가 필요한 파일 6개는 그대로 둔다
 | 3 | 19 | NIT | 복원이 실패하면 사본의 위치를 알리지 않음 | 수정 | 위치를 출력. `2e29ddb4` |
 
 리뷰어는 서브에이전트(Sonnet)이고 세 회차 모두 같은 리뷰어다. 3회차 판정은 「머지 가능」이다. 3회차 뒤의 변경(`2e29ddb4`)은 18·19번 수정뿐이고, 리뷰어가 다시 보지는 않았다. 리뷰와 별도로 작성자가 찾아 고친 것이 하나 있다: 잘린 사본으로 `tsconfig.json`을 덮어쓸 수 있던 문제(`d6a1dbf9`).
+
+### 둘째 PR
+
+회차 번호와 지적 번호는 이 PR에서 새로 센다.
+
+| 회차(head) | # | 심각도 | 지적 | 처리(수정·반박) | 근거·커밋 |
+|-----------|---|--------|------|----------------|-----------|
+| 1 (`bb409159`) | 1 | MEDIUM | golangci-lint가 바뀌지 않은 줄에 새로 생긴 지적을 놓침 | 수정 | base와 PR을 각각 린트해 비교. 재현한 두 경우가 이제 실패한다. `0a750345`. `scripts/check`는 바뀐 줄만 보고, 그 차이를 주석에 적음 |
+| 1 | 2 | MEDIUM | PR이 더한 억제 설정으로 `secrets`와 `deps-vuln`이 통과 | 수정 | base에 있는 설정만 따름. `0a750345` |
+| 1 | 3 | LOW | osv-scanner의 128을 「취약점 없음」으로 읽음 | 수정 | 실패로 바꾸고 `--no-ignore`를 붙임. `0a750345` |
+| 1 | 4 | LOW | 야간 자리 표시를 안내대로 채우면 가운데 명령의 실패를 놓침 | 수정 | `if` 밖의 하위 셸에서 돌리고 종료 코드를 받음. `0a750345` |
+| 1 | 5 | LOW | 「push에서는 모든 블록 잡이 돈다」가 사실과 다름 | 수정 | PR 전용 잡을 주석과 §3.1에 적음. `0a750345` |
+| 1 | 6 | NIT | `periodic.yml`의 「초록으로 끝난다」가 정확하지 않고, 이슈 목록 조회가 실패하면 중복 이슈를 엶 | 수정 | 주석을 고치고 `pipefail`을 켬. `0a750345` |
+| 1 | 7 | NIT | 문서 §2의 단계 수와 §3.3의 표가 낡음 | 수정 | §2와 §3.3 |
+| 1 | 8 | NIT | PR의 base를 바꾸면 다시 돌지 않아 옛 base의 `ci-ok`가 남음 | 반박 | 이 레포의 PR base는 늘 master다. `edited`를 받으면 제목과 본문을 고칠 때마다 도는 실행이 취소되고 처음부터 다시 돈다 |
+| 2 (`174d2d62`) | 9 | MEDIUM | 파일을 옮기기만 해도 원래 있던 린트 지적이 새것으로 보여 실패 | 수정 | base의 경로를 새 경로로 바꿔 비교. 시험 추가. `b06cf65a` |
+| 2 | 10 | LOW | base가 컴파일되지 않으면 고치는 PR도 실패 | 수정 | 이 경우에는 비교하지 않고 경고. 시험 추가. `b06cf65a` |
+| 2 | 11 | NIT | 야간 자리 표시에 `pipefail`이 없음 | 수정 | `b06cf65a` |
+| 2 | 12 | NIT | §8의 `server-lint` 행에 9·10번의 한계가 빠짐 | 수정 | 고쳤으므로 시험 결과로 적음 |
+| 3 (`7ba770fd`) | 13 | NIT | 옮긴 파일의 면제는 git이 이름 변경으로 판정한 경우뿐인데 §3.5의 표현이 넓음 | 수정 | §3.5의 표현을 좁히고 한계를 적음 |
+
+리뷰어는 서브에이전트(Sonnet)이고 세 회차 모두 같은 리뷰어다. 3회차 판정은 「머지 가능」이다. 3회차 뒤에는 이 문서만 바꿨다.
 
 ## 검토 게이트 (Human Gate)
 
@@ -348,9 +456,25 @@ golangci-lint 지적 50건과 gofmt가 필요한 파일 6개는 그대로 둔다
 | 첫 PR의 결과(head `a717b38a`) | 「승인·머지」 |
 | 검수에서 나온 「표와 요약의 수가 다름」 | 검토 요약의 19·14·5건은 세 회차의 합계다. 마지막 회차만 세면 지적 2건, 수정 2건이다. |
 
+#### 결과 승인: 스테이지 전체 (2026-12-24, 오너)
+
+둘째 PR(#56)이 이 스테이지의 마지막 PR이므로 스테이지 전체의 결과 승인이다. 중재자가 오너의 답을 전했다.
+
+| # | 답변 |
+|---|------|
+| 둘째 PR의 결과(head `d16b6059`) | 「승인·머지」 |
+| `ci-ok`를 master의 필수 검사로 거는 레포 설정(골라도 되는 것) | 따로 답하지 않았다. 추천대로 지금은 걸지 않는 상태로 둔다. |
+| 오너 질문: 전체 이력 스캔(§5 ①), `release-guard` 연결(§5 ②), `deployConfig` 테스트의 `.claude` 제외(§2 「쓸 때 알 것」) | 답이 없어 STATUS 「오너 할 일」에 그대로 남는다. 답이 오기 전에는 지금 동작을 유지한다. |
+
 ## 다음 단계
 
-첫 PR(#55)이 머지된 뒤 둘째 PR(`ci/2-10-gate`)을 시작할지는 오너가 정한다. 자동 진행은 2026-12-22 22:00에 끝났다.
+둘째 PR(#56, `ci/2-10-gate`)이 머지되면 이 스테이지가 끝난다. 결과는 승인됐고, 머지와 STATUS 정리는 중재자가 한다. 이 문서에 머지 뒤 따로 더할 것은 없다.
+
+머지한 뒤에 할 일:
+- 열려 있는 PR(지금은 #54)은 rebase해서 push한다. 그래야 `ci-ok`가 붙는다.
+- master의 첫 push 실행에서 `ci-ok`가 통과하는지 본다. 이때 PR 전용 잡 네 개는 건너뛰어진다.
+- 그 뒤로는 STATUS만 고친 push에도 master에서 모든 블록 잡이 돈다(3~4분). 이 실행이 실패하면 자동 진행은 새 머지를 멈춘다.
+- 첫 주간 스캔(월요일 12:17 KST)이 알려진 취약점 때문에 이슈를 하나 연다. 정상이다.
 
 ## 진행 기록
 
@@ -362,3 +486,10 @@ golangci-lint 지적 50건과 gofmt가 필요한 파일 6개는 그대로 둔다
 - 2026-12-22 독립 리뷰의 지적을 고치고 시험을 다시 돌림 (2e29ddb4) / 다음: 첫 PR의 결과 검토
 - 2026-12-22 중간 PR #55가 합치는 것: 로컬 검사 명령 `scripts/check`와 이 스테이지 문서. 관문 워크플로와 `ci-ok`는 들어 있지 않다. 둘째 PR은 `ci/2-10-gate`에서 한다.
 - 2026-12-24 첫 PR(#55)의 결과 승인 기록, 머지 준비. 승인 뒤 `scripts/check`는 바꾸지 않았다 / 다음: 중재자가 #55를 머지하고, 둘째 PR의 시작은 오너가 정한다
+- 2026-12-24 첫 PR(#55) 머지됨(`36b33175`). 둘째 PR을 시작할지 묻는 질문에 오너가 「시작」이라고 답함. `origin/master`(65b19e68)에서 `ci/2-10-gate`를 만들고 시작 / 다음: `ci.yml`과 `periodic.yml` 작성, 옛 워크플로와 대조
+- 2026-12-24 `ci.yml`·`periodic.yml`·`.github/golangci.yml` 작성, 옛 워크플로 세 개 제거, `scripts/check`에 「서버 린트」 추가 (16dec223, bb409159) / 다음: 실제 CI에서 통과와 실패 확인
+- 2026-12-24 깨진 커밋 두 개로 `ci-ok`가 실패하는 것을 확인하고 없앰. 독립 리뷰 1회차의 지적 8건 가운데 7건 수정 (0a750345) / 다음: 재검토, 검토 요약 작성
+- 2026-12-24 가정: 린트의 「새로 생긴 지적」 → 바뀐 줄이 아니라 base와의 차이로 판정(더 엄격한 쪽)
+- 2026-12-24 독립 리뷰 2회차의 지적 4건을 모두 수정 (b06cf65a) / 다음: 3회차 재검토, 검토 요약 작성
+- 2026-12-24 독립 리뷰 3회차의 지적 1건 수정, 검토 요약 작성 / 다음: 결과 검토. 코드의 마지막 커밋은 b06cf65a이고 그 뒤는 문서만 바꿨다
+- 2026-12-24 스테이지 전체의 결과 승인 기록, 머지 준비. 승인 뒤에는 이 문서만 바꿨다. rebase한 뒤의 CI 결과는 PR #56의 검사에 남는다 / 다음: 중재자가 #56을 머지하고 STATUS를 정리한다
