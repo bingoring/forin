@@ -108,6 +108,8 @@ Cloud Run **Job** 2종이 `/migrate`·`/seed`를 **같은 이미지 다이제스
 ### 3. 파이프라인 (GitHub Actions + Workload Identity Federation)
 
 **PR 게이트** (경로 필터 유지)
+> 2026-12-24부터 아래 세 워크플로는 `ci.yml` 하나로 합쳐졌다. 옮긴 검사와 경로 판정은 [2-10 CI 보강](../02-construction/10-ci-reinforcement.md) §3에 있다.
+
 - `server.yml` — vet · test · build *(기존)*
 - `contract.yml` — 계약 재생성 후 드리프트 실패 *(기존, 릴리스 게이트로 승격)*
 - **`mobile.yml` 신설** — tsc · jest 213. 지금은 모바일 검증이 CI에 전혀 없다.

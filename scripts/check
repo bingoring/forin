@@ -11,7 +11,7 @@
 # they are cached. Run it in a worktree. In a checkout that holds .claude/worktrees/,
 # deployConfig.test.ts also scans those copies and fails on its own text.
 #
-# CI does NOT call this file. The gate is spelled out in .github/workflows/ on purpose:
+# CI does NOT call this file. The gate is spelled out in .github/workflows/ci.yml on purpose:
 # this file is not a protected path, so a PR could otherwise drop a check from the gate
 # by editing it. Removing a check from here waits for the owner.
 #
@@ -85,6 +85,15 @@ go_format() {
   return 1
 }
 
+# Only issues that are new on this branch, like server-lint in ci.yml: 50 older ones get
+# cleaned when someone edits those lines. Keep the version equal to GOLANGCI_VERSION there.
+# --allow-parallel-runners: otherwise a run gives up after waiting 5s for another run's lock.
+go_lint() {
+  quiet go -C server run github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.16.0 run \
+    --config ../.github/golangci.yml --new-from-merge-base=origin/master \
+    --allow-parallel-runners ./... || return 1
+}
+
 # in_sync <dir> <command...>: regenerate <dir> and fail if that changed anything.
 # Compares against the working tree as it was, not against git: `make sqlc-diff` uses
 # `git diff`, which reports correctly regenerated but uncommitted code as stale. On a
@@ -102,8 +111,8 @@ in_sync() {
 }
 
 # swag is installed into $tmp so the run neither depends on nor replaces the one on PATH.
-# The version matches server/Makefile, contract.yml and deploy.yml; a bump that misses
-# this line shows up as drift.
+# The version matches server/Makefile, ci.yml and deploy.yml; a bump that misses this
+# line shows up as drift.
 contract() {
   GOBIN="$tmp/bin" go install github.com/swaggo/swag/v2/cmd/swag@v2.0.0-rc5 || return 1
   PATH="$tmp/bin:$PATH" make -C server contract || return 1
@@ -194,6 +203,7 @@ mobile_tests() {
 # >>> 검사 >>>
 step "서버 포맷" go_format
 step "서버 vet" go -C server vet ./...
+step "서버 린트" go_lint
 step "서버 빌드" go -C server build -o /dev/null ./cmd/...
 step "sqlc 생성물" in_sync server/internal/adapters/postgres/sqlc make -C server sqlc
 step "계약 생성물" in_sync packages/contract contract
