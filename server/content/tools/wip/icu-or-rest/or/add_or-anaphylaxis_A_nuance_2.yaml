@@ -1,0 +1,249 @@
+5:
+  slider:
+    words:
+    - w-oxygen
+    - w-set
+    cue: '순회간호사 → 마취간호사: 기도 반응은 아직 없고, 고농도 산소를 바로 쓸 수 있게 차려만 놓았어요. 지금 상태를 맞게 말하려면?'
+    scale:
+    - I'll go find the oxygen if it comes to that.
+    - The oxygen's set up in case she needs it.
+    - The oxygen's already running at full flow.
+    answerAt: 1
+    why: 대비해 둔 것과 이미 주고 있는 것은 달라요. 'in case'를 쓰면 일이 생기기 전에 준비했다는 뜻이 전해져요.
+    example: The oxygen's set up in case she needs it.
+    exKo: 필요할 때를 대비해 산소를 준비해 뒀어요.
+  swap:
+    who: 마취간호사에게 · 준비 상태 알리기
+    icon: speech
+    before:
+    - 'The suction is '
+    - .
+    options:
+    - on and within reach
+    - somewhere nearby
+    - still in its wrapper
+    notes:
+    - 켜져 있고 손이 닿는다는 두 가지가 다 전해져요.
+    - 어디인지, 쓸 수 있는지 알 수 없어요.
+    - 아직 쓸 수 없는 상태예요. 기도 대비로는 부족해요.
+    why: 흡인기는 있다는 말보다 바로 쓸 수 있다는 말이 필요해요.
+    ko: 흡인기는 켜져 있고 손 닿는 곳에 있어요.
+    words:
+    - w-suction
+    - w-reach
+  context:
+    words:
+    - w-circuit
+    word: circuit
+    ko: 호흡 회로
+    scenes:
+    - who: 마취간호사에게
+      icon: speech
+      en: The circuit and bag are checked.
+    - who: 동료 간호사에게
+      icon: handshake2
+      en: Can you grab a spare circuit?
+    - who: 환자에게
+      icon: me
+      en: I'm verifying circuit integrity before preoxygenation.
+      fix: I'm making sure your breathing equipment works before you go to sleep.
+    why: 회로 온전성과 산소 전처치는 환자에게 풀이 없이 쓰면 무슨 일인지 알 수 없어요.
+6:
+  slider:
+    words:
+    - w-anaphylaxis
+    cue: '순회간호사 → 마취간호사: 혈압이 떨어지고 심박수가 오르지만 원인은 아직 몰라요. 걱정을 어느 정도로 말할까요?'
+    scale:
+    - This can't be a reaction to a drug.
+    - I'm worried this could be anaphylaxis.
+    - This is anaphylaxis, without any doubt.
+    answerAt: 1
+    why: 가능성은 분명히 올려야 하지만 진단을 못 박는 것은 간호사의 몫이 아니에요. 'I'm worried this could be'는 급함과 여지를 함께 전해요.
+    example: I'm worried this could be anaphylaxis.
+    exKo: 아나필락시스일까 봐 걱정돼요.
+  swap:
+    who: 마취간호사에게 · 순환 변화를 보고
+    icon: speech
+    before:
+    - 'Her heart rate is '
+    - .
+    options:
+    - climbing fast
+    - up a little
+    - just from stress
+    notes:
+    - 방향과 속도가 바로 전해져요.
+    - 실제보다 가볍게 들려 대응이 늦어질 수 있어요.
+    - 원인을 단정해 다른 가능성을 닫아요.
+    why: 위급할수록 방향(오르는지 내리는지)과 빠르기를 정확히 말해요.
+    ko: 심박수가 빠르게 오르고 있어요.
+    words:
+    - w-heartrate
+    - w-climb
+  context:
+    words:
+    - w-anaphylaxis
+    word: anaphylaxis
+    ko: 아나필락시스
+    scenes:
+    - who: 마취간호사에게
+      icon: speech
+      en: I'm worried about anaphylaxis — her pressure is falling.
+    - who: 수술 기록
+      icon: board
+      en: Possible anaphylaxis; time of first change recorded.
+    - who: 보호자에게
+      icon: me
+      en: We're treating this as anaphylaxis until proven otherwise.
+      fix: We think she may be having a serious allergic reaction, and the team is with her.
+    why: '''until proven otherwise''는 의료진의 판단 방식이에요. 보호자에게는 심한 알레르기 반응이라고 풀어 말해요.'
+7:
+  slider:
+    words:
+    - w-wheeze
+    cue: '순회간호사 → 마취과 의사: 쌕 소리가 들린 것 같은데 확실하지 않아요. 들은 만큼 말하려면?'
+    scale:
+    - I think I may be hearing a wheeze.
+    - I'm hearing a loud, clear wheeze.
+    - She's in full-blown bronchospasm now.
+    answerAt: 0
+    why: 확실하지 않은 소리는 확실하지 않다고 말해야 의사가 직접 들어 확인해요. 기관지 경련이라는 판단은 앞서가요.
+    example: I think I may be hearing a wheeze.
+    exKo: 쌕 소리가 들리는 것 같아요.
+  swap:
+    who: 마취과 의사에게 · 모니터를 보고
+    icon: speech
+    before:
+    - 'Her airway pressures are '
+    - .
+    options:
+    - climbing
+    - changing
+    - from a kinked tube
+    notes:
+    - 어느 쪽으로 변하는지 바로 전해져요.
+    - 올랐는지 내렸는지 알 수 없어요.
+    - 확인하지 않은 원인을 단정해요.
+    why: 본 변화의 방향을 말하면 의사가 바로 판단할 수 있어요.
+    ko: 기도압이 오르고 있어요.
+    words:
+    - w-airway
+    - w-pressure
+    - w-rise
+  context:
+    words:
+    - w-bronchospasm
+    word: bronchospasm
+    ko: 기관지 경련
+    scenes:
+    - who: 마취과 의사에게
+      icon: speech
+      en: I'm worried this is bronchospasm.
+    - who: 보호자에게
+      icon: me
+      en: Your mother had an episode of bronchospasm.
+      fix: Her airways tightened up, so it was harder to get air in.
+    - who: 수술 기록
+      icon: board
+      en: Bronchospasm noted by the team; time recorded.
+    why: bronchospasm은 보호자에게 낯선 말이에요. 숨길이 조여 공기가 잘 안 들어갔다고 풀어요.
+8:
+  slider:
+    words:
+    - w-latex
+    - w-remove
+    cue: '순회간호사 → 마취간호사: 환자 곁의 라텍스 제품을 지금 치우는 중이고 아직 끝나지 않았어요. 진행 상태를 맞게 말하려면?'
+    scale:
+    - I noticed some latex over there.
+    - I'm pulling the latex away now.
+    - All the latex is already gone.
+    answerAt: 1
+    why: 알아차림, 치우는 중, 다 치움은 다른 상태예요. 끝나지 않았는데 다 치웠다고 하면 남은 노출을 아무도 다시 보지 않아요.
+    example: I'm pulling the latex away now.
+    exKo: 지금 라텍스를 치우고 있어요.
+  swap:
+    who: 마취간호사에게 · 한 일 알리기
+    icon: speech
+    before:
+    - 'The antibiotic is '
+    - .
+    options:
+    - clamped off
+    - taken care of
+    - out of her system
+    notes:
+    - 잠겼다는 상태가 정확히 전해져요.
+    - 잠갔는지 뺐는지 알 수 없어요.
+    - 이미 들어간 약은 몸에 남아 있으니 사실이 아니에요.
+    why: 원인으로 의심되는 주입은 어떤 상태가 됐는지 분명히 말해야 팀이 다시 확인하지 않아도 돼요.
+    ko: 항생제는 잠갔어요.
+    words:
+    - w-antibiotic
+    - w-clamp
+  context:
+    words:
+    - w-latex
+    - w-contact
+    word: latex
+    ko: 라텍스
+    scenes:
+    - who: 위기 중 마취간호사에게
+      icon: speech
+      en: I pulled the latex, the stretchy rubber some people react to, off the field.
+      fix: I pulled the latex off the field.
+    - who: 보호자에게
+      icon: me
+      en: We're taking all latex items away from her.
+    - who: 수술 기록
+      icon: board
+      en: Latex items removed; time recorded.
+    why: latex는 보호자도 알아듣는 말이에요. 다만 위기 중에 동료에게 라텍스가 무엇인지까지 풀어 말하면 알림이 늦어져요.
+9:
+  slider:
+    words:
+    - w-antibiotic
+    cue: '순회간호사 → 마취과 의사: 항생제가 들어간 뒤 반응이 시작됐고 원인은 아직 확정되지 않았어요. 시간 관계를 보고하려면?'
+    scale:
+    - It started after the antibiotic went in.
+    - The antibiotic has to be what did this.
+    - Nothing but the antibiotic did this.
+    answerAt: 0
+    why: 간호사가 확실히 말할 수 있는 것은 순서예요. 원인 판단은 의사가 하고, 다른 노출도 함께 따져 봐야 해요.
+    example: It started after the antibiotic went in.
+    exKo: 항생제가 들어간 뒤에 시작됐어요.
+  swap:
+    who: 마취과 의사에게 · 시작 시점 알리기
+    icon: speech
+    before:
+    - 'It began '
+    - ' after the antibiotic went in.'
+    options:
+    - right
+    - sometime
+    - long
+    notes:
+    - 투여 직후였다는 시간 관계가 전해져요.
+    - 언제인지 흐려져 원인을 따지기 어려워요.
+    - 직후에 시작한 것과 달라 사실이 바뀌어요.
+    why: 시간 관계는 원인을 가리는 단서라서 직후인지 한참 뒤인지 정확해야 해요.
+    ko: 항생제가 들어간 직후에 시작됐어요.
+    words:
+    - w-antibiotic
+    - w-begin
+  context:
+    words:
+    - w-infusion
+    word: infusion
+    ko: 주입
+    scenes:
+    - who: 마취과 의사에게
+      icon: speech
+      en: The antibiotic infusion is stopped.
+    - who: 보호자에게
+      icon: me
+      en: Her infusion has been discontinued.
+      fix: We stopped the medicine that was going into her IV.
+    - who: 수술 기록
+      icon: board
+      en: Infusion stopped; dose given and time recorded.
+    why: infusion, discontinued는 기록에 맞는 말이에요. 보호자에게는 정맥으로 들어가던 약을 멈췄다고 말해요.

@@ -1,0 +1,421 @@
+# s: [tag, icon, why, decoy, d1, form1(A=action/status, F=fact), d2, form2, blank_answer, [wrong x3]]
+- title: 각성 의식 사정
+  s:
+  - - 지남력 안내
+    - hospital
+    - 장소를 먼저, 수술 소식을 뒤에 두면 막 깨어난 사람이 상황을 순서대로 잡을 수 있어요.
+    - the stretcher
+    - 여기서는 숨 쉬는 것을 계속 살펴봐요.
+    - F
+    - 마취가 풀리느라 졸리실 거예요.
+    - F
+    - surgery
+    - [X-ray, dressing, visit]
+  - - 눈뜨기 요청
+    - faceWorried
+    - '"Can you…?"로 부탁하면 지시처럼 들리지 않고, 반응하는지도 바로 볼 수 있어요.'
+    - your gown
+    - 눈이 많이 부시죠?
+    - F
+    - 눈이 무거우시죠?
+    - A
+    - eyes
+    - [mouth, fists, lips]
+  - - 곁에 있기
+    - shield
+    - '"I''m right here"는 혼자가 아니라는 신호라서 깨어날 때의 불안을 덜어 줘요.'
+    - with your chart
+    - 지금은 마취에서 깨고 계세요.
+    - F
+    - 여기는 회복실이고 저는 간호사예요.
+    - F
+    - safe
+    - [late, next, done]
+  - - 청각 반응
+    - speaker
+    - 짧은 한 문장 질문은 몽롱한 사람도 대답하기 쉬워요.
+    - my glasses
+    - 제 목소리가 낯설죠?
+    - F
+    - 제 말이 울려요?
+    - A
+    - voice
+    - [pager, badge, glove]
+  - - 악력 확인
+    - handshake2
+    - '"if you can"을 붙이면 못 해도 부담이 없고, 지시를 따르는지 확인할 수 있어요.'
+    - my sleeve
+    - 제 손 위에 손가락을 올려 보세요.
+    - A
+    - 제가 손을 잡아도 놀라지 마세요.
+    - A
+    - hand
+    - [elbow, shoulder, badge]
+  order:
+    ko: 깨어난 환자 첫 대화 순서
+    why: 어디인지부터 알려 드리고, 들리는지 확인한 뒤 눈과 손의 반응을 보고 곁에 있다고 안심시켜요.
+    lines:
+    - ['You''re in the recovery room, and your surgery is over.', hospital, 회복실이고 수술은 끝났어요, 지남력]
+    - ['Before we try anything, can you hear my voice?', speaker, '무엇을 해 보기 전에, 제 목소리 들리세요?', 청각]
+    - ['If you can hear me, open your eyes and squeeze my hand.', handshake2, 들리시면 눈을 뜨고 손을 쥐어 보세요, 반응]
+    - [I'm staying right beside you while you try both of those., shield, 두 가지 해 보시는 동안 곁에 있을게요, 안심]
+- title: 기도 개방 확인
+  s:
+  - - 개방 확인
+    - stetho
+    - '"Let''s confirm"은 혼자 판단하지 않고 함께 확인하자는 팀의 말이에요.'
+    - his ID band
+    - 기도가 개방됐는지 말해 봅시다.
+    - A
+    - 기도 개방을 살필 청진기를 챙깁시다.
+    - A
+    - patent
+    - [painful, dry, swollen]
+  - - 호흡음 보고
+    - speaker
+    - 들은 것을 "I hear"로 말하면 추측이 아니라 관찰이라는 점이 분명해요.
+    - bowel sounds
+    - 호흡음은 들리는데 조금 거칠게 들려요.
+    - A
+    - 깨끗한 호흡음이 조금 작게 들려요.
+    - A
+    - clear
+    - [muffled, wheezy, faint]
+  - - 머리 자세
+    - bandage
+    - '"to keep it open"으로 목적을 붙이면 왜 자세를 바꾸는지 팀이 바로 알아요.'
+    - his ankles
+    - 기도 관리용 흡인기를 곁에 둡시다.
+    - A
+    - 머리 자세를 바꾸도록 베개를 뺍시다.
+    - A
+    - head
+    - [knee, ankle, wrist]
+  - - 양측 비교
+    - stetho
+    - '"both sides"를 말하면 좌우를 비교해 들었다는 것까지 전해져요.'
+    - on the left arm
+    - 양쪽 호흡음이 작아요.
+    - A
+    - 양쪽 가슴이 올라와요.
+    - F
+    - equal
+    - [absent, diminished, noisy]
+  - - 면밀 관찰
+    - magnify
+    - '"for the next few minutes"로 언제까지 더 살필지 팀에 알려요.'
+    - from the desk
+    - 앞으로 몇 분간 옆에 머뭅시다.
+    - A
+    - 앞으로 몇 분은 귀 기울입시다.
+    - A
+    - closely
+    - [loosely, politely, loudly]
+  order:
+    ko: 기도 개방 확인 순서
+    why: 먼저 양쪽을 들어 보고 결과를 말한 뒤, 자세를 잡아 주고 이어서 지켜봐요.
+    lines:
+    - ['Sure, I''ll listen to both sides of his chest now.', stetho, '네, 지금 양쪽 가슴을 들어 볼게요', 청진]
+    - ['Both of those sides have clear, unobstructed breath sounds.', speaker, 양쪽 모두 깨끗한 호흡음이에요, 보고]
+    - ['To keep it that way, let''s hold his head in neutral.', bandage, 그대로 유지되게 머리를 중립으로 둡시다, 자세]
+    - ['With his head set, I''ll watch him closely for a few minutes.', magnify, 머리를 잡았으니 몇 분간 지켜볼게요, 관찰]
+- title: 산소 투여
+  s:
+  - - 산소 설명
+    - bulb
+    - 무엇을 하는지와 이유("to help you")를 함께 말하면 마스크를 받아들이기 쉬워요.
+    - a fresh sheet
+    - 산소를 드리기 전에 센서를 붙일게요.
+    - A
+    - 산소는 숨찬 느낌을 덜어 주는 편이에요.
+    - F
+    - oxygen
+    - [ice, juice, lotion]
+  - - 심호흡 유도
+    - speech
+    - '"for me"는 명령을 부탁처럼 부드럽게 해 줘요.'
+    - for the clipboard
+    - 숨 쉬기 전에 등을 곧게 세워 보세요.
+    - A
+    - 어깨 힘을 편히 빼 보세요.
+    - A
+    - deep
+    - [rapid, loud, forced]
+  - - 호흡 안심
+    - check
+    - 사정해서 확인한 뒤에 전해야 하는 말이에요. 호소 직후에는 먼저 확인부터 해요.
+    - is scheduled
+    - 호흡이 어떤지 살필게요.
+    - A
+    - 숨쉬기 편한 자세가 따로 정해져요.
+    - F
+    - breathing
+    - [hearing, walking, eating]
+  - - 마스크 설명
+    - shield
+    - 기구의 역할을 한 문장으로 말하면 얼굴에 덮이는 느낌의 불안이 줄어요.
+    - This sheet
+    - 이 마스크는 코와 입을 덮어요.
+    - F
+    - 이 마스크 끈은 귀에 걸 거예요.
+    - F
+    - mask
+    - [sling, drape, splint]
+  - - 증상 알림
+    - pager
+    - '"Let me know"는 증상을 참지 말고 바로 말해도 된다는 초대예요.'
+    - if you feel bored
+    - 숨이 차면 제가 앉혀 드릴게요.
+    - A
+    - 숨이 찬지 제가 수시로 볼게요.
+    - A
+    - breath
+    - [sleep, time, patience]
+  order:
+    ko: 숨이 답답한 환자 응대 순서
+    why: 호소를 받고 먼저 확인한 뒤 마스크를 대고, 호흡을 돕고 다시 알릴 방법을 알려요.
+    lines:
+    - [Thank you for telling me — I'm checking your breathing now., stetho, '말해 줘서 고마워요, 숨을 확인할게요', 사정]
+    - ['While I check, this mask will give you extra oxygen.', shield, 확인하는 동안 마스크로 산소를 드려요, 산소]
+    - ['With that mask on, take slow, deep breaths for me.', speech, 마스크를 쓴 채 천천히 깊게 숨 쉬세요, 호흡]
+    - ['If those breaths still feel short, press this button right away.', pager, 그래도 답답하면 바로 이 버튼을 누르세요, 알림]
+- title: 회복 활력 감시
+  s:
+  - - 활력 주기
+    - monitor
+    - '"every five minutes"처럼 간격을 정해 말해야 팀이 같은 박자로 봐요.'
+    - her linens
+    - 5분마다 활력징후 커프를 둡시다.
+    - A
+    - 5분마다 활력징후를 비교합시다.
+    - A
+    - vitals
+    - [drains, splints, meals]
+  - - 안정 보고
+    - chartup
+    - '"look stable"은 지금 본 수치를 말하는 것이라 단정하지 않는 보고예요.'
+    - her gown
+    - 혈압과 심박수가 조금 흔들려요.
+    - A
+    - 혈압과 심박수를 함께 화면에 띄웠어요.
+    - A
+    - stable
+    - [erratic, high, faint]
+  - - 변화 표시
+    - pushpin
+    - '"right away"는 모아 두지 않고 그때그때 알린다는 약속이에요.'
+    - any label
+    - 변화가 있는지 화면을 볼게요.
+    - A
+    - 변화에 대비해 알람을 켤게요.
+    - A
+    - change
+    - [diet, room, visitor]
+  - - 재측정
+    - redo
+    - 언제 다시 잴지 말해 두면 그 사이에 누가 볼지 헷갈리지 않아요.
+    - in this room
+    - 5분 후에 혈압 알람을 맞출게요.
+    - A
+    - 5분 후까지 커프를 팔에 둘게요.
+    - A
+    - pressure
+    - [pulse, height, glucose]
+  - - 즉시 알림
+    - speech
+    - '"the moment"로 변화가 생기는 즉시 알린다고 분명히 해요.'
+    - the curtain
+    - 바뀌는 게 있는지 화면을 지켜볼게요.
+    - A
+    - 바뀐 내용은 인계 때 한 번 더 정리할게요.
+    - A
+    - changes
+    - [arrives, closes, rings]
+  order:
+    ko: 5분 활력 감시 순서
+    why: 간격을 먼저 맞추고, 첫 수치를 기준 삼아 이후 값을 비교해 바로 알려요.
+    lines:
+    - [Got it — I'll set the monitor to cycle every five minutes., monitor, '네, 모니터를 5분 간격으로 맞출게요', 설정]
+    - [Its first cycle shows a stable pressure and heart rate., chartup, 첫 측정은 혈압과 심박수가 안정적이에요, 보고]
+    - [I'll compare each later reading with that first one., magnify, 이후 값은 그 첫 값과 비교할게요, 비교]
+    - ['If any of those differ from it, I''ll tell you right away.', speech, 그중 다른 게 있으면 바로 말할게요, 알림]
+- title: 통증·오심 초기 사정
+  s:
+  - - 통증 점수
+    - chartup
+    - 0~10의 기준을 먼저 주면 환자가 자기 통증을 숫자로 말하기 쉬워요.
+    - how soon
+    - 0부터 10까지 눈금에서 통증을 짚어 보실래요?
+    - A
+    - 0부터 10까지 숫자의 뜻을 알려 드릴까요?
+    - A
+    - pain
+    - [fever, thirst, cough]
+  - - 오심 처치
+    - pill
+    - 약 선택과 투여는 오더를 따르는 일이라, 환자에게는 확인 뒤 도와드리겠다고 해요.
+    - for the dry lips
+    - 메스꺼움에 대비해 봉투를 지금 드릴게요.
+    - A
+    - 메스꺼움이 언제부터인지 여쭤볼게요.
+    - A
+    - nausea
+    - [itching, cough, dryness]
+  - - 악화 알림
+    - pager
+    - '"and I''ll help"를 덧붙이면 말해도 도움을 받는다는 걸 알아 말하기 쉬워져요.'
+    - feels warm
+    - 더 심해지는 때가 언제인지 여쭤볼게요.
+    - A
+    - 더 심해지지 않게 자세를 바꿔 드릴게요.
+    - A
+    - worse
+    - [quiet, bright, early]
+  - - 통증 위치
+    - magnify
+    - '"point to"는 말하기 힘든 환자가 손으로 답할 수 있게 해 줘요.'
+    - where you sleep
+    - 아픈 곳을 말로 알려 주시겠어요?
+    - A
+    - 아픈 곳에 손을 대 봐도 될까요?
+    - A
+    - hurts
+    - [sweats, tingles, itches]
+  - - 약 전달
+    - run
+    - 약은 오더를 확인한 뒤 가져오는 일이에요. 무엇을 언제 할지 말해 두면 환자가 기다릴 수 있어요.
+    - for the dry mouth
+    - 메스꺼움 약 처방을 확인할게요.
+    - A
+    - 메스꺼우니 지금 고개를 돌려 드릴게요.
+    - A
+    - medicine
+    - [pillows, tissues, slippers]
+  order:
+    ko: 통증·오심 첫 대응 순서
+    why: 토할 수 있어 먼저 옆으로 눕히고, 위치와 점수를 물은 뒤 약을 알아봐요.
+    lines:
+    - ['You feel sick, so let''s turn you onto your side first.', bandage, 메스꺼우니 먼저 옆으로 돌려 드릴게요, 자세]
+    - ['Now that you''re on your side, where does it hurt most?', magnify, '옆으로 누운 지금, 어디가 제일 아파요?', 위치]
+    - ['How bad is that spot, from zero to ten?', chartup, '그 부위는 0에서 10 중 몇이에요?', 점수]
+    - [I'll pass that number along and ask about medicine for both., pill, 그 점수를 전하고 둘 다 약을 알아볼게요, 보고]
+- title: 지남력 확인
+  s:
+  - - 수술 종료
+    - check
+    - '"all done"을 먼저 말하면 끝났는지부터 궁금한 환자에게 바로 답이 돼요.'
+    - is on the whiteboard
+    - 수술 뒤라 여기서 지켜봐요.
+    - F
+    - 수술 부위는 이따 볼게요.
+    - A
+    - surgery
+    - [visit, meal, scan]
+  - - 장소·시간
+    - calendar
+    - 장소와 요일을 함께 말하면 흐릿한 시간 감각을 잡아 줘요.
+    - the other bay
+    - 지금 계신 곳은 이따 다시 여쭤볼게요.
+    - A
+    - 지금 계신 곳과 요일을 말씀해 보세요.
+    - A
+    - afternoon
+    - [morning, evening, night]
+  - - 몽롱함 설명
+    - bulb
+    - 이유를 붙여 말하면 몽롱한 느낌이 덜 두렵게 들려요. 지남력은 계속 확인해요.
+    - as the tubing bends
+    - 수술 뒤에는 목이 마르기도 하죠.
+    - F
+    - 마취가 풀리면서 몸이 떨리기도 하죠.
+    - F
+    - foggy
+    - [itchy, thirsty, sore]
+  - - 혼란 안심
+    - faceWorried
+    - 혼란을 흔한 일로 말해 주되, 계속되는지는 따로 살펴야 해요.
+    - right after transfer
+    - 수술 직후에는 지남력을 자주 봐요.
+    - F
+    - 수술 직후에 혼란스러우면 말씀해 주세요.
+    - A
+    - confused
+    - [hungry, sweaty, stiff]
+  - - 재지남 약속
+    - redo
+    - '"as often as you need"로 몇 번 물어도 괜찮다고 알려 줘요.'
+    - what you brought
+    - 필요하신 만큼 자주 어디 계신지 여쭤볼게요.
+    - A
+    - 잘 보이는 곳에 지금 장소를 적어 둘게요.
+    - A
+    - remind
+    - [charge, weigh, bathe]
+  order:
+    ko: 혼란스러운 환자 재지남 순서
+    why: 물은 것에 먼저 답하고, 장소와 상태를 알려 안심시킨 뒤 언제든 다시 묻도록 해요.
+    lines:
+    - ['Yes, your surgery is done, and it''s Thursday afternoon.', calendar, '네, 수술은 끝났고 목요일 오후예요', 답]
+    - [You're waking up in the recovery room after that surgery., hospital, 그 수술 뒤 회복실에서 깨어나고 계세요, 장소]
+    - ['As your anesthesia wears off there, feeling foggy can be normal.', bulb, 거기서 마취가 풀리는 동안 몽롱할 수 있어요, 설명]
+    - ['So whenever that fog hides where you are, just ask me.', redo, 몽롱해서 헷갈리면 언제든 물어보세요, 약속]
+- title: 호흡 억제 감시
+  s:
+  - - 호흡수 보고
+    - siren
+    - 수치와 방향("dropping")을 함께 말해야 급한 정도가 전해져요.
+    - — now louder
+    - 마약성 진통제는 숨을 느리게 만들어요.
+    - F
+    - 호흡수 여덟은 어른에게 너무 느린 편이에요.
+    - F
+    - rate
+    - [history, therapist, mask]
+  - - 자극·심호흡
+    - speech
+    - '"Let''s"로 동료와 함께 바로 움직이자고 제안해요.'
+    - and lower
+    - 상체를 조금 세우고 베개를 받칩시다.
+    - A
+    - 깊은 숨을 쉬기 좋게 베개를 고칩시다.
+    - A
+    - stimulate
+    - [weigh, bathe, photograph]
+  - - 길항제 대기
+    - pill
+    - 날록손을 쓸지와 용량은 의사의 결정이에요. 호흡이 억제되면 도움 요청을 미루지 않아요.
+    - if he talks
+    - 날록손은 마약성 진통제의 작용을 되돌려요.
+    - F
+    - 날록손의 효과는 그리 오래 가지 않아요.
+    - F
+    - worsens
+    - [improves, settles, resolves]
+  - - 재사정
+    - redo
+    - 지켜보는 동안에도 호흡은 계속 보고, 나빠지면 기다리지 않고 알려요.
+    - his feet
+    - 잠시 그의 머리 자세를 바로잡읍시다.
+    - A
+    - 잠시 뒤를 위해 청진기를 챙깁시다.
+    - A
+    - reassess
+    - [reorder, repeat, record]
+  - - 즉시 호출
+    - pager
+    - 기준 수치를 먼저 정해 두는 말이지만, 이미 낮으면 바로 불러요.
+    - drops the cuff
+    - 수치가 여덟 아래인지 함께 봐 주세요.
+    - A
+    - 수치를 불러 드리니 곁에 계셔 주세요.
+    - A
+    - rate
+    - [glucose, volume, dose]
+  order:
+    ko: 호흡 억제 대응 순서
+    why: 도움을 먼저 부르고, 자극해 숨을 쉬게 하고, 기도를 열고, 계속 세어 알려요.
+    lines:
+    - [I see it too — I'm calling anesthesia right now., pager, '저도 보여요, 지금 마취과를 부를게요', 호출]
+    - ['While they''re coming, let''s stimulate him and coach deep breaths.', speech, 오시는 동안 깨우고 깊은 숨을 유도해요, 자극]
+    - ['As we coach those breaths, I''ll hold a chin lift.', bandage, 호흡을 유도하며 제가 턱을 들게요, 기도]
+    - ['With that airway held, I''ll keep counting his rate aloud.', monitor, 기도를 잡은 채 호흡수를 계속 셀게요, 감시]

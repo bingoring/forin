@@ -1,0 +1,235 @@
+## A. 단어
+  CUE-KO w-recognition: ko '인지' in cue: 무엇인지 알아차리는 일
+  DECOY-WORD w-check: decoy 'chick'
+  CUE-KO w-liter: ko '리터' in cue: 천 밀리리터를 묶은 부피 단위
+
+## B. 문장 chunks·blank
+0.0 KP Let's read back / her allergies / before induction / .  
+0.1 KP Any reaction / to antibiotics / or latex / ?  ['blankLEN:subscription']
+0.2 KP I'll flag these / in the room / for everyone / .  
+0.3    Let's confirm / every allergy / on her wristband / and chart / .  
+0.4    Please / share this / with the whole team / before we start / .  
+1.0 KP NMBAs and antibiotics / are / top triggers / .  
+1.1 KP Latex / is still / a common cause / in the OR / .  ['blankLEN:treatment']
+1.2 KP Watch closely / right after / we give these / .  
+1.3    Muscle relaxants / can trigger / a reaction fast / .  
+1.4    Stay alert / whenever we push / a new drug / .  
+2.0 KP Where's the epi / if we need it / fast / ?  ['blankLEN:sterilize']
+2.1 KP Let's have / a syringe drawn up / and labeled / .  
+2.2 KP The code cart / is right outside / the door / .  
+2.3    Keep the epi / within reach / at all times / .  
+2.4    Everyone / on the team / should know / where it is / .  
+3.0 KP Call out / any sudden drop / in pressure / .  
+3.1 KP Watch / the heart rate / and end-tidal CO2 / .  
+3.2 KP Early recognition / buys us / time / .  ['blankLEN:draping']
+3.3    Tell me / right away / if her oxygen saturation / drops / .  
+3.4    Any abnormal reading / gets reported / immediately / .  
+4.0 KP Look for flushing / , hives / , or wheals / .  
+4.1 KP Check areas / the drapes / are hiding / .  
+4.2 KP Skin signs / can be / the first clue / .  ['blankLEN:incision', 'blankLEN:dressing']
+4.3    Tell the team / right away / if you see / a rash / .  
+4.4    This / could be / an early sign / of a reaction / .  ['blankLEN:unrelated']
+5.0 KP Set up / for 100 percent oxygen / if needed / .  
+5.1 KP Check the circuit / and the bag / are ready / .  
+5.2 KP Suction should be / within reach / too / .  
+5.3    Let's have / the airway equipment / set up early / .  
+5.4    Make sure / the mask seals / well / before we start / .  
+6.0 KP Pressure's falling / and heart rate's / climbing / .  
+6.1 KP Let's open the fluids / and tell / the surgeon / .  
+6.2 KP Could this be / the start / of anaphylaxis / ?  
+6.3    Let's check / her blood pressure / again / .  ['blankLEN:type']
+6.4    This pattern fits / early anaphylaxis / until proven otherwise / .  
+7.0 KP There's wheezing / and rising / airway pressures / .  
+7.1 KP It's getting hard / to ventilate / her / .  ['blankLEN:shave', 'blankLEN:weigh']
+7.2 KP This looks / like bronchospasm / , let's escalate / .  ['blankLEN:fatigue']
+7.3    Her airway pressure / keeps rising / every breath / .  
+7.4    Let's give / a bronchodilator / and call anesthesia / .  ['blankLEN:photograph']
+8.0 KP Stop / whatever we / just started / .  
+8.1 KP Clamp the antibiotic / and swap / the line / .  
+8.2 KP Remove any latex / from contact / too / .  
+8.3    Switch to / a fresh IV line / immediately / .  ['blankLEN:suture', 'blankLEN:laundry']
+8.4    Take / any latex gloves / out of the room / now / .  
+9.0 KP The timing / points to / the antibiotic / .  
+9.1 KP Stop the infusion / and note / the dose / and time / .  
+9.2 KP Let's / start / the anaphylaxis pathway / .  
+9.3    Write down / exactly when / the reaction began / .  
+9.4    This antibiotic / is the most likely / cause / .  
+10.0 KP NMBAs are / a leading cause / of OR anaphylaxis / .  ['blankLEN:hiccups', 'blankLEN:nausea']
+10.1 KP Onset / right after induction / fits the picture / .  
+10.2 KP Document / which relaxant / and the exact time / .  
+10.3    This reaction started / right after / we gave rocuronium / .  
+10.4    Note which drug / was given / and exactly when / .  
+11.0 KP Was it / the contrast / or a latex exposure / ?  
+11.1 KP Latex reactions / often build / more slowly / .  
+11.2 KP Let's remove latex / and note / the contrast timing / .  
+11.3    Contrast reactions / usually happen / much faster / .  
+11.4    Let's figure out / which exposure / came first / .  
+12.0 KP Grade one is / skin only / , grade three / is life-threatening / .  
+12.1 KP She has hypotension / , so this is / at least / grade three / .  ['blankLEN:itching', 'blankLEN:nausea']
+12.2 KP The grade drives / the epi dose / and route / .  
+12.3    Let's grade this reaction / before we / treat it / .  ['blankLEN:photograph']
+12.4    Higher grades / need faster / , stronger treatment / .  
+13.0 KP Run / both IVs / wide open / .  ['blankLEN:monitors', 'blankLEN:curtains']
+13.1 KP She may need / liters / , not milliliters / .  
+13.2 KP Squeeze the bags / and get / pressure lines ready / .  
+13.3    Let's get / a second / large-bore line / in her arm / .  ['blankLEN:cushion']
+13.4    Keep both fluid lines / running / wide open / .  
+14.0 KP A second wave / can hit / hours later / .  
+14.1 KP Keep her monitored / and don't rush / the discharge / .  
+14.2 KP Have epi / and fluids stay / at the bedside / .  
+14.3    Biphasic reactions / can happen / even after / she looks fine / .  
+14.4    Let's keep monitoring her / for several / more hours / .  
+15.0 KP This is / anaphylactic shock / , get the epi drawn / .  
+15.1 KP Stop all triggers / and go / 100 percent oxygen / .  
+15.2 KP Call for help / and start / the algorithm / .  
+15.3    Everyone needs / to move fast / right now / .  
+15.4    Let's follow / the shock algorithm / step by step / .  
+16.0 KP Push epi / and note / the dose and time / .  
+16.1 KP Repeat every few minutes / if she / doesn't respond / .  
+16.2 KP Read the dose back / so we're / closed-loop / .  
+16.3    Give another dose / if she's still / reacting / .  
+16.4    Confirm / the route / before every dose / .  
+17.0 KP Pulse / is fading / , prep for compressions / .  ['blankLEN:photos']
+17.1 KP Get the defibrillator pads / on / now / .  
+17.2 KP Assign roles / , someone owns / the airway / .  
+17.3    Start chest compressions / if the pulse / disappears / .  
+17.4    Call the code / and get / the cart ready / .  
+18.0 KP The airway is / edematous / and closing / .  
+18.1 KP Get / the difficult airway cart / and / a smaller tube / .  
+18.2 KP Be ready / for a surgical airway / if we can't / intubate / .  
+18.3    This airway looks harder / to secure / now / .  
+18.4    Have a backup plan / ready / in case we can't / intubate / .  
+19.0 KP She's / refractory / , we need an epi / or norepi drip / .  ['blankLEN:stable']
+19.1 KP Consider glucagon / if she's / on beta blockers / .  
+19.2 KP Keep the fluids running / alongside / the pressor / .  
+19.3    Start / the norepi drip / at a low dose / .  
+19.4    She's not responding / , let's add / a second pressor / .  
+20.0 KP She needs / ICU-level monitoring / after this / .  
+20.1 KP Keep the drips running / and the airway / secured / .  
+20.2 KP Bring / epi / and the transport monitor / for the trip / .  
+20.3    Let's give / a full report / before we leave / .  
+20.4    Make sure / the epi is ready / for transport / .  
+
+## C. 뉘앙스 분포·context word·자기모순
+  swap[3] answer has none of its words
+  swap[4] answer has none of its words
+  swap[7] answer has none of its words
+  swap[9] answer has none of its words
+  swap[10] answer has none of its words
+  swap[11] answer has none of its words
+  swap[12] answer has none of its words
+  swap[14] answer has none of its words
+  swap[15] answer has none of its words
+  swap[17] answer has none of its words
+  swap[18] answer has none of its words
+  swap[19] answer has none of its words
+  slider answerAt: {0: 7, 1: 7, 2: 7}  context bad-scene idx: {0: 7, 1: 7, 2: 7}  swap answer idx: {0: 7, 1: 7, 2: 7}
+
+## D. 단어 쓰임(상황별 개수·고아)
+  0: 13 words
+  1: 14 words
+  2: 8 words
+  3: 17 words
+  4: 17 words
+  5: 16 words
+  6: 13 words
+  7: 12 words
+  8: 13 words
+  9: 15 words
+  10: 16 words
+  11: 13 words
+  12: 15 words
+  13: 16 words
+  14: 14 words
+  15: 17 words
+  16: 13 words
+  17: 15 words
+  18: 12 words
+  19: 17 words
+  20: 14 words
+  orphan: []
+
+## E. swap before+option 이어 읽기
+  swap[0] ANS Do you have any allergies we should know about?
+  swap[0]     Do you have any hypersensitivities we should know about?
+  swap[0]     Do you have any contraindications we should know about?
+  swap[1]     Something's going in, I guess.
+  swap[1] ANS Antibiotic's going in now — I'm watching her.
+  swap[1]     The antibiotic is all in already.
+  swap[2]     The epi is around here somewhere.
+  swap[2]     The epi is probably close by.
+  swap[2] ANS The epi is in the top drawer of the cart.
+  swap[3]     Her end-tidal CO2 looks different.
+  swap[3] ANS Her end-tidal CO2 just fell.
+  swap[3]     Her end-tidal CO2 shows she's crashing.
+  swap[4]     Under the drape I see a little something on her thigh.
+  swap[4]     Under the drape I see an allergic reaction on her thigh.
+  swap[4] ANS Under the drape I see raised red welts on her thigh.
+  swap[5] ANS The suction is on and within reach.
+  swap[5]     The suction is somewhere nearby.
+  swap[5]     The suction is still in its wrapper.
+  swap[6]     Her heart rate is up a little.
+  swap[6]     Her heart rate is just from stress.
+  swap[6] ANS Her heart rate is climbing fast.
+  swap[7] ANS Her airway pressures are climbing.
+  swap[7]     Her airway pressures are changing.
+  swap[7]     Her airway pressures are from a kinked tube.
+  swap[8]     The antibiotic is taken care of.
+  swap[8] ANS The antibiotic is clamped off.
+  swap[8]     The antibiotic is out of her system.
+  swap[9]     It began sometime after the antibiotic went in.
+  swap[9]     It began long after the antibiotic went in.
+  swap[9] ANS It began right after the antibiotic went in.
+  swap[10] ANS The relaxant she got was rocuronium.
+  swap[10]     The relaxant she got was the usual one.
+  swap[10]     The relaxant she got was some relaxant.
+  swap[11]     Latex definitely caused this — there was some on the field.
+  swap[11] ANS Latex may have caused this — there was some on the field.
+  swap[11]     Latex couldn't have caused this — there was some on the field.
+  swap[12] ANS For the grading: skin changes and low blood pressure.
+  swap[12]     For the grading: skin changes and a pressure change.
+  swap[12]     For the grading: skin changes and shock for sure.
+  swap[13]     Yeah, I'm on it.
+  swap[13]     The fluids are all taken care of.
+  swap[13] ANS Second bag's going up on the left.
+  swap[14]     She had a reaction in the OR, so this needs follow-up.
+  swap[14] ANS She had anaphylaxis in the OR, so this needs follow-up.
+  swap[14]     She felt unwell in the OR, so this needs follow-up.
+  swap[15]     Somebody, call for more help, please!
+  swap[15] ANS Jenny, call for more help, please!
+  swap[15]     Anybody, call for more help, please!
+  swap[16]     Okay, sure.
+  swap[16]     I think something just went in.
+  swap[16] ANS Copy, epi is in — I'm timing it.
+  swap[17] ANS The defibrillator pads are on and connected.
+  swap[17]     The defibrillator pads are somewhere on her.
+  swap[17]     The defibrillator pads are ready in the cart.
+  swap[18]     The difficult airway cart is coming sometime.
+  swap[18]     The difficult airway cart is probably coming.
+  swap[18] ANS The difficult airway cart is here at the door.
+  swap[19] ANS She's still hypotensive after the epi.
+  swap[19]     She's stable enough after the epi.
+  swap[19]     She's in septic shock after the epi.
+  swap[20]     In the ICU she'll be out of danger.
+  swap[20] ANS In the ICU she'll need close monitoring.
+  swap[20]     In the ICU she'll need routine checks.
+
+## F. 위기·역할 단어가 든 문장(count/anesthesia/fluid/legs/supine/brace/strap/finger/palm)
+  order[4] While you look, I'll check her arms and legs too.
+  5.3    Let's have the airway equipment set up early.
+  6.1 KP Let's open the fluids and tell the surgeon.
+  order[6] Fluids wide open, copy, I'm opening that line now.
+  7.0 KP There's wheezing and rising airway pressures.
+  7.3    Her airway pressure keeps rising every breath.
+  7.4    Let's give a bronchodilator and call anesthesia.
+  13.4    Keep both fluid lines running wide open.
+  14.2 KP Have epi and fluids stay at the bedside.
+  17.2 KP Assign roles, someone owns the airway.
+  18.0 KP The airway is edematous and closing.
+  18.1 KP Get the difficult airway cart and a smaller tube.
+  18.2 KP Be ready for a surgical airway if we can't intubate.
+  18.3    This airway looks harder to secure now.
+  order[18] Understood, I'm calling for another anesthesia tech now.
+  order[18] The tech's coming, so I'll bring the difficult airway cart.
+  19.2 KP Keep the fluids running alongside the pressor.
+  20.1 KP Keep the drips running and the airway secured.

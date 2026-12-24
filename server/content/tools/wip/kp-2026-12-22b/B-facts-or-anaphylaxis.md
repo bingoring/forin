@@ -1,0 +1,94 @@
+# or-anaphylaxis — 검토 B가 새로 쓴 사실문 오답(최종에 그대로 남은 것)
+
+- 0.0 [알레르기 재확인] `Let's read back her allergies before induction.` / ko 유도 전에 환자의 알레르기를 다시 읽어 확인해요.
+  - 알레르기를 읽기 전에 환자의 차트를 먼저 펼쳐요.
+- 0.2 [알레르기 재확인] `I'll flag these in the room for everyone.` / ko 모두가 알 수 있게 이 알레르기를 방에 표시해 둘게요.
+  - 이 알레르기를 적어 붙일 스티커를 찾아볼게요.
+- 0.4 [알레르기 재확인] `Please share this with the whole team before we start.` / ko 시작하기 전에 이걸 팀 전체와 공유해 주세요.
+  - 이걸 팀과 공유한 방법을 짧게 적어 주세요.
+- 1.2 [흔한 원인 약물 인지] `Watch closely right after we give these.` / ko 이 약들을 준 직후를 면밀히 관찰하세요.
+  - 면밀히 관찰하려면 화면 가까이 서세요.
+- 2.1 [epinephrine 위치 확인] `Let's have a syringe drawn up and labeled.` / ko 주사기에 미리 뽑아 두고 라벨을 붙여 둡시다.
+  - 서랍에 남은 주사기 개수를 세어 둡시다.
+- 3.2 [활력 급변 감시] `Early recognition buys us time.` / ko 조기에 알아채면 시간을 벌 수 있어요.
+  - 기준값을 정해 두면 변화를 견줄 수 있어요.
+- 4.3 [피부 발진 관찰] `Tell the team right away if you see a rash.` / ko 발진이 보이면 바로 팀에 알리세요.
+  - 팀에 알린 발진 위치를 적어 두세요.
+- 4.4 [피부 발진 관찰] `This could be an early sign of a reaction.` / ko 이건 반응의 초기 징후일 수 있어요.
+  - 이건 약을 준 뒤에 생긴 변화예요.
+- 6.4 [저혈압·빈맥 초기] `This pattern fits early anaphylaxis — should I get the epi?` / ko 이 양상은 초기 아나필락시스와 맞아요, 에피를 가져올까요?
+  - 이 양상이 처음 나온 때는 적었어요, 불러 드릴까요?
+  - 에피를 가져왔어요, 라벨에 적힌 농도를 읽어 드릴까요?
+- 7.0 [기관지 경련 감시] `There's wheezing and rising airway pressures.` / ko 쌕쌕거림과 기도압 상승이 있어요.
+  - 산소 포화도가 조금씩 내려가고 있어요.
+- 7.2 [기관지 경련 감시] `This looks like bronchospasm, let's escalate.` / ko 기관지 경련 같아요, 대응 단계를 높입시다.
+  - 단계를 높인 까닭을 함께 적어 둡시다.
+  - 높인 단계에 맞춰 각자 할 일을 나눕시다.
+- 7.4 [기관지 경련 감시] `Anesthesia wants a bronchodilator — can you bring one in?` / ko 마취과가 기관지 확장제를 달라고 해요. 하나 가져다주시겠어요?
+  - 가져오신 확장제의 용량을 마취과에 다시 읽어 주시겠어요?
+- 8.2 [원인 물질 중단] `Remove any latex from contact too.` / ko 환자에게 닿는 라텍스도 모두 치우세요.
+  - 라텍스 없는 물품을 손 가까이 두세요.
+- 8.3 [원인 물질 중단] `Leave her IV line in, and switch only the tubing.` / ko 정맥 라인은 그대로 두고 수액 세트만 바꾸세요.
+  - 바꾼 세트에는 연결한 날짜를 붙이세요.
+  - 새 세트는 공기를 모두 빼고 연결하세요.
+- 11.0 [조영제·라텍스 감별] `Was it the contrast or a latex exposure?` / ko 조영제 때문일까요, 라텍스 노출 때문일까요?
+  - 조영제와 라텍스 가운데 더 흔한 쪽이 있을까요?
+- 11.1 [조영제·라텍스 감별] `Latex reactions often build more slowly.` / ko 라텍스 반응은 대개 더 느리게 진행돼요.
+  - 라텍스 장갑을 낀 팀원이 곁에 있어요.
+- 11.2 [조영제·라텍스 감별] `Let's remove latex and note the contrast timing.` / ko 라텍스를 제거하고 조영제 투여 시각을 기록해요.
+  - 라텍스를 치운 자리에 쓸 물품을 바로 꺼내요.
+- 11.3 [조영제·라텍스 감별] `Can a contrast reaction happen this fast?` / ko 조영제 반응이 이렇게 빨리 일어나기도 하나요?
+  - 조영제 반응에도 두드러기가 흔히 나타나나요?
+  - 조영제는 지금 모두 주입된 상태인가요?
+- 12.0 [중증도 등급 사정] `Grade one is skin only, grade three is life-threatening.` / ko 1등급은 피부만, 3등급은 생명을 위협해요.
+  - 카드 아래쪽 글자가 조금 지워져 있어요.
+- 12.3 [중증도 등급 사정] `I'll keep reading the grades while you treat the reaction.` / ko 치료하시는 동안 등급을 계속 읽을게요.
+  - 정하신 등급은 기록지에 남겨 둘게요.
+- 13.0 [수액 부하 대응] `Run both IVs wide open.` / ko 두 정맥 라인 모두 완전히 열어 흘려보내세요.
+  - 두 라인으로 보낸 양을 백마다 부르세요.
+- 14.0 [이상성 반응 감시] `A second wave can hit hours later.` / ko 반응이 몇 시간 뒤에 다시 올 수 있어요.
+  - 처음 반응이 심할수록 더 오래 지켜봐요.
+- 14.1 [이상성 반응 감시] `Keep her monitored and don't rush the discharge.` / ko 계속 감시하고 퇴실을 서두르지 마세요.
+  - 감시 중에는 침상 난간을 올리세요.
+- 14.2 [이상성 반응 감시] `Have epi and fluids stay at the bedside.` / ko 에피와 수액을 침상 곁에 계속 두세요.
+  - 곁에 둔 수액의 유효 기간을 보세요.
+- 14.3 [이상성 반응 감시] `Biphasic reactions can happen even after she looks fine.` / ko 이상성(두 단계) 반응은 좋아 보인 뒤에도 일어날 수 있어요.
+  - 아직도 목이 조이는 느낌이 조금 남아 있을 수 있어요.
+- 15.2 [아나필락시스 쇼크] `Call for help and start the algorithm.` / ko 도움을 요청하고 알고리즘을 시작하세요.
+  - 지침 카드를 도착한 사람에게 건네세요.
+  - 도우러 온 사람에게 지금 상황을 말하세요.
+- 15.4 [아나필락시스 쇼크] `Let's follow the shock algorithm step by step.` / ko 쇼크 알고리즘을 단계별로 따라갑시다.
+  - 끝낸 단계는 서로 바로 알립시다.
+  - 단계가 빠지면 누구든 바로 말합시다.
+- 16.3 [epinephrine 투여] `She's still reacting after that last dose.` / ko 방금 용량이 들어간 뒤에도 아직 반응 중이에요.
+  - 혈압이 방금 잰 값보다 또 떨어졌어요.
+- 16.4 [epinephrine 투여] `I'll confirm the route with you before every dose.` / ko 투여할 때마다 경로를 함께 확인할게요.
+  - 확인한 경로는 투여 기록에 남길게요.
+- 17.0 [순환 허탈 CPR 준비] `Pulse is fading, prep for compressions.` / ko 맥박이 약해지고 있어요, 흉부 압박을 준비하세요.
+  - 압박을 시작하면 지치기 전에 교대하세요.
+- 17.1 [순환 허탈 CPR 준비] `Get the defibrillator pads on now.` / ko 지금 제세동기 패드를 붙이세요.
+  - 패드가 붙으면 화면의 리듬을 보세요.
+  - 붙인 패드는 손으로 꾹 누르세요.
+- 17.3 [순환 허탈 CPR 준비] `Start chest compressions if systolic is under 50, even with a pulse.` / ko 수축기 혈압이 50 아래면, 맥박이 있어도 흉부 압박을 시작하세요.
+  - 흉부 압박을 하는 동안에는 깊이와 속도를 그대로 유지하세요.
+  - 압박할 때마다 가슴이 다 올라오는지 눈으로 지켜보세요.
+- 17.4 [순환 허탈 CPR 준비] `Call the code and get the cart ready.` / ko 코드를 요청하고 카트를 준비하세요.
+  - 코드 팀이 오면 투여한 약을 말하세요.
+  - 카트에서 쓴 약은 곧바로 외치세요.
+- 18.0 [기도 부종 폐쇄] `The airway is edematous and closing.` / ko 기도가 부어서 닫히고 있어요.
+  - 목에서 거친 소리가 나고 있어요.
+- 18.4 [기도 부종 폐쇄] `Have the backup plan ready before the first attempt.` / ko 첫 시도 전에 대안 계획을 준비해 두세요.
+  - 시도하는 동안 흡인기를 들고 계세요.
+- 19.4 [난치성 쇼크 승압] `She's not responding — do you want a second pressor?` / ko 반응이 없어요, 두 번째 승압제를 쓸까요?
+  - 승압제를 걸었어요, 속도를 적을까요?
+- 20.0 [위기 후 중환자 이송] `She needs ICU-level monitoring after this.` / ko 이후 중환자실 수준의 감시가 필요해요.
+  - 지금 혈압은 승압제로 버티는 중이에요.
+- 20.2 [위기 후 중환자 이송] `Bring epi and the transport monitor for the trip.` / ko 이송할 때 쓸 에피와 이송용 모니터를 챙겨 오세요.
+  - 모니터는 떠나기 전에 환자에게 연결하세요.
+  - 이송하는 동안 쓴 약은 그때그때 제게 부르세요.
+- 20.3 [위기 후 중환자 이송] `Let's give a full report before we leave.` / ko 떠나기 전에 상세히 보고합시다.
+  - 도착하면 활력을 다시 잽시다.
+  - 떠난 뒤엔 화면을 계속 봅시다.
+- 20.4 [위기 후 중환자 이송] `Make sure the epi is ready for transport.` / ko 이송을 위해 에피가 준비됐는지 확인하세요.
+  - 이송하면서 에피를 쓰면 저를 바로 부르세요.
+  - 남은 에피 개수를 중환자실에 전하세요.

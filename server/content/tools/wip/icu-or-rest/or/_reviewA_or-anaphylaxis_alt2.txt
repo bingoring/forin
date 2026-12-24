@@ -1,0 +1,142 @@
+===== 수정 단계 뒤
+0.2 I'll flag these in the room for everyone. ['(\'V20\', "sentence[2]: distractorsKo option \'이걸 모두가 듣게 방에서 읽어 둘게요.\' is much longer or shorter than the ko \'모두가 알 수 있게 이 알레르기를 방에 표시해 둘게요.\' — length gives the answer away")', '(\'V20\', "sentence[2]: distractorsKo option \'이걸 손목밴드와 먼저 맞춰 볼게요.\' is much longer or shorter than the ko \'모두가 알 수 있게 이 알레르기를 방에 표시해 둘게요.\' — length gives the answer away")']
+2.1 Let's have a syringe drawn up and labeled. ['(\'V20\', "sentence[1]: distractorsKo option \'주사기를 미리 꺼내 둡시다.\' is much longer or shorter than the ko \'주사기에 미리 뽑아 두고 라벨을 붙여 둡시다.\' — length gives the answer away")']
+6.3 Let's check her blood pressure again. ['(\'V20\', "sentence[3]: distractorsKo option \'그녀의 혈압은 자동으로도 재져요.\' is much longer or shorter than the ko \'혈압을 다시 확인해요.\' — length gives the answer away")']
+7.2 This looks like bronchospasm, let's escalate. ['(\'V20\', "sentence[2]: distractorsKo option \'높인 단계의 응급 카트를 엽시다.\' is much longer or shorter than the ko \'기관지 경련 같아요, 대응 단계를 높입시다.\' — length gives the answer away")']
+7.4 Anesthesia wants a bronchodilator — can you bring one in? ['(\'V20\', "sentence[4]: distractorsKo option \'확장제를 주는 회로 어댑터를 챙깁시다.\' is much longer or shorter than the ko \'마취과가 기관지 확장제를 달라고 해요. 하나 가져다주시겠어요?\' — length gives the answer away")', '(\'V20\', "sentence[4]: distractorsKo option \'확장제를 주기 전에 함께 대조해 봅시다.\' is much longer or shorter than the ko \'마취과가 기관지 확장제를 달라고 해요. 하나 가져다주시겠어요?\' — length gives the answer away")', '(\'V18\', "sentence[4]: blank answer \'call\' is not a whole word or phrase of en \'Anesthesia wants a bronchodilator — can you bring one in?\'")']
+8.3 Leave her IV line in, and switch only the tubing. ['(\'V20\', "sentence[3]: distractorsKo option \'바꾸는 새 라인의 공기를 빼세요.\' is much longer or shorter than the ko \'정맥 라인은 그대로 두고 수액 세트만 바꾸세요.\' — length gives the answer away")', '(\'V20\', "sentence[3]: distractorsKo option \'바꾼 라인에는 날짜를 붙이세요.\' is much longer or shorter than the ko \'정맥 라인은 그대로 두고 수액 세트만 바꾸세요.\' — length gives the answer away")']
+9.4 Do you think this antibiotic is the most likely cause? ['(\'V20\', "sentence[4]: distractorsKo option \'원인은 알레르기 검사로 확정해요.\' is much longer or shorter than the ko \'이 항생제가 가장 유력한 원인이라고 보세요?\' — length gives the answer away")']
+10.1 Onset right after induction fits the picture. ['(\'V20\', "sentence[1]: distractorsKo option \'유도 시각은 기록지에서 찾아져요.\' is much longer or shorter than the ko \'유도 직후에 시작된 점이 이 양상과 들어맞아요.\' — length gives the answer away")']
+11.3 Can a contrast reaction happen this fast? ['(\'V18\', "sentence[3]: blank answer \'faster\' is not a whole word or phrase of en \'Can a contrast reaction happen this fast?\'")']
+12.3 I'll keep reading the grades while you treat the reaction. ['(\'V18\', \'sentence[3]: blank answer \\\'grade\\\' is not a whole word or phrase of en "I\\\'ll keep reading the grades while you treat the reaction."\')']
+17.3 Don't wait for the pulse to disappear to start chest compressions. ['(\'V20\', "sentence[3]: distractorsKo option \'압박을 시작할 손 위치를 가슴뼈에서 찾으세요.\' is much longer or shorter than the ko \'맥박이 사라질 때까지 기다리지 말고 흉부 압박을 시작하세요.\' — length gives the answer away")', '(\'V20\', "sentence[3]: distractorsKo option \'시작한 압박의 깊이와 속도를 유지하세요.\' is much longer or shorter than the ko \'맥박이 사라질 때까지 기다리지 말고 흉부 압박을 시작하세요.\' — length gives the answer away")']
+19.3 Copy, norepi drip at a low dose — what rate? ['(\'V20\', "sentence[3]: distractorsKo option \'점적을 시작하는 펌프의 전원을 지금 켜세요.\' is much longer or shorter than the ko \'네, 노르에피 지속 점적을 낮은 용량으로요. 속도는 얼마로 할까요?\' — length gives the answer away")', '(\'V20\', "sentence[3]: distractorsKo option \'점적을 시작하기 전에 라인의 흐름을 확인하세요.\' is much longer or shorter than the ko \'네, 노르에피 지속 점적을 낮은 용량으로요. 속도는 얼마로 할까요?\' — length gives the answer away")']
+per-situation [13, 15, 9, 17, 17, 16, 15, 11, 12, 15, 16, 13, 15, 16, 14, 17, 12, 15, 13, 16, 14]
+orphans []
+example en gone {'6.4': ['w-pattern'], '7.4': ['w-bronchodilator', 'w-anesthesia'], '8.3': ['w-switch'], '9.3': ['w-write', 'w-begin'], '9.4': ['w-likely'], '12.3': ['w-treat'], '17.3': ['w-chest', 'w-disappear'], '18.4': ['w-plan'], '19.3': ['w-low'], '16.3': ['w-react']}
+exKo differs {'0.0': ['w-read', 'w-induction'], '0.2': ['w-flag'], '2.0': ['w-epi', 'w-need', 'w-fast'], '2.1': ['w-syringe', 'w-label'], '3.4': ['w-abnormal', 'w-reading', 'w-report', 'w-immediately'], '7.2': ['w-bronchospasm', 'w-escalate'], '8.2': ['w-remove', 'w-contact'], '9.0': ['w-timing', 'w-point'], '10.1': ['w-onset', 'w-fit', 'w-picture'], '12.2': ['w-grade', 'w-drive', 'w-route'], '14.0': ['w-wave', 'w-hit', 'w-later'], '14.2': ['w-bedside', 'w-stay'], '14.3': ['w-biphasic', 'w-happen'], '20.2': ['w-bring', 'w-transport', 'w-trip']}
+dup ko {}
+swap ans pos Counter({0: 7, 1: 7, 2: 7})
+===== 교체 단계 뒤
+0.2 I'll flag these in the room for everyone. ['(\'V20\', "sentence[2]: distractorsKo option \'이걸 모두가 듣게 방에서 읽어 둘게요.\' is much longer or shorter than the ko \'모두가 알 수 있게 이 알레르기를 방에 표시해 둘게요.\' — length gives the answer away")', '(\'V20\', "sentence[2]: distractorsKo option \'이걸 손목밴드와 먼저 맞춰 볼게요.\' is much longer or shorter than the ko \'모두가 알 수 있게 이 알레르기를 방에 표시해 둘게요.\' — length gives the answer away")']
+2.1 Let's have a syringe drawn up and labeled. ['(\'V20\', "sentence[1]: distractorsKo option \'주사기를 미리 꺼내 둡시다.\' is much longer or shorter than the ko \'주사기에 미리 뽑아 두고 라벨을 붙여 둡시다.\' — length gives the answer away")']
+5.0 Set up for 100 percent oxygen in case we need it. ['(\'V20\', "sentence[0]: distractorsKo option \'산소 배관이 단단히 연결됐는지 점검하세요.\' is much longer or shorter than the ko \'필요할 때를 대비해 100퍼센트 산소를 준비해 두세요.\' — length gives the answer away")', '(\'V20\', "sentence[0]: distractorsKo option \'산소 예비 통의 남은 양을 확인하세요.\' is much longer or shorter than the ko \'필요할 때를 대비해 100퍼센트 산소를 준비해 두세요.\' — length gives the answer away")', '(\'V18\', "sentence[0]: blank answer \'needed\' is not a whole word or phrase of en \'Set up for 100 percent oxygen in case we need it.\'")']
+6.1 I'll tell the surgeon — want me to open the fluids? ['(\'V20\', "sentence[1]: distractorsKo option \'수액을 여는 팔을 먼저 말합시다.\' is much longer or shorter than the ko \'집도의에게는 제가 알릴게요. 수액을 열까요?\' — length gives the answer away")', '(\'V20\', "sentence[1]: distractorsKo option \'집도의에게 알리는 값을 띄웁시다.\' is much longer or shorter than the ko \'집도의에게는 제가 알릴게요. 수액을 열까요?\' — length gives the answer away")']
+6.3 Let's check her blood pressure again. ['(\'V20\', "sentence[3]: distractorsKo option \'그녀의 혈압은 자동으로도 재져요.\' is much longer or shorter than the ko \'혈압을 다시 확인해요.\' — length gives the answer away")']
+7.2 This looks like bronchospasm, let's escalate. ['(\'V20\', "sentence[2]: distractorsKo option \'높인 단계의 응급 카트를 엽시다.\' is much longer or shorter than the ko \'기관지 경련 같아요, 대응 단계를 높입시다.\' — length gives the answer away")']
+7.4 Anesthesia wants a bronchodilator — can you bring one in? ['(\'V20\', "sentence[4]: distractorsKo option \'확장제를 주는 회로 어댑터를 챙깁시다.\' is much longer or shorter than the ko \'마취과가 기관지 확장제를 달라고 해요. 하나 가져다주시겠어요?\' — length gives the answer away")', '(\'V20\', "sentence[4]: distractorsKo option \'확장제를 주기 전에 함께 대조해 봅시다.\' is much longer or shorter than the ko \'마취과가 기관지 확장제를 달라고 해요. 하나 가져다주시겠어요?\' — length gives the answer away")', '(\'V18\', "sentence[4]: blank answer \'call\' is not a whole word or phrase of en \'Anesthesia wants a bronchodilator — can you bring one in?\'")']
+8.1 Clamp the antibiotic and swap the IV tubing. ['(\'V18\', "sentence[1]: blank answer \'line\' is not a whole word or phrase of en \'Clamp the antibiotic and swap the IV tubing.\'")']
+8.3 Leave her IV line in, and switch only the tubing. ['(\'V20\', "sentence[3]: distractorsKo option \'바꾸는 새 라인의 공기를 빼세요.\' is much longer or shorter than the ko \'정맥 라인은 그대로 두고 수액 세트만 바꾸세요.\' — length gives the answer away")', '(\'V20\', "sentence[3]: distractorsKo option \'바꾼 라인에는 날짜를 붙이세요.\' is much longer or shorter than the ko \'정맥 라인은 그대로 두고 수액 세트만 바꾸세요.\' — length gives the answer away")']
+9.4 Do you think this antibiotic is the most likely cause? ['(\'V20\', "sentence[4]: distractorsKo option \'원인은 알레르기 검사로 확정해요.\' is much longer or shorter than the ko \'이 항생제가 가장 유력한 원인이라고 보세요?\' — length gives the answer away")']
+10.1 Onset right after induction fits the picture. ['(\'V20\', "sentence[1]: distractorsKo option \'유도 시각은 기록지에서 찾아져요.\' is much longer or shorter than the ko \'유도 직후에 시작된 점이 이 양상과 들어맞아요.\' — length gives the answer away")']
+11.3 Can a contrast reaction happen this fast? ['(\'V18\', "sentence[3]: blank answer \'faster\' is not a whole word or phrase of en \'Can a contrast reaction happen this fast?\'")']
+12.3 I'll keep reading the grades while you treat the reaction. ['(\'V18\', \'sentence[3]: blank answer \\\'grade\\\' is not a whole word or phrase of en "I\\\'ll keep reading the grades while you treat the reaction."\')']
+13.2 Squeeze the bags and get pressure bags ready. ['(\'V18\', "sentence[2]: blank answer \'bags\' occurs 2 times in en — the blank would be ambiguous")']
+15.0 Anesthesia says it's anaphylactic shock — get the epi drawn. ['(\'V20\', "sentence[0]: distractorsKo option \'에피를 뽑는 주사기와 라벨을 꺼내 두세요.\' is much longer or shorter than the ko \'마취과에서 아나필락시스 쇼크라고 해요. 에피를 뽑아 두세요.\' — length gives the answer away")', '(\'V20\', "sentence[0]: distractorsKo option \'뽑아 둔 에피에는 이름과 농도를 표시해 두세요.\' is much longer or shorter than the ko \'마취과에서 아나필락시스 쇼크라고 해요. 에피를 뽑아 두세요.\' — length gives the answer away")']
+15.1 Stop all triggers while anesthesia goes to 100 percent oxygen. ['(\'V20\', "sentence[1]: distractorsKo option \'중단하기 쉽도록 달린 주입을 하나씩 손으로 따라가세요.\' is much longer or shorter than the ko \'마취과가 100퍼센트 산소로 올리는 동안 유발 요인을 모두 중단하세요.\' — length gives the answer away")', '(\'V20\', "sentence[1]: distractorsKo option \'산소로 가면서 회로에 빠진 데가 없는지 살펴 주세요.\' is much longer or shorter than the ko \'마취과가 100퍼센트 산소로 올리는 동안 유발 요인을 모두 중단하세요.\' — length gives the answer away")']
+16.0 Tell me when you push epi, and I'll note the dose and time. ['(\'V20\', "sentence[0]: distractorsKo option \'투여한 에피의 빈 주사기는 따로 모으세요.\' is much longer or shorter than the ko \'에피를 넣을 때 말해 주세요. 용량과 시각을 기록할게요.\' — length gives the answer away")']
+17.3 Don't wait for the pulse to disappear to start chest compressions. ['(\'V20\', "sentence[3]: distractorsKo option \'압박을 시작할 손 위치를 가슴뼈에서 찾으세요.\' is much longer or shorter than the ko \'맥박이 사라질 때까지 기다리지 말고 흉부 압박을 시작하세요.\' — length gives the answer away")', '(\'V20\', "sentence[3]: distractorsKo option \'시작한 압박의 깊이와 속도를 유지하세요.\' is much longer or shorter than the ko \'맥박이 사라질 때까지 기다리지 말고 흉부 압박을 시작하세요.\' — length gives the answer away")']
+18.2 Be ready for a surgical airway in case we can't intubate. ['(\'V20\', "sentence[2]: distractorsKo option \'외과적 기도 준비에 앞서 목 주변을 비우세요.\' is much longer or shorter than the ko \'삽관이 안 될 때를 대비해 외과적 기도 확보를 준비하세요.\' — length gives the answer away")', '(\'V20\', "sentence[2]: distractorsKo option \'외과적 기도를 여는 목에 조명을 맞추세요.\' is much longer or shorter than the ko \'삽관이 안 될 때를 대비해 외과적 기도 확보를 준비하세요.\' — length gives the answer away")']
+19.3 Copy, norepi drip at a low dose — what rate? ['(\'V20\', "sentence[3]: distractorsKo option \'점적을 시작하는 펌프의 전원을 지금 켜세요.\' is much longer or shorter than the ko \'네, 노르에피 지속 점적을 낮은 용량으로요. 속도는 얼마로 할까요?\' — length gives the answer away")', '(\'V20\', "sentence[3]: distractorsKo option \'점적을 시작하기 전에 라인의 흐름을 확인하세요.\' is much longer or shorter than the ko \'네, 노르에피 지속 점적을 낮은 용량으로요. 속도는 얼마로 할까요?\' — length gives the answer away")']
+20.1 Keep the drips running while anesthesia keeps the airway secured. ['(\'V20\', "sentence[1]: distractorsKo option \'유지하는 지속 점적의 남은 양을 봐 두세요.\' is much longer or shorter than the ko \'마취과가 기도를 지키는 동안 지속 점적을 유지하세요.\' — length gives the answer away")', '(\'V20\', "sentence[1]: distractorsKo option \'확보한 기도 튜브의 고정 상태를 봐 두세요.\' is much longer or shorter than the ko \'마취과가 기도를 지키는 동안 지속 점적을 유지하세요.\' — length gives the answer away")']
+per-situation [13, 15, 9, 17, 17, 16, 15, 11, 12, 15, 16, 13, 15, 16, 14, 18, 13, 16, 13, 15, 15]
+orphans []
+example en gone {'1.1': ['w-common', 'w-cause'], '5.0': ['w-set', 'w-percent'], '6.1': ['w-open', 'w-fluid', 'w-surgeon'], '6.4': ['w-pattern'], '7.4': ['w-bronchodilator', 'w-anesthesia'], '8.1': ['w-clamp', 'w-swap', 'w-line'], '8.3': ['w-switch'], '9.1': ['w-infusion', 'w-note', 'w-dose'], '9.2': ['w-pathway'], '9.3': ['w-write', 'w-begin'], '9.4': ['w-likely'], '12.1': ['w-hypotension'], '12.3': ['w-treat'], '13.2': ['w-squeeze'], '15.0': ['w-anaphylactic', 'w-shock', 'w-draw'], '16.1': ['w-repeat', 'w-respond'], '16.2': ['w-back', 'w-closedloop'], '17.2': ['w-assign', 'w-role', 'w-own'], '17.3': ['w-chest', 'w-disappear'], '18.2': ['w-surgical', 'w-intubate'], '18.4': ['w-plan'], '19.0': ['w-refractory', 'w-norepi', 'w-drip'], '19.1': ['w-consider', 'w-glucagon', 'w-betablocker'], '19.2': ['w-alongside', 'w-pressor'], '19.3': ['w-low'], '16.3': ['w-react']}
+exKo differs {'0.0': ['w-read', 'w-induction'], '0.2': ['w-flag'], '2.0': ['w-epi', 'w-need', 'w-fast'], '2.1': ['w-syringe', 'w-label'], '3.4': ['w-abnormal', 'w-reading', 'w-report', 'w-immediately'], '7.2': ['w-bronchospasm', 'w-escalate'], '8.2': ['w-remove', 'w-contact'], '9.0': ['w-timing', 'w-point'], '10.1': ['w-onset', 'w-fit', 'w-picture'], '12.2': ['w-grade', 'w-drive', 'w-route'], '14.0': ['w-wave', 'w-hit', 'w-later'], '14.2': ['w-bedside', 'w-stay'], '14.3': ['w-biphasic', 'w-happen'], '20.2': ['w-bring', 'w-transport', 'w-trip']}
+dup ko {}
+swap ans pos Counter({0: 7, 1: 7, 2: 7})
+===== order 예시 낱말 수
+17 10 Right here — call the code while I open the pads.
+17 11 Pads are open, so help me get them on her chest.
+17 12 With the pads on, get up on the step stool beside her.
+17 13 You're up, and anesthesia says her pressure's under fifty, so start compressions now.
+4 12 Redness, hives or raised bumps, but clear skin doesn't rule it out.
+4 13 The drapes hide those, so I'll ask the scrub to lift this edge.
+4 11 With it lifted, her chest and belly look red to me.
+4 10 That's new since prep, so let's tell anesthesia right now.
+15 11 Anesthesia says it's anaphylactic shock — please call for help right now.
+15 11 With help on the way, bring the code cart to anesthesia.
+15 10 Cart's here, so hand anesthesia the epi they're asking for.
+15 12 While they give it, read us the next step on the algorithm.
+14 12 Not yet — keep her on the monitor, because it can come back.
+14 10 While she's on it, tell her which symptoms to report.
+14 9 Those include itching, tight breathing, or feeling faint again.
+14 10 If she mentions any of them, call anesthesia right away.
+0 11 Yes, her allergies — I have her band and chart right here.
+1 11 Mostly the drugs we give at induction, like relaxants and antibiotics.
+1 12 On top of those, latex matters today because she's allergic to it.
+1 9 That's why I've set out latex-free gloves and supplies.
+1 13 With latex covered, watch her skin with me as each drug goes in.
+2 10 Let me check the code cart by the door first.
+2 9 Found it, the epi is in the top drawer.
+3 11 Start with three: her pressure, her pulse and her end-tidal CO2.
+3 10 Right now all three are steady, so that's our baseline.
+3 13 If any of them moves off that, say it out loud right away.
+3 9 When you do, I'll make sure anesthesia heard you.
+5 9 High-flow oxygen first, so let's check the wall supply.
+5 11 It's flowing well, so can you connect the circuit and bag?
+5 11 With those connected, please squeeze the bag to check for leaks.
+5 10 No leaks, so I'll tell anesthesia the oxygen is ready.
+6 11 Her pressure just fell to seventy, and her pulse is 130.
+6 9 Given those numbers, I'm calling for an extra nurse.
+6 9 Help's coming, so tell me what you need opened.
+6 9 Fluids wide open, copy, I'm opening that line now.
+7 11 No, her airway pressures are up and anesthesia hears a wheeze.
+7 10 That's why I need another pair of hands in here.
+7 12 While you get someone, I'll bring the cart with the inhaled meds.
+7 9 With the cart here, I'll read anesthesia's orders back.
+8 10 Clamp that bag right now, and I'll get new tubing.
+8 12 With it clamped, let's swap the tubing and keep her IV in.
+8 10 Once the new tubing's running, set the old bag aside.
+8 11 Label that bag so we can keep it for the workup.
+9 9 The cefazolin — I've just stopped it and disconnected it.
+10 10 Help's on the way, so could you be our recorder?
+10 10 As recorder, read each drug and time back to anesthesia.
+11 10 Latex or contrast — I'm swapping out anything with latex first.
+12 9 Sure — grade two is moderate, grade three is life-threatening.
+12 11 Here's what I see to match that: hives and low pressure.
+13 11 You take the left line and open it all the way.
+13 10 Now that both flow, let's put pressure bags on them.
+16 10 That's me — say the dose and I'll read it back.
+16 12 That matches what I wrote, so tell me as it goes in.
+16 7 It's in, and I'm marking the time.
+18 10 Her airway's swelling shut, so bring the difficult airway cart.
+18 10 While you get it, I'll call for more anesthesia help.
+18 8 Open the cart here, by anesthesia's right hand.
+18 11 They'll call the tube size, and I'll call out her saturation.
+19 8 On it — I'm getting two infusion pumps now.
+19 10 Pumps are here, so tell me the drug and rate.
+19 9 Copy, I'll read those back and label the lines.
+19 9 The drip's running, and I'm watching the arterial line.
+20 13 Anesthesia wants her in the ICU, so please call the charge nurse there.
+20 10 They have a bed, so I'm packing the transport gear.
+20 11 Everything's on board, so I'll ask anesthesia if we can go.
+===== 비KP decoy·blank 자리
+17.3 blank pulse 1 | decoy if the cuff | old chunks ['Start chest compressions', 'if the pulse', 'disappears', '.'] | dKo ['압박을 시작할 손 위치를 가슴뼈에서 찾으세요.', '시작한 압박의 깊이와 속도를 유지하세요.']
+12.3 blank grade 0 | decoy print it | old chunks ["Let's grade this reaction", 'before we', 'treat it', '.'] | dKo ['등급을 매길 때 볼 피부를 지금 드러내요.', '치료에 쓸 카트를 방 안으로 옮겨요.']
+8.3 blank IV 1 | decoy a fresh pillowcase | old chunks ['Switch to', 'a fresh IV line', 'immediately', '.'] | dKo ['바꾸는 새 라인의 공기를 빼세요.', '바꾼 라인에는 날짜를 붙이세요.']
+7.4 blank call 0 | decoy Let's label | old chunks ["Let's give", 'a bronchodilator', 'and call anesthesia', '.'] | dKo ['확장제를 주는 회로 어댑터를 챙깁시다.', '확장제를 주기 전에 함께 대조해 봅시다.']
+16.3 blank reacting 1 | decoy sneezing | old chunks ['Give another dose', "if she's still", 'reacting', '.'] | dKo ['한 번 더 투여하는 팔 라인을 비워 두세요.', '다음 투여분을 손 앞에 미리 대 두세요.']
+19.3 blank drip 1 | decoy at a low table | old chunks ['Start', 'the norepi drip', 'at a low dose', '.'] | dKo ['점적을 시작하는 펌프의 전원을 지금 켜세요.', '점적을 시작하기 전에 라인의 흐름을 확인하세요.']
+19.4 blank responding 1 | decoy a second clipboard | old chunks ["She's not responding", ", let's add", 'a second pressor', '.'] | dKo ['추가하는 승압제의 펌프를 더 가져옵시다.', '추가되는 약을 복창하고 라벨을 붙입시다.']
+6.4 blank early 1 | decoy This drape fits | old chunks ['This pattern fits', 'early anaphylaxis', 'until proven otherwise', '.'] | dKo ['초기 아나필락시스는 피부 증상이 가려져 늦게 눈에 띄기도 해요.', '달리 밝혀지기 전까지는 이 양상을 시간순으로 계속 지켜봐요.']
+9.3 blank began 1 | decoy the drapes arrived | old chunks ['Write down', 'exactly when', 'the reaction began', '.'] | dKo ['반응이 정확히 언제 시작됐는지 말해 주세요.', '반응이 처음 보인 화면의 활력을 뽑아 두세요.']
+9.4 blank cause 1 | decoy color | old chunks ['This antibiotic', 'is the most likely', 'cause', '.'] | dKo ['원인은 알레르기 검사로 확정해요.', '반응이 난 약은 앞으로 피할 대상이에요.']
+11.3 blank faster 0 | decoy usually sound | old chunks ['Contrast reactions', 'usually happen', 'much faster', '.'] | dKo ['조영제 반응에도 두드러기가 나타나요.', '조영제 종류와 주입 때는 기록지에 적혀요.']
+16.4 blank route 1 | decoy the brand | old chunks ['Confirm', 'the route', 'before every dose', '.'] | dKo ['경로를 확인하게 라인 끝을 비추세요.', '투여가 끝난 주사기는 모아 두세요.']
+18.4 blank backup 1 | decoy Have a backup pen | old chunks ['Have a backup plan', 'ready', "in case we can't", 'intubate', '.'] | dKo ['대안 계획에 쓰는 기구를 하나씩 복창하세요.', '계획을 준비하도록 머리맡 공간을 넓히세요.']
+words changed old->new
+17.3 ['w-chest', 'w-compression', 'w-pulse', 'w-disappear'] -> ['w-chest', 'w-compression', 'w-pulse', 'w-disappear']
+12.3 ['w-grade', 'w-reaction', 'w-treat'] -> ['w-grade', 'w-reaction', 'w-treat']
+8.3 ['w-switch', 'w-iv', 'w-line', 'w-immediately'] -> ['w-switch', 'w-iv', 'w-line']
+7.4 ['w-give', 'w-bronchodilator', 'w-call', 'w-anesthesia'] -> ['w-anesthesia', 'w-bronchodilator', 'w-bring']
+16.3 ['w-give', 'w-dose', 'w-react'] -> ['w-react', 'w-dose']
+19.3 ['w-start', 'w-norepi', 'w-drip', 'w-low', 'w-dose'] -> ['w-norepi', 'w-drip', 'w-low', 'w-dose']
+19.4 ['w-respond', 'w-second', 'w-pressor'] -> ['w-respond', 'w-second', 'w-pressor']
+6.4 ['w-pattern', 'w-anaphylaxis', 'w-early'] -> ['w-pattern', 'w-fit', 'w-anaphylaxis', 'w-early', 'w-epi']
+9.3 ['w-write', 'w-reaction', 'w-begin'] -> ['w-write', 'w-reaction', 'w-begin']
+9.4 ['w-antibiotic', 'w-likely', 'w-cause'] -> ['w-antibiotic', 'w-likely', 'w-cause']
+11.3 ['w-contrast', 'w-reaction', 'w-happen', 'w-fast'] -> ['w-contrast', 'w-reaction', 'w-happen', 'w-fast']
+16.4 ['w-confirm', 'w-route', 'w-dose'] -> ['w-confirm', 'w-route', 'w-dose']
+18.4 ['w-plan', 'w-ready', 'w-intubate'] -> ['w-plan', 'w-ready', 'w-first']
+why 길이 (91, '17.0') (81, '16.4')

@@ -1,0 +1,316 @@
+# row: [tag, icon, why, decoy, [form, ko], [form, ko], [answer, wrong x3]]
+- title: 기관지 경련 감시
+  s:
+  - - 호흡 보고
+    - stetho
+    - 들리는 소리와 화면의 변화를 함께 말하면 근거 두 가지가 한 번에 전해져요.
+    - table height
+    - [F, 좁아진 기관지는 숨을 내쉬기 어려워요.]
+    - [F, 기도압 알람은 설정값에서 울려요.]
+    - [wheezing, snoring, hiccups, sneezing]
+  - - 환기 어려움
+    - faceWorried
+    - getting을 쓰면 상태가 지금도 나빠지는 중이라는 흐름이 보여요.
+    - to position
+    - [F, 기관지 경련은 기도를 좁게 만들어요.]
+    - [F, 쌕쌕거림이 줄면 공기가 막힌 것일 수 있어요.]
+    - [ventilate, shave, photograph, weigh]
+  - - 대응 격상
+    - siren
+    - looks like로 판단의 여지를 두면서 let's로 바로 움직이자고 해요.
+    - like a nosebleed
+    - [P, 단계를 높이기 전에 카트를 당깁시다.]
+    - [O, 높인 단계의 응급 카트를 엽시다.]
+    - [bronchospasm, nosebleed, heartburn, fatigue]
+  - - 압력 상승
+    - chartup
+    - every breath를 붙이면 한 번 튄 값이 아니라 이어지는 변화라는 게 전해져요.
+    - Her armboard
+    - [O, 그녀의 기도압이 숨쉴 때마다 화면에 나타나고 있어요.]
+    - [F, 기도압 값은 마취 기록지에 순서대로 남고 있어요.]
+    - [breath, week, shift, meal]
+  - - 처치 제안
+    - pill
+    - give와 call이 and로 이어진 문장이에요. 어떤 약을 쓸지는 마취과의 판단을 따라요.
+    - Let's label
+    - [P, 확장제를 주는 회로 어댑터를 챙깁시다.]
+    - [P, 확장제를 주기 전에 함께 대조해 봅시다.]
+    - [call, thank, photograph, badge]
+  order:
+    ko: 쌕쌕거림에 답하는 순서
+    why: 들은 것을 확인해 주고 도움을 부른 다음, 약이 든 카트를 가져와, 지시를 복창해요.
+    lines:
+    - ['Yes, the peak pressure on the screen matches what you hear.', monitor, '네, 화면의 최고압도 들으신 것과 맞아요.', 확인]
+    - [I'm calling for more hands because of that., pager, 그래서 손을 더 부를게요., 호출]
+    - ['Once that call''s made, I''ll bring the cart with the inhaled meds.', run, 호출하고 나면 흡입약이 든 카트를 가져올게요., 준비]
+    - ['Cart''s here, so name the drug and I''ll read it back.', speech, '카트 왔어요, 약 이름을 말씀하시면 복창할게요.', 복창]
+- title: 원인 물질 중단
+  s:
+  - - 즉시 중단
+    - cross
+    - whatever we just started는 이름을 따지기 전에 방금 것부터 멈추라는 말이에요.
+    - just folded
+    - [P, 중단하게 방금 연 줄을 짚으세요.]
+    - [O, 중단한 백은 버리지 말고 남기세요.]
+    - [started, folded, counted, cleaned]
+  - - 라인 교체
+    - redo
+    - Clamp와 swap을 순서대로 말해 먼저 막고 그다음 바꾸게 해요.
+    - the gown
+    - [P, 교체하는 라인에는 수액만 채우세요.]
+    - [P, 잠근 항생제 백은 원인 확인용으로 남기세요.]
+    - [line, gown, drape, pillow]
+  - - 라텍스 제거
+    - shield
+    - too를 붙여 약만이 아니라 접촉 물질도 함께 빼자고 해요.
+    - from the inventory
+    - [P, 제거하는 라텍스를 서랍까지 살피세요.]
+    - [P, 제거한 라텍스는 방 밖에 모으세요.]
+    - [latex, cotton, paper, steel]
+  - - 라인 새로
+    - gear
+    - fresh는 남아 있는 약이 따라 들어가지 않을 새것이라는 뜻을 담아요.
+    - a fresh pillowcase
+    - [P, 바꾸는 새 라인의 공기를 빼세요.]
+    - [P, 바꾼 라인에는 날짜를 붙이세요.]
+    - [IV, suture, phone, laundry]
+  - - 장갑 치우기
+    - run
+    - out of the room now까지 말해 벗어 두는 데서 그치지 않게 해요.
+    - Count
+    - [P, 치우는 장갑이 더 있는지 지금 서랍을 여세요.]
+    - [P, 치운 장갑 대신 라텍스 없는 것을 놓으세요.]
+    - [gloves, clocks, charts, blankets]
+  order:
+    ko: 원인 물질 끊는 순서
+    why: 지시를 받았다고 답하며 잠그고, 새 라인을 연결하고, 남은 백을 분리해 둔 뒤, 결과를 알려요.
+    lines:
+    - ['Stopping it now, I''m clamping the antibiotic line.', cross, '지금 중단해요, 항생제 라인을 잠가요.', 중단]
+    - ['With that clamped, I''ll set up a fresh line for you.', redo, 잠갔으니 새 라인을 준비해 드릴게요., 교체]
+    - ['Once the new line''s running, I''ll set the old bag aside.', pushpin, 새 라인이 들어가면 쓰던 백은 따로 둘게요., 보관]
+    - ['Done, the bag''s labeled and kept for the workup.', check, '됐어요, 백에 표시해서 검사용으로 남겼어요.', 보고]
+- title: 항생제 유발 반응
+  s:
+  - - 시점 근거
+    - calendar
+    - points to는 확정 대신 근거가 가리키는 쪽을 말하는 표현이에요.
+    - the thermostat
+    - [O, 시간 관계는 투여 순서로 따져요.]
+    - [F, 첫 투여에도 반응은 생겨요.]
+    - [timing, color, price, size]
+  - - 중단·기록
+    - pencil
+    - Stop을 먼저 두고 note를 뒤에 두어 기록 때문에 중단이 밀리지 않게 해요.
+    - the weight
+    - [P, 주입을 중단하게 펌프 앞을 비키세요.]
+    - [O, 중단한 항생제 백은 검토용으로 챙기세요.]
+    - [infusion, suction, dressing, traction]
+  - - 대응 시작
+    - run
+    - pathway라는 말은 정해진 순서대로 함께 움직이자는 뜻을 담아요.
+    - the warming protocol
+    - [P, 대응 경로를 시작하는 지침 카드를 펼칩시다.]
+    - [O, 대응에 필요한 응급 카트를 옮깁시다.]
+    - [pathway, meeting, survey, break]
+  - - 시작 시각
+    - pencil
+    - exactly when으로 대략이 아니라 정확한 시점을 요청해요.
+    - the drapes arrived
+    - [M, 반응이 정확히 언제 시작됐는지 말해 주세요.]
+    - [P, 반응이 처음 보인 화면의 활력을 뽑아 두세요.]
+    - [began, ended, moved, faded]
+  - - 원인 판단
+    - magnify
+    - the most likely는 확정이 아니라 가능성이 가장 높다는 말이에요.
+    - color
+    - [F, 원인은 알레르기 검사로 확정해요.]
+    - [F, 반응이 난 약은 앞으로 피할 대상이에요.]
+    - [cause, outcome, order, excuse]
+  order:
+    ko: 항생제 반응에 움직이기
+    why: 주입을 멈추고 확인한 뒤 도움을 부르고, 지시를 받아 복창하고, 시각을 남겨요.
+    lines:
+    - ['Agreed, the cefazolin is off and disconnected.', cross, '동의해요, 세파졸린은 잠그고 분리했어요.', 중단]
+    - ['With it off, I''m getting extra staff and the code cart.', pager, 껐으니 추가 인력과 응급 카트를 부를게요., 호출]
+    - ['Both are coming, so give me your next order.', speech, 둘 다 오고 있으니 다음 지시를 주세요., 지시]
+    - ['Copy, and I''m writing that order down with the time.', pencil, '알겠어요, 그 지시를 시각과 함께 적을게요.', 기록]
+- title: 근이완제 반응
+  s:
+  - - 원인 지식
+    - pill
+    - a leading cause라고 해 여러 원인 가운데 큰 것이라는 무게만 실어요.
+    - a leading brand
+    - [F, 수술포 아래의 발진은 늦게 눈에 띄는 소견이에요.]
+    - [F, 트립타아제는 아나필락시스를 따질 때 보는 검사예요.]
+    - [anaphylaxis, hiccups, nausea, shivering]
+  - - 양상 일치
+    - compass
+    - fits the picture는 시점과 증상이 맞아떨어진다는 임상 관용 표현이에요.
+    - fits the armboard
+    - [O, 유도 직후에는 여러 약이 잇따라 들어가요.]
+    - [F, 유도 시각은 기록지에서 찾아져요.]
+    - [induction, recovery, closure, admission]
+  - - 약·시각 기록
+    - pencil
+    - which와 exact time을 함께 말해 빠지기 쉬운 두 항목을 챙겨요.
+    - which pillow
+    - [M, 어떤 이완제였는지와 정확한 시각을 말해 주세요.]
+    - [O, 기록에 참고하게 이완제 약병을 모아 놓으세요.]
+    - [exact, rough, usual, planned]
+  - - 시점 보고
+    - bell
+    - 약 이름과 right after를 함께 말해 시간 관계를 사실대로 전해요.
+    - we weighed her
+    - [O, 로쿠로늄은 삽관을 돕는 근이완제예요.]
+    - [F, 투여한 약은 차례대로 적혀 있어요.]
+    - [reaction, incision, transfer, count]
+  - - 투여 기록
+    - board
+    - Note which … and exactly when처럼 물음의 모양으로 말하면 적을 칸이 분명해져요.
+    - was stitched
+    - [M, 어떤 약물을 언제 줬는지 말하세요.]
+    - [O, 기록과 맞춰 보도록 약병을 모으세요.]
+    - [given, billed, stocked, spilled]
+  order:
+    ko: 근이완제 의심에 답하기
+    why: 투여 시점을 확인해 주고 도움을 부른 뒤, 기록을 맡겠다고 하고, 그 기록을 읽어 맞춰요.
+    lines:
+    - ['Yes, it went in just before her pressure changed.', calendar, '네, 혈압이 변하기 직전에 들어갔어요.', 확인]
+    - [That's enough for me to call for help now., pager, 그 정도면 지금 도움을 부를게요., 호출]
+    - ['Help''s on the way, and I''ll be the recorder.', pencil, '도움이 오고 있고, 기록은 제가 맡을게요.', 역할]
+    - ['As recorder, I''ll read each drug and time back to you.', speech, 기록자로서 약과 시각을 되읽어 드릴게요., 복창]
+- title: 조영제·라텍스 감별
+  s:
+  - - 원인 감별
+    - magnify
+    - Was it A or B?로 후보 둘을 나란히 놓아 좁혀 보자고 해요.
+    - the tourniquet
+    - [Q, '조영제와 라텍스 노출 때가 적혀 있을까요?']
+    - [Q, '조영제인지 라텍스인지 검사로 가려질까요?']
+    - [exposure, delivery, donation, invoice]
+  - - 진행 속도
+    - chartup
+    - often으로 늘 그렇다고 단정하지 않아요.
+    - often smell
+    - [O, 라텍스 반응은 대개 피부 접촉에서 시작돼요.]
+    - [F, 라텍스가 든 물품은 포장에 표시해요.]
+    - [slowly, loudly, evenly, neatly]
+  - - 제거·기록
+    - shield
+    - remove를 앞에 두어 시각을 따지는 동안에도 노출이 이어지지 않게 해요.
+    - the contrast brand
+    - [P, 라텍스를 제거하고 대신 쓸 물품을 바로 꺼내요.]
+    - [M, 라텍스를 제거하고 조영제 투여 시각을 불러요.]
+    - [timing, price, flavor, shelf]
+  - - 속도 대비
+    - run
+    - usually를 써서 경향이지 규칙은 아니라는 여지를 남겨요.
+    - usually sound
+    - [F, 조영제 반응에도 두드러기가 나타나요.]
+    - [F, 조영제 종류와 주입 때는 기록지에 적혀요.]
+    - [faster, cheaper, quieter, cleaner]
+  - - 순서 확인
+    - compass
+    - came first로 어느 쪽이 먼저였는지를 감별의 실마리로 삼자고 해요.
+    - which trolley
+    - [P, 각 노출 시각을 적는 빈칸을 만듭시다.]
+    - [P, 노출 순서가 보이게 기록지를 펼칩시다.]
+    - [exposure, specimen, bandage, stretcher]
+  order:
+    ko: 원인 가려내는 순서
+    why: 함께 보겠다고 답하며 의심 물품부터 빼고, 시각을 모아, 차례를 보고해요.
+    lines:
+    - ['Okay, first I''m swapping out anything with latex.', shield, '네, 먼저 라텍스가 든 것부터 바꿀게요.', 제거]
+    - ['While I swap, the recorder can pull the contrast time.', calendar, 바꾸는 동안 기록자가 조영제 시각을 찾아요., 시각]
+    - [I'll compare that time with when the gloves touched her., magnify, 그 시각을 장갑이 닿은 때와 비교할게요., 비교]
+    - ['Comparing them, the contrast went in just before the rash.', speech, 비교해 보니 발진 직전에 조영제가 들어갔어요., 보고]
+- title: 중증도 등급 사정
+  s:
+  - - 등급 기준
+    - board
+    - 두 등급을 나란히 놓고 차이를 대비해 말하는 구조예요.
+    - bone only
+    - [F, 등급을 나누는 기준표는 병원 지침에 실려요.]
+    - [F, 중증도는 피부와 순환과 호흡을 보고 정해요.]
+    - [skin, bone, hair, nail]
+  - - 등급 판단
+    - monitor
+    - so this is는 앞에 말한 소견에서 결론으로 넘어가는 연결이에요.
+    - She has dentures
+    - [F, 등급 판단은 시간이 지나며 바뀌어요.]
+    - [F, 마취 중인 환자는 증상을 말하기 어려워요.]
+    - [hypotension, constipation, itching, nausea]
+  - - 등급 의미
+    - compass
+    - drives는 여기서 '좌우하다'라는 뜻의 동사예요.
+    - and flavor
+    - [O, 등급이 인계 내용에도 그대로 담겨요.]
+    - [F, 에피는 아나필락시스의 첫째 약이에요.]
+    - [drives, cancels, hides, erases]
+  - - 사정 제안
+    - pencil
+    - grade는 동사로 '등급을 매기다'라는 뜻이에요.
+    - print it
+    - [O, 등급을 매길 때 볼 피부를 지금 드러내요.]
+    - [P, 치료에 쓸 카트를 방 안으로 옮겨요.]
+    - [grade, photograph, rename, dispute]
+  - - 치료 강도
+    - chartup
+    - faster, stronger처럼 비교급 둘을 겹쳐 차이를 분명히 해요.
+    - ', thicker blankets'
+    - [U, 낮은 등급도 갑자기 나빠질 수 있어 지켜봐야 해요.]
+    - [F, 치료에 대한 반응은 활력 변화로 계속 살펴야 해요.]
+    - [grades, beds, floors, shelves]
+  order:
+    ko: 등급을 함께 맞추기
+    why: 소견을 모아 말하고 빠진 것을 확인한 뒤, 판단을 청하고, 받은 등급을 남겨요.
+    lines:
+    - ['Sure, here''s what I see: hives and low pressure.', magnify, '네, 제가 본 건 두드러기와 저혈압이에요.', 소견]
+    - ['Besides those, I haven''t heard any wheeze from here.', stetho, 그 밖에 여기서는 쌕쌕거림은 안 들려요., 추가]
+    - ['Given all that, what grade would you call it?', speech, '그걸 다 보면 몇 등급으로 보세요?', 질문]
+    - ['I''ll chart the grade you give, with the time.', pencil, 말씀하신 등급을 시각과 함께 적을게요., 기록]
+- title: 수액 부하 대응
+  s:
+  - - 전개방 요청
+    - run
+    - wide open은 조절기를 끝까지 연다는 현장 표현이라 짧게 통해요.
+    - both monitors
+    - [O, 열기 좋게 두 라인의 조절기를 앞으로 빼세요.]
+    - [P, 열어 둔 두 라인의 삽입 부위도 보세요.]
+    - [IVs, monitors, curtains, lamps]
+  - - 필요량 예고
+    - bulb
+    - not milliliters를 덧붙여 평소와 다른 규모라는 걸 대비시켜요.
+    - ', not stitches'
+    - [F, 들어간 수액의 양은 백마다 따로 더해 볼 수 있어요.]
+    - [F, 아나필락시스에서는 혈관에서 수분이 빠져나갈 수 있어요.]
+    - [liters, pills, patches, sutures]
+  - - 압력 준비
+    - gear
+    - Squeeze처럼 몸으로 하는 동사를 쓰면 지금 손을 대라는 뜻이 분명해요.
+    - the sponge count ready
+    - [O, 짜는 백에 공기가 드는지 살피세요.]
+    - [P, 짜는 동안 여분 백을 옮기세요.]
+    - [bags, gowns, drapes, sheets]
+  - - 추가 라인
+    - bandage
+    - a second로 지금 라인에 하나를 더하자는 뜻을 분명히 해요.
+    - in her chart
+    - [P, 확보하는 팔의 커프를 옮겨요.]
+    - [P, 확보한 라인의 고정 테이프를 챙겨요.]
+    - [arm, hair, gown, cushion]
+  - - 개방 유지
+    - check
+    - Keep … running으로 이미 연 것을 줄이지 말라고 해요.
+    - Keep both suction hoses
+    - [O, 열어 둔 라인의 꺾인 데를 펴세요.]
+    - [P, 열린 라인 곁에 다음 백을 거세요.]
+    - [fluid, gas, suction, cable]
+  order:
+    ko: 두 라인 수액 열기
+    why: 지시를 복창하며 첫 라인을 열고, 다음 라인을 연 뒤, 백을 눌러 주고 결과를 알려요.
+    lines:
+    - ['Wide open on both, starting with the left.', run, '둘 다 전개방, 왼쪽부터 열게요.', 복창]
+    - ['Left is running, so I''m opening the right one.', gear, 왼쪽은 들어가니 오른쪽을 열어요., 진행]
+    - ['Now that both flow, I''ll put pressure bags on them.', handshake2, 둘 다 흐르니 압력백을 달게요., 가압]
+    - ['With the bags squeezing, I''ll call out volumes as they finish.', speech, 압력이 걸렸으니 백이 끝날 때마다 양을 말할게요., 보고]

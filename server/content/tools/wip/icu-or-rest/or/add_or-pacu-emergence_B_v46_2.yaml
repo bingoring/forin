@@ -1,0 +1,421 @@
+# s: [tag, icon, why, decoy, d1, form1(A=action/status, F=fact), d2, form2, blank_answer, [wrong x3]]
+- title: 잔류 근이완 감시
+  s:
+  - - 근력 보고
+    - stetho
+    - 쥐는 힘과 머리 들기를 나란히 말해야 근력 소견이 한 번에 전해져요.
+    - and leg lift
+    - 머리 들기는 근력 회복을 보는 검사예요.
+    - F
+    - 근이완이 남으면 손힘도 약해지곤 하죠.
+    - F
+    - weak
+    - [sore, cold, sweaty]
+  - - 가능성 제시
+    - bulb
+    - '"may be"는 진단을 단정하지 않고 가능성을 마취과에 넘기는 말이에요.'
+    - a muscle cramp
+    - 신경근 차단인지 검사해요.
+    - F
+    - 차단이 남으면 숨도 약해져요.
+    - F
+    - residual
+    - [temporary, complete, local]
+  - - 마취과 알림
+    - pager
+    - 알리는 일과 지켜보는 일을 함께 말해 환자가 비지 않게 해요.
+    - and update her
+    - 마취팀에 알릴 때 호흡음도 전합시다.
+    - A
+    - 마취팀이 올 때까지 호흡을 살핍시다.
+    - A
+    - monitor
+    - [weigh, bathe, feed]
+  - - 근력 검사
+    - handshake2
+    - 두 동작을 한 번에 부탁하면 손과 목의 근력을 함께 볼 수 있어요.
+    - and lift your leg
+    - 제 손을 쥐고 머리 드는 게 힘드세요?
+    - A
+    - 머리를 들 때 어지러우면 말씀해 주시겠어요?
+    - A
+    - head
+    - [knee, foot, elbow]
+  - - 지속 관찰
+    - magnify
+    - '"until it returns"로 언제까지 볼지 정해 두면 감시가 끊기지 않아요.'
+    - until it beeps
+    - 힘이 돌아오는 정도를 적어 둘게요.
+    - A
+    - 힘이 돌아오는지 가끔 쥐게 할게요.
+    - A
+    - strength
+    - [weight, appetite, vision]
+  order:
+    ko: 잔류 근이완 보고 순서
+    why: 걱정에 동의하고 바로 알린 뒤, 호흡을 보고 힘의 회복을 이어서 지켜봐요.
+    lines:
+    - ['I''m worried too, so I''m notifying anesthesia about that weakness.', pager, '저도 걱정돼요, 마취팀에 알릴게요', 알림]
+    - ['While they''re on the way, I''ll check her breathing and saturation.', stetho, 오는 동안 호흡과 산소포화도를 볼게요, 사정]
+    - ['With those checked, I''ll test her grip and head lift again.', handshake2, 그 확인 뒤 악력과 머리 들기를 다시 볼게요, 재검]
+    - [I'll report all of that to anesthesia when they arrive., speech, 오시면 그 모두를 전할게요, 보고]
+- title: shivering 대응
+  s:
+  - - 가온 제공
+    - fire
+    - '"right now"로 바로 움직인다고 알리면 추위를 참는 시간이 덜 길게 느껴져요.'
+    - extra towels
+    - 따뜻한 담요는 떨림을 덜어 주는 법이에요.
+    - F
+    - 지금 젖은 시트를 걷어 드릴게요.
+    - A
+    - blankets
+    - [towels, gowns, socks]
+  - - 떨림 설명
+    - bulb
+    - 흔한 일이라고 말해 주되 체온은 따로 확인해야 해요.
+    - as you sit up
+    - 깨어날 때에는 체온도 같이 재요.
+    - F
+    - 떨림은 열을 내려는 반응이에요.
+    - F
+    - common
+    - [rare, serious, painful]
+  - - 약 선택지
+    - pill
+    - 떨림에 약을 쓸지는 오더를 따르는 일이라, 환자에게는 확인하겠다고 말해요.
+    - to help it spread
+    - 떨림에 쓸 약이 있는지 물어볼게요.
+    - A
+    - 약을 써도 되는지 마취과에 물을게요.
+    - A
+    - settle
+    - [spread, start, double]
+  - - 공감 안심
+    - handshake2
+    - 불편을 먼저 인정하고 나서 전망을 말해야 빈말로 들리지 않아요.
+    - but the monitor
+    - 불편하신 거 알아요, 어느 쪽이 제일 떨리는지 볼게요.
+    - A
+    - 불편하시죠, 떨림은 추위 때문일지도 몰라요.
+    - F
+    - uncomfortable
+    - [embarrassing, convenient, entertaining]
+  - - 가온·체온
+    - monitor
+    - 가온과 체온 확인을 함께 말해야 효과를 수치로 볼 수 있어요.
+    - your bed height
+    - 몸을 데울 담요를 꺼내 옵시다.
+    - A
+    - 몸을 데우기 전에 시트를 걷읍시다.
+    - A
+    - temperature
+    - [prescription, handwriting, appointment]
+  order:
+    ko: 떨림 환자 대응 순서
+    why: 먼저 따뜻하게 하고 체온을 잰 뒤, 결과를 전하고 약을 알아봐요.
+    lines:
+    - ['I can see you''re freezing, so here''s a warm blanket.', fire, '많이 추우시죠, 따뜻한 담요예요', 가온]
+    - ['With that on, I''ll check your temperature.', monitor, 덮은 채로 체온을 잴게요, 측정]
+    - [I'll share that number with anesthesia and mention the shaking., pager, 그 수치와 떨림을 마취과에 전할게요, 보고]
+    - ['If they order medicine after hearing that, I''ll bring it.', pill, 들은 뒤 처방이 나면 약을 가져올게요, 후속]
+- title: 기도 폐쇄 조기 인지
+  s:
+  - - 폐쇄 인지
+    - siren
+    - 들은 소리와 판단을 이어 말하면 왜 지금 움직여야 하는지 전해져요.
+    - — his stomach
+    - 코골이는 혀가 뒤로 처지면 생기곤 하죠.
+    - A
+    - 코골이가 커져요 — 기도 쪽을 보고 있어요.
+    - F
+    - snoring
+    - [coughing, sneezing, humming]
+  - - 턱 밀기
+    - bandage
+    - 처치 이름을 그대로 불러 주면 함께 손을 맞춰 바로 할 수 있어요.
+    - a leg raise
+    - 머리맡에 서서 손 위치를 잡읍시다.
+    - A
+    - 턱이 처지면 혀가 기도를 막는 걸 잊지 맙시다.
+    - F
+    - jaw
+    - [knee, hip, toe]
+  - - 기도기 준비
+    - gear
+    - '"if needed"는 쓸지 말지를 정하기 전에 손 닿는 곳에 두자는 뜻이에요.'
+    - a nasal cannula
+    - 필요한 구강 기도기 크기를 대 보세요.
+    - A
+    - 구강 기도기 쪽 서랍을 열어 두세요.
+    - A
+    - oral
+    - [ostomy, ear, eye]
+  - - 원거리 청취
+    - speaker
+    - 어디서 들렸는지 말하면 소리가 얼마나 큰지 알 수 있어요.
+    - from the hallway
+    - 문가의 코골이가 지금은 거칠어요.
+    - A
+    - 코골이를 곁에서 다시 살필게요.
+    - A
+    - doorway
+    - [pharmacy, stairwell, lobby]
+  - - 도움 요청
+    - pager
+    - 폐쇄가 남으면 바로 도움을 부른다는 기준을 팀이 함께 알아 둬요.
+    - for a chair
+    - 도움을 요청할 버튼 위치를 봅시다.
+    - A
+    - 이어진 폐쇄는 산소를 낮춘다는 데 유의합시다.
+    - F
+    - help
+    - [linens, privacy, directions]
+  order:
+    ko: 코골이 기도 폐쇄 대응 순서
+    why: 도움을 부르며 턱을 밀어 올리고, 공기 흐름을 듣고, 도착한 사람에게 전해요.
+    lines:
+    - [On it — I'm calling for help and doing a jaw thrust., siren, '네, 도움을 부르고 턱을 밀어 올릴게요', 처치]
+    - ['While I hold that thrust, I''m listening for air movement.', stetho, 턱을 유지하며 공기 흐름을 들을게요, 사정]
+    - ['With that airflow in mind, I''ll keep an oral airway handy.', gear, 그 공기 흐름을 염두에 두고 기도기를 곁에 둘게요, 대비]
+    - ['When help arrives, I''ll report what I''ve heard and done.', speech, 도움이 오면 들은 것과 한 것을 알릴게요, 보고]
+- title: 저산소 조기 감시
+  s:
+  - - 포화도 보고
+    - monitor
+    - '"drifting down"은 서서히 내려간다는 흐름까지 담은 말이에요.'
+    - on her arm
+    - 산소포화도 90은 정상보다 낮은 편이에요.
+    - F
+    - 산소포화도는 손끝에 끼운 센서로 재요.
+    - F
+    - saturation
+    - [pressure, temperature, count]
+  - - 산소·자극
+    - bulb
+    - 산소 늘리기와 깨우기를 함께 말해 두 손이 동시에 움직여요.
+    - and dim the screen
+    - 늘릴 산소 유량계를 찾읍시다.
+    - A
+    - 산소 부족은 안색에 드러남을 압시다.
+    - A
+    - oxygen
+    - [alarm, monitor, chart]
+  - - 추세 관찰
+    - chartup
+    - '"the trend"는 한 번의 값보다 방향을 보라는 말이에요.'
+    - the clock
+    - 깊게 숨쉬는 법을 천천히 보여 주세요.
+    - A
+    - 깊은 호흡은 폐를 펴는 데 도움이 돼요.
+    - F
+    - trend
+    - [clock, pain, drain]
+  - - 이전 수치
+    - redo
+    - 직전 값을 알려 주면 얼마나 빨리 바뀌었는지 판단할 수 있어요.
+    - was on the screen
+    - 산소포화도는 몇 분 사이에도 바뀌어요.
+    - F
+    - 몇 분 전 산소포화도도 제가 재 뒀어요.
+    - A
+    - saturation
+    - [elimination, medication, hydration]
+  - - 재측정·곁 지키기
+    - magnify
+    - 수치를 의심해 다시 재면서도 환자 곁을 떠나지 않아요.
+    - and stay seated
+    - 수치를 다시 확인할 센서를 손에 듭시다.
+    - A
+    - 안색도 같이 살피고 옆에 섭시다.
+    - A
+    - reading
+    - [wristband, armrest, label]
+  order:
+    ko: 산소포화도 하락 대응 순서
+    why: 산소를 올리며 도움을 부르고, 자극하고 지켜본 결과를 전해요.
+    lines:
+    - [Agreed — I'm raising her oxygen and calling anesthesia., pager, '네, 산소를 올리고 마취과를 부를게요', 처치]
+    - ['While they''re coming, I''ll stimulate her and coach deep breaths.', speech, 오시는 동안 깨우고 깊은 숨을 유도할게요, 자극]
+    - ['As she takes those breaths, I''ll watch the saturation trend.', chartup, 그 호흡 동안 산소포화도 흐름을 볼게요, 감시]
+    - [I'll report that trend to anesthesia at the bedside., monitor, 그 흐름을 침상에서 전할게요, 보고]
+- title: 서맥·저혈압 관찰
+  s:
+  - - 서맥·저혈압
+    - monitor
+    - 수치와 혈압 상태를 한 문장에 담으면 심박과 혈압이 함께 문제라는 게 전해져요.
+    - is on the screen
+    - 심박수가 낮으면 장기로 가는 피가 줄어요.
+    - F
+    - 서맥은 약의 영향 때문에도 생기곤 해요.
+    - F
+    - heart
+    - [liver, urine, pain]
+  - - 원인 탐색
+    - magnify
+    - 다시 재서 맞는지 본 뒤 원인을 찾자는 순서예요.
+    - and relabel
+    - 커프 위치를 다시 살펴봅시다.
+    - A
+    - 서맥을 만드는 약도 있음에 유의합시다.
+    - F
+    - cause
+    - [chart, chair, blanket]
+  - - 마취과 알림
+    - pager
+    - 이 말은 기다림의 조건이 되기 쉬워요. 낮은 혈압은 마취과와 기관 기준에 따라 바로 알려요.
+    - if it beeps
+    - 마취 뒤 혈압은 출혈로도 낮아져요.
+    - F
+    - 약 영향으로 심박수가 느려지는 일도 있죠.
+    - F
+    - improve
+    - [print, ring, expire]
+  - - 추세 보고
+    - chartup
+    - '"for the last hour"로 일시적인 값이 아니라 흐름이라고 알려요.'
+    - for the last shift
+    - 지난 한 시간의 혈압 흐름을 말할게요.
+    - A
+    - 지난 한 시간 동안 혈압이 들쭉날쭉했어요.
+    - A
+    - pressure
+    - [appetite, weight, sodium]
+  - - 선제 대응
+    - run
+    - '"before it gets worse"가 지금 움직이는 이유를 말해 줘요.'
+    - the label
+    - 원인을 찾으려면 수치를 모읍시다.
+    - A
+    - 원인이 하나가 아닐 수 있음에 유의합시다.
+    - F
+    - cause
+    - [room, cart, form]
+  order:
+    ko: 서맥·저혈압 대응 순서
+    why: 다시 재며 바로 알리고, 원인을 살핀 결과를 도착한 마취과에 넘겨요.
+    lines:
+    - [I'm rechecking both of those and calling anesthesia now., pager, 둘 다 다시 재고 마취과를 부를게요, 호출]
+    - ['While they''re on the way, I''ll look for bleeding or other causes.', magnify, 오는 동안 출혈 등 원인을 살필게요, 탐색]
+    - ['Whatever that search shows, I''ll note it with fresh vitals.', board, 살핀 내용을 새 활력과 함께 적을게요, 기록]
+    - [I'll hand anesthesia all of those notes when they arrive., speech, 도착하면 그 기록을 전달할게요, 전달]
+- title: Aldrete 점수 평가
+  s:
+  - - 점수 계산
+    - board
+    - '"together"로 두 사람이 같은 항목을 함께 보자고 해요.'
+    - her ID band
+    - 함께 Aldrete 항목을 차례로 읽읍시다.
+    - A
+    - 함께 Aldrete 기록지를 폅시다.
+    - A
+    - score
+    - [schedule, diet, supply]
+  - - 퇴실 기준
+    - check
+    - 점수와 판단은 순서가 있어요. 최종 퇴실은 마취과 판단과 기관 정책을 따라요.
+    - to print
+    - 퇴실 기준표를 같이 봐야 해요.
+    - A
+    - 퇴실 기준에는 순환도 들어가죠.
+    - F
+    - criteria
+    - [visiting, admission, billing]
+  - - 항목 기록
+    - pencil
+    - 평가한 세 영역을 순서대로 말해 빠지는 게 없게 해요.
+    - ', seating'
+    - 활동, 호흡, 순환 점수를 읽읍시다.
+    - A
+    - 활동, 호흡, 순환을 말합시다.
+    - A
+    - breathing
+    - [hydration, nutrition, elimination]
+  - - 기준 충족
+    - star
+    - 점수가 기준에 닿았다는 사실만 말해요. 퇴실 결정은 따로예요.
+    - meets visiting
+    - 오늘 Aldrete 점수는 방금 새로 매겼어요.
+    - F
+    - Aldrete 점수는 활동과 호흡 등을 봐요.
+    - A
+    - discharge
+    - [visiting, diet, transfusion]
+  - - 활동 확인
+    - run
+    - 활동 수준은 점수 항목 하나라서, 함께 직접 움직임을 보고 매겨요.
+    - her bed level
+    - 함께 움직여 보라고 부탁합시다.
+    - A
+    - 활동 수준의 뜻을 설명합시다.
+    - A
+    - activity
+    - [sodium, noise, literacy]
+  order:
+    ko: Aldrete 평가 순서
+    why: 함께 시작해 활동·호흡, 순환·의식·산소포화도를 차례로 매기고 마취과에 확인해요.
+    lines:
+    - ['Sure, let''s score her Aldrete together at the bedside.', board, '네, 침상에서 함께 매겨 봐요', 시작]
+    - [We'll start with activity and breathing from that scale., run, 그 척도의 활동과 호흡부터 해요, 항목1]
+    - ['Next come circulation, consciousness, and oxygen saturation.', monitor, '이어서 순환, 의식, 산소포화도예요', 항목2]
+    - ['With all five scored, we''ll take the total to anesthesia.', pager, 다섯 항목을 매기면 합계를 마취과에 가져가요, 확인]
+- title: 각성 흥분 관찰
+  s:
+  - - 안전 안내
+    - shield
+    - '"surgery is over"처럼 사실을 주면 흥분한 환자가 상황을 붙잡을 수 있어요.'
+    - — your gown
+    - 여기는 회복실이에요.
+    - F
+    - 잠에서 깨고 계신 거예요.
+    - F
+    - surgery
+    - [visit, shift, course]
+  - - 진정 돕기
+    - handshake2
+    - '"let me help"는 붙잡는 대신 돕겠다고 건네는 말이에요.'
+    - let me move
+    - 제가 바로 여기 있어요, 조명을 낮춰 드릴게요.
+    - A
+    - 제가 바로 여기서 천천히 말씀을 드릴게요.
+    - A
+    - settle
+    - [sweat, count, shout]
+  - - 호흡 유도
+    - speech
+    - '"with me"로 같이 하자고 하면 시키는 느낌이 줄어요.'
+    - a warm sheet
+    - 긴장을 풀고 저와 함께 주위를 둘러 봐요.
+    - A
+    - 긴장을 풀고 침대에 어깨를 편히 기대 봐요.
+    - A
+    - breath
+    - [step, look, sip]
+  - - 두려움 인정
+    - faceWorried
+    - 두려움을 먼저 알아준 뒤 안전을 말하면 반박으로 들리지 않아요.
+    - but the room
+    - 무서우신 거 알아요, 처음 보는 곳이죠.
+    - F
+    - 무서우실 만해요, 방금 깨어나셨잖아요.
+    - F
+    - scared
+    - [hungry, tired, busy]
+  - - 한 호흡씩
+    - redo
+    - '"one… at a time"은 한 번에 하나만 하면 된다고 부담을 줄여요.'
+    - one more line
+    - 천천히 손을 한 번 쥐어 봅시다.
+    - A
+    - 천천히 어깨를 내려 봅시다.
+    - A
+    - breath
+    - [bite, sip, step]
+  order:
+    ko: 각성 흥분 환자 진정 순서
+    why: 어디인지 먼저 알리고, 곁에 있겠다고 한 뒤 호흡을 함께하고 줄을 설명해요.
+    lines:
+    - ['You''re safe in the recovery room, and your surgery is over.', hospital, '회복실이고 안전해요, 수술은 끝났어요', 지남력]
+    - [I'm staying right with you while you wake up from that., shield, 깨는 동안 곁에 있을게요, 안심]
+    - ['With me beside you, try one slow breath.', speech, 곁에 있으니 천천히 한 번 숨 쉬어 봐요, 호흡]
+    - ['As you breathe like that, I''ll explain what each line does.', bulb, 그렇게 숨 쉬는 동안 줄마다 설명할게요, 설명]
