@@ -277,7 +277,7 @@ newkp('16.1', '반복 투여는 마취 제공자가 정해 지시가 아니라 �
       words=['w-repeat', 'w-respond'], tag='반복 질문', icon='redo',
       why="if she doesn't respond로 반응이 없을 때라는 조건을 붙이고, Do you want…?로 반복할지는 에피를 넣는 사람에게 물어요.",
       decoy='if the printer jams',
-      distractorsKo=['반응이 없으면 반복한다고 모두에게 말할까요?', '몇 번 반복했는지 제가 함께 세어 볼까요?'],
+      distractorsKo=['반응이 없어 반복한다고 크게 말할까요?', '몇 번 반복했는지 제가 함께 세어 볼까요?'],
       blank=['sneeze', 'smile', 'snore', '*respond'])
 
 newkp('16.2', '되읽는 사람은 학습자라 지시가 아니라 내가 하겠다는 말로; goal은 새 목표 1(복창·기록)',
