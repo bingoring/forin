@@ -3,6 +3,10 @@ import io, os
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = "/Users/ywyeom/private/forin/.claude/worktrees/2-9-or-batch15-b578c0/server/content/tools"
 OTHER = {"or-anaphylaxis": "or-pacu-emergence", "or-pacu-emergence": "or-anaphylaxis"}
+BDOC = {
+    "or-anaphylaxis": "`fix-or-anaphylaxis-B.md`와 값을 모두 넣은 사본 `_reviewB_or-anaphylaxis_after.yaml`",
+    "or-pacu-emergence": "`fix-or-pacu-emergence-B.md`와 `fix-or-pacu-emergence-B2.md`(아래 설명), 값을 모두 넣은 사본 `_reviewB2_or-pacu-emergence_after.yaml`",
+}
 KPEN = {
     "or-anaphylaxis": "1.1·5.0·6.1·8.1·9.1·9.2·12.1·13.2·15.0·15.1·16.0·16.1·16.2·17.2·18.2·19.0·19.1·19.2·20.1",
     "or-pacu-emergence": "2.2·6.2·8.2·9.2·11.2·16.0·18.0·18.1·20.1",
@@ -41,7 +45,19 @@ SPEC = {
 
 ### 두 검토가 겹치는 곳
 - 비keyPhrase 18문장의 en·chunks·words·ko·goal·why는 A를, tag·icon·decoy·distractorsKo·blank는 B를 따릅니다.
-- order는 B 사본의 값을 따릅니다. 다만 12·15·17에서 A의 지적(O10·O13·O15)이 남아 있으면 A 값을 넣고 적으세요.
+- order는 B2 사본의 값을 따릅니다. A의 HIGH 셋(12·15·17)은 풀렸다고 확인됐습니다.
+
+### 검토 B가 두 문서입니다
+- `fix-or-pacu-emergence-B.md`(276건)를 다른 검토자가 처음부터 다시 읽고 56건을 고쳤습니다(`fix-or-pacu-emergence-B2.md`). **같은 자리에 두 값이 있으면 B2가 우선합니다.** 값은 두 문서를 모두 넣은 사본 `_reviewB2_or-pacu-emergence_after.yaml`에서 가져오고, 앞 사본(`_reviewB_…_after.yaml`)은 쓰지 마세요.
+- 사본에는 A의 문장 값(en 18문장, ko 11문장)과 why 32개, 단어 exKo 18개가 들어 있습니다. **A의 나머지 단어 값(§3·§3-2), 뉘앙스(§4-1·§4-2), 18.3의 words, `w-eight` 삭제는 사본에 없으니** A 문서에서 넣으세요. 사본의 why가 A §5-4와 다르면 A의 값을 쓰되, 7.2의 「환자가 비지 않게」를 고친 것은 B의 값입니다.
+- 사본의 변경 목록은 `_reviewB2_or-pacu-emergence_verify/changes-or-pacu-emergence.yaml`(원래 46건 + 47건)입니다. 이 47건을 `changes-or-pacu-emergence.yaml`에 더한 뒤 A의 나머지 변경을 적으세요.
+- **작업 세션이 정한 값 넷(사본과 다름, 이 값을 넣으세요):**
+  - 17.1 오답 1: 「삽관 전에 산소를 채웁시다.」(사본의 「산소를 더 올립시다.」는 재삽관을 산소로 바꾼 말)
+  - 17.4 오답 1: 「기도를 보호하면서 산소를 더 올립시다.」(지금 값은 기도 보호를 산소로 바꾼 말)
+  - 19.1 오답 2: 「혈당을 재는 동안 호흡수를 셉시다.」(사본의 「혈당, 산소, 체온을 확인합시다.」는 나열 항목 하나를 옆 항목으로 바꾼 말이라 기준에서 실패)
+  - 19.3 빈칸: answer `normal` · sterile / scheduled / normal / padded(지금 보기의 `low`·`high`는 "both look low"라는 거꾸로 된 보고가 됨)
+  - 검사(V20·W18·W19)에 걸리면 뜻을 지키면서 다듬고, 다듬은 값을 「직접 쓴 값」에 적으세요.
+- 되풀이 상한(W19)에 닿은 어간: 숨·살펴·말합·산소·반응·점점(모두 5회).
 """,
 }
 
@@ -62,7 +78,7 @@ def make(t):
 - YAML에서 `on`·`off`·`yes`·`no`·`true`·`false`·`null`처럼 다른 형으로 읽히는 낱말은 따옴표로 감싸세요. 다 고친 뒤 모든 목록 필드에 불리언이나 문자열 `True`·`False`·`None`이 없는지 스크립트로 찾으세요(`ok` 필드의 불리언은 정상).
 
 ## 목록과 우선순위
-- 검토 A: `fix-{t}-A.md`(§1~§8), 검토 B: `fix-{t}-B.md`와 값을 모두 넣은 사본 `_reviewB_{t}_after.yaml`.
+- 검토 A: `fix-{t}-A.md`(§1~§8), 검토 B: {BDOC[t]}.
 - keyPhrase와 seed는 결정 요청서 `../prompts/batch15/owner-decisions.md`의 권고 값대로 확정됐습니다(중재자(자동) 결정, 2026-12-22).
 - A와 B가 같은 자리에 다른 값을 냈으면 안전한 쪽을 고르고, 그다음 v46 필드(tag·icon·decoy·distractorsKo·blank·order)는 B를, 단어·뉘앙스·문장 en·ko·chunks·words·why는 A를 따릅니다. B가 why를 고친 문장에 A의 why가 없으면 B를 씁니다.
 {SPEC[t].strip()}

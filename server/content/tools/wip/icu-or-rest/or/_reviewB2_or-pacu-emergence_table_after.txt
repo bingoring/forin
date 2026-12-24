@@ -1,0 +1,1809 @@
+
+######## 0. 각성 의식 사정 | persona 63y / Male | TAG: Mmm... where... where am I right now?
+
+== 0.0 tag=지남력 안내 icon=hospital
+  EN  You're in the recovery room and your surgery went well. 
+  KO  회복실에 계시고, 수술은 잘 끝났어요. 
+  X1[old] 여기서는 숨 쉬는 것을 계속 살펴봐요.
+  X2[NEW] 회복실에 계시고, 저는 담당 간호사예요.   <<옛 마취가 풀리느라 졸리실 거예요.
+  WHY 장소를 먼저, 수술 소식을 뒤에 둬요. "went well"은 인계에서 문제가 없었다고 들었을 때 하는 말이에요.
+  BL ans=surgery pos=3 opts=['mattress', 'cabinet', 'surgery', 'bedrail']   <<옛 ['X-ray', 'dressing', 'surgery', 'visit']
+     - You're in the recovery room and your mattress went well.
+     - You're in the recovery room and your cabinet went well.
+     - You're in the recovery room and your bedrail went well.
+  DC 'the stretcher'  chunks ["You're in", 'the recovery room', 'and your surgery', 'went well']
+     ~ [the stretcher] the recovery room and your surgery went well
+     ~ You're in [the stretcher] and your surgery went well
+     ~ You're in the recovery room [the stretcher] went well
+     ~ You're in the recovery room and your surgery [the stretcher]
+
+== 0.1 tag=눈뜨기 요청 icon=speech
+  EN  Can you open your eyes for me? 
+  KO  눈을 떠 보시겠어요? 
+  X1[NEW] 저를 봐 주시겠어요?   <<옛 눈이 무거우시죠?
+  X2[old] 눈이 많이 부시죠?
+  WHY "Can you…?"로 부탁하면 지시처럼 들리지 않고, 반응하는지도 바로 볼 수 있어요.
+  BL ans=eyes pos=1 opts=['eyes', 'elbows', 'heels', 'wrists']   <<옛 ['eyes', 'mouth', 'fists', 'lips']
+     - Can you open your elbows for me?
+     - Can you open your heels for me?
+     - Can you open your wrists for me?
+  DC 'your gown'  chunks ['Can you open', 'your eyes', 'for me']
+     ~ [your gown] your eyes for me
+     ~ Can you open [your gown] for me
+     ~ Can you open your eyes [your gown]
+
+== 0.2 tag=곁에 있기 icon=shield
+  EN  You're safe — I'm right here with you. 
+  KO  안전해요 — 제가 바로 옆에 있어요. 
+  X1[old] 지금은 마취에서 깨고 계세요.
+  X2[NEW] 안전해요 — 제가 모니터를 보고 있어요.   <<옛 여기는 회복실이고 저는 간호사예요.
+  WHY "I'm right here"는 혼자가 아니라는 신호라서 깨어날 때의 불안을 덜어 줘요.
+  BL ans=safe pos=3 opts=['late', 'sterile', 'safe', 'early']   <<옛 ['late', 'next', 'safe', 'done']
+     - You're late — I'm right here with you.
+     - You're sterile — I'm right here with you.
+     - You're early — I'm right here with you.
+  DC 'with your chart'  chunks ["You're safe", "— I'm right here", 'with you']
+     ~ [with your chart] — I'm right here with you
+     ~ You're safe [with your chart] with you
+     ~ You're safe — I'm right here [with your chart]
+
+== 0.3 tag=청각 반응 icon=speaker
+  EN  Can you hear my voice? 
+  KO  제 목소리 들리세요? 
+  X1[NEW] 제가 누군지 아세요?   <<옛 제 말이 울려요?
+  X2[old] 제 목소리가 낯설죠?
+  WHY 짧은 한 문장 질문은 몽롱한 사람도 대답하기 쉬워요.
+  BL ans=voice pos=4 opts=['pager', 'badge', 'glove', 'voice']
+     - Can you hear my pager?
+     - Can you hear my badge?
+     - Can you hear my glove?
+  DC 'my glasses'  chunks ['Can you', 'hear', 'my voice']
+     ~ [my glasses] hear my voice
+     ~ Can you [my glasses] my voice
+     ~ Can you hear [my glasses]
+
+== 0.4 tag=악력 확인 icon=handshake2
+  EN  Squeeze my hand if you can. 
+  KO  할 수 있으면 제 손을 꽉 쥐어 보세요. 
+  X1[old] 제 손 위에 손가락을 올려 보세요.
+  X2[old] 제가 손을 잡아도 놀라지 마세요.
+  WHY "if you can"을 붙이면 못 해도 부담이 없고, 지시를 따르는지 확인할 수 있어요.
+  BL ans=hand pos=3 opts=['badge', 'pocket', 'hand', 'clipboard']   <<옛 ['elbow', 'shoulder', 'hand', 'badge']
+     - Squeeze my badge if you can.
+     - Squeeze my pocket if you can.
+     - Squeeze my clipboard if you can.
+  DC 'my sleeve'  chunks ['Squeeze', 'my hand', 'if you can']
+     ~ [my sleeve] my hand if you can
+     ~ Squeeze [my sleeve] if you can
+     ~ Squeeze my hand [my sleeve]
+
+-- NUANCE
+    slider {"words": ["w-open"], "cue": "환자가 눈을 반쯤 뜨고 말을 걸기 시작했어요. 재촉할 일이 없어요.", "scale": ["Could you open your eyes when you're ready?", "Can you open your eyes for me?", "Open your eyes. Open them now."], "answerAt": 0, "why": "이미 반응이 있는 환자에게는 여유를 주는 부탁으로 충분해요. 뒤로 갈수록 재촉과 명령에 가까워져요.", "example": "Could you open your eyes when you're ready?", "exKo": "준비되시면 눈을 떠 보시겠어요?"}
+    context {"words": ["w-recovery-room"], "word": "recovery room", "ko": "회복실", "scenes": [{"who": "환자에게", "icon": "me", "en": "You're in the recovery room. I'm your nurse.", "ok": true}, {"who": "환자에게", "icon": "me", "en": "You've been transferred to the recovery room following emergence from general anesthesia.", "ok": false, "fix": "Your surgery is finished. You're in the recovery room."}, {"who": "동료 간호사에게", "icon": "speech", "en": "He's in the recovery room, drowsy but waking to voice.", "ok": true}], "why": "recovery room은 누구에게나 쓸 수 있지만, 덜 깬 환자에게 긴 의학 표현을 붙이면 알아듣기 어려워요. 짧게 말해요."}
+    swap {"words": ["w-squeeze"], "who": "환자에게 · 지시 따르기 확인", "icon": "me", "before": ["Can you ", "demonstrate your grip", " for me?"], "options": ["squeeze my hand", "demonstrate your grip", "perform a motor command"], "answer": "squeeze my hand", "notes": {"squeeze my hand": "덜 깬 환자도 바로 따라 할 수 있는 쉬운 말이에요.", "demonstrate your grip": "평가자의 말투라 환자는 무엇을 하라는지 알기 어려워요.", "perform a motor command": "차트나 동료끼리 쓸 말이에요."}, "ko": "제 손을 꽉 쥐어 보시겠어요?", "why": "지시 따르기를 볼 때는 손을 쥐라는 식의 한 동작짜리 쉬운 말이 잘 통해요."}
+
+-- ORDER None | None | 깨어난 환자 첫 대화 순서 | WHY 어디인지부터 알려 드리고, 들리는지 확인한 뒤 눈과 손의 반응을 보고 곁에 있다고 안심시켜요. (changed)
+   1. You're in the recovery room, and your surgery is over. | 회복실이고 수술은 끝났어요 | 지남력 | hospital | 10w
+   2. You're still waking up from that — can you hear my voice? | 아직 그 수술에서 깨고 계세요, 제 목소리 들리세요? | 청각 | speaker | 11w
+   3. If you can hear me, open your eyes and squeeze my hand. | 들리시면 눈을 뜨고 손을 쥐어 보세요 | 반응 | handshake2 | 12w
+   4. I'm staying right beside you while you try both of those. | 두 가지 해 보시는 동안 곁에 있을게요 | 안심 | shield | 11w
+
+######## 1. 기도 개방 확인 | persona PACU RN / Female | TAG: He just got here from the OR — I'm hooking up his monitor.
+
+== 1.0 tag=개방 확인 icon=stetho
+  EN  Let's confirm his airway is patent. 
+  KO  기도가 개방되어 있는지 확인해 봅시다. 
+  X1[NEW] 기도가 깨끗하면 머리를 편히 받쳐 줍시다.   <<옛 기도 개방을 살필 청진기를 챙깁시다.
+  X2[NEW] 기도를 확인한 결과를 서로 말합시다.   <<옛 기도가 개방됐는지 말해 봅시다.
+  WHY "Let's confirm"은 혼자 판단하지 않고 함께 확인하자는 팀의 말이에요.
+  BL ans=patent pos=2 opts=['painful', 'patent', 'dry', 'swollen']
+     - Let's confirm his airway is painful.
+     - Let's confirm his airway is dry.
+     - Let's confirm his airway is swollen.
+  DC 'his ID band'  chunks ["Let's confirm", 'his airway', 'is patent']
+     ~ [his ID band] his airway is patent
+     ~ Let's confirm [his ID band] is patent
+     ~ Let's confirm his airway [his ID band]
+
+== 1.1 tag=호흡음 보고 icon=speaker
+  EN  I hear clear, unobstructed breath sounds. 
+  KO  깨끗하고 막히지 않은 호흡음이 들려요. 
+  X1[old] 호흡음은 들리는데 조금 거칠게 들려요.
+  X2[NEW] 막힌 듯한 호흡음이 간간이 들려요.   <<옛 깨끗한 호흡음이 조금 작게 들려요.
+  WHY 들은 것을 "I hear"로 말하면 추측이 아니라 관찰이라는 점이 분명해요.
+  BL ans=clear pos=4 opts=['muffled', 'wheezy', 'faint', 'clear']
+     - I hear muffled, unobstructed breath sounds.
+     - I hear wheezy, unobstructed breath sounds.
+     - I hear faint, unobstructed breath sounds.
+  DC 'hallway sounds'   <<옛 'bowel sounds'  chunks ['I hear', 'clear', ', unobstructed', 'breath sounds']
+     ~ [hallway sounds] clear , unobstructed breath sounds
+     ~ I hear [hallway sounds] , unobstructed breath sounds
+     ~ I hear clear [hallway sounds] breath sounds
+     ~ I hear clear , unobstructed [hallway sounds]
+
+== 1.2 tag=머리 자세 icon=bandage
+  EN  Let's reposition his head to keep it open. 
+  KO  기도가 계속 열려 있게 머리 자세를 바꿔 봅시다.    <<옛 기도를 열어 두게 머리 자세를 바꿔 봅시다.
+  X1[old] 머리 자세를 바꾸도록 베개를 뺍시다.
+  X2[NEW] 침이 고이지 않게 머리 자세를 바꿔 봅시다.   <<옛 기도 관리용 흡인기를 곁에 둡시다.
+  WHY "to keep it open"으로 목적을 붙이면 왜 자세를 바꾸는지 팀이 바로 알아요.
+  BL ans=head pos=1 opts=['head', 'knee', 'ankle', 'wrist']
+     - Let's reposition his knee to keep it open.
+     - Let's reposition his ankle to keep it open.
+     - Let's reposition his wrist to keep it open.
+  DC 'his ankles'  chunks ["Let's reposition", 'his head', 'to keep it open']
+     ~ [his ankles] his head to keep it open
+     ~ Let's reposition [his ankles] to keep it open
+     ~ Let's reposition his head [his ankles]
+
+== 1.3 tag=양측 비교 icon=stetho
+  EN  Breath sounds are equal on both sides. 
+  KO  양쪽 호흡음이 같아요.    <<옛 양쪽 호흡음이 동일해요.
+  X1[old] 양쪽 호흡음이 작아요.
+  X2[NEW] 왼쪽 호흡음이 더 작아요.   <<옛 양쪽 가슴이 올라와요.
+  WHY "both sides"를 말하면 좌우를 비교해 들었다는 것까지 전해져요.
+  BL ans=equal pos=1 opts=['equal', 'absent', 'diminished', 'noisy']
+     - Breath sounds are absent on both sides.
+     - Breath sounds are diminished on both sides.
+     - Breath sounds are noisy on both sides.
+  DC 'on the left arm'  chunks ['Breath sounds', 'are equal', 'on both sides']
+     ~ [on the left arm] are equal on both sides
+     ~ Breath sounds [on the left arm] on both sides
+     ~ Breath sounds are equal [on the left arm]
+
+== 1.4 tag=면밀 관찰 icon=magnify
+  EN  Let's watch him closely for the next few minutes. 
+  KO  앞으로 몇 분간 면밀히 지켜봅시다. 
+  X1[old] 앞으로 몇 분은 귀 기울입시다.
+  X2[old] 앞으로 몇 분간 옆에 머뭅시다.
+  WHY "for the next few minutes"로 언제까지 더 살필지 팀에 알려요.
+  BL ans=closely pos=3 opts=['neatly', 'politely', 'closely', 'loudly']   <<옛 ['loosely', 'politely', 'closely', 'loudly']
+     - Let's watch him neatly for the next few minutes.
+     - Let's watch him politely for the next few minutes.
+     - Let's watch him loudly for the next few minutes.
+  DC 'with a smile'   <<옛 'from the desk'  chunks ["Let's watch him", 'closely', 'for the next', 'few minutes']
+     ~ [with a smile] closely for the next few minutes
+     ~ Let's watch him [with a smile] for the next few minutes
+     ~ Let's watch him closely [with a smile] few minutes
+     ~ Let's watch him closely for the next [with a smile]
+
+-- NUANCE
+    pair {"words": ["w-reposition"], "pairs": [["listen to", "both lungs"], ["reposition", "his head"], ["for the next", "few minutes"]], "decoys": ["patent on"], "why": "listen to는 청진 대상(both lungs), reposition은 자세를 바꿀 부위(his head), for the next는 앞으로의 시간을 여는 말이에요."}
+    context {"words": ["w-patent", "w-airway"], "word": "patent", "ko": "개방된", "scenes": [{"who": "동료 간호사에게", "icon": "speech", "en": "Airway's patent — I just checked.", "ok": true}, {"who": "차트 기록", "icon": "pencil", "en": "Airway patent, breath sounds clear bilaterally.", "ok": true}, {"who": "보호자에게", "icon": "me", "en": "Your husband's airway is patent.", "ok": false, "fix": "He's breathing on his own, and his airway is open. We're watching him closely."}], "why": "patent는 의료진끼리는 정확한 말이지만, 가족은 '특허'로 떠올리거나 못 알아들을 수 있어요. 가족에게는 open이라고 해요."}
+    swap {"words": ["w-equal", "w-clear"], "who": "동료에게 · 청진 결과", "icon": "speech", "before": ["Breath sounds ", "are fine I guess", "."], "options": ["are fine I guess", "are clear and equal", "sound like nothing's wrong"], "answer": "are clear and equal", "notes": {"are fine I guess": "추측처럼 들려서 확인했는지 알 수 없어요.", "are clear and equal": "들은 것을 그대로 말해서 동료가 바로 판단에 쓸 수 있어요.", "sound like nothing's wrong": "무엇을 들었는지 빠지고 결론만 남아요."}, "ko": "호흡음이 깨끗하고 양쪽이 같아요.", "why": "청진 결과는 '괜찮다'보다 들은 성질(clear, equal)로 전해요."}
+
+-- ORDER None | None | 기도 개방 확인 순서 | WHY 먼저 양쪽을 들어 보고 결과를 말한 뒤, 자세를 잡아 주고 이어서 지켜봐요. (changed)
+   1. While you do that, I'll listen to both sides of his chest. | 그동안 제가 양쪽 가슴을 들어 볼게요 | 청진 | stetho | 12w
+   2. Both of those sides have clear, unobstructed breath sounds. | 양쪽 모두 깨끗한 호흡음이에요 | 보고 | speaker | 9w
+   3. To keep them clear, let's reposition his head a little. | 호흡음이 계속 깨끗하게 들리도록 머리 자세를 조금 바꿔 봅시다 | 자세 | bandage | 10w
+   4. With his head set, I'll watch him closely for a few minutes. | 머리를 잡았으니 몇 분간 지켜볼게요 | 관찰 | magnify | 12w
+
+######## 2. 산소 투여 | persona 57y / Female | TAG: I feel like I can't get a full breath — is that normal?
+
+== 2.0 tag=산소 설명 icon=bulb
+  EN  I'm giving you some oxygen to help you breathe easier. 
+  KO  숨쉬기 편하시라고 산소를 좀 드릴게요. 
+  X1[NEW] 산소를 드리면서 손끝에 센서도 낄게요.   <<옛 산소를 드리기 전에 센서를 붙일게요.
+  X2[NEW] 마취가 덜 깨셔서 산소를 좀 드릴게요.   <<옛 산소는 숨찬 느낌을 덜어 주는 편이에요.
+  WHY 무엇을 하는지와 이유("to help you")를 함께 말하면 마스크를 받아들이기 쉬워요.
+  BL ans=oxygen pos=4 opts=['gauze', 'lotion', 'paper', 'oxygen']   <<옛 ['ice', 'juice', 'lotion', 'oxygen']
+     - I'm giving you some gauze to help you breathe easier.
+     - I'm giving you some lotion to help you breathe easier.
+     - I'm giving you some paper to help you breathe easier.
+  DC 'a fresh sheet'  chunks ["I'm giving you", 'some oxygen', 'to help you', 'breathe easier']
+     ~ [a fresh sheet] some oxygen to help you breathe easier
+     ~ I'm giving you [a fresh sheet] to help you breathe easier
+     ~ I'm giving you some oxygen [a fresh sheet] breathe easier
+     ~ I'm giving you some oxygen to help you [a fresh sheet]
+
+== 2.1 tag=심호흡 유도 icon=speech
+  EN  Take slow, deep breaths for me. 
+  KO  천천히 깊게 숨을 쉬어 보세요. 
+  X1[old] 어깨 힘을 편히 빼 보세요.
+  X2[old] 숨 쉬기 전에 등을 곧게 세워 보세요.
+  WHY "for me"는 명령을 부탁처럼 부드럽게 해 줘요.
+  BL ans=deep pos=1 opts=['deep', 'shaky', 'loud', 'forced']   <<옛 ['deep', 'rapid', 'loud', 'forced']
+     - Take slow, shaky breaths for me.
+     - Take slow, loud breaths for me.
+     - Take slow, forced breaths for me.
+  DC 'for the clipboard'  chunks ['Take', 'slow, deep breaths', 'for me']
+     ~ [for the clipboard] slow, deep breaths for me
+     ~ Take [for the clipboard] for me
+     ~ Take slow, deep breaths [for the clipboard]
+
+== 2.2  [KP교체] tag=호흡 안심 icon=check
+  EN  Your breathing is doing just fine. 
+  KO  호흡은 아주 잘 하고 계세요. 
+  ★새EN  Let me make sure your breathing is fine. | ★새KO  호흡이 괜찮은지 제가 확인해 볼게요.
+  (v46 값은 교체 단계 몫)
+
+== 2.3 tag=마스크 설명 icon=shield
+  EN  This mask will give you extra oxygen. 
+  KO  이 마스크가 산소를 더 드릴 거예요. 
+  X1[NEW] 이 마스크가 얼굴에 좀 차가울 거예요.   <<옛 이 마스크 끈은 귀에 걸 거예요.
+  X2[old] 이 마스크는 코와 입을 덮어요.
+  WHY 기구의 역할을 한 문장으로 말하면 얼굴에 덮이는 느낌의 불안이 줄어요.
+  BL ans=mask pos=2 opts=['sling', 'mask', 'drape', 'splint']
+     - This sling will give you extra oxygen.
+     - This drape will give you extra oxygen.
+     - This splint will give you extra oxygen.
+  DC 'This sheet'  chunks ['This mask', 'will give you', 'extra oxygen']
+     ~ [This sheet] will give you extra oxygen
+     ~ This mask [This sheet] extra oxygen
+     ~ This mask will give you [This sheet]
+
+== 2.4 tag=증상 알림 icon=pager
+  EN  Let me know if you still feel short of breath.    <<옛 Let me know if you feel short of breath.
+  KO  그래도 숨이 차면 알려 주세요.    <<옛 숨이 차게 느껴지면 알려 주세요.
+  X1[NEW] 마스크가 불편하면 알려 주세요.   <<옛 숨이 차면 제가 앉혀 드릴게요.
+  X2[NEW] 어지러우면 알려 주세요.   <<옛 숨이 찬지 제가 수시로 볼게요.
+  WHY 산소를 드린 뒤에도 답답함이 남으면 말해 달라는 뜻이에요. "still"이 앞의 호소를 들었다는 표시가 돼요.
+  BL ans=breath pos=2 opts=['sleep', 'breath', 'time', 'patience']
+     - Let me know if you still feel short of sleep.
+     - Let me know if you still feel short of time.
+     - Let me know if you still feel short of patience.
+  DC 'if you feel bored'  chunks ['Let me know', 'if you', 'still feel', 'short of breath']
+     ~ [if you feel bored] if you still feel short of breath
+     ~ Let me know [if you feel bored] still feel short of breath
+     ~ Let me know if you [if you feel bored] short of breath
+     ~ Let me know if you still feel [if you feel bored]
+
+-- NUANCE
+    slider {"words": ["w-breathe"], "cue": "숨이 다 안 쉬어진다며 불안해하는 환자에게, 지금 해 달라고 분명하면서도 차분하게 말해요.", "scale": ["You could breathe a bit deeper if you like.", "Take slow, deep breaths for me.", "Big breath! Come on, breathe!"], "answerAt": 1, "why": "첫 문장은 해도 되고 안 해도 되는 것처럼 들리고, 마지막은 다급해서 불안을 키워요. 가운데가 분명하고 차분해요.", "example": "Take slow, deep breaths for me.", "exKo": "천천히 깊게 숨을 쉬어 보세요."}
+    context {"words": ["w-oxygen"], "word": "oxygen", "ko": "산소", "scenes": [{"who": "환자에게", "icon": "me", "en": "Supplemental oxygen is being initiated for desaturation.", "ok": false, "fix": "I'm putting some oxygen on you to help you breathe."}, {"who": "동료 간호사에게", "icon": "speech", "en": "She's on oxygen by mask now.", "ok": true}, {"who": "환자에게", "icon": "me", "en": "This mask gives you extra oxygen. Keep it on for me.", "ok": true}], "why": "첫 장면은 차트 문장 같아서 숨이 찬 환자에게 더 겁을 줄 수 있어요. 무엇을 왜 하는지 쉬운 말로 해요."}
+    swap {"words": ["w-oxygen"], "who": "환자에게 · 숨이 안 쉬어진다는 호소", "icon": "me", "before": ["I hear you. ", "Try not to think about it", "."], "options": ["Try not to think about it", "Let's wait and see for now", "Let me check your oxygen"], "answer": "Let me check your oxygen", "notes": {"Try not to think about it": "호소를 다른 데로 돌리려는 말이라 확인이 빠져요.", "Let's wait and see for now": "숨이 차다는 호소를 지켜보기로 미뤄요.", "Let me check your oxygen": "호소를 받고 바로 확인하겠다고 말해요."}, "ko": "말씀 들었어요. 산소 수치를 확인해 볼게요.", "why": "숨이 차다는 호소에는 미루지 않고 사정해요."}
+
+-- ORDER None | None | 숨이 답답한 환자 응대 순서 | WHY 호소를 받고 바로 확인하면서 산소를 드려요. 그다음 숨을 함께 고르고, 그래도 답답하면 말해 달라고 해요. (changed)
+   1. Thank you for telling me — I'm checking your breathing now. | 말해 줘서 고마워요, 숨을 확인할게요 | 사정 | stetho | 10w
+   2. While I check, this mask will give you extra oxygen. | 확인하는 동안 마스크로 산소를 드려요 | 산소 | shield | 10w
+   3. With that mask on, take slow, deep breaths for me. | 마스크를 쓴 채 천천히 깊게 숨 쉬세요 | 호흡 | speech | 10w
+   4. If those breaths still feel short, tell me right away. | 그렇게 쉬어도 답답하면 바로 말해 주세요 | 알림 | speech | 10w
+
+######## 3. 회복 활력 감시 | persona PACU RN / Male | TAG: She's settled in — how often do you want vitals on her?
+
+== 3.0 tag=활력 주기 icon=monitor
+  EN  Let's check her vitals every five minutes. 
+  KO  5분마다 활력징후를 확인합시다. 
+  X1[NEW] 활력징후를 재고 담요를 덮읍시다.   <<옛 5분마다 활력징후를 비교합시다.
+  X2[NEW] 활력징후를 재는 동안 팔을 펴 둡시다.   <<옛 5분마다 활력징후 커프를 둡시다.
+  WHY 간격을 정해 말해야 팀이 같은 박자로 봐요. 5분은 막 도착했을 때의 예이고, 그 뒤는 기관 기준을 따라요.
+  BL ans=vitals pos=3 opts=['gowns', 'pillows', 'vitals', 'trays']   <<옛 ['drains', 'splints', 'vitals', 'meals']
+     - Let's check her gowns every five minutes.
+     - Let's check her pillows every five minutes.
+     - Let's check her trays every five minutes.
+  DC 'her linens'  chunks ["Let's check", 'her vitals', 'every five minutes']
+     ~ [her linens] her vitals every five minutes
+     ~ Let's check [her linens] every five minutes
+     ~ Let's check her vitals [her linens]
+
+== 3.1 tag=안정 보고 icon=chartup
+  EN  Her pressure and heart rate look stable. 
+  KO  혈압과 심박수가 안정적으로 보여요. 
+  X1[old] 혈압과 심박수가 조금 흔들려요.
+  X2[old] 혈압과 심박수를 함께 화면에 띄웠어요.
+  WHY "look stable"은 지금 본 수치를 말하는 것이라 단정하지 않는 보고예요.
+  BL ans=stable pos=4 opts=['erratic', 'high', 'faint', 'stable']
+     - Her pressure and heart rate look erratic.
+     - Her pressure and heart rate look high.
+     - Her pressure and heart rate look faint.
+  DC 'her gown'  chunks ['Her pressure', 'and heart rate', 'look stable']
+     ~ [her gown] and heart rate look stable
+     ~ Her pressure [her gown] look stable
+     ~ Her pressure and heart rate [her gown]
+
+== 3.2 tag=변화 알림 icon=pager
+  EN  I'll flag any change right away. 
+  KO  변화가 있으면 바로 알릴게요.    <<옛 변화가 있으면 바로 표시할게요.
+  X1[old] 변화에 대비해 알람을 켤게요.
+  X2[NEW] 지금 수치를 바로 알릴게요.   <<옛 변화가 있는지 화면을 볼게요.
+  WHY "flag"는 표시만 남기는 게 아니라 짚어서 알린다는 말이에요. "right away"로 모아 두지 않겠다고 약속해요.
+  BL ans=change pos=1 opts=['change', 'diet', 'room', 'visitor']
+     - I'll flag any diet right away.
+     - I'll flag any room right away.
+     - I'll flag any visitor right away.
+  DC 'any label'  chunks ["I'll flag", 'any change', 'right away']
+     ~ [any label] any change right away
+     ~ I'll flag [any label] right away
+     ~ I'll flag any change [any label]
+
+== 3.3 tag=재측정 icon=redo
+  EN  We'll check her pressure again in five minutes. 
+  KO  5분 후에 혈압을 다시 확인할게요. 
+  X1[NEW] 5분 전 혈압과 나란히 비교할게요.   <<옛 5분 후에 혈압 알람을 맞출게요.
+  X2[old] 5분 후까지 커프를 팔에 둘게요.
+  WHY 언제 다시 잴지 말해 두면 그 사이에 누가 볼지 헷갈리지 않아요.
+  BL ans=pressure pos=2 opts=['gown', 'pressure', 'height', 'curtain']   <<옛 ['pulse', 'pressure', 'height', 'glucose']
+     - We'll check her gown again in five minutes.
+     - We'll check her height again in five minutes.
+     - We'll check her curtain again in five minutes.
+  DC 'in this room'  chunks ["We'll check", 'her pressure', 'again', 'in five minutes']
+     ~ [in this room] her pressure again in five minutes
+     ~ We'll check [in this room] again in five minutes
+     ~ We'll check her pressure [in this room] in five minutes
+     ~ We'll check her pressure again [in this room]
+
+== 3.4 tag=즉시 알림 icon=speech
+  EN  I'll let you know the moment anything changes. 
+  KO  무엇이든 바뀌는 순간 바로 알려 드릴게요. 
+  X1[NEW] 무엇이든 궁금하시면 바로 알려 드릴게요.   <<옛 바뀐 내용은 인계 때 한 번 더 정리할게요.
+  X2[NEW] 무엇이든 바뀌는 순간 알람이 울리게 할게요.   <<옛 바뀌는 게 있는지 화면을 지켜볼게요.
+  WHY "the moment"로 변화가 생기는 즉시 알린다고 분명히 해요.
+  BL ans=changes pos=4 opts=['melts', 'folds', 'dries', 'changes']   <<옛 ['arrives', 'closes', 'rings', 'changes']
+     - I'll let you know the moment anything melts.
+     - I'll let you know the moment anything folds.
+     - I'll let you know the moment anything dries.
+  DC 'the curtain'  chunks ["I'll let you know", 'the moment', 'anything changes']
+     ~ [the curtain] the moment anything changes
+     ~ I'll let you know [the curtain] anything changes
+     ~ I'll let you know the moment [the curtain]
+
+-- NUANCE
+    slider {"words": ["w-pressure"], "cue": "방금 잰 혈압이 뚝 떨어졌고 계속 내려가요. 동료의 손이 당장 필요해요.", "scale": ["Her pressure might be a little different.", "Her pressure is a bit lower than the last reading.", "Her pressure is dropping fast — I need you now."], "answerAt": 2, "why": "급한 정도에 맞춰 '얼마나 변했는지'와 '무엇이 필요한지'를 함께 말해요. 급할 때 에두르면 동료가 늦게 움직여요.", "example": "Her pressure is dropping fast — I need you now.", "exKo": "혈압이 빠르게 떨어지고 있어요 — 지금 도와주세요."}
+    context {"words": ["w-stable"], "word": "stable", "ko": "안정된", "scenes": [{"who": "동료 간호사에게", "icon": "speech", "en": "Her vitals have been stable since she arrived.", "ok": true}, {"who": "차트 기록", "icon": "pencil", "en": "Hemodynamically stable on reassessment.", "ok": true}, {"who": "보호자에게", "icon": "me", "en": "She is hemodynamically stable.", "ok": false, "fix": "Her blood pressure and heart rate are steady right now. We're still watching her closely."}], "why": "hemodynamically stable은 의료진끼리의 말이에요. 가족에게는 무엇이 안정적인지 풀어 말해요."}
+    swap {"words": ["w-change"], "who": "동료에게 · 보고 약속", "icon": "speech", "before": ["I'll ", "tell you at some point", " if anything changes."], "options": ["let you know right away", "tell you at some point", "mention it at shift change"], "answer": "let you know right away", "notes": {"let you know right away": "변화를 미루지 않고 알리겠다는 말이라 동료가 믿고 맡길 수 있어요.", "tell you at some point": "언제 알릴지 흐려요.", "mention it at shift change": "교대 때까지 미루겠다는 말이 돼요."}, "ko": "바뀌는 게 있으면 바로 알려 드릴게요.", "why": "활력 변화는 본 때 바로 알리는 말로 약속해요."}
+
+-- ORDER None | None | 5분 활력 감시 순서 | WHY 간격을 먼저 맞추고, 첫 수치를 기준 삼아 이후 값을 비교해 바로 알려요. (changed)
+   1. Every five minutes for now — I'll set the monitor to that. | 우선 5분마다요, 모니터를 그렇게 맞출게요 | 설정 | monitor | 11w
+   2. Its first cycle shows a stable pressure and heart rate. | 첫 측정은 혈압과 심박수가 안정적이에요 | 보고 | chartup | 10w
+   3. I'll compare each later reading with that first one. | 이후 값은 그 첫 값과 비교할게요 | 비교 | magnify | 9w
+   4. If any of those differ from it, I'll tell you right away. | 그중 다른 게 있으면 바로 말할게요 | 알림 | speech | 12w
+
+######## 4. 통증·오심 초기 사정 | persona 43y / Female | TAG: I'm hurting a lot and I feel really nauseous — I might be sick.
+
+== 4.0 tag=통증 점수 icon=chartup
+  EN  On a scale of zero to ten, how bad is your pain? 
+  KO  0부터 10까지 중에 통증이 얼마나 심하세요? 
+  X1[NEW] 0부터 10까지 말로 답하기가 힘드세요?   <<옛 0부터 10까지 눈금에서 통증을 짚어 보실래요?
+  X2[old] 0부터 10까지 숫자의 뜻을 알려 드릴까요?
+  WHY 0~10의 기준을 먼저 주면 환자가 자기 통증을 숫자로 말하기 쉬워요.
+  BL ans=pain pos=2 opts=['bed', 'pain', 'shoe', 'sock']   <<옛 ['fever', 'pain', 'thirst', 'cough']
+     - On a scale of zero to ten, how bad is your bed?
+     - On a scale of zero to ten, how bad is your shoe?
+     - On a scale of zero to ten, how bad is your sock?
+  DC 'how soon'  chunks ['On a scale', 'of zero to ten', ', how bad', 'is your pain']
+     ~ [how soon] of zero to ten , how bad is your pain
+     ~ On a scale [how soon] , how bad is your pain
+     ~ On a scale of zero to ten [how soon] is your pain
+     ~ On a scale of zero to ten , how bad [how soon]
+
+== 4.1 tag=오심 처치 icon=pill
+  EN  I can give you something for the nausea right now. 
+  KO  메스꺼움에 지금 바로 약을 드릴 수 있어요. 
+  X1[old] 메스꺼움이 언제부터인지 여쭤볼게요.
+  X2[NEW] 메스꺼움 때문에 입에 침이 고일 수 있어요.   <<옛 메스꺼움에 대비해 봉투를 지금 드릴게요.
+  WHY 오심 약이 이미 처방돼 있을 때 하는 말이에요. 처방과 앞서 준 약을 먼저 확인해요.
+  BL ans=nausea pos=2 opts=['mattress', 'nausea', 'hallway', 'paperwork']   <<옛 ['itching', 'nausea', 'cough', 'dryness']
+     - I can give you something for the mattress right now.
+     - I can give you something for the hallway right now.
+     - I can give you something for the paperwork right now.
+  DC 'for the lighthouse'   <<옛 'for the dry lips'  chunks ['I can give you', 'something', 'for the nausea', 'right now']
+     ~ [for the lighthouse] something for the nausea right now
+     ~ I can give you [for the lighthouse] for the nausea right now
+     ~ I can give you something [for the lighthouse] right now
+     ~ I can give you something for the nausea [for the lighthouse]
+
+== 4.2 tag=악화 알림 icon=pager
+  EN  Let me know if it gets worse and I'll help. 
+  KO  더 심해지면 알려 주세요, 도와드릴게요. 
+  X1[NEW] 추워지면 알려 주세요, 도와드릴게요.   <<옛 더 심해지는 때가 언제인지 여쭤볼게요.
+  X2[NEW] 움직이고 싶으면 알려 주세요, 도와드릴게요.   <<옛 더 심해지지 않게 자세를 바꿔 드릴게요.
+  WHY "and I'll help"를 덧붙이면 말해도 도움을 받는다는 걸 알아 말하기 쉬워져요.
+  BL ans=worse pos=4 opts=['quiet', 'bright', 'early', 'worse']
+     - Let me know if it gets quiet and I'll help.
+     - Let me know if it gets bright and I'll help.
+     - Let me know if it gets early and I'll help.
+  DC 'the pillowcase'   <<옛 'feels warm'  chunks ['Let me know', 'if it gets worse', 'and', "I'll help"]
+     ~ [the pillowcase] if it gets worse and I'll help
+     ~ Let me know [the pillowcase] and I'll help
+     ~ Let me know if it gets worse [the pillowcase] I'll help
+     ~ Let me know if it gets worse and [the pillowcase]
+
+== 4.3 tag=통증 위치 icon=magnify
+  EN  Can you point to where it hurts most? 
+  KO  어디가 가장 아픈지 짚어 주시겠어요? 
+  X1[old] 아픈 곳에 손을 대 봐도 될까요?
+  X2[old] 아픈 곳을 말로 알려 주시겠어요?
+  WHY "point to"는 말하기 힘든 환자가 손으로 답할 수 있게 해 줘요.
+  BL ans=hurts pos=2 opts=['prints', 'hurts', 'rings', 'charges']   <<옛 ['sweats', 'hurts', 'tingles', 'itches']
+     - Can you point to where it prints most?
+     - Can you point to where it rings most?
+     - Can you point to where it charges most?
+  DC 'where you sleep'  chunks ['Can you point', 'to where', 'it hurts most']
+     ~ [where you sleep] to where it hurts most
+     ~ Can you point [where you sleep] it hurts most
+     ~ Can you point to where [where you sleep]
+
+== 4.4 tag=약 전달 icon=run
+  EN  I'll get you medicine for the nausea now. 
+  KO  메스꺼움에 지금 약을 갖다 드릴게요. 
+  X1[old] 메스꺼움 약 처방을 확인할게요.
+  X2[old] 메스꺼우니 지금 고개를 돌려 드릴게요.
+  WHY 약은 오더를 확인한 뒤 가져오는 일이에요. 무엇을 언제 할지 말해 두면 환자가 기다릴 수 있어요.
+  BL ans=medicine pos=1 opts=['medicine', 'pillows', 'staples', 'slippers']   <<옛 ['medicine', 'pillows', 'tissues', 'slippers']
+     - I'll get you pillows for the nausea now.
+     - I'll get you staples for the nausea now.
+     - I'll get you slippers for the nausea now.
+  DC 'for the doorway'   <<옛 'for the dry mouth'  chunks ["I'll get you", 'medicine', 'for the nausea', 'now']
+     ~ [for the doorway] medicine for the nausea now
+     ~ I'll get you [for the doorway] for the nausea now
+     ~ I'll get you medicine [for the doorway] now
+     ~ I'll get you medicine for the nausea [for the doorway]
+
+-- NUANCE
+    pair {"words": ["w-point", "w-scale"], "pairs": [["point to", "the sore spot"], ["on a scale of", "zero to ten"], ["I might", "be sick"]], "decoys": ["the nausea up"], "why": "point to는 아픈 곳을 가리키는 말, on a scale of는 숫자 범위를 여는 말, be sick은 여기서 '토하다'예요."}
+    context {"words": ["w-nausea"], "word": "nausea", "ko": "메스꺼움", "scenes": [{"who": "환자에게", "icon": "me", "en": "Are you experiencing postoperative nausea and emesis?", "ok": false, "fix": "Do you feel sick to your stomach?"}, {"who": "동료 간호사에게", "icon": "speech", "en": "She's reporting nausea and a lot of pain.", "ok": true}, {"who": "차트 기록", "icon": "pencil", "en": "Pt c/o pain and nausea on arrival.", "ok": true}], "why": "emesis 같은 말이 겹치면 아프고 덜 깬 환자는 무엇을 묻는지 놓쳐요. 환자에게는 feel sick이 쉬워요."}
+    swap {"words": ["w-point", "w-pain", "w-hurt"], "who": "환자에게 · 통증 위치 사정", "icon": "me", "before": ["Can you ", "localize the pain", "?"], "options": ["localize the pain", "point to where it hurts", "describe the etiology"], "answer": "point to where it hurts", "notes": {"localize the pain": "의료진의 말이라 환자가 못 알아들을 수 있어요.", "point to where it hurts": "손으로 바로 할 수 있는 쉬운 부탁이에요.", "describe the etiology": "원인을 설명하라는 말이라 환자에게 물을 것이 아니에요."}, "ko": "어디가 아픈지 짚어 주시겠어요?", "why": "덜 깬 환자에게는 말보다 손으로 짚게 하는 부탁이 쉬워요."}
+
+-- ORDER None | None | 통증·오심 첫 대응 순서 | WHY 토할 수 있어 자세 제한이 없으면 먼저 옆으로 눕히고, 위치와 점수를 물은 뒤 약을 알아봐요. (changed)
+   1. You feel sick, so let's turn you onto your side first. | 메스꺼우니 먼저 옆으로 돌려 드릴게요 | 자세 | bandage | 11w
+   2. Now that you're on your side, where does it hurt most? | 옆으로 누운 지금, 어디가 제일 아파요? | 위치 | magnify | 11w
+   3. How bad is that spot, from zero to ten? | 그 부위는 0에서 10 중 몇이에요? | 점수 | chartup | 9w
+   4. I'll pass that number along and ask about medicine for both. | 그 점수를 전하고 둘 다 약을 알아볼게요 | 보고 | pill | 11w
+
+######## 5. 지남력 확인 | persona 74y / Male | TAG: Wait... is the surgery over? What day is it?
+
+== 5.0 tag=수술 종료 icon=check
+  EN  Your surgery is all done and it went well. 
+  KO  수술은 다 끝났고 잘 되었어요. 
+  X1[old] 수술 부위는 이따 볼게요.
+  X2[old] 수술 뒤라 여기서 지켜봐요.
+  WHY "all done"을 먼저 말하면 끝났는지부터 궁금한 환자에게 바로 답이 돼요. "went well"은 인계에서 들은 대로 말해요.
+  BL ans=surgery pos=2 opts=['blanket', 'surgery', 'pillow', 'bedrail']   <<옛 ['visit', 'surgery', 'meal', 'scan']
+     - Your blanket is all done and it went well.
+     - Your pillow is all done and it went well.
+     - Your bedrail is all done and it went well.
+  DC 'is on the tray'   <<옛 'is on the whiteboard'  chunks ['Your surgery', 'is all done', 'and', 'it went well']
+     ~ [is on the tray] is all done and it went well
+     ~ Your surgery [is on the tray] and it went well
+     ~ Your surgery is all done [is on the tray] it went well
+     ~ Your surgery is all done and [is on the tray]
+
+== 5.1 tag=장소·시간 icon=calendar
+  EN  You're in the recovery room — it's Thursday afternoon. 
+  KO  회복실에 계시고, 지금은 목요일 오후예요. 
+  X1[old] 지금 계신 곳은 이따 다시 여쭤볼게요.
+  X2[NEW] 회복실에 계시고, 침대 옆에 제가 있어요.   <<옛 지금 계신 곳과 요일을 말씀해 보세요.
+  WHY 장소와 요일을 함께 말하면 흐릿한 시간 감각을 잡아 줘요. 요일과 시간은 그날에 맞춰 바꿔 말해요.
+  BL ans=afternoon pos=2 opts=['stretcher', 'afternoon', 'monitor', 'wristband']   <<옛 ['morning', 'afternoon', 'evening', 'night']
+     - You're in the recovery room — it's Thursday stretcher.
+     - You're in the recovery room — it's Thursday monitor.
+     - You're in the recovery room — it's Thursday wristband.
+  DC 'a clean gown'   <<옛 'the other bay'  chunks ["You're in", 'the recovery room', "— it's Thursday afternoon"]
+     ~ [a clean gown] the recovery room — it's Thursday afternoon
+     ~ You're in [a clean gown] — it's Thursday afternoon
+     ~ You're in the recovery room [a clean gown]
+
+== 5.2 tag=몽롱함 설명 icon=bulb
+  EN  It's normal to feel foggy as the anesthesia wears off. 
+  KO  마취가 풀리면서 몽롱한 건 정상이에요. 
+  X1[old] 마취가 풀리면서 몸이 떨리기도 하죠.
+  X2[NEW] 마취가 풀리면서 입이 마르는 건 정상이에요.   <<옛 수술 뒤에는 목이 마르기도 하죠.
+  WHY 이유를 붙여 말하면 몽롱한 느낌이 덜 두렵게 들려요. 지남력은 계속 확인해요.
+  BL ans=foggy pos=2 opts=['sterile', 'foggy', 'labeled', 'portable']   <<옛 ['itchy', 'foggy', 'thirsty', 'sore']
+     - It's normal to feel sterile as the anesthesia wears off.
+     - It's normal to feel labeled as the anesthesia wears off.
+     - It's normal to feel portable as the anesthesia wears off.
+  DC 'as the tubing bends'  chunks ["It's normal", 'to feel foggy', 'as the anesthesia', 'wears off']
+     ~ [as the tubing bends] to feel foggy as the anesthesia wears off
+     ~ It's normal [as the tubing bends] as the anesthesia wears off
+     ~ It's normal to feel foggy [as the tubing bends] wears off
+     ~ It's normal to feel foggy as the anesthesia [as the tubing bends]
+
+== 5.3 tag=혼란 설명 icon=faceWorried
+  EN  Feeling confused can happen after surgery — I'll keep checking on you.    <<옛 It's normal to feel confused right after surgery.
+  KO  수술 뒤에는 혼란스러울 수 있어요 — 제가 계속 살펴볼게요.    <<옛 수술 직후에 혼란스러운 건 정상이에요.
+  X1[NEW] 수술 뒤에는 혼란스러울 수 있어요 — 의사에게도 전할게요.   <<옛 수술 직후에는 지남력을 자주 봐요.
+  X2[NEW] 수술 뒤에는 목이 마를 수 있어요 — 제가 계속 살펴볼게요.   <<옛 수술 직후에 혼란스러우면 말씀해 주세요.
+  WHY 흔히 있는 일이라고 하되 정상이라고 단정하지 않고, 계속 살펴보겠다고 말해요.
+  BL ans=confused pos=3 opts=['wireless', 'padded', 'confused', 'digital']   <<옛 ['hungry', 'sweaty', 'confused', 'stiff']
+     - Feeling wireless can happen after surgery — I'll keep checking on you.
+     - Feeling padded can happen after surgery — I'll keep checking on you.
+     - Feeling digital can happen after surgery — I'll keep checking on you.
+  DC 'on the calendar'   <<옛 'right after transfer'  chunks ['Feeling confused', 'can happen', 'after surgery', "— I'll keep checking on you"]
+     ~ [on the calendar] can happen after surgery — I'll keep checking on you
+     ~ Feeling confused [on the calendar] after surgery — I'll keep checking on you
+     ~ Feeling confused can happen [on the calendar] — I'll keep checking on you
+     ~ Feeling confused can happen after surgery [on the calendar]
+
+== 5.4 tag=재지남 약속 icon=redo
+  EN  I'll remind you where you are as often as you need. 
+  KO  필요하신 만큼 자주 어디 계신지 알려 드릴게요. 
+  X1[old] 잘 보이는 곳에 지금 장소를 적어 둘게요.
+  X2[old] 필요하신 만큼 자주 어디 계신지 여쭤볼게요.
+  WHY "as often as you need"로 몇 번 물어도 괜찮다고 알려 줘요.
+  BL ans=remind pos=1 opts=['remind', 'charge', 'weigh', 'bathe']
+     - I'll charge you where you are as often as you need.
+     - I'll weigh you where you are as often as you need.
+     - I'll bathe you where you are as often as you need.
+  DC 'what you brought'  chunks ["I'll remind you", 'where you are', 'as often as', 'you need']
+     ~ [what you brought] where you are as often as you need
+     ~ I'll remind you [what you brought] as often as you need
+     ~ I'll remind you where you are [what you brought] you need
+     ~ I'll remind you where you are as often as [what you brought]
+
+-- NUANCE
+    slider {"words": ["w-surgery", "w-done"], "cue": "「수술 했어요?」를 세 번째 묻는 어르신. 짜증 없이 다시 알려 드려야 해요.", "scale": ["Sure, I'll tell you again — your surgery is done.", "I told you, your surgery is done.", "Stop asking me. It's done."], "answerAt": 0, "why": "마취에서 깨는 동안 같은 질문을 되풀이할 수 있어요. 처음처럼 다시 알려 주는 말이 가장 부드럽고, 뒤로 갈수록 핀잔이 돼요.", "example": "Sure, I'll tell you again — your surgery is done.", "exKo": "그럼요, 다시 말씀드릴게요 — 수술은 끝났어요."}
+    context {"words": ["w-confused"], "word": "confused", "ko": "혼란스러운", "scenes": [{"who": "동료 간호사에게", "icon": "speech", "en": "He's still a bit confused about where he is.", "ok": true}, {"who": "보호자에게", "icon": "me", "en": "He's acutely confused and disoriented to place and time.", "ok": false, "fix": "He's still a little confused about where he is. We keep reminding him, and we're watching him."}, {"who": "차트 기록", "icon": "pencil", "en": "Pt confused on arrival; reoriented to place.", "ok": true}], "why": "disoriented to place and time은 사정 기록의 말이라 가족에게는 심각하게만 들려요. 가족에게는 일상어로 말하고 지켜보고 있다고 덧붙여요."}
+    swap {"words": ["w-surgery"], "who": "환자에게 · 재지남", "icon": "me", "before": ["You're ", "emerging from general anesthesia", ", so I'll help you get your bearings."], "options": ["emerging from general anesthesia", "in a post-anesthetic state", "still waking up from surgery"], "answer": "still waking up from surgery", "notes": {"emerging from general anesthesia": "임상 용어라 덜 깬 환자에게는 어려워요.", "in a post-anesthetic state": "차트 말투라 무슨 상태인지 와닿지 않아요.", "still waking up from surgery": "지금 상태를 쉬운 말로 알려 줘요."}, "ko": "수술 뒤 아직 깨어나는 중이시니, 정신 차리시게 도와드릴게요.", "why": "환자에게는 emergence 대신 waking up이라고 해요."}
+
+-- ORDER None | None | 혼란스러운 환자 재지남 순서 | WHY 물은 것에 먼저 답하고, 장소와 상태를 알려 안심시킨 뒤 언제든 다시 묻도록 해요. (changed)
+   1. Yes, your surgery is done, and it's Thursday afternoon. | 네, 수술은 끝났고 목요일 오후예요 | 답 | calendar | 9w
+   2. You're waking up in the recovery room after that surgery. | 그 수술 뒤 회복실에서 깨어나고 계세요 | 장소 | hospital | 10w
+   3. As your anesthesia wears off there, feeling foggy can be normal. | 거기서 마취가 풀리는 동안 몽롱할 수 있어요 | 설명 | bulb | 11w
+   4. So whenever that foggy feeling makes you forget where you are, just ask me. | 그러니 그렇게 몽롱해서 어디인지 헷갈리면 언제든 물어보세요 | 약속 | redo | 14w
+
+######## 6. 호흡 억제 감시 | persona PACU RN / Male | TAG: That last dose of pain medicine really helped — how's he looking now?
+
+== 6.0 tag=호흡수 보고 icon=siren
+  EN  His respiratory rate is dropping — now eight. 
+  KO  호흡수가 떨어지고 있어요 — 지금 분당 8회예요.    <<옛 호흡수가 떨어지고 있어요 — 지금 여덟이에요.
+  X1[old] 마약성 진통제는 숨을 느리게 만들어요.
+  X2[NEW] 호흡수가 떨어지고 있어요 — 불러도 잘 안 깨요.   <<옛 호흡수 여덟은 어른에게 너무 느린 편이에요.
+  WHY 수치와 방향("dropping")을 함께 말해야 급한 정도가 전해져요.
+  BL ans=rate pos=2 opts=['history', 'rate', 'therapist', 'mask']
+     - His respiratory history is dropping — now eight.
+     - His respiratory therapist is dropping — now eight.
+     - His respiratory mask is dropping — now eight.
+  DC '— now louder'  chunks ['His respiratory rate', 'is dropping', '— now eight']
+     ~ [— now louder] is dropping — now eight
+     ~ His respiratory rate [— now louder] — now eight
+     ~ His respiratory rate is dropping [— now louder]
+
+== 6.1 tag=자극·심호흡 icon=speech
+  EN  Let's stimulate him and encourage deep breaths. 
+  KO  자극을 주고 깊게 숨쉬도록 격려합시다. 
+  X1[NEW] 깊게 숨쉬도록 격려하고 횟수를 셉시다.   <<옛 깊은 숨을 쉬기 좋게 베개를 고칩시다.
+  X2[NEW] 자극을 주는 동안 턱도 살짝 받쳐 줍시다.   <<옛 상체를 조금 세우고 베개를 받칩시다.
+  WHY "Let's"로 동료와 함께 바로 움직이자고 제안해요.
+  BL ans=stimulate pos=1 opts=['stimulate', 'weigh', 'bathe', 'photograph']
+     - Let's weigh him and encourage deep breaths.
+     - Let's bathe him and encourage deep breaths.
+     - Let's photograph him and encourage deep breaths.
+  DC 'and borrow'   <<옛 'and lower'  chunks ["Let's stimulate him", 'and encourage', 'deep breaths']
+     ~ [and borrow] and encourage deep breaths
+     ~ Let's stimulate him [and borrow] deep breaths
+     ~ Let's stimulate him and encourage [and borrow]
+
+== 6.2  [KP교체] tag=길항제 대기 icon=pill
+  EN  I'll have naloxone ready if it worsens. 
+  KO  악화되면 대비해 날록손을 준비해 둘게요. 
+  ★새EN  I'll have naloxone ready in case it worsens. | ★새KO  악화될 수 있으니 날록손을 준비해 둘게요.
+  (v46 값은 교체 단계 몫)
+
+== 6.3 tag=기도·재사정 icon=redo
+  EN  Let's open his airway and reassess his breathing.    <<옛 Let's give him a moment and reassess his breathing.
+  KO  기도를 열어 주고 호흡을 다시 사정합시다.    <<옛 잠시 지켜본 뒤 호흡을 다시 사정합시다.
+  X1[NEW] 기도를 열어 주면서 이름도 크게 부릅시다.   <<옛 잠시 뒤를 위해 청진기를 챙깁시다.
+  X2[NEW] 호흡을 다시 사정하고 수치를 말합시다.   <<옛 잠시 그의 머리 자세를 바로잡읍시다.
+  WHY 느린 숨은 기다려 보지 않고 기도부터 열어 준 뒤 바로 다시 봐요.
+  BL ans=reassess pos=1 opts=['reassess', 'reorder', 'repeat', 'reserve']   <<옛 ['reassess', 'reorder', 'repeat', 'record']
+     - Let's open his airway and reorder his breathing.
+     - Let's open his airway and repeat his breathing.
+     - Let's open his airway and reserve his breathing.
+  DC 'his slippers'   <<옛 'his feet'  chunks ["Let's open", 'his airway', 'and reassess', 'his breathing']
+     ~ [his slippers] his airway and reassess his breathing
+     ~ Let's open [his slippers] and reassess his breathing
+     ~ Let's open his airway [his slippers] his breathing
+     ~ Let's open his airway and reassess [his slippers]
+
+== 6.4 tag=즉시 호출 icon=pager
+  EN  Call anesthesia now — his rate is down to eight.    <<옛 Call me right away if his rate drops below eight.
+  KO  지금 마취과를 불러 주세요 — 호흡수가 분당 8회까지 떨어졌어요.    <<옛 수치가 여덟 아래로 떨어지면 바로 불러 주세요.
+  X1[NEW] 지금 마취과를 불러 주세요 — 산소포화도도 같이 내려가요.   <<옛 수치가 여덟 아래인지 함께 봐 주세요.
+  X2[NEW] 지금 마취과를 불러 주세요 — 호흡이 얕고 자주 끊겨요.   <<옛 수치를 불러 드리니 곁에 계셔 주세요.
+  WHY 이미 낮은 호흡수는 더 떨어지기를 기다리지 않고 지금 불러요. 부르는 까닭을 한마디로 붙여요.
+  BL ans=rate pos=1 opts=['rate', 'age', 'bed', 'shoe']   <<옛 ['rate', 'glucose', 'volume', 'dose']
+     - Call anesthesia now — his age is down to eight.
+     - Call anesthesia now — his bed is down to eight.
+     - Call anesthesia now — his shoe is down to eight.
+  DC '— his blanket'   <<옛 'drops the cuff'  chunks ['Call anesthesia', 'now', '— his rate', 'is down to eight']
+     ~ [— his blanket] now — his rate is down to eight
+     ~ Call anesthesia [— his blanket] — his rate is down to eight
+     ~ Call anesthesia now [— his blanket] is down to eight
+     ~ Call anesthesia now — his rate [— his blanket]
+
+-- NUANCE
+    slider {"words": ["w-breathe"], "cue": "숨이 느리고 얕아졌지만 아직 스스로 쉬고 있어요. 곁의 동료에게 함께 보자고 해요.", "scale": ["His breathing seems a bit quiet, maybe.", "His breathing is slow and shallow — look at him.", "He's not breathing — bag him, call a code!"], "answerAt": 1, "why": "본 것(느림·얕음)을 말하고 봐 달라고 해야 상황에 맞아요. 첫 말은 흐리고, 마지막은 숨이 멎었을 때의 말이에요.", "example": "His breathing is slow and shallow — look at him.", "exKo": "숨이 느리고 얕아요 — 좀 보세요."}
+    context {"words": ["w-respiratory"], "word": "respiratory", "ko": "호흡의", "scenes": [{"who": "보호자에게", "icon": "me", "en": "He has opioid-induced respiratory depression.", "ok": false, "fix": "His breathing has slowed down. We're waking him up, watching closely, and calling the anesthesia team."}, {"who": "동료 간호사에게", "icon": "speech", "en": "His respiratory rate has slowed since arrival.", "ok": true}, {"who": "차트 기록", "icon": "pencil", "en": "Respiratory rate decreasing; pt stimulated.", "ok": true}], "why": "respiratory depression은 가족에게 '우울증'처럼 들리거나 뜻이 안 닿을 수 있어요. 숨이 느려졌다고 말하고 무엇을 하는지 알려요."}
+    swap {"words": ["w-breathe"], "who": "마취과에 전화 · 상태 보고", "icon": "speech", "before": ["His breathing is slow — ", "maybe swing by later", "?"], "options": ["can you come now", "maybe swing by later", "do you want a note"], "answer": "can you come now", "notes": {"can you come now": "급한 정도와 필요한 것이 분명해요.", "maybe swing by later": "급한 일이 아닌 것처럼 들려요.", "do you want a note": "직접 와서 보라는 요청이 빠져요."}, "ko": "환자 호흡이 느려요 — 지금 와 주실 수 있어요?", "why": "호흡이 느려졌을 때는 와 달라는 요청을 분명하게 말해요."}
+
+-- ORDER None | None | 호흡 억제 대응 순서 | WHY 도움을 먼저 부르고, 자극해 숨을 쉬게 하고, 기도를 열고, 계속 세어 알려요. (changed)
+   1. His breathing is slow and shallow — I'm calling anesthesia right now. | 숨이 느리고 얕아요, 지금 마취과를 부를게요 | 호출 | pager | 11w
+   2. While they're coming, let's stimulate him and coach deep breaths. | 오시는 동안 깨우고 깊은 숨을 유도해요 | 자극 | speech | 10w
+   3. As we coach those breaths, I'll hold a chin lift. | 호흡을 유도하며 제가 턱을 들게요 | 기도 | bandage | 10w
+   4. With that airway held, I'll keep counting his rate aloud. | 기도를 잡은 채 호흡수를 계속 셀게요 | 감시 | monitor | 10w
+
+######## 7. 잔류 근이완 감시 | persona PACU RN / Female | TAG: I'm about to chart on her — did you get to check her strength?
+
+== 7.0 tag=근력 보고 icon=stetho
+  EN  Her grip strength is weak and head lift is poor. 
+  KO  쥐는 힘이 약하고 머리 들기도 좋지 않아요. 
+  X1[NEW] 쥐는 힘이 약하고 물건도 겹쳐 보인대요.   <<옛 근이완이 남으면 손힘도 약해지곤 하죠.
+  X2[NEW] 머리 들기가 좋지 않고 침도 잘 못 삼켜요.   <<옛 머리 들기는 근력 회복을 보는 검사예요.
+  WHY 쥐는 힘과 머리 들기를 나란히 말해야 근력 소견이 한 번에 전해져요.
+  BL ans=weak pos=1 opts=['weak', 'sore', 'cold', 'sweaty']
+     - Her grip strength is sore and head lift is poor.
+     - Her grip strength is cold and head lift is poor.
+     - Her grip strength is sweaty and head lift is poor.
+  DC 'and bed number'   <<옛 'and leg lift'  chunks ['Her grip strength', 'is weak', 'and head lift', 'is poor']
+     ~ [and bed number] is weak and head lift is poor
+     ~ Her grip strength [and bed number] and head lift is poor
+     ~ Her grip strength is weak [and bed number] is poor
+     ~ Her grip strength is weak and head lift [and bed number]
+
+== 7.1 tag=가능성 제시 icon=bulb
+  EN  This may be residual neuromuscular blockade. 
+  KO  잔류 신경근 차단일 수 있어요. 
+  X1[old] 신경근 차단인지 검사해요.
+  X2[NEW] 숨 쉬는 근육도 약할 수 있어요.   <<옛 차단이 남으면 숨도 약해져요.
+  WHY "may be"는 진단을 단정하지 않고 가능성을 전하는 말이에요. 확인과 처치는 마취과가 정해요.
+  BL ans=residual pos=3 opts=['portable', 'complete', 'residual', 'local']   <<옛 ['temporary', 'complete', 'residual', 'local']
+     - This may be portable neuromuscular blockade.
+     - This may be complete neuromuscular blockade.
+     - This may be local neuromuscular blockade.
+  DC 'a billing code'   <<옛 'a muscle cramp'  chunks ['This', 'may be', 'residual neuromuscular blockade']
+     ~ [a billing code] may be residual neuromuscular blockade
+     ~ This [a billing code] residual neuromuscular blockade
+     ~ This may be [a billing code]
+
+== 7.2 tag=마취과 알림 icon=pager
+  EN  Let's notify anesthesia and monitor her closely. 
+  KO  마취과에 알리고 면밀히 관찰합시다.    <<옛 마취팀에 알리고 면밀히 관찰합시다.
+  X1[NEW] 난간을 올리고 면밀히 관찰합시다.   <<옛 마취팀이 올 때까지 호흡을 살핍시다.
+  X2[NEW] 마취과에 알리고 환자도 안심시킵시다.   <<옛 마취팀에 알릴 때 호흡음도 전합시다.
+  WHY 알리는 일과 지켜보는 일을 함께 말해, 부르는 사이에도 환자 곁이 비지 않게 해요.
+  BL ans=monitor pos=3 opts=['weigh', 'bathe', 'monitor', 'label']   <<옛 ['weigh', 'bathe', 'monitor', 'feed']
+     - Let's notify anesthesia and weigh her closely.
+     - Let's notify anesthesia and bathe her closely.
+     - Let's notify anesthesia and label her closely.
+  DC 'and update her'  chunks ["Let's notify anesthesia", 'and monitor her', 'closely']
+     ~ [and update her] and monitor her closely
+     ~ Let's notify anesthesia [and update her] closely
+     ~ Let's notify anesthesia and monitor her [and update her]
+
+== 7.3 tag=근력 검사 icon=handshake2
+  EN  I asked her to squeeze my hand and lift her head.    <<옛 Can you squeeze my hand and lift your head for me?
+  KO  제 손을 쥐고 머리를 들어 보시라고 했어요.    <<옛 제 손을 쥐고 머리를 들어 보시겠어요?
+  X1[NEW] 머리를 들어 보시라고 하고 시간을 쟀어요.   <<옛 제 손을 쥐고 머리 드는 게 힘드세요?
+  X2[NEW] 손을 쥐어 보시라고 하고 통증도 물었어요.   <<옛 머리를 들 때 어지러우면 말씀해 주시겠어요?
+  WHY 무엇을 해 보게 했는지 말하면, 기록하는 동료가 근력을 어떻게 확인했는지 바로 알아요.
+  BL ans=head pos=1 opts=['head', 'clipboard', 'badge', 'tray']   <<옛 ['head', 'knee', 'foot', 'elbow']
+     - I asked her to squeeze my hand and lift her clipboard.
+     - I asked her to squeeze my hand and lift her badge.
+     - I asked her to squeeze my hand and lift her tray.
+  DC 'with the stapler'   <<옛 'and lift your leg'  chunks ['I asked her', 'to squeeze my hand', 'and lift', 'her head']
+     ~ [with the stapler] to squeeze my hand and lift her head
+     ~ I asked her [with the stapler] and lift her head
+     ~ I asked her to squeeze my hand [with the stapler] her head
+     ~ I asked her to squeeze my hand and lift [with the stapler]
+
+== 7.4 tag=지속 관찰 icon=magnify
+  EN  I'll keep monitoring her strength until it returns. 
+  KO  힘이 돌아올 때까지 계속 관찰할게요. 
+  X1[NEW] 퇴실하실 때까지 계속 관찰할게요.   <<옛 힘이 돌아오는지 가끔 쥐게 할게요.
+  X2[NEW] 머리를 받쳐 드리고 계속 관찰할게요.   <<옛 힘이 돌아오는 정도를 적어 둘게요.
+  WHY "until it returns"로 언제까지 볼지 정해 두면 감시가 끊기지 않아요.
+  BL ans=strength pos=4 opts=['stretcher', 'curtain', 'locker', 'strength']   <<옛 ['weight', 'appetite', 'vision', 'strength']
+     - I'll keep monitoring her stretcher until it returns.
+     - I'll keep monitoring her curtain until it returns.
+     - I'll keep monitoring her locker until it returns.
+  DC 'with a clean tray'   <<옛 'until it beeps'  chunks ["I'll keep monitoring", 'her strength', 'until it returns']
+     ~ [with a clean tray] her strength until it returns
+     ~ I'll keep monitoring [with a clean tray] until it returns
+     ~ I'll keep monitoring her strength [with a clean tray]
+
+-- NUANCE
+    slider {"words": ["w-grip", "w-lift"], "cue": "지시에 따라 손을 쥐려 하지만 힘이 거의 안 들어가고 베개에서 머리를 못 뗍니다.", "scale": ["Her grip is strong and her head stays up.", "Her grip is a little weaker than before.", "Her grip is barely there and she can't lift her head."], "answerAt": 2, "why": "본 것을 정도에 맞게 말해요. 쥐는 힘과 머리 들기를 함께 말하면 근력 상태가 분명해져요.", "example": "Her grip is barely there and she can't lift her head.", "exKo": "손에 힘이 거의 없고 머리를 못 들어요."}
+    context {"words": ["w-weak"], "word": "weak", "ko": "약한", "scenes": [{"who": "환자에게", "icon": "me", "en": "Your hand still feels weak. Squeeze as hard as you can.", "ok": true}, {"who": "환자에게", "icon": "me", "en": "You're weak due to residual neuromuscular blockade.", "ok": false, "fix": "Your muscles are still weak. We're watching you, and I'm letting the anesthesia team know."}, {"who": "동료 간호사에게", "icon": "speech", "en": "Her grip feels weaker on this check.", "ok": true}], "why": "덜 깬 채 힘이 안 들어가는 환자에게 전문어로 원인을 말하면 겁만 커져요. 확인 전 원인을 단정하지 말고 지켜보고 알린다고 말해요."}
+    swap {"words": ["w-blockade"], "who": "동료에게 · 걱정 전하기", "icon": "speech", "before": ["She can't lift her head. ", "It's probably nothing", "."], "options": ["It's probably nothing", "I'm worried the block hasn't worn off", "She just wants to sleep"], "answer": "I'm worried the block hasn't worn off", "notes": {"It's probably nothing": "근거 없이 안심해서 확인이 늦어져요.", "I'm worried the block hasn't worn off": "본 것 다음에 걱정을 I'm worried로 이어 원인을 단정하지 않아요.", "She just wants to sleep": "힘 빠짐을 잠 탓으로 돌려요."}, "ko": "머리를 못 들어요. 근이완이 덜 풀렸을까 걱정돼요.", "why": "원인은 단정하지 않고 걱정으로 전해요."}
+
+-- ORDER None | None | 잔류 근이완 보고 순서 | WHY 물은 것에 답하며 바로 알리고, 호흡을 본 뒤 힘이 돌아오는지 이어서 지켜봐요. (changed)
+   1. Yes, and it's weak — I'm notifying anesthesia right now. | 네, 힘이 약해요, 지금 마취과에 알릴게요 | 알림 | pager | 9w
+   2. While they're on the way, I'll check her breathing and saturation. | 오는 동안 호흡과 산소포화도를 볼게요 | 사정 | stetho | 11w
+   3. With those checked, I'll test her grip and head lift again. | 그 확인 뒤 악력과 머리 들기를 다시 볼게요 | 재검 | handshake2 | 11w
+   4. I'll report all of that to anesthesia when they arrive. | 오시면 그 모두를 전할게요 | 보고 | speech | 10w
+
+######## 8. shivering 대응 | persona 53y / Female | TAG: I'm freezing — I can't stop shaking, it's awful.
+
+== 8.0 tag=가온 제공 icon=fire
+  EN  I'm bringing you warm blankets right now. 
+  KO  지금 바로 따뜻한 담요를 갖다 드릴게요. 
+  X1[NEW] 담요가 식으면 따뜻한 것으로 바꿔 드릴게요.   <<옛 따뜻한 담요는 떨림을 덜어 주는 법이에요.
+  X2[old] 지금 젖은 시트를 걷어 드릴게요.
+  WHY "right now"로 바로 움직인다고 알리면 추위를 참는 시간이 덜 길게 느껴져요.
+  BL ans=blankets pos=2 opts=['clipboards', 'blankets', 'monitors', 'labels']   <<옛 ['towels', 'blankets', 'gowns', 'socks']
+     - I'm bringing you warm clipboards right now.
+     - I'm bringing you warm monitors right now.
+     - I'm bringing you warm labels right now.
+  DC 'extra towels'  chunks ["I'm bringing you", 'warm blankets', 'right now']
+     ~ [extra towels] warm blankets right now
+     ~ I'm bringing you [extra towels] right now
+     ~ I'm bringing you warm blankets [extra towels]
+
+== 8.1 tag=떨림 설명 icon=bulb
+  EN  The shivering is common as you wake up. 
+  KO  깨어나면서 떨리는 건 흔한 일이에요. 
+  X1[old] 떨림은 열을 내려는 반응이에요.
+  X2[NEW] 깨어나면서 목이 칼칼한 건 흔한 일이에요.   <<옛 깨어날 때에는 체온도 같이 재요.
+  WHY 흔한 일이라고 말해 주되 체온은 따로 확인해야 해요.
+  BL ans=common pos=1 opts=['common', 'portable', 'sterile', 'labeled']   <<옛 ['common', 'rare', 'serious', 'painful']
+     - The shivering is portable as you wake up.
+     - The shivering is sterile as you wake up.
+     - The shivering is labeled as you wake up.
+  DC 'as you sit up'  chunks ['The shivering', 'is common', 'as you wake up']
+     ~ [as you sit up] is common as you wake up
+     ~ The shivering [as you sit up] as you wake up
+     ~ The shivering is common [as you sit up]
+
+== 8.2  [KP교체] tag=약 선택지 icon=pill
+  EN  I can give you medication to help it settle. 
+  KO  가라앉게 도와줄 약을 드릴 수 있어요. 
+  ★새EN  I can ask the doctor about medication to help it settle. | ★새KO  가라앉게 도와줄 약이 있는지 의사 선생님께 여쭤볼게요.
+  (v46 값은 교체 단계 몫)
+
+== 8.3 tag=공감 안심 icon=handshake2
+  EN  I know it's uncomfortable, but we're working on the shivering.    <<옛 I know it's uncomfortable, but the shivering will pass.
+  KO  불편하신 거 알아요, 떨림이 덜하도록 돕고 있어요.    <<옛 불편하신 거 알아요, 하지만 떨림은 지나갈 거예요.
+  X1[old] 불편하시죠, 떨림은 추위 때문일지도 몰라요.
+  X2[old] 불편하신 거 알아요, 어느 쪽이 제일 떨리는지 볼게요.
+  WHY 불편을 먼저 인정하고, 지나갈 거라는 예측 대신 지금 하고 있는 일을 말해요.
+  BL ans=uncomfortable pos=2 opts=['disposable', 'uncomfortable', 'convenient', 'entertaining']   <<옛 ['embarrassing', 'uncomfortable', 'convenient', 'entertaining']
+     - I know it's disposable, but we're working on the shivering.
+     - I know it's convenient, but we're working on the shivering.
+     - I know it's entertaining, but we're working on the shivering.
+  DC 'but the monitor'  chunks ['I know', "it's uncomfortable", ", but we're working", 'on the shivering']
+     ~ [but the monitor] it's uncomfortable , but we're working on the shivering
+     ~ I know [but the monitor] , but we're working on the shivering
+     ~ I know it's uncomfortable [but the monitor] on the shivering
+     ~ I know it's uncomfortable , but we're working [but the monitor]
+
+== 8.4 tag=가온·체온 icon=monitor
+  EN  Let's warm you up and check your temperature. 
+  KO  몸을 데우고 체온을 확인합시다. 
+  X1[NEW] 체온을 재게 고개를 돌립시다.   <<옛 몸을 데울 담요를 꺼내 옵시다.
+  X2[NEW] 체온이 오르면 담요를 한 겹 걷읍시다.   <<옛 몸을 데우기 전에 시트를 걷읍시다.
+  WHY 가온과 체온 확인을 함께 말해야 효과를 수치로 볼 수 있어요.
+  BL ans=temperature pos=1 opts=['temperature', 'mailbox', 'handwriting', 'appointment']   <<옛 ['temperature', 'prescription', 'handwriting', 'appointment']
+     - Let's warm you up and check your mailbox.
+     - Let's warm you up and check your handwriting.
+     - Let's warm you up and check your appointment.
+  DC 'during the parade'   <<옛 'your bed height'  chunks ["Let's warm you up", 'and check', 'your temperature']
+     ~ [during the parade] and check your temperature
+     ~ Let's warm you up [during the parade] your temperature
+     ~ Let's warm you up and check [during the parade]
+
+-- NUANCE
+    pair {"words": ["w-bring", "w-warm", "w-temperature"], "pairs": [["check", "your temperature"], ["bring you", "a warm blanket"], ["as you", "wake up"]], "decoys": ["with shiver"], "why": "check는 재 보는 대상(temperature), bring you는 가져다줄 물건, as you … 는 '깨어나면서'라는 때를 나타내요."}
+    context {"words": ["w-warm"], "word": "warm", "ko": "따뜻한", "scenes": [{"who": "환자에게", "icon": "me", "en": "Here's a warm blanket. Let's get you warm.", "ok": true}, {"who": "동료 간호사에게", "icon": "speech", "en": "She's shivering, so I'm getting her warm.", "ok": true}, {"who": "환자에게", "icon": "me", "en": "We're initiating active warming for perioperative hypothermia.", "ok": false, "fix": "I'm going to warm you up with a heated blanket."}], "why": "떨고 있는 환자에게 warming·hypothermia 같은 말은 낯설어요. 무엇을 해 주는지 쉬운 말로 해요."}
+    swap {"words": ["w-shiver", "w-warm"], "who": "환자에게 · 떨림 대응", "icon": "me", "before": ["You're ", "exhibiting rigors", "."], "options": ["exhibiting rigors", "thermally dysregulated", "shivering, so I'll warm you up"], "answer": "shivering, so I'll warm you up", "notes": {"exhibiting rigors": "의료진 말이라 환자가 못 알아들어요.", "thermally dysregulated": "체온 조절 설명이라 겁이 날 수 있어요.", "shivering, so I'll warm you up": "보이는 것을 말하고 바로 도울 일을 말해요."}, "ko": "떨고 계시네요, 따뜻하게 해 드릴게요.", "why": "환자에게는 rigors보다 shivering이 쉽고, 해 줄 일을 붙이면 안심이 돼요."}
+
+-- ORDER None | None | 떨림 환자 대응 순서 | WHY 먼저 따뜻하게 하고 체온을 잰 뒤, 결과를 전하고 약을 알아봐요. 
+   1. I can see you're freezing, so here's a warm blanket. | 많이 추우시죠, 따뜻한 담요예요 | 가온 | fire | 10w
+   2. With that on, I'll check your temperature. | 덮은 채로 체온을 잴게요 | 측정 | monitor | 7w
+   3. I'll share that number with anesthesia and mention the shaking. | 그 수치와 떨림을 마취과에 전할게요 | 보고 | pager | 10w
+   4. If they order medicine after hearing that, I'll bring it. | 들은 뒤 처방이 나면 약을 가져올게요 | 후속 | pill | 10w
+
+######## 9. 기도 폐쇄 조기 인지 | persona 신규 회복실간호사 | TAG: He's finally sleeping soundly — should I just let him rest?
+
+== 9.0 tag=폐쇄 인지 icon=siren
+  EN  I hear snoring — his airway is partially obstructed. 
+  KO  코골이가 들려요 — 기도가 부분적으로 막혔어요. 
+  X1[NEW] 코골이가 들려요 — 숨이 중간에 끊겨요.   <<옛 코골이가 커져요 — 기도 쪽을 보고 있어요.
+  X2[old] 코골이는 혀가 뒤로 처지면 생기곤 하죠.
+  WHY 들은 소리와 판단을 이어 말하면 왜 지금 움직여야 하는지 전해져요.
+  BL ans=snoring pos=1 opts=['snoring', 'typing', 'sneezing', 'humming']   <<옛 ['snoring', 'coughing', 'sneezing', 'humming']
+     - I hear typing — his airway is partially obstructed.
+     - I hear sneezing — his airway is partially obstructed.
+     - I hear humming — his airway is partially obstructed.
+  DC '— the hallway'   <<옛 '— his stomach'  chunks ['I hear snoring', '— his airway', 'is partially obstructed']
+     ~ [— the hallway] — his airway is partially obstructed
+     ~ I hear snoring [— the hallway] is partially obstructed
+     ~ I hear snoring — his airway [— the hallway]
+
+== 9.1 tag=턱 밀기 icon=bandage
+  EN  Let's do a jaw thrust and reposition his head. 
+  KO  턱을 밀어 올리고 머리 자세를 바꿔 봅시다. 
+  X1[NEW] 턱을 밀어 올린 채 입 안도 살펴봅시다.   <<옛 머리맡에 서서 손 위치를 잡읍시다.
+  X2[NEW] 머리 자세를 바꾸고 베개를 치웁시다.   <<옛 턱이 처지면 혀가 기도를 막는 걸 잊지 맙시다.
+  WHY 처치 이름을 그대로 불러 주면 함께 손을 맞춰 바로 할 수 있어요.
+  BL ans=jaw pos=2 opts=['knee', 'jaw', 'hip', 'toe']
+     - Let's do a knee thrust and reposition his head.
+     - Let's do a hip thrust and reposition his head.
+     - Let's do a toe thrust and reposition his head.
+  DC 'his locker'   <<옛 'a leg raise'  chunks ["Let's do", 'a jaw thrust', 'and reposition', 'his head']
+     ~ [his locker] a jaw thrust and reposition his head
+     ~ Let's do [his locker] and reposition his head
+     ~ Let's do a jaw thrust [his locker] his head
+     ~ Let's do a jaw thrust and reposition [his locker]
+
+== 9.2  [KP교체] tag=기도기 준비 icon=gear
+  EN  Get an oral airway ready if needed. 
+  KO  필요하면 구강 기도기를 준비해 주세요. 
+  ★새EN  Get an oral airway ready in case he needs it. | ★새KO  필요할 수 있으니 구강 기도기를 준비해 주세요.
+  (v46 값은 교체 단계 몫)
+
+== 9.3 tag=원거리 청취 icon=speaker
+  EN  I can hear him snoring from the doorway. 
+  KO  문가에서도 코고는 소리가 들려요. 
+  X1[NEW] 문가에서도 숨 쉬는 게 힘들어 보여요.   <<옛 문가의 코골이가 지금은 거칠어요.
+  X2[old] 코골이를 곁에서 다시 살필게요.
+  WHY 어디서 들렸는지 말하면 소리가 얼마나 큰지 알 수 있어요.
+  BL ans=doorway pos=4 opts=['pharmacy', 'stairwell', 'lobby', 'doorway']
+     - I can hear him snoring from the pharmacy.
+     - I can hear him snoring from the stairwell.
+     - I can hear him snoring from the lobby.
+  DC 'from the hallway'  chunks ['I can hear him', 'snoring', 'from the doorway']
+     ~ [from the hallway] snoring from the doorway
+     ~ I can hear him [from the hallway] from the doorway
+     ~ I can hear him snoring [from the hallway]
+
+== 9.4 tag=도움 요청 icon=pager
+  EN  Let's call for help while we clear the obstruction.    <<옛 Let's call for help if the obstruction doesn't clear.
+  KO  폐쇄를 풀면서 도움을 요청합시다.    <<옛 폐쇄가 풀리지 않으면 도움을 요청합시다.
+  X1[NEW] 도움을 요청하고 환자를 깨웁시다.   <<옛 이어진 폐쇄는 산소를 낮춘다는 데 유의합시다.
+  X2[NEW] 도움을 요청하며 곁을 지킵시다.   <<옛 도움을 요청할 버튼 위치를 봅시다.
+  WHY "while"로 부르는 일과 기도를 여는 일을 함께 해요. 풀리는지 보고 나서 부르면 늦어요.
+  BL ans=help pos=4 opts=['rain', 'mail', 'paint', 'help']   <<옛 ['linens', 'privacy', 'directions', 'help']
+     - Let's call for rain while we clear the obstruction.
+     - Let's call for mail while we clear the obstruction.
+     - Let's call for paint while we clear the obstruction.
+  DC 'the whiteboard'   <<옛 'for a chair'  chunks ["Let's call", 'for help', 'while we clear', 'the obstruction']
+     ~ [the whiteboard] for help while we clear the obstruction
+     ~ Let's call [the whiteboard] while we clear the obstruction
+     ~ Let's call for help [the whiteboard] the obstruction
+     ~ Let's call for help while we clear [the whiteboard]
+
+-- NUANCE
+    slider {"words": ["w-snore", "w-airway"], "cue": "환자가 드르렁거리며 숨 쉬고 있고 가슴은 오르내려요.", "scale": ["He's breathing quietly and evenly.", "There's some snoring, so I'm opening his airway.", "I can't move any air at all!"], "answerAt": 1, "why": "코골이 같은 소리는 기도가 일부 막혔을 때 날 수 있어요. 공기가 전혀 안 통하면 소리가 없을 수 있어 훨씬 급해요.", "example": "There's some snoring, so I'm opening his airway.", "exKo": "코골이가 있어서 기도를 열고 있어요."}
+    context {"words": ["w-snore"], "word": "snoring", "ko": "코골이", "scenes": [{"who": "보호자에게", "icon": "me", "en": "He's snoring because his airway is a bit blocked. We're repositioning him now.", "ok": true}, {"who": "동료 간호사에게", "icon": "speech", "en": "His airway, the passage he breathes through, is partly blocked, and that's causing the snoring noise.", "ok": false, "fix": "He's snoring — help me with a jaw thrust."}, {"who": "차트 기록", "icon": "pencil", "en": "Snoring respirations noted; head repositioned.", "ok": true}], "why": "같은 풀이가 보호자에게는 친절하지만, 급한 순간의 동료에게는 길고 늦어요. 동료에게는 본 것과 할 일만 짧게 말해요."}
+    swap {"words": ["w-jaw", "w-thrust"], "who": "동료에게 · 기도 열기", "icon": "speech", "before": ["Can you ", "do that jaw thingy", " while I reposition his head?"], "options": ["do a jaw thrust", "do that jaw thingy", "open up his face"], "answer": "do a jaw thrust", "notes": {"do a jaw thrust": "동작 이름이 정확해서 바로 알아들어요.", "do that jaw thingy": "급할 때 흐린 말은 다시 묻게 만들어요.", "open up his face": "무슨 동작인지 알 수 없는 말이에요."}, "ko": "제가 머리 자세를 바꾸는 동안 턱 밀어 올리기를 해 주실래요?", "why": "동료끼리는 동작 이름(jaw thrust)으로 말해요."}
+
+-- ORDER None | None | 코골이 기도 폐쇄 대응 순서 | WHY 잠이 아니라 코골이라고 바로잡으며 도움을 부르게 하고, 턱을 든 채 공기 흐름을 듣고, 기도기를 준비시킨 뒤 도착한 사람에게 전해요. (changed)
+   1. No — he's snoring, so call for help while I do a jaw thrust. | 아니요, 코를 골아요, 제가 턱을 밀어 올릴 테니 도움을 불러 주세요 | 처치 | siren | 13w
+   2. While I hold that thrust, I'm listening for air movement. | 턱을 유지하며 공기 흐름을 들을게요 | 사정 | stetho | 10w
+   3. While I keep listening, get an oral airway ready in case. | 제가 계속 듣는 동안 만약을 위해 기도기를 준비해 주세요 | 준비 | gear | 11w
+   4. When help arrives, tell them that's ready and I'll report what I heard. | 도움이 오면 그게 준비됐다고 하세요, 들은 건 제가 알릴게요 | 보고 | speech | 13w
+
+######## 10. 저산소 조기 감시 | persona PACU RN / Female | TAG: I've got a minute — do you need a hand with her?
+
+== 10.0 tag=포화도 보고 icon=monitor
+  EN  Her oxygen saturation is drifting down to 90. 
+  KO  산소포화도가 90까지 서서히 내려가고 있어요. 
+  X1[NEW] 산소포화도가 90에서 좀처럼 오르지 않아요.   <<옛 산소포화도 90은 정상보다 낮은 편이에요.
+  X2[old] 산소포화도는 손끝에 끼운 센서로 재요.
+  WHY "drifting down"은 서서히 내려간다는 흐름까지 담은 말이에요.
+  BL ans=saturation pos=2 opts=['appointment', 'saturation', 'registration', 'signature']   <<옛 ['pressure', 'saturation', 'temperature', 'count']
+     - Her oxygen appointment is drifting down to 90.
+     - Her oxygen registration is drifting down to 90.
+     - Her oxygen signature is drifting down to 90.
+  DC 'on her arm'  chunks ['Her oxygen saturation', 'is drifting down', 'to 90']
+     ~ [on her arm] is drifting down to 90
+     ~ Her oxygen saturation [on her arm] to 90
+     ~ Her oxygen saturation is drifting down [on her arm]
+
+== 10.1 tag=산소·자극 icon=bell
+  EN  Let's increase her oxygen and stimulate her. 
+  KO  산소를 늘리고 자극을 줍시다. 
+  X1[NEW] 산소를 늘린 뒤 곁을 지킵시다.   <<옛 산소 부족은 안색에 드러남을 압시다.
+  X2[NEW] 자극을 주면서 상체도 세웁시다.   <<옛 늘릴 산소 유량계를 찾읍시다.
+  WHY 산소 늘리기와 깨우기를 함께 말해 두 손이 동시에 움직여요.
+  BL ans=oxygen pos=2 opts=['alarm', 'oxygen', 'monitor', 'chart']
+     - Let's increase her alarm and stimulate her.
+     - Let's increase her monitor and stimulate her.
+     - Let's increase her chart and stimulate her.
+  DC 'her locker key'   <<옛 'and dim the screen'  chunks ["Let's increase", 'her oxygen', 'and stimulate her']
+     ~ [her locker key] her oxygen and stimulate her
+     ~ Let's increase [her locker key] and stimulate her
+     ~ Let's increase her oxygen [her locker key]
+
+== 10.2 tag=추세 관찰 icon=chartup
+  EN  Encourage deep breaths and watch the trend. 
+  KO  깊게 숨쉬도록 격려하고 추세를 지켜보세요. 
+  X1[old] 깊게 숨쉬는 법을 천천히 보여 주세요.
+  X2[NEW] 깊게 숨쉬도록 상체를 조금 세워 주세요.   <<옛 깊은 호흡은 폐를 펴는 데 도움이 돼요.
+  WHY "the trend"는 한 번의 값보다 방향을 보라는 말이에요. 계속 내려가면 지켜보기만 하지 않고 바로 알려요.
+  BL ans=trend pos=4 opts=['sink', 'tray', 'apron', 'trend']   <<옛 ['clock', 'pain', 'drain', 'trend']
+     - Encourage deep breaths and watch the sink.
+     - Encourage deep breaths and watch the tray.
+     - Encourage deep breaths and watch the apron.
+  DC 'the paper towels'   <<옛 'the clock'  chunks ['Encourage deep breaths', 'and watch', 'the trend']
+     ~ [the paper towels] and watch the trend
+     ~ Encourage deep breaths [the paper towels] the trend
+     ~ Encourage deep breaths and watch [the paper towels]
+
+== 10.3 tag=이전 수치 icon=redo
+  EN  Her saturation was 96 just a few minutes ago. 
+  KO  몇 분 전만 해도 산소포화도가 96이었어요. 
+  X1[old] 몇 분 전 산소포화도도 제가 재 뒀어요.
+  X2[old] 산소포화도는 몇 분 사이에도 바뀌어요.
+  WHY 직전 값을 알려 주면 얼마나 빨리 바뀌었는지 판단할 수 있어요.
+  BL ans=saturation pos=3 opts=['elimination', 'medication', 'saturation', 'hydration']
+     - Her elimination was 96 just a few minutes ago.
+     - Her medication was 96 just a few minutes ago.
+     - Her hydration was 96 just a few minutes ago.
+  DC 'was on the screen'  chunks ['Her saturation', 'was 96', 'just a few', 'minutes ago']
+     ~ [was on the screen] was 96 just a few minutes ago
+     ~ Her saturation [was on the screen] just a few minutes ago
+     ~ Her saturation was 96 [was on the screen] minutes ago
+     ~ Her saturation was 96 just a few [was on the screen]
+
+== 10.4 tag=재측정·알림 icon=pager
+  EN  Let's recheck the reading and let anesthesia know now.    <<옛 Let's recheck the reading and stay close.
+  KO  수치를 다시 확인하고 지금 마취과에 알립시다.    <<옛 수치를 다시 확인하고 가까이 있읍시다.
+  X1[NEW] 마취과에 알리고 산소 유량도 전합시다.   <<옛 수치를 다시 확인할 센서를 손에 듭시다.
+  X2[NEW] 지금 마취과에 알리고 안색도 살핍시다.   <<옛 안색도 같이 살피고 옆에 섭시다.
+  WHY 다시 재는 동안에도 알리는 일은 미루지 않아요.
+  BL ans=reading pos=1 opts=['reading', 'armrest', 'pillow', 'hallway']   <<옛 ['reading', 'wristband', 'armrest', 'label']
+     - Let's recheck the armrest and let anesthesia know now.
+     - Let's recheck the pillow and let anesthesia know now.
+     - Let's recheck the hallway and let anesthesia know now.
+  DC 'the parking meter'   <<옛 'and stay seated'  chunks ["Let's recheck", 'the reading', 'and let anesthesia know', 'now']
+     ~ [the parking meter] the reading and let anesthesia know now
+     ~ Let's recheck [the parking meter] and let anesthesia know now
+     ~ Let's recheck the reading [the parking meter] now
+     ~ Let's recheck the reading and let anesthesia know [the parking meter]
+
+-- NUANCE
+    slider {"words": ["w-drift"], "cue": "수치가 딱 한 번 살짝 내려갔다가 곧 돌아왔고 환자 호흡과 피부색은 괜찮아 보여요. 지나간 일을 전해요.", "scale": ["It dipped once and came right back.", "It's drifting down — please watch with me.", "It's falling fast — I need help now."], "answerAt": 0, "why": "본 추세에 맞는 세기로 말해요. 한 번 내려갔다 돌아온 것과 계속 내려가는 것은 다르게 전해요.", "example": "It dipped once and came right back.", "exKo": "한 번 내려갔다가 바로 돌아왔어요."}
+    context {"words": ["w-oxygen"], "word": "oxygen", "ko": "산소", "scenes": [{"who": "환자에게", "icon": "me", "en": "Your oxygen is a bit low. Take a big breath for me.", "ok": true}, {"who": "차트 기록", "icon": "pencil", "en": "Oxygen increased for downward saturation trend.", "ok": true}, {"who": "동료 간호사에게", "icon": "speech", "en": "Her oxygen, the gas her body needs, is getting lower in her blood than we'd like.", "ok": false, "fix": "Her sat's drifting down — help me get her oxygen up."}], "why": "동료에게 oxygen이 무엇인지까지 풀어 말하면 급한 내용이 뒤로 밀려요. 동료끼리는 sat과 방향을 바로 말해요."}
+    swap {"words": ["w-saturation"], "who": "동료에게 · 추세 보고", "icon": "speech", "before": ["Her sat ", "looks kind of off", "."], "options": ["looks kind of off", "has been falling since earlier", "is probably just the probe"], "answer": "has been falling since earlier", "notes": {"looks kind of off": "어느 쪽으로 어떻게 이상한지 알 수 없어요.", "has been falling since earlier": "방향과 비교 시점이 들어 있어 바로 쓸 수 있는 보고예요.", "is probably just the probe": "확인 전에 기계 탓으로 돌려요."}, "ko": "산소포화도가 아까부터 계속 내려가고 있어요.", "why": "'이상해요' 대신 방향과 언제와 비교한 것인지를 말해요."}
+
+-- ORDER None | None | 산소포화도 하락 대응 순서 | WHY 산소를 올리며 도움을 부르고, 자극하고 지켜본 결과를 전해요. (changed)
+   1. Yes — her sat's dropping, so call anesthesia while I raise her oxygen. | 네, 산소포화도가 떨어져요, 제가 산소를 올리는 동안 마취과를 불러 주세요 | 호출 | pager | 12w
+   2. While they're coming, I'll stimulate her and coach deep breaths. | 오시는 동안 깨우고 깊은 숨을 유도할게요 | 자극 | speech | 10w
+   3. As she takes those breaths, I'll watch the saturation trend. | 그 호흡 동안 산소포화도 흐름을 볼게요 | 감시 | chartup | 10w
+   4. I'll report that trend to anesthesia at the bedside. | 그 흐름을 침상에서 전할게요 | 보고 | monitor | 9w
+
+######## 11. 서맥·저혈압 관찰 | persona PACU RN / Male | TAG: You keep looking at his monitor — is something going on?
+
+== 11.0 tag=서맥·저혈압 icon=monitor
+  EN  His heart rate is down to 48 and pressure is low. 
+  KO  심박수가 48까지 떨어졌고 혈압도 낮아요. 
+  X1[old] 서맥은 약의 영향 때문에도 생기곤 해요.
+  X2[NEW] 심박수가 48까지 떨어졌고 얼굴도 창백해요.   <<옛 심박수가 낮으면 장기로 가는 피가 줄어요.
+  WHY 수치와 혈압 상태를 한 문장에 담으면 심박과 혈압이 함께 문제라는 게 전해져요.
+  BL ans=heart pos=1 opts=['heart', 'liver', 'bone', 'pain']   <<옛 ['heart', 'liver', 'urine', 'pain']
+     - His liver rate is down to 48 and pressure is low.
+     - His bone rate is down to 48 and pressure is low.
+     - His pain rate is down to 48 and pressure is low.
+  DC 'in the elevator'   <<옛 'is on the screen'  chunks ['His heart rate', 'is down to 48', 'and pressure', 'is low']
+     ~ [in the elevator] is down to 48 and pressure is low
+     ~ His heart rate [in the elevator] and pressure is low
+     ~ His heart rate is down to 48 [in the elevator] is low
+     ~ His heart rate is down to 48 and pressure [in the elevator]
+
+== 11.1 tag=원인 탐색 icon=magnify
+  EN  Let's recheck and look for a cause. 
+  KO  다시 확인하고 원인을 찾아봅시다. 
+  X1[old] 커프 위치를 다시 살펴봅시다.
+  X2[NEW] 다시 확인하고 값을 소리 내어 말합시다.   <<옛 서맥을 만드는 약도 있음에 유의합시다.
+  WHY 다시 재서 맞는지 본 뒤 원인을 찾자는 순서예요.
+  BL ans=cause pos=4 opts=['visit', 'shift', 'birthday', 'cause']   <<옛 ['chart', 'chair', 'blanket', 'cause']
+     - Let's recheck and look for a visit.
+     - Let's recheck and look for a shift.
+     - Let's recheck and look for a birthday.
+  DC 'and the doorbell'   <<옛 'and relabel'  chunks ["Let's recheck", 'and look', 'for a cause']
+     ~ [and the doorbell] and look for a cause
+     ~ Let's recheck [and the doorbell] for a cause
+     ~ Let's recheck and look [and the doorbell]
+
+== 11.2  [KP교체] tag=마취과 알림 icon=pager
+  EN  I'll notify anesthesia if it doesn't improve. 
+  KO  나아지지 않으면 마취팀에 알릴게요. 
+  ★새EN  I'll notify anesthesia now in case it doesn't improve. | ★새KO  나아지지 않을 수 있으니 지금 마취과에 알릴게요.
+  (v46 값은 교체 단계 몫)
+
+== 11.3 tag=추세 보고 icon=chartup
+  EN  His pressure has been trending low since I last checked.    <<옛 His pressure has been trending low for the last hour.
+  KO  지난번 확인한 뒤로 혈압이 계속 낮아지고 있어요.    <<옛 지난 한 시간 동안 혈압이 계속 낮았어요.
+  X1[NEW] 지난번 확인한 뒤로 심박수도 같이 느려졌어요.   <<옛 지난 한 시간의 혈압 흐름을 말할게요.
+  X2[NEW] 지난번 확인한 뒤로 피부가 점점 차가워져요.   <<옛 지난 한 시간 동안 혈압이 들쭉날쭉했어요.
+  WHY "since I last checked"로 언제부터 낮아졌는지 알려요. 한 번의 값이 아니라 흐름이에요.
+  BL ans=pressure pos=4 opts=['appetite', 'weight', 'hearing', 'pressure']   <<옛 ['appetite', 'weight', 'sodium', 'pressure']
+     - His appetite has been trending low since I last checked.
+     - His weight has been trending low since I last checked.
+     - His hearing has been trending low since I last checked.
+  DC 'the parking garage'   <<옛 'for the last shift'  chunks ['His pressure', 'has been', 'trending low', 'since I last checked']
+     ~ [the parking garage] has been trending low since I last checked
+     ~ His pressure [the parking garage] trending low since I last checked
+     ~ His pressure has been [the parking garage] since I last checked
+     ~ His pressure has been trending low [the parking garage]
+
+== 11.4 tag=선제 대응 icon=run
+  EN  Let's find the cause before it gets worse. 
+  KO  더 나빠지기 전에 원인을 찾읍시다. 
+  X1[NEW] 더 나빠지기 전에 정맥로를 살핍시다.   <<옛 원인이 하나가 아닐 수 있음에 유의합시다.
+  X2[NEW] 원인을 찾게 배액관도 살펴봅시다.   <<옛 원인을 찾으려면 수치를 모읍시다.
+  WHY "before it gets worse"가 지금 움직이는 이유를 말해 줘요.
+  BL ans=cause pos=1 opts=['cause', 'bedtime', 'visit', 'shift']   <<옛 ['cause', 'room', 'cart', 'form']
+     - Let's find the bedtime before it gets worse.
+     - Let's find the visit before it gets worse.
+     - Let's find the shift before it gets worse.
+  DC 'in purple ink'   <<옛 'the label'  chunks ["Let's find", 'the cause', 'before it gets worse']
+     ~ [in purple ink] the cause before it gets worse
+     ~ Let's find [in purple ink] before it gets worse
+     ~ Let's find the cause [in purple ink]
+
+-- NUANCE
+    slider {"words": ["w-pressure", "w-low"], "cue": "혈압이 낮고 불러도 겨우 눈을 뜹니다. 동료에게 본 그대로 전해요.", "scale": ["His pressure is close to what it was earlier.", "His pressure is lower than it was earlier.", "His pressure is low and he's hard to rouse."], "answerAt": 2, "why": "수치의 변화에 환자 상태까지 붙이면 얼마나 급한지가 함께 전해져요.", "example": "His pressure is low and he's hard to rouse.", "exKo": "혈압이 낮고 잘 깨지 않아요."}
+    context {"words": ["w-pressure"], "word": "pressure", "ko": "혈압", "scenes": [{"who": "환자에게", "icon": "me", "en": "Your pressure is soft and you're bradycardic.", "ok": false, "fix": "Your blood pressure is a little low. I'm checking it again."}, {"who": "동료 간호사에게", "icon": "speech", "en": "His pressure has been low for a while.", "ok": true}, {"who": "차트 기록", "icon": "pencil", "en": "Pressure trending low; anesthesia notified.", "ok": true}], "why": "soft, bradycardic은 의료진끼리의 말이에요. 환자에게는 blood pressure is low처럼 말하고 확인 중이라고 알려요."}
+    swap {"words": ["w-cause"], "who": "동료에게 · 저혈압 상의", "icon": "speech", "before": ["His pressure is low, and ", "it's definitely the anesthetic", "."], "options": ["it's definitely the anesthetic", "it's surely nothing serious", "I'm worried about the cause"], "answer": "I'm worried about the cause", "notes": {"it's definitely the anesthetic": "원인을 확인하기 전에 단정해요.", "it's surely nothing serious": "근거 없이 안심해서 원인 찾기가 늦어져요.", "I'm worried about the cause": "본 것 다음에 걱정을 말해 함께 찾자는 뜻이 전해져요."}, "ko": "혈압이 낮아서 원인이 걱정돼요.", "why": "원인은 단정하지 않고 걱정으로 이어요."}
+
+-- ORDER None | None | 서맥·저혈압 대응 순서 | WHY 바로 알리고 원인을 살핀 뒤, 다시 잰 활력과 함께 도착한 마취과에 넘겨요. (changed)
+   1. His heart rate and pressure are low — I'm calling anesthesia now. | 심박수와 혈압이 낮아요, 지금 마취과를 부를게요 | 호출 | pager | 11w
+   2. While they're on the way, I'll look for bleeding or other causes. | 오는 동안 출혈 등 원인을 살필게요 | 탐색 | magnify | 12w
+   3. Whatever that search shows, I'll note it with fresh vitals. | 살핀 내용을 새 활력과 함께 적을게요 | 기록 | board | 10w
+   4. I'll hand anesthesia all of those notes when they arrive. | 도착하면 그 기록을 전달할게요 | 전달 | speech | 10w
+
+######## 12. Aldrete 점수 평가 | persona 신규 회복실간호사 | TAG: She says she feels great — can I send her up to the floor now?
+
+== 12.0 tag=점수 계산 icon=board
+  EN  Let's calculate her Aldrete score together. 
+  KO  함께 Aldrete 점수를 계산해 봅시다. 
+  X1[old] 함께 Aldrete 항목을 차례로 읽읍시다.
+  X2[old] 함께 Aldrete 기록지를 폅시다.
+  WHY "together"로 두 사람이 같은 항목을 함께 보자고 해요.
+  BL ans=score pos=4 opts=['schedule', 'diet', 'supply', 'score']
+     - Let's calculate her Aldrete schedule together.
+     - Let's calculate her Aldrete diet together.
+     - Let's calculate her Aldrete supply together.
+  DC 'her ID band'  chunks ["Let's calculate", 'her Aldrete score', 'together']
+     ~ [her ID band] her Aldrete score together
+     ~ Let's calculate [her ID band] together
+     ~ Let's calculate her Aldrete score [her ID band]
+
+== 12.1 tag=퇴실 기준 icon=check
+  EN  She needs to meet discharge criteria first. 
+  KO  먼저 퇴실 기준을 충족해야 해요. 
+  X1[old] 퇴실 기준에는 순환도 들어가죠.
+  X2[old] 퇴실 기준표를 같이 봐야 해요.
+  WHY 점수와 판단은 순서가 있어요. 최종 퇴실은 마취과 판단과 기관 정책을 따라요.
+  BL ans=criteria pos=4 opts=['visiting', 'admission', 'billing', 'criteria']
+     - She needs to meet discharge visiting first.
+     - She needs to meet discharge admission first.
+     - She needs to meet discharge billing first.
+  DC 'to print'  chunks ['She needs', 'to meet', 'discharge criteria', 'first']
+     ~ [to print] to meet discharge criteria first
+     ~ She needs [to print] discharge criteria first
+     ~ She needs to meet [to print] first
+     ~ She needs to meet discharge criteria [to print]
+
+== 12.2 tag=항목 기록 icon=pencil
+  EN  Let's document her activity, breathing, and circulation. 
+  KO  활동, 호흡, 순환을 기록합시다. 
+  X1[old] 활동, 호흡, 순환 점수를 읽읍시다.
+  X2[old] 활동, 호흡, 순환을 말합시다.
+  WHY 다섯 항목 가운데 셋이에요. 의식과 산소포화도까지 매겨야 점수가 완성돼요.
+  BL ans=breathing pos=2 opts=['billing', 'breathing', 'parking', 'spelling']   <<옛 ['hydration', 'breathing', 'nutrition', 'elimination']
+     - Let's document her activity, billing, and circulation.
+     - Let's document her activity, parking, and circulation.
+     - Let's document her activity, spelling, and circulation.
+  DC ', seating'  chunks ["Let's document", 'her activity', ', breathing', ', and circulation']
+     ~ [, seating] her activity , breathing , and circulation
+     ~ Let's document [, seating] , breathing , and circulation
+     ~ Let's document her activity [, seating] , and circulation
+     ~ Let's document her activity , breathing [, seating]
+
+== 12.3 tag=기준 충족 icon=star
+  EN  Her Aldrete score meets discharge criteria now.    <<옛 Her Aldrete score meets discharge criteria today.
+  KO  이제 Aldrete 점수가 퇴실 기준을 충족해요.    <<옛 오늘 Aldrete 점수가 퇴실 기준을 충족해요.
+  X1[old] Aldrete 점수는 활동과 호흡 등을 봐요.
+  X2[NEW] 이제 Aldrete 점수가 아까보다 올랐어요.   <<옛 오늘 Aldrete 점수는 방금 새로 매겼어요.
+  WHY 점수가 지금 기준에 닿았다는 사실만 말해요. 퇴실 결정은 따로예요.
+  BL ans=discharge pos=4 opts=['visiting', 'diet', 'parking', 'discharge']   <<옛 ['visiting', 'diet', 'transfusion', 'discharge']
+     - Her Aldrete score meets visiting criteria now.
+     - Her Aldrete score meets diet criteria now.
+     - Her Aldrete score meets parking criteria now.
+  DC 'visiting hours'   <<옛 'meets visiting'  chunks ['Her Aldrete score', 'meets', 'discharge criteria', 'now']
+     ~ [visiting hours] meets discharge criteria now
+     ~ Her Aldrete score [visiting hours] discharge criteria now
+     ~ Her Aldrete score meets [visiting hours] now
+     ~ Her Aldrete score meets discharge criteria [visiting hours]
+
+== 12.4 tag=활동 확인 icon=run
+  EN  Let's check her activity level together. 
+  KO  함께 활동 수준을 확인합시다. 
+  X1[old] 함께 움직여 보라고 부탁합시다.
+  X2[old] 활동 수준의 뜻을 설명합시다.
+  WHY 활동 수준은 점수 항목 하나라서, 함께 직접 움직임을 보고 매겨요.
+  BL ans=activity pos=2 opts=['noise', 'activity', 'literacy', 'paperwork']   <<옛 ['sodium', 'activity', 'noise', 'literacy']
+     - Let's check her noise level together.
+     - Let's check her literacy level together.
+     - Let's check her paperwork level together.
+  DC 'her shoe size'   <<옛 'her bed level'  chunks ["Let's check", 'her activity level', 'together']
+     ~ [her shoe size] her activity level together
+     ~ Let's check [her shoe size] together
+     ~ Let's check her activity level [her shoe size]
+
+-- NUANCE
+    pair {"words": ["w-meet", "w-discharge", "w-criteria"], "pairs": [["meet", "discharge criteria"], ["move", "her arms and legs"], ["take", "a deep breath"]], "decoys": ["of circulation"], "why": "meet는 기준을 '충족하다', move는 팔다리를 움직이는지, take는 숨을 쉬는 것과 붙어요."}
+    context {"words": ["w-discharge", "w-criteria"], "word": "discharge", "ko": "퇴실", "scenes": [{"who": "동료 간호사에게", "icon": "speech", "en": "She met discharge criteria on my last check.", "ok": true}, {"who": "차트 기록", "icon": "pencil", "en": "Aldrete scored; discharge criteria reviewed.", "ok": true}, {"who": "보호자에게", "icon": "me", "en": "She hasn't met PACU discharge criteria per Aldrete.", "ok": false, "fix": "She isn't ready for discharge from the recovery room yet. We're still checking a few things."}], "why": "Aldrete, criteria 같은 말은 가족에게 어려워요. 아직 나갈 준비가 덜 됐고 확인 중이라고 말해요."}
+    swap {"words": ["w-score", "w-criteria"], "who": "동료에게 · 퇴실 전 평가", "icon": "speech", "before": ["Let's ", "eyeball her and send her", " before we call the floor."], "options": ["score her against the criteria", "eyeball her and send her", "jump to the transfer form"], "answer": "score her against the criteria", "notes": {"score her against the criteria": "정해진 기준으로 점수를 매긴 뒤 연락하자는 말이에요.", "eyeball her and send her": "눈대중으로 보내자는 말이라 기준을 건너뛰어요.", "jump to the transfer form": "평가 전에 서류부터 쓰자는 말이에요."}, "ko": "병동에 연락하기 전에 기준에 맞춰 점수를 매겨 봅시다.", "why": "퇴실은 눈대중이 아니라 평가 기준과 오더·기관 절차에 따라 정해요."}
+
+-- ORDER None | None | Aldrete 평가 순서 | WHY 함께 시작해 활동·호흡, 순환·의식·산소포화도를 차례로 매기고 마취과에 확인해요. (changed)
+   1. Not yet — let's score her Aldrete together first. | 아직요, 먼저 함께 Aldrete 점수를 매겨요 | 시작 | board | 8w
+   2. We'll start with activity and breathing from that scale. | 그 척도의 활동과 호흡부터 해요 | 항목1 | run | 9w
+   3. Next come circulation, consciousness, and oxygen saturation. | 이어서 순환, 의식, 산소포화도예요 | 항목2 | monitor | 7w
+   4. With all five scored, we'll take the total to anesthesia. | 다섯 항목을 매기면 합계를 마취과에 가져가요 | 확인 | pager | 10w
+
+######## 13. 각성 흥분 관찰 | persona 24y / Male | TAG: Get these off me — I have to leave, let me go!
+
+== 13.0 tag=안전 안내 icon=shield
+  EN  You're safe — your surgery is over. 
+  KO  안전해요 — 수술은 끝났어요. 
+  X1[old] 잠에서 깨고 계신 거예요.
+  X2[NEW] 안전해요 — 저는 간호사예요.   <<옛 여기는 회복실이에요.
+  WHY "surgery is over"처럼 사실을 주면 흥분한 환자가 상황을 붙잡을 수 있어요.
+  BL ans=surgery pos=4 opts=['pillow', 'bedrail', 'stretcher', 'surgery']   <<옛 ['visit', 'shift', 'course', 'surgery']
+     - You're safe — your pillow is over.
+     - You're safe — your bedrail is over.
+     - You're safe — your stretcher is over.
+  DC '— your gown'  chunks ["You're safe", '— your surgery', 'is over']
+     ~ [— your gown] — your surgery is over
+     ~ You're safe [— your gown] is over
+     ~ You're safe — your surgery [— your gown]
+
+== 13.1 tag=진정 돕기 icon=handshake2
+  EN  I'm right here, let me help you settle. 
+  KO  제가 바로 여기 있어요, 진정하시게 도와드릴게요. 
+  X1[old] 제가 바로 여기 있어요, 조명을 낮춰 드릴게요.
+  X2[old] 제가 바로 여기서 천천히 말씀을 드릴게요.
+  WHY "let me help"는 붙잡는 대신 돕겠다고 건네는 말이에요.
+  BL ans=settle pos=1 opts=['settle', 'sweat', 'count', 'shout']
+     - I'm right here, let me help you sweat.
+     - I'm right here, let me help you count.
+     - I'm right here, let me help you shout.
+  DC 'let me move'  chunks ["I'm right here", ', let me', 'help you settle']
+     ~ [let me move] , let me help you settle
+     ~ I'm right here [let me move] help you settle
+     ~ I'm right here , let me [let me move]
+
+== 13.2 tag=호흡 유도 icon=speech
+  EN  Try to relax and take a slow breath with me. 
+  KO  긴장을 풀고 저와 함께 천천히 숨을 쉬어 봐요. 
+  X1[old] 긴장을 풀고 침대에 어깨를 편히 기대 봐요.
+  X2[old] 긴장을 풀고 저와 함께 주위를 둘러 봐요.
+  WHY "with me"로 같이 하자고 하면 시키는 느낌이 줄어요.
+  BL ans=breath pos=3 opts=['label', 'tray', 'breath', 'bandage']   <<옛 ['step', 'look', 'breath', 'sip']
+     - Try to relax and take a slow label with me.
+     - Try to relax and take a slow tray with me.
+     - Try to relax and take a slow bandage with me.
+  DC 'a warm sheet'  chunks ['Try to relax', 'and take', 'a slow breath', 'with me']
+     ~ [a warm sheet] and take a slow breath with me
+     ~ Try to relax [a warm sheet] a slow breath with me
+     ~ Try to relax and take [a warm sheet] with me
+     ~ Try to relax and take a slow breath [a warm sheet]
+
+== 13.3 tag=산소 확인 icon=monitor
+  EN  I know you're scared — let me check your oxygen.    <<옛 I know you're scared, but you're safe now.
+  KO  무서우신 거 알아요 — 산소 수치부터 볼게요.    <<옛 무서우신 거 알아요, 하지만 이제 안전해요.
+  X1[NEW] 무서우신 거 알아요 — 산소를 조금 더 드릴게요.   <<옛 무서우신 거 알아요, 처음 보는 곳이죠.
+  X2[NEW] 아프신 거 알아요 — 산소 수치부터 볼게요.   <<옛 무서우실 만해요, 방금 깨어나셨잖아요.
+  WHY 흥분은 산소가 모자라서 올 수도 있어요. 두려움을 알아준 뒤 산소부터 확인해요.
+  BL ans=scared pos=2 opts=['billable', 'scared', 'washable', 'stackable']   <<옛 ['hungry', 'scared', 'tired', 'busy']
+     - I know you're billable — let me check your oxygen.
+     - I know you're washable — let me check your oxygen.
+     - I know you're stackable — let me check your oxygen.
+  DC 'by the seaside'   <<옛 'but the room'  chunks ['I know', "you're scared", '— let me check', 'your oxygen']
+     ~ [by the seaside] you're scared — let me check your oxygen
+     ~ I know [by the seaside] — let me check your oxygen
+     ~ I know you're scared [by the seaside] your oxygen
+     ~ I know you're scared — let me check [by the seaside]
+
+== 13.4 tag=통증 묻기 icon=magnify
+  EN  Breathe slowly, and tell me if anything hurts.    <<옛 Let's take this one slow breath at a time.
+  KO  천천히 숨 쉬면서, 아픈 데가 있으면 말해 주세요.    <<옛 천천히 한 호흡씩 해 봅시다.
+  X1[NEW] 천천히 숨 쉬면서, 어지러우면 말해 주세요.   <<옛 천천히 어깨를 내려 봅시다.
+  X2[NEW] 아픈 데가 있으면, 제 손을 꽉 쥐어 주세요.   <<옛 천천히 손을 한 번 쥐어 봅시다.
+  WHY 통증도 흥분의 원인일 수 있어요. 함께 숨을 고르면서 짧게 물어요.
+  BL ans=hurts pos=3 opts=['prints', 'folds', 'hurts', 'melts']   <<옛 ['bite', 'sip', 'breath', 'step']
+     - Breathe slowly, and tell me if anything prints.
+     - Breathe slowly, and tell me if anything folds.
+     - Breathe slowly, and tell me if anything melts.
+  DC 'the parking ticket'   <<옛 'one more line'  chunks ['Breathe slowly', ', and tell me', 'if anything hurts']
+     ~ [the parking ticket] , and tell me if anything hurts
+     ~ Breathe slowly [the parking ticket] if anything hurts
+     ~ Breathe slowly , and tell me [the parking ticket]
+
+-- NUANCE
+    slider {"words": ["w-try", "w-breathe"], "cue": "막 깨어 몸부림치는 청년에게 목소리를 낮추고 함께 하자고 해요.", "scale": ["Try to take a slow breath with me.", "You have to calm down right now.", "Stop moving. Calm down now!"], "answerAt": 0, "why": "흥분한 환자에게는 함께 해 보자는 부드러운 말이 덜 자극적이에요. 뒤로 갈수록 명령이 세져요.", "example": "Try to take a slow breath with me.", "exKo": "저랑 천천히 숨 한 번 쉬어 봐요."}
+    context {"words": ["w-settle"], "word": "settle", "ko": "진정하다", "scenes": [{"who": "환자에게", "icon": "me", "en": "You're exhibiting emergence agitation and need to settle.", "ok": false, "fix": "I'm right here. Let's help you settle."}, {"who": "동료 간호사에게", "icon": "speech", "en": "He's not settling — can you help me keep him safe?", "ok": true}, {"who": "차트 기록", "icon": "pencil", "en": "Unable to settle on emergence; nurse at bedside.", "ok": true}], "why": "몸부림치는 환자에게 진단명을 말해도 알아듣지 못해요. 곁에 있다고 말하고 함께 해 보자고 해요."}
+    swap {"words": ["w-here", "w-help"], "who": "환자에게 · 흥분 진정", "icon": "me", "before": ["I know it's a lot. ", "Lie still or else", "."], "options": ["Lie still or else", "I'm right here to help you", "You need to behave now"], "answer": "I'm right here to help you", "notes": {"Lie still or else": "으름장처럼 들려 흥분을 키워요.", "I'm right here to help you": "곁에 있고 돕겠다는 말이라 덜 위협적이에요.", "You need to behave now": "야단치는 말투라 흥분한 환자를 자극해요."}, "ko": "힘드시죠. 제가 바로 여기서 도와드릴게요.", "why": "각성 흥분에는 원인(저산소·통증·방광 팽만 등)을 살피면서 곁에 있다고 말해요."}
+
+-- ORDER None | None | 각성 흥분 환자 진정 순서 | WHY 어디인지 먼저 알리고 산소부터 확인해요. 그다음 숨을 함께 고르며 아픈 곳을 물어요. (changed)
+   1. You're safe in the recovery room, and your surgery is over. | 회복실이고 안전해요, 수술은 끝났어요 | 지남력 | hospital | 11w
+   2. While you wake up from that, this finger clip checks your oxygen. | 깨어나시는 동안 손가락 집게로 산소를 볼게요 | 산소 | monitor | 12w
+   3. With that clip on, try one slow breath with me. | 집게를 끼운 채 저와 천천히 숨 쉬어요 | 호흡 | speech | 10w
+   4. As you breathe like that, point to anywhere that hurts. | 그렇게 숨 쉬면서 아픈 곳을 짚어 주세요 | 통증 | magnify | 10w
+
+######## 14. 각성 지연 회복 | persona PACU RN / Female | TAG: I'm back from my break — is she awake yet?
+
+== 14.0 tag=지연 보고 icon=monitor
+  EN  Her emergence is slower than we'd expect. 
+  KO  각성이 예상보다 느려요. 
+  X1[NEW] 맥박이 예상보다 느려요.   <<옛 지금 깨우는 중이에요.
+  X2[NEW] 각성이 아까보다 더뎌요.   <<옛 각성에 약이 남아 있나 봐요.
+  WHY "than we'd expect"로 기준이 팀의 예상이라는 점을 드러내요.
+  BL ans=emergence pos=3 opts=['healing', 'digestion', 'emergence', 'swelling']
+     - Her healing is slower than we'd expect.
+     - Her digestion is slower than we'd expect.
+     - Her swelling is slower than we'd expect.
+  DC 'than the clock'  chunks ['Her emergence', 'is slower', "than we'd expect"]
+     ~ [than the clock] is slower than we'd expect
+     ~ Her emergence [than the clock] than we'd expect
+     ~ Her emergence is slower [than the clock]
+
+== 14.1 tag=원인 확인 icon=magnify
+  EN  Let's check for residual anesthetic or other causes. 
+  KO  잔류 마취제나 다른 원인이 있는지 확인합시다. 
+  X1[NEW] 다른 원인이 있는지 동공도 살펴봅시다.   <<옛 남은 마취제는 각성을 늦춘다는 데 유의합시다.
+  X2[NEW] 잔류 마취제를 확인하며 호흡도 같이 봅시다.   <<옛 잔류 마취제 관련 투약 내역을 폅시다.
+  WHY "or other causes"로 가능성을 열어 둬요. 남은 마취제는 투약 기록을 보고 마취과에 물어요.
+  BL ans=anesthetic pos=4 opts=['paperwork', 'laundry', 'handwriting', 'anesthetic']   <<옛 ['caffeine', 'antibiotic', 'contrast', 'anesthetic']
+     - Let's check for residual paperwork or other causes.
+     - Let's check for residual laundry or other causes.
+     - Let's check for residual handwriting or other causes.
+  DC 'her magazine'   <<옛 'for missing labels'  chunks ["Let's check", 'for residual anesthetic', 'or other causes']
+     ~ [her magazine] for residual anesthetic or other causes
+     ~ Let's check [her magazine] or other causes
+     ~ Let's check for residual anesthetic [her magazine]
+
+== 14.2 tag=자극 지속 icon=bell
+  EN  I'll keep stimulating her and watching closely. 
+  KO  계속 자극을 주고 면밀히 지켜볼게요. 
+  X1[NEW] 계속 자극을 주고 고개도 바로 둘게요.   <<옛 자극에 늦게 반응하는 건 살필 신호예요.
+  X2[old] 남은 약은 자극 반응을 늦추곤 해요.
+  WHY "keep"과 "watching"을 이어 말해 지켜보기가 끊기지 않는다고 알려요.
+  BL ans=watching pos=3 opts=['billing', 'parking', 'watching', 'printing']   <<옛 ['charting', 'bathing', 'watching', 'feeding']
+     - I'll keep stimulating her and billing closely.
+     - I'll keep stimulating her and parking closely.
+     - I'll keep stimulating her and printing closely.
+  DC 'and the crossword'   <<옛 'and relabeling'  chunks ["I'll keep", 'stimulating her', 'and watching closely']
+     ~ [and the crossword] stimulating her and watching closely
+     ~ I'll keep [and the crossword] and watching closely
+     ~ I'll keep stimulating her [and the crossword]
+
+== 14.3 tag=배제 확인 icon=lab
+  EN  Let's rule out low sugar or leftover anesthetic. 
+  KO  저혈당이나 남은 마취제를 배제해 봅시다. 
+  X1[NEW] 저혈당을 배제한 뒤 체온도 재어 봅시다.   <<옛 저혈당도 각성을 늦춘다는 점을 기억합시다.
+  X2[NEW] 남은 마취제를 배제하고 보온도 해 줍시다.   <<옛 저혈당 확인용 혈당기를 가져옵시다.
+  WHY "rule out"은 가능한 원인을 하나씩 지워 간다는 뜻이에요.
+  BL ans=sugar pos=2 opts=['ceiling', 'sugar', 'shelf', 'chair']   <<옛 ['salt', 'sugar', 'iron', 'water']
+     - Let's rule out low ceiling or leftover anesthetic.
+     - Let's rule out low shelf or leftover anesthetic.
+     - Let's rule out low chair or leftover anesthetic.
+  DC 'or leftover tape'  chunks ["Let's rule out", 'low sugar', 'or leftover anesthetic']
+     ~ [or leftover tape] low sugar or leftover anesthetic
+     ~ Let's rule out [or leftover tape] or leftover anesthetic
+     ~ Let's rule out low sugar [or leftover tape]
+
+== 14.4 tag=마취과 보고 icon=pager
+  EN  I'll update anesthesia now — she's not waking up.    <<옛 I'll update the team if she doesn't wake soon.
+  KO  지금 마취과에 알릴게요 — 깨어나지 않고 있어요.    <<옛 곧 깨어나지 않으면 팀에 알릴게요.
+  X1[NEW] 지금 마취과에 알릴게요 — 호흡이 느려지고 있어요.   <<옛 깨어나지 않으면 크게 부를게요.
+  X2[NEW] 지금 마취과에 알릴게요 — 혈압도 떨어져요.   <<옛 각성 지연은 팀이 함께 살필 일이에요.
+  WHY 더 지켜보다 알리지 않고 지금 알려요. 본 것을 뒤에 한마디로 붙여요.
+  BL ans=waking pos=3 opts=['signing', 'dressing', 'waking', 'lining']   <<옛 ['family', 'kitchen', 'team', 'valet']
+     - I'll update anesthesia now — she's not signing up.
+     - I'll update anesthesia now — she's not dressing up.
+     - I'll update anesthesia now — she's not lining up.
+  DC '— the printer'   <<옛 'if it prints'  chunks ["I'll update", 'anesthesia', 'now', "— she's not waking up"]
+     ~ [— the printer] anesthesia now — she's not waking up
+     ~ I'll update [— the printer] now — she's not waking up
+     ~ I'll update anesthesia [— the printer] — she's not waking up
+     ~ I'll update anesthesia now [— the printer]
+
+-- NUANCE
+    slider {"words": ["w-wake"], "cue": "이름을 불러서는 반응이 없고 어깨를 흔들면 잠깐 눈을 뜹니다.", "scale": ["She wakes and answers when I call her.", "She only wakes when I shake her shoulder.", "She doesn't respond to voice or touch at all."], "answerAt": 1, "why": "어떤 자극에 어떻게 반응하는지를 말하면 각성 정도가 분명해져요. 가운데 말이 지금 본 모습이에요.", "example": "She only wakes when I shake her shoulder.", "exKo": "어깨를 흔들어야만 깨요."}
+    context {"words": ["w-emergence"], "word": "emergence", "ko": "각성", "scenes": [{"who": "동료 간호사에게", "icon": "speech", "en": "Emergence is taking longer than usual for her.", "ok": true}, {"who": "보호자에게", "icon": "me", "en": "Her emergence from anesthesia is delayed.", "ok": false, "fix": "She's taking longer than usual to wake up. We're watching her and letting the anesthesia team know."}, {"who": "차트 기록", "icon": "pencil", "en": "Delayed emergence; anesthesia updated.", "ok": true}], "why": "emergence는 가족에게 '응급'처럼 들릴 수 있어요. 가족에게는 wake up으로 풀어 말해요."}
+    swap {"words": ["w-check", "w-sugar"], "who": "동료에게 · 다음 할 일", "icon": "speech", "before": ["I'll ", "wait it out quietly", " and watch her closely."], "options": ["wait it out quietly", "keep it to myself", "check her blood sugar"], "answer": "check her blood sugar", "notes": {"wait it out quietly": "확인 없이 기다리기만 하는 말이에요.", "keep it to myself": "알리지 않고 혼자 두면 도움이 늦어져요.", "check her blood sugar": "원인 가운데 하나를 직접 확인하겠다는 말이에요."}, "ko": "혈당을 확인하고 면밀히 지켜볼게요.", "why": "깨는 게 느릴 때는 기다리기만 하지 않고 확인할 것을 확인해요(오더·기관 지침에 따라)."}
+
+-- ORDER None | None | 각성 지연 대응 순서 | WHY 바로 알리고 깨워 보면서, 호흡을 먼저 본 뒤 혈당을 확인해 전해요. (changed)
+   1. Not yet — I'm letting anesthesia know right now. | 아직요, 지금 마취과에 알릴게요 | 알림 | pager | 8w
+   2. Until they arrive, I'll keep calling her name and squeezing her hand. | 오실 때까지 이름을 부르며 손을 쥐어 볼게요 | 자극 | speech | 12w
+   3. Between those calls, I'll check her breathing and blood sugar. | 부르는 사이에 호흡과 혈당을 볼게요 | 확인 | lab | 10w
+   4. I'll give them those findings with her drug record. | 그 소견과 투약 기록을 전할게요 | 보고 | board | 9w
+
+######## 15. 무호흡 발생 | persona PACU RN / Male | TAG: I heard her alarm — what do you need?
+
+== 15.0 tag=환기 시작 icon=siren
+  EN  No respiratory effort — I'm starting bag-mask ventilation. 
+  KO  호흡 노력이 없어요 — 백마스크 환기를 시작할게요. 
+  X1[old] 호흡이 멎으면 산소는 금방 떨어지게 돼요.
+  X2[NEW] 입술이 파래요 — 백마스크 환기를 시작할게요.   <<옛 호흡 노력이 없어요 — 마스크를 대기 좋게 턱을 들게요.
+  WHY 본 것과 지금 하는 일을 이어 말해 팀이 바로 맞춰 움직여요.
+  BL ans=ventilation pos=2 opts=['bandaging', 'ventilation', 'lifting', 'dressing']
+     - No respiratory effort — I'm starting bag-mask bandaging.
+     - No respiratory effort — I'm starting bag-mask lifting.
+     - No respiratory effort — I'm starting bag-mask dressing.
+  DC '— the parking lot'   <<옛 "— I'm sorting"  chunks ['No respiratory effort', "— I'm starting", 'bag-mask ventilation']
+     ~ [— the parking lot] — I'm starting bag-mask ventilation
+     ~ No respiratory effort [— the parking lot] bag-mask ventilation
+     ~ No respiratory effort — I'm starting [— the parking lot]
+
+== 15.1 tag=호출·카트 icon=pager
+  EN  Call anesthesia and get the airway cart. 
+  KO  마취과를 부르고 기도 카트를 가져오세요.    <<옛 마취팀을 부르고 기도 카트를 가져오세요.
+  X1[NEW] 기도 카트를 제 오른쪽으로 가져오세요.   <<옛 기도 카트를 가져올 길을 비우세요.
+  X2[NEW] 마취과를 부를 때 무호흡이라고 하세요.   <<옛 마취팀을 부를 때 무호흡이라고 하세요.
+  WHY 부를 곳과 가져올 물건을 한 번에 말해 지체를 줄여요.
+  BL ans=airway pos=2 opts=['laundry', 'airway', 'meal', 'trash']   <<옛 ['medication', 'airway', 'isolation', 'splint']
+     - Call anesthesia and get the laundry cart.
+     - Call anesthesia and get the meal cart.
+     - Call anesthesia and get the trash cart.
+  DC 'the rooftop'   <<옛 'the linen cart'  chunks ['Call anesthesia', 'and get', 'the airway cart']
+     ~ [the rooftop] and get the airway cart
+     ~ Call anesthesia [the rooftop] the airway cart
+     ~ Call anesthesia and get [the rooftop]
+
+== 15.2 tag=원인 점검 icon=magnify
+  EN  Let's check for a reversible cause. 
+  KO  되돌릴 수 있는 원인이 있는지 확인합시다. 
+  X1[old] 남은 근이완제도 원인 후보로 올립시다.
+  X2[NEW] 원인을 확인하면서 시각도 적읍시다.   <<옛 원인을 알아보게 투약 내역을 띄웁시다.
+  WHY "reversible"은 고치면 되돌릴 수 있는 원인을 먼저 찾자는 말이에요. 환기는 계속해요.
+  BL ans=reversible pos=4 opts=['washable', 'distant', 'billable', 'reversible']   <<옛 ['visible', 'distant', 'billable', 'reversible']
+     - Let's check for a washable cause.
+     - Let's check for a distant cause.
+     - Let's check for a billable cause.
+  DC 'under the printer'   <<옛 'for a printed'  chunks ["Let's", 'check for', 'a reversible cause']
+     ~ [under the printer] check for a reversible cause
+     ~ Let's [under the printer] a reversible cause
+     ~ Let's check for [under the printer]
+
+== 15.3 tag=백 환기 유지 icon=siren
+  EN  She's still not breathing — I'll keep bagging her.    <<옛 She's not breathing — start bagging her now.
+  KO  아직 숨을 안 쉬어요 — 제가 계속 백을 짤게요.    <<옛 숨을 안 쉬어요 — 지금 백을 짜기 시작하세요.
+  X1[NEW] 제가 백을 짜는 동안 턱도 계속 들고 있을게요.   <<옛 숨을 안 쉬어요 — 백에 달 마스크를 잡으세요.
+  X2[NEW] 아직 맥박이 약해요 — 제가 계속 백을 짤게요.   <<옛 숨이 멎으면 산소가 빨리 떨어지게 돼요.
+  WHY 환자 상태와 내가 맡은 일을 말하면, 동료는 나머지 일을 맡으면 된다는 걸 알아요.
+  BL ans=breathing pos=1 opts=['breathing', 'eating', 'walking', 'singing']   <<옛 ['breathing', 'eating', 'walking', 'sleeping']
+     - She's still not eating — I'll keep bagging her.
+     - She's still not walking — I'll keep bagging her.
+     - She's still not singing — I'll keep bagging her.
+  DC '— the coffee'   <<옛 '— label the bag'  chunks ["She's still not breathing", "— I'll keep", 'bagging her']
+     ~ [— the coffee] — I'll keep bagging her
+     ~ She's still not breathing [— the coffee] bagging her
+     ~ She's still not breathing — I'll keep [— the coffee]
+
+== 15.4 tag=응급 카트 요청 icon=pager
+  EN  Can you call anesthesia and bring the code cart?    <<옛 Someone call anesthesia and bring the code cart.
+  KO  마취과를 부르고 응급 카트를 가져와 주시겠어요?    <<옛 누군가 마취팀을 부르고 코드 카트를 가져오세요.
+  X1[NEW] 마취과를 부르면서 숨이 멎었다고 해 주시겠어요?   <<옛 누군가 마취팀을 부를 전화를 바로 드세요.
+  X2[NEW] 응급 카트를 침대 발치에 대 주시겠어요?   <<옛 누군가 응급 카트를 가져올 길을 터 주세요.
+  WHY 앞에 있는 사람에게 바로 부탁하면 누가 할지 분명해요. 여럿이면 이름을 불러요.
+  BL ans=code pos=1 opts=['code', 'linen', 'gown', 'food']
+     - Can you call anesthesia and bring the linen cart?
+     - Can you call anesthesia and bring the gown cart?
+     - Can you call anesthesia and bring the food cart?
+  DC 'the wallpaper'   <<옛 'and bring a chair'  chunks ['Can you call', 'anesthesia', 'and bring', 'the code cart']
+     ~ [the wallpaper] anesthesia and bring the code cart
+     ~ Can you call [the wallpaper] and bring the code cart
+     ~ Can you call anesthesia [the wallpaper] the code cart
+     ~ Can you call anesthesia and bring [the wallpaper]
+
+-- NUANCE
+    pair {"words": ["w-call", "w-bring", "w-cart", "w-code", "w-start"], "pairs": [["someone call", "for help"], ["bring", "the code cart"], ["start", "bagging"]], "decoys": ["to effort"], "why": "for help는 누군가를 부를 때, bring은 물건을 가져올 때, start는 처치를 시작할 때 붙어요."}
+    context {"words": ["w-breathe"], "word": "breathing", "ko": "숨쉬기", "scenes": [{"who": "동료 간호사에게", "icon": "speech", "en": "She isn't breathing, which means no air is going in or out of her lungs right now.", "ok": false, "fix": "She's not breathing — start bagging!"}, {"who": "보호자에게", "icon": "me", "en": "She isn't breathing on her own right now, so we're breathing for her. We've called for help.", "ok": true}, {"who": "차트 기록", "icon": "pencil", "en": "Not breathing; bag-mask ventilation started.", "ok": true}], "why": "보호자에게는 풀어 말하는 게 맞지만, 동료는 not breathing만으로 바로 알아들어요. 위기에는 설명보다 할 일을 붙여요."}
+    swap {"words": ["w-bring", "w-cart", "w-code"], "who": "동료에게 · 위기 분담", "icon": "speech", "before": ["", "Maybe someone could get", " the code cart — now!"], "options": ["Jin, bring", "Maybe someone could get", "Maybe we should find"], "answer": "Jin, bring", "notes": {"Jin, bring": "이름을 불러 맡기면 누가 할지 분명해요.", "Maybe someone could get": "maybe가 붙으면 안 해도 되는 말처럼 들려요.", "Maybe we should find": "요청이 아니라 의논처럼 들려요."}, "ko": "진 선생님, 응급 카트 가져오세요 — 지금요!", "why": "위기에는 한 사람을 지목해 분명하게 맡겨요."}
+
+-- ORDER None | None | 무호흡 대응 순서 | WHY 혼자 숨을 넣으며 호출과 카트를 맡기고, 도구를 갖춘 뒤 환기가 되는지 함께 봐요. (changed)
+   1. She's not breathing — I'm starting to bag her now. | 숨을 안 쉬어요, 지금 제가 백을 짜기 시작할게요 | 환기 | siren | 9w
+   2. While I bag her, call anesthesia and get the airway cart. | 제가 백을 짜는 동안 마취과를 부르고 기도 카트를 가져와 주세요 | 호출 | pager | 11w
+   3. From that cart, hand me suction and an oral airway. | 그 카트에서 흡인기와 구강 기도기를 건네주세요 | 준비 | gear | 10w
+   4. With those ready, watch her chest rise and saturation with me. | 갖춰지면 가슴 움직임과 산소포화도를 함께 봐 주세요 | 확인 | stetho | 11w
+
+######## 16. 후두경련 재발 | persona PACU RN / Female | TAG: I've got the bag and mask on her, but something's wrong — what is it?
+
+== 16.0  [KP교체] tag=양압 적용 icon=siren
+  EN  She's in laryngospasm — apply positive pressure now. 
+  KO  후두경련이에요 — 지금 양압을 적용하세요. 
+  ★새EN  I think she's in laryngospasm — apply positive pressure now. | ★새KO  후두경련 같아요 — 지금 양압을 걸어 주세요.
+  (v46 값은 교체 단계 몫)
+
+== 16.1 tag=호출·투약 준비 icon=pager
+  EN  Call anesthesia and prep for medication. 
+  KO  마취과를 부르고 투약을 준비하세요.    <<옛 마취팀을 부르고 투약을 준비하세요.
+  X1[NEW] 마취과를 부르면서 문도 여세요.   <<옛 후두경련은 순식간에 올 수 있어요.
+  X2[NEW] 마취과를 부르고 흡인기도 켜 주세요.   <<옛 마취팀 호출 버튼에 손을 올리세요.
+  WHY 약과 용량은 마취과가 정해요. "prep for"는 오면 바로 줄 수 있게 물품을 갖춰 두라는 말이에요.
+  BL ans=medication pos=1 opts=['medication', 'visiting', 'laundry', 'bedtime']   <<옛 ['medication', 'imaging', 'visiting', 'dialysis']
+     - Call anesthesia and prep for visiting.
+     - Call anesthesia and prep for laundry.
+     - Call anesthesia and prep for bedtime.
+  DC 'for the printer'   <<옛 'for transport'  chunks ['Call anesthesia', 'and prep', 'for medication']
+     ~ [for the printer] and prep for medication
+     ~ Call anesthesia [for the printer] for medication
+     ~ Call anesthesia and prep [for the printer]
+
+== 16.2 tag=턱 밀기 icon=bandage
+  EN  Perform a jaw thrust and get the airway open. 
+  KO  턱을 밀어 올리고 기도를 여세요. 
+  X1[NEW] 턱을 밀어 올린 채 가슴을 보세요.   <<옛 턱 밀기를 할 손을 귀밑에 두세요.
+  X2[old] 턱을 밀며 공기 소리를 들으세요.
+  WHY 자세와 목표("airway open")를 이어 말해 무엇을 위해 하는지 분명해요.
+  BL ans=airway pos=2 opts=['gown', 'airway', 'splint', 'drawer']   <<옛 ['gown', 'airway', 'splint', 'wound']
+     - Perform a jaw thrust and get the gown open.
+     - Perform a jaw thrust and get the splint open.
+     - Perform a jaw thrust and get the drawer open.
+  DC 'a coat hanger'   <<옛 'a neck pillow'  chunks ['Perform', 'a jaw thrust', 'and get', 'the airway open']
+     ~ [a coat hanger] a jaw thrust and get the airway open
+     ~ Perform [a coat hanger] and get the airway open
+     ~ Perform a jaw thrust [a coat hanger] the airway open
+     ~ Perform a jaw thrust and get [a coat hanger]
+
+== 16.3 tag=환기 불가 icon=speaker
+  EN  She's not moving any air — let's apply positive pressure.    <<옛 I can't move air — let's apply positive pressure.
+  KO  공기가 전혀 안 통해요 — 양압을 걸어 봅시다.    <<옛 공기가 안 통해요 — 양압을 적용합시다.
+  X1[NEW] 얼굴이 파래지고 있어요 — 양압을 걸어 봅시다.   <<옛 양압을 줄 마스크를 손에 꽉 쥡시다.
+  X2[NEW] 양압을 걸면서 공기가 들어가는지 들읍시다.   <<옛 닫힌 성대는 공기를 막는다는 점을 기억합시다.
+  WHY 공기가 안 통한다는 것을 먼저 말하고, 마스크를 든 동료와 함께 할 일을 말해요.
+  BL ans=pressure pos=1 opts=['pressure', 'posture', 'heat', 'ice']   <<옛 ['pressure', 'traction', 'heat', 'ice']
+     - She's not moving any air — let's apply positive posture.
+     - She's not moving any air — let's apply positive heat.
+     - She's not moving any air — let's apply positive ice.
+  DC 'positive feedback'   <<옛 'positive traction'  chunks ["She's not moving", 'any air', "— let's apply", 'positive pressure']
+     ~ [positive feedback] any air — let's apply positive pressure
+     ~ She's not moving [positive feedback] — let's apply positive pressure
+     ~ She's not moving any air [positive feedback] positive pressure
+     ~ She's not moving any air — let's apply [positive feedback]
+
+== 16.4 tag=팀 호출 icon=pager
+  EN  Let's call the team and get ready for medication. 
+  KO  팀을 부르고 투약을 준비합시다. 
+  X1[NEW] 팀을 부르면서 상황을 알립시다.   <<옛 팀을 부를 버튼을 손에 듭시다.
+  X2[NEW] 팀을 부르고 응급 카트도 댑시다.   <<옛 양압만으론 모자라기도 함을 압시다.
+  WHY 호출과 준비를 함께 말해 도움과 약이 같이 도착하게 해요.
+  BL ans=team pos=2 opts=['mattress', 'team', 'kitchen', 'valet']   <<옛 ['family', 'team', 'kitchen', 'valet']
+     - Let's call the mattress and get ready for medication.
+     - Let's call the kitchen and get ready for medication.
+     - Let's call the valet and get ready for medication.
+  DC 'the doormat'   <<옛 'for bed transfer'  chunks ["Let's call", 'the team', 'and get ready', 'for medication']
+     ~ [the doormat] the team and get ready for medication
+     ~ Let's call [the doormat] and get ready for medication
+     ~ Let's call the team [the doormat] for medication
+     ~ Let's call the team and get ready [the doormat]
+
+-- NUANCE
+    slider {"words": ["w-airway"], "cue": "백을 짜도 가슴이 전혀 올라오지 않아요. 도움이 당장 필요해요.", "scale": ["She sounds a little hoarse.", "I hear a high-pitched sound when she breathes in.", "I can't move any air — I need help now!"], "answerAt": 2, "why": "높은 소리가 나면 일부 막힘일 수 있지만, 공기가 전혀 안 통하면 소리도 사라질 수 있어 가장 급해요.", "example": "I can't move any air — I need help now!", "exKo": "공기가 전혀 안 통해요 — 지금 도움이 필요해요!"}
+    context {"words": ["w-laryngospasm"], "word": "laryngospasm", "ko": "후두경련", "scenes": [{"who": "보호자에게", "icon": "me", "en": "Her vocal cords have tightened. It's called laryngospasm, and the team is treating it now.", "ok": true}, {"who": "동료 간호사에게", "icon": "speech", "en": "She has a laryngospasm, which is when the vocal cords clamp shut and keep air from getting in.", "ok": false, "fix": "Laryngospasm — I need hands in here!"}, {"who": "차트 기록", "icon": "pencil", "en": "Laryngospasm on emergence; positive pressure applied.", "ok": true}], "why": "뜻풀이는 가족에게 필요한 것이에요. 동료에게는 상태 이름과 필요한 것만 말해야 빨라요."}
+    swap {"words": ["w-call", "w-anesthesia"], "who": "도움을 외치는 동료에게 · 대답", "icon": "speech", "before": ["", "I'll see what I can do", "."], "options": ["I'll see what I can do", "I'm calling anesthesia now", "Should I maybe call someone"], "answer": "I'm calling anesthesia now", "notes": {"I'll see what I can do": "무엇을 하겠다는 것인지 알 수 없어요.", "I'm calling anesthesia now": "맡은 일을 지금 한다고 분명히 되받아요.", "Should I maybe call someone": "급한 순간에 되묻는 말이라 호출이 늦어져요."}, "ko": "지금 마취과를 부를게요.", "why": "도움을 외치면 무엇을 지금 하는지 소리 내어 답해요."}
+
+-- ORDER None | None | 후두경련 대응 순서 | WHY 무엇 같은지 답하며 도움을 부르고, 턱을 밀어 올려 양압을 주면서 약 물품도 갖춰 둬요. (changed)
+   1. I think it's laryngospasm — I'm calling for help, keep that mask sealed. | 후두경련 같아요, 도움을 부를 테니 마스크를 밀착해 주세요 | 호출 | pager | 12w
+   2. With help coming, I'll do a jaw thrust for you. | 도움이 오니 제가 턱을 밀어 올릴게요 | 자세 | bandage | 10w
+   3. While I hold that thrust, give steady positive pressure. | 턱을 유지하는 동안 일정한 양압을 주세요 | 양압 | stetho | 9w
+   4. With that pressure going, I'll ask a second nurse for medication supplies. | 압이 들어가는 동안 다른 간호사에게 약 물품을 부탁할게요 | 대비 | pill | 12w
+
+######## 17. 재삽관 필요 판단 | persona PACU RN / Male | TAG: I saw you wave me over — what's happening with her?
+
+== 17.0 tag=기도 위험 icon=siren
+  EN  She can't protect her airway and is desaturating. 
+  KO  기도를 보호하지 못하고 산소포화도가 떨어지고 있어요. 
+  X1[NEW] 가래 소리가 나고 산소포화도가 떨어지고 있어요.   <<옛 기도를 보호하는 반사가 수술 뒤에는 둔해져요.
+  X2[NEW] 기도를 보호하지 못하고 불러도 반응이 점점 줄어요.   <<옛 기도를 지키지 못해 산소를 주며 살피는 상황이에요.
+  WHY 기도를 못 지키는 것과 산소 저하를 함께 말하면, 왜 마취과를 불러야 하는지 바로 전해져요.
+  BL ans=protect pos=3 opts=['see', 'rest', 'protect', 'fold']   <<옛 ['clean', 'see', 'protect', 'rest']
+     - She can't see her airway and is desaturating.
+     - She can't rest her airway and is desaturating.
+     - She can't fold her airway and is desaturating.
+  DC 'and is printing'   <<옛 'and is sitting'  chunks ["She can't protect", 'her airway', 'and is desaturating']
+     ~ [and is printing] her airway and is desaturating
+     ~ She can't protect [and is printing] and is desaturating
+     ~ She can't protect her airway [and is printing]
+
+== 17.1 tag=재삽관 준비 icon=gear
+  EN  Let's prepare for reintubation. 
+  KO  재삽관을 준비합시다. 
+  X1[NEW] 산소를 더 올립시다.   <<옛 재삽관용 흡인기를 켭시다.
+  X2[NEW] 턱을 들어 줍시다.   <<옛 환기를 이어 갑시다.
+  WHY 결정은 의사의 몫이고, 간호사는 바로 할 수 있게 갖춰 둬요.
+  BL ans=reintubation pos=4 opts=['reeducation', 'retraining', 'registration', 'reintubation']   <<옛 ['reeducation', 'retraining', 'recovery', 'reintubation']
+     - Let's prepare for reeducation.
+     - Let's prepare for retraining.
+     - Let's prepare for registration.
+  DC 'for recycling'   <<옛 'for relocation'  chunks ["Let's prepare", 'for reintubation']
+     ~ [for recycling] for reintubation
+     ~ Let's prepare [for recycling]
+
+== 17.2 tag=호출·키트 icon=pager
+  EN  Call anesthesia and get the intubation kit ready. 
+  KO  마취과를 부르고 삽관 키트를 준비하세요.    <<옛 마취팀을 부르고 삽관 키트를 준비하세요.
+  X1[NEW] 마취과에 기도 상태도 바로 말하세요.   <<옛 마취팀에 산소 수치도 바로 말하세요.
+  X2[NEW] 마취과를 부르고 머리 위치를 맞추세요.   <<옛 삽관 키트 놓는 머리맡을 비우세요.
+  WHY "intubation kit"는 삽관에 쓰는 물품을 모아 둔 묶음을 가리켜요.
+  BL ans=intubation pos=2 opts=['repair', 'intubation', 'shaving', 'visitor']   <<옛 ['catheter', 'intubation', 'dressing', 'suture']
+     - Call anesthesia and get the repair kit ready.
+     - Call anesthesia and get the shaving kit ready.
+     - Call anesthesia and get the visitor kit ready.
+  DC 'the sewing kit'  chunks ['Call anesthesia', 'and get', 'the intubation kit', 'ready']
+     ~ [the sewing kit] and get the intubation kit ready
+     ~ Call anesthesia [the sewing kit] the intubation kit ready
+     ~ Call anesthesia and get [the sewing kit] ready
+     ~ Call anesthesia and get the intubation kit [the sewing kit]
+
+== 17.3 tag=악화 보고 icon=chartup
+  EN  Her oxygen levels keep dropping despite the mask. 
+  KO  마스크를 써도 산소 수치가 계속 떨어져요. 
+  X1[NEW] 마스크를 써도 입술이 점점 파래져요.   <<옛 마스크 산소만으로는 부족할 때가 있어요.
+  X2[NEW] 마스크를 써도 숨 쉬는 게 점점 얕아져요.   <<옛 산소를 주는 동안에도 수치는 살펴야 해요.
+  WHY "despite the mask"로 산소를 주는데도 나빠진다는 점이 급함을 알려요.
+  BL ans=oxygen pos=4 opts=['noise', 'water', 'literacy', 'oxygen']   <<옛 ['glucose', 'protein', 'bilirubin', 'oxygen']
+     - Her noise levels keep dropping despite the mask.
+     - Her water levels keep dropping despite the mask.
+     - Her literacy levels keep dropping despite the mask.
+  DC 'despite the blanket'  chunks ['Her oxygen levels', 'keep dropping', 'despite the mask']
+     ~ [despite the blanket] keep dropping despite the mask
+     ~ Her oxygen levels [despite the blanket] despite the mask
+     ~ Her oxygen levels keep dropping [despite the blanket]
+
+== 17.4 tag=기도 선제 확보 icon=shield
+  EN  Let's protect her airway before she gets worse. 
+  KO  더 나빠지기 전에 기도를 보호합시다. 
+  X1[NEW] 더 나빠지기 전에 산소를 더 올립시다.   <<옛 늦은 삽관은 더 힘들다는 걸 새깁시다.
+  X2[NEW] 더 나빠지기 전에 입안을 흡인합시다.   <<옛 기도 보호 장비를 한데 모읍시다.
+  WHY "before"는 더 나빠지기 전에 움직이자는 말이에요.
+  BL ans=airway pos=4 opts=['locker', 'clipboard', 'armrest', 'airway']   <<옛 ['dignity', 'dentures', 'drain', 'airway']
+     - Let's protect her locker before she gets worse.
+     - Let's protect her clipboard before she gets worse.
+     - Let's protect her armrest before she gets worse.
+  DC 'before the movie'   <<옛 'before she sits'  chunks ["Let's protect", 'her airway', 'before she gets worse']
+     ~ [before the movie] her airway before she gets worse
+     ~ Let's protect [before the movie] before she gets worse
+     ~ Let's protect her airway [before the movie]
+
+-- NUANCE
+    slider {"words": ["w-oxygen"], "cue": "마취과 선생님께 전해요. 산소포화도가 아까 잠깐 낮아졌다가 지금은 돌아왔고 환자는 기도를 잘 지키고 있어요.", "scale": ["Her sats dipped briefly earlier.", "Her sats are lower — can you look soon?", "Her sats keep falling — I need you now."], "answerAt": 0, "why": "지난 일을 지금 급한 것처럼 말하지 않아요. 계속 떨어지고 있을 때는 마지막 말처럼 바로 와 달라고 해요.", "example": "Her sats dipped briefly earlier.", "exKo": "아까 산소포화도가 잠깐 떨어졌어요."}
+    context {"words": ["w-airway"], "word": "airway", "ko": "기도", "scenes": [{"who": "보호자에게", "icon": "me", "en": "She's having trouble keeping her airway open. The anesthesia doctor is being called.", "ok": true}, {"who": "차트 기록", "icon": "pencil", "en": "Not protecting airway; anesthesia called.", "ok": true}, {"who": "동료 간호사에게", "icon": "speech", "en": "Her airway, meaning the passage that carries air down to her lungs, isn't staying open by itself.", "ok": false, "fix": "She's not protecting her airway — get the kit!"}], "why": "airway가 무엇인지 동료에게 풀어 말하면 급한 말이 길어져요. 풀이는 가족에게, 동료에게는 임상 표현 그대로 말해요."}
+    swap {"words": ["w-kit", "w-ready"], "who": "마취과 의사에게 · 삽관 준비", "icon": "speech", "before": ["I have the kit ready. ", "I'll put the tube in", "?"], "options": ["I'll put the tube in", "Shall I just start", "What else do you need"], "answer": "What else do you need", "notes": {"I'll put the tube in": "삽관은 간호사가 맡는 일이 아니에요.", "Shall I just start": "무엇을 시작하겠다는 것인지 흐리고 지시 없이 나서는 말이에요.", "What else do you need": "준비를 알리고 다음 지시를 구해요."}, "ko": "키트는 준비됐어요. 더 필요하신 게 있나요?", "why": "간호사는 장비를 갖추고 필요한 것을 물어 손을 보태요."}
+
+-- ORDER None | None | 재삽관 준비 순서 | WHY 무슨 일인지 먼저 알리고 호출과 장비를 맡긴 뒤, 그동안 환기하고 도착한 마취과에 전해요. (changed)
+   1. Her sats keep dropping, and she can't protect her airway. | 산소포화도가 계속 떨어지고 기도를 못 지켜요 | 상황 | siren | 10w
+   2. Call anesthesia about that, then get the intubation kit. | 그 일로 마취과를 부르고, 삽관 키트를 가져와 주세요 | 호출 | pager | 9w
+   3. While you get it, I'll keep ventilating her with the bag-mask. | 가져오시는 동안 제가 백마스크 환기를 이어 갈게요 | 환기 | stetho | 11w
+   4. When anesthesia arrives, I'll report how she did on that bagging. | 마취과가 오면 그렇게 환기하는 동안 어땠는지 알릴게요 | 보고 | speech | 11w
+
+######## 18. 마약 과다 호흡정지 | persona 신규 회복실간호사 | TAG: I gave him his pain medicine a few minutes ago, and now he won't wake up!
+
+== 18.0  [KP교체] tag=호흡정지 환기 icon=siren
+  EN  Respiratory arrest from opioids — bag him now. 
+  KO  마약성 진통제로 인한 호흡정지예요 — 지금 백을 짜세요. 
+  ★새EN  He's stopped breathing after the opioids — bag him now. | ★새KO  마약성 진통제를 맞은 뒤 숨이 멈췄어요 — 지금 백을 짜 주세요.
+  (v46 값은 교체 단계 몫)
+
+== 18.1  [KP교체] tag=투약·코드 icon=pill
+  EN  Give naloxone and call the code team. 
+  KO  날록손을 주고 코드팀을 부르세요. 
+  ★새EN  Call the code team and give naloxone per protocol. | ★새KO  코드팀을 부르고, 프로토콜에 따라 날록손을 주세요.
+  (v46 값은 교체 단계 몫)
+
+== 18.2 tag=환기 지속 icon=redo
+  EN  Keep ventilating until he responds. 
+  KO  반응할 때까지 계속 환기하세요. 
+  X1[NEW] 환기하는 동안 가슴을 계속 보세요.   <<옛 환기를 멈추면 산소가 떨어져요.
+  X2[NEW] 환기는 둘이서 번갈아 하세요.   <<옛 날록손 효과는 금세 사라져 버려요.
+  WHY "until he responds"로 멈추는 때를 정해 둬요. 여기서는 스스로 충분히 숨 쉬는 것을 말해요.
+  BL ans=responds pos=4 opts=['signs', 'votes', 'parks', 'responds']   <<옛 ['sneezes', 'yawns', 'hiccups', 'responds']
+     - Keep ventilating until he signs.
+     - Keep ventilating until he votes.
+     - Keep ventilating until he parks.
+  DC 'a postcard'   <<옛 'until it rings'  chunks ['Keep', 'ventilating', 'until he responds']
+     ~ [a postcard] ventilating until he responds
+     ~ Keep [a postcard] until he responds
+     ~ Keep ventilating [a postcard]
+
+== 18.3 tag=코드 호출 icon=pager
+  EN  This is a respiratory arrest — call the code now. 
+  KO  호흡정지예요 — 지금 코드를 부르세요. 
+  X1[NEW] 코드를 부르면서 환자 위치도 말하세요.   <<옛 호흡이 멎은 뇌는 오래 못 버텨요.
+  X2[NEW] 맥박이 약해져요 — 지금 코드를 부르세요.   <<옛 호흡정지예요 — 코드 부를 전화를 드세요.
+  WHY 상태를 먼저 말하면 코드를 왜 부르는지 바로 전달돼요.
+  BL ans=code pos=1 opts=['code', 'kitchen', 'valet', 'cafeteria']   <<옛 ['code', 'family', 'chaplain', 'porter']
+     - This is a respiratory arrest — call the kitchen now.
+     - This is a respiratory arrest — call the valet now.
+     - This is a respiratory arrest — call the cafeteria now.
+  DC '— the umbrella'   <<옛 '— check the clock'  chunks ['This is', 'a respiratory arrest', '— call the code', 'now']
+     ~ [— the umbrella] a respiratory arrest — call the code now
+     ~ This is [— the umbrella] — call the code now
+     ~ This is a respiratory arrest [— the umbrella] now
+     ~ This is a respiratory arrest — call the code [— the umbrella]
+
+== 18.4 tag=투약·환기 icon=pill
+  EN  Keep bagging him while we give the ordered naloxone.    <<옛 Let's give the naloxone and keep bagging him.
+  KO  처방된 날록손을 주는 동안 계속 백을 짜 주세요.    <<옛 날록손을 주고 계속 백을 짭시다.
+  X1[NEW] 계속 백을 짜면서 가슴이 오르는지 봐 주세요.   <<옛 날록손이 먼저 풀림을 압시다.
+  X2[NEW] 코드팀이 오는 동안 계속 백을 짜 주세요.   <<옛 날록손은 진통 효과도 되돌림을 압시다.
+  WHY 약을 주는 동안에도 환기를 멈추지 않아요. 날록손은 처방된 것을 줘요.
+  BL ans=bagging pos=3 opts=['weighing', 'greeting', 'bagging', 'measuring']   <<옛 ['counting', 'charting', 'bagging', 'weighing']
+     - Keep weighing him while we give the ordered naloxone.
+     - Keep greeting him while we give the ordered naloxone.
+     - Keep measuring him while we give the ordered naloxone.
+  DC 'and the crayons'   <<옛 'and keep sorting'  chunks ['Keep bagging him', 'while', 'we give', 'the ordered naloxone']
+     ~ [and the crayons] while we give the ordered naloxone
+     ~ Keep bagging him [and the crayons] we give the ordered naloxone
+     ~ Keep bagging him while [and the crayons] the ordered naloxone
+     ~ Keep bagging him while we give [and the crayons]
+
+-- NUANCE
+    pair {"words": ["w-call", "w-code", "w-keep", "w-bag", "w-arrest"], "pairs": [["call", "the code team"], ["keep", "bagging him"], ["respiratory", "arrest"]], "decoys": ["arrested by"], "why": "call은 부를 팀, keep은 이어 갈 동작(-ing), respiratory arrest는 '호흡정지'라는 한 덩어리예요."}
+    context {"words": ["w-respiratory", "w-arrest"], "word": "respiratory", "ko": "호흡의", "scenes": [{"who": "동료 간호사에게", "icon": "speech", "en": "This is a respiratory arrest — I need the code team.", "ok": true}, {"who": "보호자에게", "icon": "me", "en": "He's in respiratory arrest secondary to opioids.", "ok": false, "fix": "He stopped breathing, so we're breathing for him, and the emergency team is here."}, {"who": "차트 기록", "icon": "pencil", "en": "Respiratory arrest; bag-mask ventilation; code called.", "ok": true}], "why": "가족에게 respiratory arrest secondary to…는 알아듣기 어려워요. 숨이 멎어 대신 숨을 넣어 주고 있다고 말해요."}
+    swap {"words": ["w-opioid"], "who": "도착한 코드팀에게 · 상황 보고", "icon": "speech", "before": ["", "He kind of dozed off", " after the pain medicine."], "options": ["He stopped breathing", "He kind of dozed off", "He's been sleepy-ish"], "answer": "He stopped breathing", "notes": {"He stopped breathing": "가장 중요한 일을 첫마디에 분명히 말해요.", "He kind of dozed off": "잠든 것처럼 들려 급함이 안 전해져요.", "He's been sleepy-ish": "숨이 멎은 것을 말하지 않아요."}, "ko": "진통제를 맞은 뒤 숨을 멈췄어요.", "why": "보고는 가장 위험한 사실을 먼저, 그다음 앞서 있었던 일을 말해요."}
+
+-- ORDER None | None | 마약성 호흡정지 대응 순서 | WHY 환기와 코드 호출이 먼저이고, 처방된 길항제를 준 뒤에도 환기와 감시를 이어요. (changed)
+   1. He's not breathing — bag him while I call the code. | 숨을 안 쉬어요, 제가 코드를 부르는 동안 백을 짜 주세요 | 환기 | siren | 10w
+   2. With the code called, I'll get the ordered naloxone. | 코드를 불렀으니 처방된 날록손을 가져올게요 | 약 | pill | 9w
+   3. Once that's given, keep ventilating until he breathes well. | 약이 들어가면 잘 숨쉴 때까지 환기를 이어 가 주세요 | 지속 | redo | 9w
+   4. After he does, we'll watch for that sedation coming back. | 숨을 쉬면 진정이 다시 오는지 지켜봐요 | 감시 | monitor | 10w
+
+######## 19. 각성 지연 원인 위기 | persona PACU RN / Female | TAG: I just came on shift — how's he doing?
+
+== 19.0 tag=반응 없음 icon=siren
+  EN  He's unresponsive well past expected emergence. 
+  KO  예상 각성 시점을 훨씬 지났는데 반응이 없어요. 
+  X1[old] 반응이 없는 환자는 기도가 가장 먼저예요.
+  X2[NEW] 예상 각성 시점을 훨씬 지났는데 호흡도 얕아요.   <<옛 늦은 각성은 저혈당이나 저산소 탓일 때도 있죠.
+  WHY 예상 시점을 기준으로 말해야 이상이라는 것이 분명해져요.
+  BL ans=unresponsive pos=4 opts=['washable', 'stackable', 'refundable', 'unresponsive']   <<옛 ['cheerful', 'hungry', 'talkative', 'unresponsive']
+     - He's washable well past expected emergence.
+     - He's stackable well past expected emergence.
+     - He's refundable well past expected emergence.
+  DC 'expected visiting'  chunks ["He's unresponsive", 'well past', 'expected emergence']
+     ~ [expected visiting] well past expected emergence
+     ~ He's unresponsive [expected visiting] expected emergence
+     ~ He's unresponsive well past [expected visiting]
+
+== 19.1 tag=원인 점검 icon=lab
+  EN  Let's check glucose, oxygen, and residual drugs. 
+  KO  혈당, 산소, 잔류 약물을 확인합시다. 
+  X1[old] 뇌 문제도 원인 후보로 올립시다.
+  X2[NEW] 혈당, 산소, 체온을 확인합시다.   <<옛 각성 지연의 원인은 여럿이라는 걸 새깁시다.
+  WHY 흔한 원인 셋이에요. 산소부터 확인하고, 남은 약은 투약 기록을 보고 마취과에 물어요.
+  BL ans=glucose pos=4 opts=['posture', 'spelling', 'footwear', 'glucose']   <<옛 ['sodium', 'calcium', 'iron', 'glucose']
+     - Let's check posture, oxygen, and residual drugs.
+     - Let's check spelling, oxygen, and residual drugs.
+     - Let's check footwear, oxygen, and residual drugs.
+  DC ', and seating'  chunks ["Let's check", 'glucose', ', oxygen', ', and residual drugs']
+     ~ [, and seating] glucose , oxygen , and residual drugs
+     ~ Let's check [, and seating] , oxygen , and residual drugs
+     ~ Let's check glucose [, and seating] , and residual drugs
+     ~ Let's check glucose , oxygen [, and seating]
+
+== 19.2 tag=상급자 알림 icon=pager
+  EN  Call anesthesia and escalate immediately. 
+  KO  마취과를 부르고 바로 상급자에게도 알리세요.    <<옛 마취팀을 부르고 즉시 상황을 격상하세요.
+  X1[NEW] 마취과를 부르고 동공 반응도 봐 주세요.   <<옛 반응 없음은 기도를 위협하기도 해요.
+  X2[NEW] 마취과에 무반응이라고 먼저 말하세요.   <<옛 마취팀에 무반응이라고 먼저 말하세요.
+  WHY "escalate immediately"는 기다리지 않고 윗선까지 알리라는 말이에요.
+  BL ans=escalate pos=3 opts=['rehearse', 'translate', 'escalate', 'vacuum']   <<옛 ['document', 'rehearse', 'escalate', 'translate']
+     - Call anesthesia and rehearse immediately.
+     - Call anesthesia and translate immediately.
+     - Call anesthesia and vacuum immediately.
+  DC 'and decorate'   <<옛 'and stand aside'  chunks ['Call anesthesia', 'and escalate', 'immediately']
+     ~ [and decorate] and escalate immediately
+     ~ Call anesthesia [and decorate] immediately
+     ~ Call anesthesia and escalate [and decorate]
+
+== 19.3 tag=수치 정상 icon=chartup
+  EN  His glucose and oxygen levels both look normal. 
+  KO  혈당과 산소 수치 모두 정상으로 보여요. 
+  X1[old] 저혈당과 저산소는 각성을 늦출 수 있어요.
+  X2[old] 혈당과 산소 수치를 방금 불러 드렸어요.
+  WHY "look normal"은 그 두 항목에 대한 말일 뿐, 반응 없음은 여전히 문제예요.
+  BL ans=normal pos=3 opts=['absent', 'high', 'normal', 'low']
+     - His glucose and oxygen levels both look absent.
+     - His glucose and oxygen levels both look high.
+     - His glucose and oxygen levels both look low.
+  DC 'look blurry'  chunks ['His glucose', 'and oxygen levels', 'both look normal']
+     ~ [look blurry] and oxygen levels both look normal
+     ~ His glucose [look blurry] both look normal
+     ~ His glucose and oxygen levels [look blurry]
+
+== 19.4 tag=지원 요청 icon=siren
+  EN  Let's escalate now and call for backup. 
+  KO  지금 상급자에게도 알리고 지원을 요청합시다.    <<옛 지금 상황을 격상하고 지원을 요청합시다.
+  X1[NEW] 지원을 요청하면서 체온도 다시 재 봅시다.   <<옛 지원을 요청할 번호를 크게 읽읍시다.
+  X2[NEW] 지금 상급자에게도 알리고 응급 카트를 가져옵시다.   <<옛 지원이 오면 누가 뭘 할지 미리 나눕시다.
+  WHY "now"로 지원 요청을 뒤로 미루지 않는다고 분명히 해요.
+  BL ans=backup pos=1 opts=['backup', 'furniture', 'a signature', 'visitors']   <<옛 ['backup', 'linens', 'a porter', 'an interpreter']
+     - Let's escalate now and call for furniture.
+     - Let's escalate now and call for a signature.
+     - Let's escalate now and call for visitors.
+  DC 'a grocery list'   <<옛 'and call for linens'  chunks ["Let's escalate now", 'and call', 'for backup']
+     ~ [a grocery list] and call for backup
+     ~ Let's escalate now [a grocery list] for backup
+     ~ Let's escalate now and call [a grocery list]
+
+-- NUANCE
+    slider {"words": ["w-unresponsive"], "cue": "예상 시점이 지났는데 불러도 건드려도 반응이 없어요.", "scale": ["Let's give him a bit more time and see.", "Let's recheck him again in a little while.", "He's still unresponsive — I need anesthesia now."], "answerAt": 2, "why": "깨어날 때가 지났는데 반응이 없으면 더 기다리지 않고 바로 알려요.", "example": "He's still unresponsive — I need anesthesia now.", "exKo": "아직 반응이 없어요 — 지금 마취과가 필요해요."}
+    context {"words": ["w-unresponsive"], "word": "unresponsive", "ko": "반응이 없는", "scenes": [{"who": "보호자에게", "icon": "me", "en": "He's unresponsive right now, which means he isn't waking when we call him. We're getting the doctor.", "ok": true}, {"who": "차트 기록", "icon": "pencil", "en": "Pt unresponsive to voice; anesthesia called.", "ok": true}, {"who": "동료 간호사에게", "icon": "speech", "en": "He's unresponsive, by which I mean he doesn't wake up or react when I talk to him or touch him.", "ok": false, "fix": "He's still unresponsive — get anesthesia now!"}], "why": "가족에게는 unresponsive의 뜻을 붙여 주지만, 동료에게 뜻풀이를 하면 호출이 늦어져요."}
+    swap {"words": ["w-glucose"], "who": "동료에게 · 확인 결과 전하기", "icon": "speech", "before": ["Glucose and oxygen look normal, ", "so he's fine", "."], "options": ["so he's fine", "but he's still not responding", "so we can relax"], "answer": "but he's still not responding", "notes": {"so he's fine": "두 수치가 정상이어도 반응이 없는 문제는 남아요.", "but he's still not responding": "정상 수치와 남은 문제를 함께 전해요.", "so we can relax": "원인을 모르는데 긴장을 늦추자는 말이에요."}, "ko": "혈당과 산소는 정상인데 아직 반응이 없어요.", "why": "수치가 정상이어도 반응이 없으면 다른 원인을 계속 찾아야 해요."}
+
+-- ORDER None | None | 원인 모를 각성 지연 대응 순서 | WHY 먼저 부르고 기도를 지키며, 호흡과 혈당을 확인해 도착한 팀에 전해요. (changed)
+   1. He's still unresponsive — I'm calling anesthesia and holding his airway. | 아직 반응이 없어요, 마취과를 부르고 기도를 지킬게요 | 호출 | pager | 10w
+   2. While I hold it, I'm reading his saturation off the monitor. | 기도를 지키며 모니터의 산소포화도를 읽을게요 | 호흡 | stetho | 11w
+   3. With that number noted, could you check his glucose next? | 그 수치를 봤으니 다음은 혈당을 재 주시겠어요? | 혈당 | lab | 10w
+   4. They'll get both values and his drug list from me. | 두 수치와 투약 목록을 제가 전할게요 | 보고 | board | 10w
+
+######## 20. 순환 허탈 발생 | persona 신규 회복실간호사 | TAG: His monitor won't stop alarming — should I silence it?
+
+== 20.0 tag=급격 저하 icon=siren
+  EN  His pressure has crashed — he's collapsing. 
+  KO  혈압이 급격히 떨어졌어요 — 순환 허탈이 오고 있어요.    <<옛 혈압이 급격히 떨어졌어요 — 허탈에 빠지고 있어요.
+  X1[old] 낮은 혈압은 뇌로 가는 피를 눈에 띄게 줄여요.
+  X2[NEW] 혈압이 급격히 떨어졌어요 — 안색이 잿빛이에요.   <<옛 낮은 혈압은 장기로 가는 피를 점점 줄여 가요.
+  WHY "crashed"와 "collapsing"을 이어 말해 지금 위급하다는 점이 전해져요.
+  BL ans=pressure pos=1 opts=['pressure', 'mood', 'weight', 'appetite']
+     - His mood has crashed — he's collapsing.
+     - His weight has crashed — he's collapsing.
+     - His appetite has crashed — he's collapsing.
+  DC "— he's printing"   <<옛 "— he's sitting"  chunks ['His pressure', 'has crashed', "— he's collapsing"]
+     ~ [— he's printing] has crashed — he's collapsing
+     ~ His pressure [— he's printing] — he's collapsing
+     ~ His pressure has crashed [— he's printing]
+
+== 20.1  [KP교체] tag=수액·코드 icon=pill
+  EN  Start fluids, call the code, and get help now. 
+  KO  수액을 시작하고, 코드를 부르고, 지금 도움을 요청하세요. 
+  ★새EN  Call the code, get help, and start fluids now. | ★새KO  코드를 부르고, 도움을 요청하고, 지금 수액을 시작하세요.
+  (v46 값은 교체 단계 몫)
+
+== 20.2 tag=원인 탐색 icon=magnify
+  EN  Let's find the cause while we resuscitate. 
+  KO  소생시키면서 원인을 찾읍시다. 
+  X1[NEW] 소생시키면서 역할을 나눕시다.   <<옛 소생하며 쓸 기록지를 챙깁시다.
+  X2[NEW] 소생시키면서 반응을 살핍시다.   <<옛 허탈은 출혈 탓도 있음을 압시다.
+  WHY "while we resuscitate"로 처치를 멈추지 않고 원인을 함께 찾아요.
+  BL ans=resuscitate pos=3 opts=['retire', 'rehearse', 'resuscitate', 'repaint']   <<옛 ['chart', 'register', 'resuscitate', 'admit']
+     - Let's find the cause while we retire.
+     - Let's find the cause while we rehearse.
+     - Let's find the cause while we repaint.
+  DC 'while we vacation'   <<옛 'while we relocate'  chunks ["Let's find", 'the cause', 'while we resuscitate']
+     ~ [while we vacation] the cause while we resuscitate
+     ~ Let's find [while we vacation] while we resuscitate
+     ~ Let's find the cause [while we vacation]
+
+== 20.3 tag=도움 호출 icon=pager
+  EN  His pressure is crashing — I need help in here now. 
+  KO  혈압이 급격히 떨어지고 있어요 — 지금 여기 도움이 필요해요. 
+  X1[old] 급격한 혈압 저하는 의식까지 흐리게 만드는 법이죠.
+  X2[NEW] 맥박이 점점 약해지고 있어요 — 지금 여기 도움이 필요해요.   <<옛 혈압 저하에는 출혈 같은 원인이 숨어 있기도 하죠.
+  WHY "in here now"로 어디에 언제 필요한지 바로 알려요.
+  BL ans=help pos=2 opts=['rest', 'help', 'mail', 'paint']   <<옛 ['privacy', 'help', 'directions', 'advice']
+     - His pressure is crashing — I need rest in here now.
+     - His pressure is crashing — I need mail in here now.
+     - His pressure is crashing — I need paint in here now.
+  DC '— the stamps'   <<옛 '— I need linens'  chunks ['His pressure', 'is crashing', '— I need help', 'in here now']
+     ~ [— the stamps] is crashing — I need help in here now
+     ~ His pressure [— the stamps] — I need help in here now
+     ~ His pressure is crashing [— the stamps] in here now
+     ~ His pressure is crashing — I need help [— the stamps]
+
+== 20.4 tag=지원·수액 icon=siren
+  EN  Let's call for backup and start the ordered fluids.    <<옛 Let's start fluids and call for backup right away.
+  KO  지원을 요청하고 처방된 수액을 시작합시다.    <<옛 수액을 시작하고 바로 지원을 요청합시다.
+  X1[NEW] 지원을 요청하고 응급 카트를 가져옵시다.   <<옛 수액을 시작할 정맥로를 확인합시다.
+  X2[NEW] 지원을 요청하면서 지금 혈압도 말합시다.   <<옛 허탈은 금방 나빠진다는 점을 잊지 맙시다.
+  WHY 부르기를 먼저 말해요. 수액은 처방된 것을 시작해요.
+  BL ans=backup pos=3 opts=['visitors', 'a mirror', 'backup', 'signatures']   <<옛 ['a chaplain', 'a porter', 'backup', 'an interpreter']
+     - Let's call for visitors and start the ordered fluids.
+     - Let's call for a mirror and start the ordered fluids.
+     - Let's call for signatures and start the ordered fluids.
+  DC 'a birthday card'   <<옛 'and call for takeout'  chunks ["Let's call", 'for backup', 'and start', 'the ordered fluids']
+     ~ [a birthday card] for backup and start the ordered fluids
+     ~ Let's call [a birthday card] and start the ordered fluids
+     ~ Let's call for backup [a birthday card] the ordered fluids
+     ~ Let's call for backup and start [a birthday card]
+
+-- NUANCE
+    slider {"words": ["w-crash", "w-help"], "cue": "혈압이 순식간에 떨어졌지만 맥박은 아직 잡혀요.", "scale": ["His pressure's a bit on the low side.", "His pressure is crashing — I need help now!", "We've lost his pulse — start compressions!"], "answerAt": 1, "why": "맥박이 있는 급격한 저혈압과 맥박이 없는 상황은 말이 달라요. 지금은 급락을 알리고 도움을 불러요.", "example": "His pressure is crashing — I need help now!", "exKo": "혈압이 급격히 떨어져요 — 지금 도와주세요!"}
+    context {"words": ["w-pressure"], "word": "pressure", "ko": "혈압", "scenes": [{"who": "동료 간호사에게", "icon": "speech", "en": "His blood pressure, the force that pushes blood around his body, has dropped a great deal.", "ok": false, "fix": "His pressure is crashing — get in here!"}, {"who": "보호자에게", "icon": "me", "en": "His blood pressure dropped suddenly. The team is working on him right now.", "ok": true}, {"who": "차트 기록", "icon": "pencil", "en": "Pressure dropped acutely; code team called.", "ok": true}], "why": "보호자에게는 쉬운 말이 맞지만, 동료에게 blood pressure의 뜻까지 말할 시간은 없어요. 급락과 필요한 것을 바로 말해요."}
+    swap {"words": ["w-fluid", "w-start"], "who": "동료에게 · 지시 분담", "icon": "speech", "before": ["", "Could somebody maybe", " start the fluids the doctor ordered?"], "options": ["Could somebody maybe", "Is anyone free to", "Min, can you"], "answer": "Min, can you", "notes": {"Could somebody maybe": "누가 할지 정해지지 않아요.", "Is anyone free to": "여유 있는 사람을 찾는 말이라 늦어질 수 있어요.", "Min, can you": "이름을 불러 맡겨 누가 하는지 분명해요."}, "ko": "민 선생님, 처방된 수액 시작해 주실래요?", "why": "위기에는 이름을 불러 맡기고, 시작했다는 대답을 받아요."}
+
+-- ORDER None | None | 순환 허탈 대응 순서 | WHY 알람을 끄지 않고 코드부터 부르게 한 뒤, 맥박을 보고 처방 수액을 주며 팀에 알려요. (changed)
+   1. Don't silence it — his pressure crashed, so call the code. | 끄지 마세요, 혈압이 급락했으니 코드를 불러 주세요 | 호출 | siren | 10w
+   2. With the code called, I'm checking his pulse. | 코드를 불렀으니 맥박을 볼게요 | 맥박 | stetho | 8w
+   3. Now stay on that pulse while I run the ordered fluids. | 이제 그 맥박을 계속 봐 주세요, 제가 처방 수액을 올릴게요 | 수액 | pill | 11w
+   4. When the team arrives, I'll report his pressure and those fluids. | 팀이 오면 혈압과 수액을 알릴게요 | 보고 | speech | 11w
+
+세기 {'new': 124, 'kept': 68, 'kp_kept': 18, 'blank': 384, 'decoy': 328, 'order': 21}
