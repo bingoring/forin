@@ -9,7 +9,10 @@
 # - scripts/check is not called. It is not a protected path, so a PR could drop a check from the
 #   gate by editing it. The same checks are written out below.
 # - On push to master every block job runs, whatever changed. That catches a cross-block read the
-#   `changes` patterns missed, and it is where release checks look for `ci-ok`.
+#   `changes` patterns missed, and it is where release checks look for `ci-ok`. The jobs that
+#   compare a PR with its base (rebase, secrets, deps-vuln, server-lint) run on PRs only.
+# - secrets and deps-vuln take their ignore files from the base branch, so a PR cannot silence its
+#   own findings there. A //nolint comment does work, and is left to whoever reviews the diff.
 #
 # Replaces server.yml (server-test), contract.yml (contract-drift) and mobile.yml (mobile-test).
 # Comments elsewhere that still name those files mean the jobs here.
@@ -131,7 +134,15 @@ jobs:
         run: |
           set -o pipefail
           log="$RUNNER_TEMP/gitleaks.log"
-          docker run --rm -v "$PWD:/repo" zricethezav/gitleaks:v8.30.1 git /repo \
+          # gitleaks obeys .gitleaks.toml, .gitleaksignore and gitleaks:allow comments it finds in
+          # the checkout, and those may come from this very PR. Scan a clone without a work tree,
+          # with the base's files put next to it.
+          scan="$RUNNER_TEMP/scan.git"
+          git clone -q --bare . "$scan"
+          for f in .gitleaks.toml .gitleaksignore; do
+            if git cat-file -e "HEAD^1:$f" 2> /dev/null; then git show "HEAD^1:$f" > "$scan/$f"; fi
+          done
+          docker run --rm -v "$scan:/repo" zricethezav/gitleaks:v8.30.1 git /repo --ignore-gitleaks-allow \
             --log-opts='HEAD^1..HEAD^2' --no-banner --no-color --redact --verbose --exit-code 1 2>&1 | tee "$log"
           # When git fails inside gitleaks (bad range, unreadable repo) it logs ERR, scans
           # 0 commits and still exits 0 with "no leaks found".
@@ -154,18 +165,23 @@ jobs:
       - name: No new vulnerable dependency
         run: |
           # Scan the base (HEAD^1) and the merge result (HEAD); fail on "package id" pairs only
-          # the merge result has. osv-scanner exits 0 = none, 1 = found, 128 = no packages.
+          # the merge result has. osv-scanner exits 0 = none, 1 = found, 128 = no packages. This
+          # repo always has lockfiles, so 128 means they were not read, and that is an error too.
           set -o pipefail
           git worktree add -q --detach "$RUNNER_TEMP/base" 'HEAD^1'
+          # --config and --no-ignore: do not obey an osv-scanner.toml or .gitignore from this PR.
+          conf="$RUNNER_TEMP/osv-scanner.toml"
+          : > "$conf"
+          if git cat-file -e 'HEAD^1:osv-scanner.toml' 2> /dev/null; then git show 'HEAD^1:osv-scanner.toml' > "$conf"; fi
           ids() {
             jq -r '.results[]?.packages[]? | .package.name as $n | .vulnerabilities[]? | "\($n) \(.id)"' "$1" | LC_ALL=C sort -u
           }
           scan() {
             code=0
-            docker run --rm -v "$1:/src" ghcr.io/google/osv-scanner:v2.7.1 scan source -r --format json /src > "$2" || code=$?
+            docker run --rm -v "$1:/src" -v "$conf:/osv-scanner.toml" ghcr.io/google/osv-scanner:v2.7.1 \
+              scan source -r --no-ignore --config /osv-scanner.toml --format json /src > "$2" || code=$?
             case $code in
               0|1) ;;
-              128) echo '{"results":[]}' > "$2" ;;
               *) echo "::error::osv-scanner 실패(종료 코드 $code)"; exit 1 ;;
             esac
             # Found something but no id is readable: the output format changed.
@@ -309,20 +325,40 @@ jobs:
             echo "::error::위 파일에 gofmt -w 를 실행한다"
             exit 1
           fi
+      - name: Check out the base to compare with
+        run: git worktree add -q --detach "$RUNNER_TEMP/base" 'HEAD^1'
+      # Lints both sides and compares, instead of --new-from-rev: that only looks at changed lines,
+      # so it misses a call left unchecked when the function it calls starts returning an error.
       - name: golangci-lint, new issues only
-        working-directory: server
         run: |
+          set -o pipefail
           name="golangci-lint-$GOLANGCI_VERSION-linux-amd64"
           curl -sSfL -o "$RUNNER_TEMP/lint.tar.gz" \
             "https://github.com/golangci/golangci-lint/releases/download/v$GOLANGCI_VERSION/$name.tar.gz"
           echo "$GOLANGCI_SHA256  $RUNNER_TEMP/lint.tar.gz" | sha256sum -c -
           tar -xzf "$RUNNER_TEMP/lint.tar.gz" -C "$RUNNER_TEMP"
-          "$RUNNER_TEMP/$name/golangci-lint" run --config ../.github/golangci.yml --new-from-rev='HEAD^1' ./...
+          root=$PWD
+          # lint <checkout> <out>: "file linter message" per issue. No line numbers, they shift.
+          # Not `sort -u`: a second identical issue in the same file is a new one.
+          lint() {
+            (cd "$1/server" && "$RUNNER_TEMP/$name/golangci-lint" run --config "$root/.github/golangci.yml" \
+              --path-mode abs --issues-exit-code 0 --show-stats=false --output.json.path stdout ./...) > "$2.json"
+            jq -er --arg root "$1/" 'if has("Issues") then .Issues[]? | "\(.Pos.Filename | ltrimstr($root)) \(.FromLinter): \(.Text)" else error("no Issues in the lint output") end' "$2.json" > "$2.raw" || [ $? -eq 4 ]
+            LC_ALL=C sort "$2.raw" > "$2"
+          }
+          lint "$RUNNER_TEMP/base" "$RUNNER_TEMP/lint-base"
+          lint "$PWD" "$RUNNER_TEMP/lint-head"
+          new=$(LC_ALL=C comm -13 "$RUNNER_TEMP/lint-base" "$RUNNER_TEMP/lint-head")
+          if [ -n "$new" ]; then
+            echo "$new"
+            echo "::error::이 PR 때문에 새로 생긴 린트 지적이 있다"
+            exit 1
+          fi
+          echo "새로 생긴 린트 지적 없음(base $(wc -l < "$RUNNER_TEMP/lint-base")건, PR $(wc -l < "$RUNNER_TEMP/lint-head")건)"
       - name: govulncheck, newly reachable vulnerabilities only
         run: |
           set -o pipefail
           go install golang.org/x/vuln/cmd/govulncheck@v1.11.0
-          git worktree add -q --detach "$RUNNER_TEMP/base" 'HEAD^1'
           # Only findings whose trace reaches a function: the code really calls it.
           ids() {
             jq -r 'select(.finding) | .finding | select(.trace[0].function) | "\(.trace[0].module) \(.osv)"' "$1" | LC_ALL=C sort -u

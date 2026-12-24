@@ -1,5 +1,6 @@
-# Periodic checks. Not a gate: a finding or an error opens an issue and the workflow still ends
-# green, so it never stops a merge. The state of master is judged by the push runs of ci.yml only.
+# Periodic checks. Not a gate: a finding or a scanner error opens an issue and the run still ends
+# green. Only a job that cannot run at all (checkout, timeout) ends red, and even that stops no
+# merge: the state of master is judged by the push runs of ci.yml only.
 # Plan: docs/waypoint/02-construction/10-ci-reinforcement.md §3.1.
 #
 # - Weekly: scan everything on master for known vulnerabilities. On a PR, deps-vuln in ci.yml
@@ -34,11 +35,12 @@ jobs:
         id: scan
         run: |
           # This step succeeds whatever the scanner says. `report` turns the result into an issue.
-          # osv-scanner exits 0 = none, 1 = found, 128 = no packages, anything else = error.
+          # osv-scanner exits 0 = none, 1 = found. Anything else is an error, 128 (no packages)
+          # included: this repo always has lockfiles.
           code=0
-          docker run --rm -v "$PWD:/src" ghcr.io/google/osv-scanner:v2.7.1 scan source -r /src > "$RUNNER_TEMP/scan.txt" 2>&1 || code=$?
+          docker run --rm -v "$PWD:/src" ghcr.io/google/osv-scanner:v2.7.1 scan source -r --no-ignore /src > "$RUNNER_TEMP/scan.txt" 2>&1 || code=$?
           case $code in
-            0 | 128) result=ok ;;
+            0) result=ok ;;
             1) result=found ;;
             *) result=error ;;
           esac
@@ -53,7 +55,7 @@ jobs:
   nightly:
     # Placeholder. To turn it on: change `if` to
     #   github.event.schedule == '23 18 * * *' || github.event_name == 'workflow_dispatch'
-    # add the cron line above, and write the full suite into run_suite.
+    # add the cron line above, and replace the two marked lines with the full suite.
     if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
@@ -64,11 +66,17 @@ jobs:
       - name: Run the full suite
         id: suite
         run: |
-          run_suite() {
-            echo "::error::이 단계는 자리 표시다. 전체 스위트를 적는다"
-            return 1
-          }
-          if run_suite; then result=ok; else result=failed; fi
+          # A subshell with its own set -e, outside `if` and `||`: inside those, set -e is off and
+          # only the last command would decide the result.
+          set +e
+          (
+            set -e
+            echo "::error::이 단계는 자리 표시다. 전체 스위트를 적는다" # replace
+            exit 1                                                     # replace
+          )
+          code=$?
+          set -e
+          if [ "$code" -eq 0 ]; then result=ok; else result=failed; fi
           echo "result=$result" >> "$GITHUB_OUTPUT"
 
   report:
@@ -90,6 +98,8 @@ jobs:
           NIGHTLY_JOB: ${{ needs.nightly.result }}
           NIGHTLY_RESULT: ${{ needs.nightly.outputs.result }}
         run: |
+          # Without pipefail a failed issue list reads as "no open issue" and opens a duplicate.
+          set -o pipefail
           # notify <title> <reason>: comment on the open issue with that title, or open one.
           notify() {
             body="$2
