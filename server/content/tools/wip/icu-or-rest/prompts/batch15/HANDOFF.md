@@ -48,3 +48,4 @@
 - **결과 검토의 「정할 것」에 넣을 것(중재자 확인 목록):** 8.1의 약해진 근거 · anaphylaxis 17.0·4.2·15.2의 안전 판정 · pacu 상황 13 목표에 산소·통증 확인 · 상황 7 목표의 「마취팀」→「마취과」 · 작업 세션이 정한 17.3 문장 · 새 상대 `마취 테크` · 마취과가 상대인 상황의 감소(20→8, 1→0).
 - 15:50 anaphylaxis Sonnet 수정 끝(226715e7, 검사 통과·63/63). 교체 입력을 `kp-2026-12-22b/or/`에 두고 Opus 교체 시작(지시문 `kp-or-anaphylaxis.md`).
 - 16:0x pacu 검토 B 마지막 점검 끝(`or/fix-or-pacu-emergence-B2.md`, 새 결함 56: 안전 24·정답 둘 20·기타 12. order HIGH 셋은 풀림). 작업 세션이 네 곳(17.1①·17.4①·19.1②·19.3 빈칸)을 따로 정해 수정 지시문에 넣음 → pacu Sonnet 수정 시작. **이 네 값과 B2가 새로 쓴 오답은 독립 리뷰에서 모두 본다.** `_review_input.py`·`_b_authored.py`는 pacu의 비교 기준을 `_reviewB2_…_after.yaml`로 바꿔 돌릴 것.
+- 16:18 pacu Sonnet 수정 끝(검사 통과·63/63). 19.3 빈칸은 W18 때문에 `sterile` 대신 `folded`. 교체 입력을 `kp-2026-12-22b/or/`에 두고 pacu Opus 교체 시작(지시문 `kp-or-pacu-emergence.md`). anaphylaxis 교체는 진행 중.

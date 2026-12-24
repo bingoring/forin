@@ -5,6 +5,7 @@ ROOT = "/Users/ywyeom/private/forin/.claude/worktrees/2-9-or-batch15-b578c0/serv
 OTHER = {"or-anaphylaxis": "or-pacu-emergence", "or-pacu-emergence": "or-anaphylaxis"}
 NEN = {"or-anaphylaxis": 19, "or-pacu-emergence": 9}
 NCH = {"or-anaphylaxis": 12, "or-pacu-emergence": 11}
+B2 = {"or-anaphylaxis": "", "or-pacu-emergence": ", `fix-or-pacu-emergence-B2.md`의 「판정에 쓴 시험」"}
 ALIST = {
 "or-anaphylaxis": "§9-1·§9-2·§5-4·§10·§11",
 "or-pacu-emergence": "§9-1·§9-2·§3-2·§5-4·§8-2·§10",
@@ -25,7 +26,11 @@ SPEC = {
 - 명령 정답에 평서 사실문을 붙인 7칸(2.2 16.0 18.0 18.1 둘 20.1 둘)과 정답과 어미가 다른 오답은 이 9문장에 몰려 있습니다. 새 오답은 정답과 같은 문형으로 쓰세요.
 - 되풀이 상한에 닿은 어간이 11개입니다(계속·숨·지금·마취·말합·동안·불러·산소·호흡·반응·전합). 새 오답을 쓰면서 세고, 옛 9문장의 오답이 빠진 뒤에 다시 셉니다.
 - 17은 상대가 동료 간호사로 바뀌고 제목·brief·goals·skills도 바뀝니다. BRIEF의 「제목 변경」대로 하고, 17의 문장·order·뉘앙스가 새 goals(재삽관을 간호사가 정하지 않고 준비한다)와 맞는지 다섯 문장 모두 읽으세요.
-- 검토 B 마지막 점검(`fix-or-pacu-emergence-B2.md`)의 값은 수정 단계가 넣었습니다.
+- 검토 B는 문서가 둘입니다. `fix-or-pacu-emergence-B2.md`가 뒤에 다시 본 것이라 우선합니다. 값은 수정 단계가 넣었습니다. B·B2의 decoy 가운데에는 새로 자른 조각을 전제로 고른 것이 있으니(B2의 5·33번) 다시 자른 뒤에 자리마다 읽어 확인하세요.
+- **수정 단계가 넘긴 것(빠뜨려도 검사는 통과하니 꼭 확인):** 상황 18 swap 카드의 `words`를 `[w-breathe]`로 바꾸기(A §4-1 N1, 새 18.0에 `w-breathe`가 들어온 뒤), 20.1의 words에 `w-start` 더하기, 예문을 새 keyPhrase로 옮기는 카드 15장(A §3-2). `w-arrest`의 예문은 수정 단계가 이미 18.3으로 옮겼습니다.
+- 용어: 11.2의 ko와 `w-improve`의 exKo에 「마취팀」이 남아 있습니다. 교체한 뒤 파일 전체에 「마취팀」이 0인지 세세요. `w-anesthesia` 카드의 ko 「마취(과)」는 이 주제에서 마취약과 부서를 모두 가리키므로 그대로 둡니다.
+- 19.3의 빈칸과 17.1·17.4의 오답 1, 19.1의 오답 2는 작업 세션이 정한 값입니다. 새 문장과 부딪칠 때만 고치고 적으세요.
+- 새 오답이 같은 상황의 order나 다른 문장의 정답 행동과 겹치지 않는지 꼭 견주세요. B2가 새로 찾은 결함의 3분의 1이 이것이었습니다.
 """,
 }
 
@@ -43,7 +48,7 @@ def make(t):
 ## 먼저 읽을 것
 1. `ROOT/wip/kp-2026-12-22b/BRIEF.md` 전부. 바꿀 값, 폴더, 문장마다 주의할 점, 검증 순서가 모두 여기에 있습니다.
 2. 값: `or/kpdata-{t}.yaml`(새 en·chunks·ko), `or/seed-{t}.yaml`(새 tagline·상대 등). 근거: `ROOT/wip/icu-or-rest/prompts/batch15/owner-decisions.md`(값이 다르면 이 문서가 우선), `ROOT/wip/icu-or-rest/or/fix-{t}-A.md` {ALIST[t]}.
-3. 판정 기준: `ROOT/wip/icu-or-rest/or/fix-{t}-B.md`의 「판정 기준」 절과 문장별 「피할 것」. 새로 쓰는 값은 검토 B를 거치지 않으니 이 기준으로 스스로 판정하세요.
+3. 판정 기준: `ROOT/wip/icu-or-rest/or/fix-{t}-B.md`의 「판정 기준」 절과 문장별 「피할 것」{B2[t]}. 새로 쓰는 값은 검토 B를 거치지 않으니 이 기준으로 스스로 판정하세요.
 4. 수정 단계가 한 일: `ROOT/wip/icu-or-rest/or/_fixcheck_{t}.txt`, `or/changes-{t}.yaml`.
 5. 본보기: `ROOT/wip/kp-2026-12-22/or/`의 `kp_or-regional-spinal.py`·`_verify_kp_or-regional-spinal.py`·`_diff_kp_or-regional-spinal.py`.
 6. 기준: `ROOT/lesson_author_brief.md`의 "v46 — 문장 낱장과 순서 배열 카드" 절, `ROOT/pipeline/TASK.md` B 절의 실패 목록(마지막 단락까지).

@@ -1,0 +1,111 @@
+# Review A remainder (not in the B2 copy) and the values fixed by the work instruction.
+word_remove: [w-eight]
+
+words:
+  w-check: {decoyChips: [cheek]}
+  w-vital: {en: vitals, ipa: /ˈvaɪtlz/, chips: [[vi, tals]], decoyChips: [tles]}
+  w-rate: {ko: 횟수}
+  w-flag:
+    ko: 짚어 알리다
+    cue: 달라진 것이 보이면 묻어 두지 않고 바로 말하겠다고 할 때
+    distractorsEn: [chart, mute]
+    distractorsKo: [기록하다, 소리를 끄다]
+    exKo: 변화가 있으면 바로 알릴게요.
+  w-anesthesia: {ko: 마취(과)}
+  w-oral: {distractorsEn: [nasal, renal], distractorsKo: [코의, 신장의]}
+  w-take: {ko: (숨을) 들이쉬다, cue: a deep breath 앞에 붙는 동사, distractorsKo: ['(자리를) 만들다', '(말을) 건네다']}
+  w-update: {ko: 경과를 알리다}
+  w-escalate:
+    ko: 상급자에게 알리다
+    distractorsKo: [어림잡아 계산하다, 밖으로 대피시키다]
+    cue: 더 높은 사람을 불러 도움을 넓힐 때
+  w-collapse: {ko: 순환 허탈이 오다, cue: 피가 제대로 돌지 못해 몸이 더 버티지 못하다}
+  w-open: {cue: 감긴 눈꺼풀을 올려 보라고 부탁할 때}
+  w-confirm: {cue: 맞는 것 같아도 한 번 더 짚어 틀림없게 할 때}
+  w-keep: {cue: 하던 일이나 상태가 끊기지 않게 할 때}
+  w-equal: {ko: 서로 같은}
+  w-pain: {distractorsKo: [가려움, 근육 경련]}
+  w-wear-off: {chips: [[wear], ['off']]}
+  w-remind: {cue: 잊어버린 환자에게 몇 번이고 일러 줄 때}
+  w-strength: {cue: 손을 쥐거나 머리를 들 때 근육이 내는 정도}
+  w-bring: {cue: 담요나 카트를 들고 이쪽으로 올 때}
+  w-shiver: {cue: 추울 때 몸이 저절로 덜덜거리는 것}
+  w-medication: {cue: 의사가 정해 준 대로 시간 맞춰 환자에게 주는 것}
+  w-call: {cue: 전화나 호출 버튼으로 사람을 오게 할 때}
+  w-improve: {cue: 상태가 전보다 좋은 쪽으로 갈 때}
+  w-discharge: {distractorsEn: [discomfort, disposal], distractorsKo: [불편감, 폐기]}
+  w-over: {cue: 더 할 것이 남지 않고 마무리된}
+  w-sugar: {cue: glucose를 짧고 쉽게 부르는 말}
+  w-start: {cue: 아직 하지 않던 처치에 들어갈 때}
+  w-bagmask: {ipa: /bæɡ mæsk/}
+  w-apply: {ko: (압력을) 걸다, cue: 마스크로 공기를 밀어 넣는 힘을 실어 줄 때}
+
+# cards whose example moves now to a non-keyPhrase sentence; example/exKo are copied from that sentence
+example_moves:
+  w-feel: '2.4'
+  w-confused: '5.3'
+  w-call: '9.4'
+  w-obstruction: '9.4'
+  w-scared: '13.3'
+  w-update: '14.4'
+  w-team: '16.4'
+  w-code: '15.4'
+  w-arrest: '18.3'
+  w-backup: '20.4'
+
+sentence_words:
+  '6.0': [w-respiratory, w-rate, w-drop]
+  '18.3': [w-respiratory, w-arrest, w-call, w-code]
+
+# values fixed by the work session (they differ from the B2 copy)
+literal:
+  distractorsKo:
+    - {at: '17.1', index: 0, value: 삽관 전에 산소를 채웁시다.}
+    - {at: '17.4', index: 0, value: 기도를 보호하면서 산소를 더 올립시다.}
+    - {at: '19.1', index: 1, value: 혈당을 재는 동안 호흡수를 셉시다.}
+  blank:
+    '19.3': {answer: normal, options: [{en: folded}, {en: scheduled}, {en: normal}, {en: padded}]}
+
+# situation index is 0-based. A's N1 (swap 18 words -> w-breathe) waits for the new 18.0.
+nuance:
+  - {situation: 7, kind: swap, set: {words: [w-lift]}}
+  - situation: 9
+    kind: swap
+    set: {who: 신규 간호사에게 · 기도 열기, why: 급할 때는 신규에게도 동작 이름(jaw thrust)으로 정확하게 부탁해요.}
+  - {situation: 12, kind: swap, set: {who: 신규 간호사에게 · 퇴실 전 평가}}
+  - situation: 16
+    kind: swap
+    set: {who: 마스크를 잡은 동료에게 · 할 일 알리기, why: 급할 때는 지금 무엇을 하는지 소리 내어 분명하게 말해요.}
+    notes: {"I'm calling anesthesia now": 누가 부르는지 분명해서 동료는 마스크에만 집중할 수 있어요.}
+  - {situation: 17, kind: swap, set: {who: 도착한 마취과 의사에게 · 삽관 준비}}
+
+context:
+  - {situation: 9, who: 동료 간호사에게, set: {who: 도우러 온 동료에게}}
+  - {situation: 15, scene: 0, set: {fix: "She's not breathing — call anesthesia!"}}
+  - {situation: 20, who: 동료 간호사에게, set: {who: 도우러 온 동료에게}}
+
+changes:
+  - {kind: word-remove, id: w-eight, why: '검토 A W30 — 쉬운 수사, 어느 문장도 태그하지 않음'}
+  - {kind: word, id: w-vital, fields: [en, ipa], why: '검토 A W2 — 문장의 꼴(vitals)에 헤드워드를 맞춤'}
+  - {kind: word, id: w-rate, fields: [ko], why: '검토 A W3'}
+  - {kind: word, id: w-flag, fields: [ko], why: '검토 A W4'}
+  - {kind: word, id: w-anesthesia, fields: [ko], why: '검토 A W5 — 부서를 가리킴'}
+  - {kind: word, id: w-take, fields: [ko], why: '검토 A W7'}
+  - {kind: word, id: w-update, fields: [ko], why: '검토 A W8 — w-notify와 갈림'}
+  - {kind: word, id: w-escalate, fields: [ko], why: '검토 A W9'}
+  - {kind: word, id: w-collapse, fields: [ko], why: '검토 A W10'}
+  - {kind: word, id: w-equal, fields: [ko], why: '검토 A W14'}
+  - {kind: word, id: w-bagmask, fields: [ipa], why: '검토 A W28'}
+  - {kind: word, id: w-apply, fields: [ko], why: '검토 A W29'}
+  - {kind: word, id: w-feel, fields: [example, exKo], why: '예문 문장이 바뀜(검토 A §3-2)'}
+  - {kind: word, id: w-confused, fields: [example, exKo], why: '예문 문장이 바뀜(검토 A §3-2)'}
+  - {kind: word, id: w-call, fields: [example, exKo], why: '예문 문장이 바뀜(검토 A §3-2)'}
+  - {kind: word, id: w-obstruction, fields: [example, exKo], why: '예문 문장이 바뀜(검토 A §3-2)'}
+  - {kind: word, id: w-scared, fields: [example, exKo], why: '예문 문장이 바뀜(검토 A §3-2)'}
+  - {kind: word, id: w-update, fields: [example, exKo], why: '예문 문장이 바뀜(검토 A §3-2)'}
+  - {kind: word, id: w-team, fields: [example, exKo], why: '예문 문장이 바뀜(검토 A §3-2)'}
+  - {kind: word, id: w-code, fields: [example, exKo], why: '예문 문장이 바뀜(검토 A §3-2)'}
+  - {kind: word, id: w-arrest, fields: [example, exKo], why: '18.0이 교체될 예정이라 18.3으로 옮김(검토 A §3-2)'}
+  - {kind: word, id: w-backup, fields: [example, exKo], why: '예문 문장이 바뀜(검토 A §3-2)'}
+  - {kind: sentence, situation: 호흡 억제 감시, index: 0, fields: [words], why: '검토 A W30 — w-eight 태그를 뺌'}
+  - {kind: sentence, situation: 마약 과다 호흡정지, index: 3, fields: [words], why: '검토 A C1 — w-respiratory 태그를 더함(V15)'}
