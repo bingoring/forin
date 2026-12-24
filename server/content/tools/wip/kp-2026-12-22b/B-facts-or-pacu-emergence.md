@@ -1,0 +1,39 @@
+# or-pacu-emergence — 검토 B가 새로 쓴 사실문 오답(최종에 그대로 남은 것)
+
+- 1.0 [기도 개방 확인] `Let's confirm his airway is patent.` / ko 기도가 개방되어 있는지 확인해 봅시다.
+  - 기도가 깨끗하면 머리를 편히 받쳐 줍시다.
+  - 기도를 확인한 결과를 서로 말합시다.
+- 2.0 [산소 투여] `I'm giving you some oxygen to help you breathe easier.` / ko 숨쉬기 편하시라고 산소를 좀 드릴게요.
+  - 산소를 드리면서 손끝에 센서도 낄게요.
+- 3.0 [회복 활력 감시] `Let's check her vitals every five minutes.` / ko 5분마다 활력징후를 확인합시다.
+  - 활력징후를 재는 동안 팔을 펴 둡시다.
+- 8.4 [shivering 대응] `Let's warm you up and check your temperature.` / ko 몸을 데우고 체온을 확인합시다.
+  - 체온을 재게 고개를 돌립시다.
+  - 체온이 오르면 담요를 한 겹 걷읍시다.
+- 10.1 [저산소 조기 감시] `Let's increase her oxygen and stimulate her.` / ko 산소를 늘리고 자극을 줍시다.
+  - 자극을 주면서 상체도 세웁시다.
+- 10.4 [저산소 조기 감시] `Let's recheck the reading and let anesthesia know now.` / ko 수치를 다시 확인하고 지금 마취과에 알립시다.
+  - 마취과에 알리고 산소 유량도 전합시다.
+- 11.4 [서맥·저혈압 관찰] `Let's find the cause before it gets worse.` / ko 더 나빠지기 전에 원인을 찾읍시다.
+  - 원인을 찾게 배액관도 살펴봅시다.
+- 14.1 [각성 지연 회복] `Let's check for residual anesthetic or other causes.` / ko 잔류 마취제나 다른 원인이 있는지 확인합시다.
+  - 잔류 마취제를 확인하며 호흡도 같이 봅시다.
+- 15.2 [무호흡 발생] `Let's check for a reversible cause.` / ko 되돌릴 수 있는 원인이 있는지 확인합시다.
+  - 원인을 확인하면서 시각도 적읍시다.
+- 15.3 [무호흡 발생] `She's still not breathing — I'll keep bagging her.` / ko 아직 숨을 안 쉬어요 — 제가 계속 백을 짤게요.
+  - 제가 백을 짜는 동안 턱도 계속 들고 있을게요.
+- 16.3 [후두경련 재발] `She's not moving any air — let's apply positive pressure.` / ko 공기가 전혀 안 통해요 — 양압을 걸어 봅시다.
+  - 양압을 걸면서 공기가 들어가는지 들읍시다.
+- 17.1 [재삽관 대비] `Let's prepare for reintubation.` / ko 재삽관을 준비합시다.
+  - 턱을 들어 줍시다.
+- 18.2 [마약 과다 호흡정지] `Keep ventilating until he responds.` / ko 반응할 때까지 계속 환기하세요.
+  - 환기하는 동안 가슴을 계속 보세요.
+  - 환기는 둘이서 번갈아 하세요.
+- 18.3 [마약 과다 호흡정지] `This is a respiratory arrest — call the code now.` / ko 호흡정지예요 — 지금 코드를 부르세요.
+  - 코드를 부르면서 환자 위치도 말하세요.
+- 18.4 [마약 과다 호흡정지] `Keep bagging him while we give the ordered naloxone.` / ko 처방된 날록손을 주는 동안 계속 백을 짜 주세요.
+  - 계속 백을 짜면서 가슴이 오르는지 봐 주세요.
+- 19.2 [각성 지연 원인 위기] `Call anesthesia and escalate immediately.` / ko 마취과를 부르고 바로 상급자에게도 알리세요.
+  - 마취과에 무반응이라고 먼저 말하세요.
+- 19.4 [각성 지연 원인 위기] `Let's escalate now and call for backup.` / ko 지금 상급자에게도 알리고 지원을 요청합시다.
+  - 지원을 요청하면서 체온도 다시 재 봅시다.

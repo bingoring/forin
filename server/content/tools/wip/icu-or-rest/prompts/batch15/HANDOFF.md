@@ -52,3 +52,5 @@
 - 16:3x anaphylaxis Opus 교체 끝(en 19·chunks 12, 위반 0·63/63). 작업 세션이 고친 것 둘: 16.1 ko 「…몇 분마다 반복하는 걸로 할까요?」(옛 ko가 간격을 묻는 말로도 읽힘)와 오답 둘, 18.2 why 「쓸지는 의사들이 정해요」. 독립 리뷰의 FOCUS에 넣을 것: 8.0 오답①(8.3과 겹침), 2.3 오답①(order 2 줄 3과 겹침), 16.0 오답①, 4.1 오답②, 단어 카드 ko 차이 넷(w-back·w-alongside·w-assign·w-secure).
 - 16:4x anaphylaxis 독립 리뷰(Fable) 셋 시작: `fable-or-anaphylaxis-{1,2,3}.md` → `kp-2026-12-22b/REVIEW-fable-or-anaphylaxis-{1,2,3}.md`. pacu는 교체가 끝나면 gen_fable.py의 KP_PACU·FOCUS를 채우고 `_review_input.py`(비교 기준은 B2 전의 `_reviewB_…_after.yaml` 그대로 — B2가 쓴 56곳도 리뷰에 실리게)·`_split`·`_b_authored`를 돌린다.
 - 2026-12-24 중재자 지시: 요청서 값과 달라진 keyPhrase ko·상대·첫 대사는 모두 `pending-decisions.md` A에 모은다(16.1부터). 세는 스크립트 `kp-2026-12-22b/_vs_request.py`. 영어 keyPhrase나 상대를 새로 바꿔야 하면 `[2-9 질문]`.
+- 16:5x pacu Opus 교체 끝(en 9·chunks 11, 위반 0·63/63, 요청서와 다른 곳 0). pacu 독립 리뷰(Fable) 둘 시작.
+- **리뷰 반영 때 함께 할 것(anaphylaxis):** order 줄 ko 84개의 끝 마침표를 뺀다(정본 30주제의 관례는 끝 마침표 없음, 물음표는 둔다). 줄 가운데 문장이 나뉜 곳은 정본 꼴(쉼표)로.
