@@ -40,3 +40,9 @@
   - 독립 리뷰: 출처를 확인하지 못한 사실문 오답(14.0, 13.1, order 8, 17.x 등)은 B 문서 끝의 표에 있다.
 - **검토 B 중단: or-pacu-emergence**(2026-12-22 21:57, 22:00 정지 지시로 멈춤. 최종 보고 없음). `or/fix-or-pacu-emergence-B.md`에는 21상황의 목록(276건: 안전 146·정답 둘 25·기타 73·새 문장 32), 세기, 새 사실문 표까지 다 있고, 값을 넣은 사본 `or/_reviewB_or-pacu-emergence_after.yaml`도 있다. 멈출 때 하던 일은 새로 쓴 오답을 그 문장의 정답과 견줘 다시 읽는 마지막 점검이다(고칠 곳 셋을 찾았다고 했으나 어디인지 파일에 남지 않았다).
 - **다시 시작할 때 첫 할 일:** 새 Opus 검토자에게 pacu-emergence B의 마지막 점검만 맡긴다. ① 새로 쓴 오답을 같은 문장의 새 정답과 견줘 정답 둘·안전을 다시 읽기 ② order 21장의 이웃 줄 바꿔 읽기와 A의 HIGH(12·15·17)가 풀렸는지 ③ 목록과 사본의 값 대조, 세기 다시 하기. 사본 검사는 `or/_reviewB_or-pacu-emergence_verify/`(변경 목록을 합친 폴더)에서 한다. 이 점검과 나란히 or-anaphylaxis의 Sonnet 수정은 시작해도 된다(지시문에 위 「검토 B 끝: or-anaphylaxis」의 유의점을 먼저 더할 것).
+
+## 재개 (2026-12-24)
+- 오너가 「재개」라고 답함(중재자가 전함). **이제 자동 결정은 없다.** 새 keyPhrase·seed 변경이 필요하면 오너에게 `[2-9 질문]`으로 보고하고, 막지 않는 것은 결과 검토의 「정할 것」에 모은다. 척추마취 5.1·5.4의 ko(「뽑다」)는 오너 답 전이라 regional-spinal 정본을 고치지 않는다.
+- 15:36 origin/master(073d48af)로 rebase하고 push(0fefc5b9). CI가 `ci.yml` 하나로 바뀜: 결과 검토 요청 전에 `ci-ok` 통과가 필요하고, 정본 합침 뒤와 머지 준비 때 worktree에서 `scripts/check`도 돌린다(기존 전체 검사는 그대로).
+- 15:37 검토 B 마지막 점검 pacu(새 Opus, 지시문 `reviewB2-or-pacu-emergence.md`, 결과 `or/fix-or-pacu-emergence-B2.md`·`or/_reviewB2_or-pacu-emergence_after.yaml`)와 anaphylaxis Sonnet 수정(지시문 `fix-or-anaphylaxis.md`, 스크립트 `or/fix_or-anaphylaxis.py`)을 나란히 시작.
+- **결과 검토의 「정할 것」에 넣을 것(중재자 확인 목록):** 8.1의 약해진 근거 · anaphylaxis 17.0·4.2·15.2의 안전 판정 · pacu 상황 13 목표에 산소·통증 확인 · 상황 7 목표의 「마취팀」→「마취과」 · 작업 세션이 정한 17.3 문장 · 새 상대 `마취 테크` · 마취과가 상대인 상황의 감소(20→8, 1→0).

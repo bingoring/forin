@@ -21,7 +21,13 @@ SPEC = {
 
 ### 두 검토가 겹치는 곳
 - 비keyPhrase 13문장의 en·chunks·words·ko·goal·why는 A(17.3은 위 값)를, tag·icon·decoy·distractorsKo·blank는 B를 따릅니다.
-- order는 B 사본의 값을 따릅니다. 다만 1·3·7·14·15·17·18·20에서 A의 지적(HIGH)이 남아 있으면 A의 방향대로 고치고 적으세요.
+- order는 B 사본의 값을 따릅니다. B가 A의 HIGH 여덟(1·3·7·14·15·17·18·20)이 풀렸다고 확인했습니다. 14의 넷째 줄은 B의 `any of those three`를 씁니다(A의 `any of them`은 3·4줄을 바꿔 읽어도 자연스러움).
+
+### 검토 B 사본을 쓰는 법
+- 사본에는 A의 문장 값(en 13문장, ko 17문장, 4.2·15.2·17.0의 why, 17.3은 위 값)과 새 v46 필드, 단어 카드 47개(예문·exKo, `w-disappear` 삭제)가 들어 있습니다. **A의 나머지 why(§5-4 둘째 표), 단어 §3, 뉘앙스 §4-1·§4-2, 1.3·2.1의 words는 사본에 없으니** A 문서에서 넣으세요.
+- 사본의 변경 목록은 `_reviewB_or-anaphylaxis_changes-merged.yaml`(원래 36건 + 43건)입니다. 이 43건을 `changes-or-anaphylaxis.yaml`에 더한 뒤 A의 나머지 변경을 적으세요.
+- 사본의 `anesthesia` 단어 카드 ko는 옛 값입니다. A 문서의 값으로 넣으세요.
+- 되풀이 상한(W19)에 닿은 어간이 14개입니다(적으·적어·앞서·들어·바로·따로·남은·알람·두세·지금·소리·더·사람·혈압, 모두 5회). 오답을 직접 써야 하면 이 어간을 피하세요.
 """,
 "or-pacu-emergence": """
 ### 검토 A(`fix-or-pacu-emergence-A.md`)에서 넣을 것
