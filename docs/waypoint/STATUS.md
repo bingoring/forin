@@ -18,7 +18,7 @@
 | 2-7 | 성장·경제·복습·이벤트 전달 | MERGED | | | | [문서](02-construction/07-growth-economy-review.md) |
 | 2-8 | 통합·E2E | MERGED | | | | [문서](02-construction/08-integration-e2e.md) |
 | 2-9 | 상황 학습 4단계 | IN_PROGRESS | 콘텐츠 | 구현: OR 묶음 15 저작·핵심 문장 결정·검토 A까지 끝내고 멈춤, 재개는 오너가 정함 | 오너 할 일 | [#50](https://github.com/bingoring/forin/pull/50) · [#51](https://github.com/bingoring/forin/pull/51) · [#52](https://github.com/bingoring/forin/pull/52) · [#54](https://github.com/bingoring/forin/pull/54) · [문서](02-construction/09-lesson-four-steps.md) |
-| 2-10 | CI 보강 | IN_PROGRESS | 출시 | 구현: 첫 PR(scripts/check) 승인, 머지 준비 중, 둘째 PR(관문)은 시작 전 | | [#55](https://github.com/bingoring/forin/pull/55) |
+| 2-10 | CI 보강 | IN_PROGRESS | 출시 | 구현: 첫 PR(scripts/check) 머지됨, 둘째 PR(관문 워크플로) 시작은 오너가 정함 | 오너 할 일 | [#55](https://github.com/bingoring/forin/pull/55) |
 | R-1 | 독립 코드 리뷰: 맵 엔진 🔍 | MERGED | | | | [문서](0R-review/01-independent-review.md) |
 | R-2 | 독립 코드 리뷰: 런타임·성장 🔍 | MERGED | | | | [문서](0R-review/02-independent-review.md) |
 | 3-1 | Deployment | IN_PROGRESS | 출시 | 구현: iOS TestFlight 내부 배포, Android 미착수 | 오너 할 일 | [문서](03-operations/01-deployment.md) |
@@ -29,6 +29,7 @@
 - [ ] Google Play 개발자 계정 신원확인 (막음: 3-1)
 - [ ] Google Play 서비스 계정 키 발급 (막음: 3-1)
 - [ ] 3-2 자동 대기: Monitoring(Operations) 시작 여부 (막음: 3-2)
+- [ ] 2-10 둘째 PR(관문 워크플로) 시작 지시 (막음: 2-10)
 - [ ] 2-10 질문: 비밀 정보 스캔을 전체 이력으로 넓힐지(기본값은 PR의 커밋만)
 - [ ] 2-10 질문: 운영 배포 워크플로에 출시 확인(release-guard)을 연결할지
 - [ ] 2-10 질문: deployConfig 테스트의 검사 대상에서 `.claude`를 뺄지(지금은 메인 체크아웃에서 실패)
