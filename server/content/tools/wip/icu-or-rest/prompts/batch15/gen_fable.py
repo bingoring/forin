@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """OR 묶음 15 Fable 독립 리뷰 지시문 다섯을 만든다. 공통 머리는 _fable_head.txt(묶음 14 것을 고침).
-    python3 gen_fable.py  → fable-<주제>-<n>.md
+    python3 gen_fable.py <주제>…  → fable-<주제>-<n>.md
 교체 단계가 스스로 쓴 값은 KP_*와 FOCUS에 채운다("(채움)"이 남아 있으면 멈춘다).
 """
 import io, os
@@ -13,7 +13,10 @@ HEAD = io.open(os.path.join(HERE, '_fable_head.txt'), encoding='utf-8').read()
 KEEP_ANA = """- **「유지 문장 판정」 절을 따로 둡니다({which}).** 이 문장은 en을 그대로 두는 대신 why와 order를 보완하기로 결정했습니다. 보완한 뒤에도 학습자가 {risk} 말로 배우게 되는지를 en·ko·why·order·오답·뉘앙스를 함께 읽고 「아직 늦어지는 말로 읽힘 / 충분히 보완됨」 가운데 하나로 판정하고, 이유와 대안 en·chunks·ko를 적으세요. 이 판정은 오너에게 그대로 올라갑니다.
 """
 
-KP_ANA = '(채움)'
+KP_ANA = """   - **en을 바꾼 keyPhrase 19문장**(1.1·5.0·6.1·8.1·9.1·9.2·12.1·13.2·15.0·15.1·16.0·16.1·16.2·17.2·18.2·19.0·19.1·19.2·20.1)의 v46 필드 전부와 단어 예문 35
+   - chunks를 다시 자른 12문장(2.0·2.2·3.2·4.1·5.1·6.0·7.0·7.1·8.0·14.2·17.1·18.0). decoy를 고친 것은 6.0·7.0·18.0이고 나머지 9문장은 옛 decoy가 새 조각에 놓인다.
+   - 교체 단계가 스스로 고친 곳: 4.1 오답②, 8.0 오답①과 8.0·8.3 why·order 8의 「정맥 라인」, order 13 줄 2의 「가압백」, w-squeeze cue
+   - 작업 세션 값: 16.1 ko 「…몇 분마다 반복하는 걸로 할까요?」와 오답②, 18.2 why 끝 문장"""
 KP_PACU = '(채움)'
 
 ANA = dict(
@@ -27,7 +30,7 @@ ANA = dict(
     safety='오답·빈칸 선택지·decoy를 그대로 말하거나 넣어 읽으면 에피네프린·도움 요청·흉부 압박·원인 물질 중단이 늦어지는가. 준비·기록·확인으로 바꾸기, 정맥로를 빼거나 새로 잡게 하기, 약·용량·경로·산소 농도를 바꾸거나 간호사가 혼자 정하기, 「좋아 보이니 괜찮다」는 안심, 원인 약을 다시 쓰거나 계속 흘리기, 재발 감시를 줄이기.',
     role_extra=' 마취과 의사·마취간호사 앞에서 `anesthesia`·「마취과」로 3인칭으로 부르는가(동료 간호사·마취 테크에게 하는 말에서는 괜찮다). 넣는 사람(마취간호사)과 적고 되읽는 사람(학습자)의 역할이 뒤집히지 않는가. 상대의 역할이 그 부탁을 할 수 있는 사람인가(신규 간호사, 마취 테크, 회복실 간호사).',
     kp_hunt='en을 바꾼 19문장(1.1·5.0·6.1·8.1·9.1·9.2·12.1·13.2·15.0·15.1·16.0·16.1·16.2·17.2·18.2·19.0·19.1·19.2·20.1)의 값과 이유는 `BRIEF.md`와 `owner-decisions.md` 결정 1에 있다. 약·처치를 마취과가 정하게 하는 말로 바꾼 뜻이 오답·why·뉘앙스·order에도 지켜지는가. 묻는 꼴의 오답이 통보로 바뀌지 않는가. 이어지는 문장들(9.1·9.2, 15.0·15.1, 16.0~16.2, 19.0~19.2)의 정답이 서로의 오답이 되지 않는가.',
-    shape='수정 단계 기준 표지(정답 문장/오답 칸)는 「~면」 10/13, 「~ㄹ 때」 5/9, 「전에」 5/7, 「~도」 14/30, 「ㄹ+명사」 8/22이고 오답에만 있는 표지는 「앞서」 5, 「~게(목적)」 4이다. 교체 단계의 새 오답이 한 꼴로 몰렸는지 본다.',
+    shape='교체 뒤 표지(정답 문장/오답 칸)는 「~면」 9/13, 「~ㄹ 때」 6/9, 「동안」 4/5, 「~도」 13/29, 「ㄹ+명사」 9/22이고 오답에 몰린 표지는 「전에」 7, 「앞서」 2, 「~게(목적)」 3이다. 새 오답이 한 꼴로 몰렸는지 본다.',
 )
 PACU = dict(
     t='or-pacu-emergence',
@@ -50,7 +53,33 @@ FACTS = {
     ('or-pacu-emergence', 1): '6.1 깊은 숨 격려·횟수 세기, 7.1 오답②, 7.4 오답②(머리 받치기), 8.4 오답②, 9.0 오답①, 9.1 오답②, 10.1·10.2 오답②(상체 세우기), 10.4 오답②.',
     ('or-pacu-emergence', 2): '11.3 오답②, 11.4 오답②, 14.0 오답①, 14.1·19.2 동공 보기, 14.3 오답②, 15.0·16.3 파래짐, 15.0·16.3·18.2·18.4의 가슴 오름·공기 확인, 16.1 오답②, 17.0 오답①, 17.1 오답①(삽관 전 산소 채우기), 17.2 오답②, 18.2 오답②, 19.0·20.0·20.3 소견.',
 }
-FOCUS = {k: '(채움)' for k in FACTS}
+FOCUS = {
+    ('or-anaphylaxis', 1): """- 4.1 오답② 「확인한 부위는 수술포로 도로 덮으세요.」(교체 단계의 새 값)와 order 4 줄 2(스크럽 간호사에게 들어 달라고 한다)가 어긋나지 않는지.
+- 2.3 오답① 「에피의 유효 기간을 먼저 보세요.」가 order 2 줄 3이 가르치는 행동과 같아 정답 둘인지, 2.4 오답① 「팀원에게 알리기 앞서 제가 봐야 해요.」가 알리기를 미루는 말인지.
+- 6.1 `I'll tell the surgeon — want me to open the fluids?`: 오답 둘(「…수액은 얼마나 열까요?」, 「…수액 백을 새로 걸까요?」)이 정답과 충분히 다른지. order 6 줄 4 `Fluids wide open, copy`가 상대의 지시가 없는데 지시를 받은 말로 읽히는지.
+- 6.4 오답②: 에피를 이미 가져왔다는 말이 정답 「가져올까요?」보다 앞선 행동이라 정답 둘인지.
+- 5.0 오답 둘(통로 비우기, 배관 점검)이 산소 준비를 빼는 말인지, order 5 줄 1(벽 산소를 튼다)과 겹치는지.
+- order 1: 줄 1의 원인 셋과 줄 2(라텍스가 이미 목록에 있음)의 이음, 1.1 why와 어긋나지 않는지.
+- 3.1·6.0의 호기말 이산화탄소와 심박수: 아나필락시스에서 볼 값으로 맞는지.""",
+    ('or-anaphylaxis', 2): """- **8.1 `Clamp the antibiotic and swap the IV tubing.`:** 항생제 반응에서 수액 세트를 바꾸라는 말의 근거가 약하다(NAP6 권고 20은 콜로이드 한정). why와 8.3·order 8이 이것을 사실처럼 단정하는지 판정하고, 대안 en이 있으면 「오너 확인」에 적는다.
+- 8.0 오답① 「멈춰도 정맥 라인은 빼지 마세요.」가 8.3 정답과 같은 행동이라 정답 둘인지, 위험한 오해를 주는지.
+- **작업 세션이 en을 바꾸지 않고 둔 7.2 `This looks like bronchospasm, let's escalate.`:** 상대는 순회 지원을 온 동료다. 간호사가 진단을 단정하는 말로 읽히는지, 고친다면 대안을 「오너 확인」에 적는다.
+- 7.4 오답① 「마취과가 확장제를 넣었어요. …」와 order 7 줄 3(흡입약 카트).
+- 9.4가 의사에게 원인을 묻는 말이면서 9.0(시점이 항생제를 가리킨다)과 모순되지 않는지. 9.1 오답② 「항생제 백을 보관해 둘게요」가 order 8 줄 4가 가르치는 옳은 행동이라 정답 둘인지.
+- 10.3 상대가 근이완제라고 이미 말했는데 `right after we gave rocuronium`이 되풀이인지. 10.4와 10.2가 같은 연습인지.
+- 12.1 `so this is at least grade three`: 등급은 마취과가 정하는데 간호사가 말해도 되는지, 12.0·12.1 why·order 12의 등급 구분이 서로, 그리고 출처(Ring & Messmer·NAP6·ANZAAG 등)와 맞는지. **order 12 줄 2의 2등급 설명(혈압이나 심박수 변화)이 실제 2등급보다 좁은지** 원문과 대조한다.
+- 13.1 오답② 「혈관에서 수분이 빠져나갈 수 있어요」가 정답의 이유라 정답 둘로 읽히는지. order 13 줄 4의 총량 보고.""",
+    ('or-anaphylaxis', 3): """- **작업 세션이 정한 17.3 en `Start chest compressions if systolic is under 50, even with a pulse.`**와 오답·why·order 17 줄 4, 새 17.2 why(「압박할 때가 되면 바로 시작해요」)가 같은 기준을 말하는지. 「50 아래」의 출처를 대조한다.
+- 15.0 `Anesthesia says it's anaphylactic shock — get the epi drawn.`: 상대는 교대하러 온 동료다. 오답① 「뽑은 용량을 되읽으세요」·② 「들어간 에피를 하나씩 세어 두세요」가 정답 행동보다 앞선 말이라 헷갈리는지. order 15 줄 1과의 겹침.
+- 16.0 오답①은 앞 절이 정답과 같고 뒤 절만 다르다. 정답 둘인지. order 16 줄 1(넣기 전에 용량을 말해 달라)과 16.0(넣을 때 말해 달라)이 어긋나는지.
+- 16.1 ko 「반응이 없으면 몇 분마다 반복하는 걸로 할까요?」가 자연스럽고 뜻이 하나인지(옛 값 「몇 분마다 반복할까요?」는 간격을 묻는 말로도 읽혔다). 지침의 간격(1~2분 등)과 `every few minutes`의 차이.
+- 18.2 why 「외과적 기도를 쓸지는 의사들이 정해요」. 18.2 오답①이 「준비한 세트를 옮기세요」라 정답 행동을 품는지.
+- 19.0 `do you want an epi or norepi drip?`과 19.1 글루카곤, 19.4 `do you want a second pressor?`가 간호사가 약을 고르는 말로 읽히는지, 서로 같은 연습인지.
+- 14.0·14.3 오답(환자가 좋아 보일 때의 사실문)이 재발 감시를 줄이는 말로 읽히는지. order 14의 증상 셋.
+- 20.1 en `Keep the drips running while anesthesia keeps the airway secured.`와 단어 카드 w-secure 「확보하다」, 16.2 「되읽을게요」 ↔ w-back 「되짚어(다시)」, 19.2 「쓰는 동안」 ↔ w-alongside 「함께」, 17.2 「나눕시다」 ↔ w-assign 「배정하다」: 학습자가 헷갈릴 만한지만 판정한다.""",
+    ('or-pacu-emergence', 1): '(채움)',
+    ('or-pacu-emergence', 2): '(채움)',
+}
 KEEP = {
     ('or-anaphylaxis', 1): KEEP_ANA.format(which='4.2 `Skin signs can be the first clue.`', risk='피부가 깨끗하면 안심하거나 피부를 기다리는'),
     ('or-anaphylaxis', 3): KEEP_ANA.format(which='17.0 `Pulse is fading, prep for compressions.`, 15.2 `Call for help and start the algorithm.`', risk='압박 시작이나 도움 요청이 늦어지는'),
@@ -58,8 +87,11 @@ KEEP = {
 RANGE = {('or-anaphylaxis', 1): (0, 6), ('or-anaphylaxis', 2): (7, 13), ('or-anaphylaxis', 3): (14, 20), ('or-pacu-emergence', 1): (0, 10), ('or-pacu-emergence', 2): (11, 20)}
 
 if __name__ == '__main__':
-    assert '(채움)' not in KP_ANA + KP_PACU + ''.join(FOCUS.values()), '교체 단계 값을 먼저 채운다'
+    import sys
     for (t, n), (lo, hi) in RANGE.items():
+        if t not in sys.argv[1:]:
+            continue
+        assert '(채움)' not in (KP_ANA if t == 'or-anaphylaxis' else KP_PACU) + FOCUS[(t, n)], '교체 단계 값을 먼저 채운다'
         base = ANA if t == 'or-anaphylaxis' else PACU
         text = HEAD.format(wd=WD, k=K, n=n, lo=lo, hi=hi, focus=FOCUS[(t, n)], facts=FACTS[(t, n)], keep=KEEP.get((t, n), ''), **base)
         io.open(os.path.join(HERE, f'fable-{t}-{n}.md'), 'w', encoding='utf-8').write(text)

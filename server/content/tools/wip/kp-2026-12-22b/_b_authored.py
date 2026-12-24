@@ -8,7 +8,8 @@ HERE = os.path.dirname(os.path.abspath(__file__)); t = sys.argv[1]
 L = lambda p: yaml.safe_load(io.open(p, encoding='utf-8'))
 F = L(os.path.join(HERE, 'merge', f'{t}.yaml'))
 P = L(os.path.join(HERE, '..', 'icu-or-rest', 'or', f'{t}.pre-fix.yaml'))
-B = L(os.path.join(HERE, '..', 'icu-or-rest', 'or', f'_reviewB_{t}_after.yaml'))
+# pacu는 검토 B 마지막 점검(B2)까지 넣은 사본이 수정의 기준이다.
+B = L(os.path.join(HERE, '..', 'icu-or-rest', 'or', f"_reviewB{'2' if t == 'or-pacu-emergence' else ''}_{t}_after.yaml"))
 def same_frame(a, b): return difflib.SequenceMatcher(None, a, b).ratio() >= 0.5
 def end(s):
     s = s.rstrip('.?!')
