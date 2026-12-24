@@ -337,3 +337,4 @@ stage: 09-lesson-four-steps
 - 2026-12-22 21:49 묶음 15 멈춤 지점(자동 진행 22:00 끝): 검토 B 둘의 중간본을 커밋함(마지막 대조 전). 수정·교체·정본 합침·독립 리뷰는 시작하지 않음. 이어받는 순서는 `prompts/batch15/HANDOFF.md` 맨 끝
 - 2026-12-22 21:57 묶음 15 정지: 검토 B or-anaphylaxis 끝(198건·안전 111, 166d8c80). or-pacu-emergence 검토 B는 목록(276건·안전 146)과 사본까지 썼지만 마지막 점검 중에 멈춤. 다시 시작할 때 첫 할 일: pacu-emergence 검토 B의 마지막 점검(새 Opus 검토자)과 or-anaphylaxis Sonnet 수정. 22:00 뒤의 결정과 재개는 오너가 정함
 - 2026-12-24 묶음 15 재개(오너 「재개」, 중재자가 전함). master로 rebase(0fefc5b9). pacu-emergence 검토 B 마지막 점검(새 Opus 검토자)과 anaphylaxis Sonnet 수정을 나란히 시작 / 다음: pacu-emergence 수정 → Opus 교체 → 정본 합침. 새 keyPhrase·seed 결정은 이제 오너가 정함
+- 2026-12-24 묶음 15 pacu-emergence 검토 B 마지막 점검(04a9436a, 새 결함 56·안전 24), Sonnet 수정 둘 끝(226715e7·0655318a, 63/63 ×2). anaphylaxis Opus 교체 끝(27c1e1eb, keyPhrase en 19·다시 자르기 12, 21상황 seed 정리), Fable 독립 리뷰 셋 시작. pacu-emergence 교체 진행 중 / 다음: pacu 독립 리뷰 → Opus 재확인 → 정본 합침
