@@ -1,0 +1,13 @@
+# Lint rules for server/. Read by ci.yml (server-lint) and scripts/check.
+#
+# It lives in .github/ on purpose: a protected path, so an ordinary PR cannot lower the bar,
+# and outside server/**, so editing it does not trigger a staging deploy (deploy.yml).
+# Both callers block only issues that are new on the branch. The 50 that existed on
+# 2026-12-24 stay until someone edits those lines.
+version: "2"
+linters:
+  default: standard
+issues:
+  # The defaults (50 and 3) hide the rest, and a hidden issue would pass the gate.
+  max-issues-per-linter: 0
+  max-same-issues: 0

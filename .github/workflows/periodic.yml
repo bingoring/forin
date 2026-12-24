@@ -1,0 +1,124 @@
+# Periodic checks. Not a gate: a finding or an error opens an issue and the workflow still ends
+# green, so it never stops a merge. The state of master is judged by the push runs of ci.yml only.
+# Plan: docs/waypoint/02-construction/10-ci-reinforcement.md §3.1.
+#
+# - Weekly: scan everything on master for known vulnerabilities. On a PR, deps-vuln in ci.yml
+#   blocks only the ones that PR brings in.
+# - Nightly: a place for the full suite, off until PRs run less than all of it.
+name: periodic
+
+on:
+  schedule:
+    # Mondays 12:17 KST.
+    - cron: '17 3 * * 1'
+    # To turn the nightly job on, add: - cron: '23 18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: periodic
+  cancel-in-progress: false
+
+jobs:
+  vuln-scan:
+    if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 3 * * 1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      result: ${{ steps.scan.outputs.result }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Scan for known vulnerabilities
+        id: scan
+        run: |
+          # This step succeeds whatever the scanner says. `report` turns the result into an issue.
+          # osv-scanner exits 0 = none, 1 = found, 128 = no packages, anything else = error.
+          code=0
+          docker run --rm -v "$PWD:/src" ghcr.io/google/osv-scanner:v2.7.1 scan source -r /src > "$RUNNER_TEMP/scan.txt" 2>&1 || code=$?
+          case $code in
+            0 | 128) result=ok ;;
+            1) result=found ;;
+            *) result=error ;;
+          esac
+          echo "result=$result" >> "$GITHUB_OUTPUT"
+          {
+            echo "## 취약점 스캔: $result (종료 코드 $code)"
+            echo '```'
+            tail -n 200 "$RUNNER_TEMP/scan.txt"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  nightly:
+    # Placeholder. To turn it on: change `if` to
+    #   github.event.schedule == '23 18 * * *' || github.event_name == 'workflow_dispatch'
+    # add the cron line above, and write the full suite into run_suite.
+    if: ${{ false }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    outputs:
+      result: ${{ steps.suite.outputs.result }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Run the full suite
+        id: suite
+        run: |
+          run_suite() {
+            echo "::error::이 단계는 자리 표시다. 전체 스위트를 적는다"
+            return 1
+          }
+          if run_suite; then result=ok; else result=failed; fi
+          echo "result=$result" >> "$GITHUB_OUTPUT"
+
+  report:
+    needs: [vuln-scan, nightly]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - name: Report as an issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          SCAN_JOB: ${{ needs.vuln-scan.result }}
+          SCAN_RESULT: ${{ needs.vuln-scan.outputs.result }}
+          NIGHTLY_JOB: ${{ needs.nightly.result }}
+          NIGHTLY_RESULT: ${{ needs.nightly.outputs.result }}
+        run: |
+          # notify <title> <reason>: comment on the open issue with that title, or open one.
+          notify() {
+            body="$2
+          실행: $RUN_URL"
+            n=$(gh issue list -R "$REPO" --state open --limit 200 --json number,title \
+              | jq -r --arg t "$1" '[.[] | select(.title == $t)][0].number // empty')
+            if [ -n "$n" ]; then
+              gh issue comment "$n" -R "$REPO" --body "$body"
+            else
+              gh issue create -R "$REPO" --title "$1" --body "$body"
+            fi
+          }
+          scan='[waypoint-ci] 주기 검사: 취약점 스캔'
+          case $SCAN_JOB in
+            skipped) ;;
+            success)
+              case $SCAN_RESULT in
+                ok) ;;
+                found) notify "$scan" "기본 브랜치에 알려진 취약점이 있다. 실행의 잡 요약에서 목록을 본다." ;;
+                *) notify "$scan" "osv-scanner 가 오류로 끝났다. 실행의 잡 요약을 본다." ;;
+              esac ;;
+            *) notify "$scan" "스캔 잡이 끝나지 못했다($SCAN_JOB)." ;;
+          esac
+          nightly='[waypoint-ci] 주기 검사: 야간 스위트'
+          case $NIGHTLY_JOB in
+            skipped) ;;
+            success)
+              if [ "$NIGHTLY_RESULT" != ok ]; then
+                notify "$nightly" "야간 스위트가 통과하지 못했다. 실행의 suite 단계 로그를 본다."
+              fi ;;
+            *) notify "$nightly" "야간 잡이 끝나지 못했다($NIGHTLY_JOB)." ;;
+          esac
