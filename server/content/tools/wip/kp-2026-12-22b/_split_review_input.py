@@ -1,4 +1,4 @@
-"""REVIEW-input-<주제>.md를 상황 0~10·11~20 나눔본 둘로 가른다(묶음 12 나눔본 꼴).
+"""REVIEW-input-<주제>.md를 리뷰어 수만큼 가른다(anaphylaxis 셋, pacu 둘).
     python3 _split_review_input.py <주제>  → REVIEW-input-<주제>-1.md, -2.md
 """
 import io, os, re, sys
@@ -8,7 +8,8 @@ parts = re.split(r'(?m)^(?=## \d+\. )', src)
 head, secs = parts[0], parts[1:]
 num = lambda s: int(re.match(r'## (\d+)\. ', s).group(1))
 assert [num(s) for s in secs] == sorted(num(s) for s in secs)
-for n, lo, hi in [(1, 0, 10), (2, 11, 20)]:
+RANGES = {'or-anaphylaxis': [(1, 0, 6), (2, 7, 13), (3, 14, 20)], 'or-pacu-emergence': [(1, 0, 10), (2, 11, 20)]}
+for n, lo, hi in RANGES[t]:
     body = ''.join(s for s in secs if lo <= num(s) <= hi)
     out = head.rstrip('\n') + f'\n\n(이 파일은 상황 {lo}~{hi}만 담은 나눔본이다.)\n\n' + body
     io.open(os.path.join(HERE, f'REVIEW-input-{t}-{n}.md'), 'w', encoding='utf-8').write(out)
